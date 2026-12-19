@@ -1,0 +1,343 @@
+{
+  "voz": "Qrdut83w0Cr152Yb4Xn3",
+  "nomeVoz": "Paulo",
+  "modelo": "eleven_v4",
+  "semente": 1414,
+  "ajustes": {
+    "stability": 0.5,
+    "similarity_boost": 0.8,
+    "style": 0.35,
+    "use_speaker_boost": true,
+    "speed": 1.05
+  },
+  "nomeOrigem": {
+    "wav": "audio/nome-paulo.wav",
+    "texto": "o aplicativo do Fúzi Apróva."
+  },
+  "titulo": "ima-sc-2026 · 2. Descubra seu cargo",
+  "pronuncia": {
+    "Fuse": "Fúzi",
+    "Aprova": "Apróva"
+  },
+  "falas": {
+    "gancho": [
+      "Vai fazer o concurso do Instituto do Meio Ambiente de Santa Catarina? Veja quanto pagam alguns dos cargos."
+    ],
+    "cargos": [
+      "Administrador: doze mil e trezentos reais.",
+      "Biólogo: doze mil e trezentos reais.",
+      "Técnico em Análise Ambiental: mais de sete mil e oitocentos reais."
+    ],
+    "total": [
+      "No total, são dezenove cargos, do ensino técnico ao superior."
+    ],
+    "oferta": [
+      "No curso preparatório pra você passar no concurso do Instituto do Meio Ambiente de Santa Catarina, você estuda o conteúdo do seu cargo, com questões da banca explicadas. São cento e noventa e sete reais até vinte e cinco de janeiro."
+    ],
+    "fecho": [
+      "Acesse: Fuse Aprova, ponto com, ponto bê érre."
+    ]
+  },
+  "legendas": {
+    "gancho": [
+      [
+        [
+          "Vai",
+          0
+        ],
+        [
+          "fazer",
+          1
+        ],
+        [
+          "o",
+          2
+        ],
+        [
+          "concurso",
+          3
+        ],
+        [
+          "do",
+          4
+        ],
+        [
+          "Instituto",
+          5
+        ],
+        [
+          "do",
+          6
+        ],
+        [
+          "Meio",
+          7
+        ],
+        [
+          "Ambiente",
+          8
+        ],
+        [
+          "de",
+          9
+        ],
+        [
+          "Santa",
+          10
+        ],
+        [
+          "Catarina?",
+          11
+        ],
+        [
+          "Veja",
+          12
+        ],
+        [
+          "quanto",
+          13
+        ],
+        [
+          "pagam",
+          14
+        ],
+        [
+          "alguns",
+          15
+        ],
+        [
+          "dos",
+          16
+        ],
+        [
+          "cargos.",
+          17
+        ]
+      ]
+    ],
+    "cargos": [
+      [
+        [
+          "Administrador:",
+          0
+        ],
+        [
+          "R$ 12.300,00.",
+          1
+        ]
+      ],
+      [
+        [
+          "Biólogo:",
+          0
+        ],
+        [
+          "R$ 12.300,00.",
+          1
+        ]
+      ],
+      [
+        [
+          "Técnico",
+          0
+        ],
+        [
+          "em",
+          1
+        ],
+        [
+          "Análise",
+          2
+        ],
+        [
+          "Ambiental:",
+          3
+        ],
+        [
+          "R$ 7.810,00.",
+          4
+        ]
+      ]
+    ],
+    "total": [
+      [
+        [
+          "No",
+          0
+        ],
+        [
+          "total,",
+          1
+        ],
+        [
+          "são",
+          2
+        ],
+        [
+          "19 cargos,",
+          3
+        ],
+        [
+          "do",
+          5
+        ],
+        [
+          "ensino",
+          6
+        ],
+        [
+          "técnico",
+          7
+        ],
+        [
+          "ao",
+          8
+        ],
+        [
+          "superior.",
+          9
+        ]
+      ]
+    ],
+    "oferta": [
+      [
+        [
+          "No",
+          0
+        ],
+        [
+          "curso",
+          1
+        ],
+        [
+          "preparatório",
+          2
+        ],
+        [
+          "pra",
+          3
+        ],
+        [
+          "você",
+          4
+        ],
+        [
+          "passar",
+          5
+        ],
+        [
+          "no",
+          6
+        ],
+        [
+          "concurso",
+          7
+        ],
+        [
+          "do",
+          8
+        ],
+        [
+          "Instituto",
+          9
+        ],
+        [
+          "do",
+          10
+        ],
+        [
+          "Meio",
+          11
+        ],
+        [
+          "Ambiente",
+          12
+        ],
+        [
+          "de",
+          13
+        ],
+        [
+          "Santa",
+          14
+        ],
+        [
+          "Catarina,",
+          15
+        ],
+        [
+          "você",
+          16
+        ],
+        [
+          "estuda",
+          17
+        ],
+        [
+          "o",
+          18
+        ],
+        [
+          "conteúdo",
+          19
+        ],
+        [
+          "do",
+          20
+        ],
+        [
+          "seu",
+          21
+        ],
+        [
+          "cargo,",
+          22
+        ],
+        [
+          "com",
+          23
+        ],
+        [
+          "questões",
+          24
+        ],
+        [
+          "da",
+          25
+        ],
+        [
+          "banca",
+          26
+        ],
+        [
+          "explicadas.",
+          27
+        ],
+        [
+          "São",
+          28
+        ],
+        [
+          "R$ 197",
+          29
+        ],
+        [
+          "até",
+          35
+        ],
+        [
+          "25/01.",
+          36
+        ]
+      ]
+    ],
+    "fecho": [
+      [
+        [
+          "Acesse fuseaprova.com.br",
+          0
+        ]
+      ]
+    ]
+  }
+}

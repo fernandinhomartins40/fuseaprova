@@ -1,0 +1,360 @@
+{
+  "voz": "Qrdut83w0Cr152Yb4Xn3",
+  "nomeVoz": "Paulo",
+  "modelo": "eleven_v4",
+  "semente": 1414,
+  "ajustes": {
+    "stability": 0.5,
+    "similarity_boost": 0.8,
+    "style": 0.35,
+    "use_speaker_boost": true,
+    "speed": 1.05
+  },
+  "nomeOrigem": {
+    "wav": "audio/nome-paulo.wav",
+    "texto": "o aplicativo do Fúzi Apróva."
+  },
+  "titulo": "itapema-sc-2026 · 3. Como funciona",
+  "pronuncia": {
+    "Fuse": "Fúzi",
+    "Aprova": "Apróva"
+  },
+  "falas": {
+    "gancho": [
+      "Curso preparatório pra você passar no concurso da Prefeitura de Itapema: veja como funciona por dentro."
+    ],
+    "trilha": [
+      "Você escolhe o seu cargo, e o aplicativo monta a sua trilha com o conteúdo do edital."
+    ],
+    "questoes": [
+      "As questões são da banca do concurso. Errou? A explicação aparece na hora."
+    ],
+    "simulado": [
+      "E no simulado, você treina no formato da prova, com o tempo marcado."
+    ],
+    "oferta": [
+      "Tudo isso no Fuse Aprova, por cento e noventa e sete reais até dezessete de janeiro, em até seis vezes."
+    ],
+    "fecho": [
+      "Acesse: Fuse Aprova, ponto com, ponto bê érre."
+    ]
+  },
+  "legendas": {
+    "gancho": [
+      [
+        [
+          "Curso",
+          0
+        ],
+        [
+          "preparatório",
+          1
+        ],
+        [
+          "pra",
+          2
+        ],
+        [
+          "você",
+          3
+        ],
+        [
+          "passar",
+          4
+        ],
+        [
+          "no",
+          5
+        ],
+        [
+          "concurso",
+          6
+        ],
+        [
+          "da",
+          7
+        ],
+        [
+          "Prefeitura",
+          8
+        ],
+        [
+          "de",
+          9
+        ],
+        [
+          "Itapema:",
+          10
+        ],
+        [
+          "veja",
+          11
+        ],
+        [
+          "como",
+          12
+        ],
+        [
+          "funciona",
+          13
+        ],
+        [
+          "por",
+          14
+        ],
+        [
+          "dentro.",
+          15
+        ]
+      ]
+    ],
+    "trilha": [
+      [
+        [
+          "Você",
+          0
+        ],
+        [
+          "escolhe",
+          1
+        ],
+        [
+          "o",
+          2
+        ],
+        [
+          "seu",
+          3
+        ],
+        [
+          "cargo,",
+          4
+        ],
+        [
+          "e",
+          5
+        ],
+        [
+          "o",
+          6
+        ],
+        [
+          "aplicativo",
+          7
+        ],
+        [
+          "monta",
+          8
+        ],
+        [
+          "a",
+          9
+        ],
+        [
+          "sua",
+          10
+        ],
+        [
+          "trilha",
+          11
+        ],
+        [
+          "com",
+          12
+        ],
+        [
+          "o",
+          13
+        ],
+        [
+          "conteúdo",
+          14
+        ],
+        [
+          "do",
+          15
+        ],
+        [
+          "edital.",
+          16
+        ]
+      ]
+    ],
+    "questoes": [
+      [
+        [
+          "As",
+          0
+        ],
+        [
+          "questões",
+          1
+        ],
+        [
+          "são",
+          2
+        ],
+        [
+          "da",
+          3
+        ],
+        [
+          "banca",
+          4
+        ],
+        [
+          "do",
+          5
+        ],
+        [
+          "concurso.",
+          6
+        ],
+        [
+          "Errou?",
+          7
+        ],
+        [
+          "A",
+          8
+        ],
+        [
+          "explicação",
+          9
+        ],
+        [
+          "aparece",
+          10
+        ],
+        [
+          "na",
+          11
+        ],
+        [
+          "hora.",
+          12
+        ]
+      ]
+    ],
+    "simulado": [
+      [
+        [
+          "E",
+          0
+        ],
+        [
+          "no",
+          1
+        ],
+        [
+          "simulado,",
+          2
+        ],
+        [
+          "você",
+          3
+        ],
+        [
+          "treina",
+          4
+        ],
+        [
+          "no",
+          5
+        ],
+        [
+          "formato",
+          6
+        ],
+        [
+          "da",
+          7
+        ],
+        [
+          "prova,",
+          8
+        ],
+        [
+          "com",
+          9
+        ],
+        [
+          "o",
+          10
+        ],
+        [
+          "tempo",
+          11
+        ],
+        [
+          "marcado.",
+          12
+        ]
+      ]
+    ],
+    "oferta": [
+      [
+        [
+          "Tudo",
+          0
+        ],
+        [
+          "isso",
+          1
+        ],
+        [
+          "no",
+          2
+        ],
+        [
+          "Fuse",
+          3
+        ],
+        [
+          "Aprova,",
+          4
+        ],
+        [
+          "por",
+          5
+        ],
+        [
+          "R$ 197",
+          6
+        ],
+        [
+          "até",
+          12
+        ],
+        [
+          "17/01,",
+          13
+        ],
+        [
+          "em",
+          16
+        ],
+        [
+          "até",
+          17
+        ],
+        [
+          "seis",
+          18
+        ],
+        [
+          "vezes.",
+          19
+        ]
+      ]
+    ],
+    "fecho": [
+      [
+        [
+          "Acesse fuseaprova.com.br",
+          0
+        ]
+      ]
+    ]
+  }
+}

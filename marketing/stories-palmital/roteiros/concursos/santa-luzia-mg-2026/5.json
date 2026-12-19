@@ -1,0 +1,242 @@
+{
+  "voz": "Qrdut83w0Cr152Yb4Xn3",
+  "nomeVoz": "Paulo",
+  "modelo": "eleven_v4",
+  "semente": 1414,
+  "ajustes": {
+    "stability": 0.5,
+    "similarity_boost": 0.8,
+    "style": 0.35,
+    "use_speaker_boost": true,
+    "speed": 1.05
+  },
+  "nomeOrigem": {
+    "wav": "audio/nome-paulo.wav",
+    "texto": "o aplicativo do Fúzi Apróva."
+  },
+  "titulo": "santa-luzia-mg-2026 · 5. Última chance",
+  "pronuncia": {
+    "Fuse": "Fúzi",
+    "Aprova": "Apróva"
+  },
+  "falas": {
+    "gancho": [
+      "Últimos dias! O preço de cento e noventa e sete reais acaba em sete de fevereiro."
+    ],
+    "prova": [
+      "A prova é no dia catorze de março. Quem começa agora chega mais preparado."
+    ],
+    "oferta": [
+      "Garanta o curso preparatório pra você passar no concurso da Prefeitura de Santa Luzia por cento e noventa e sete reais, em até seis vezes. A partir de oito de fevereiro, duzentos e noventa e sete reais."
+    ],
+    "fecho": [
+      "Acesse: Fuse Aprova, ponto com, ponto bê érre."
+    ]
+  },
+  "legendas": {
+    "gancho": [
+      [
+        [
+          "Últimos",
+          0
+        ],
+        [
+          "dias!",
+          1
+        ],
+        [
+          "O",
+          2
+        ],
+        [
+          "preço",
+          3
+        ],
+        [
+          "de",
+          4
+        ],
+        [
+          "R$ 197",
+          5
+        ],
+        [
+          "acaba",
+          11
+        ],
+        [
+          "em",
+          12
+        ],
+        [
+          "07/02.",
+          13
+        ]
+      ]
+    ],
+    "prova": [
+      [
+        [
+          "A",
+          0
+        ],
+        [
+          "prova",
+          1
+        ],
+        [
+          "é",
+          2
+        ],
+        [
+          "no",
+          3
+        ],
+        [
+          "dia",
+          4
+        ],
+        [
+          "14/03.",
+          5
+        ],
+        [
+          "Quem",
+          8
+        ],
+        [
+          "começa",
+          9
+        ],
+        [
+          "agora",
+          10
+        ],
+        [
+          "chega",
+          11
+        ],
+        [
+          "mais",
+          12
+        ],
+        [
+          "preparado.",
+          13
+        ]
+      ]
+    ],
+    "oferta": [
+      [
+        [
+          "Garanta",
+          0
+        ],
+        [
+          "o",
+          1
+        ],
+        [
+          "curso",
+          2
+        ],
+        [
+          "preparatório",
+          3
+        ],
+        [
+          "pra",
+          4
+        ],
+        [
+          "você",
+          5
+        ],
+        [
+          "passar",
+          6
+        ],
+        [
+          "no",
+          7
+        ],
+        [
+          "concurso",
+          8
+        ],
+        [
+          "da",
+          9
+        ],
+        [
+          "Prefeitura",
+          10
+        ],
+        [
+          "de",
+          11
+        ],
+        [
+          "Santa",
+          12
+        ],
+        [
+          "Luzia",
+          13
+        ],
+        [
+          "por",
+          14
+        ],
+        [
+          "R$ 197,",
+          15
+        ],
+        [
+          "em",
+          21
+        ],
+        [
+          "até",
+          22
+        ],
+        [
+          "seis",
+          23
+        ],
+        [
+          "vezes.",
+          24
+        ],
+        [
+          "A",
+          25
+        ],
+        [
+          "partir",
+          26
+        ],
+        [
+          "de",
+          27
+        ],
+        [
+          "08/02,",
+          28
+        ],
+        [
+          "R$ 297.",
+          31
+        ]
+      ]
+    ],
+    "fecho": [
+      [
+        [
+          "Acesse fuseaprova.com.br",
+          0
+        ]
+      ]
+    ]
+  }
+}

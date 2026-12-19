@@ -1,0 +1,269 @@
+{
+  "voz": "Qrdut83w0Cr152Yb4Xn3",
+  "nomeVoz": "Paulo",
+  "modelo": "eleven_v4",
+  "semente": 1414,
+  "ajustes": {
+    "stability": 0.5,
+    "similarity_boost": 0.8,
+    "style": 0.35,
+    "use_speaker_boost": true,
+    "speed": 1.05
+  },
+  "nomeOrigem": {
+    "wav": "audio/nome-paulo.wav",
+    "texto": "o aplicativo do Fúzi Apróva."
+  },
+  "titulo": "itapema-sc-2026 · 4. Oferta com prazo",
+  "pronuncia": {
+    "Fuse": "Fúzi",
+    "Aprova": "Apróva"
+  },
+  "falas": {
+    "gancho": [
+      "Curso preparatório pra você passar no concurso da Prefeitura de Itapema: cento e noventa e sete reais, só até dezessete de janeiro."
+    ],
+    "depois": [
+      "Depois dessa data, o preço sobe para duzentos e noventa e sete reais. Sem prorrogação."
+    ],
+    "inclui": [
+      "Você leva a trilha do seu cargo, questões da banca com explicação e simulados no formato da prova."
+    ],
+    "parcelas": [
+      "São seis vezes de trinta e dois reais e oitenta e três centavos no cartão, ou à vista no Pix."
+    ],
+    "fecho": [
+      "Garanta o seu acesso: Fuse Aprova, ponto com, ponto bê érre."
+    ]
+  },
+  "legendas": {
+    "gancho": [
+      [
+        [
+          "Curso",
+          0
+        ],
+        [
+          "preparatório",
+          1
+        ],
+        [
+          "pra",
+          2
+        ],
+        [
+          "você",
+          3
+        ],
+        [
+          "passar",
+          4
+        ],
+        [
+          "no",
+          5
+        ],
+        [
+          "concurso",
+          6
+        ],
+        [
+          "da",
+          7
+        ],
+        [
+          "Prefeitura",
+          8
+        ],
+        [
+          "de",
+          9
+        ],
+        [
+          "Itapema:",
+          10
+        ],
+        [
+          "R$ 197,",
+          11
+        ],
+        [
+          "só",
+          17
+        ],
+        [
+          "até",
+          18
+        ],
+        [
+          "17/01.",
+          19
+        ]
+      ]
+    ],
+    "depois": [
+      [
+        [
+          "Depois",
+          0
+        ],
+        [
+          "dessa",
+          1
+        ],
+        [
+          "data,",
+          2
+        ],
+        [
+          "o",
+          3
+        ],
+        [
+          "preço",
+          4
+        ],
+        [
+          "sobe",
+          5
+        ],
+        [
+          "para",
+          6
+        ],
+        [
+          "R$ 297.",
+          7
+        ],
+        [
+          "Sem",
+          13
+        ],
+        [
+          "prorrogação.",
+          14
+        ]
+      ]
+    ],
+    "inclui": [
+      [
+        [
+          "Você",
+          0
+        ],
+        [
+          "leva",
+          1
+        ],
+        [
+          "a",
+          2
+        ],
+        [
+          "trilha",
+          3
+        ],
+        [
+          "do",
+          4
+        ],
+        [
+          "seu",
+          5
+        ],
+        [
+          "cargo,",
+          6
+        ],
+        [
+          "questões",
+          7
+        ],
+        [
+          "da",
+          8
+        ],
+        [
+          "banca",
+          9
+        ],
+        [
+          "com",
+          10
+        ],
+        [
+          "explicação",
+          11
+        ],
+        [
+          "e",
+          12
+        ],
+        [
+          "simulados",
+          13
+        ],
+        [
+          "no",
+          14
+        ],
+        [
+          "formato",
+          15
+        ],
+        [
+          "da",
+          16
+        ],
+        [
+          "prova.",
+          17
+        ]
+      ]
+    ],
+    "parcelas": [
+      [
+        [
+          "São 6x de R$ 32,83",
+          0
+        ],
+        [
+          "no",
+          13
+        ],
+        [
+          "cartão,",
+          14
+        ],
+        [
+          "ou",
+          15
+        ],
+        [
+          "à",
+          16
+        ],
+        [
+          "vista",
+          17
+        ],
+        [
+          "no",
+          18
+        ],
+        [
+          "Pix.",
+          19
+        ]
+      ]
+    ],
+    "fecho": [
+      [
+        [
+          "Garanta o seu acesso: fuseaprova.com.br",
+          0
+        ]
+      ]
+    ]
+  }
+}

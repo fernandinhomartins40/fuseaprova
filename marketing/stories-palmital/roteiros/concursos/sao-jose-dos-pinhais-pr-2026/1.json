@@ -1,0 +1,405 @@
+{
+  "voz": "Qrdut83w0Cr152Yb4Xn3",
+  "nomeVoz": "Paulo",
+  "modelo": "eleven_v4",
+  "semente": 1414,
+  "ajustes": {
+    "stability": 0.5,
+    "similarity_boost": 0.8,
+    "style": 0.35,
+    "use_speaker_boost": true,
+    "speed": 1.05
+  },
+  "nomeOrigem": {
+    "wav": "audio/nome-paulo.wav",
+    "texto": "o aplicativo do Fúzi Apróva."
+  },
+  "titulo": "sao-jose-dos-pinhais-pr-2026 · 1. Saiu o edital",
+  "pronuncia": {
+    "Fuse": "Fúzi",
+    "Aprova": "Apróva"
+  },
+  "falas": {
+    "gancho": [
+      "A prova do concurso da Prefeitura de São José dos Pinhais é no dia quatro de abril. São oitenta e três vagas em trinta e quatro cargos."
+    ],
+    "datas": [
+      "Quem se inscreveu tem poucas semanas pra estudar, e cada dia conta."
+    ],
+    "app": [
+      "E o Fuse Aprova tem o curso preparatório pra você passar nesse concurso: questões da banca explicadas, simulados e o conteúdo do seu cargo, tudo no celular."
+    ],
+    "oferta": [
+      "O curso preparatório pra você passar no concurso da Prefeitura de São José dos Pinhais custa cento e noventa e sete reais até vinte e oito de fevereiro, em até seis vezes. Depois, sobe para duzentos e noventa e sete reais."
+    ],
+    "fecho": [
+      "Acesse: Fuse Aprova, ponto com, ponto bê érre."
+    ]
+  },
+  "legendas": {
+    "gancho": [
+      [
+        [
+          "A",
+          0
+        ],
+        [
+          "prova",
+          1
+        ],
+        [
+          "do",
+          2
+        ],
+        [
+          "concurso",
+          3
+        ],
+        [
+          "da",
+          4
+        ],
+        [
+          "Prefeitura",
+          5
+        ],
+        [
+          "de",
+          6
+        ],
+        [
+          "São",
+          7
+        ],
+        [
+          "José",
+          8
+        ],
+        [
+          "dos",
+          9
+        ],
+        [
+          "Pinhais",
+          10
+        ],
+        [
+          "é",
+          11
+        ],
+        [
+          "no",
+          12
+        ],
+        [
+          "dia",
+          13
+        ],
+        [
+          "04/04.",
+          14
+        ],
+        [
+          "São",
+          17
+        ],
+        [
+          "83 vagas",
+          18
+        ],
+        [
+          "em",
+          22
+        ],
+        [
+          "34 cargos.",
+          23
+        ]
+      ]
+    ],
+    "datas": [
+      [
+        [
+          "Quem",
+          0
+        ],
+        [
+          "se",
+          1
+        ],
+        [
+          "inscreveu",
+          2
+        ],
+        [
+          "tem",
+          3
+        ],
+        [
+          "poucas",
+          4
+        ],
+        [
+          "semanas",
+          5
+        ],
+        [
+          "pra",
+          6
+        ],
+        [
+          "estudar,",
+          7
+        ],
+        [
+          "e",
+          8
+        ],
+        [
+          "cada",
+          9
+        ],
+        [
+          "dia",
+          10
+        ],
+        [
+          "conta.",
+          11
+        ]
+      ]
+    ],
+    "app": [
+      [
+        [
+          "E",
+          0
+        ],
+        [
+          "o",
+          1
+        ],
+        [
+          "Fuse",
+          2
+        ],
+        [
+          "Aprova",
+          3
+        ],
+        [
+          "tem",
+          4
+        ],
+        [
+          "o",
+          5
+        ],
+        [
+          "curso",
+          6
+        ],
+        [
+          "preparatório",
+          7
+        ],
+        [
+          "pra",
+          8
+        ],
+        [
+          "você",
+          9
+        ],
+        [
+          "passar",
+          10
+        ],
+        [
+          "nesse",
+          11
+        ],
+        [
+          "concurso:",
+          12
+        ],
+        [
+          "questões",
+          13
+        ],
+        [
+          "da",
+          14
+        ],
+        [
+          "banca",
+          15
+        ],
+        [
+          "explicadas,",
+          16
+        ],
+        [
+          "simulados",
+          17
+        ],
+        [
+          "e",
+          18
+        ],
+        [
+          "o",
+          19
+        ],
+        [
+          "conteúdo",
+          20
+        ],
+        [
+          "do",
+          21
+        ],
+        [
+          "seu",
+          22
+        ],
+        [
+          "cargo,",
+          23
+        ],
+        [
+          "tudo",
+          24
+        ],
+        [
+          "no",
+          25
+        ],
+        [
+          "celular.",
+          26
+        ]
+      ]
+    ],
+    "oferta": [
+      [
+        [
+          "O",
+          0
+        ],
+        [
+          "curso",
+          1
+        ],
+        [
+          "preparatório",
+          2
+        ],
+        [
+          "pra",
+          3
+        ],
+        [
+          "você",
+          4
+        ],
+        [
+          "passar",
+          5
+        ],
+        [
+          "no",
+          6
+        ],
+        [
+          "concurso",
+          7
+        ],
+        [
+          "da",
+          8
+        ],
+        [
+          "Prefeitura",
+          9
+        ],
+        [
+          "de",
+          10
+        ],
+        [
+          "São",
+          11
+        ],
+        [
+          "José",
+          12
+        ],
+        [
+          "dos",
+          13
+        ],
+        [
+          "Pinhais",
+          14
+        ],
+        [
+          "custa",
+          15
+        ],
+        [
+          "R$ 197",
+          16
+        ],
+        [
+          "até",
+          22
+        ],
+        [
+          "28/02,",
+          23
+        ],
+        [
+          "em",
+          28
+        ],
+        [
+          "até",
+          29
+        ],
+        [
+          "seis",
+          30
+        ],
+        [
+          "vezes.",
+          31
+        ],
+        [
+          "Depois,",
+          32
+        ],
+        [
+          "sobe",
+          33
+        ],
+        [
+          "para",
+          34
+        ],
+        [
+          "R$ 297.",
+          35
+        ]
+      ]
+    ],
+    "fecho": [
+      [
+        [
+          "Acesse fuseaprova.com.br",
+          0
+        ]
+      ]
+    ]
+  }
+}

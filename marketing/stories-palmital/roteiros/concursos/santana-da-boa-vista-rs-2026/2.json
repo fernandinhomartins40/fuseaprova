@@ -1,0 +1,339 @@
+{
+  "voz": "Qrdut83w0Cr152Yb4Xn3",
+  "nomeVoz": "Paulo",
+  "modelo": "eleven_v4",
+  "semente": 1414,
+  "ajustes": {
+    "stability": 0.5,
+    "similarity_boost": 0.8,
+    "style": 0.35,
+    "use_speaker_boost": true,
+    "speed": 1.05
+  },
+  "nomeOrigem": {
+    "wav": "audio/nome-paulo.wav",
+    "texto": "o aplicativo do Fúzi Apróva."
+  },
+  "titulo": "santana-da-boa-vista-rs-2026 · 2. Descubra seu cargo",
+  "pronuncia": {
+    "Fuse": "Fúzi",
+    "Aprova": "Apróva"
+  },
+  "falas": {
+    "gancho": [
+      "Vai fazer o concurso da Prefeitura de Santana da Boa Vista? Veja quanto pagam alguns dos cargos."
+    ],
+    "cargos": [
+      "Médico Pediatra: mais de seis mil e trezentos reais.",
+      "Agente Administrativo: mais de mil e seiscentos reais.",
+      "Atendente de Creche: mais de mil e seiscentos reais."
+    ],
+    "total": [
+      "No total, são quarenta e seis cargos, do ensino fundamental ao superior."
+    ],
+    "oferta": [
+      "No curso preparatório pra você passar no concurso da Prefeitura de Santana da Boa Vista, você estuda o conteúdo do seu cargo, com questões da banca explicadas. São cento e noventa e sete reais até onze de janeiro."
+    ],
+    "fecho": [
+      "Acesse: Fuse Aprova, ponto com, ponto bê érre."
+    ]
+  },
+  "legendas": {
+    "gancho": [
+      [
+        [
+          "Vai",
+          0
+        ],
+        [
+          "fazer",
+          1
+        ],
+        [
+          "o",
+          2
+        ],
+        [
+          "concurso",
+          3
+        ],
+        [
+          "da",
+          4
+        ],
+        [
+          "Prefeitura",
+          5
+        ],
+        [
+          "de",
+          6
+        ],
+        [
+          "Santana",
+          7
+        ],
+        [
+          "da",
+          8
+        ],
+        [
+          "Boa",
+          9
+        ],
+        [
+          "Vista?",
+          10
+        ],
+        [
+          "Veja",
+          11
+        ],
+        [
+          "quanto",
+          12
+        ],
+        [
+          "pagam",
+          13
+        ],
+        [
+          "alguns",
+          14
+        ],
+        [
+          "dos",
+          15
+        ],
+        [
+          "cargos.",
+          16
+        ]
+      ]
+    ],
+    "cargos": [
+      [
+        [
+          "Médico",
+          0
+        ],
+        [
+          "Pediatra:",
+          1
+        ],
+        [
+          "R$ 6.388,16.",
+          2
+        ]
+      ],
+      [
+        [
+          "Agente",
+          0
+        ],
+        [
+          "Administrativo:",
+          1
+        ],
+        [
+          "R$ 1.621,00.",
+          2
+        ]
+      ],
+      [
+        [
+          "Atendente",
+          0
+        ],
+        [
+          "de",
+          1
+        ],
+        [
+          "Creche:",
+          2
+        ],
+        [
+          "R$ 1.621,00.",
+          3
+        ]
+      ]
+    ],
+    "total": [
+      [
+        [
+          "No",
+          0
+        ],
+        [
+          "total,",
+          1
+        ],
+        [
+          "são",
+          2
+        ],
+        [
+          "46 cargos,",
+          3
+        ],
+        [
+          "do",
+          7
+        ],
+        [
+          "ensino",
+          8
+        ],
+        [
+          "fundamental",
+          9
+        ],
+        [
+          "ao",
+          10
+        ],
+        [
+          "superior.",
+          11
+        ]
+      ]
+    ],
+    "oferta": [
+      [
+        [
+          "No",
+          0
+        ],
+        [
+          "curso",
+          1
+        ],
+        [
+          "preparatório",
+          2
+        ],
+        [
+          "pra",
+          3
+        ],
+        [
+          "você",
+          4
+        ],
+        [
+          "passar",
+          5
+        ],
+        [
+          "no",
+          6
+        ],
+        [
+          "concurso",
+          7
+        ],
+        [
+          "da",
+          8
+        ],
+        [
+          "Prefeitura",
+          9
+        ],
+        [
+          "de",
+          10
+        ],
+        [
+          "Santana",
+          11
+        ],
+        [
+          "da",
+          12
+        ],
+        [
+          "Boa",
+          13
+        ],
+        [
+          "Vista,",
+          14
+        ],
+        [
+          "você",
+          15
+        ],
+        [
+          "estuda",
+          16
+        ],
+        [
+          "o",
+          17
+        ],
+        [
+          "conteúdo",
+          18
+        ],
+        [
+          "do",
+          19
+        ],
+        [
+          "seu",
+          20
+        ],
+        [
+          "cargo,",
+          21
+        ],
+        [
+          "com",
+          22
+        ],
+        [
+          "questões",
+          23
+        ],
+        [
+          "da",
+          24
+        ],
+        [
+          "banca",
+          25
+        ],
+        [
+          "explicadas.",
+          26
+        ],
+        [
+          "São",
+          27
+        ],
+        [
+          "R$ 197",
+          28
+        ],
+        [
+          "até",
+          34
+        ],
+        [
+          "11/01.",
+          35
+        ]
+      ]
+    ],
+    "fecho": [
+      [
+        [
+          "Acesse fuseaprova.com.br",
+          0
+        ]
+      ]
+    ]
+  }
+}

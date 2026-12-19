@@ -1,0 +1,327 @@
+{
+  "voz": "Qrdut83w0Cr152Yb4Xn3",
+  "nomeVoz": "Paulo",
+  "modelo": "eleven_v4",
+  "semente": 1414,
+  "ajustes": {
+    "stability": 0.5,
+    "similarity_boost": 0.8,
+    "style": 0.35,
+    "use_speaker_boost": true,
+    "speed": 1.05
+  },
+  "nomeOrigem": {
+    "wav": "audio/nome-paulo.wav",
+    "texto": "o aplicativo do Fúzi Apróva."
+  },
+  "titulo": "pareci-novo-rs-2026 · 2. Descubra seu cargo",
+  "pronuncia": {
+    "Fuse": "Fúzi",
+    "Aprova": "Apróva"
+  },
+  "falas": {
+    "gancho": [
+      "Vai fazer o concurso da Prefeitura de Pareci Novo? Veja quanto pagam alguns dos cargos."
+    ],
+    "cargos": [
+      "Médico ESF: mais de doze mil reais.",
+      "Operador de Equipamento Rodoviário: mais de três mil e quatrocentos reais.",
+      "Agente Administrativo: mais de dois mil e novecentos reais."
+    ],
+    "total": [
+      "No total, são vinte cargos, do ensino fundamental ao superior."
+    ],
+    "oferta": [
+      "No curso preparatório pra você passar no concurso da Prefeitura de Pareci Novo, você estuda o conteúdo do seu cargo, com questões da banca explicadas. São cento e noventa e sete reais até onze de janeiro."
+    ],
+    "fecho": [
+      "Acesse: Fuse Aprova, ponto com, ponto bê érre."
+    ]
+  },
+  "legendas": {
+    "gancho": [
+      [
+        [
+          "Vai",
+          0
+        ],
+        [
+          "fazer",
+          1
+        ],
+        [
+          "o",
+          2
+        ],
+        [
+          "concurso",
+          3
+        ],
+        [
+          "da",
+          4
+        ],
+        [
+          "Prefeitura",
+          5
+        ],
+        [
+          "de",
+          6
+        ],
+        [
+          "Pareci",
+          7
+        ],
+        [
+          "Novo?",
+          8
+        ],
+        [
+          "Veja",
+          9
+        ],
+        [
+          "quanto",
+          10
+        ],
+        [
+          "pagam",
+          11
+        ],
+        [
+          "alguns",
+          12
+        ],
+        [
+          "dos",
+          13
+        ],
+        [
+          "cargos.",
+          14
+        ]
+      ]
+    ],
+    "cargos": [
+      [
+        [
+          "Médico",
+          0
+        ],
+        [
+          "ESF:",
+          1
+        ],
+        [
+          "R$ 12.066,62.",
+          2
+        ]
+      ],
+      [
+        [
+          "Operador",
+          0
+        ],
+        [
+          "de",
+          1
+        ],
+        [
+          "Equipamento",
+          2
+        ],
+        [
+          "Rodoviário:",
+          3
+        ],
+        [
+          "R$ 3.417,66.",
+          4
+        ]
+      ],
+      [
+        [
+          "Agente",
+          0
+        ],
+        [
+          "Administrativo:",
+          1
+        ],
+        [
+          "R$ 2.971,88.",
+          2
+        ]
+      ]
+    ],
+    "total": [
+      [
+        [
+          "No",
+          0
+        ],
+        [
+          "total,",
+          1
+        ],
+        [
+          "são",
+          2
+        ],
+        [
+          "20 cargos,",
+          3
+        ],
+        [
+          "do",
+          5
+        ],
+        [
+          "ensino",
+          6
+        ],
+        [
+          "fundamental",
+          7
+        ],
+        [
+          "ao",
+          8
+        ],
+        [
+          "superior.",
+          9
+        ]
+      ]
+    ],
+    "oferta": [
+      [
+        [
+          "No",
+          0
+        ],
+        [
+          "curso",
+          1
+        ],
+        [
+          "preparatório",
+          2
+        ],
+        [
+          "pra",
+          3
+        ],
+        [
+          "você",
+          4
+        ],
+        [
+          "passar",
+          5
+        ],
+        [
+          "no",
+          6
+        ],
+        [
+          "concurso",
+          7
+        ],
+        [
+          "da",
+          8
+        ],
+        [
+          "Prefeitura",
+          9
+        ],
+        [
+          "de",
+          10
+        ],
+        [
+          "Pareci",
+          11
+        ],
+        [
+          "Novo,",
+          12
+        ],
+        [
+          "você",
+          13
+        ],
+        [
+          "estuda",
+          14
+        ],
+        [
+          "o",
+          15
+        ],
+        [
+          "conteúdo",
+          16
+        ],
+        [
+          "do",
+          17
+        ],
+        [
+          "seu",
+          18
+        ],
+        [
+          "cargo,",
+          19
+        ],
+        [
+          "com",
+          20
+        ],
+        [
+          "questões",
+          21
+        ],
+        [
+          "da",
+          22
+        ],
+        [
+          "banca",
+          23
+        ],
+        [
+          "explicadas.",
+          24
+        ],
+        [
+          "São",
+          25
+        ],
+        [
+          "R$ 197",
+          26
+        ],
+        [
+          "até",
+          32
+        ],
+        [
+          "11/01.",
+          33
+        ]
+      ]
+    ],
+    "fecho": [
+      [
+        [
+          "Acesse fuseaprova.com.br",
+          0
+        ]
+      ]
+    ]
+  }
+}

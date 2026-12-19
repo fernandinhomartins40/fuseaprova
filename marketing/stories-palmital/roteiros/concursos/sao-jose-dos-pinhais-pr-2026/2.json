@@ -1,0 +1,343 @@
+{
+  "voz": "Qrdut83w0Cr152Yb4Xn3",
+  "nomeVoz": "Paulo",
+  "modelo": "eleven_v4",
+  "semente": 1414,
+  "ajustes": {
+    "stability": 0.5,
+    "similarity_boost": 0.8,
+    "style": 0.35,
+    "use_speaker_boost": true,
+    "speed": 1.05
+  },
+  "nomeOrigem": {
+    "wav": "audio/nome-paulo.wav",
+    "texto": "o aplicativo do Fúzi Apróva."
+  },
+  "titulo": "sao-jose-dos-pinhais-pr-2026 · 2. Descubra seu cargo",
+  "pronuncia": {
+    "Fuse": "Fúzi",
+    "Aprova": "Apróva"
+  },
+  "falas": {
+    "gancho": [
+      "Vai fazer o concurso da Prefeitura de São José dos Pinhais? Veja quanto pagam alguns dos cargos."
+    ],
+    "cargos": [
+      "Advogado: mais de onze mil e seiscentos reais.",
+      "Técnico em Laboratório: mais de quatro mil e cem reais.",
+      "Auxiliar de Saúde Bucal: mais de três mil reais."
+    ],
+    "total": [
+      "No total, são trinta e quatro cargos, do ensino fundamental ao superior."
+    ],
+    "oferta": [
+      "No curso preparatório pra você passar no concurso da Prefeitura de São José dos Pinhais, você estuda o conteúdo do seu cargo, com questões da banca explicadas. São cento e noventa e sete reais até vinte e oito de fevereiro."
+    ],
+    "fecho": [
+      "Acesse: Fuse Aprova, ponto com, ponto bê érre."
+    ]
+  },
+  "legendas": {
+    "gancho": [
+      [
+        [
+          "Vai",
+          0
+        ],
+        [
+          "fazer",
+          1
+        ],
+        [
+          "o",
+          2
+        ],
+        [
+          "concurso",
+          3
+        ],
+        [
+          "da",
+          4
+        ],
+        [
+          "Prefeitura",
+          5
+        ],
+        [
+          "de",
+          6
+        ],
+        [
+          "São",
+          7
+        ],
+        [
+          "José",
+          8
+        ],
+        [
+          "dos",
+          9
+        ],
+        [
+          "Pinhais?",
+          10
+        ],
+        [
+          "Veja",
+          11
+        ],
+        [
+          "quanto",
+          12
+        ],
+        [
+          "pagam",
+          13
+        ],
+        [
+          "alguns",
+          14
+        ],
+        [
+          "dos",
+          15
+        ],
+        [
+          "cargos.",
+          16
+        ]
+      ]
+    ],
+    "cargos": [
+      [
+        [
+          "Advogado:",
+          0
+        ],
+        [
+          "R$ 11.666,28.",
+          1
+        ]
+      ],
+      [
+        [
+          "Técnico",
+          0
+        ],
+        [
+          "em",
+          1
+        ],
+        [
+          "Laboratório:",
+          2
+        ],
+        [
+          "R$ 4.108,97.",
+          3
+        ]
+      ],
+      [
+        [
+          "Auxiliar",
+          0
+        ],
+        [
+          "de",
+          1
+        ],
+        [
+          "Saúde",
+          2
+        ],
+        [
+          "Bucal:",
+          3
+        ],
+        [
+          "R$ 3.091,15.",
+          4
+        ]
+      ]
+    ],
+    "total": [
+      [
+        [
+          "No",
+          0
+        ],
+        [
+          "total,",
+          1
+        ],
+        [
+          "são",
+          2
+        ],
+        [
+          "34 cargos,",
+          3
+        ],
+        [
+          "do",
+          7
+        ],
+        [
+          "ensino",
+          8
+        ],
+        [
+          "fundamental",
+          9
+        ],
+        [
+          "ao",
+          10
+        ],
+        [
+          "superior.",
+          11
+        ]
+      ]
+    ],
+    "oferta": [
+      [
+        [
+          "No",
+          0
+        ],
+        [
+          "curso",
+          1
+        ],
+        [
+          "preparatório",
+          2
+        ],
+        [
+          "pra",
+          3
+        ],
+        [
+          "você",
+          4
+        ],
+        [
+          "passar",
+          5
+        ],
+        [
+          "no",
+          6
+        ],
+        [
+          "concurso",
+          7
+        ],
+        [
+          "da",
+          8
+        ],
+        [
+          "Prefeitura",
+          9
+        ],
+        [
+          "de",
+          10
+        ],
+        [
+          "São",
+          11
+        ],
+        [
+          "José",
+          12
+        ],
+        [
+          "dos",
+          13
+        ],
+        [
+          "Pinhais,",
+          14
+        ],
+        [
+          "você",
+          15
+        ],
+        [
+          "estuda",
+          16
+        ],
+        [
+          "o",
+          17
+        ],
+        [
+          "conteúdo",
+          18
+        ],
+        [
+          "do",
+          19
+        ],
+        [
+          "seu",
+          20
+        ],
+        [
+          "cargo,",
+          21
+        ],
+        [
+          "com",
+          22
+        ],
+        [
+          "questões",
+          23
+        ],
+        [
+          "da",
+          24
+        ],
+        [
+          "banca",
+          25
+        ],
+        [
+          "explicadas.",
+          26
+        ],
+        [
+          "São",
+          27
+        ],
+        [
+          "R$ 197",
+          28
+        ],
+        [
+          "até",
+          34
+        ],
+        [
+          "28/02.",
+          35
+        ]
+      ]
+    ],
+    "fecho": [
+      [
+        [
+          "Acesse fuseaprova.com.br",
+          0
+        ]
+      ]
+    ]
+  }
+}

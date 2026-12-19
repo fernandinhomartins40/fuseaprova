@@ -1,0 +1,413 @@
+{
+  "voz": "Qrdut83w0Cr152Yb4Xn3",
+  "nomeVoz": "Paulo",
+  "modelo": "eleven_v4",
+  "semente": 1414,
+  "ajustes": {
+    "stability": 0.5,
+    "similarity_boost": 0.8,
+    "style": 0.35,
+    "use_speaker_boost": true,
+    "speed": 1.05
+  },
+  "nomeOrigem": {
+    "wav": "audio/nome-paulo.wav",
+    "texto": "o aplicativo do Fúzi Apróva."
+  },
+  "titulo": "ima-sc-2026 · 1. Saiu o edital",
+  "pronuncia": {
+    "Fuse": "Fúzi",
+    "Aprova": "Apróva"
+  },
+  "falas": {
+    "gancho": [
+      "A prova do concurso do Instituto do Meio Ambiente de Santa Catarina é no dia catorze de fevereiro. São dezoito vagas em dezenove cargos."
+    ],
+    "datas": [
+      "Quem se inscreveu tem poucas semanas pra estudar, e cada dia conta."
+    ],
+    "app": [
+      "E o Fuse Aprova tem o curso preparatório pra você passar nesse concurso: questões da banca explicadas, simulados e o conteúdo do seu cargo, tudo no celular."
+    ],
+    "oferta": [
+      "O curso preparatório pra você passar no concurso do Instituto do Meio Ambiente de Santa Catarina custa cento e noventa e sete reais até vinte e cinco de janeiro, em até seis vezes. Depois, sobe para duzentos e noventa e sete reais."
+    ],
+    "fecho": [
+      "Acesse: Fuse Aprova, ponto com, ponto bê érre."
+    ]
+  },
+  "legendas": {
+    "gancho": [
+      [
+        [
+          "A",
+          0
+        ],
+        [
+          "prova",
+          1
+        ],
+        [
+          "do",
+          2
+        ],
+        [
+          "concurso",
+          3
+        ],
+        [
+          "do",
+          4
+        ],
+        [
+          "Instituto",
+          5
+        ],
+        [
+          "do",
+          6
+        ],
+        [
+          "Meio",
+          7
+        ],
+        [
+          "Ambiente",
+          8
+        ],
+        [
+          "de",
+          9
+        ],
+        [
+          "Santa",
+          10
+        ],
+        [
+          "Catarina",
+          11
+        ],
+        [
+          "é",
+          12
+        ],
+        [
+          "no",
+          13
+        ],
+        [
+          "dia",
+          14
+        ],
+        [
+          "14/02.",
+          15
+        ],
+        [
+          "São",
+          18
+        ],
+        [
+          "18 vagas",
+          19
+        ],
+        [
+          "em",
+          21
+        ],
+        [
+          "19 cargos.",
+          22
+        ]
+      ]
+    ],
+    "datas": [
+      [
+        [
+          "Quem",
+          0
+        ],
+        [
+          "se",
+          1
+        ],
+        [
+          "inscreveu",
+          2
+        ],
+        [
+          "tem",
+          3
+        ],
+        [
+          "poucas",
+          4
+        ],
+        [
+          "semanas",
+          5
+        ],
+        [
+          "pra",
+          6
+        ],
+        [
+          "estudar,",
+          7
+        ],
+        [
+          "e",
+          8
+        ],
+        [
+          "cada",
+          9
+        ],
+        [
+          "dia",
+          10
+        ],
+        [
+          "conta.",
+          11
+        ]
+      ]
+    ],
+    "app": [
+      [
+        [
+          "E",
+          0
+        ],
+        [
+          "o",
+          1
+        ],
+        [
+          "Fuse",
+          2
+        ],
+        [
+          "Aprova",
+          3
+        ],
+        [
+          "tem",
+          4
+        ],
+        [
+          "o",
+          5
+        ],
+        [
+          "curso",
+          6
+        ],
+        [
+          "preparatório",
+          7
+        ],
+        [
+          "pra",
+          8
+        ],
+        [
+          "você",
+          9
+        ],
+        [
+          "passar",
+          10
+        ],
+        [
+          "nesse",
+          11
+        ],
+        [
+          "concurso:",
+          12
+        ],
+        [
+          "questões",
+          13
+        ],
+        [
+          "da",
+          14
+        ],
+        [
+          "banca",
+          15
+        ],
+        [
+          "explicadas,",
+          16
+        ],
+        [
+          "simulados",
+          17
+        ],
+        [
+          "e",
+          18
+        ],
+        [
+          "o",
+          19
+        ],
+        [
+          "conteúdo",
+          20
+        ],
+        [
+          "do",
+          21
+        ],
+        [
+          "seu",
+          22
+        ],
+        [
+          "cargo,",
+          23
+        ],
+        [
+          "tudo",
+          24
+        ],
+        [
+          "no",
+          25
+        ],
+        [
+          "celular.",
+          26
+        ]
+      ]
+    ],
+    "oferta": [
+      [
+        [
+          "O",
+          0
+        ],
+        [
+          "curso",
+          1
+        ],
+        [
+          "preparatório",
+          2
+        ],
+        [
+          "pra",
+          3
+        ],
+        [
+          "você",
+          4
+        ],
+        [
+          "passar",
+          5
+        ],
+        [
+          "no",
+          6
+        ],
+        [
+          "concurso",
+          7
+        ],
+        [
+          "do",
+          8
+        ],
+        [
+          "Instituto",
+          9
+        ],
+        [
+          "do",
+          10
+        ],
+        [
+          "Meio",
+          11
+        ],
+        [
+          "Ambiente",
+          12
+        ],
+        [
+          "de",
+          13
+        ],
+        [
+          "Santa",
+          14
+        ],
+        [
+          "Catarina",
+          15
+        ],
+        [
+          "custa",
+          16
+        ],
+        [
+          "R$ 197",
+          17
+        ],
+        [
+          "até",
+          23
+        ],
+        [
+          "25/01,",
+          24
+        ],
+        [
+          "em",
+          29
+        ],
+        [
+          "até",
+          30
+        ],
+        [
+          "seis",
+          31
+        ],
+        [
+          "vezes.",
+          32
+        ],
+        [
+          "Depois,",
+          33
+        ],
+        [
+          "sobe",
+          34
+        ],
+        [
+          "para",
+          35
+        ],
+        [
+          "R$ 297.",
+          36
+        ]
+      ]
+    ],
+    "fecho": [
+      [
+        [
+          "Acesse fuseaprova.com.br",
+          0
+        ]
+      ]
+    ]
+  }
+}

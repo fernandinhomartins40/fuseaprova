@@ -1,0 +1,323 @@
+{
+  "voz": "Qrdut83w0Cr152Yb4Xn3",
+  "nomeVoz": "Paulo",
+  "modelo": "eleven_v4",
+  "semente": 1414,
+  "ajustes": {
+    "stability": 0.5,
+    "similarity_boost": 0.8,
+    "style": 0.35,
+    "use_speaker_boost": true,
+    "speed": 1.05
+  },
+  "nomeOrigem": {
+    "wav": "audio/nome-paulo.wav",
+    "texto": "o aplicativo do Fúzi Apróva."
+  },
+  "titulo": "itapema-sc-2026 · 2. Descubra seu cargo",
+  "pronuncia": {
+    "Fuse": "Fúzi",
+    "Aprova": "Apróva"
+  },
+  "falas": {
+    "gancho": [
+      "Vai fazer o concurso da Prefeitura de Itapema? Veja quanto pagam alguns dos cargos."
+    ],
+    "cargos": [
+      "Contador: mais de doze mil e trezentos reais.",
+      "Técnico em Proteção e Defesa Civil: mais de três mil e setecentos reais.",
+      "Motorista Ônibus: mais de dois mil e quatrocentos reais."
+    ],
+    "total": [
+      "No total, são vinte e sete cargos, do ensino fundamental ao superior."
+    ],
+    "oferta": [
+      "No curso preparatório pra você passar no concurso da Prefeitura de Itapema, você estuda o conteúdo do seu cargo, com questões da banca explicadas. São cento e noventa e sete reais até dezessete de janeiro."
+    ],
+    "fecho": [
+      "Acesse: Fuse Aprova, ponto com, ponto bê érre."
+    ]
+  },
+  "legendas": {
+    "gancho": [
+      [
+        [
+          "Vai",
+          0
+        ],
+        [
+          "fazer",
+          1
+        ],
+        [
+          "o",
+          2
+        ],
+        [
+          "concurso",
+          3
+        ],
+        [
+          "da",
+          4
+        ],
+        [
+          "Prefeitura",
+          5
+        ],
+        [
+          "de",
+          6
+        ],
+        [
+          "Itapema?",
+          7
+        ],
+        [
+          "Veja",
+          8
+        ],
+        [
+          "quanto",
+          9
+        ],
+        [
+          "pagam",
+          10
+        ],
+        [
+          "alguns",
+          11
+        ],
+        [
+          "dos",
+          12
+        ],
+        [
+          "cargos.",
+          13
+        ]
+      ]
+    ],
+    "cargos": [
+      [
+        [
+          "Contador:",
+          0
+        ],
+        [
+          "R$ 12.308,00.",
+          1
+        ]
+      ],
+      [
+        [
+          "Técnico",
+          0
+        ],
+        [
+          "em",
+          1
+        ],
+        [
+          "Proteção",
+          2
+        ],
+        [
+          "e",
+          3
+        ],
+        [
+          "Defesa",
+          4
+        ],
+        [
+          "Civil:",
+          5
+        ],
+        [
+          "R$ 3.792,99.",
+          6
+        ]
+      ],
+      [
+        [
+          "Motorista",
+          0
+        ],
+        [
+          "Ônibus:",
+          1
+        ],
+        [
+          "R$ 2.484,37.",
+          2
+        ]
+      ]
+    ],
+    "total": [
+      [
+        [
+          "No",
+          0
+        ],
+        [
+          "total,",
+          1
+        ],
+        [
+          "são",
+          2
+        ],
+        [
+          "27 cargos,",
+          3
+        ],
+        [
+          "do",
+          7
+        ],
+        [
+          "ensino",
+          8
+        ],
+        [
+          "fundamental",
+          9
+        ],
+        [
+          "ao",
+          10
+        ],
+        [
+          "superior.",
+          11
+        ]
+      ]
+    ],
+    "oferta": [
+      [
+        [
+          "No",
+          0
+        ],
+        [
+          "curso",
+          1
+        ],
+        [
+          "preparatório",
+          2
+        ],
+        [
+          "pra",
+          3
+        ],
+        [
+          "você",
+          4
+        ],
+        [
+          "passar",
+          5
+        ],
+        [
+          "no",
+          6
+        ],
+        [
+          "concurso",
+          7
+        ],
+        [
+          "da",
+          8
+        ],
+        [
+          "Prefeitura",
+          9
+        ],
+        [
+          "de",
+          10
+        ],
+        [
+          "Itapema,",
+          11
+        ],
+        [
+          "você",
+          12
+        ],
+        [
+          "estuda",
+          13
+        ],
+        [
+          "o",
+          14
+        ],
+        [
+          "conteúdo",
+          15
+        ],
+        [
+          "do",
+          16
+        ],
+        [
+          "seu",
+          17
+        ],
+        [
+          "cargo,",
+          18
+        ],
+        [
+          "com",
+          19
+        ],
+        [
+          "questões",
+          20
+        ],
+        [
+          "da",
+          21
+        ],
+        [
+          "banca",
+          22
+        ],
+        [
+          "explicadas.",
+          23
+        ],
+        [
+          "São",
+          24
+        ],
+        [
+          "R$ 197",
+          25
+        ],
+        [
+          "até",
+          31
+        ],
+        [
+          "17/01.",
+          32
+        ]
+      ]
+    ],
+    "fecho": [
+      [
+        [
+          "Acesse fuseaprova.com.br",
+          0
+        ]
+      ]
+    ]
+  }
+}

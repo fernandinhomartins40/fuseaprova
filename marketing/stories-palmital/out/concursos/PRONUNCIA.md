@@ -1,0 +1,7 @@
+- baia-da-traicao-pb-2026 4 gancho: esperado "Baía da Traição", ouvido "Curso preparatório pra você passar no concurso da Prefeitura de Bahia da Traição, 197 reais. Só até 6 de janeiro."
+- senges-pr-2026 4 gancho: esperado "Sengés", ouvido "Curso preparatório pra você passar no concurso da Prefeitura de Senjés. 197 reais. Só até 6 de janeiro."
+- correia-pinto-sc-2026 2 gancho: esperado "Correia Pinto", ouvido "Vai fazer o concurso da Prefeitura de Corrêa Pinto? Veja quanto pagam alguns dos cargos."
+- pareci-novo-rs-2026 2 gancho: esperado "Pareci Novo", ouvido "Vai fazer o concurso da Prefeitura de Parce Novo? Veja quanto pagam alguns dos cargos."
+- brochier-rs-2026 4 gancho: esperado "Brochier", ouvido "Curso preparatório pra você passar no concurso da Prefeitura de Broxier, 197 reais, só até 2 de fevereiro."
+- guiratinga-mt-2026 2 gancho: esperado "Guiratinga", ouvido "Vai fazer o concurso da Prefeitura de Giratinga? Veja quanto pagam alguns dos cargos."
+- guiratinga-mt-2026 5 oferta: esperado "Guiratinga", ouvido "Garanta o curso preparatório pra você passar no concurso da Prefeitura de Giratinga por 197 reais em até seis vezes. A partir de 26 de janeiro, 297 reais."
