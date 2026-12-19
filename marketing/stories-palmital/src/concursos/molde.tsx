@@ -285,6 +285,78 @@ const AnelParcelas: React.FC<{ em: number; preco: number; seis: number; claro?: 
   );
 };
 
+
+/* Telas reais sem Palmital/FAU ------------------------------------------------------------------- */
+// As telas reais do app foram capturadas no concurso de Palmital (banca FAU). Nos outros concursos, os trechos que citam
+// Palmital, a FAU, os cargos e o formato da prova são cobertos e reescritos com os dados do concurso (medidas em 390×844).
+const T = { fontFamily: fonte.corpo, position: 'absolute' } as const;
+const Cobre: React.FC<{ x: number; y: number; w: number; h: number; cor: string; children?: React.ReactNode; style?: React.CSSProperties }> = ({ x, y, w, h, cor, children, style }) => (
+  <div style={{ position: 'absolute', left: x, top: y, width: w, height: h, background: cor, ...style }}>{children}</div>
+);
+const TelaConcurso: React.FC<{ src: string }> = ({ src }) => {
+  const d = useD();
+  const nome = src.replace(/^telas\//, '').replace(/\.png$/, '');
+  const chip = (
+    <div style={{ position: 'absolute', left: 18, top: 103, height: 28, padding: '0 10px', borderRadius: 14, background: '#fff', border: '1.5px solid #E5E7EB', display: 'flex', alignItems: 'center', fontFamily: fonte.corpo, fontWeight: 900, fontSize: 12, color: M.petroleo, whiteSpace: 'nowrap' }}>
+      {d.uf} · {d.banca}
+    </div>
+  );
+  return (
+    <div style={{ position: 'absolute', inset: 0 }}>
+      <Img src={staticFile(src)} style={{ width: 390, height: 844, display: 'block' }} />
+      {nome === 'real-inicio' ? (
+        <>
+          <Cobre x={14} y={100} w={104} h={34} cor="#faf8f2" />
+          {chip}
+        </>
+      ) : null}
+      {nome === 'real-edital' ? (
+        <>
+          <Cobre x={16} y={100} w={128} h={34} cor="#8ea2a1" />
+          <Cobre x={28} y={350} w={334} h={262} cor="#faf8f2">
+            <div style={{ ...T, left: 8, right: 8, top: 6, textAlign: 'center', fontSize: 13.5, lineHeight: 1.4, color: '#4A4F57', fontWeight: 600 }}>
+              Escolha o cargo do edital. A trilha e os simulados passam a seguir o conteúdo dele, sem custo extra.
+            </div>
+            {d.destaques.slice(0, 3).map((c, i) => (
+              <div key={c.nome} style={{ position: 'absolute', left: 7, width: 320, top: 92 + i * 58, height: 46, borderRadius: 10, background: '#fff', border: '1.5px solid #E5E7EB', display: 'flex', alignItems: 'center', justifyContent: 'space-between', padding: '0 12px', boxSizing: 'border-box' }}>
+                <span style={{ fontFamily: fonte.corpo, fontWeight: 800, fontSize: 13.5, color: '#2D2F36', whiteSpace: 'nowrap', overflow: 'hidden', textOverflow: 'ellipsis', maxWidth: 230 }}>{c.nome}</span>
+                <span style={{ fontFamily: fonte.corpo, fontWeight: 700, fontSize: 10.5, color: '#6B7079', whiteSpace: 'nowrap' }}>{c.vagas > 0 ? `${c.vagas} ${c.vagas === 1 ? 'vaga' : 'vagas'}` : 'cadastro reserva'}</span>
+              </div>
+            ))}
+          </Cobre>
+        </>
+      ) : null}
+      {nome === 'real-simulado' ? (
+        <Cobre x={19} y={140} w={352} h={244} cor="#6d3fe0" style={{ borderRadius: 22 }}>
+          <div style={{ ...T, left: 16, top: 18, fontWeight: 900, fontSize: 11.5, letterSpacing: 1, color: 'rgba(255,255,255,0.85)' }}>PROVA COMPLETA NO PADRÃO DA BANCA</div>
+          <div style={{ ...T, left: 16, right: 16, top: 42, fontFamily: fonte.display, fontWeight: 800, fontSize: 24, lineHeight: 1.1, color: '#fff' }}>Simulado no formato da sua prova</div>
+          <div style={{ ...T, left: 16, right: 16, top: 120, fontWeight: 700, fontSize: 13, lineHeight: 1.45, color: 'rgba(255,255,255,0.9)' }}>
+            Mesmas matérias, número de questões e tempo do edital do {d.alvo}.
+          </div>
+          <div style={{ ...T, left: 16, top: 196, padding: '6px 12px', borderRadius: 10, background: 'rgba(255,255,255,0.16)', fontWeight: 900, fontSize: 12, color: '#fff' }}>Banca {d.banca}</div>
+        </Cobre>
+      ) : null}
+      {nome === 'real-acerto' ? (
+        <Cobre x={74} y={102} w={150} h={22} cor="#faf8f2">
+          <div style={{ ...T, left: 2, top: 3, fontSize: 11, fontWeight: 600, color: '#6B7079', whiteSpace: 'nowrap' }}>Questão Fuse Aprova</div>
+        </Cobre>
+      ) : null}
+      {nome === '05-Pergunta' ? (
+        <Cobre x={18} y={64} w={240} h={24} cor="#ffffff">
+          <div style={{ ...T, left: 0, top: 1, padding: '3px 10px', borderRadius: 8, background: '#f3eeff', fontSize: 11.5, fontWeight: 800, color: '#6D3FE0', whiteSpace: 'nowrap' }}>Banca {d.banca}</div>
+        </Cobre>
+      ) : null}
+      {nome === '07-Erro' ? (
+        <Cobre x={14} y={62} w={250} h={20} cor="#ffffff">
+          <div style={{ ...T, left: 2, top: 2, fontSize: 11.5, fontWeight: 600, color: '#6B7079', whiteSpace: 'nowrap' }}>Banca {d.banca} · Português</div>
+        </Cobre>
+      ) : null}
+    </div>
+  );
+};
+/** Item de tela do celular com as correções do concurso. */
+const tl = (src: string, em: number) => ({ em, conteudo: <TelaConcurso src={src} /> });
+
 /* Cenas comuns ----------------------------------------------------------------------------------- */
 const Fecho: React.FC<PropsCena> = ({ falas }) => {
   const [a] = falas;
@@ -382,7 +454,7 @@ const Datas1: React.FC<PropsCena> = ({ falas }) => {
       <Peca src="img/festas/agenda_2027.png" x={840} y={1130} tamanho={400} em={a.ini + 2} de="cima" giro={6} />
       <Etiqueta icone="icone_calendario" texto={`Inscrições até ${dm(d.inscricoes.fim)}`} em={a.ini + 6} x={50} y={820} largura={560} letra={40} claro de="esquerda" />
       <Etiqueta icone="icone_alvo" texto={`Prova em ${dm(d.prova)}`} em={prova} x={50} y={980} largura={560} letra={40} claro de="esquerda" />
-      <Obj nome="mascote_incentivando" x={300} y={1260} tamanho={330} em={comecar} de="baixo" />
+      <Obj nome="mascote_incentivando" x={250} y={1310} tamanho={280} em={comecar} de="baixo" />
       <Efeito nome="pop" em={a.ini + 6} volume={0.35} />
       <Efeito nome="pop" em={prova} volume={0.35} />
       <Efeito nome="whoosh" em={comecar} volume={0.35} />
@@ -402,7 +474,7 @@ const App1: React.FC<PropsCena> = ({ falas }) => {
   return (
     <FundoMarca a={AMB.turquesa}>
       <Titulo texto="Estude pelo / *celular.*" em={a.ini} tamanho={116} />
-      <Celular modelo="cel-esquerda" x={760} y={1180} largura={460} em={a.ini - 6} de="direita" telas={[{ em: 0, src: 'telas/real-inicio.png' }, { em: t.que, src: 'telas/real-acerto.png' }, { em: t.sim, src: 'telas/real-simulado.png' }, { em: t.con, src: 'telas/real-edital.png' }]} />
+      <Celular modelo="cel-esquerda" x={760} y={1180} largura={460} em={a.ini - 6} de="direita" telas={[tl('telas/real-inicio.png', 0), tl('telas/real-acerto.png', t.que), tl('telas/real-simulado.png', t.sim), tl('telas/real-edital.png', t.con)]} />
       {itens.map((it, i) => (
         <Etiqueta key={it.texto} {...it} x={40} y={760 + i * 160} largura={480} letra={34} de="esquerda" />
       ))}
@@ -490,7 +562,7 @@ const Oferta2: React.FC<PropsCena> = ({ falas }) => {
   return (
     <FundoMarca a={AMB.petroleo}>
       <Titulo texto={frase} tamanho={cabe(frase, 74)} em={a.ini} />
-      <Celular modelo="cel-direita" x={330} y={1250} largura={440} em={a.ini - 4} de="esquerda" telas={[{ em: 0, src: 'telas/real-edital.png' }, { em: q(a, 'questoes', 0.5), src: 'telas/real-acerto.png' }]} />
+      <Celular modelo="cel-direita" x={330} y={1250} largura={440} em={a.ini - 4} de="esquerda" telas={[tl('telas/real-edital.png', 0), tl('telas/real-acerto.png', q(a, 'questoes', 0.5))]} />
       <Preco em={cento} valor="197" x={780} y={880} tamanho={170} />
       <Pilula em={cento + 8} texto={`até ${dm(d.r197_ate)}`} x={780} y={1080} cor={M.laranja} tamanho={46} />
       <Efeito nome="ding" em={cento} volume={0.45} />
@@ -508,7 +580,7 @@ const Gancho3: React.FC<PropsCena> = ({ falas }) => {
   return (
     <FundoMarca a={AMB.turquesa}>
       <Titulo texto={frase} tamanho={cabe(frase, 76)} em={a.ini} />
-      <Celular modelo="cel-frente" x={540} y={1270} largura={430} em={a.ini + 4} de="zoom" telas={[{ em: 0, src: 'telas/real-inicio.png' }]} />
+      <Celular modelo="cel-frente" x={540} y={1270} largura={430} em={a.ini + 4} de="zoom" telas={[tl('telas/real-inicio.png', 0)]} />
       <Obj nome="mascote_explicando" x={870} y={1220} tamanho={340} em={veja} de="baixo" />
       <Obj nome="icone_play" x={200} y={1000} tamanho={180} em={veja + 4} de="gira" />
       <Efeito nome="whoosh" em={a.ini + 4} volume={0.35} />
@@ -525,7 +597,7 @@ const Trilha3: React.FC<PropsCena> = ({ falas }) => {
   return (
     <FundoMarca a={AMB.marfim}>
       <Titulo texto="O app monta / *a sua trilha.*" em={a.ini - 4} tamanho={112} claro />
-      <Celular modelo="cel-direita" x={360} y={1220} largura={460} em={a.ini - 6} de="esquerda" telas={[{ em: 0, src: 'telas/edital-perfil.png' }, { em: trilha, src: 'telas/real-trilha.png' }]} />
+      <Celular modelo="cel-direita" x={360} y={1220} largura={460} em={a.ini - 6} de="esquerda" telas={[tl('telas/edital-perfil.png', 0), tl('telas/real-trilha.png', trilha)]} />
       <Etiqueta icone="icone_perfil" texto="Escolha o seu cargo" em={escolhe} x={580} y={760} largura={460} letra={36} claro />
       <Etiqueta icone="icone_progresso" texto="Trilha do edital" em={trilha} x={580} y={910} largura={460} letra={36} claro />
       <Obj nome="mascote_estudando" x={830} y={1250} tamanho={360} em={trilha + 6} de="baixo" />
@@ -543,7 +615,7 @@ const Questoes3: React.FC<PropsCena> = ({ falas }) => {
   return (
     <FundoMarca a={AMB.agua}>
       <Titulo texto="Questões da banca, / *explicadas na hora.*" em={a.ini - 4} tamanho={92} claro />
-      <Celular modelo="cel-frente" x={540} y={1250} largura={450} em={a.ini - 6} de="baixo" telas={[{ em: 0, src: 'telas/05-Pergunta.png' }, { em: errou, src: 'telas/07-Erro.png' }]} />
+      <Celular modelo="cel-frente" x={540} y={1250} largura={450} em={a.ini - 6} de="baixo" telas={[tl('telas/05-Pergunta.png', 0), tl('telas/07-Erro.png', errou)]} />
       <Obj nome="icone_erro" x={190} y={900} tamanho={190} em={errou} de="gira" />
       <Obj nome="icone_dica" x={890} y={1000} tamanho={220} em={explica} de="cima" brilho="rgba(255,194,51,0.5)" />
       <Efeito nome="pop" em={errou} volume={0.35} />
@@ -559,7 +631,7 @@ const Simulado3: React.FC<PropsCena> = ({ falas }) => {
   return (
     <FundoMarca a={AMB.noite}>
       <Titulo texto="Simulado no / *formato da prova.*" em={a.ini - 4} tamanho={100} />
-      <Celular modelo="cel-esquerda" x={690} y={1230} largura={460} em={a.ini - 6} de="direita" telas={[{ em: 0, src: 'telas/real-simulado.png' }]} />
+      <Celular modelo="cel-esquerda" x={690} y={1230} largura={460} em={a.ini - 6} de="direita" telas={[tl('telas/real-simulado.png', 0)]} />
       <Peca src="img/festas/relogio_dourado.png" x={260} y={1050} tamanho={360} em={tempo} de="cima" brilho="rgba(255,190,90,0.35)" />
       <Obj nome="icone_simulados" x={240} y={760} tamanho={170} em={a.ini + 8} de="gira" />
       <Efeito nome="whoosh" em={a.ini} volume={0.3} />
@@ -639,7 +711,7 @@ const Inclui4: React.FC<PropsCena> = ({ falas }) => {
   return (
     <FundoMarca a={AMB.marfim}>
       <Titulo texto="O que você / *leva no app.*" em={a.ini - 4} tamanho={112} claro />
-      <Celular modelo="cel-direita" x={300} y={1260} largura={440} em={a.ini - 6} de="esquerda" telas={itens.map((it, i) => ({ em: i ? it.em : 0, src: it.tela }))} />
+      <Celular modelo="cel-direita" x={300} y={1260} largura={440} em={a.ini - 6} de="esquerda" telas={itens.map((it, i) => tl(it.tela, i ? it.em : 0))} />
       {itens.map((it, i) => {
         const m = mola(f, fps, it.em, { damping: 14, stiffness: 140 });
         return f < it.em - 1 ? null : (
