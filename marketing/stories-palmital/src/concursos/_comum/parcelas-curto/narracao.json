@@ -1,0 +1,35 @@
+{
+  "fala": [
+    {
+      "arquivo": "audio/concursos/_comum/parcelas-curto/voz-fala-1.wav",
+      "segundos": 1.977,
+      "texto": "Em até seis vezes no cartão.",
+      "palavras": [
+        [
+          "em",
+          0.08
+        ],
+        [
+          "ate",
+          0.22
+        ],
+        [
+          "seis",
+          0.6
+        ],
+        [
+          "vezes",
+          1.02
+        ],
+        [
+          "no",
+          1.36
+        ],
+        [
+          "cartao",
+          1.46
+        ]
+      ]
+    }
+  ]
+}

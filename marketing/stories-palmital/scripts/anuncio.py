@@ -144,8 +144,7 @@ def clipes(d: dict, tipo: str) -> dict[str, list[tuple[str, str, str | None]]]:
     if tipo == '4':
         return {'gancho': [comum(f'preco-{ate}', f"{R197} só até {data(ate)}. Depois, {{{{R$ 297|duzentos e noventa e sete}}}}.")],
                 'curso': [(f'concursos/{s}/mega', 'oferta', None)],
-                'inclui': [comum('inclui', 'Questões da banca, simulado e a trilha do cargo.')],
-                'parcelas': [comum('parcelas', 'Em até {{6x de R$ 32,83|seis vezes de trinta e dois e oitenta e três}}.')]}
+                'parcelas': [comum('parcelas-curto', 'Em até {{6x|seis vezes}} no cartão.')]}
     if tipo == 'grupo':
         o = d['orgao']
         onde = d['cidade'] if o.endswith(d['cidade']) else ('do IMA' if o.startswith('Instituto') else 'da FURB')
@@ -318,8 +317,9 @@ def legendas_txt(d: dict) -> None:
              else f"Faltam {dias_ate_prova(d)} dias para a prova do {d['alvo']} ({dm(d['prova'])}). Já está estudando?")
     blocos = {
         '1-salario': [f"{sal} por mês: {e['nome']} no {d['alvo']}." if e else f"Salário todo mês no {d['alvo']}.", '', f'{curso}.', preco],
-        '2-questao': [f"Você acertaria esta questão da prova de {d['cidade']}? Banca {d['banca']}.", '',
-                      f'{curso}: mais de 10 mil questões explicadas, simulados e a trilha do seu cargo.', preco],
+        '2-questao': [f"Você acertaria esta questão da {d['banca']}, a banca da prova de {d['cidade']}?", '',
+                      (f"{curso}: mais de {questao(d)['questoes_banca'] // 1000} mil questões da {d['banca']}, simulados e a trilha do seu cargo."
+                       if questao(d)['questoes_banca'] >= 1000 else f'{curso}: questões da banca, simulados e a trilha do seu cargo.'), preco],
         '3-prazo': [prazo, f"{d['vagas']} vagas em {d['cargos']} cargos." if d['vagas'] else f"{d['cargos']} cargos, com cadastro reserva.", '',
                     f'{curso}. Quem começa agora chega pronto.', preco],
         '4-oferta': [f"R$ 197 só até {dm(d['r197_ate'])}. Depois, R$ 297.", '', f'{curso}: questões da banca, simulado e trilha do cargo.',
@@ -327,7 +327,7 @@ def legendas_txt(d: dict) -> None:
         '5-mega': ['A Mega da Virada paga mais de R$ 1 bilhão, mas a chance é de 1 em 50 milhões. Concurso não é sorteio.', '',
                    (f"{e['nome']}: {sal} por mês, perto de quem você ama." if e else 'Salário todo mês, perto de quem você ama.'),
                    f'{curso}.', preco],
-        '6-grupo': [f"Uma questão por dia da prova de {d['cidade']}, grátis no WhatsApp.", '',
+        '6-grupo': [f"Uma questão por dia pra prova de {d['cidade']}, grátis no WhatsApp.", '',
                     'Todo dia às 8h a questão da banca, às 20h a resposta comentada.', f"Grupo de estudos do {d['alvo']}.", '',
                     'Entre no grupo: <LINK DO GRUPO>'],
     }

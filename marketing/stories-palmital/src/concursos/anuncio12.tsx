@@ -82,7 +82,7 @@ const Gancho1: React.FC<PropsCena> = ({ falas }) => {
         <Peca3D src="moeda_dourada" x={940} y={1040} tamanho={140} em={JA} desfoque={2.5} />
         <Obj nome="mascote_celebrando" x={230} y={1450} tamanho={400} em={JA} />
       </Camera>
-      {e ? <Tag3D icone="icone_especificos_cargo" texto={`com ${nivelCurto(e.nivel)}`} em={a.ini + 6} x={150} y={990} largura={780} letra={56} dourada /> : null}
+      {e ? <Tag3D icone="icone_especificos_cargo" texto={`com ${nivelCurto(e.nivel)}`} em={a.ini + 6} x={130} y={990} largura={820} letra={Math.min(56, Math.floor(1000 / (5 + nivelCurto(e.nivel).length)))} dourada /> : null}
       <Explosao em={a.ini + 2} x={540} y={680} n={30} raio={520} />
       <Poeira n={36} />
       <Efeito nome="ding" em={a.ini + 2} volume={0.5} />
@@ -194,7 +194,7 @@ const Gancho2: React.FC<PropsCena> = ({ falas }) => {
       <Titulo texto={titulo} em={JA} tamanho={cabe(titulo, 92)} claro />
       <div style={{ position: 'absolute', left: 0, right: 0, top: 505, textAlign: 'center', fontFamily: fonte.corpo, fontWeight: 800, fontSize: 30, color: 'rgba(0,69,76,0.85)' }}>a banca da prova de {d.cidade} · questão real ({qq.prova})</div>
       <CartaoQuestao alt={alt} certa={99999} />
-      <Contagem em={conta} y={Math.min(1720, fimCartao(qq) + 150)} />
+      <Contagem em={conta} y={1730} />
       <Efeito nome="pop" em={conta} volume={0.35} />
       <Efeito nome="pop" em={conta + 22} volume={0.35} />
       <Efeito nome="pop" em={conta + 44} volume={0.35} />
@@ -208,7 +208,7 @@ const Resposta2: React.FC<PropsCena> = ({ falas }) => {
   const qq = useQ();
   const f = useCurrentFrame();
   const certa = q(a, 'letra', 0.5);
-  const yExp = Math.min(1580, fimCartao(qq) + 30);
+  const yExp = Math.max(1590, fimCartao(qq) + 20);
   return (
     <FundoMarca a={AMB.agua}>
       <Bokeh cor="255,255,255" forca={1} />
@@ -533,8 +533,8 @@ const OfertaPadrao: React.FC<PropsCena> = (p) => <Oferta12 {...p} />;
 
 export const CENAS12 = {
   '1': { ordem: ['gancho', 'cargo', 'app', 'oferta'], cenas: { gancho: Gancho1, cargo: Cargo1, app: App1, oferta: OfertaPadrao }, sobra: { gancho: -8, cargo: -8, app: -6, oferta: 6 }, trilha: 'audio/concursos/_trilha/1.wav' },
-  '2': { ordem: ['gancho', 'resposta', 'oferta'], cenas: { gancho: Gancho2, resposta: Resposta2, oferta: Oferta2 }, sobra: { gancho: 46, resposta: 6, oferta: 20 }, trilha: 'audio/concursos/_trilha/3.wav' },
+  '2': { ordem: ['gancho', 'resposta', 'oferta'], cenas: { gancho: Gancho2, resposta: Resposta2, oferta: Oferta2 }, sobra: { gancho: 46, resposta: 4, oferta: 4 }, trilha: 'audio/concursos/_trilha/3.wav' },
   '3': { ordem: ['gancho', 'vagas', 'agora', 'oferta'], cenas: { gancho: Gancho3, vagas: Vagas3, agora: Agora3, oferta: OfertaPadrao }, sobra: { gancho: -10, vagas: -8, agora: -8, oferta: 6 }, trilha: 'audio/concursos/_trilha/5.wav' },
-  '4': { ordem: ['gancho', 'curso', 'inclui', 'parcelas'], cenas: { gancho: Gancho4, curso: Curso4, inclui: Inclui4, parcelas: Parcelas4 }, sobra: { gancho: -10, curso: -8, inclui: -10, parcelas: 14 }, trilha: 'audio/concursos/_trilha/4.wav' },
+  '4': { ordem: ['gancho', 'curso', 'parcelas'], cenas: { gancho: Gancho4, curso: Curso4, inclui: Inclui4, parcelas: Parcelas4 }, sobra: { gancho: -10, curso: -8, inclui: -10, parcelas: 14 }, trilha: 'audio/concursos/_trilha/4.wav' },
   grupo: { ordem: ['gancho', 'enquete', 'horarios', 'botao'], cenas: { gancho: GanchoG, enquete: EnqueteG, horarios: HorariosG, botao: BotaoG }, sobra: { gancho: -8, enquete: -10, horarios: -8, botao: 14 }, trilha: 'audio/concursos/_trilha/2.wav' },
 };
