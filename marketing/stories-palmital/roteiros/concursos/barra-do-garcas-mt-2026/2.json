@@ -1,0 +1,367 @@
+{
+  "voz": "Qrdut83w0Cr152Yb4Xn3",
+  "nomeVoz": "Paulo",
+  "modelo": "eleven_v4",
+  "semente": 1414,
+  "ajustes": {
+    "stability": 0.5,
+    "similarity_boost": 0.8,
+    "style": 0.35,
+    "use_speaker_boost": true,
+    "speed": 1.05
+  },
+  "nomeOrigem": {
+    "wav": "audio/nome-paulo.wav",
+    "texto": "o aplicativo do Fúzi Apróva."
+  },
+  "titulo": "barra-do-garcas-mt-2026 · 2. Descubra seu cargo",
+  "pronuncia": {
+    "Fuse": "Fúzi",
+    "Aprova": "Apróva"
+  },
+  "falas": {
+    "gancho": [
+      "Vai fazer o concurso da Prefeitura de Barra do Garças? Veja quanto pagam alguns dos cargos."
+    ],
+    "cargos": [
+      "Médico da Estratégia Saúde da Família: treze mil e oitocentos reais.",
+      "Professor de Educação Infantil: mais de cinco mil e setecentos reais.",
+      "Profissional de Apoio à Inclusão Escolar: dois mil e oitocentos reais."
+    ],
+    "total": [
+      "No total, são nove cargos, do ensino médio ao superior."
+    ],
+    "oferta": [
+      "No curso preparatório pra você passar no concurso da Prefeitura de Barra do Garças, você estuda o conteúdo do seu cargo, com questões da banca explicadas. São cento e noventa e sete reais até onze de janeiro."
+    ],
+    "fecho": [
+      "Acesse: Fuse Aprova, ponto com, ponto bê érre."
+    ]
+  },
+  "legendas": {
+    "gancho": [
+      [
+        [
+          "Vai",
+          0
+        ],
+        [
+          "fazer",
+          1
+        ],
+        [
+          "o",
+          2
+        ],
+        [
+          "concurso",
+          3
+        ],
+        [
+          "da",
+          4
+        ],
+        [
+          "Prefeitura",
+          5
+        ],
+        [
+          "de",
+          6
+        ],
+        [
+          "Barra",
+          7
+        ],
+        [
+          "do",
+          8
+        ],
+        [
+          "Garças?",
+          9
+        ],
+        [
+          "Veja",
+          10
+        ],
+        [
+          "quanto",
+          11
+        ],
+        [
+          "pagam",
+          12
+        ],
+        [
+          "alguns",
+          13
+        ],
+        [
+          "dos",
+          14
+        ],
+        [
+          "cargos.",
+          15
+        ]
+      ]
+    ],
+    "cargos": [
+      [
+        [
+          "Médico",
+          0
+        ],
+        [
+          "da",
+          1
+        ],
+        [
+          "Estratégia",
+          2
+        ],
+        [
+          "Saúde",
+          3
+        ],
+        [
+          "da",
+          4
+        ],
+        [
+          "Família:",
+          5
+        ],
+        [
+          "R$ 13.800,00.",
+          6
+        ]
+      ],
+      [
+        [
+          "Professor",
+          0
+        ],
+        [
+          "de",
+          1
+        ],
+        [
+          "Educação",
+          2
+        ],
+        [
+          "Infantil:",
+          3
+        ],
+        [
+          "R$ 5.771,96.",
+          4
+        ]
+      ],
+      [
+        [
+          "Profissional",
+          0
+        ],
+        [
+          "de",
+          1
+        ],
+        [
+          "Apoio",
+          2
+        ],
+        [
+          "à",
+          3
+        ],
+        [
+          "Inclusão",
+          4
+        ],
+        [
+          "Escolar:",
+          5
+        ],
+        [
+          "R$ 2.800,00.",
+          6
+        ]
+      ]
+    ],
+    "total": [
+      [
+        [
+          "No",
+          0
+        ],
+        [
+          "total,",
+          1
+        ],
+        [
+          "são",
+          2
+        ],
+        [
+          "9 cargos,",
+          3
+        ],
+        [
+          "do",
+          5
+        ],
+        [
+          "ensino",
+          6
+        ],
+        [
+          "médio",
+          7
+        ],
+        [
+          "ao",
+          8
+        ],
+        [
+          "superior.",
+          9
+        ]
+      ]
+    ],
+    "oferta": [
+      [
+        [
+          "No",
+          0
+        ],
+        [
+          "curso",
+          1
+        ],
+        [
+          "preparatório",
+          2
+        ],
+        [
+          "pra",
+          3
+        ],
+        [
+          "você",
+          4
+        ],
+        [
+          "passar",
+          5
+        ],
+        [
+          "no",
+          6
+        ],
+        [
+          "concurso",
+          7
+        ],
+        [
+          "da",
+          8
+        ],
+        [
+          "Prefeitura",
+          9
+        ],
+        [
+          "de",
+          10
+        ],
+        [
+          "Barra",
+          11
+        ],
+        [
+          "do",
+          12
+        ],
+        [
+          "Garças,",
+          13
+        ],
+        [
+          "você",
+          14
+        ],
+        [
+          "estuda",
+          15
+        ],
+        [
+          "o",
+          16
+        ],
+        [
+          "conteúdo",
+          17
+        ],
+        [
+          "do",
+          18
+        ],
+        [
+          "seu",
+          19
+        ],
+        [
+          "cargo,",
+          20
+        ],
+        [
+          "com",
+          21
+        ],
+        [
+          "questões",
+          22
+        ],
+        [
+          "da",
+          23
+        ],
+        [
+          "banca",
+          24
+        ],
+        [
+          "explicadas.",
+          25
+        ],
+        [
+          "São",
+          26
+        ],
+        [
+          "R$ 197",
+          27
+        ],
+        [
+          "até",
+          33
+        ],
+        [
+          "11/01.",
+          34
+        ]
+      ]
+    ],
+    "fecho": [
+      [
+        [
+          "Acesse fuseaprova.com.br",
+          0
+        ]
+      ]
+    ]
+  }
+}

@@ -1,0 +1,339 @@
+{
+  "voz": "Qrdut83w0Cr152Yb4Xn3",
+  "nomeVoz": "Paulo",
+  "modelo": "eleven_v4",
+  "semente": 1414,
+  "ajustes": {
+    "stability": 0.5,
+    "similarity_boost": 0.8,
+    "style": 0.35,
+    "use_speaker_boost": true,
+    "speed": 1.05
+  },
+  "nomeOrigem": {
+    "wav": "audio/nome-paulo.wav",
+    "texto": "o aplicativo do Fúzi Apróva."
+  },
+  "titulo": "correia-pinto-sc-2026 · 2. Descubra seu cargo",
+  "pronuncia": {
+    "Fuse": "Fúzi",
+    "Aprova": "Apróva"
+  },
+  "falas": {
+    "gancho": [
+      "Vai fazer o concurso da Prefeitura de Correia Pinto? Veja quanto pagam alguns dos cargos."
+    ],
+    "cargos": [
+      "Assistente Técnico Pedagógico: mais de cinco mil e cem reais.",
+      "Professor de Arte: mais de cinco mil e cem reais.",
+      "Auxiliar de Apoio Escolar “B”: mais de dois mil e duzentos reais."
+    ],
+    "total": [
+      "No total, são dezoito cargos, do ensino médio ao superior."
+    ],
+    "oferta": [
+      "No curso preparatório pra você passar no concurso da Prefeitura de Correia Pinto, você estuda o conteúdo do seu cargo, com questões da banca explicadas. São cento e noventa e sete reais até dez de janeiro."
+    ],
+    "fecho": [
+      "Acesse: Fuse Aprova, ponto com, ponto bê érre."
+    ]
+  },
+  "legendas": {
+    "gancho": [
+      [
+        [
+          "Vai",
+          0
+        ],
+        [
+          "fazer",
+          1
+        ],
+        [
+          "o",
+          2
+        ],
+        [
+          "concurso",
+          3
+        ],
+        [
+          "da",
+          4
+        ],
+        [
+          "Prefeitura",
+          5
+        ],
+        [
+          "de",
+          6
+        ],
+        [
+          "Correia",
+          7
+        ],
+        [
+          "Pinto?",
+          8
+        ],
+        [
+          "Veja",
+          9
+        ],
+        [
+          "quanto",
+          10
+        ],
+        [
+          "pagam",
+          11
+        ],
+        [
+          "alguns",
+          12
+        ],
+        [
+          "dos",
+          13
+        ],
+        [
+          "cargos.",
+          14
+        ]
+      ]
+    ],
+    "cargos": [
+      [
+        [
+          "Assistente",
+          0
+        ],
+        [
+          "Técnico",
+          1
+        ],
+        [
+          "Pedagógico:",
+          2
+        ],
+        [
+          "R$ 5.180,14.",
+          3
+        ]
+      ],
+      [
+        [
+          "Professor",
+          0
+        ],
+        [
+          "de",
+          1
+        ],
+        [
+          "Arte:",
+          2
+        ],
+        [
+          "R$ 5.180,14.",
+          3
+        ]
+      ],
+      [
+        [
+          "Auxiliar",
+          0
+        ],
+        [
+          "de",
+          1
+        ],
+        [
+          "Apoio",
+          2
+        ],
+        [
+          "Escolar",
+          3
+        ],
+        [
+          "“B”:",
+          4
+        ],
+        [
+          "R$ 2.286,90.",
+          5
+        ]
+      ]
+    ],
+    "total": [
+      [
+        [
+          "No",
+          0
+        ],
+        [
+          "total,",
+          1
+        ],
+        [
+          "são",
+          2
+        ],
+        [
+          "18 cargos,",
+          3
+        ],
+        [
+          "do",
+          5
+        ],
+        [
+          "ensino",
+          6
+        ],
+        [
+          "médio",
+          7
+        ],
+        [
+          "ao",
+          8
+        ],
+        [
+          "superior.",
+          9
+        ]
+      ]
+    ],
+    "oferta": [
+      [
+        [
+          "No",
+          0
+        ],
+        [
+          "curso",
+          1
+        ],
+        [
+          "preparatório",
+          2
+        ],
+        [
+          "pra",
+          3
+        ],
+        [
+          "você",
+          4
+        ],
+        [
+          "passar",
+          5
+        ],
+        [
+          "no",
+          6
+        ],
+        [
+          "concurso",
+          7
+        ],
+        [
+          "da",
+          8
+        ],
+        [
+          "Prefeitura",
+          9
+        ],
+        [
+          "de",
+          10
+        ],
+        [
+          "Correia",
+          11
+        ],
+        [
+          "Pinto,",
+          12
+        ],
+        [
+          "você",
+          13
+        ],
+        [
+          "estuda",
+          14
+        ],
+        [
+          "o",
+          15
+        ],
+        [
+          "conteúdo",
+          16
+        ],
+        [
+          "do",
+          17
+        ],
+        [
+          "seu",
+          18
+        ],
+        [
+          "cargo,",
+          19
+        ],
+        [
+          "com",
+          20
+        ],
+        [
+          "questões",
+          21
+        ],
+        [
+          "da",
+          22
+        ],
+        [
+          "banca",
+          23
+        ],
+        [
+          "explicadas.",
+          24
+        ],
+        [
+          "São",
+          25
+        ],
+        [
+          "R$ 197",
+          26
+        ],
+        [
+          "até",
+          32
+        ],
+        [
+          "10/01.",
+          33
+        ]
+      ]
+    ],
+    "fecho": [
+      [
+        [
+          "Acesse fuseaprova.com.br",
+          0
+        ]
+      ]
+    ]
+  }
+}

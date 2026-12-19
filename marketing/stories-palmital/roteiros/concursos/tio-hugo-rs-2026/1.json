@@ -1,0 +1,389 @@
+{
+  "voz": "Qrdut83w0Cr152Yb4Xn3",
+  "nomeVoz": "Paulo",
+  "modelo": "eleven_v4",
+  "semente": 1414,
+  "ajustes": {
+    "stability": 0.5,
+    "similarity_boost": 0.8,
+    "style": 0.35,
+    "use_speaker_boost": true,
+    "speed": 1.05
+  },
+  "nomeOrigem": {
+    "wav": "audio/nome-paulo.wav",
+    "texto": "o aplicativo do Fúzi Apróva."
+  },
+  "titulo": "tio-hugo-rs-2026 · 1. Saiu o edital",
+  "pronuncia": {
+    "Fuse": "Fúzi",
+    "Aprova": "Apróva"
+  },
+  "falas": {
+    "gancho": [
+      "A prova do concurso da Prefeitura de Tio Hugo é no dia vinte e quatro de janeiro. É uma vaga em um cargo."
+    ],
+    "datas": [
+      "Quem se inscreveu tem poucas semanas pra estudar, e cada dia conta."
+    ],
+    "app": [
+      "E o Fuse Aprova tem o curso preparatório pra você passar nesse concurso: questões da banca explicadas, simulados e o conteúdo do seu cargo, tudo no celular."
+    ],
+    "oferta": [
+      "O curso preparatório pra você passar no concurso da Prefeitura de Tio Hugo custa cento e noventa e sete reais até treze de janeiro, em até seis vezes. Depois, sobe para duzentos e noventa e sete reais."
+    ],
+    "fecho": [
+      "Acesse: Fuse Aprova, ponto com, ponto bê érre."
+    ]
+  },
+  "legendas": {
+    "gancho": [
+      [
+        [
+          "A",
+          0
+        ],
+        [
+          "prova",
+          1
+        ],
+        [
+          "do",
+          2
+        ],
+        [
+          "concurso",
+          3
+        ],
+        [
+          "da",
+          4
+        ],
+        [
+          "Prefeitura",
+          5
+        ],
+        [
+          "de",
+          6
+        ],
+        [
+          "Tio",
+          7
+        ],
+        [
+          "Hugo",
+          8
+        ],
+        [
+          "é",
+          9
+        ],
+        [
+          "no",
+          10
+        ],
+        [
+          "dia",
+          11
+        ],
+        [
+          "24/01.",
+          12
+        ],
+        [
+          "É",
+          17
+        ],
+        [
+          "1 vaga",
+          18
+        ],
+        [
+          "em",
+          20
+        ],
+        [
+          "1 cargo.",
+          21
+        ]
+      ]
+    ],
+    "datas": [
+      [
+        [
+          "Quem",
+          0
+        ],
+        [
+          "se",
+          1
+        ],
+        [
+          "inscreveu",
+          2
+        ],
+        [
+          "tem",
+          3
+        ],
+        [
+          "poucas",
+          4
+        ],
+        [
+          "semanas",
+          5
+        ],
+        [
+          "pra",
+          6
+        ],
+        [
+          "estudar,",
+          7
+        ],
+        [
+          "e",
+          8
+        ],
+        [
+          "cada",
+          9
+        ],
+        [
+          "dia",
+          10
+        ],
+        [
+          "conta.",
+          11
+        ]
+      ]
+    ],
+    "app": [
+      [
+        [
+          "E",
+          0
+        ],
+        [
+          "o",
+          1
+        ],
+        [
+          "Fuse",
+          2
+        ],
+        [
+          "Aprova",
+          3
+        ],
+        [
+          "tem",
+          4
+        ],
+        [
+          "o",
+          5
+        ],
+        [
+          "curso",
+          6
+        ],
+        [
+          "preparatório",
+          7
+        ],
+        [
+          "pra",
+          8
+        ],
+        [
+          "você",
+          9
+        ],
+        [
+          "passar",
+          10
+        ],
+        [
+          "nesse",
+          11
+        ],
+        [
+          "concurso:",
+          12
+        ],
+        [
+          "questões",
+          13
+        ],
+        [
+          "da",
+          14
+        ],
+        [
+          "banca",
+          15
+        ],
+        [
+          "explicadas,",
+          16
+        ],
+        [
+          "simulados",
+          17
+        ],
+        [
+          "e",
+          18
+        ],
+        [
+          "o",
+          19
+        ],
+        [
+          "conteúdo",
+          20
+        ],
+        [
+          "do",
+          21
+        ],
+        [
+          "seu",
+          22
+        ],
+        [
+          "cargo,",
+          23
+        ],
+        [
+          "tudo",
+          24
+        ],
+        [
+          "no",
+          25
+        ],
+        [
+          "celular.",
+          26
+        ]
+      ]
+    ],
+    "oferta": [
+      [
+        [
+          "O",
+          0
+        ],
+        [
+          "curso",
+          1
+        ],
+        [
+          "preparatório",
+          2
+        ],
+        [
+          "pra",
+          3
+        ],
+        [
+          "você",
+          4
+        ],
+        [
+          "passar",
+          5
+        ],
+        [
+          "no",
+          6
+        ],
+        [
+          "concurso",
+          7
+        ],
+        [
+          "da",
+          8
+        ],
+        [
+          "Prefeitura",
+          9
+        ],
+        [
+          "de",
+          10
+        ],
+        [
+          "Tio",
+          11
+        ],
+        [
+          "Hugo",
+          12
+        ],
+        [
+          "custa",
+          13
+        ],
+        [
+          "R$ 197",
+          14
+        ],
+        [
+          "até",
+          20
+        ],
+        [
+          "13/01,",
+          21
+        ],
+        [
+          "em",
+          24
+        ],
+        [
+          "até",
+          25
+        ],
+        [
+          "seis",
+          26
+        ],
+        [
+          "vezes.",
+          27
+        ],
+        [
+          "Depois,",
+          28
+        ],
+        [
+          "sobe",
+          29
+        ],
+        [
+          "para",
+          30
+        ],
+        [
+          "R$ 297.",
+          31
+        ]
+      ]
+    ],
+    "fecho": [
+      [
+        [
+          "Acesse fuseaprova.com.br",
+          0
+        ]
+      ]
+    ]
+  }
+}
