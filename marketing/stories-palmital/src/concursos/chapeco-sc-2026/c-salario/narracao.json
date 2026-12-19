@@ -1,0 +1,51 @@
+{
+  "fala": [
+    {
+      "arquivo": "audio/concursos/chapeco-sc-2026/c-salario/voz-fala-1.wav",
+      "segundos": 3.257,
+      "texto": "Mais de cinco mil reais por mês, com ensino médio.",
+      "palavras": [
+        [
+          "mais",
+          0.1
+        ],
+        [
+          "de",
+          0.38
+        ],
+        [
+          "cinco",
+          0.62
+        ],
+        [
+          "mil",
+          1.04
+        ],
+        [
+          "reais",
+          1.24
+        ],
+        [
+          "por",
+          1.6
+        ],
+        [
+          "mes",
+          1.82
+        ],
+        [
+          "com",
+          2.36
+        ],
+        [
+          "ensino",
+          2.5
+        ],
+        [
+          "medio",
+          2.86
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "fala": [
+    {
+      "arquivo": "audio/concursos/_comum/trilha-cargo/voz-fala-1.wav",
+      "segundos": 2.466,
+      "texto": "E o app já monta a trilha do seu cargo.",
+      "palavras": [
+        [
+          "e",
+          0.08
+        ],
+        [
+          "o",
+          0.18
+        ],
+        [
+          "app",
+          0.3
+        ],
+        [
+          "ja",
+          0.7
+        ],
+        [
+          "monta",
+          0.94
+        ],
+        [
+          "a",
+          1.28
+        ],
+        [
+          "trilha",
+          1.42
+        ],
+        [
+          "do",
+          1.72
+        ],
+        [
+          "seu",
+          1.84
+        ],
+        [
+          "cargo",
+          2.06
+        ]
+      ]
+    }
+  ]
+}

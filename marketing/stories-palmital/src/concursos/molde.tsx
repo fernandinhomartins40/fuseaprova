@@ -799,10 +799,10 @@ const Oferta5: React.FC<PropsCena> = ({ falas }) => {
 
 /* Legenda grande (funciona no mudo) -------------------------------------------------------------- */
 /** Palavras da fala em blocos de até ~24 letras; cada palavra acende quando é dita. Fora do fecho e da marca. */
-const Legenda: React.FC<{ linha: Linha; legendas: Legendas }> = ({ linha, legendas }) => {
+export const Legenda: React.FC<{ linha: Linha; legendas: Legendas; max?: number; tam?: number; y?: number; pula?: string[] }> = ({ linha, legendas, max = 24, tam = 58, y = 1440, pula = [] }) => {
   const f = useCurrentFrame();
   for (const c of linha.cenas) {
-    if (c.nome === 'fecho' || c.nome === 'marca') continue;
+    if (c.nome === 'fecho' || c.nome === 'marca' || pula.includes(c.nome)) continue;
     for (const fa of c.falas) {
       const ini = c.inicio + fa.ini;
       const fim = c.inicio + fa.fim + 8;
@@ -811,8 +811,8 @@ const Legenda: React.FC<{ linha: Linha; legendas: Legendas }> = ({ linha, legend
       const blocos: [string, number][][] = [];
       let atual: [string, number][] = [];
       for (const p of ps) {
-        const tam = atual.reduce((s, [w]) => s + w.length + 1, 0);
-        if (atual.length && tam + p[0].length > 24) {
+        const usado = atual.reduce((s, [w]) => s + w.length + 1, 0);
+        if (atual.length && usado + p[0].length > max) {
           blocos.push(atual);
           atual = [];
         }
@@ -826,8 +826,8 @@ const Legenda: React.FC<{ linha: Linha; legendas: Legendas }> = ({ linha, legend
       if (!bloco) return null;
       const ultima = bloco.reduce((u, [, s2], i) => (s2 <= t ? i : u), -1);
       return (
-        <div style={{ position: 'absolute', left: 0, right: 0, top: 1440, display: 'flex', justifyContent: 'center' }}>
-          <div style={{ padding: '12px 30px 16px', borderRadius: 26, background: 'rgba(8,24,28,0.72)', fontFamily: fonte.display, fontWeight: 800, fontSize: 58, lineHeight: 1.1, color: '#fff', whiteSpace: 'nowrap' }}>
+        <div style={{ position: 'absolute', left: 0, right: 0, top: y, display: 'flex', justifyContent: 'center' }}>
+          <div style={{ padding: '12px 30px 16px', borderRadius: 26, background: 'rgba(8,24,28,0.72)', fontFamily: fonte.display, fontWeight: 800, fontSize: tam, lineHeight: 1.1, color: '#fff', whiteSpace: 'nowrap' }}>
             {bloco.map(([w, s], i) => (
               <span key={i} style={{ color: s <= t ? (i === ultima ? M.ouro : '#fff') : 'rgba(255,255,255,0.35)' }}>
                 {i ? ' ' : ''}
@@ -867,3 +867,6 @@ export const VideoMolde: React.FC<PropsMolde> = (p) => {
     </DadosCtx.Provider>
   );
 };
+
+// Reaproveitado nos anúncios de 12 s e no vídeo da Mega (src/concursos/anuncio.tsx).
+export { Aviso, Cobre, DadosCtx, cabe, dm, fraseOferta, q, TelaConcurso, tl, useD };

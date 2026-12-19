@@ -1,0 +1,55 @@
+{
+  "fala": [
+    {
+      "arquivo": "audio/concursos/canelinha-sc-2026/c-grupo/voz-fala-1.wav",
+      "segundos": 3.869,
+      "texto": "Uma questão por dia pra prova de Canelinha, grátis no WhatsApp.",
+      "palavras": [
+        [
+          "uma",
+          0.1
+        ],
+        [
+          "questao",
+          0.28
+        ],
+        [
+          "por",
+          0.68
+        ],
+        [
+          "dia",
+          0.9
+        ],
+        [
+          "pra",
+          1.18
+        ],
+        [
+          "prova",
+          1.38
+        ],
+        [
+          "de",
+          1.66
+        ],
+        [
+          "canelinha",
+          1.8
+        ],
+        [
+          "gratis",
+          2.66
+        ],
+        [
+          "no",
+          3.18
+        ],
+        [
+          "whatsapp",
+          3.3
+        ]
+      ]
+    }
+  ]
+}

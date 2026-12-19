@@ -1,0 +1,116 @@
+{
+  "vida": [
+    {
+      "arquivo": "audio/concursos/tio-hugo-rs-2026/mega/voz-vida-1.wav",
+      "segundos": 4.255,
+      "texto": "Tesoureiro ganha mais de cinco mil reais, perto de quem você ama.",
+      "palavras": [
+        [
+          "tesoureiro",
+          0.04
+        ],
+        [
+          "ganha",
+          0.72
+        ],
+        [
+          "mais",
+          1.0
+        ],
+        [
+          "de",
+          1.24
+        ],
+        [
+          "cinco",
+          1.52
+        ],
+        [
+          "mil",
+          1.96
+        ],
+        [
+          "reais",
+          2.2
+        ],
+        [
+          "perto",
+          3.0
+        ],
+        [
+          "de",
+          3.28
+        ],
+        [
+          "quem",
+          3.44
+        ],
+        [
+          "voce",
+          3.64
+        ],
+        [
+          "ama",
+          4.0
+        ]
+      ]
+    }
+  ],
+  "oferta": [
+    {
+      "arquivo": "audio/concursos/tio-hugo-rs-2026/mega/voz-oferta-1.wav",
+      "segundos": 3.977,
+      "texto": "Curso preparatório pra você passar no concurso da Prefeitura de Tio Hugo.",
+      "palavras": [
+        [
+          "curso",
+          0.06
+        ],
+        [
+          "preparatorio",
+          0.38
+        ],
+        [
+          "pra",
+          1.12
+        ],
+        [
+          "voce",
+          1.26
+        ],
+        [
+          "passar",
+          1.52
+        ],
+        [
+          "no",
+          1.88
+        ],
+        [
+          "concurso",
+          2.02
+        ],
+        [
+          "da",
+          2.5
+        ],
+        [
+          "prefeitura",
+          2.62
+        ],
+        [
+          "de",
+          3.18
+        ],
+        [
+          "tio",
+          3.38
+        ],
+        [
+          "hugo",
+          3.62
+        ]
+      ]
+    }
+  ]
+}

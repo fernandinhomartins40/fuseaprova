@@ -1,0 +1,39 @@
+{
+  "fala": [
+    {
+      "arquivo": "audio/concursos/canelinha-sc-2026/c-cargo/voz-fala-1.wav",
+      "segundos": 2.896,
+      "texto": "Motorista de Ônibus, na Prefeitura de Canelinha.",
+      "palavras": [
+        [
+          "motorista",
+          0.08
+        ],
+        [
+          "de",
+          0.6
+        ],
+        [
+          "onibus",
+          0.76
+        ],
+        [
+          "na",
+          1.44
+        ],
+        [
+          "prefeitura",
+          1.54
+        ],
+        [
+          "de",
+          2.1
+        ],
+        [
+          "canelinha",
+          2.24
+        ]
+      ]
+    }
+  ]
+}

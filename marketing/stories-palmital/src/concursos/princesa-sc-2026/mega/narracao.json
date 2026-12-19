@@ -1,0 +1,124 @@
+{
+  "vida": [
+    {
+      "arquivo": "audio/concursos/princesa-sc-2026/mega/voz-vida-1.wav",
+      "segundos": 4.648,
+      "texto": "Auxiliar de Ensino ganha mais de três mil reais, perto de quem você ama.",
+      "palavras": [
+        [
+          "auxiliar",
+          0.06
+        ],
+        [
+          "de",
+          0.56
+        ],
+        [
+          "ensino",
+          0.66
+        ],
+        [
+          "ganha",
+          1.2
+        ],
+        [
+          "mais",
+          1.46
+        ],
+        [
+          "de",
+          1.68
+        ],
+        [
+          "tres",
+          1.9
+        ],
+        [
+          "mil",
+          2.32
+        ],
+        [
+          "reais",
+          2.54
+        ],
+        [
+          "perto",
+          3.34
+        ],
+        [
+          "de",
+          3.64
+        ],
+        [
+          "quem",
+          3.82
+        ],
+        [
+          "voce",
+          4.019
+        ],
+        [
+          "ama",
+          4.38
+        ]
+      ]
+    }
+  ],
+  "oferta": [
+    {
+      "arquivo": "audio/concursos/princesa-sc-2026/mega/voz-oferta-1.wav",
+      "segundos": 4.63,
+      "texto": "Curso preparatório pra você passar no processo seletivo da Prefeitura de Princesa.",
+      "palavras": [
+        [
+          "curso",
+          0.06
+        ],
+        [
+          "preparatorio",
+          0.4
+        ],
+        [
+          "pra",
+          1.18
+        ],
+        [
+          "voce",
+          1.32
+        ],
+        [
+          "passar",
+          1.58
+        ],
+        [
+          "no",
+          1.94
+        ],
+        [
+          "processo",
+          2.06
+        ],
+        [
+          "seletivo",
+          2.58
+        ],
+        [
+          "da",
+          3.12
+        ],
+        [
+          "prefeitura",
+          3.26
+        ],
+        [
+          "de",
+          3.84
+        ],
+        [
+          "princesa",
+          3.96
+        ]
+      ]
+    }
+  ]
+}

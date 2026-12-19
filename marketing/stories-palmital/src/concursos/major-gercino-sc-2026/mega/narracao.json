@@ -1,0 +1,128 @@
+{
+  "vida": [
+    {
+      "arquivo": "audio/concursos/major-gercino-sc-2026/mega/voz-vida-1.wav",
+      "segundos": 5.44,
+      "texto": "Agente Administrativo ganha mais de dois mil e oitocentos reais, perto de quem você ama.",
+      "palavras": [
+        [
+          "agente",
+          0.08
+        ],
+        [
+          "administrativo",
+          0.44
+        ],
+        [
+          "ganha",
+          1.4
+        ],
+        [
+          "mais",
+          1.68
+        ],
+        [
+          "de",
+          1.9
+        ],
+        [
+          "dois",
+          2.1
+        ],
+        [
+          "mil",
+          2.5
+        ],
+        [
+          "e",
+          2.7
+        ],
+        [
+          "oitocentos",
+          2.78
+        ],
+        [
+          "reais",
+          3.48
+        ],
+        [
+          "perto",
+          4.2
+        ],
+        [
+          "de",
+          4.5
+        ],
+        [
+          "quem",
+          4.64
+        ],
+        [
+          "voce",
+          4.8
+        ],
+        [
+          "ama",
+          5.16
+        ]
+      ]
+    }
+  ],
+  "oferta": [
+    {
+      "arquivo": "audio/concursos/major-gercino-sc-2026/mega/voz-oferta-1.wav",
+      "segundos": 4.361,
+      "texto": "Curso preparatório pra você passar no concurso da Prefeitura de Major Gercino.",
+      "palavras": [
+        [
+          "curso",
+          0.06
+        ],
+        [
+          "preparatorio",
+          0.4
+        ],
+        [
+          "pra",
+          1.12
+        ],
+        [
+          "voce",
+          1.28
+        ],
+        [
+          "passar",
+          1.52
+        ],
+        [
+          "no",
+          1.9
+        ],
+        [
+          "concurso",
+          2.02
+        ],
+        [
+          "da",
+          2.5
+        ],
+        [
+          "prefeitura",
+          2.62
+        ],
+        [
+          "de",
+          3.18
+        ],
+        [
+          "major",
+          3.32
+        ],
+        [
+          "gercino",
+          3.76
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,116 @@
+{
+  "vida": [
+    {
+      "arquivo": "audio/concursos/vila-flores-rs-2026/mega/voz-vida-1.wav",
+      "segundos": 3.921,
+      "texto": "Pedreiro ganha mais de três mil reais, perto de quem você ama.",
+      "palavras": [
+        [
+          "pedreiro",
+          0.04
+        ],
+        [
+          "ganha",
+          0.52
+        ],
+        [
+          "mais",
+          0.78
+        ],
+        [
+          "de",
+          1.0
+        ],
+        [
+          "tres",
+          1.24
+        ],
+        [
+          "mil",
+          1.62
+        ],
+        [
+          "reais",
+          1.84
+        ],
+        [
+          "perto",
+          2.66
+        ],
+        [
+          "de",
+          2.96
+        ],
+        [
+          "quem",
+          3.1
+        ],
+        [
+          "voce",
+          3.32
+        ],
+        [
+          "ama",
+          3.64
+        ]
+      ]
+    }
+  ],
+  "oferta": [
+    {
+      "arquivo": "audio/concursos/vila-flores-rs-2026/mega/voz-oferta-1.wav",
+      "segundos": 4.202,
+      "texto": "Curso preparatório pra você passar no concurso da Prefeitura de Vila Flores.",
+      "palavras": [
+        [
+          "curso",
+          0.06
+        ],
+        [
+          "preparatorio",
+          0.38
+        ],
+        [
+          "pra",
+          1.12
+        ],
+        [
+          "voce",
+          1.26
+        ],
+        [
+          "passar",
+          1.52
+        ],
+        [
+          "no",
+          1.88
+        ],
+        [
+          "concurso",
+          2.0
+        ],
+        [
+          "da",
+          2.5
+        ],
+        [
+          "prefeitura",
+          2.62
+        ],
+        [
+          "de",
+          3.18
+        ],
+        [
+          "vila",
+          3.36
+        ],
+        [
+          "flores",
+          3.66
+        ]
+      ]
+    }
+  ]
+}

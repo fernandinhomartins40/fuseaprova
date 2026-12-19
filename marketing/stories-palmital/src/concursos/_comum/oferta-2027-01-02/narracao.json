@@ -1,0 +1,55 @@
+{
+  "fala": [
+    {
+      "arquivo": "audio/concursos/_comum/oferta-2027-01-02/voz-fala-1.wav",
+      "segundos": 3.524,
+      "texto": "Cento e noventa e sete reais, só até dois de janeiro.",
+      "palavras": [
+        [
+          "cento",
+          0.16
+        ],
+        [
+          "e",
+          0.42
+        ],
+        [
+          "noventa",
+          0.48
+        ],
+        [
+          "e",
+          0.84
+        ],
+        [
+          "sete",
+          0.98
+        ],
+        [
+          "reais",
+          1.3
+        ],
+        [
+          "so",
+          2.1
+        ],
+        [
+          "ate",
+          2.3
+        ],
+        [
+          "dois",
+          2.64
+        ],
+        [
+          "de",
+          2.88
+        ],
+        [
+          "janeiro",
+          3.02
+        ]
+      ]
+    }
+  ]
+}

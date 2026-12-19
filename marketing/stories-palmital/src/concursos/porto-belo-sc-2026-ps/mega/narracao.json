@@ -1,0 +1,136 @@
+{
+  "vida": [
+    {
+      "arquivo": "audio/concursos/porto-belo-sc-2026-ps/mega/voz-vida-1.wav",
+      "segundos": 5.206,
+      "texto": "Auxiliar de Sala ganha mais de dois mil e novecentos reais, perto de quem você ama.",
+      "palavras": [
+        [
+          "auxiliar",
+          0.06
+        ],
+        [
+          "de",
+          0.54
+        ],
+        [
+          "sala",
+          0.72
+        ],
+        [
+          "ganha",
+          1.12
+        ],
+        [
+          "mais",
+          1.4
+        ],
+        [
+          "de",
+          1.64
+        ],
+        [
+          "dois",
+          1.86
+        ],
+        [
+          "mil",
+          2.3
+        ],
+        [
+          "e",
+          2.48
+        ],
+        [
+          "novecentos",
+          2.56
+        ],
+        [
+          "reais",
+          3.18
+        ],
+        [
+          "perto",
+          3.92
+        ],
+        [
+          "de",
+          4.22
+        ],
+        [
+          "quem",
+          4.36
+        ],
+        [
+          "voce",
+          4.54
+        ],
+        [
+          "ama",
+          4.92
+        ]
+      ]
+    }
+  ],
+  "oferta": [
+    {
+      "arquivo": "audio/concursos/porto-belo-sc-2026-ps/mega/voz-oferta-1.wav",
+      "segundos": 4.619,
+      "texto": "Curso preparatório pra você passar no processo seletivo da Prefeitura de Porto Belo.",
+      "palavras": [
+        [
+          "curso",
+          0.06
+        ],
+        [
+          "preparatorio",
+          0.4
+        ],
+        [
+          "pra",
+          1.14
+        ],
+        [
+          "voce",
+          1.28
+        ],
+        [
+          "passar",
+          1.52
+        ],
+        [
+          "no",
+          1.9
+        ],
+        [
+          "processo",
+          2.02
+        ],
+        [
+          "seletivo",
+          2.5
+        ],
+        [
+          "da",
+          3.06
+        ],
+        [
+          "prefeitura",
+          3.2
+        ],
+        [
+          "de",
+          3.82
+        ],
+        [
+          "porto",
+          3.98
+        ],
+        [
+          "belo",
+          4.3
+        ]
+      ]
+    }
+  ]
+}

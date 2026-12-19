@@ -1,0 +1,124 @@
+{
+  "vida": [
+    {
+      "arquivo": "audio/concursos/vera-cruz-rs-2026/mega/voz-vida-1.wav",
+      "segundos": 5.435,
+      "texto": "Assistente Social Educacional ganha mais de oito mil reais, perto de quem você ama.",
+      "palavras": [
+        [
+          "assistente",
+          0.08
+        ],
+        [
+          "social",
+          0.66
+        ],
+        [
+          "educacional",
+          1.12
+        ],
+        [
+          "ganha",
+          1.92
+        ],
+        [
+          "mais",
+          2.2
+        ],
+        [
+          "de",
+          2.44
+        ],
+        [
+          "oito",
+          2.72
+        ],
+        [
+          "mil",
+          3.14
+        ],
+        [
+          "reais",
+          3.36
+        ],
+        [
+          "perto",
+          4.12
+        ],
+        [
+          "de",
+          4.42
+        ],
+        [
+          "quem",
+          4.6
+        ],
+        [
+          "voce",
+          4.78
+        ],
+        [
+          "ama",
+          5.16
+        ]
+      ]
+    }
+  ],
+  "oferta": [
+    {
+      "arquivo": "audio/concursos/vera-cruz-rs-2026/mega/voz-oferta-1.wav",
+      "segundos": 4.118,
+      "texto": "Curso preparatório pra você passar no concurso da Prefeitura de Vera Cruz.",
+      "palavras": [
+        [
+          "curso",
+          0.06
+        ],
+        [
+          "preparatorio",
+          0.38
+        ],
+        [
+          "pra",
+          1.12
+        ],
+        [
+          "voce",
+          1.26
+        ],
+        [
+          "passar",
+          1.52
+        ],
+        [
+          "no",
+          1.88
+        ],
+        [
+          "concurso",
+          2.02
+        ],
+        [
+          "da",
+          2.5
+        ],
+        [
+          "prefeitura",
+          2.62
+        ],
+        [
+          "de",
+          3.18
+        ],
+        [
+          "vera",
+          3.36
+        ],
+        [
+          "cruz",
+          3.64
+        ]
+      ]
+    }
+  ]
+}

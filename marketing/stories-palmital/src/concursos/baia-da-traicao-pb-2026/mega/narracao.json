@@ -1,0 +1,132 @@
+{
+  "vida": [
+    {
+      "arquivo": "audio/concursos/baia-da-traicao-pb-2026/mega/voz-vida-1.wav",
+      "segundos": 5.091,
+      "texto": "Agente Comunitário de Saúde ganha mais de três mil reais, perto de quem você ama.",
+      "palavras": [
+        [
+          "agente",
+          0.08
+        ],
+        [
+          "comunitario",
+          0.48
+        ],
+        [
+          "de",
+          1.08
+        ],
+        [
+          "saude",
+          1.22
+        ],
+        [
+          "ganha",
+          1.72
+        ],
+        [
+          "mais",
+          2.0
+        ],
+        [
+          "de",
+          2.24
+        ],
+        [
+          "tres",
+          2.5
+        ],
+        [
+          "mil",
+          2.86
+        ],
+        [
+          "reais",
+          3.06
+        ],
+        [
+          "perto",
+          3.8
+        ],
+        [
+          "de",
+          4.12
+        ],
+        [
+          "quem",
+          4.26
+        ],
+        [
+          "voce",
+          4.44
+        ],
+        [
+          "ama",
+          4.82
+        ]
+      ]
+    }
+  ],
+  "oferta": [
+    {
+      "arquivo": "audio/concursos/baia-da-traicao-pb-2026/mega/voz-oferta-1.wav",
+      "segundos": 4.517,
+      "texto": "Curso preparatório pra você passar no concurso da Prefeitura de Baía da Traição.",
+      "palavras": [
+        [
+          "curso",
+          0.06
+        ],
+        [
+          "preparatorio",
+          0.4
+        ],
+        [
+          "pra",
+          1.12
+        ],
+        [
+          "voce",
+          1.28
+        ],
+        [
+          "passar",
+          1.52
+        ],
+        [
+          "no",
+          1.9
+        ],
+        [
+          "concurso",
+          2.02
+        ],
+        [
+          "da",
+          2.52
+        ],
+        [
+          "prefeitura",
+          2.64
+        ],
+        [
+          "de",
+          3.26
+        ],
+        [
+          "baia",
+          3.42
+        ],
+        [
+          "da",
+          3.8
+        ],
+        [
+          "traicao",
+          3.94
+        ]
+      ]
+    }
+  ]
+}

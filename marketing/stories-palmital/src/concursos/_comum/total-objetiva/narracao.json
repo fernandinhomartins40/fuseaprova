@@ -1,0 +1,59 @@
+{
+  "fala": [
+    {
+      "arquivo": "audio/concursos/_comum/total-objetiva/voz-fala-1.wav",
+      "segundos": 3.728,
+      "texto": "São mais de trinta e sete mil questões da Objetiva no app.",
+      "palavras": [
+        [
+          "sao",
+          0.12
+        ],
+        [
+          "mais",
+          0.36
+        ],
+        [
+          "de",
+          0.6
+        ],
+        [
+          "trinta",
+          0.82
+        ],
+        [
+          "e",
+          1.16
+        ],
+        [
+          "sete",
+          1.32
+        ],
+        [
+          "mil",
+          1.78
+        ],
+        [
+          "questoes",
+          2.02
+        ],
+        [
+          "da",
+          2.52
+        ],
+        [
+          "objetiva",
+          2.62
+        ],
+        [
+          "no",
+          3.28
+        ],
+        [
+          "app",
+          3.42
+        ]
+      ]
+    }
+  ]
+}

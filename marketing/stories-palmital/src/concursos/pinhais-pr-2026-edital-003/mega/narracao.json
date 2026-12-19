@@ -1,0 +1,116 @@
+{
+  "vida": [
+    {
+      "arquivo": "audio/concursos/pinhais-pr-2026-edital-003/mega/voz-vida-1.wav",
+      "segundos": 5.018,
+      "texto": "Assistente Administrativo ganha mais de três mil reais, perto de quem você ama.",
+      "palavras": [
+        [
+          "assistente",
+          0.08
+        ],
+        [
+          "administrativo",
+          0.58
+        ],
+        [
+          "ganha",
+          1.56
+        ],
+        [
+          "mais",
+          1.82
+        ],
+        [
+          "de",
+          2.04
+        ],
+        [
+          "tres",
+          2.3
+        ],
+        [
+          "mil",
+          2.72
+        ],
+        [
+          "reais",
+          2.94
+        ],
+        [
+          "perto",
+          3.72
+        ],
+        [
+          "de",
+          4.019
+        ],
+        [
+          "quem",
+          4.2
+        ],
+        [
+          "voce",
+          4.4
+        ],
+        [
+          "ama",
+          4.78
+        ]
+      ]
+    }
+  ],
+  "oferta": [
+    {
+      "arquivo": "audio/concursos/pinhais-pr-2026-edital-003/mega/voz-oferta-1.wav",
+      "segundos": 4.114,
+      "texto": "Curso preparatório pra você passar no concurso da Prefeitura de Pinhais.",
+      "palavras": [
+        [
+          "curso",
+          0.06
+        ],
+        [
+          "preparatorio",
+          0.4
+        ],
+        [
+          "pra",
+          1.18
+        ],
+        [
+          "voce",
+          1.32
+        ],
+        [
+          "passar",
+          1.58
+        ],
+        [
+          "no",
+          1.9
+        ],
+        [
+          "concurso",
+          2.02
+        ],
+        [
+          "da",
+          2.54
+        ],
+        [
+          "prefeitura",
+          2.7
+        ],
+        [
+          "de",
+          3.34
+        ],
+        [
+          "pinhais",
+          3.5
+        ]
+      ]
+    }
+  ]
+}

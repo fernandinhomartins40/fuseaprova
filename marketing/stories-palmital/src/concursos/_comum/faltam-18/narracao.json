@@ -1,0 +1,43 @@
+{
+  "fala": [
+    {
+      "arquivo": "audio/concursos/_comum/faltam-18/voz-fala-1.wav",
+      "segundos": 3.234,
+      "texto": "Faltam dezoito dias pra prova. Já está estudando?",
+      "palavras": [
+        [
+          "faltam",
+          0.1
+        ],
+        [
+          "dezoito",
+          0.44
+        ],
+        [
+          "dias",
+          1.1
+        ],
+        [
+          "pra",
+          1.4
+        ],
+        [
+          "prova",
+          1.6
+        ],
+        [
+          "ja",
+          2.32
+        ],
+        [
+          "esta",
+          2.44
+        ],
+        [
+          "estudando",
+          2.64
+        ]
+      ]
+    }
+  ]
+}

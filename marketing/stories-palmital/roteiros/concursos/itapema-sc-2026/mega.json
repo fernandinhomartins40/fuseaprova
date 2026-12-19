@@ -1,0 +1,136 @@
+{
+  "voz": "Qrdut83w0Cr152Yb4Xn3",
+  "nomeVoz": "Paulo",
+  "modelo": "eleven_v4",
+  "semente": 1414,
+  "ajustes": {
+    "stability": 0.45,
+    "similarity_boost": 0.8,
+    "style": 0.45,
+    "use_speaker_boost": true,
+    "speed": 1.2
+  },
+  "nomeOrigem": {
+    "wav": "audio/nome-paulo.wav",
+    "texto": "o aplicativo do Fúzi Apróva."
+  },
+  "titulo": "itapema-sc-2026 · mega",
+  "pronuncia": {
+    "Fuse": "Fúzi",
+    "Aprova": "Apróva"
+  },
+  "falas": {
+    "vida": [
+      "Técnico em Proteção e Defesa Civil ganha mais de três mil reais, perto de quem você ama."
+    ],
+    "oferta": [
+      "Curso preparatório pra você passar no concurso da Prefeitura de Itapema."
+    ]
+  },
+  "legendas": {
+    "vida": [
+      [
+        [
+          "Técnico",
+          0
+        ],
+        [
+          "em",
+          1
+        ],
+        [
+          "Proteção",
+          2
+        ],
+        [
+          "e",
+          3
+        ],
+        [
+          "Defesa",
+          4
+        ],
+        [
+          "Civil",
+          5
+        ],
+        [
+          "ganha",
+          6
+        ],
+        [
+          "R$ 3.792,99,",
+          7
+        ],
+        [
+          "perto",
+          12
+        ],
+        [
+          "de",
+          13
+        ],
+        [
+          "quem",
+          14
+        ],
+        [
+          "você",
+          15
+        ],
+        [
+          "ama.",
+          16
+        ]
+      ]
+    ],
+    "oferta": [
+      [
+        [
+          "Curso",
+          0
+        ],
+        [
+          "preparatório",
+          1
+        ],
+        [
+          "pra",
+          2
+        ],
+        [
+          "você",
+          3
+        ],
+        [
+          "passar",
+          4
+        ],
+        [
+          "no",
+          5
+        ],
+        [
+          "concurso",
+          6
+        ],
+        [
+          "da",
+          7
+        ],
+        [
+          "Prefeitura",
+          8
+        ],
+        [
+          "de",
+          9
+        ],
+        [
+          "Itapema.",
+          10
+        ]
+      ]
+    ]
+  }
+}

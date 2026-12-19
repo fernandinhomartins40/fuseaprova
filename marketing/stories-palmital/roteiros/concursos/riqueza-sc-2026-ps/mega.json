@@ -1,0 +1,128 @@
+{
+  "voz": "Qrdut83w0Cr152Yb4Xn3",
+  "nomeVoz": "Paulo",
+  "modelo": "eleven_v4",
+  "semente": 1414,
+  "ajustes": {
+    "stability": 0.45,
+    "similarity_boost": 0.8,
+    "style": 0.45,
+    "use_speaker_boost": true,
+    "speed": 1.2
+  },
+  "nomeOrigem": {
+    "wav": "audio/nome-paulo.wav",
+    "texto": "o aplicativo do Fúzi Apróva."
+  },
+  "titulo": "riqueza-sc-2026-ps · mega",
+  "pronuncia": {
+    "Fuse": "Fúzi",
+    "Aprova": "Apróva"
+  },
+  "falas": {
+    "vida": [
+      "Técnico em Enfermagem ganha mais de três mil reais, perto de quem você ama."
+    ],
+    "oferta": [
+      "Curso preparatório pra você passar no processo seletivo da Prefeitura de Riqueza."
+    ]
+  },
+  "legendas": {
+    "vida": [
+      [
+        [
+          "Técnico",
+          0
+        ],
+        [
+          "em",
+          1
+        ],
+        [
+          "Enfermagem",
+          2
+        ],
+        [
+          "ganha",
+          3
+        ],
+        [
+          "R$ 3.586,94,",
+          4
+        ],
+        [
+          "perto",
+          9
+        ],
+        [
+          "de",
+          10
+        ],
+        [
+          "quem",
+          11
+        ],
+        [
+          "você",
+          12
+        ],
+        [
+          "ama.",
+          13
+        ]
+      ]
+    ],
+    "oferta": [
+      [
+        [
+          "Curso",
+          0
+        ],
+        [
+          "preparatório",
+          1
+        ],
+        [
+          "pra",
+          2
+        ],
+        [
+          "você",
+          3
+        ],
+        [
+          "passar",
+          4
+        ],
+        [
+          "no",
+          5
+        ],
+        [
+          "processo",
+          6
+        ],
+        [
+          "seletivo",
+          7
+        ],
+        [
+          "da",
+          8
+        ],
+        [
+          "Prefeitura",
+          9
+        ],
+        [
+          "de",
+          10
+        ],
+        [
+          "Riqueza.",
+          11
+        ]
+      ]
+    ]
+  }
+}

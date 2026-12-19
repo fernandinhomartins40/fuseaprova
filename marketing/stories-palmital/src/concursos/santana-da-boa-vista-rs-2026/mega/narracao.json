@@ -1,0 +1,128 @@
+{
+  "vida": [
+    {
+      "arquivo": "audio/concursos/santana-da-boa-vista-rs-2026/mega/voz-vida-1.wav",
+      "segundos": 4.47,
+      "texto": "Médico Pediatra ganha mais de seis mil reais, perto de quem você ama.",
+      "palavras": [
+        [
+          "medico",
+          0.12
+        ],
+        [
+          "pediatra",
+          0.5
+        ],
+        [
+          "ganha",
+          1.16
+        ],
+        [
+          "mais",
+          1.44
+        ],
+        [
+          "de",
+          1.68
+        ],
+        [
+          "seis",
+          1.94
+        ],
+        [
+          "mil",
+          2.3
+        ],
+        [
+          "reais",
+          2.5
+        ],
+        [
+          "perto",
+          3.24
+        ],
+        [
+          "de",
+          3.52
+        ],
+        [
+          "quem",
+          3.66
+        ],
+        [
+          "voce",
+          3.86
+        ],
+        [
+          "ama",
+          4.22
+        ]
+      ]
+    }
+  ],
+  "oferta": [
+    {
+      "arquivo": "audio/concursos/santana-da-boa-vista-rs-2026/mega/voz-oferta-1.wav",
+      "segundos": 4.785,
+      "texto": "Curso preparatório pra você passar no concurso da Prefeitura de Santana da Boa Vista.",
+      "palavras": [
+        [
+          "curso",
+          0.06
+        ],
+        [
+          "preparatorio",
+          0.38
+        ],
+        [
+          "pra",
+          1.16
+        ],
+        [
+          "voce",
+          1.3
+        ],
+        [
+          "passar",
+          1.58
+        ],
+        [
+          "no",
+          1.96
+        ],
+        [
+          "concurso",
+          2.08
+        ],
+        [
+          "da",
+          2.58
+        ],
+        [
+          "prefeitura",
+          2.72
+        ],
+        [
+          "de",
+          3.34
+        ],
+        [
+          "santana",
+          3.5
+        ],
+        [
+          "da",
+          4.019
+        ],
+        [
+          "boa",
+          4.16
+        ],
+        [
+          "vista",
+          4.38
+        ]
+      ]
+    }
+  ]
+}

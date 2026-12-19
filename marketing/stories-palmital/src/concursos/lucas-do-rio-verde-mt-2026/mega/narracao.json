@@ -1,0 +1,132 @@
+{
+  "vida": [
+    {
+      "arquivo": "audio/concursos/lucas-do-rio-verde-mt-2026/mega/voz-vida-1.wav",
+      "segundos": 4.797,
+      "texto": "Técnico de Enfermagem ganha mais de quatro mil reais, perto de quem você ama.",
+      "palavras": [
+        [
+          "tecnico",
+          0.04
+        ],
+        [
+          "de",
+          0.48
+        ],
+        [
+          "enfermagem",
+          0.56
+        ],
+        [
+          "ganha",
+          1.32
+        ],
+        [
+          "mais",
+          1.6
+        ],
+        [
+          "de",
+          1.84
+        ],
+        [
+          "quatro",
+          2.1
+        ],
+        [
+          "mil",
+          2.58
+        ],
+        [
+          "reais",
+          2.8
+        ],
+        [
+          "perto",
+          3.58
+        ],
+        [
+          "de",
+          3.86
+        ],
+        [
+          "quem",
+          4.0
+        ],
+        [
+          "voce",
+          4.16
+        ],
+        [
+          "ama",
+          4.54
+        ]
+      ]
+    }
+  ],
+  "oferta": [
+    {
+      "arquivo": "audio/concursos/lucas-do-rio-verde-mt-2026/mega/voz-oferta-1.wav",
+      "segundos": 4.525,
+      "texto": "Curso preparatório pra você passar no concurso da Prefeitura de Lucas do Rio Verde.",
+      "palavras": [
+        [
+          "curso",
+          0.06
+        ],
+        [
+          "preparatorio",
+          0.4
+        ],
+        [
+          "pra",
+          1.14
+        ],
+        [
+          "voce",
+          1.28
+        ],
+        [
+          "passar",
+          1.54
+        ],
+        [
+          "no",
+          1.9
+        ],
+        [
+          "concurso",
+          2.02
+        ],
+        [
+          "da",
+          2.52
+        ],
+        [
+          "prefeitura",
+          2.64
+        ],
+        [
+          "de",
+          3.24
+        ],
+        [
+          "lucas",
+          3.46
+        ],
+        [
+          "do",
+          3.82
+        ],
+        [
+          "rio",
+          3.92
+        ],
+        [
+          "verde",
+          4.14
+        ]
+      ]
+    }
+  ]
+}

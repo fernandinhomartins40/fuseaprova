@@ -1,0 +1,136 @@
+{
+  "voz": "Qrdut83w0Cr152Yb4Xn3",
+  "nomeVoz": "Paulo",
+  "modelo": "eleven_v4",
+  "semente": 1414,
+  "ajustes": {
+    "stability": 0.45,
+    "similarity_boost": 0.8,
+    "style": 0.45,
+    "use_speaker_boost": true,
+    "speed": 1.2
+  },
+  "nomeOrigem": {
+    "wav": "audio/nome-paulo.wav",
+    "texto": "o aplicativo do Fúzi Apróva."
+  },
+  "titulo": "lucas-do-rio-verde-mt-2026 · mega",
+  "pronuncia": {
+    "Fuse": "Fúzi",
+    "Aprova": "Apróva"
+  },
+  "falas": {
+    "vida": [
+      "Técnico de Enfermagem ganha mais de quatro mil reais, perto de quem você ama."
+    ],
+    "oferta": [
+      "Curso preparatório pra você passar no concurso da Prefeitura de Lucas do Rio Verde."
+    ]
+  },
+  "legendas": {
+    "vida": [
+      [
+        [
+          "Técnico",
+          0
+        ],
+        [
+          "de",
+          1
+        ],
+        [
+          "Enfermagem",
+          2
+        ],
+        [
+          "ganha",
+          3
+        ],
+        [
+          "R$ 4.455,42,",
+          4
+        ],
+        [
+          "perto",
+          9
+        ],
+        [
+          "de",
+          10
+        ],
+        [
+          "quem",
+          11
+        ],
+        [
+          "você",
+          12
+        ],
+        [
+          "ama.",
+          13
+        ]
+      ]
+    ],
+    "oferta": [
+      [
+        [
+          "Curso",
+          0
+        ],
+        [
+          "preparatório",
+          1
+        ],
+        [
+          "pra",
+          2
+        ],
+        [
+          "você",
+          3
+        ],
+        [
+          "passar",
+          4
+        ],
+        [
+          "no",
+          5
+        ],
+        [
+          "concurso",
+          6
+        ],
+        [
+          "da",
+          7
+        ],
+        [
+          "Prefeitura",
+          8
+        ],
+        [
+          "de",
+          9
+        ],
+        [
+          "Lucas",
+          10
+        ],
+        [
+          "do",
+          11
+        ],
+        [
+          "Rio",
+          12
+        ],
+        [
+          "Verde.",
+          13
+        ]
+      ]
+    ]
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "fala": [
+    {
+      "arquivo": "audio/concursos/_comum/parcelas/voz-fala-1.wav",
+      "segundos": 3.3,
+      "texto": "Em até seis vezes de trinta e dois e oitenta e três.",
+      "palavras": [
+        [
+          "em",
+          0.08
+        ],
+        [
+          "ate",
+          0.22
+        ],
+        [
+          "seis",
+          0.52
+        ],
+        [
+          "vezes",
+          0.92
+        ],
+        [
+          "de",
+          1.36
+        ],
+        [
+          "trinta",
+          1.54
+        ],
+        [
+          "e",
+          1.84
+        ],
+        [
+          "dois",
+          1.96
+        ],
+        [
+          "e",
+          2.26
+        ],
+        [
+          "oitenta",
+          2.34
+        ],
+        [
+          "e",
+          2.7
+        ],
+        [
+          "tres",
+          2.82
+        ]
+      ]
+    }
+  ]
+}

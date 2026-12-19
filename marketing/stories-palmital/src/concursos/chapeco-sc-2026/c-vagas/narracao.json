@@ -1,0 +1,51 @@
+{
+  "fala": [
+    {
+      "arquivo": "audio/concursos/chapeco-sc-2026/c-vagas/voz-fala-1.wav",
+      "segundos": 3.043,
+      "texto": "São noventa e uma vagas em quarenta e um cargos.",
+      "palavras": [
+        [
+          "sao",
+          0.1
+        ],
+        [
+          "noventa",
+          0.3
+        ],
+        [
+          "e",
+          0.8
+        ],
+        [
+          "uma",
+          0.88
+        ],
+        [
+          "vagas",
+          1.12
+        ],
+        [
+          "em",
+          1.56
+        ],
+        [
+          "quarenta",
+          1.74
+        ],
+        [
+          "e",
+          2.22
+        ],
+        [
+          "um",
+          2.3
+        ],
+        [
+          "cargos",
+          2.44
+        ]
+      ]
+    }
+  ]
+}

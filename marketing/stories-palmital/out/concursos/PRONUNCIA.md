@@ -5,3 +5,6 @@
 - brochier-rs-2026 4 gancho: esperado "Brochier", ouvido "Curso preparatório pra você passar no concurso da Prefeitura de Broxier, 197 reais, só até 2 de fevereiro."
 - guiratinga-mt-2026 2 gancho: esperado "Guiratinga", ouvido "Vai fazer o concurso da Prefeitura de Giratinga? Veja quanto pagam alguns dos cargos."
 - guiratinga-mt-2026 5 oferta: esperado "Guiratinga", ouvido "Garanta o curso preparatório pra você passar no concurso da Prefeitura de Giratinga por 197 reais em até seis vezes. A partir de 26 de janeiro, 297 reais."
+- baia-da-traicao-pb-2026 mega oferta: esperado "Baía da Traição", ouvido "Curso preparatório pra você passar no concurso da Prefeitura de Bahia da Traição."
+- senges-pr-2026 mega oferta: esperado "Sengés", ouvido "Curso preparatório pra você passar no concurso da Prefeitura de Senजेस."
+- guiratinga-mt-2026 mega oferta: esperado "Guiratinga", ouvido "Curso preparatório pra você passar no concurso da Prefeitura de Giratinga."

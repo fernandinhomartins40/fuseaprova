@@ -1,0 +1,132 @@
+{
+  "vida": [
+    {
+      "arquivo": "audio/concursos/lagoa-santa-mg-2026/mega/voz-vida-1.wav",
+      "segundos": 4.987,
+      "texto": "Técnico em Segurança do Trabalho ganha mais de três mil reais, perto de quem você ama.",
+      "palavras": [
+        [
+          "tecnico",
+          0.04
+        ],
+        [
+          "em",
+          0.44
+        ],
+        [
+          "seguranca",
+          0.56
+        ],
+        [
+          "do",
+          1.06
+        ],
+        [
+          "trabalho",
+          1.18
+        ],
+        [
+          "ganha",
+          1.74
+        ],
+        [
+          "mais",
+          2.0
+        ],
+        [
+          "de",
+          2.22
+        ],
+        [
+          "tres",
+          2.46
+        ],
+        [
+          "mil",
+          2.82
+        ],
+        [
+          "reais",
+          3.02
+        ],
+        [
+          "perto",
+          3.78
+        ],
+        [
+          "de",
+          4.059
+        ],
+        [
+          "quem",
+          4.18
+        ],
+        [
+          "voce",
+          4.36
+        ],
+        [
+          "ama",
+          4.74
+        ]
+      ]
+    }
+  ],
+  "oferta": [
+    {
+      "arquivo": "audio/concursos/lagoa-santa-mg-2026/mega/voz-oferta-1.wav",
+      "segundos": 4.197,
+      "texto": "Curso preparatório pra você passar no concurso da Prefeitura de Lagoa Santa.",
+      "palavras": [
+        [
+          "curso",
+          0.06
+        ],
+        [
+          "preparatorio",
+          0.4
+        ],
+        [
+          "pra",
+          1.12
+        ],
+        [
+          "voce",
+          1.26
+        ],
+        [
+          "passar",
+          1.52
+        ],
+        [
+          "no",
+          1.88
+        ],
+        [
+          "concurso",
+          2.02
+        ],
+        [
+          "da",
+          2.52
+        ],
+        [
+          "prefeitura",
+          2.64
+        ],
+        [
+          "de",
+          3.24
+        ],
+        [
+          "lagoa",
+          3.34
+        ],
+        [
+          "santa",
+          3.78
+        ]
+      ]
+    }
+  ]
+}

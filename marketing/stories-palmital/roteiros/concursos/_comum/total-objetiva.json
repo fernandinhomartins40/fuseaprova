@@ -1,0 +1,61 @@
+{
+  "voz": "Qrdut83w0Cr152Yb4Xn3",
+  "nomeVoz": "Paulo",
+  "modelo": "eleven_v4",
+  "semente": 1414,
+  "ajustes": {
+    "stability": 0.45,
+    "similarity_boost": 0.8,
+    "style": 0.45,
+    "use_speaker_boost": true,
+    "speed": 1.2
+  },
+  "nomeOrigem": {
+    "wav": "audio/nome-paulo.wav",
+    "texto": "o aplicativo do Fúzi Apróva."
+  },
+  "titulo": "concursos/_comum/total-objetiva",
+  "pronuncia": {
+    "Fuse": "Fúzi",
+    "Aprova": "Apróva"
+  },
+  "falas": {
+    "fala": [
+      "São mais de trinta e sete mil questões da Objetiva no app."
+    ]
+  },
+  "legendas": {
+    "fala": [
+      [
+        [
+          "São",
+          0
+        ],
+        [
+          "mais de 37 mil",
+          1
+        ],
+        [
+          "questões",
+          7
+        ],
+        [
+          "da",
+          8
+        ],
+        [
+          "Objetiva",
+          9
+        ],
+        [
+          "no",
+          10
+        ],
+        [
+          "app.",
+          11
+        ]
+      ]
+    ]
+  }
+}

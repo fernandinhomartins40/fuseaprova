@@ -1144,3 +1144,6 @@ export const V91 = { cenas: { gancho: Gancho91, pedido: Pedido91, virada: Virada
 export const V92 = { cenas: { gancho: Gancho92, escolha: Escolha92, app: App92, oferta: Oferta92, fecho: Fecho92, marca: CenaMarcaSite }, transicoes: [luzQuente(), chicote()] };
 export const V93 = { cenas: { gancho: Gancho93, meta: Meta93, plano: Plano93, app: App93, oferta: Oferta93, fecho: Fecho93, marca: CenaMarcaSite }, transicoes: [luzQuente()] };
 export const V94 = { cenas: { gancho: Gancho94, chance: Chance94, virada: Virada94, vida: Vida94, app: App92, oferta: Oferta92, fecho: Fecho92, marca: CenaMarcaSite }, transicoes: [luzQuente(), chicote()] };
+
+// Peças reaproveitadas nos anúncios dos concursos (src/concursos/anuncio.tsx).
+export { ANO, Bokeh, CHAMPANHE, DOURADO_TEXTO, Explosao, MarDeBolas, Moeda, Numero3D, Ouro, OURO_3D, Peca as Peca3D, Placar, Poeira, Raios, Tag3D, TituloAno };

@@ -1,0 +1,39 @@
+{
+  "fala": [
+    {
+      "arquivo": "audio/concursos/chapeco-sc-2026/c-cargo/voz-fala-1.wav",
+      "segundos": 3.108,
+      "texto": "Técnico em Administração, na Prefeitura de Chapecó.",
+      "palavras": [
+        [
+          "tecnico",
+          0.06
+        ],
+        [
+          "em",
+          0.52
+        ],
+        [
+          "administracao",
+          0.66
+        ],
+        [
+          "na",
+          1.74
+        ],
+        [
+          "prefeitura",
+          1.86
+        ],
+        [
+          "de",
+          2.4
+        ],
+        [
+          "chapeco",
+          2.52
+        ]
+      ]
+    }
+  ]
+}

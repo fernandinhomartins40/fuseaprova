@@ -1,0 +1,35 @@
+{
+  "fala": [
+    {
+      "arquivo": "audio/concursos/_comum/pergunta-objetiva/voz-fala-1.wav",
+      "segundos": 2.486,
+      "texto": "Você acertaria esta questão da Objetiva?",
+      "palavras": [
+        [
+          "voce",
+          0.08
+        ],
+        [
+          "acertaria",
+          0.32
+        ],
+        [
+          "esta",
+          0.98
+        ],
+        [
+          "questao",
+          1.28
+        ],
+        [
+          "da",
+          1.68
+        ],
+        [
+          "objetiva",
+          1.78
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,128 @@
+{
+  "vida": [
+    {
+      "arquivo": "audio/concursos/sao-jorge-do-ivai-pr-2026/mega/voz-vida-1.wav",
+      "segundos": 4.761,
+      "texto": "Procurador Municipal ganha mais de dez mil reais, perto de quem você ama.",
+      "palavras": [
+        [
+          "procurador",
+          0.04
+        ],
+        [
+          "municipal",
+          0.58
+        ],
+        [
+          "ganha",
+          1.28
+        ],
+        [
+          "mais",
+          1.58
+        ],
+        [
+          "de",
+          1.84
+        ],
+        [
+          "dez",
+          2.08
+        ],
+        [
+          "mil",
+          2.44
+        ],
+        [
+          "reais",
+          2.64
+        ],
+        [
+          "perto",
+          3.46
+        ],
+        [
+          "de",
+          3.78
+        ],
+        [
+          "quem",
+          3.96
+        ],
+        [
+          "voce",
+          4.16
+        ],
+        [
+          "ama",
+          4.5
+        ]
+      ]
+    }
+  ],
+  "oferta": [
+    {
+      "arquivo": "audio/concursos/sao-jorge-do-ivai-pr-2026/mega/voz-oferta-1.wav",
+      "segundos": 4.77,
+      "texto": "Curso preparatório pra você passar no concurso da Prefeitura de São Jorge do Ivaí.",
+      "palavras": [
+        [
+          "curso",
+          0.06
+        ],
+        [
+          "preparatorio",
+          0.38
+        ],
+        [
+          "pra",
+          1.16
+        ],
+        [
+          "voce",
+          1.3
+        ],
+        [
+          "passar",
+          1.58
+        ],
+        [
+          "no",
+          1.96
+        ],
+        [
+          "concurso",
+          2.08
+        ],
+        [
+          "da",
+          2.58
+        ],
+        [
+          "prefeitura",
+          2.72
+        ],
+        [
+          "de",
+          3.34
+        ],
+        [
+          "sao",
+          3.56
+        ],
+        [
+          "jorge",
+          3.86
+        ],
+        [
+          "do",
+          4.22
+        ],
+        [
+          "ivai",
+          4.34
+        ]
+      ]
+    }
+  ]
+}

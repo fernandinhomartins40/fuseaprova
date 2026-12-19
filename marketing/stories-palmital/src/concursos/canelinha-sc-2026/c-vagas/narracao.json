@@ -1,0 +1,43 @@
+{
+  "fala": [
+    {
+      "arquivo": "audio/concursos/canelinha-sc-2026/c-vagas/voz-fala-1.wav",
+      "segundos": 2.87,
+      "texto": "São vinte e sete vagas em dezoito cargos.",
+      "palavras": [
+        [
+          "sao",
+          0.1
+        ],
+        [
+          "vinte",
+          0.38
+        ],
+        [
+          "e",
+          0.62
+        ],
+        [
+          "sete",
+          0.74
+        ],
+        [
+          "vagas",
+          1.08
+        ],
+        [
+          "em",
+          1.5
+        ],
+        [
+          "dezoito",
+          1.64
+        ],
+        [
+          "cargos",
+          2.26
+        ]
+      ]
+    }
+  ]
+}

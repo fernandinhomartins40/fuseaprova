@@ -1,0 +1,120 @@
+{
+  "voz": "Qrdut83w0Cr152Yb4Xn3",
+  "nomeVoz": "Paulo",
+  "modelo": "eleven_v4",
+  "semente": 1414,
+  "ajustes": {
+    "stability": 0.45,
+    "similarity_boost": 0.8,
+    "style": 0.45,
+    "use_speaker_boost": true,
+    "speed": 1.2
+  },
+  "nomeOrigem": {
+    "wav": "audio/nome-paulo.wav",
+    "texto": "o aplicativo do Fúzi Apróva."
+  },
+  "titulo": "pinhais-pr-2026-edital-003 · mega",
+  "pronuncia": {
+    "Fuse": "Fúzi",
+    "Aprova": "Apróva"
+  },
+  "falas": {
+    "vida": [
+      "Assistente Administrativo ganha mais de três mil reais, perto de quem você ama."
+    ],
+    "oferta": [
+      "Curso preparatório pra você passar no concurso da Prefeitura de Pinhais."
+    ]
+  },
+  "legendas": {
+    "vida": [
+      [
+        [
+          "Assistente",
+          0
+        ],
+        [
+          "Administrativo",
+          1
+        ],
+        [
+          "ganha",
+          2
+        ],
+        [
+          "R$ 3.038,53,",
+          3
+        ],
+        [
+          "perto",
+          8
+        ],
+        [
+          "de",
+          9
+        ],
+        [
+          "quem",
+          10
+        ],
+        [
+          "você",
+          11
+        ],
+        [
+          "ama.",
+          12
+        ]
+      ]
+    ],
+    "oferta": [
+      [
+        [
+          "Curso",
+          0
+        ],
+        [
+          "preparatório",
+          1
+        ],
+        [
+          "pra",
+          2
+        ],
+        [
+          "você",
+          3
+        ],
+        [
+          "passar",
+          4
+        ],
+        [
+          "no",
+          5
+        ],
+        [
+          "concurso",
+          6
+        ],
+        [
+          "da",
+          7
+        ],
+        [
+          "Prefeitura",
+          8
+        ],
+        [
+          "de",
+          9
+        ],
+        [
+          "Pinhais.",
+          10
+        ]
+      ]
+    ]
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "fala": [
+    {
+      "arquivo": "audio/concursos/_comum/letra-A/voz-fala-1.wav",
+      "segundos": 2.124,
+      "texto": "Resposta certa: letra A.",
+      "palavras": [
+        [
+          "resposta",
+          0.06
+        ],
+        [
+          "certa",
+          0.64
+        ],
+        [
+          "letra",
+          1.36
+        ],
+        [
+          "a",
+          1.8
+        ]
+      ]
+    }
+  ]
+}

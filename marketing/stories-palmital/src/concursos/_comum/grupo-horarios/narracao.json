@@ -1,0 +1,55 @@
+{
+  "fala": [
+    {
+      "arquivo": "audio/concursos/_comum/grupo-horarios/voz-fala-1.wav",
+      "segundos": 4.32,
+      "texto": "Todo dia às oito, a questão. Às vinte, a resposta comentada.",
+      "palavras": [
+        [
+          "todo",
+          0.04
+        ],
+        [
+          "dia",
+          0.34
+        ],
+        [
+          "as",
+          0.56
+        ],
+        [
+          "oito",
+          0.8
+        ],
+        [
+          "a",
+          1.26
+        ],
+        [
+          "questao",
+          1.34
+        ],
+        [
+          "as",
+          2.22
+        ],
+        [
+          "vinte",
+          2.42
+        ],
+        [
+          "a",
+          2.96
+        ],
+        [
+          "resposta",
+          3.04
+        ],
+        [
+          "comentada",
+          3.64
+        ]
+      ]
+    }
+  ]
+}

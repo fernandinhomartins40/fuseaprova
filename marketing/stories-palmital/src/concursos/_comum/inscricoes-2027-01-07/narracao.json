@@ -1,0 +1,47 @@
+{
+  "fala": [
+    {
+      "arquivo": "audio/concursos/_comum/inscricoes-2027-01-07/voz-fala-1.wav",
+      "segundos": 3.425,
+      "texto": "Inscrições até sete de janeiro. Você já se inscreveu?",
+      "palavras": [
+        [
+          "inscricoes",
+          0.08
+        ],
+        [
+          "ate",
+          0.76
+        ],
+        [
+          "sete",
+          1.12
+        ],
+        [
+          "de",
+          1.44
+        ],
+        [
+          "janeiro",
+          1.56
+        ],
+        [
+          "voce",
+          2.38
+        ],
+        [
+          "ja",
+          2.62
+        ],
+        [
+          "se",
+          2.74
+        ],
+        [
+          "inscreveu",
+          2.82
+        ]
+      ]
+    }
+  ]
+}

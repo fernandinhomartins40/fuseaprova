@@ -1,0 +1,51 @@
+{
+  "fala": [
+    {
+      "arquivo": "audio/concursos/canelinha-sc-2026/c-salario/voz-fala-1.wav",
+      "segundos": 3.537,
+      "texto": "Mais de três mil reais por mês, com ensino fundamental.",
+      "palavras": [
+        [
+          "mais",
+          0.12
+        ],
+        [
+          "de",
+          0.38
+        ],
+        [
+          "tres",
+          0.62
+        ],
+        [
+          "mil",
+          1.06
+        ],
+        [
+          "reais",
+          1.3
+        ],
+        [
+          "por",
+          1.66
+        ],
+        [
+          "mes",
+          1.88
+        ],
+        [
+          "com",
+          2.4
+        ],
+        [
+          "ensino",
+          2.52
+        ],
+        [
+          "fundamental",
+          2.86
+        ]
+      ]
+    }
+  ]
+}

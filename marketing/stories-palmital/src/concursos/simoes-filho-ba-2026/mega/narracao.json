@@ -1,0 +1,128 @@
+{
+  "vida": [
+    {
+      "arquivo": "audio/concursos/simoes-filho-ba-2026/mega/voz-vida-1.wav",
+      "segundos": 5.115,
+      "texto": "Auditor de Controle Interno ganha mais de três mil reais, perto de quem você ama.",
+      "palavras": [
+        [
+          "auditor",
+          0.06
+        ],
+        [
+          "de",
+          0.52
+        ],
+        [
+          "controle",
+          0.66
+        ],
+        [
+          "interno",
+          1.06
+        ],
+        [
+          "ganha",
+          1.6
+        ],
+        [
+          "mais",
+          1.88
+        ],
+        [
+          "de",
+          2.12
+        ],
+        [
+          "tres",
+          2.36
+        ],
+        [
+          "mil",
+          2.8
+        ],
+        [
+          "reais",
+          3.0
+        ],
+        [
+          "perto",
+          3.8
+        ],
+        [
+          "de",
+          4.12
+        ],
+        [
+          "quem",
+          4.28
+        ],
+        [
+          "voce",
+          4.48
+        ],
+        [
+          "ama",
+          4.84
+        ]
+      ]
+    }
+  ],
+  "oferta": [
+    {
+      "arquivo": "audio/concursos/simoes-filho-ba-2026/mega/voz-oferta-1.wav",
+      "segundos": 4.071,
+      "texto": "Curso preparatório pra você passar no concurso da Câmara de Simões Filho.",
+      "palavras": [
+        [
+          "curso",
+          0.06
+        ],
+        [
+          "preparatorio",
+          0.38
+        ],
+        [
+          "pra",
+          1.12
+        ],
+        [
+          "voce",
+          1.26
+        ],
+        [
+          "passar",
+          1.52
+        ],
+        [
+          "no",
+          1.88
+        ],
+        [
+          "concurso",
+          2.02
+        ],
+        [
+          "da",
+          2.52
+        ],
+        [
+          "camara",
+          2.78
+        ],
+        [
+          "de",
+          3.14
+        ],
+        [
+          "simoes",
+          3.26
+        ],
+        [
+          "filho",
+          3.72
+        ]
+      ]
+    }
+  ]
+}

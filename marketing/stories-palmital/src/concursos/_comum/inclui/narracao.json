@@ -1,0 +1,47 @@
+{
+  "fala": [
+    {
+      "arquivo": "audio/concursos/_comum/inclui/voz-fala-1.wav",
+      "segundos": 3.276,
+      "texto": "Questões da banca, simulado e a trilha do cargo.",
+      "palavras": [
+        [
+          "questoes",
+          0.04
+        ],
+        [
+          "da",
+          0.48
+        ],
+        [
+          "banca",
+          0.64
+        ],
+        [
+          "simulado",
+          1.32
+        ],
+        [
+          "e",
+          2.12
+        ],
+        [
+          "a",
+          2.22
+        ],
+        [
+          "trilha",
+          2.42
+        ],
+        [
+          "do",
+          2.72
+        ],
+        [
+          "cargo",
+          2.86
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,124 @@
+{
+  "vida": [
+    {
+      "arquivo": "audio/concursos/riqueza-sc-2026-ps/mega/voz-vida-1.wav",
+      "segundos": 4.703,
+      "texto": "Técnico em Enfermagem ganha mais de três mil reais, perto de quem você ama.",
+      "palavras": [
+        [
+          "tecnico",
+          0.06
+        ],
+        [
+          "em",
+          0.52
+        ],
+        [
+          "enfermagem",
+          0.62
+        ],
+        [
+          "ganha",
+          1.34
+        ],
+        [
+          "mais",
+          1.6
+        ],
+        [
+          "de",
+          1.82
+        ],
+        [
+          "tres",
+          2.08
+        ],
+        [
+          "mil",
+          2.48
+        ],
+        [
+          "reais",
+          2.68
+        ],
+        [
+          "perto",
+          3.46
+        ],
+        [
+          "de",
+          3.74
+        ],
+        [
+          "quem",
+          3.88
+        ],
+        [
+          "voce",
+          4.059
+        ],
+        [
+          "ama",
+          4.44
+        ]
+      ]
+    }
+  ],
+  "oferta": [
+    {
+      "arquivo": "audio/concursos/riqueza-sc-2026-ps/mega/voz-oferta-1.wav",
+      "segundos": 4.66,
+      "texto": "Curso preparatório pra você passar no processo seletivo da Prefeitura de Riqueza.",
+      "palavras": [
+        [
+          "curso",
+          0.06
+        ],
+        [
+          "preparatorio",
+          0.4
+        ],
+        [
+          "pra",
+          1.18
+        ],
+        [
+          "voce",
+          1.32
+        ],
+        [
+          "passar",
+          1.58
+        ],
+        [
+          "no",
+          2.0
+        ],
+        [
+          "processo",
+          2.12
+        ],
+        [
+          "seletivo",
+          2.62
+        ],
+        [
+          "da",
+          3.2
+        ],
+        [
+          "prefeitura",
+          3.34
+        ],
+        [
+          "de",
+          3.98
+        ],
+        [
+          "riqueza",
+          4.08
+        ]
+      ]
+    }
+  ]
+}

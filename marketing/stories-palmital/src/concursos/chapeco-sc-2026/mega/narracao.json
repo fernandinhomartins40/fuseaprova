@@ -1,0 +1,120 @@
+{
+  "vida": [
+    {
+      "arquivo": "audio/concursos/chapeco-sc-2026/mega/voz-vida-1.wav",
+      "segundos": 4.929,
+      "texto": "Técnico em Administração ganha mais de cinco mil reais, perto de quem você ama.",
+      "palavras": [
+        [
+          "tecnico",
+          0.04
+        ],
+        [
+          "em",
+          0.52
+        ],
+        [
+          "administracao",
+          0.64
+        ],
+        [
+          "ganha",
+          1.6
+        ],
+        [
+          "mais",
+          1.88
+        ],
+        [
+          "de",
+          2.12
+        ],
+        [
+          "cinco",
+          2.4
+        ],
+        [
+          "mil",
+          2.76
+        ],
+        [
+          "reais",
+          2.98
+        ],
+        [
+          "perto",
+          3.72
+        ],
+        [
+          "de",
+          4.0
+        ],
+        [
+          "quem",
+          4.12
+        ],
+        [
+          "voce",
+          4.28
+        ],
+        [
+          "ama",
+          4.66
+        ]
+      ]
+    }
+  ],
+  "oferta": [
+    {
+      "arquivo": "audio/concursos/chapeco-sc-2026/mega/voz-oferta-1.wav",
+      "segundos": 4.036,
+      "texto": "Curso preparatório pra você passar no concurso da Prefeitura de Chapecó.",
+      "palavras": [
+        [
+          "curso",
+          0.06
+        ],
+        [
+          "preparatorio",
+          0.4
+        ],
+        [
+          "pra",
+          1.16
+        ],
+        [
+          "voce",
+          1.32
+        ],
+        [
+          "passar",
+          1.58
+        ],
+        [
+          "no",
+          1.9
+        ],
+        [
+          "concurso",
+          2.02
+        ],
+        [
+          "da",
+          2.54
+        ],
+        [
+          "prefeitura",
+          2.66
+        ],
+        [
+          "de",
+          3.28
+        ],
+        [
+          "chapeco",
+          3.42
+        ]
+      ]
+    }
+  ]
+}

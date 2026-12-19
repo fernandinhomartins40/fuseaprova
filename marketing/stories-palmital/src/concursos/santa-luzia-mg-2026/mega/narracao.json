@@ -1,0 +1,120 @@
+{
+  "vida": [
+    {
+      "arquivo": "audio/concursos/santa-luzia-mg-2026/mega/voz-vida-1.wav",
+      "segundos": 4.493,
+      "texto": "Técnico Agrícola ganha mais de três mil reais, perto de quem você ama.",
+      "palavras": [
+        [
+          "tecnico",
+          0.04
+        ],
+        [
+          "agricola",
+          0.5
+        ],
+        [
+          "ganha",
+          1.06
+        ],
+        [
+          "mais",
+          1.36
+        ],
+        [
+          "de",
+          1.58
+        ],
+        [
+          "tres",
+          1.82
+        ],
+        [
+          "mil",
+          2.2
+        ],
+        [
+          "reais",
+          2.42
+        ],
+        [
+          "perto",
+          3.22
+        ],
+        [
+          "de",
+          3.5
+        ],
+        [
+          "quem",
+          3.66
+        ],
+        [
+          "voce",
+          3.86
+        ],
+        [
+          "ama",
+          4.22
+        ]
+      ]
+    }
+  ],
+  "oferta": [
+    {
+      "arquivo": "audio/concursos/santa-luzia-mg-2026/mega/voz-oferta-1.wav",
+      "segundos": 4.188,
+      "texto": "Curso preparatório pra você passar no concurso da Prefeitura de Santa Luzia.",
+      "palavras": [
+        [
+          "curso",
+          0.06
+        ],
+        [
+          "preparatorio",
+          0.4
+        ],
+        [
+          "pra",
+          1.12
+        ],
+        [
+          "voce",
+          1.26
+        ],
+        [
+          "passar",
+          1.52
+        ],
+        [
+          "no",
+          1.88
+        ],
+        [
+          "concurso",
+          2.02
+        ],
+        [
+          "da",
+          2.5
+        ],
+        [
+          "prefeitura",
+          2.62
+        ],
+        [
+          "de",
+          3.18
+        ],
+        [
+          "santa",
+          3.42
+        ],
+        [
+          "luzia",
+          3.7
+        ]
+      ]
+    }
+  ]
+}

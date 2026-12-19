@@ -1,0 +1,136 @@
+{
+  "vida": [
+    {
+      "arquivo": "audio/concursos/braco-do-trombudo-sc-2026/mega/voz-vida-1.wav",
+      "segundos": 5.177,
+      "texto": "Fiscal de Obras e Posturas ganha mais de quatro mil reais, perto de quem você ama.",
+      "palavras": [
+        [
+          "fiscal",
+          0.06
+        ],
+        [
+          "de",
+          0.48
+        ],
+        [
+          "obras",
+          0.66
+        ],
+        [
+          "e",
+          0.96
+        ],
+        [
+          "posturas",
+          1.08
+        ],
+        [
+          "ganha",
+          1.72
+        ],
+        [
+          "mais",
+          2.0
+        ],
+        [
+          "de",
+          2.24
+        ],
+        [
+          "quatro",
+          2.5
+        ],
+        [
+          "mil",
+          2.96
+        ],
+        [
+          "reais",
+          3.16
+        ],
+        [
+          "perto",
+          3.94
+        ],
+        [
+          "de",
+          4.26
+        ],
+        [
+          "quem",
+          4.38
+        ],
+        [
+          "voce",
+          4.56
+        ],
+        [
+          "ama",
+          4.92
+        ]
+      ]
+    }
+  ],
+  "oferta": [
+    {
+      "arquivo": "audio/concursos/braco-do-trombudo-sc-2026/mega/voz-oferta-1.wav",
+      "segundos": 4.6,
+      "texto": "Curso preparatório pra você passar no concurso da Prefeitura de Braço do Trombudo.",
+      "palavras": [
+        [
+          "curso",
+          0.06
+        ],
+        [
+          "preparatorio",
+          0.4
+        ],
+        [
+          "pra",
+          1.18
+        ],
+        [
+          "voce",
+          1.32
+        ],
+        [
+          "passar",
+          1.58
+        ],
+        [
+          "no",
+          1.9
+        ],
+        [
+          "concurso",
+          2.02
+        ],
+        [
+          "da",
+          2.54
+        ],
+        [
+          "prefeitura",
+          2.68
+        ],
+        [
+          "de",
+          3.34
+        ],
+        [
+          "braco",
+          3.52
+        ],
+        [
+          "do",
+          3.86
+        ],
+        [
+          "trombudo",
+          4.0
+        ]
+      ]
+    }
+  ]
+}

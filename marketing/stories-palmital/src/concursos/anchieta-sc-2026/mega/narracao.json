@@ -1,0 +1,132 @@
+{
+  "vida": [
+    {
+      "arquivo": "audio/concursos/anchieta-sc-2026/mega/voz-vida-1.wav",
+      "segundos": 4.923,
+      "texto": "Professor de Arte ganha mais de dois mil e quinhentos reais, perto de quem você ama.",
+      "palavras": [
+        [
+          "professor",
+          0.04
+        ],
+        [
+          "de",
+          0.54
+        ],
+        [
+          "arte",
+          0.7
+        ],
+        [
+          "ganha",
+          1.06
+        ],
+        [
+          "mais",
+          1.34
+        ],
+        [
+          "de",
+          1.56
+        ],
+        [
+          "dois",
+          1.72
+        ],
+        [
+          "mil",
+          2.06
+        ],
+        [
+          "e",
+          2.22
+        ],
+        [
+          "quinhentos",
+          2.32
+        ],
+        [
+          "reais",
+          2.86
+        ],
+        [
+          "perto",
+          3.64
+        ],
+        [
+          "de",
+          3.94
+        ],
+        [
+          "quem",
+          4.1
+        ],
+        [
+          "voce",
+          4.28
+        ],
+        [
+          "ama",
+          4.66
+        ]
+      ]
+    }
+  ],
+  "oferta": [
+    {
+      "arquivo": "audio/concursos/anchieta-sc-2026/mega/voz-oferta-1.wav",
+      "segundos": 4.736,
+      "texto": "Curso preparatório pra você passar no processo seletivo da Prefeitura de Anchieta.",
+      "palavras": [
+        [
+          "curso",
+          0.04
+        ],
+        [
+          "preparatorio",
+          0.4
+        ],
+        [
+          "pra",
+          1.18
+        ],
+        [
+          "voce",
+          1.32
+        ],
+        [
+          "passar",
+          1.58
+        ],
+        [
+          "no",
+          1.94
+        ],
+        [
+          "processo",
+          2.06
+        ],
+        [
+          "seletivo",
+          2.58
+        ],
+        [
+          "da",
+          3.14
+        ],
+        [
+          "prefeitura",
+          3.32
+        ],
+        [
+          "de",
+          3.98
+        ],
+        [
+          "anchieta",
+          4.059
+        ]
+      ]
+    }
+  ]
+}

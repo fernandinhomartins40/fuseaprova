@@ -1,0 +1,120 @@
+{
+  "vida": [
+    {
+      "arquivo": "audio/concursos/pinhais-pr-2026/mega/voz-vida-1.wav",
+      "segundos": 4.79,
+      "texto": "Técnico em Informática ganha mais de cinco mil reais, perto de quem você ama.",
+      "palavras": [
+        [
+          "tecnico",
+          0.06
+        ],
+        [
+          "em",
+          0.5
+        ],
+        [
+          "informatica",
+          0.6
+        ],
+        [
+          "ganha",
+          1.38
+        ],
+        [
+          "mais",
+          1.64
+        ],
+        [
+          "de",
+          1.88
+        ],
+        [
+          "cinco",
+          2.16
+        ],
+        [
+          "mil",
+          2.54
+        ],
+        [
+          "reais",
+          2.72
+        ],
+        [
+          "perto",
+          3.48
+        ],
+        [
+          "de",
+          3.78
+        ],
+        [
+          "quem",
+          3.96
+        ],
+        [
+          "voce",
+          4.16
+        ],
+        [
+          "ama",
+          4.52
+        ]
+      ]
+    }
+  ],
+  "oferta": [
+    {
+      "arquivo": "audio/concursos/pinhais-pr-2026/mega/voz-oferta-1.wav",
+      "segundos": 4.113,
+      "texto": "Curso preparatório pra você passar no concurso da Prefeitura de Pinhais.",
+      "palavras": [
+        [
+          "curso",
+          0.06
+        ],
+        [
+          "preparatorio",
+          0.4
+        ],
+        [
+          "pra",
+          1.18
+        ],
+        [
+          "voce",
+          1.32
+        ],
+        [
+          "passar",
+          1.58
+        ],
+        [
+          "no",
+          1.88
+        ],
+        [
+          "concurso",
+          2.02
+        ],
+        [
+          "da",
+          2.54
+        ],
+        [
+          "prefeitura",
+          2.7
+        ],
+        [
+          "de",
+          3.34
+        ],
+        [
+          "pinhais",
+          3.5
+        ]
+      ]
+    }
+  ]
+}

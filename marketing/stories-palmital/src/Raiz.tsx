@@ -107,6 +107,7 @@ import * as videoaula2 from './videoaula2';
 import { videoaulas } from './videoaula/registro.gerado';
 import amostra from './concursos/amostra.gerado.json';
 import { linhaMolde, PropsMolde, VideoMolde } from './concursos/molde';
+import { linhaAnuncio, PropsAnuncio, VideoAnuncio } from './concursos/anuncio';
 
 const videos = [
   { id: 'v1', ...v1 },
@@ -230,6 +231,17 @@ export const Raiz: React.FC = () => (
         height={ALTURA}
       />
     ))}
+    {/* anúncios curtos e Mega dos concursos: scripts/anuncio.py (tipo + dados + narração por props) */}
+    <Composition
+      id="anuncio"
+      component={(p: PropsAnuncio) => (p.dados ? <VideoAnuncio {...p} /> : null)}
+      defaultProps={((amostra as Record<string, unknown>).anuncio ?? { tipo: 'mega', dados: null, narracao: {}, legendas: {} }) as PropsAnuncio}
+      calculateMetadata={({ props }) => ({ durationInFrames: props.dados ? linhaAnuncio(props).duracao : 30 })}
+      durationInFrames={30}
+      fps={FPS}
+      width={LARGURA}
+      height={ALTURA}
+    />
     <Composition id="respdia" component={RespostaDia} calculateMetadata={metaResposta} defaultProps={{ n: 0 }} durationInFrames={900} fps={FPS} width={LARGURA} height={ALTURA} />
     <Composition id="resultado-sorteio" component={ResultadoSorteio} durationInFrames={DURACAO_RESULTADO} fps={FPS} width={LARGURA} height={ALTURA} />
     <Still id="arte-feed" component={Arte} width={1080} height={1350} />

@@ -1,0 +1,128 @@
+{
+  "vida": [
+    {
+      "arquivo": "audio/concursos/lajeado-grande-sc-2026-ps/mega/voz-vida-1.wav",
+      "segundos": 4.506,
+      "texto": "Professor de Arte ganha mais de cinco mil reais, perto de quem você ama.",
+      "palavras": [
+        [
+          "professor",
+          0.04
+        ],
+        [
+          "de",
+          0.54
+        ],
+        [
+          "arte",
+          0.72
+        ],
+        [
+          "ganha",
+          1.08
+        ],
+        [
+          "mais",
+          1.36
+        ],
+        [
+          "de",
+          1.58
+        ],
+        [
+          "cinco",
+          1.86
+        ],
+        [
+          "mil",
+          2.28
+        ],
+        [
+          "reais",
+          2.5
+        ],
+        [
+          "perto",
+          3.28
+        ],
+        [
+          "de",
+          3.56
+        ],
+        [
+          "quem",
+          3.7
+        ],
+        [
+          "voce",
+          3.9
+        ],
+        [
+          "ama",
+          4.24
+        ]
+      ]
+    }
+  ],
+  "oferta": [
+    {
+      "arquivo": "audio/concursos/lajeado-grande-sc-2026-ps/mega/voz-oferta-1.wav",
+      "segundos": 5.068,
+      "texto": "Curso preparatório pra você passar no processo seletivo da Prefeitura de Lajeado Grande.",
+      "palavras": [
+        [
+          "curso",
+          0.06
+        ],
+        [
+          "preparatorio",
+          0.4
+        ],
+        [
+          "pra",
+          1.14
+        ],
+        [
+          "voce",
+          1.28
+        ],
+        [
+          "passar",
+          1.54
+        ],
+        [
+          "no",
+          1.9
+        ],
+        [
+          "processo",
+          2.02
+        ],
+        [
+          "seletivo",
+          2.54
+        ],
+        [
+          "da",
+          3.08
+        ],
+        [
+          "prefeitura",
+          3.22
+        ],
+        [
+          "de",
+          3.84
+        ],
+        [
+          "lajeado",
+          4.0
+        ],
+        [
+          "grande",
+          4.62
+        ]
+      ]
+    }
+  ]
+}

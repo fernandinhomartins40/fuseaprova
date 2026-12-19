@@ -1,0 +1,132 @@
+{
+  "vida": [
+    {
+      "arquivo": "audio/concursos/itapema-sc-2026/mega/voz-vida-1.wav",
+      "segundos": 5.483,
+      "texto": "Técnico em Proteção e Defesa Civil ganha mais de três mil reais, perto de quem você ama.",
+      "palavras": [
+        [
+          "tecnico",
+          0.06
+        ],
+        [
+          "em",
+          0.5
+        ],
+        [
+          "protecao",
+          0.6
+        ],
+        [
+          "e",
+          1.16
+        ],
+        [
+          "defesa",
+          1.24
+        ],
+        [
+          "civil",
+          1.68
+        ],
+        [
+          "ganha",
+          2.18
+        ],
+        [
+          "mais",
+          2.46
+        ],
+        [
+          "de",
+          2.68
+        ],
+        [
+          "tres",
+          2.94
+        ],
+        [
+          "mil",
+          3.32
+        ],
+        [
+          "reais",
+          3.52
+        ],
+        [
+          "perto",
+          4.3
+        ],
+        [
+          "de",
+          4.58
+        ],
+        [
+          "quem",
+          4.7
+        ],
+        [
+          "voce",
+          4.86
+        ],
+        [
+          "ama",
+          5.22
+        ]
+      ]
+    }
+  ],
+  "oferta": [
+    {
+      "arquivo": "audio/concursos/itapema-sc-2026/mega/voz-oferta-1.wav",
+      "segundos": 4.086,
+      "texto": "Curso preparatório pra você passar no concurso da Prefeitura de Itapema.",
+      "palavras": [
+        [
+          "curso",
+          0.06
+        ],
+        [
+          "preparatorio",
+          0.4
+        ],
+        [
+          "pra",
+          1.18
+        ],
+        [
+          "voce",
+          1.32
+        ],
+        [
+          "passar",
+          1.56
+        ],
+        [
+          "no",
+          1.9
+        ],
+        [
+          "concurso",
+          2.02
+        ],
+        [
+          "da",
+          2.54
+        ],
+        [
+          "prefeitura",
+          2.66
+        ],
+        [
+          "de",
+          3.3
+        ],
+        [
+          "itapema",
+          3.4
+        ]
+      ]
+    }
+  ]
+}

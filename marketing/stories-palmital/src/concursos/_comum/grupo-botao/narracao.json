@@ -1,0 +1,39 @@
+{
+  "fala": [
+    {
+      "arquivo": "audio/concursos/_comum/grupo-botao/voz-fala-1.wav",
+      "segundos": 1.971,
+      "texto": "Toque no botão e entre no grupo.",
+      "palavras": [
+        [
+          "toque",
+          0.04
+        ],
+        [
+          "no",
+          0.32
+        ],
+        [
+          "botao",
+          0.42
+        ],
+        [
+          "e",
+          1.02
+        ],
+        [
+          "entre",
+          1.18
+        ],
+        [
+          "no",
+          1.46
+        ],
+        [
+          "grupo",
+          1.58
+        ]
+      ]
+    }
+  ]
+}

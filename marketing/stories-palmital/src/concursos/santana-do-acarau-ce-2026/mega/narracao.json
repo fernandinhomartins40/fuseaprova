@@ -1,0 +1,128 @@
+{
+  "vida": [
+    {
+      "arquivo": "audio/concursos/santana-do-acarau-ce-2026/mega/voz-vida-1.wav",
+      "segundos": 4.707,
+      "texto": "Técnico de Enfermagem ganha mais de três mil reais, perto de quem você ama.",
+      "palavras": [
+        [
+          "tecnico",
+          0.04
+        ],
+        [
+          "de",
+          0.48
+        ],
+        [
+          "enfermagem",
+          0.56
+        ],
+        [
+          "ganha",
+          1.28
+        ],
+        [
+          "mais",
+          1.56
+        ],
+        [
+          "de",
+          1.8
+        ],
+        [
+          "tres",
+          2.04
+        ],
+        [
+          "mil",
+          2.46
+        ],
+        [
+          "reais",
+          2.66
+        ],
+        [
+          "perto",
+          3.46
+        ],
+        [
+          "de",
+          3.74
+        ],
+        [
+          "quem",
+          3.88
+        ],
+        [
+          "voce",
+          4.059
+        ],
+        [
+          "ama",
+          4.44
+        ]
+      ]
+    }
+  ],
+  "oferta": [
+    {
+      "arquivo": "audio/concursos/santana-do-acarau-ce-2026/mega/voz-oferta-1.wav",
+      "segundos": 4.527,
+      "texto": "Curso preparatório pra você passar no concurso da Prefeitura de Santana do Acaraú.",
+      "palavras": [
+        [
+          "curso",
+          0.06
+        ],
+        [
+          "preparatorio",
+          0.4
+        ],
+        [
+          "pra",
+          1.14
+        ],
+        [
+          "voce",
+          1.28
+        ],
+        [
+          "passar",
+          1.52
+        ],
+        [
+          "no",
+          1.88
+        ],
+        [
+          "concurso",
+          2.0
+        ],
+        [
+          "da",
+          2.5
+        ],
+        [
+          "prefeitura",
+          2.64
+        ],
+        [
+          "de",
+          3.22
+        ],
+        [
+          "santana",
+          3.38
+        ],
+        [
+          "do",
+          3.88
+        ],
+        [
+          "acarau",
+          3.96
+        ]
+      ]
+    }
+  ]
+}

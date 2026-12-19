@@ -1,0 +1,96 @@
+{
+  "vida": [
+    {
+      "arquivo": "audio/concursos/vargem-sc-2026/mega/voz-vida-1.wav",
+      "segundos": 3.138,
+      "texto": "Salário todo mês, perto de quem você ama.",
+      "palavras": [
+        [
+          "salario",
+          0.12
+        ],
+        [
+          "todo",
+          0.76
+        ],
+        [
+          "mes",
+          1.06
+        ],
+        [
+          "perto",
+          1.72
+        ],
+        [
+          "de",
+          2.02
+        ],
+        [
+          "quem",
+          2.24
+        ],
+        [
+          "voce",
+          2.46
+        ],
+        [
+          "ama",
+          2.86
+        ]
+      ]
+    }
+  ],
+  "oferta": [
+    {
+      "arquivo": "audio/concursos/vargem-sc-2026/mega/voz-oferta-1.wav",
+      "segundos": 3.935,
+      "texto": "Curso preparatório pra você passar no concurso da Prefeitura de Vargem.",
+      "palavras": [
+        [
+          "curso",
+          0.06
+        ],
+        [
+          "preparatorio",
+          0.4
+        ],
+        [
+          "pra",
+          1.18
+        ],
+        [
+          "voce",
+          1.32
+        ],
+        [
+          "passar",
+          1.58
+        ],
+        [
+          "no",
+          1.88
+        ],
+        [
+          "concurso",
+          2.02
+        ],
+        [
+          "da",
+          2.54
+        ],
+        [
+          "prefeitura",
+          2.7
+        ],
+        [
+          "de",
+          3.34
+        ],
+        [
+          "vargem",
+          3.5
+        ]
+      ]
+    }
+  ]
+}

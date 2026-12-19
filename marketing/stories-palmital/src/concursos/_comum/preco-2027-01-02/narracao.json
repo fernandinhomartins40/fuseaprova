@@ -1,0 +1,79 @@
+{
+  "fala": [
+    {
+      "arquivo": "audio/concursos/_comum/preco-2027-01-02/voz-fala-1.wav",
+      "segundos": 5.613,
+      "texto": "Cento e noventa e sete reais só até dois de janeiro. Depois, duzentos e noventa e sete.",
+      "palavras": [
+        [
+          "cento",
+          0.12
+        ],
+        [
+          "e",
+          0.34
+        ],
+        [
+          "noventa",
+          0.4
+        ],
+        [
+          "e",
+          0.72
+        ],
+        [
+          "sete",
+          0.84
+        ],
+        [
+          "reais",
+          1.16
+        ],
+        [
+          "so",
+          1.82
+        ],
+        [
+          "ate",
+          2.02
+        ],
+        [
+          "dois",
+          2.34
+        ],
+        [
+          "de",
+          2.6
+        ],
+        [
+          "janeiro",
+          2.74
+        ],
+        [
+          "depois",
+          3.48
+        ],
+        [
+          "duzentos",
+          4.18
+        ],
+        [
+          "e",
+          4.74
+        ],
+        [
+          "noventa",
+          4.8
+        ],
+        [
+          "e",
+          5.12
+        ],
+        [
+          "sete",
+          5.24
+        ]
+      ]
+    }
+  ]
+}

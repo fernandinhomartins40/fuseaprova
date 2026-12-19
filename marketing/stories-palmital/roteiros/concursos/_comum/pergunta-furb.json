@@ -1,0 +1,57 @@
+{
+  "voz": "Qrdut83w0Cr152Yb4Xn3",
+  "nomeVoz": "Paulo",
+  "modelo": "eleven_v4",
+  "semente": 1414,
+  "ajustes": {
+    "stability": 0.45,
+    "similarity_boost": 0.8,
+    "style": 0.45,
+    "use_speaker_boost": true,
+    "speed": 1.2
+  },
+  "nomeOrigem": {
+    "wav": "audio/nome-paulo.wav",
+    "texto": "o aplicativo do Fúzi Apróva."
+  },
+  "titulo": "concursos/_comum/pergunta-furb",
+  "pronuncia": {
+    "Fuse": "Fúzi",
+    "Aprova": "Apróva"
+  },
+  "falas": {
+    "fala": [
+      "Você acertaria esta questão da Fúrbi?"
+    ]
+  },
+  "legendas": {
+    "fala": [
+      [
+        [
+          "Você",
+          0
+        ],
+        [
+          "acertaria",
+          1
+        ],
+        [
+          "esta",
+          2
+        ],
+        [
+          "questão",
+          3
+        ],
+        [
+          "da",
+          4
+        ],
+        [
+          "FURB?",
+          5
+        ]
+      ]
+    ]
+  }
+}

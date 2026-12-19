@@ -1,0 +1,116 @@
+{
+  "voz": "Qrdut83w0Cr152Yb4Xn3",
+  "nomeVoz": "Paulo",
+  "modelo": "eleven_v4",
+  "semente": 1414,
+  "ajustes": {
+    "stability": 0.45,
+    "similarity_boost": 0.8,
+    "style": 0.45,
+    "use_speaker_boost": true,
+    "speed": 1.2
+  },
+  "nomeOrigem": {
+    "wav": "audio/nome-paulo.wav",
+    "texto": "o aplicativo do Fúzi Apróva."
+  },
+  "titulo": "tapes-rs-2026 · mega",
+  "pronuncia": {
+    "Fuse": "Fúzi",
+    "Aprova": "Apróva"
+  },
+  "falas": {
+    "vida": [
+      "Contador ganha mais de sete mil reais, perto de quem você ama."
+    ],
+    "oferta": [
+      "Curso preparatório pra você passar no concurso da Prefeitura de Tapes."
+    ]
+  },
+  "legendas": {
+    "vida": [
+      [
+        [
+          "Contador",
+          0
+        ],
+        [
+          "ganha",
+          1
+        ],
+        [
+          "R$ 7.200,16,",
+          2
+        ],
+        [
+          "perto",
+          7
+        ],
+        [
+          "de",
+          8
+        ],
+        [
+          "quem",
+          9
+        ],
+        [
+          "você",
+          10
+        ],
+        [
+          "ama.",
+          11
+        ]
+      ]
+    ],
+    "oferta": [
+      [
+        [
+          "Curso",
+          0
+        ],
+        [
+          "preparatório",
+          1
+        ],
+        [
+          "pra",
+          2
+        ],
+        [
+          "você",
+          3
+        ],
+        [
+          "passar",
+          4
+        ],
+        [
+          "no",
+          5
+        ],
+        [
+          "concurso",
+          6
+        ],
+        [
+          "da",
+          7
+        ],
+        [
+          "Prefeitura",
+          8
+        ],
+        [
+          "de",
+          9
+        ],
+        [
+          "Tapes.",
+          10
+        ]
+      ]
+    ]
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "vida": [
+    {
+      "arquivo": "audio/concursos/guiratinga-mt-2026/mega/voz-vida-1.wav",
+      "segundos": 4.433,
+      "texto": "Técnico em Contabilidade ganha quatro mil reais, perto de quem você ama.",
+      "palavras": [
+        [
+          "tecnico",
+          0.04
+        ],
+        [
+          "em",
+          0.46
+        ],
+        [
+          "contabilidade",
+          0.58
+        ],
+        [
+          "ganha",
+          1.48
+        ],
+        [
+          "quatro",
+          1.84
+        ],
+        [
+          "mil",
+          2.2
+        ],
+        [
+          "reais",
+          2.38
+        ],
+        [
+          "perto",
+          3.1
+        ],
+        [
+          "de",
+          3.38
+        ],
+        [
+          "quem",
+          3.56
+        ],
+        [
+          "voce",
+          3.78
+        ],
+        [
+          "ama",
+          4.16
+        ]
+      ]
+    }
+  ],
+  "oferta": [
+    {
+      "arquivo": "audio/concursos/guiratinga-mt-2026/mega/voz-oferta-1.wav",
+      "segundos": 4.176,
+      "texto": "Curso preparatório pra você passar no concurso da Prefeitura de Guiratinga.",
+      "palavras": [
+        [
+          "curso",
+          0.06
+        ],
+        [
+          "preparatorio",
+          0.38
+        ],
+        [
+          "pra",
+          1.18
+        ],
+        [
+          "voce",
+          1.32
+        ],
+        [
+          "passar",
+          1.58
+        ],
+        [
+          "no",
+          1.9
+        ],
+        [
+          "concurso",
+          2.02
+        ],
+        [
+          "da",
+          2.54
+        ],
+        [
+          "prefeitura",
+          2.68
+        ],
+        [
+          "de",
+          3.34
+        ],
+        [
+          "guiratinga",
+          3.46
+        ]
+      ]
+    }
+  ]
+}

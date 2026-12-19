@@ -1,0 +1,112 @@
+{
+  "vida": [
+    {
+      "arquivo": "audio/concursos/santa-luzia-pb-2026/mega/voz-vida-1.wav",
+      "segundos": 4.267,
+      "texto": "Médico Psiquiatra ganha cinco mil reais, perto de quem você ama.",
+      "palavras": [
+        [
+          "medico",
+          0.1
+        ],
+        [
+          "psiquiatra",
+          0.5
+        ],
+        [
+          "ganha",
+          1.24
+        ],
+        [
+          "cinco",
+          1.64
+        ],
+        [
+          "mil",
+          1.98
+        ],
+        [
+          "reais",
+          2.18
+        ],
+        [
+          "perto",
+          2.98
+        ],
+        [
+          "de",
+          3.26
+        ],
+        [
+          "quem",
+          3.44
+        ],
+        [
+          "voce",
+          3.64
+        ],
+        [
+          "ama",
+          4.0
+        ]
+      ]
+    }
+  ],
+  "oferta": [
+    {
+      "arquivo": "audio/concursos/santa-luzia-pb-2026/mega/voz-oferta-1.wav",
+      "segundos": 4.193,
+      "texto": "Curso preparatório pra você passar no concurso da Prefeitura de Santa Luzia.",
+      "palavras": [
+        [
+          "curso",
+          0.06
+        ],
+        [
+          "preparatorio",
+          0.38
+        ],
+        [
+          "pra",
+          1.12
+        ],
+        [
+          "voce",
+          1.26
+        ],
+        [
+          "passar",
+          1.52
+        ],
+        [
+          "no",
+          1.88
+        ],
+        [
+          "concurso",
+          2.02
+        ],
+        [
+          "da",
+          2.5
+        ],
+        [
+          "prefeitura",
+          2.62
+        ],
+        [
+          "de",
+          3.18
+        ],
+        [
+          "santa",
+          3.42
+        ],
+        [
+          "luzia",
+          3.7
+        ]
+      ]
+    }
+  ]
+}

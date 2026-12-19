@@ -1,0 +1,69 @@
+{
+  "voz": "Qrdut83w0Cr152Yb4Xn3",
+  "nomeVoz": "Paulo",
+  "modelo": "eleven_v4",
+  "semente": 1414,
+  "ajustes": {
+    "stability": 0.45,
+    "similarity_boost": 0.8,
+    "style": 0.45,
+    "use_speaker_boost": true,
+    "speed": 1.2
+  },
+  "nomeOrigem": {
+    "wav": "audio/nome-paulo.wav",
+    "texto": "o aplicativo do Fúzi Apróva."
+  },
+  "titulo": "concursos/_comum/grupo-enquete",
+  "pronuncia": {
+    "Fuse": "Fúzi",
+    "Aprova": "Apróva"
+  },
+  "falas": {
+    "fala": [
+      "No grupo de estudos, a questão chega em enquete."
+    ]
+  },
+  "legendas": {
+    "fala": [
+      [
+        [
+          "No",
+          0
+        ],
+        [
+          "grupo",
+          1
+        ],
+        [
+          "de",
+          2
+        ],
+        [
+          "estudos,",
+          3
+        ],
+        [
+          "a",
+          4
+        ],
+        [
+          "questão",
+          5
+        ],
+        [
+          "chega",
+          6
+        ],
+        [
+          "em",
+          7
+        ],
+        [
+          "enquete.",
+          8
+        ]
+      ]
+    ]
+  }
+}

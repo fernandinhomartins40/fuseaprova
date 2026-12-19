@@ -1,0 +1,112 @@
+{
+  "vida": [
+    {
+      "arquivo": "audio/concursos/tapes-rs-2026/mega/voz-vida-1.wav",
+      "segundos": 4.265,
+      "texto": "Contador ganha mais de sete mil reais, perto de quem você ama.",
+      "palavras": [
+        [
+          "contador",
+          0.06
+        ],
+        [
+          "ganha",
+          0.66
+        ],
+        [
+          "mais",
+          0.98
+        ],
+        [
+          "de",
+          1.24
+        ],
+        [
+          "sete",
+          1.54
+        ],
+        [
+          "mil",
+          1.98
+        ],
+        [
+          "reais",
+          2.2
+        ],
+        [
+          "perto",
+          3.0
+        ],
+        [
+          "de",
+          3.28
+        ],
+        [
+          "quem",
+          3.44
+        ],
+        [
+          "voce",
+          3.64
+        ],
+        [
+          "ama",
+          4.019
+        ]
+      ]
+    }
+  ],
+  "oferta": [
+    {
+      "arquivo": "audio/concursos/tapes-rs-2026/mega/voz-oferta-1.wav",
+      "segundos": 4.038,
+      "texto": "Curso preparatório pra você passar no concurso da Prefeitura de Tapes.",
+      "palavras": [
+        [
+          "curso",
+          0.06
+        ],
+        [
+          "preparatorio",
+          0.4
+        ],
+        [
+          "pra",
+          1.18
+        ],
+        [
+          "voce",
+          1.32
+        ],
+        [
+          "passar",
+          1.58
+        ],
+        [
+          "no",
+          1.9
+        ],
+        [
+          "concurso",
+          2.04
+        ],
+        [
+          "da",
+          2.54
+        ],
+        [
+          "prefeitura",
+          2.7
+        ],
+        [
+          "de",
+          3.28
+        ],
+        [
+          "tapes",
+          3.46
+        ]
+      ]
+    }
+  ]
+}

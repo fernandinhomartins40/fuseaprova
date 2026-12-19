@@ -1,0 +1,120 @@
+{
+  "vida": [
+    {
+      "arquivo": "audio/concursos/furb-sc-2026/mega/voz-vida-1.wav",
+      "segundos": 4.261,
+      "texto": "Contador ganha mais de sete mil reais, perto de quem você ama.",
+      "palavras": [
+        [
+          "contador",
+          0.06
+        ],
+        [
+          "ganha",
+          0.66
+        ],
+        [
+          "mais",
+          0.98
+        ],
+        [
+          "de",
+          1.24
+        ],
+        [
+          "sete",
+          1.54
+        ],
+        [
+          "mil",
+          1.98
+        ],
+        [
+          "reais",
+          2.2
+        ],
+        [
+          "perto",
+          3.0
+        ],
+        [
+          "de",
+          3.28
+        ],
+        [
+          "quem",
+          3.44
+        ],
+        [
+          "voce",
+          3.64
+        ],
+        [
+          "ama",
+          4.019
+        ]
+      ]
+    }
+  ],
+  "oferta": [
+    {
+      "arquivo": "audio/concursos/furb-sc-2026/mega/voz-oferta-1.wav",
+      "segundos": 5.258,
+      "texto": "Curso preparatório pra você passar no processo seletivo da Universidade Regional de Blumenau.",
+      "palavras": [
+        [
+          "curso",
+          0.04
+        ],
+        [
+          "preparatorio",
+          0.38
+        ],
+        [
+          "pra",
+          1.14
+        ],
+        [
+          "voce",
+          1.28
+        ],
+        [
+          "passar",
+          1.54
+        ],
+        [
+          "no",
+          1.92
+        ],
+        [
+          "processo",
+          2.02
+        ],
+        [
+          "seletivo",
+          2.52
+        ],
+        [
+          "da",
+          3.1
+        ],
+        [
+          "universidade",
+          3.24
+        ],
+        [
+          "regional",
+          4.04
+        ],
+        [
+          "de",
+          4.58
+        ],
+        [
+          "blumenau",
+          4.72
+        ]
+      ]
+    }
+  ]
+}

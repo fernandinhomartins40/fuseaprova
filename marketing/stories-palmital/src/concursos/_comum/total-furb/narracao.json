@@ -1,0 +1,59 @@
+{
+  "fala": [
+    {
+      "arquivo": "audio/concursos/_comum/total-furb/voz-fala-1.wav",
+      "segundos": 3.646,
+      "texto": "São mais de cinquenta e três mil questões da Fúrbi no app.",
+      "palavras": [
+        [
+          "sao",
+          0.1
+        ],
+        [
+          "mais",
+          0.3
+        ],
+        [
+          "de",
+          0.52
+        ],
+        [
+          "cinquenta",
+          0.68
+        ],
+        [
+          "e",
+          1.28
+        ],
+        [
+          "tres",
+          1.42
+        ],
+        [
+          "mil",
+          1.84
+        ],
+        [
+          "questoes",
+          2.08
+        ],
+        [
+          "da",
+          2.58
+        ],
+        [
+          "furbi",
+          2.82
+        ],
+        [
+          "no",
+          3.16
+        ],
+        [
+          "app",
+          3.32
+        ]
+      ]
+    }
+  ]
+}

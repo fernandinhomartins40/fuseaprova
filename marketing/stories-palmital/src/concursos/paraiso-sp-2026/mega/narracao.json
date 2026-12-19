@@ -1,0 +1,120 @@
+{
+  "vida": [
+    {
+      "arquivo": "audio/concursos/paraiso-sp-2026/mega/voz-vida-1.wav",
+      "segundos": 4.733,
+      "texto": "Técnico em Informática ganha mais de três mil reais, perto de quem você ama.",
+      "palavras": [
+        [
+          "tecnico",
+          0.06
+        ],
+        [
+          "em",
+          0.5
+        ],
+        [
+          "informatica",
+          0.62
+        ],
+        [
+          "ganha",
+          1.4
+        ],
+        [
+          "mais",
+          1.68
+        ],
+        [
+          "de",
+          1.88
+        ],
+        [
+          "tres",
+          2.12
+        ],
+        [
+          "mil",
+          2.56
+        ],
+        [
+          "reais",
+          2.76
+        ],
+        [
+          "perto",
+          3.52
+        ],
+        [
+          "de",
+          3.82
+        ],
+        [
+          "quem",
+          3.94
+        ],
+        [
+          "voce",
+          4.12
+        ],
+        [
+          "ama",
+          4.5
+        ]
+      ]
+    }
+  ],
+  "oferta": [
+    {
+      "arquivo": "audio/concursos/paraiso-sp-2026/mega/voz-oferta-1.wav",
+      "segundos": 3.991,
+      "texto": "Curso preparatório pra você passar no concurso da Prefeitura de Paraíso.",
+      "palavras": [
+        [
+          "curso",
+          0.06
+        ],
+        [
+          "preparatorio",
+          0.4
+        ],
+        [
+          "pra",
+          1.18
+        ],
+        [
+          "voce",
+          1.32
+        ],
+        [
+          "passar",
+          1.58
+        ],
+        [
+          "no",
+          1.9
+        ],
+        [
+          "concurso",
+          2.02
+        ],
+        [
+          "da",
+          2.5
+        ],
+        [
+          "prefeitura",
+          2.64
+        ],
+        [
+          "de",
+          3.26
+        ],
+        [
+          "paraiso",
+          3.42
+        ]
+      ]
+    }
+  ]
+}

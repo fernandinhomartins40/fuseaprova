@@ -1,0 +1,128 @@
+{
+  "vida": [
+    {
+      "arquivo": "audio/concursos/lajeado-grande-sc-2026/mega/voz-vida-1.wav",
+      "segundos": 5.031,
+      "texto": "Auxiliar de Saúde Bucal ganha mais de três mil reais, perto de quem você ama.",
+      "palavras": [
+        [
+          "auxiliar",
+          0.06
+        ],
+        [
+          "de",
+          0.58
+        ],
+        [
+          "saude",
+          0.72
+        ],
+        [
+          "bucal",
+          1.06
+        ],
+        [
+          "ganha",
+          1.52
+        ],
+        [
+          "mais",
+          1.8
+        ],
+        [
+          "de",
+          2.06
+        ],
+        [
+          "tres",
+          2.32
+        ],
+        [
+          "mil",
+          2.74
+        ],
+        [
+          "reais",
+          2.94
+        ],
+        [
+          "perto",
+          3.74
+        ],
+        [
+          "de",
+          4.04
+        ],
+        [
+          "quem",
+          4.22
+        ],
+        [
+          "voce",
+          4.42
+        ],
+        [
+          "ama",
+          4.78
+        ]
+      ]
+    }
+  ],
+  "oferta": [
+    {
+      "arquivo": "audio/concursos/lajeado-grande-sc-2026/mega/voz-oferta-1.wav",
+      "segundos": 4.5,
+      "texto": "Curso preparatório pra você passar no concurso da Prefeitura de Lajeado Grande.",
+      "palavras": [
+        [
+          "curso",
+          0.06
+        ],
+        [
+          "preparatorio",
+          0.4
+        ],
+        [
+          "pra",
+          1.12
+        ],
+        [
+          "voce",
+          1.26
+        ],
+        [
+          "passar",
+          1.52
+        ],
+        [
+          "no",
+          1.9
+        ],
+        [
+          "concurso",
+          2.04
+        ],
+        [
+          "da",
+          2.52
+        ],
+        [
+          "prefeitura",
+          2.64
+        ],
+        [
+          "de",
+          3.26
+        ],
+        [
+          "lajeado",
+          3.44
+        ],
+        [
+          "grande",
+          4.059
+        ]
+      ]
+    }
+  ]
+}

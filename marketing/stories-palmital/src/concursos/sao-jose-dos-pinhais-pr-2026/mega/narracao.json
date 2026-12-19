@@ -1,0 +1,132 @@
+{
+  "vida": [
+    {
+      "arquivo": "audio/concursos/sao-jose-dos-pinhais-pr-2026/mega/voz-vida-1.wav",
+      "segundos": 4.818,
+      "texto": "Técnico em Laboratório ganha mais de quatro mil reais, perto de quem você ama.",
+      "palavras": [
+        [
+          "tecnico",
+          0.04
+        ],
+        [
+          "em",
+          0.46
+        ],
+        [
+          "laboratorio",
+          0.56
+        ],
+        [
+          "ganha",
+          1.36
+        ],
+        [
+          "mais",
+          1.62
+        ],
+        [
+          "de",
+          1.86
+        ],
+        [
+          "quatro",
+          2.12
+        ],
+        [
+          "mil",
+          2.54
+        ],
+        [
+          "reais",
+          2.74
+        ],
+        [
+          "perto",
+          3.52
+        ],
+        [
+          "de",
+          3.82
+        ],
+        [
+          "quem",
+          3.96
+        ],
+        [
+          "voce",
+          4.14
+        ],
+        [
+          "ama",
+          4.52
+        ]
+      ]
+    }
+  ],
+  "oferta": [
+    {
+      "arquivo": "audio/concursos/sao-jose-dos-pinhais-pr-2026/mega/voz-oferta-1.wav",
+      "segundos": 4.834,
+      "texto": "Curso preparatório pra você passar no concurso da Prefeitura de São José dos Pinhais.",
+      "palavras": [
+        [
+          "curso",
+          0.06
+        ],
+        [
+          "preparatorio",
+          0.4
+        ],
+        [
+          "pra",
+          1.16
+        ],
+        [
+          "voce",
+          1.3
+        ],
+        [
+          "passar",
+          1.58
+        ],
+        [
+          "no",
+          1.96
+        ],
+        [
+          "concurso",
+          2.08
+        ],
+        [
+          "da",
+          2.58
+        ],
+        [
+          "prefeitura",
+          2.72
+        ],
+        [
+          "de",
+          3.34
+        ],
+        [
+          "sao",
+          3.58
+        ],
+        [
+          "jose",
+          3.78
+        ],
+        [
+          "dos",
+          4.08
+        ],
+        [
+          "pinhais",
+          4.28
+        ]
+      ]
+    }
+  ]
+}

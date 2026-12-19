@@ -1,0 +1,55 @@
+{
+  "fala": [
+    {
+      "arquivo": "audio/concursos/chapeco-sc-2026/c-grupo/voz-fala-1.wav",
+      "segundos": 3.958,
+      "texto": "Uma questão por dia pra prova de Chapecó, grátis no WhatsApp.",
+      "palavras": [
+        [
+          "uma",
+          0.08
+        ],
+        [
+          "questao",
+          0.28
+        ],
+        [
+          "por",
+          0.68
+        ],
+        [
+          "dia",
+          0.9
+        ],
+        [
+          "pra",
+          1.2
+        ],
+        [
+          "prova",
+          1.4
+        ],
+        [
+          "de",
+          1.68
+        ],
+        [
+          "chapeco",
+          1.82
+        ],
+        [
+          "gratis",
+          2.74
+        ],
+        [
+          "no",
+          3.26
+        ],
+        [
+          "whatsapp",
+          3.38
+        ]
+      ]
+    }
+  ]
+}

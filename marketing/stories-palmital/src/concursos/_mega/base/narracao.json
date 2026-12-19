@@ -1,0 +1,121 @@
+{
+  "gancho": [
+    {
+      "arquivo": "audio/concursos/_mega/base/voz-gancho-1.wav",
+      "segundos": 2.945,
+      "texto": "A Mega da Virada vai pagar mais de um bilhão.",
+      "palavras": [
+        [
+          "a",
+          0.06
+        ],
+        [
+          "mega",
+          0.2
+        ],
+        [
+          "da",
+          0.46
+        ],
+        [
+          "virada",
+          0.58
+        ],
+        [
+          "vai",
+          1.02
+        ],
+        [
+          "pagar",
+          1.2
+        ],
+        [
+          "mais",
+          1.56
+        ],
+        [
+          "de",
+          1.82
+        ],
+        [
+          "um",
+          2.12
+        ],
+        [
+          "bilhao",
+          2.36
+        ]
+      ]
+    }
+  ],
+  "chance": [
+    {
+      "arquivo": "audio/concursos/_mega/base/voz-chance-1.wav",
+      "segundos": 3.117,
+      "texto": "Mas a chance é de uma em cinquenta milhões.",
+      "palavras": [
+        [
+          "mas",
+          0.1
+        ],
+        [
+          "a",
+          0.28
+        ],
+        [
+          "chance",
+          0.44
+        ],
+        [
+          "e",
+          1.02
+        ],
+        [
+          "de",
+          1.14
+        ],
+        [
+          "uma",
+          1.44
+        ],
+        [
+          "em",
+          1.68
+        ],
+        [
+          "cinquenta",
+          1.82
+        ],
+        [
+          "milhoes",
+          2.42
+        ]
+      ]
+    }
+  ],
+  "virada": [
+    {
+      "arquivo": "audio/concursos/_mega/base/voz-virada-1.wav",
+      "segundos": 1.894,
+      "texto": "Concurso não é sorteio.",
+      "palavras": [
+        [
+          "concurso",
+          0.06
+        ],
+        [
+          "nao",
+          0.88
+        ],
+        [
+          "e",
+          1.12
+        ],
+        [
+          "sorteio",
+          1.26
+        ]
+      ]
+    }
+  ]
+}

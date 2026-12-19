@@ -1,0 +1,144 @@
+{
+  "voz": "Qrdut83w0Cr152Yb4Xn3",
+  "nomeVoz": "Paulo",
+  "modelo": "eleven_v4",
+  "semente": 1414,
+  "ajustes": {
+    "stability": 0.45,
+    "similarity_boost": 0.8,
+    "style": 0.45,
+    "use_speaker_boost": true,
+    "speed": 1.2
+  },
+  "nomeOrigem": {
+    "wav": "audio/nome-paulo.wav",
+    "texto": "o aplicativo do Fúzi Apróva."
+  },
+  "titulo": "barra-do-garcas-mt-2026 · mega",
+  "pronuncia": {
+    "Fuse": "Fúzi",
+    "Aprova": "Apróva"
+  },
+  "falas": {
+    "vida": [
+      "Profissional de Apoio à Inclusão Escolar ganha dois mil e oitocentos reais, perto de quem você ama."
+    ],
+    "oferta": [
+      "Curso preparatório pra você passar no concurso da Prefeitura de Barra do Garças."
+    ]
+  },
+  "legendas": {
+    "vida": [
+      [
+        [
+          "Profissional",
+          0
+        ],
+        [
+          "de",
+          1
+        ],
+        [
+          "Apoio",
+          2
+        ],
+        [
+          "à",
+          3
+        ],
+        [
+          "Inclusão",
+          4
+        ],
+        [
+          "Escolar",
+          5
+        ],
+        [
+          "ganha",
+          6
+        ],
+        [
+          "R$ 2.800,00,",
+          7
+        ],
+        [
+          "perto",
+          12
+        ],
+        [
+          "de",
+          13
+        ],
+        [
+          "quem",
+          14
+        ],
+        [
+          "você",
+          15
+        ],
+        [
+          "ama.",
+          16
+        ]
+      ]
+    ],
+    "oferta": [
+      [
+        [
+          "Curso",
+          0
+        ],
+        [
+          "preparatório",
+          1
+        ],
+        [
+          "pra",
+          2
+        ],
+        [
+          "você",
+          3
+        ],
+        [
+          "passar",
+          4
+        ],
+        [
+          "no",
+          5
+        ],
+        [
+          "concurso",
+          6
+        ],
+        [
+          "da",
+          7
+        ],
+        [
+          "Prefeitura",
+          8
+        ],
+        [
+          "de",
+          9
+        ],
+        [
+          "Barra",
+          10
+        ],
+        [
+          "do",
+          11
+        ],
+        [
+          "Garças.",
+          12
+        ]
+      ]
+    ]
+  }
+}

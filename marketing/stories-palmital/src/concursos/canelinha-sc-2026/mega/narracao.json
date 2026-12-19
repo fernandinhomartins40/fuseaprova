@@ -1,0 +1,120 @@
+{
+  "vida": [
+    {
+      "arquivo": "audio/concursos/canelinha-sc-2026/mega/voz-vida-1.wav",
+      "segundos": 4.643,
+      "texto": "Motorista de Ônibus ganha mais de três mil reais, perto de quem você ama.",
+      "palavras": [
+        [
+          "motorista",
+          0.08
+        ],
+        [
+          "de",
+          0.6
+        ],
+        [
+          "onibus",
+          0.76
+        ],
+        [
+          "ganha",
+          1.2
+        ],
+        [
+          "mais",
+          1.48
+        ],
+        [
+          "de",
+          1.74
+        ],
+        [
+          "tres",
+          2.0
+        ],
+        [
+          "mil",
+          2.42
+        ],
+        [
+          "reais",
+          2.64
+        ],
+        [
+          "perto",
+          3.42
+        ],
+        [
+          "de",
+          3.68
+        ],
+        [
+          "quem",
+          3.84
+        ],
+        [
+          "voce",
+          4.04
+        ],
+        [
+          "ama",
+          4.38
+        ]
+      ]
+    }
+  ],
+  "oferta": [
+    {
+      "arquivo": "audio/concursos/canelinha-sc-2026/mega/voz-oferta-1.wav",
+      "segundos": 4.117,
+      "texto": "Curso preparatório pra você passar no concurso da Prefeitura de Canelinha.",
+      "palavras": [
+        [
+          "curso",
+          0.06
+        ],
+        [
+          "preparatorio",
+          0.4
+        ],
+        [
+          "pra",
+          1.18
+        ],
+        [
+          "voce",
+          1.32
+        ],
+        [
+          "passar",
+          1.58
+        ],
+        [
+          "no",
+          1.88
+        ],
+        [
+          "concurso",
+          2.02
+        ],
+        [
+          "da",
+          2.54
+        ],
+        [
+          "prefeitura",
+          2.66
+        ],
+        [
+          "de",
+          3.28
+        ],
+        [
+          "canelinha",
+          3.44
+        ]
+      ]
+    }
+  ]
+}
