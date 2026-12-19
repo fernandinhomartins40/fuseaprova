@@ -1951,6 +1951,10 @@ function vitrineMock() {
     cargos: 2,
     vagas: 2,
     maiorSalario: 'R$ 5.000,00',
+    precoCentavos: 39700,
+    precoDeCentavos: null,
+    promoAte: null,
+    grupoUrl: null,
   };
 }
 
@@ -1964,6 +1968,8 @@ function meusConcursos() {
     diasParaProva: c.dataProva ? 33 : null,
     precoCentavos: preco,
     comDesconto,
+    precoDeCentavos: null,
+    promoAte: null,
     titulo: `Concurso da Prefeitura de ${c.municipio} – ${c.uf}`,
     brasaoUrl: null,
     venda: 'vendendo' as const,
