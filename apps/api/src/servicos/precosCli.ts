@@ -44,10 +44,11 @@ export async function aplicarPrecosConcursos(
       linhas.push({ slug: s, situacao: 'pulado', motivo: 'Concurso não encontrado.' });
       continue;
     }
-    const [{ n }] = await db
+    const [linha] = await db
       .select({ n: count() })
       .from(pedidos)
       .where(and(eq(pedidos.concursoId, c.id), eq(pedidos.status, 'pendente'), eq(pedidos.produto, 'concurso')));
+    const n = linha?.n ?? 0;
     if (n > 0) {
       linhas.push({ slug: s, situacao: 'pulado', motivo: `${n} Pix pendente(s): mude pelo /super, que refaz os Pix.` });
       continue;
