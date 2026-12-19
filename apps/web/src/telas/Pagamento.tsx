@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
-import { Link, useNavigate, useSearchParams } from 'react-router-dom';
+import { Link, useLocation, useNavigate, useSearchParams } from 'react-router-dom';
 import { useQuery, useQueryClient } from '@tanstack/react-query';
 import {
   AVISO_EDITAL,
@@ -56,11 +56,13 @@ export default function Pagamento() {
   const toast = useToast();
   const me = useMe();
   const [params] = useSearchParams();
+  const location = useLocation();
   const concursoPedido = params.get('concurso') ?? undefined;
   // Quem ainda não pagou e há mais de um concurso aberto escolhe para qual vai pagar.
   // D77: a lista também mostra o "Você está comprando" (concurso, cargo, banca e data da prova).
   const lista = useMeusConcursos(!!me.data);
-  const [escolhido, setEscolhido] = useState(false);
+  // D85: quem veio do anúncio (/cadastro?concurso=<slug>) já tem o concurso escolhido.
+  const [escolhido, setEscolhido] = useState(() => !!(location.state as { escolhido?: boolean } | null)?.escolhido);
   const total = lista.data ? lista.data.seguidos.length + lista.data.disponiveis.length : 0;
   // Quem já estudou (acesso vencido ou estornado) paga o concurso que usava; os outros ficam em Meus concursos.
   const precisaEscolher = !concursoPedido && !escolhido && total > 1 && !me.data?.onboardingConcluido;
@@ -272,11 +274,19 @@ export default function Pagamento() {
     else toast('Não deu para copiar. Toque no código e copie manualmente.', 'erro');
   }
 
-  // Preço riscado: o valor antes do cupom ou, sem cupom, o preço "de" da campanha (1º concurso).
+  // D85: cada concurso tem o seu preço; o do concurso que o aluno está comprando vem da lista
+  // (0 = já liberado, então vale o geral). Sem a lista, o geral da config pública.
+  const precoAlvo = alvo && alvo.precoCentavos > 0 ? alvo : null;
+  const referencia = precoAlvo
+    ? { preco: precoAlvo.precoCentavos, de: precoAlvo.precoDeCentavos }
+    : !concursoPedido
+      ? { preco: config.data?.precoCentavos, de: config.data?.precoDeCentavos ?? null }
+      : null;
+  // Preço riscado: o valor antes do cupom ou, sem cupom, o preço "de" do concurso (ou da campanha).
   const valorAtual =
     pix?.valorCentavos ??
     (cupomInfo ? (cupomInfo.valePix ? cupomInfo.valorCentavos : cupomInfo.valorCartaoCentavos) : undefined) ??
-    (!concursoPedido ? config.data?.precoCentavos : alvo?.precoCentavos);
+    referencia?.preco;
   const valorCartao = cupomInfo ? cupomInfo.valorCartaoCentavos : valorAtual;
   const cartaoAte = config.data?.cartaoAte ?? null;
   // O cupom que vale no cartão libera o cartão mesmo fora da campanha (pedido do dono em 09/12).
@@ -285,9 +295,8 @@ export default function Pagamento() {
   const precoRiscado =
     pix?.valorOriginalCentavos ??
     (cupomInfo && valorAtual !== undefined && cupomInfo.valorOriginalCentavos > valorAtual ? cupomInfo.valorOriginalCentavos : null) ??
-    (!concursoPedido && config.data?.precoDeCentavos && (!pix || pix.valorCentavos === config.data.precoCentavos)
-      ? config.data.precoDeCentavos
-      : null);
+    (referencia?.de && (!pix || pix.valorCentavos === referencia.preco) ? referencia.de : null);
+  const promoAte = !cupomInfo && precoAlvo?.promoAte ? precoAlvo.promoAte.slice(5).split('-').reverse().join('/') : null;
 
   if (estado === 'pago') {
     return (
@@ -354,6 +363,7 @@ export default function Pagamento() {
             <p className={s.rotulo}>ACESSO COMPLETO</p>
             {precoRiscado ? <p className={s.precoDe}>de {formatarReais(precoRiscado).replace(',00', '')}</p> : null}
             <p className={s.preco}>{valorAtual !== undefined ? formatarReais(valorAtual).replace(',00', '') : 'R$ …'}</p>
+            {promoAte ? <p className={s.precoSub}>preço promocional até {promoAte}</p> : null}
             <p className={s.precoSub}>
               {cupomInfo && !cupomInfo.valePix
                 ? 'em até 6x sem juros no cartão, com o seu cupom'
@@ -574,6 +584,7 @@ function VoceEstaComprando({
           <p className={s.comprandoMeta}>
             {c.cargo ? `${c.cargo.nome} · ` : ''}Banca {c.banca}
             {c.dataProva ? ` · prova em ${c.dataProva.split('-').reverse().join('/')}` : ''}
+            {c.precoCentavos > 0 ? ` · ${formatarReais(c.precoCentavos)}` : ''}
           </p>
         </div>
       </div>

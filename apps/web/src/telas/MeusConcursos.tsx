@@ -167,10 +167,7 @@ export default function MeusConcursos() {
                   <p className={s.preco}>
                     <strong>{formatarReais(c.precoCentavos)}</strong>
                     {c.comDesconto ? (
-                      <span className={s.desconto}>
-                        desconto por já ser aluno (o primeiro concurso custa{' '}
-                        {formatarReais(lista.data.precoCheioCentavos)})
-                      </span>
+                      <span className={s.desconto}>desconto por já ser aluno</span>
                     ) : (
                       <span className={s.desconto}>acesso único a este concurso</span>
                     )}

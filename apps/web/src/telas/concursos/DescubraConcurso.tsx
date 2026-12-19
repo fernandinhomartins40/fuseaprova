@@ -146,7 +146,7 @@ export default function DescubraConcurso() {
           }
         />
         {c.venda === 'vendendo' ? (
-          <Botao3D onClick={() => navegar(linkDaCompra(c.id, !!me.data))}>
+          <Botao3D onClick={() => navegar(linkDaCompra(c, !!me.data))}>
             ESTUDAR PARA ESTE CARGO
           </Botao3D>
         ) : (

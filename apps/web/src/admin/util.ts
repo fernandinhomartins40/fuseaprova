@@ -147,6 +147,8 @@ export const NOMES_ACAO_AUDITORIA: Record<string, string> = {
   'comunicacao.cancelar': 'Cancelou comunicação',
   'config.salvar': 'Salvou configurações',
   'precos.salvar': 'Mudou os preços',
+  'concurso.preco': 'Mudou o preço de um concurso',
+  'concurso.grupo': 'Mudou o grupo de estudos de um concurso',
   'cupom.criar': 'Criou cupom',
   'cupom.atualizar': 'Alterou cupom',
   'radar.status': 'Mudou um concurso do radar',

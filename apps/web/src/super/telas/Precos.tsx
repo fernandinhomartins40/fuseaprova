@@ -6,7 +6,7 @@
 import { useMutation, useQuery, useQueryClient } from '@tanstack/react-query';
 import { useEffect, useState } from 'react';
 import { DESCONTO_MAXIMO_PERCENTUAL, formatarReais, reaisParaCentavos, type TipoCupom } from '@fuse/shared';
-import type { CupomItem, CupomSalvarEntrada } from '@fuse/shared/api';
+import type { CupomItem, CupomSalvarEntrada, PrecoConcursoItem } from '@fuse/shared/api';
 import { api, camposDoErro } from '../../admin/api';
 import { textoDoErro } from '../acoes';
 import { Alerta, Botao, Cartao, CampoArea, CampoSelecao, CampoTexto, Consulta, Marcar, Modal, Selo, Tabela, Vazio, estilos as a } from '../../admin/componentes/ui';
@@ -113,6 +113,189 @@ function Precos() {
         )}
       </Consulta>
     </Cartao>
+  );
+}
+
+/* ------------------------------------------- preço próprio por concurso (D85) */
+
+const NOMES_VENDA: Record<PrecoConcursoItem['venda'], string> = {
+  vendendo: 'Vendendo',
+  em_preparacao: 'Em preparação',
+  vendas_encerradas: 'Encerrado',
+};
+
+/** "R$ 197,00 até 21/12" ou "R$ 297,00". */
+function textoVigente(c: PrecoConcursoItem): string {
+  const v = c.vigente;
+  const ate = v.promoAte ? ` até ${v.promoAte.slice(8, 10)}/${v.promoAte.slice(5, 7)}` : '';
+  return `${formatarReais(v.centavos)}${ate}${v.deCentavos ? ` (de ${formatarReais(v.deCentavos)})` : ''}`;
+}
+
+function PrecosConcursos() {
+  const celular = useCelular();
+  const consulta = useQuery({ queryKey: ['super', 'concursos-precos'], queryFn: () => api('superConcursosPrecos') });
+  const [editando, setEditando] = useState<PrecoConcursoItem | null>(null);
+  const proprio = (c: PrecoConcursoItem) =>
+    c.precoCentavos === null && c.promoCentavos === null && c.precoDeCentavos === null ? 'Preço geral' : 'Preço próprio';
+  return (
+    <Cartao>
+      <h2 className={a.secaoTitulo}>Preço de cada concurso</h2>
+      <p className={a.suave}>
+        Cada concurso pode ter o próprio preço cheio, preço riscado e promoção com data: a promoção vale até 23:59 do último dia (horário de
+        Brasília) e depois volta sozinha ao preço cheio. Campo vazio = vale o preço geral acima. Quem já pagou outro concurso paga o menor entre
+        o preço adicional e o do concurso.
+      </p>
+      <Consulta consulta={consulta}>
+        {(d) =>
+          !d.itens.length ? (
+            <Vazio>Nenhum concurso vendendo ou em preparação.</Vazio>
+          ) : celular ? (
+            <Cartoes rotulo="Preço de cada concurso">
+              {d.itens.map((c) => (
+                <CartaoLinha
+                  key={c.id}
+                  titulo={c.nome}
+                  sub={`${NOMES_VENDA[c.venda]} · ${textoVigente(c)} · ${proprio(c)}`}
+                  extra={<Botao onClick={() => setEditando(c)}>Editar</Botao>}
+                />
+              ))}
+            </Cartoes>
+          ) : (
+            <Tabela rotulo="Preço de cada concurso">
+              <thead>
+                <tr>
+                  <th>Concurso</th>
+                  <th>Venda</th>
+                  <th>Vale agora</th>
+                  <th className={a.direita}>Cheio</th>
+                  <th className={a.direita}>Riscado</th>
+                  <th className={a.direita}>Promoção</th>
+                  <th>Promoção até</th>
+                  <th className={a.direita}>Pix pendentes</th>
+                  <th />
+                </tr>
+              </thead>
+              <tbody>
+                {d.itens.map((c) => (
+                  <tr key={c.id}>
+                    <td>
+                      {c.nome}
+                      <br />
+                      <span className={a.suave}>{c.slug}</span>
+                    </td>
+                    <td>
+                      <Selo tom={c.venda === 'vendendo' ? 'sucesso' : 'neutro'}>{NOMES_VENDA[c.venda]}</Selo>
+                    </td>
+                    <td>{textoVigente(c)}</td>
+                    <td className={a.direita}>{c.precoCentavos === null ? 'Geral' : formatarReais(c.precoCentavos)}</td>
+                    <td className={a.direita}>{c.precoDeCentavos === null ? '—' : formatarReais(c.precoDeCentavos)}</td>
+                    <td className={a.direita}>{c.promoCentavos === null ? '—' : formatarReais(c.promoCentavos)}</td>
+                    <td>{c.promoAte ? `${c.promoAte.slice(8, 10)}/${c.promoAte.slice(5, 7)}/${c.promoAte.slice(0, 4)}` : '—'}</td>
+                    <td className={a.direita}>{c.pixPendentes}</td>
+                    <td>
+                      <Botao onClick={() => setEditando(c)}>Editar</Botao>
+                    </td>
+                  </tr>
+                ))}
+              </tbody>
+            </Tabela>
+          )
+        }
+      </Consulta>
+      {editando ? <EditorPrecoConcurso concurso={editando} aoFechar={() => setEditando(null)} /> : null}
+    </Cartao>
+  );
+}
+
+function EditorPrecoConcurso({ concurso, aoFechar }: { concurso: PrecoConcursoItem; aoFechar: () => void }) {
+  const qc = useQueryClient();
+  const [f, setF] = useState({
+    cheio: paraCampo(concurso.precoCentavos),
+    de: paraCampo(concurso.precoDeCentavos),
+    promo: paraCampo(concurso.promoCentavos),
+    promoAte: concurso.promoAte ?? '',
+    motivo: '',
+  });
+  const recon = useReconfirmacao();
+  const centavos = (t: string) => (t.trim() ? (reaisParaCentavos(t) ?? Number.NaN) : null);
+  const salvar = useMutation({
+    mutationFn: () =>
+      api('superConcursoPrecoSalvar', {
+        params: { slug: concurso.slug },
+        corpo: {
+          precoCentavos: centavos(f.cheio),
+          precoDeCentavos: centavos(f.de),
+          promoCentavos: centavos(f.promo),
+          promoAte: f.promoAte || null,
+          motivo: f.motivo.trim(),
+          confirmacao: recon.confirmacao ?? {},
+        },
+      }),
+    onSuccess: () => void qc.invalidateQueries({ queryKey: ['super', 'concursos-precos'] }),
+  });
+  const erros = camposDoErro(salvar.error);
+  const invalido = (t: string) => (t.trim() && reaisParaCentavos(t) === null ? 'Use um valor como 197,00.' : undefined);
+  return (
+    <Modal
+      titulo={`Preço: ${concurso.nome}`}
+      aberto
+      aoFechar={aoFechar}
+      rodape={
+        salvar.isSuccess ? (
+          <Botao variante="primario" onClick={aoFechar}>
+            Fechar
+          </Botao>
+        ) : (
+          <>
+            <Botao onClick={aoFechar}>Cancelar</Botao>
+            <Botao type="submit" form="form-preco-concurso" variante="primario" disabled={f.motivo.trim().length < 5 || !recon.confirmacao} carregando={salvar.isPending}>
+              Salvar preço
+            </Botao>
+          </>
+        )
+      }
+    >
+      {salvar.isSuccess ? (
+        <Alerta tom="sucesso">
+          Preço salvo. Agora vale {textoVigente(salvar.data.item)}.{' '}
+          {salvar.data.cobrancasCanceladas
+            ? `${salvar.data.cobrancasCanceladas} Pix com o valor antigo foram cancelados no Asaas.`
+            : 'Nenhum Pix pendente precisou ser refeito.'}
+        </Alerta>
+      ) : (
+        <form
+          id="form-preco-concurso"
+          className={a.formulario}
+          aria-label={`Preço de ${concurso.nome}`}
+          onSubmit={(e) => {
+            e.preventDefault();
+            salvar.mutate();
+          }}
+        >
+          <CampoTexto rotulo="Preço cheio (R$, vazio = preço geral)" inputMode="decimal" value={f.cheio} onChange={(e) => setF({ ...f, cheio: e.target.value })} erro={invalido(f.cheio) ?? erros.precoCentavos} />
+          <CampoTexto
+            rotulo='Preço "de", riscado (R$, opcional)'
+            inputMode="decimal"
+            value={f.de}
+            onChange={(e) => setF({ ...f, de: e.target.value })}
+            erro={invalido(f.de) ?? erros.precoDeCentavos}
+            ajuda="Vazio: na promoção, o riscado é o preço cheio."
+          />
+          <CampoTexto rotulo="Preço da promoção (R$, opcional)" inputMode="decimal" value={f.promo} onChange={(e) => setF({ ...f, promo: e.target.value })} erro={invalido(f.promo) ?? erros.promoCentavos} />
+          <CampoTexto
+            rotulo="Promoção até"
+            type="date"
+            value={f.promoAte}
+            onChange={(e) => setF({ ...f, promoAte: e.target.value })}
+            erro={erros.promoAte}
+            ajuda="Vale até 23:59 deste dia (horário de Brasília) e depois volta sozinha ao preço cheio."
+          />
+          <CampoArea rotulo="Motivo da alteração (fica na auditoria)" rows={2} maxLength={500} value={f.motivo} onChange={(e) => setF({ ...f, motivo: e.target.value })} erro={erros.motivo} />
+          {recon.campo}
+          {salvar.isError && !Object.keys(erros).length ? <Alerta tom="erro">{textoDoErro(salvar.error)}</Alerta> : null}
+        </form>
+      )}
+    </Modal>
   );
 }
 
@@ -477,6 +660,7 @@ export default function PrecosCupons() {
       acoes={<BotaoAtualizar aoClicar={() => void qc.invalidateQueries({ queryKey: ['super'] })} />}
     >
       <Precos />
+      <PrecosConcursos />
       <Cupons />
     </Pagina>
   );

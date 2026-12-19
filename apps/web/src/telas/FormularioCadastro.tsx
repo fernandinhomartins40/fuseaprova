@@ -23,12 +23,15 @@ export function FormularioCadastro({
   aoConcluir,
   aoPedirLogin,
   rodape,
+  concurso,
 }: {
   textoBotao: string;
   aoConcluir: (sessao: SessaoResposta) => void | Promise<void>;
   /** Sem ele, "conta já existe" leva a /entrar. */
   aoPedirLogin?: () => void;
   rodape?: ReactNode;
+  /** D85: slug do concurso do anúncio. */
+  concurso?: string | undefined;
 }) {
   const qc = useQueryClient();
   const [v, setV] = useState({ nome: '', email: '', celular: '', cpf: '', senha: '' });
@@ -53,6 +56,7 @@ export function FormularioCadastro({
       aceiteTermos: aceite as true,
       versaoTermos: VERSAO_TERMOS_ATUAL,
       origem: lerOrigemAnuncio(),
+      ...(concurso ? { concurso } : {}),
     };
     const r = CadastroEntrada.safeParse(corpo);
     const novos = r.success ? {} : errosPorCampo(r.error);

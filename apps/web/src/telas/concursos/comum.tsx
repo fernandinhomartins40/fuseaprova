@@ -1,3 +1,4 @@
+import { formatarReais } from '@fuse/shared';
 import { AVISO_INDEPENDENTE, type ConcursoVitrine } from '@fuse/shared/api';
 import type { NIVEIS_EDITAL } from '@fuse/shared/editais';
 import s from './Concursos.module.css';
@@ -11,10 +12,27 @@ export const NOMES_NIVEL: Record<(typeof NIVEIS_EDITAL)[number], string> = {
 
 export const dataBR = (iso: string) => iso.split('-').reverse().join('/');
 
-/** O Pix do concurso; sem conta, o cadastro volta para ele (`?voltar=`). */
-export function linkDaCompra(concursoId: string, logado: boolean): string {
-  const pix = `/pagamento?concurso=${concursoId}`;
-  return logado ? pix : `/cadastro?voltar=${encodeURIComponent(pix)}`;
+/**
+ * O Pix do concurso. Sem conta, o cadastro já nasce nele (D85, `?concurso=<slug>`, o mesmo link dos
+ * anúncios) e, se ele não estiver à venda, volta para o Pix (`?voltar=`).
+ */
+export function linkDaCompra(c: { id: string; slug: string }, logado: boolean): string {
+  const pix = `/pagamento?concurso=${c.id}`;
+  return logado ? pix : `/cadastro?concurso=${c.slug}&voltar=${encodeURIComponent(pix)}`;
+}
+
+/** "R$ 197" e, na promoção, "até 21/12" (D85). */
+export function textoPreco(c: Pick<ConcursoVitrine, 'precoCentavos' | 'precoDeCentavos' | 'promoAte'>): {
+  preco: string;
+  de: string | null;
+  ate: string | null;
+} {
+  const reais = (n: number) => formatarReais(n).replace(',00', '');
+  return {
+    preco: reais(c.precoCentavos),
+    de: c.precoDeCentavos ? reais(c.precoDeCentavos) : null,
+    ate: c.promoAte ? dataBR(c.promoAte).slice(0, 5) : null,
+  };
 }
 
 /** Brasão do município, sempre com o aviso de curso independente (decisão do dono, 17/12). */

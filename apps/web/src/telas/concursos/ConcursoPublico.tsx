@@ -6,7 +6,7 @@ import { chamar, ErroApi, mensagemDeErro } from '../../api/cliente';
 import { useMe } from '../../api/consultas';
 import { Botao3D, CabecalhoVoltar, Campo, Carregando, Cartao, ErroTela, Pagina } from '../../ui';
 import NaoEncontrada from '../NaoEncontrada';
-import { CabecalhoConcurso, dataBR, linkDaCompra, NOMES_NIVEL } from './comum';
+import { CabecalhoConcurso, dataBR, linkDaCompra, NOMES_NIVEL, textoPreco } from './comum';
 import s from './Concursos.module.css';
 
 export function useConcursoPublico(slug: string) {
@@ -114,12 +114,20 @@ export default function ConcursoPublico() {
             DESCUBRA SEU CARGO
           </Botao3D>
           {vendendo ? (
-            <Botao3D onClick={() => navegar(linkDaCompra(c.id, !!me.data))}>
-              ESTUDAR PARA ESTE CONCURSO
-            </Botao3D>
+            <>
+              <PrecoConcurso c={c} />
+              <Botao3D onClick={() => navegar(linkDaCompra(c, !!me.data))}>
+                ESTUDAR PARA ESTE CONCURSO
+              </Botao3D>
+            </>
           ) : (
             <p className={s.ajuda}>O preparatório deste concurso abre em breve.</p>
           )}
+          {c.grupoUrl ? (
+            <a className={s.grupo} href={c.grupoUrl} target="_blank" rel="noopener noreferrer">
+              Entrar no grupo de estudos do concurso (grátis)
+            </a>
+          ) : null}
         </div>
 
         {e.cronograma.length ? (
@@ -240,5 +248,16 @@ function TabelaMaterias({ titulo, materias }: { titulo: string; materias: Materi
         ))}
       </tbody>
     </table>
+  );
+}
+
+/** D85: o preço deste concurso, com o riscado e "até DD/MM" na promoção. */
+function PrecoConcurso({ c }: { c: Parameters<typeof textoPreco>[0] }) {
+  const t = textoPreco(c);
+  return (
+    <p className={s.preco}>
+      {t.de ? <del className={s.precoDe}>{t.de}</del> : null} <strong>{t.preco}</strong>
+      {t.ate ? ` até ${t.ate}` : ''}
+    </p>
   );
 }
