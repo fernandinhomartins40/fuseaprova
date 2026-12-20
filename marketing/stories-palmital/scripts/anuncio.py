@@ -125,7 +125,10 @@ def clipes(d: dict, tipo: str) -> dict[str, list[tuple[str, str, str | None]]]:
     meu = lambda k, t: (f'concursos/{s}/c-{k}', 'fala', t)  # noqa: E731
     comum = lambda k, t: (f'concursos/_comum/{k}', 'fala', t)  # noqa: E731
     ate = d['r197_ate']
-    oferta = comum(f'oferta-{ate}', f'{R197}, só até {data(ate)}.')
+    cheio = d['preco']['cheio']
+    R_CHEIO = f"{{{{R$ {cheio}|{molde.por_extenso(cheio)} reais}}}}"
+    # dono 20/12: "só até 6 de janeiro" parecia o fim do curso; sempre dizer que é a promoção e o preço de depois
+    oferta = comum(f'oferta2-{ate}-{cheio}', f'Na promoção, {R197} até {data(ate)}. Depois, fica {R_CHEIO}.')
     # Formato do piloto de Sengés (27/12): toda fala diz de qual concurso é e o Fuse Aprova aparece na voz.
     e = escolhido(d)
     alvo = d['alvo'][0].upper() + d['alvo'][1:]  # "Concurso da Prefeitura de Sengés"
@@ -155,7 +158,7 @@ def clipes(d: dict, tipo: str) -> dict[str, list[tuple[str, str, str | None]]]:
                 'banca': [meu('q-banca2', f"Ela é da {bf}, banca do concurso de {d['cidade']}.")],
                 'resposta': [comum(f"letra-{q['gabarito']}", f"Resposta certa: letra {q['gabarito']}.")],
                 'app': [comum(f"q-app2c-{chave(b)}-{mil}", app)],
-                'fecho': [meu('q-fecho2', f"É o curso preparatório pra você passar no {d['alvo']}. Acesso completo por {R197}, só até {data(ate)}.")]}
+                'fecho': [meu('q-fecho2b', f"É o curso preparatório pra você passar no {d['alvo']}. Na promoção, o acesso completo sai por {R197} até {data(ate)}. Depois, fica {R_CHEIO}.")]}
     if tipo == '3':
         return {'gancho': [meu('q-prova', f"Prova em {data(d['prova'])}.")],
                 'concurso': [meu('q-concurso3b', f"É o {d['alvo']}: {num_vagas}.")],
@@ -179,7 +182,7 @@ def clipes(d: dict, tipo: str) -> dict[str, list[tuple[str, str, str | None]]]:
                 # nunca "igual à prova": não temos a prova (risco jurídico apontado pelo dono em 19/12)
                 'app': [meu('ap-app1', 'Quem vai passar já começou a estudar.'),
                         meu('ap-app2', f"No Fuse Aprova você estuda só o que cai pra {cc}, com questões da {bf}, que é a banca da prova, e simulados no estilo que a banca cobra.")],
-                'oferta': [meu('ap-oferta', f"É o curso preparatório pra você passar no concurso de {d['cidade']}. {R197}, só até {data(ate)}, e dá pra parcelar.")],
+                'oferta': [meu('ap-oferta2', f"É o curso preparatório pra você passar no concurso de {d['cidade']}. Na promoção, {R197} até {data(ate)}, e dá pra parcelar. Depois, fica {R_CHEIO}.")],
                 'fecho': [comum('ap-toca', 'Toca no botão e começa hoje.')]}
     if tipo in ('grupo-sala', 'grupo-paroquia'):
         # convite do grupo (8 e 9): o diálogo gerado por IA abre; o objetivo é o grupo, então o app vem sem preço

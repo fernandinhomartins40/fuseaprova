@@ -184,7 +184,8 @@ const Fecho: React.FC<PropsCena> = ({ falas }) => {
   const ult = falas[falas.length - 1];
   // regra do dono: cada linha entra um pouco antes da palavra; sem tela parada esperando a fala
   const preco = q(a, ['cento', 'r'], 0.1) - 6;
-  const acesso = Math.min(q(a, 'acesso', 0.5) - 6, preco - 10);
+  const acesso = Math.min(q(a, 'promoção', 0.5) - 6, preco - 10);
+  const depois = Math.max(q(a, 'depois', 0.9) - 6, preco + 8);
   return (
     <FundoMarca a={AMB.petroleo}>
       <div style={{ position: 'absolute', left: 540 - 380, top: 0, width: 760, height: 1500, background: 'linear-gradient(180deg, rgba(255,226,180,0), rgba(255,226,180,0.2) 60%, rgba(255,226,180,0))', clipPath: 'polygon(42% 0, 58% 0, 100% 100%, 0 100%)', opacity: interpolate(f, [a.ini - 8, a.ini + 8], [0, 1], CLAMP) }} />
@@ -194,15 +195,15 @@ const Fecho: React.FC<PropsCena> = ({ falas }) => {
         <div style={{ fontFamily: fonte.corpo, fontWeight: 900, fontSize: 36, letterSpacing: '0.12em', color: '#7FE3DA' }}>CURSO PREPARATÓRIO · {d.cidade.toUpperCase()}</div>
       </Revela>
       <Revela em={acesso} style={{ position: 'absolute', left: 0, right: 0, top: 1095, textAlign: 'center' }}>
-        <div style={{ fontFamily: fonte.display, fontWeight: 800, fontSize: 52, color: '#fff' }}>Acesso completo ao app</div>
+        <div style={{ fontFamily: fonte.display, fontWeight: 800, fontSize: 52, color: '#fff' }}>Promoção · acesso completo</div>
       </Revela>
       <Revela em={preco} style={{ position: 'absolute', left: 0, right: 0, top: 1170, textAlign: 'center' }}>
         <div style={{ fontFamily: fonte.display, fontWeight: 800, fontSize: 86, color: '#fff' }}>R$ 197 <span style={{ color: '#FFB27A', fontSize: 60 }}>até {dm(d.r197_ate)}</span></div>
       </Revela>
-      <Revela em={preco + 8} style={{ position: 'absolute', left: 0, right: 0, top: 1285, textAlign: 'center' }}>
-        <div style={{ fontFamily: fonte.display, fontWeight: 800, fontSize: 46, color: 'rgba(255,255,255,0.85)' }}>em até 6x de R$ 32,83</div>
+      <Revela em={depois} style={{ position: 'absolute', left: 0, right: 0, top: 1285, textAlign: 'center' }}>
+        <div style={{ fontFamily: fonte.display, fontWeight: 800, fontSize: 46, color: 'rgba(255,255,255,0.85)' }}>depois R$ {(d as { preco?: { cheio: number } }).preco?.cheio ?? 297} · em até 6x</div>
       </Revela>
-      <BotaoSite em={Math.min(ult.fim - 20, preco + 18)} y={1420} />
+      <BotaoSite em={Math.min(ult.fim - 20, depois + 10)} y={1420} />
       <Efeito nome="ding" em={a.ini} volume={0.35} />
       <Efeito nome="pop" em={preco} volume={0.35} />
       <Aviso />
