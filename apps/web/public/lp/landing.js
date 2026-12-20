@@ -98,7 +98,13 @@
     .then((r) => (r.ok ? r.json() : null))
     .then((r) => {
       if (!r || !Array.isArray(r.concursos) || !r.concursos.length) return;
-      lista.replaceChildren(...r.concursos.map((c) => {
+      // primeiro os que estão vendendo, depois os em preparação; em cada grupo, a prova mais próxima antes
+      const ordem = (c) => [c.venda === 'vendendo' ? 0 : 1, c.dataProva || '9999-12-31'];
+      const ordenados = [...r.concursos].sort((x, y) => {
+        const [gx, dx] = ordem(x); const [gy, dy] = ordem(y);
+        return gx - gy || (dx < dy ? -1 : dx > dy ? 1 : 0);
+      });
+      lista.replaceChildren(...ordenados.map((c) => {
         const a = el('a', 'cartao-aberto');
         a.href = '/concursos/' + encodeURIComponent(c.slug);
         if (c.brasaoUrl) { const img = el('img', 'brasao'); img.src = c.brasaoUrl; img.alt = 'Brasão de ' + c.municipio; img.loading = 'lazy'; a.append(img); }
@@ -112,8 +118,31 @@
         a.append(fatos);
         return a;
       }));
+      lista.scrollLeft = 0;
+      atualizarSetas();
     })
     .catch(() => {});
+
+  // setas do carrossel (só no computador; no toque a rolagem é com o dedo)
+  const setas = document.querySelectorAll('.seta-abertos');
+  function atualizarSetas() {
+    if (!lista) return;
+    const max = lista.scrollWidth - lista.clientWidth;
+    setas.forEach((b) => {
+      b.hidden = max <= 4;
+      b.disabled = Number(b.dataset.dir) < 0 ? lista.scrollLeft <= 4 : lista.scrollLeft >= max - 4;
+    });
+  }
+  if (lista) {
+    setas.forEach((b) => b.addEventListener('click', () => {
+      const card = lista.querySelector('.cartao-aberto');
+      const passo = card ? Math.max(card.offsetWidth + 18, Math.floor(lista.clientWidth / (card.offsetWidth + 18)) * (card.offsetWidth + 18)) : lista.clientWidth * 0.9;
+      lista.scrollBy({ left: Number(b.dataset.dir) * passo, behavior: semMovimento ? 'auto' : 'smooth' });
+    }));
+    lista.addEventListener('scroll', atualizarSetas, { passive: true });
+    addEventListener('resize', atualizarSetas);
+    atualizarSetas();
+  }
 
   // preços vigentes (D23: o superadmin muda pelo painel); sem resposta, fica o texto do HTML
   const reais = (c) => (c % 100 ? (c / 100).toFixed(2).replace('.', ',') : String(c / 100)).replace(/\B(?=(\d{3})+(?!\d))/g, '.');
