@@ -10,7 +10,7 @@ import type { PropsCena } from '../comum';
 import { Efeito } from '../componentes';
 import { fonte } from '../tema';
 import { Carne, Pilula, Revela } from '../mundos/impulsionar';
-import { AMB, BotaoSite, Celular, Etiqueta, FundoMarca, M, type Nome3D, Obj, Titulo } from '../mundos/marca';
+import { AMB, type Ambiente, BotaoSite, Celular, Etiqueta, FundoMarca, M, type Nome3D, Obj, Titulo } from '../mundos/marca';
 import { Logo3D } from '../mundos/v86';
 import { BotaoGrupo, TelaGrupo, useE, type DadosAnuncio, type Questao } from './anuncio12';
 import { Aviso, cabe, dm, fraseOferta, q, useD } from './molde';
@@ -152,7 +152,7 @@ type Item = { icone: Nome3D; texto: string; k: string };
 const TELAS: Record<string, string> = { cai: 'telas/real-trilha.png', simulado: 'telas/real-simulado.png', trilha: 'telas/real-trilha.png', questoes: 'telas/real-acerto.png', simulados: 'telas/real-simulado.png', revisao: 'telas/real-revisao.png', licao: 'telas/real-trilha.png' };
 
 /** O app: celular de lado com as telas reais trocando e as etiquetas que entram uma a uma (padrão do v87). */
-const cenaApp = (titulo: string, itens: (d: DadosAnuncio, e: ReturnType<typeof useE>) => Item[]): React.FC<PropsCena> => ({ falas }) => {
+export const cenaApp = (titulo: string, itens: (d: DadosAnuncio, e: ReturnType<typeof useE>) => Item[], amb: Ambiente = AMB.agua, extra?: React.ReactNode): React.FC<PropsCena> => ({ falas }) => {
   const [a] = falas;
   const d = useD() as DadosAnuncio;
   const e = useE();
@@ -164,13 +164,14 @@ const cenaApp = (titulo: string, itens: (d: DadosAnuncio, e: ReturnType<typeof u
   };
   const lista = itens(d, e).map((it, i) => ({ ...it, em: quando(it.k, 0.2 + i * 0.2) }));
   return (
-    <FundoMarca a={AMB.agua}>
-      <Titulo texto={titulo} em={a.ini - 6} tamanho={cabe(titulo, 104)} claro />
+    <FundoMarca a={amb}>
+      {extra}
+      <Titulo texto={titulo} em={a.ini - 6} tamanho={cabe(titulo, 104)} claro={amb.claro} />
       <Celular modelo="cel-esquerda" x={760} y={1100} largura={430} em={a.ini - 8} de="direita" telas={[{ em: 0, src: 'telas/real-inicio.png' }, ...lista.map((it) => ({ em: it.em, src: TELAS[it.k] ?? 'telas/real-trilha.png' }))]} />
-      {lista.map((it, i) => <Etiqueta key={it.k} icone={it.icone} texto={it.texto} em={it.em} x={40} y={720 + i * 175} largura={470} letra={36} de="esquerda" claro />)}
+      {lista.map((it, i) => <Etiqueta key={it.k} icone={it.icone} texto={it.texto} em={it.em} x={40} y={720 + i * 175} largura={470} letra={36} de="esquerda" claro={amb.claro} />)}
       <Efeito nome="whoosh" em={a.ini - 8} volume={0.35} />
       {lista.map((it) => <Efeito key={it.k} nome="pop" em={it.em} volume={0.3} />)}
-      <Aviso claro />
+      <Aviso claro={amb.claro} />
     </FundoMarca>
   );
 };
@@ -481,10 +482,15 @@ const Botao6: React.FC<PropsCena> = ({ falas }) => {
 /* ---- 7 · apresentador (clipe gerado por IA, entra como dado do concurso) ------------------------------- */
 const semAcento = (s: string) => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/[^a-z0-9]/g, '');
 
-/** Legenda grande do apresentador: blocos de até 3 palavras, quebra na pontuação; a cidade sozinha, na tarja laranja. */
-export const blocos = (texto: string, cidade: string): { de: number; ws: string[]; tarja: boolean }[] => {
-  const ws = texto.split(/\s+/).filter(Boolean);
-  const daCidade = new Set(cidade.split(/\s+/).map(semAcento));
+/** Legenda grande do clipe de IA: blocos de até 3 palavras, quebra na pontuação; os destaques (a cidade, "de graça")
+ *  ficam sozinhos, na tarja. */
+export const blocos = (ws: string[], destaques: string[]): { de: number; ws: string[]; tarja: boolean }[] => {
+  const marca = ws.map(() => false);
+  for (const frase of destaques.map((x) => x.split(/\s+/).map(semAcento))) {
+    for (let i = 0; i + frase.length <= ws.length; i++) {
+      if (frase.every((p, j) => semAcento(ws[i + j]) === p)) frase.forEach((_, j) => (marca[i + j] = true));
+    }
+  }
   const out: { de: number; ws: string[]; tarja: boolean }[] = [];
   let trecho: number[] = [];
   const fecha = () => {
@@ -497,10 +503,10 @@ export const blocos = (texto: string, cidade: string): { de: number; ws: string[
     trecho = [];
   };
   ws.forEach((w, i) => {
-    if (daCidade.has(semAcento(w))) {
+    if (marca[i]) {
       fecha();
       const ult = out[out.length - 1];
-      if (ult?.tarja && ult.de + ult.ws.length === i) ult.ws.push(w);
+      if (ult?.tarja && ult.de + ult.ws.length === i && !/[?!.,:;]$/.test(ws[i - 1])) ult.ws.push(w);
       else out.push({ de: i, ws: [w], tarja: true });
       return;
     }
@@ -511,20 +517,27 @@ export const blocos = (texto: string, cidade: string): { de: number; ws: string[
   return out;
 };
 
-const Apresentador7: React.FC<PropsCena> = ({ falas }) => {
+type Clipe = { video: string; texto: string; palavras?: [string, number][]; destaques?: string[] };
+/** Cena do clipe de IA em tela cheia, sem logo, com a legenda grande no tempo da fala. `y`: centro da legenda
+ *  (fora dos rostos); `cor`: a tarja dos destaques. */
+export const cenaClipe = ({ y = 1300, cor = M.laranjaVivo, sombraCor = 'rgba(168,56,11,0.45)' }: { y?: number; cor?: string; sombraCor?: string } = {}): React.FC<PropsCena> => ({ falas }) => {
   const [a] = falas;
   const d = useD() as DadosAnuncio;
   const f = useCurrentFrame();
   const { fps } = useVideoConfig();
-  const ap = d.apresentador as { video: string; texto: string };
+  const ap = d.apresentador as Clipe;
   const src = staticFile(ap.video);
-  const t = (i: number) => a.ini + Math.round((a.palavras?.[i]?.[1] ?? 0) * fps);
-  const bs = blocos(ap.texto, d.cidade);
+  const ws = ap.palavras ? ap.palavras.map((p) => p[0]) : ap.texto.split(/\s+/);
+  const seg = (i: number) => (ap.palavras ? ap.palavras[i]?.[1] : a.palavras?.[i]?.[1]) ?? 0;
+  const t = (i: number) => a.ini + Math.round(seg(i) * fps);
+  const bs = blocos(ws, ap.destaques ?? [d.cidade]);
   const atual = [...bs].reverse().find((b) => f >= t(b.de) - 2) ?? bs[0];
   const m = mola(f, fps, t(atual.de) - 2, { damping: 12, stiffness: 220 });
-  const dur = Math.round(5 * fps) - 1; // os clipes de IA têm 5 s: depois disso o último quadro fica parado
-  // entra de perto (punch-in) e respira devagar; a origem alta não corta o rosto
-  const z = interpolate(f, [0, 10], [1.12, 1.02], { ...CLAMP, easing: (x) => 1 - (1 - x) ** 3 }) + interpolate(f, [10, 170], [0, 0.05], CLAMP);
+  // o áudio do clipe começa 8 quadros depois (scripts/anuncio.py): o vídeo dura a fala + 8; depois o último quadro fica parado
+  const dur = a.fim - a.ini + 8 - 3;
+  // entra de perto (punch-in) e respira devagar; a origem alta não corta os rostos
+  const z = interpolate(f, [0, 10], [1.12, 1.02], { ...CLAMP, easing: (x) => 1 - (1 - x) ** 3 }) + interpolate(f, [10, dur], [0, 0.05], CLAMP);
+  const emCima = y < 960;
   return (
     <AbsoluteFill style={{ background: '#000' }}>
       <AbsoluteFill style={{ transform: `scale(${z})`, transformOrigin: '50% 28%' }}>
@@ -538,21 +551,22 @@ const Apresentador7: React.FC<PropsCena> = ({ falas }) => {
         </Sequence>
       </AbsoluteFill>
       <Vinheta forca={0.35} />
-      <Sombra de="base" altura={1000} forca={0.55} />
-      <div style={{ position: 'absolute', left: 60, right: 60, top: 1150, height: 300, display: 'flex', alignItems: 'center', justifyContent: 'center', transform: `scale(${0.6 + 0.4 * m})`, opacity: Math.min(1, m * 2.5), filter: m < 0.6 ? `blur(${(0.6 - m) * 14}px)` : undefined }}>
-        <div style={{ fontFamily: fonte.display, fontWeight: 800, fontSize: atual.tarja ? 150 : 124, lineHeight: 1.05, textAlign: 'center', color: '#fff', textShadow: atual.tarja ? 'none' : '0 6px 0 rgba(0,40,45,0.55), 0 14px 40px rgba(0,0,0,0.45)', ...(atual.tarja ? { background: M.laranjaVivo, padding: '10px 44px 22px', borderRadius: 26, transform: 'rotate(-3deg)', boxShadow: '0 24px 50px rgba(168,56,11,0.45), inset 0 -10px 0 rgba(0,0,0,0.12)' } : {}) }}>
+      <Sombra de={emCima ? 'topo' : 'base'} altura={emCima ? 700 : 1000} forca={emCima ? 0.45 : 0.55} />
+      <div style={{ position: 'absolute', left: 60, right: 60, top: y - 150, height: 300, display: 'flex', alignItems: 'center', justifyContent: 'center', transform: `scale(${0.6 + 0.4 * m})`, opacity: Math.min(1, m * 2.5), filter: m < 0.6 ? `blur(${(0.6 - m) * 14}px)` : undefined }}>
+        <div style={{ fontFamily: fonte.display, fontWeight: 800, fontSize: atual.tarja ? 150 : 124, lineHeight: 1.05, textAlign: 'center', color: '#fff', textShadow: atual.tarja ? 'none' : '0 6px 0 rgba(0,40,45,0.55), 0 14px 40px rgba(0,0,0,0.45)', ...(atual.tarja ? { background: cor, padding: '10px 44px 22px', borderRadius: 26, transform: 'rotate(-3deg)', boxShadow: `0 24px 50px ${sombraCor}, inset 0 -10px 0 rgba(0,0,0,0.12)` } : {}) }}>
           {atual.ws.join(' ')}
         </div>
       </div>
       <Grao forca={0.08} />
-      {bs.map((b) => <Efeito key={b.de} nome={b.tarja ? 'ding' : 'pop'} em={t(b.de) - 2} volume={b.tarja ? 0.35 : 0.18} />)}
+      {bs.map((b) => <Efeito key={b.de} nome={b.tarja ? 'ding' : 'pop'} em={t(b.de) - 2} volume={b.tarja ? 0.35 : 0.14} />)}
       <Aviso />
     </AbsoluteFill>
   );
 };
+const Apresentador7 = cenaClipe();
 
 /** Faísca: raios curtos que estouram em volta do logo. */
-const Faisca: React.FC<{ em: number; x: number; y: number; raio?: number }> = ({ em, x, y, raio = 330 }) => {
+export const Faisca: React.FC<{ em: number; x: number; y: number; raio?: number }> = ({ em, x, y, raio = 330 }) => {
   const f = useCurrentFrame();
   const p = interpolate(f, [em, em + 18], [0, 1], { ...CLAMP, easing: (v) => 1 - (1 - v) ** 3 });
   if (f < em || p >= 1) return null;

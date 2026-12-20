@@ -13,6 +13,7 @@ import { criarVideo } from '../Video';
 import { ANO, Bokeh, CHAMPANHE, Explosao, MarDeBolas, Ouro, Peca3D, Placar, Poeira, Raios, Tag3D, TituloAno } from '../mundos/fimdeano';
 import { chicote, glitch, luzQuente } from '../mundos/kit';
 import { PILOTO } from './piloto';
+import { GRUPO_IA } from './grupoIA';
 import { Assinatura, BarraMarca, Camera, JA, reais, useE, type DadosAnuncio } from './anuncio12';
 import { BotaoSite, FundoMarca } from '../mundos/marca';
 import { Aviso, cabe, DadosCtx, dm, fraseOferta, Legenda, q, useD, type Legendas } from './molde';
@@ -171,6 +172,7 @@ export const ANUNCIOS: Record<string, Tipo> = {
   '3': { ...PILOTO['3'], transicoes: [glitch(), luzQuente()] },
   '4': { ...PILOTO['4'], transicoes: [glitch(), chicote()] },
   grupo: { ...PILOTO.grupo, transicoes: [chicote(), luzQuente()] },
+  ...GRUPO_IA,
   apresentador: { ...PILOTO.apresentador, transicoes: [chicote(), luzQuente(), chicote(), glitch(), luzQuente()] },
 };
 
@@ -182,7 +184,9 @@ export const VideoAnuncio: React.FC<PropsAnuncio> = (p) => {
     const linha = linhaAnuncio(p);
     const t = ANUNCIOS[p.tipo];
     const marca = linha.cenas.find((c) => c.nome === 'marca')?.inicio ?? linha.duracao;
-    const fecho = linha.cenas.find((c) => c.nome === 'fecho');
+    // vídeos que abrem com clipe de IA: sem logo enquanto falam e no encerramento (lá o logo é grande)
+    const clipe = ['apresentador', 'grupo-sala', 'grupo-paroquia'].includes(p.tipo);
+    const ultima = linha.cenas[linha.cenas.length - 1];
     return criarVideo({
       linha,
       componentes: { ...t.cenas, marca: Assinatura },
@@ -190,9 +194,8 @@ export const VideoAnuncio: React.FC<PropsAnuncio> = (p) => {
       trilha: t.trilha,
       sobreposicao: () => (
         <>
-          {/* 7-apresentador: sem logo enquanto ele fala e no encerramento (lá o logo é grande) */}
-          <BarraMarca ate={p.tipo === 'apresentador' ? (fecho?.inicio ?? marca) + 6 : marca} fora={p.tipo === 'apresentador' ? [-20, linha.cenas[0].duracao + 4] : undefined} />
-          <Legenda linha={linha} legendas={p.legendas} tam={64} y={1800} frases pula={['fecho', 'parcelas', 'botao', 'oferta', ...(p.tipo === 'apresentador' ? ['gancho'] : [])]} />
+          <BarraMarca ate={clipe ? ultima.inicio + 6 : marca} fora={clipe ? [-20, linha.cenas[0].duracao + 4] : undefined} />
+          <Legenda linha={linha} legendas={p.legendas} tam={64} y={1800} frases pula={['fecho', 'parcelas', 'botao', 'oferta', ...(clipe ? ['gancho'] : [])]} />
         </>
       ),
     });

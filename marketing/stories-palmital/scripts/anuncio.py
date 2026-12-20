@@ -82,10 +82,16 @@ def falas(d: dict, tipo: str) -> dict[str, list[str]]:
 
 
 # ---- anúncios de 12 s: cada fala é um clipe; o que é igual entre concursos é gravado uma vez (economia de cota) --------
-ARQUIVO.update({'1': '1-salario', '2': '2-questao', '3': '3-prazo', '4': '4-oferta', 'grupo': '6-grupo', 'apresentador': '7-apresentador'})
+ARQUIVO.update({'1': '1-salario', '2': '2-questao', '3': '3-prazo', '4': '4-oferta', 'grupo': '6-grupo', 'apresentador': '7-apresentador',
+                'grupo-sala': '8-grupo-sala', 'grupo-paroquia': '9-grupo-paroquia'})
 # 7-apresentador: abre com um clipe de apresentador gerado por IA (aprovado pelo dono), que entra como dado do concurso:
 # {"<slug>": {"video": "<mp4 de origem, 9:16>", "texto": "<o que ele fala, palavra por palavra>"}}
-APRESENTADORES = RAIZ / 'dados' / 'apresentadores.json'
+APRESENTADORES = RAIZ / 'dados' / 'apresentadores.json'  # {slug: {tipo: {video, texto ({{tela|voz}}), destaques?, cargo_curto?}}}
+CLIPE_IA = ('apresentador', 'grupo-sala', 'grupo-paroquia')  # tipos que abrem com um clipe gerado por IA
+
+
+def clipe_ia(d: dict, tipo: str) -> dict:
+    return json.loads(APRESENTADORES.read_text(encoding='utf-8'))[d['slug']][tipo]
 QUESTOES = RAIZ / 'dados' / 'questoes-anuncio.json'
 BANCA_FALADA = {'FAFIPA': 'Fafípa', 'FURB': 'Fúrbi', 'AMEOSC': 'Ameósqui', 'Legalle': 'Legále', 'Selecon': 'Selecón', 'EDUCA': 'Edúca',
                 'Actio': 'Áctio', 'GL Consultoria': 'gê éle Consultoria', 'UniFil': 'Unifíl', 'Consesp': 'Consésp', 'Univali': 'Univáli',
@@ -160,7 +166,7 @@ def clipes(d: dict, tipo: str) -> dict[str, list[tuple[str, str, str | None]]]:
                 'parcelas': [comum('q-parcelas2', 'Depois, {{R$ 297|duzentos e noventa e sete}}. Em até {{6x|seis vezes}} no cartão.')]}
     if tipo == 'apresentador':
         # roteiro aprovado pelo dono em 19/12, palavra por palavra: apresentador → salário → vaga → app → oferta → fecho
-        ap = json.loads(APRESENTADORES.read_text(encoding='utf-8'))[s]
+        ap = clipe_ia(d, tipo)
         cc = ap.get('cargo_curto', cargo)  # "Guarda Civil"
         v = e['valor']
         sal = f"{{{{R$ {v:,.0f}|{molde.por_extenso(int(v)).capitalize()} reais}}}}".replace(',', '.')
@@ -173,6 +179,12 @@ def clipes(d: dict, tipo: str) -> dict[str, list[tuple[str, str, str | None]]]:
                         meu('ap-app2', f"No Fuse Aprova você estuda só o que cai pra {cc}, com questões da {bf}, que é a banca da prova, e simulados no estilo que a banca cobra.")],
                 'oferta': [meu('ap-oferta', f"É o curso preparatório pra você passar no concurso de {d['cidade']}. {R197}, só até {data(ate)}, e dá pra parcelar.")],
                 'fecho': [comum('ap-toca', 'Toca no botão e começa hoje.')]}
+    if tipo in ('grupo-sala', 'grupo-paroquia'):
+        # convite do grupo (8 e 9): o diálogo gerado por IA abre; o objetivo é o grupo, então o app vem sem preço
+        return {'gancho': [(f'concursos/{s}/c-{tipo}', 'fala', None)],
+                'enquete': [comum('g-enquete', 'Uma questão por dia, da banca da sua prova. De graça.')],
+                'app': [comum(f"g-app-{chave(b)}", f"E quem quer ir além tem o curso completo no app do Fuse Aprova: trilha do cargo, questões da {bf} e simulados no estilo da banca.")],
+                'botao': [comum('grupo-botao', 'Toque no botão e entre no grupo.')]}
     if tipo == 'grupo':
         return {'gancho': [comum('q-grupo1', 'Uma questão por dia, grátis no WhatsApp.')],
                 'grupo': [meu('q-grupo2', f"É o grupo do Fuse Aprova pro {d['alvo']}.")],
@@ -182,16 +194,18 @@ def clipes(d: dict, tipo: str) -> dict[str, list[tuple[str, str, str | None]]]:
     raise ValueError(tipo)
 
 
-def apresentador(d: dict) -> dict:
-    """Prepara o clipe do apresentador: 1080x1920 com leve nitidez (sem cortar), o áudio dele como uma fala e o tempo de
-    cada palavra pelo alinhamento forçado (não gasta cota de voz). Devolve o que vai nos dados do vídeo."""
+def apresentador(d: dict, tipo: str = 'apresentador') -> dict:
+    """Prepara o clipe de IA que abre o vídeo: 1080x1920 com leve nitidez (sem cortar), o áudio dele como uma fala e o
+    tempo de cada palavra pelo alinhamento forçado (não gasta cota de voz). Devolve o que vai nos dados do vídeo."""
     from alinha import alinhar_wav
     from palavras import palavras
-    a = json.loads(APRESENTADORES.read_text(encoding='utf-8'))[d['slug']]
-    rel = f"video/apresentador/{d['slug']}.mp4"
+    a = clipe_ia(d, tipo)
+    nome = d['slug'] if tipo == 'apresentador' else f"{d['slug']}-{tipo}"
+    rel = f"video/apresentador/{nome}.mp4"
     mp4 = RAIZ / 'public' / rel
-    cid = f"concursos/{d['slug']}/c-apresentador"
+    cid = f"concursos/{d['slug']}/c-{tipo}"
     wav = RAIZ / 'public' / 'audio' / cid / 'voz-fala-1.wav'
+    falado, tela = separa(a['texto'])
     if not mp4.exists():
         mp4.parent.mkdir(parents=True, exist_ok=True)
         sh(f'ffmpeg -loglevel error -y -i "{a["video"]}" -vf "scale=1080:1920:flags=lanczos,unsharp=5:5:0.7:5:5:0" -an -c:v libx264 -crf 16 -pix_fmt yuv420p {mp4.relative_to(RAIZ).as_posix()}')
@@ -200,16 +214,18 @@ def apresentador(d: dict) -> dict:
         # sem os 8 primeiros quadros: a fala entra 8 quadros depois do início da cena (linhaDoTempo), e o vídeo começa no 0
         sh(f'ffmpeg -loglevel error -y -ss {8 / 30:.4f} -i "{a["video"]}" -vn -ac 1 -ar 44100 {wav.relative_to(RAIZ).as_posix()}')
     src = RAIZ / 'src' / cid
+    arq = f'audio/{cid}/voz-fala-1.wav'
     if not (src / 'legendas.json').exists():
-        ini = alinhar_wav(wav, a['texto'])
-        arq = f'audio/{cid}/voz-fala-1.wav'
+        ini = alinhar_wav(wav, falado)
         seg = float(subprocess.run(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', str(wav)], capture_output=True, text=True, check=True).stdout)
         src.mkdir(parents=True, exist_ok=True)
-        nar = {'fala': [{'arquivo': arq, 'segundos': round(seg, 3), 'texto': a['texto'], 'palavras': palavras(a['texto'], ini)}]}
+        nar = {'fala': [{'arquivo': arq, 'segundos': round(seg, 3), 'texto': falado, 'palavras': palavras(falado, ini)}]}
         (src / 'narracao.json').write_text(json.dumps(nar, ensure_ascii=False, indent=2), encoding='utf-8')
-        leg = {arq: [[m.group(), round(ini[m.start()], 3)] for m in re.finditer(r'\S+', a['texto'])]}
+        pos = [m.start() for m in re.finditer(r'\S+', falado)]
+        leg = {arq: [[w, round(ini[pos[k]], 3)] for w, k in tela]}
         (src / 'legendas.json').write_text(json.dumps(leg, ensure_ascii=False, indent=1), encoding='utf-8')
-    return {'video': rel, 'texto': a['texto']}
+    leg = json.loads((src / 'legendas.json').read_text(encoding='utf-8'))[arq]
+    return {'video': rel, 'texto': ' '.join(w for w, _ in leg), 'palavras': leg, 'destaques': a.get('destaques', [d['cidade']])}
 
 
 def tem_clipe(cid: str) -> bool:
@@ -219,8 +235,8 @@ def tem_clipe(cid: str) -> bool:
 def voz_clipes(d: dict, tipo: str) -> int:
     """Grava os clipes que faltam; devolve os caracteres gastos (aprox.)."""
     gasto = 0
-    if tipo == 'apresentador':
-        apresentador(d)
+    if tipo in CLIPE_IA:
+        apresentador(d, tipo)
     for cena in clipes(d, tipo).values():
         for cid, nome, texto in cena:
             if texto is None or tem_clipe(cid):
@@ -245,8 +261,8 @@ def props_clipes(d: dict, tipo: str) -> dict:
             nar[cena] += n[nome]
             leg.update({k: v for k, v in l.items() if any(f['arquivo'] == k for f in n[nome])})
     extra = {'questao': questao(d)} if tipo in ('2', 'grupo') else {}
-    if tipo == 'apresentador':
-        extra = {'apresentador': apresentador(d), 'questao': questao(d)}
+    if tipo in CLIPE_IA:
+        extra = {'apresentador': apresentador(d, tipo), 'questao': questao(d)}
     return {'tipo': tipo, 'dados': {**d, 'escolhido': escolhido(d), **extra}, 'narracao': nar, 'legendas': leg}
 
 
@@ -332,8 +348,8 @@ def render(d: dict, tipo: str, previa: bool) -> pathlib.Path:
         for c in clipes(d, tipo).values():
             for cid, _, _ in c:
                 liga(cid)
-    if tipo == 'apresentador':
-        rel = apresentador(d)['video']
+    if tipo in CLIPE_IA:
+        rel = apresentador(d, tipo)['video']
         dst = molde.BUNDLE / 'public' / rel
         dst.parent.mkdir(parents=True, exist_ok=True)
         dst.unlink(missing_ok=True)
@@ -407,14 +423,22 @@ def legendas_txt(d: dict) -> None:
                            f"No Fuse Aprova você estuda só o que cai pra {cargo}, com {banco} (a banca da prova) e simulados.",
                            f"{curso}. {preco}"],
     }
-    if not (APRESENTADORES.exists() and d['slug'] in json.loads(APRESENTADORES.read_text(encoding='utf-8'))):
+    tem = json.loads(APRESENTADORES.read_text(encoding='utf-8')).get(d['slug'], {}) if APRESENTADORES.exists() else {}
+    grupo_ia = [f"Você viu que dá pra estudar pro {d['alvo']} no grupo do WhatsApp, de graça?", '',
+                f"É o grupo do Fuse Aprova: todo dia, às 8h, uma questão da {d['banca']} (a banca da prova) e às 20h a resposta comentada.",
+                f"E quem quer ir além tem o curso completo no app do Fuse Aprova: trilha do cargo, {banco} e simulados no estilo da banca.", '',
+                'Entre no grupo: <LINK DO GRUPO>']
+    for t, nome in (('grupo-sala', '8-grupo-sala'), ('grupo-paroquia', '9-grupo-paroquia')):
+        if t in tem:
+            blocos[nome] = grupo_ia
+    if 'apresentador' not in tem:
         del blocos['7-apresentador']
     linhas = [f"LEGENDAS · {d['selo']}", f"Prova: {dm(d['prova'])} · anúncios de {dm(d['anuncios'][0])} a {dm(d['anuncios'][1])} · "
               f"R$ 197 até {dm(d['r197_ate'])}", f"Link do anúncio: {link(d)}", '']
     for nome, corpo in blocos.items():
         if nome == '5-mega':
             linhas.append('(5-mega: só serve até 31/12, dia do sorteio)')
-        linhas += [f'===== {nome}.mp4 =====', *corpo, *(fim if nome != '6-grupo' else []), '']
+        linhas += [f'===== {nome}.mp4 =====', *corpo, *(fim if 'grupo' not in nome else []), '']
     pasta(d).mkdir(parents=True, exist_ok=True)
     (pasta(d) / 'LEGENDAS.txt').write_text('\n'.join(linhas), encoding='utf-8')
 
