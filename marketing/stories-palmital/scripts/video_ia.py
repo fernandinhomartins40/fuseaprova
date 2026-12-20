@@ -13,6 +13,12 @@ PROMPT=('Vertical selfie video, a friendly Brazilian man around 30 years old, sh
  'in a bright modern living room, looking straight at the camera and speaking enthusiastically in Brazilian Portuguese: '
  '"Vai fazer o concurso da Prefeitura de Senjés? Olha isso!" (the city name is pronounced \"sen-JÉS\", stress on the last syllable). Plain polo shirt with no logos. Natural lip movement matching the speech, realistic, handheld phone camera.')
 PROMPT=sys.argv[4] if len(sys.argv)>4 else PROMPT
+ff=extra.pop('first_frame_file',None)
+if ff:  # imagem local vira o primeiro quadro (data URL em JPEG para caber no pedido)
+    import base64,io
+    from PIL import Image
+    im=Image.open(ff).convert('RGB'); buf=io.BytesIO(); im.save(buf,'JPEG',quality=88)
+    extra['frame_images']=[{'type':'image_url','image_url':{'url':'data:image/jpeg;base64,'+base64.b64encode(buf.getvalue()).decode()},'frame_type':'first_frame'}]
 body={'model':modelo,'prompt':PROMPT,'aspect_ratio':'9:16','generate_audio':True}; body.update(extra)
 try: j=json.load(req('https://openrouter.ai/api/v1/videos',body))
 except urllib.error.HTTPError as e: print('ERRO',e.code,e.read().decode()[:800]); sys.exit(1)

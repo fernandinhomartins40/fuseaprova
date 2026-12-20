@@ -1,7 +1,25 @@
 {
  "senges-pr-2026": {
-  "video": "C:/Users/fusea/Downloads/teste-ia-2-wan-3.0.mp4",
-  "texto": "Vai fazer o concurso da Prefeitura de Sengés? Olha isso!",
-  "cargo_curto": "Guarda Civil"
+  "apresentador": {
+   "video": "C:/Users/fusea/Downloads/teste-ia-2-wan-3.0.mp4",
+   "texto": "Vai fazer o concurso da Prefeitura de Sengés? Olha isso!",
+   "cargo_curto": "Guarda Civil"
+  },
+  "grupo-sala": {
+   "video": "C:/Users/fusea/Downloads/teste-ia-3-sala-voz-padrao.mp4",
+   "texto": "Você viu que dá pra estudar pro concurso da Prefeitura de Sengés no grupo do WhatsApp, de graça? Sério? Como assim? É o grupo do Fuse Aprova. Todo dia, {{às 8h|às oito}}, chega uma questão da banca e {{às 20h|às vinte}} vem a resposta comentada. Nossa, que demais! Me manda o link? Mando agora. A prova é dia {{17 de janeiro.|dezessete de janeiro.}} Bora estudar juntas? Bora!",
+   "destaques": [
+    "Sengés",
+    "de graça"
+   ]
+  },
+  "grupo-paroquia": {
+   "video": "C:/Users/fusea/Downloads/teste-ia-4-paroquia-voz-padrao.mp4",
+   "texto": "Você viu que dá pra estudar pro concurso da Prefeitura de Sengés no grupo do WhatsApp, de graça? Sério? Como assim? É o grupo do Fuse Aprova. Todo dia, {{às 8h|às oito}}, chega uma questão da banca e {{às 20h|às vinte}} vem a resposta comentada. Nossa, que demais! Me manda o link? Mando agora. A prova é dia {{17 de janeiro.|dezessete de janeiro.}} Bora estudar juntas? Bora!",
+   "destaques": [
+    "Sengés",
+    "de graça"
+   ]
+  }
  }
 }

@@ -375,6 +375,11 @@ const Chicote: React.FC<PT> = ({ children, presentationDirection, presentationPr
 };
 export const chicote = (): TransitionPresentation<SemProps> => ({ component: Chicote, props: {} });
 
+/** Continua: corte invisível entre cenas que mostram o mesmo quadro (só a cena nova aparece). */
+// o wrapper envolve a cena inteira (progresso 0 antes da transição): só some quando a transição começa
+const Continua: React.FC<PT> = ({ children, presentationDirection, presentationProgress: p }) => <AbsoluteFill style={{ opacity: presentationDirection === 'exiting' && p > 0 ? 0 : 1 }}>{children}</AbsoluteFill>;
+export const continua = (): TransitionPresentation<SemProps> => ({ component: Continua, props: {} });
+
 /** Urgência: falha de sinal — separação RGB, tremida, faixas e clarão vermelho no corte. */
 const Glitch: React.FC<PT> = ({ children, presentationDirection, presentationProgress: p }) => {
   const id = `gl${sid()}`;
