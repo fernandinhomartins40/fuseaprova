@@ -25,11 +25,11 @@ const ExclusaoDeConta = lazy(() =>
 );
 const Pagamento = EH_APP ? Vazio : lazy(() => import('../telas/Pagamento'));
 const Apostilas = EH_APP ? Vazio : lazy(() => import('../telas/apostilas/Apostilas'));
-const DescubraCargo = lazy(() => import('../telas/edital/DescubraCargo'));
+const EscolherConcurso = lazy(() => import('../telas/concursos/EscolherConcurso'));
+const DescubraConcurso = lazy(() => import('../telas/concursos/DescubraConcurso'));
 // D77: vitrine dos concursos, só no site (o app nativo não vende, D20).
 const Vitrine = EH_APP ? Vazio : lazy(() => import('../telas/concursos/Vitrine'));
 const ConcursoPublico = EH_APP ? Vazio : lazy(() => import('../telas/concursos/ConcursoPublico'));
-const DescubraConcurso = EH_APP ? Vazio : lazy(() => import('../telas/concursos/DescubraConcurso'));
 const Onboarding = lazy(() => import('../telas/Onboarding'));
 const Aprender = lazy(() => import('../telas/Aprender'));
 const SobreConcurso = lazy(() => import('../telas/SobreConcurso'));
@@ -187,12 +187,12 @@ export function Rotas() {
           <Route path="/apostilas" element={<Apostilas />} />
         )}
         {/* D44: ferramenta do edital de Palmital, sem login; no app também (pedido do dono, 28/11). */}
-        <Route path="/descubra-seu-cargo" element={<DescubraCargo />} />
+        <Route path="/descubra-seu-cargo" element={<EscolherConcurso />} />
+        <Route path="/concursos/:slug/descubra-seu-cargo" element={<DescubraConcurso />} />
         {!EH_APP ? (
           <>
             <Route path="/concursos" element={<Vitrine />} />
             <Route path="/concursos/:slug" element={<ConcursoPublico />} />
-            <Route path="/concursos/:slug/descubra-seu-cargo" element={<DescubraConcurso />} />
           </>
         ) : null}
         {/* D51: campanha de dezembro (bio, grupo de estudos, sorteio), sem login e fora do app nativo. */}

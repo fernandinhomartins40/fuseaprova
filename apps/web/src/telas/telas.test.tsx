@@ -505,11 +505,17 @@ ${paragrafo}`);
     expect(screen.getByText('Motorista')).toBeInTheDocument();
     expect(screen.queryByText('Enfermeiro')).not.toBeInTheDocument();
     await userEvent.click(screen.getByRole('button', { name: 'DESCUBRA SEU CARGO' }));
-    await userEvent.click(await screen.findByRole('button', { name: /Enfermeiro/ }));
-    expect(screen.getByText(/Falta: Graduação em Enfermagem/)).toBeInTheDocument();
-    await userEvent.click(screen.getByRole('checkbox', { name: 'Graduação em Enfermagem' }));
-    await userEvent.click(screen.getByRole('checkbox', { name: 'Registro no COREN' }));
-    expect(screen.getByText('Você atende')).toBeInTheDocument();
+    // D87: perguntas adaptadas ao edital, uma a uma, e o resultado por grupo.
+    await userEvent.click(await screen.findByRole('button', { name: 'COMEÇAR' }));
+    await userEvent.click(await screen.findByRole('button', { name: 'Faculdade completa' }));
+    await userEvent.click(await screen.findByRole('button', { name: 'Enfermagem' }));
+    await userEvent.click(screen.getByRole('button', { name: 'CONTINUAR' }));
+    await userEvent.click(await screen.findByRole('button', { name: 'Sim' })); // conselho
+    await userEvent.click(await screen.findByRole('button', { name: 'Não tenho CNH' }));
+    const tantoFaz = screen.queryByRole('button', { name: 'Tanto faz' });
+    if (tantoFaz) await userEvent.click(tantoFaz);
+    expect(await screen.findByText('Mais indicado para você')).toBeInTheDocument();
+    expect(screen.getByRole('button', { name: /1\s*Você atende/ })).toBeInTheDocument();
     await userEvent.click(screen.getByRole('button', { name: 'ESTUDAR PARA ESTE CARGO' }));
     await waitFor(() => expect(local).toBe('/cadastro'));
   });

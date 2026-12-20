@@ -227,12 +227,12 @@ export default function Aprender() {
         </button>
       )}
 
-      {/* D44: o "Descubra seu cargo" só existe para o edital de Palmital. */}
-      {/palmital/i.test(u.concurso?.nome ?? '') ? (
+      {/* D87: o edital do concurso do aluno, cargo por cargo. */}
+      {u.concurso ? (
         <button
           type="button"
           className={s.desempenho}
-          onClick={() => navegar('/descubra-seu-cargo')}
+          onClick={() => navegar('/descubra-seu-cargo?meu=1')}
         >
           <span className={s.desempenhoIcone}>
             <Imagem nome="icone-localizacao" tamanho={34} />

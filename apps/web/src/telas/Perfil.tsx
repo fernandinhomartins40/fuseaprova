@@ -164,11 +164,11 @@ export default function Perfil() {
             <IconeTraco nome="chevron" tamanho={22} />
           </button>
 
-          {/palmital/i.test(u.concurso?.nome ?? '') ? (
+          {u.concurso ? (
             <button
               type="button"
               className={s.edital}
-              onClick={() => navegar('/descubra-seu-cargo')}
+              onClick={() => navegar('/descubra-seu-cargo?meu=1')}
             >
               <span className={s.editalIcone}>
                 <Imagem nome="icone-localizacao" tamanho={34} />
