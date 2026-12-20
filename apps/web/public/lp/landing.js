@@ -113,8 +113,10 @@
         a.append(el('span', c.venda === 'vendendo' ? 'selo' : 'selo prep', c.venda === 'vendendo' ? 'Preparatório aberto' : 'Em preparação'));
         const fatos = el('ul');
         if (c.dataProva) fatos.append(el('li', '', 'Prova: ' + dataBR(c.dataProva)));
-        if (c.inscricoes) fatos.append(el('li', '', 'Inscrições até ' + dataBR(c.inscricoes.fim)));
-        if (c.cargos) fatos.append(el('li', '', c.cargos + (c.cargos === 1 ? ' cargo' : ' cargos')));
+        if (c.inscricoes) fatos.append(el('li', '', c.inscricoesEncerradas ? 'Inscrições encerradas' : 'Inscrições até ' + dataBR(c.inscricoes.fim)));
+        const abertos = c.venda === 'vendendo';
+        const n = abertos ? c.cargosAbertos : c.cargos;
+        if (n) fatos.append(el('li', '', n + (n === 1 ? ' cargo' : ' cargos') + (abertos ? (n === 1 ? ' disponível' : ' disponíveis') : ' no edital')));
         a.append(fatos);
         return a;
       }));

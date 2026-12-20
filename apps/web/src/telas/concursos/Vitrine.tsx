@@ -2,7 +2,7 @@ import { useQuery } from '@tanstack/react-query';
 import { Link } from 'react-router-dom';
 import { chamar, mensagemDeErro } from '../../api/cliente';
 import { CabecalhoVoltar, Capi, Carregando, Cartao, Chip, ErroTela, Pagina } from '../../ui';
-import { CabecalhoConcurso, dataBR, textoPreco } from './comum';
+import { CabecalhoConcurso, dataBR, textoCargos, textoPreco } from './comum';
 import s from './Concursos.module.css';
 
 /** D77: `/concursos`, os concursos abertos (só no site; o app nativo não vende, D20). */
@@ -42,8 +42,9 @@ export default function Vitrine() {
                         {c.venda === 'vendendo' ? 'Preparatório aberto' : 'Em breve'}
                       </Chip>
                       <Chip>
-                        {c.cargos} cargos · {c.vagas} vagas
+                        {textoCargos(c)}
                       </Chip>
+                      {c.inscricoesEncerradas ? <Chip>Inscrições encerradas</Chip> : null}
                       {c.maiorSalario ? <Chip variante="ouro">até {c.maiorSalario}</Chip> : null}
                       {c.venda === 'vendendo' ? (
                         <Chip variante="acerto">

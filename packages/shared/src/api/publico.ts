@@ -3,7 +3,7 @@
  * `em_preparacao` que já têm o edital público; `vendendo` com a prova já feita vira encerrado.
  */
 import { z } from 'zod';
-import { VENDAS_CONCURSO } from '../dominio.js';
+import { AREAS_CARGO, VENDAS_CONCURSO } from '../dominio.js';
 import { EditalPublicoSchema } from '../editais/editalPublico.js';
 import { Dia, Uuid } from './comum.js';
 
@@ -29,7 +29,12 @@ export const ConcursoVitrine = z.object({
   venda: ZVendaConcurso,
   brasaoUrl: z.string().nullable(),
   inscricoes: z.object({ inicio: Dia, fim: Dia }).nullable(),
+  /** true depois do último dia de inscrição (São Paulo); a prova ainda pode estar por vir. */
+  inscricoesEncerradas: z.boolean(),
+  /** Cargos do edital. */
   cargos: z.number().int(),
+  /** Cargos com o preparatório aberto (D83); 0 quando o concurso não está à venda. */
+  cargosAbertos: z.number().int(),
   vagas: z.number().int(),
   maiorSalario: z.string().nullable(),
   /** D85: preço de agora do 1º concurso (com a promoção, se valer). */
@@ -46,7 +51,20 @@ export type ConcursoVitrine = z.infer<typeof ConcursoVitrine>;
 export const VitrineResposta = z.object({ concursos: z.array(ConcursoVitrine) });
 export type VitrineResposta = z.infer<typeof VitrineResposta>;
 
-export const ConcursoPublicoResposta = ConcursoVitrine.extend({ edital: EditalPublicoSchema });
+/** O cargo do app que corresponde a um cargo do edital (pelo nome). */
+export const CargoPreparatorio = z.object({
+  id: Uuid,
+  nome: z.string(),
+  area: z.enum(AREAS_CARGO),
+  /** O preparatório deste cargo está aberto? */
+  aberto: z.boolean(),
+});
+export type CargoPreparatorio = z.infer<typeof CargoPreparatorio>;
+
+export const ConcursoPublicoResposta = ConcursoVitrine.extend({
+  edital: EditalPublicoSchema,
+  preparatorio: z.array(CargoPreparatorio),
+});
 export type ConcursoPublicoResposta = z.infer<typeof ConcursoPublicoResposta>;
 
 export const SlugParams = z.object({ slug: z.string().regex(/^[a-z0-9]+(-[a-z0-9]+)*$/) });
