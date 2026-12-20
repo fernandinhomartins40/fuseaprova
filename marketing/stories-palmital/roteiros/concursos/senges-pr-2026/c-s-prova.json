@@ -1,0 +1,65 @@
+{
+  "voz": "Qrdut83w0Cr152Yb4Xn3",
+  "nomeVoz": "Paulo",
+  "modelo": "eleven_v4",
+  "semente": 1414,
+  "ajustes": {
+    "stability": 0.45,
+    "similarity_boost": 0.8,
+    "style": 0.45,
+    "use_speaker_boost": true,
+    "speed": 1.2
+  },
+  "nomeOrigem": {
+    "wav": "audio/nome-paulo.wav",
+    "texto": "o aplicativo do Fúzi Apróva."
+  },
+  "titulo": "concursos/senges-pr-2026/c-s-prova",
+  "pronuncia": {
+    "Fuse": "Fúzi",
+    "Aprova": "Apróva"
+  },
+  "falas": {
+    "fala": [
+      "O primeiro passo é a prova, dia dezessete de janeiro."
+    ]
+  },
+  "legendas": {
+    "fala": [
+      [
+        [
+          "O",
+          0
+        ],
+        [
+          "primeiro",
+          1
+        ],
+        [
+          "passo",
+          2
+        ],
+        [
+          "é",
+          3
+        ],
+        [
+          "a",
+          4
+        ],
+        [
+          "prova,",
+          5
+        ],
+        [
+          "dia",
+          6
+        ],
+        [
+          "17/01.",
+          7
+        ]
+      ]
+    ]
+  }
+}

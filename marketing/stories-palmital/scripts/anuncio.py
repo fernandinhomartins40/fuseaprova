@@ -119,6 +119,12 @@ def nivel_falado(n: str) -> str:
     return 'ensino médio' if 'médio' in n else 'ensino técnico' if 'técnico' in n else 'ensino fundamental' if 'fundamental' in n else 'ensino superior'
 
 
+# cargo com artigo e nome curto na fala do 1-salário (o artigo não dá para tirar do nome do cargo)
+GANCHO_SALARIO = {'senges-pr-2026': 'Quanto ganha um guarda civil em Sengés?'}
+TITULO_SALARIO = {'senges-pr-2026': 'Quanto ganha um / guarda civil / *em Sengés?*'}
+CARGO_CURTO = {'senges-pr-2026': 'Guarda Civil'}
+
+
 def clipes(d: dict, tipo: str) -> dict[str, list[tuple[str, str, str | None]]]:
     """cena -> [(id do clipe, cena no clipe, texto)]; texto None = clipe que já existe (ex.: a frase da oferta da Mega)."""
     s = d['slug']
@@ -144,11 +150,15 @@ def clipes(d: dict, tipo: str) -> dict[str, list[tuple[str, str, str | None]]]:
     num_vagas = molde.num(d['vagas'], 'vaga', 'vagas', True) if d['vagas'] else 'cadastro reserva'
     mil = questao(d)['questoes_banca'] // 1000
     if tipo == '1':
-        return {'gancho': [meu('q-salario2', f"{cargo} ganha {reais_falado(e['valor']).replace(' reais', '')} por mês." if e else 'Salário todo mês, com estabilidade.')],
-                'concurso': [meu('q-concurso1b', f"Vaga do {d['alvo']}, prova em {data(d['prova'])}.")],
-                'prep': [comum('q-prep2', 'E tem preparatório: o Fuse Aprova.')],
-                'app': [comum(f"q-app1b-{chave(b)}", f"No app: trilha do cargo, questões da {bf} e simulados.")],
-                'fecho': [oferta]}
+        # dono 20/12: roteiro aprovado no artefato "Roteiros do piloto Sengés": pergunta → valor → prova → app → oferta → fecho
+        curto1 = CARGO_CURTO.get(s, cargo)
+        app = f"questões da {bf} e simulados no estilo da banca."
+        oferta1 = clipes(d, '2')  # a oferta completa e o fechamento são os mesmos do 2-questão
+        return {'gancho': [meu('s-quanto', GANCHO_SALARIO.get(s, f"Sabe quanto ganha {cargo} em {d['cidade']}?"))],
+                'valor': [meu('s-valor', f"{{{{R$ {int(e['valor']):,}|{molde.por_extenso(int(e['valor'])).capitalize()} reais}}}} por mês. ".replace(',', '.', 1) + (f"E são {num_vagas}." if d['vagas'] else 'E tem cadastro reserva.'))],
+                'prova': [meu('s-prova', f"O primeiro passo é a prova, dia {data(d['prova'])}.")],
+                'app': [meu('s-app', f"No Fuse Aprova você estuda só o que cai pra {curto1}, com {app}")],
+                'fecho': oferta1['fecho'], 'encerra': oferta1['encerra']}
     if tipo == '2':
         q = questao(d)
         # dono 20/12: frase com nexo ("mais de 9 mil QUESTÕES"), simulado e acesso no fim; nunca "explicadas" para a UniFil
@@ -267,7 +277,9 @@ def props_clipes(d: dict, tipo: str) -> dict:
             n, l = carrega(cid)
             nar[cena] += n[nome]
             leg.update({k: v for k, v in l.items() if any(f['arquivo'] == k for f in n[nome])})
-    extra = {'questao': questao(d)} if tipo in ('2', 'grupo') else {}
+    extra = {'questao': questao(d)} if tipo in ('1', '2', 'grupo') else {}
+    if tipo == '1' and d['slug'] in CARGO_CURTO:
+        extra |= {'cargo_curto': CARGO_CURTO[d['slug']], 'titulo_gancho': TITULO_SALARIO[d['slug']]}
     if tipo in CLIPE_IA:
         extra = {'apresentador': apresentador(d, tipo), 'questao': questao(d)}
     return {'tipo': tipo, 'dados': {**d, 'escolhido': escolhido(d), **extra}, 'narracao': nar, 'legendas': leg}

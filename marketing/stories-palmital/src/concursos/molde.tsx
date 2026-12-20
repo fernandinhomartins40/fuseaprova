@@ -799,7 +799,16 @@ const Oferta5: React.FC<PropsCena> = ({ falas }) => {
 
 /* Legenda grande (funciona no mudo) -------------------------------------------------------------- */
 /** Palavras da fala em blocos de até ~24 letras; cada palavra acende quando é dita. Fora do fecho e da marca. */
-/** `frases`: cada bloco é uma frase inteira (quebra em . ! ?), em até 2 linhas a partir de baixo; frase longa demais não aparece. */
+/** `frases`: cada bloco é uma frase inteira (quebra em . ! ?), em até 2 linhas a partir de baixo; frase longa vira 2 ou mais partes. */
+const parteFrase = (b: [string, number][]): [string, number][][] => {
+  const tam = (x: [string, number][]) => x.reduce((n, [w]) => n + w.length + 1, 0);
+  if (tam(b) <= 66 || b.length < 2) return [b];
+  // corta na vírgula mais perto do meio; sem vírgula, na palavra do meio
+  const dist = (i: number) => Math.abs(tam(b.slice(0, i)) - tam(b) / 2);
+  const meios = b.map((_, i) => i).slice(1).sort((x, y) => dist(x) - dist(y));
+  const i = meios.find((k) => /,$/.test(b[k - 1][0]) && dist(k) < tam(b) * 0.3) ?? meios[0];
+  return [...parteFrase(b.slice(0, i)), ...parteFrase(b.slice(i))];
+};
 export const Legenda: React.FC<{ linha: Linha; legendas: Legendas; max?: number; tam?: number; y?: number; pula?: string[]; frases?: boolean }> = ({ linha, legendas, max = 24, tam = 58, y = 1440, pula = [], frases = false }) => {
   const f = useCurrentFrame();
   for (const c of linha.cenas) {
@@ -820,6 +829,7 @@ export const Legenda: React.FC<{ linha: Linha; legendas: Legendas; max?: number;
         atual.push(p);
       }
       if (atual.length) blocos.push(atual);
+      if (frases) blocos.splice(0, blocos.length, ...blocos.flatMap(parteFrase));
       const t = (f - ini) / FPS;
       let b = 0;
       while (b + 1 < blocos.length && blocos[b + 1][0][1] <= t) b++;
@@ -827,7 +837,6 @@ export const Legenda: React.FC<{ linha: Linha; legendas: Legendas; max?: number;
       if (!bloco) return null;
       const ultima = bloco.reduce((u, [, s2], i) => (s2 <= t ? i : u), -1);
       const letras = bloco.reduce((n, [w]) => n + w.length + 1, 0);
-      if (frases && letras > 66) return null;
       const tamF = frases ? (letras > 30 ? Math.round(tam * 0.8) : tam) : tam;
       return (
         <div style={{ position: 'absolute', left: 0, right: 0, ...(frases ? { bottom: 1920 - y } : { top: y }), display: 'flex', justifyContent: 'center' }}>

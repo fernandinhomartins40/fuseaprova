@@ -1,0 +1,51 @@
+{
+  "fala": [
+    {
+      "arquivo": "audio/concursos/senges-pr-2026/c-s-prova/voz-fala-1.wav",
+      "segundos": 3.478,
+      "texto": "O primeiro passo é a prova, dia dezessete de janeiro.",
+      "palavras": [
+        [
+          "o",
+          0.06
+        ],
+        [
+          "primeiro",
+          0.16
+        ],
+        [
+          "passo",
+          0.58
+        ],
+        [
+          "e",
+          1.1
+        ],
+        [
+          "a",
+          1.16
+        ],
+        [
+          "prova",
+          1.32
+        ],
+        [
+          "dia",
+          2.02
+        ],
+        [
+          "dezessete",
+          2.26
+        ],
+        [
+          "de",
+          2.9
+        ],
+        [
+          "janeiro",
+          3.02
+        ]
+      ]
+    }
+  ]
+}

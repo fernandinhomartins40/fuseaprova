@@ -167,7 +167,7 @@ export const ANUNCIOS: Record<string, Tipo> = {
     trilha: 'audio/concursos/_trilha/mega.wav',
   },
   // identidade Fuse Aprova do piloto de Sengés (src/concursos/piloto.tsx); o CENAS12 antigo fica só de referência
-  '1': { ...PILOTO['1'], transicoes: [chicote(), luzQuente()] },
+  '1': { ...PILOTO['1'], transicoes: [continua(), chicote(), luzQuente(), chicote(), luzQuente()] },
   '2': { ...PILOTO['2'], transicoes: [continua(), continua(), luzQuente(), chicote(), luzQuente()] },  // corte invisível: a questão segue na frente
   '3': { ...PILOTO['3'], transicoes: [glitch(), luzQuente()] },
   '4': { ...PILOTO['4'], transicoes: [glitch(), chicote()] },

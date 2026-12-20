@@ -1,0 +1,67 @@
+{
+  "fala": [
+    {
+      "arquivo": "audio/concursos/senges-pr-2026/c-s-valor/voz-fala-1.wav",
+      "segundos": 4.641,
+      "texto": "Dois mil oitocentos e trinta e dois reais por mês. E são treze vagas.",
+      "palavras": [
+        [
+          "dois",
+          0.1
+        ],
+        [
+          "mil",
+          0.4
+        ],
+        [
+          "oitocentos",
+          0.6
+        ],
+        [
+          "e",
+          1.28
+        ],
+        [
+          "trinta",
+          1.4
+        ],
+        [
+          "e",
+          1.66
+        ],
+        [
+          "dois",
+          1.74
+        ],
+        [
+          "reais",
+          1.98
+        ],
+        [
+          "por",
+          2.38
+        ],
+        [
+          "mes",
+          2.58
+        ],
+        [
+          "e",
+          3.24
+        ],
+        [
+          "sao",
+          3.38
+        ],
+        [
+          "treze",
+          3.68
+        ],
+        [
+          "vagas",
+          4.08
+        ]
+      ]
+    }
+  ]
+}
