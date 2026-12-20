@@ -896,3 +896,9 @@ Regra do dono para todas as bancas: quando um cargo não alcança 200 questões 
 ## D83: cargo que só falha na cobertura de temas abre a venda (19/12/2026)
 
 Decisão do dono: um cargo com 200 ou mais questões da profissão, nenhuma de outra profissão, só da banca do concurso e com o simulado montando **abre a venda** mesmo cobrindo menos de 70% dos temas do edital. Os temas que faltam são completados depois com autorais (D82). O `concurso:auditar` continua mostrando a cobertura; o script de abertura trata "só temas" como aprovado.
+
+## D86: biblioteca de autorais por profissão e prova sem específicos (20/12/2026, pedido do dono: abrir os concursos em preparação)
+
+- **Biblioteca:** a autoral vale para a profissão, não para o edital. `packages/shared/src/editais/biblioteca.ts` diz quais profissões estudam cada assunto, e `comBiblioteca` traduz para os cargos dos concursos de `CONCURSOS_COM_BIBLIOTECA`. Os arquivos novos ficam em `dados/autorais/biblioteca/` (regras no `LEIA-ME.md`, conferência com `conferir.py`). Palmital fica de fora e não muda.
+- **Como ligar:** `autorais:biblioteca <pasta> [--concurso <slug,slug>] --confirmar` cria as seções e importa o que falta, sem duplicar.
+- **Prova sem específicos:** 72 cargos (quase todos de ensino fundamental, com prova prática) não têm conhecimentos específicos na objetiva. A auditoria pedia 200 questões da profissão mesmo assim; agora pede 200 das matérias que a prova tem, e a trilha desses cargos não mostra a unidade da área.

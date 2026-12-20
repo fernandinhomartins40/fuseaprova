@@ -408,6 +408,23 @@ export async function importarAutorais(
         })
         .onConflictDoNothing();
     }
+    // D86: a questão que já existia passa a valer também na área dos cargos deste concurso. Só em
+    // assunto criado para as autorais: a regra do pacote já o esconde de quem não é da profissão.
+    for (const { arq } of lidos) {
+      const regra = p.assuntosAutorais[arq.assunto]!;
+      if (regra.slug !== arq.assunto || regra.disciplina !== 'especificos') continue;
+      for (const area of areasDoAssuntoAutoralNo(p, regra))
+        await tx
+          .update(questoes)
+          .set({ areas: sql`array_append(${questoes.areas}, ${area}::text)` })
+          .where(
+            and(
+              eq(questoes.assuntoId, idAssunto.get(arq.assunto)!),
+              eq(questoes.origem, 'autoral'),
+              sql`not (${area}::text = any(${questoes.areas}))`,
+            ),
+          );
+    }
     await tx.insert(auditoria).values({
       acao: 'autorais.importar',
       alvo: 'questoes',

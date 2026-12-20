@@ -4,7 +4,7 @@
  */
 import { eq, inArray } from 'drizzle-orm';
 import { schema } from '@fuse/db';
-import { criarRng, montarSimulado } from '@fuse/shared';
+import { criarRng, montarSimulado, type SlugDisciplina } from '@fuse/shared';
 import {
   chaveBanca,
   chavesBancasDoConcurso,
@@ -68,7 +68,14 @@ export async function auditarConcurso(
     const montagem = montarSimulado(plano.porBloco, plano.dist, criarRng(`auditoria:${cargo.id}`));
     const doSimulado = montagem.ok ? new Set(montagem.questoes) : new Set<string>();
     const noSimuladoFora = especificos.filter((c) => doSimulado.has(c.id) && !plano.doFoco(c));
-    const outras = new Set([...naTrilha, ...noSimuladoFora].map((c) => c.id));
+    // D86: prova sem específicos (ensino fundamental com prova prática): a trilha não mostra a área.
+    const semEspecificos = plano.dist.especificos === 0;
+    const outras = new Set(
+      semEspecificos ? [] : [...naTrilha, ...noSimuladoFora].map((c) => c.id),
+    );
+    const comunsDaProva = plano.cands.filter(
+      (c) => c.slug !== 'especificos' && plano.dist[c.slug as SlugDisciplina] > 0,
+    ).length;
 
     const temas = temasDoEditalNo(pacote, cargo.nome)?.especificos ?? [];
     const porTema = new Map<string, number>();
@@ -96,11 +103,19 @@ export async function auditarConcurso(
 
     const motivos: string[] = [];
     const avisos: string[] = [];
-    if (profissao < MIN_QUESTOES_PROFISSAO)
+    if (semEspecificos) {
+      avisos.push(`a prova não tem específicos (${comunsDaProva} questões das outras matérias)`);
+      if (comunsDaProva < MIN_QUESTOES_PROFISSAO)
+        motivos.push(
+          `${comunsDaProva} questões das matérias da prova (mínimo ${MIN_QUESTOES_PROFISSAO})`,
+        );
+    } else if (profissao < MIN_QUESTOES_PROFISSAO)
       motivos.push(`${profissao} questões da profissão (mínimo ${MIN_QUESTOES_PROFISSAO})`);
     if (outras.size > 0) motivos.push(`${outras.size} questões de outra profissão`);
     // D81: sem a lista de temas, não há o que medir: vira aviso e não trava a venda.
-    if (temas.length === 0) avisos.push('o pacote do edital não lista os temas do específico');
+    if (semEspecificos) {
+      // Sem específicos não há tema a medir.
+    } else if (temas.length === 0) avisos.push('o pacote do edital não lista os temas do específico');
     else if (cobertos / temas.length < MIN_TEMAS_COBERTOS)
       motivos.push(
         `${cobertos} de ${temas.length} temas do edital com ${MIN_QUESTOES_TEMA_AUDITORIA}+ questões (mínimo 70%)`,

@@ -84,7 +84,10 @@ export async function estruturaDaTrilha(
       ),
     )
     .orderBy(asc(unidades.ordem), asc(unidades.criadoEm));
-  const us = todasUnidades.filter((x) => x.unidade.area !== null || !semProva.has(x.disciplina.slug));
+  // D86: a prova sem específicos tira só a unidade da área do cargo (a área extra o aluno escolheu).
+  const us = todasUnidades.filter(
+    (x) => !semProva.has(x.disciplina.slug) || (x.unidade.area !== null && x.unidade.area !== u.area),
+  );
   const idsU = us.map((x) => x.unidade.id);
   const ss = idsU.length
     ? await db.select().from(secoes).where(inArray(secoes.unidadeId, idsU)).orderBy(asc(secoes.ordem))
@@ -149,7 +152,7 @@ export async function estruturaDaTrilha(
   return { concurso, edital, foco, unidades: ordemUnidades.map((id) => porId.get(id)!), trechos };
 }
 
-/** D75: matérias comuns com zero questão na prova do cargo do edital (Belmonte não cobra Matemática). */
+/** D75/D86: matérias com zero questão na prova do cargo do edital (Belmonte não cobra Matemática). */
 async function materiasForaDaProva(db: Db, concurso: Concurso, cargoId: string | null | undefined) {
   if (!cargoId || !modoEdital(concurso)) return new Set<string>();
   const [c] = await db
@@ -158,7 +161,7 @@ async function materiasForaDaProva(db: Db, concurso: Concurso, cargoId: string |
     .where(eq(cargos.id, cargoId));
   if (!c || c.generico) return new Set<string>();
   return new Set<string>(
-    (['portugues', 'matematica', 'gerais'] as const).filter((d) => c.distribuicao[d] === 0),
+    (['portugues', 'matematica', 'gerais', 'especificos'] as const).filter((d) => c.distribuicao[d] === 0),
   );
 }
 
