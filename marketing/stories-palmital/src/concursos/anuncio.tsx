@@ -168,7 +168,7 @@ export const ANUNCIOS: Record<string, Tipo> = {
   },
   // identidade Fuse Aprova do piloto de Sengés (src/concursos/piloto.tsx); o CENAS12 antigo fica só de referência
   '1': { ...PILOTO['1'], transicoes: [chicote(), luzQuente()] },
-  '2': { ...PILOTO['2'], transicoes: [continua(), continua(), luzQuente(), chicote()] },  // corte invisível: a questão segue na frente
+  '2': { ...PILOTO['2'], transicoes: [continua(), continua(), luzQuente(), chicote(), luzQuente()] },  // corte invisível: a questão segue na frente
   '3': { ...PILOTO['3'], transicoes: [glitch(), luzQuente()] },
   '4': { ...PILOTO['4'], transicoes: [glitch(), chicote()] },
   grupo: { ...PILOTO.grupo, transicoes: [chicote(), luzQuente()] },
@@ -194,8 +194,8 @@ export const VideoAnuncio: React.FC<PropsAnuncio> = (p) => {
       trilha: t.trilha,
       sobreposicao: () => (
         <>
-          <BarraMarca ate={clipe ? ultima.inicio + 6 : marca} fora={clipe ? [-20, linha.cenas[0].duracao + 4] : undefined} />
-          <Legenda linha={linha} legendas={p.legendas} tam={64} y={1800} frases pula={['fecho', 'parcelas', 'botao', 'oferta', ...(clipe ? ['gancho'] : [])]} />
+          <BarraMarca ate={clipe || ultima.nome === 'encerra' ? ultima.inicio + 6 : marca} fora={clipe ? [-20, linha.cenas[0].duracao + 4] : undefined} />
+          <Legenda linha={linha} legendas={p.legendas} tam={64} y={1800} frases pula={['fecho', 'encerra', 'parcelas', 'botao', 'oferta', ...(clipe ? ['gancho'] : [])]} />
         </>
       ),
     });

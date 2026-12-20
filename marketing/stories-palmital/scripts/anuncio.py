@@ -158,7 +158,9 @@ def clipes(d: dict, tipo: str) -> dict[str, list[tuple[str, str, str | None]]]:
                 'banca': [meu('q-banca2', f"Ela é da {bf}, banca do concurso de {d['cidade']}.")],
                 'resposta': [comum(f"letra-{q['gabarito']}", f"Resposta certa: letra {q['gabarito']}.")],
                 'app': [comum(f"q-app2c-{chave(b)}-{mil}", app)],
-                'fecho': [meu('q-fecho2b', f"É o curso preparatório pra você passar no {d['alvo']}. Na promoção, o acesso completo sai por {R197} até {data(ate)}. Depois, fica {R_CHEIO}.")]}
+                'fecho': [meu('q-fecho2c', f"É o curso preparatório pra você passar no {d['alvo']}. Na promoção, o acesso completo sai por {R197} até {data(ate)}, em até {{{{6x|seis vezes}}}} sem juros. Depois, fica {R_CHEIO}.")],
+                # dono 20/12: o vídeo precisa de um fechamento; é o mesmo do 7-apresentador aprovado (logo grande e botão)
+                'encerra': [comum('ap-toca', 'Toca no botão e começa hoje.')]}
     if tipo == '3':
         return {'gancho': [meu('q-prova', f"Prova em {data(d['prova'])}.")],
                 'concurso': [meu('q-concurso3b', f"É o {d['alvo']}: {num_vagas}.")],

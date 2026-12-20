@@ -218,7 +218,7 @@ const Fecho: React.FC<PropsCena> = ({ falas }) => {
         </div>
         <div style={{ display: 'flex', justifyContent: 'center', gap: 18, marginTop: 18, ...linha(preco + 6) }}>
           <div style={{ display: 'flex', alignItems: 'center', gap: 10, padding: '12px 26px', borderRadius: 40, background: M.petroleo, color: '#fff', fontWeight: 800, fontSize: 40, boxShadow: `0 6px 0 ${M.petroleoEsc}` }}>até {dm(d.r197_ate)}</div>
-          <div style={{ display: 'flex', alignItems: 'center', padding: '12px 26px', borderRadius: 40, background: '#E3F4F2', color: M.petroleo, fontWeight: 800, fontSize: 40, boxShadow: '0 6px 0 #B5DCD8' }}>em até 6x</div>
+          <div style={{ display: 'flex', alignItems: 'center', padding: '12px 26px', borderRadius: 40, background: '#E3F4F2', color: M.petroleo, fontWeight: 800, fontSize: 40, boxShadow: '0 6px 0 #B5DCD8' }}>6x sem juros</div>
         </div>
         <div style={{ margin: '30px 70px 0', borderTop: '3px dashed #C4E2DF', paddingTop: 22, fontWeight: 800, fontSize: 40, color: '#5F7A7C', ...linha(depois) }}>
           Depois de {dm(d.r197_ate)}: R$ {cheio}
@@ -867,10 +867,22 @@ const FechoAp: React.FC<PropsCena> = ({ falas }) => {
   );
 };
 
+/** Fechamento dos vídeos sem apresentador: a chamada, o logo grande, o botão e a Capi comemorando. */
+const Encerra: React.FC<PropsCena> = (p) => {
+  const em = p.falas[0].ini - 6;
+  return (
+    <>
+      <FechoAp {...p} />
+      <Titulo texto="Comece a estudar / *hoje mesmo.*" em={em} tamanho={110} />
+      <Obj nome="mascote_celebrando" x={540} y={1565} tamanho={440} em={em + 8} de="baixo" />
+    </>
+  );
+};
+
 /* ---- montagem ------------------------------------------------------------------------------------- */
 export const PILOTO = {
   '1': { ordem: ['gancho', 'concurso', 'prep', 'app', 'fecho'], cenas: { gancho: Salario1, concurso: Concurso, prep: Preparatorio, app: App1, fecho: Fecho }, sobra: { gancho: -4, concurso: -6, prep: -6, app: -6, fecho: 10 }, trilha: 'audio/concursos/_trilha/1.wav' },
-  '2': { ordem: ['gancho', 'banca', 'resposta', 'app', 'fecho'], cenas: { gancho: Acerta2, banca: Banca2, resposta: Resposta2, app: App2, fecho: Fecho }, sobra: { gancho: -6, banca: 40, resposta: -4, app: -6, fecho: 10 }, trilha: 'audio/concursos/_trilha/3.wav' },
+  '2': { ordem: ['gancho', 'banca', 'resposta', 'app', 'fecho', 'encerra'], cenas: { gancho: Acerta2, banca: Banca2, resposta: Resposta2, app: App2, fecho: Fecho, encerra: Encerra }, sobra: { gancho: -6, banca: 40, resposta: -4, app: -6, fecho: -2, encerra: 14 }, trilha: 'audio/concursos/_trilha/3.wav' },
   '3': { ordem: ['gancho', 'concurso', 'agora', 'app', 'fecho'], cenas: { gancho: Prova3, concurso: Concurso3, agora: Agora3, app: App3, fecho: Fecho }, sobra: { gancho: 0, concurso: -6, agora: -6, app: -6, fecho: 10 }, trilha: 'audio/concursos/_trilha/5.wav' },
   '4': { ordem: ['gancho', 'curso', 'app', 'parcelas'], cenas: { gancho: Preco4, curso: Curso4, app: App4, parcelas: Parcelas4 }, sobra: { gancho: -4, curso: -6, app: -6, parcelas: 24 }, trilha: 'audio/concursos/_trilha/4.wav' },
   apresentador: { ordem: ['gancho', 'salario', 'vaga', 'app', 'oferta', 'fecho'], cenas: { gancho: Apresentador7, salario: Salario7, vaga: Vaga7, app: AppAp, oferta: OfertaAp, fecho: FechoAp }, sobra: { gancho: -12, salario: -8, vaga: -8, app: -8, oferta: -6, fecho: 14 }, trilha: 'audio/concursos/_trilha/1.wav' },
