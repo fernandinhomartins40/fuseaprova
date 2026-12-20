@@ -775,7 +775,7 @@
     "titulo": "Local da prestação do ISS",
     "texto": "O **art. 3º da LC 116** estabelece: **regra geral**, ISS devido no **estabelecimento do prestador** (ou no domicílio, se não houver estabelecimento). **Exceções** em incisos: p. ex., **local da obra** (construção civil), **local do tomador** (diversos serviços após a LC 157/2016) e **local do bem**.",
     "exemplos": [
-     "Prestador sediado em Palmital e serviço comum: ISS de Palmital.",
+     "Prestador sediado em Município A e serviço comum: ISS de Município A.",
      "Obra em outro município: ISS do local da obra."
     ],
     "macete": "Regra: estabelecimento do prestador.",
@@ -816,7 +816,7 @@
     "titulo": "ISS e obra",
     "texto": "Na **construção civil** e serviços correlatos (subitens como 7.02 e 7.05), o ISS é devido no **local da obra** (**art. 3º, III**). O **art. 7º, §2º, I**, permite **deduzir da base de cálculo** os **materiais fornecidos pelo prestador** nos itens **7.02 e 7.05**.",
     "exemplos": [
-     "Construtora de outra cidade faz obra em Palmital: ISS de Palmital.",
+     "Construtora de outra cidade faz obra em Município A: ISS de Município A.",
      "Material fornecido pelo prestador pode ser abatido."
     ],
     "macete": "Obra: ISS do local da execução.",

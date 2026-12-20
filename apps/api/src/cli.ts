@@ -46,6 +46,10 @@
  *     Sem --confirmar só mostra o antes e o que entraria. --concurso (D53): o slug do concurso
  *     do pacote do edital (padrão: palmital-pr-2026).
  *
+ * D86:
+ *   pnpm --filter @fuse/api cli autorais:biblioteca <pasta dados/autorais> [--concurso <slug,slug>] [--confirmar]
+ *     Liga a biblioteca de autorais por profissão aos concursos (padrão: todos os da biblioteca).
+ *
  * D74:
  *   pnpm --filter @fuse/api cli concurso:montar --concurso <slug> [--confirmar]
  *     Cria o concurso INATIVO, com os cargos do edital (@fuse/shared/montagens) e sem trilha: quem a
@@ -71,6 +75,7 @@ import {
   planejarEditalPalmital,
   publicarEditalPalmital,
 } from './servicos/editalPalmital.js';
+import { BIBLIOTECA, CONCURSOS_COM_BIBLIOTECA, pacoteDoConcurso } from '@fuse/shared/editais';
 import { montarConcurso } from './servicos/montarConcurso.js';
 import { liberarConcurso } from './servicos/liberarConcurso.js';
 import { aplicarPrecosConcursos } from './servicos/precosCli.js';
@@ -382,6 +387,51 @@ async function autoraisImportar(args: string[]): Promise<void> {
   }
 }
 
+/** D86: a biblioteca por profissão, em um ou mais concursos (cada um usa só os assuntos dos seus cargos). */
+async function autoraisBiblioteca(args: string[]): Promise<void> {
+  const { values, positionals } = parseArgs({
+    args,
+    allowPositionals: true,
+    options: { concurso: { type: 'string' }, confirmar: { type: 'boolean' } },
+  });
+  const pasta = positionals[0];
+  if (!pasta || !existsSync(pasta))
+    throw new Error('Uso: autorais:biblioteca <pasta> [--concurso <slug,slug>] [--confirmar]');
+  const porAssunto = new Map(
+    (readdirSync(pasta, { recursive: true }) as string[])
+      .map((f) => ({ caminho: f.replace(/\\/g, '/'), chave: f.replace(/^.*[\\/]|\.json$/g, '') }))
+      .filter((f) => f.caminho.endsWith('.json') && f.chave in BIBLIOTECA)
+      .map((f) => [
+        f.chave,
+        {
+          caminho: f.caminho,
+          conteudo: JSON.parse(readFileSync(join(pasta, f.caminho), 'utf8')) as unknown,
+        },
+      ]),
+  );
+  const conexao = conectar(process.env.DATABASE_URL, { max: 1 });
+  try {
+    for (const slug of values.concurso?.split(',') ?? CONCURSOS_COM_BIBLIOTECA) {
+      const regras = Object.keys(pacoteDoConcurso(slug)?.assuntosAutorais ?? {});
+      const arquivos = regras.flatMap((k) => porAssunto.get(k) ?? []);
+      if (!arquivos.length) {
+        console.info(`${slug}: nenhum assunto da biblioteca`);
+        continue;
+      }
+      const r = await importarAutorais(conexao.db, arquivos, {
+        confirmar: Boolean(values.confirmar),
+        concurso: slug,
+      });
+      const novas = r.linhas.reduce((n, l) => n + l.novas, 0);
+      console.info(
+        `${slug}: ${arquivos.length} assuntos, ${novas} questões novas, ${r.estrutura?.secoes ?? 0} seções criadas${r.gravado ? '' : ' (SIMULAÇÃO)'}`,
+      );
+    }
+  } finally {
+    await conexao.fechar();
+  }
+}
+
 /** D70: link de uso único (72 h) para o dono criar a conta do painel da Apostila Certa. */
 async function apostilaConvitePainel(args: string[]): Promise<void> {
   const { values } = parseArgs({ args, options: { site: { type: 'string' } } });
@@ -497,6 +547,7 @@ try {
   else if (comando === 'edital:palmital') await editalPalmital(resto);
   else if (comando === 'foco:cargo') await focoCargo(resto);
   else if (comando === 'autorais:importar') await autoraisImportar(resto);
+  else if (comando === 'autorais:biblioteca') await autoraisBiblioteca(resto);
   else if (comando === 'concurso:montar') await concursoMontar(resto);
   else if (comando === 'concurso:auditar') await concursoAuditar(resto);
   else if (comando === 'concurso:liberar') await concursoLiberar(resto);
@@ -505,7 +556,7 @@ try {
   else if (comando === 'apostila:aluno-teste') await apostilaAlunoTeste(resto);
   else {
     console.info(
-      'Comandos:\n  admin:criar --email <e-mail> --nome "<nome completo>" [--senha <senha>]\n  superadmin:criar --email <e-mail> [--nome "<nome completo>"] [--senha <senha>]\n  superadmin:resetar-2fa --email <e-mail> [--marca apostila]\n  edital:palmital [--simular | --aplicar | --publicar | --desfazer] [--confirmar]\n  foco:cargo [--revisoes | --desfazer] [--confirmar]\n  autorais:importar <pasta> [--concurso <slug>] [--confirmar]\n  concurso:montar --concurso <slug> [--confirmar]\n  concurso:auditar --concurso <slug>\n  concurso:liberar --concurso <slug> [--confirmar]\n  apostila:convite-painel [--site https://apostilacerta.com]\n  apostila:aluno-teste --email <e-mail>',
+      'Comandos:\n  admin:criar --email <e-mail> --nome "<nome completo>" [--senha <senha>]\n  superadmin:criar --email <e-mail> [--nome "<nome completo>"] [--senha <senha>]\n  superadmin:resetar-2fa --email <e-mail> [--marca apostila]\n  edital:palmital [--simular | --aplicar | --publicar | --desfazer] [--confirmar]\n  foco:cargo [--revisoes | --desfazer] [--confirmar]\n  autorais:importar <pasta> [--concurso <slug>] [--confirmar]\n  autorais:biblioteca <pasta> [--concurso <slug,slug>] [--confirmar]\n  concurso:montar --concurso <slug> [--confirmar]\n  concurso:auditar --concurso <slug>\n  concurso:liberar --concurso <slug> [--confirmar]\n  apostila:convite-painel [--site https://apostilacerta.com]\n  apostila:aluno-teste --email <e-mail>',
     );
     process.exitCode = comando ? 1 : 0;
   }

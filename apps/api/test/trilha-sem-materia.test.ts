@@ -32,3 +32,21 @@ it('cargo do edital com 0 questão de Português não vê a unidade de Portuguê
   expect(depois).not.toContain('portugues');
   expect(depois).toContain('especificos');
 });
+
+/** D86: prova sem conhecimentos específicos (cargo de ensino fundamental com prova prática). */
+it('cargo do edital com 0 questão de específicos não vê a unidade da área', async () => {
+  const [c] = await t.db.select().from(schema.concursos).where(eq(schema.concursos.slug, 'palmital-pr-2026'));
+  const [cargo] = await t.db
+    .select()
+    .from(schema.cargos)
+    .where(and(eq(schema.cargos.concursoId, c!.id), eq(schema.cargos.area, 'administrativo'), eq(schema.cargos.generico, false)));
+  const ver = async () =>
+    (await estruturaDaTrilha(t.db, { concursoId: c!.id, area: 'administrativo', cargoId: cargo!.id }))!.unidades.map(
+      (u) => u.disciplina.slug,
+    );
+  await t.db
+    .update(schema.cargos)
+    .set({ distribuicao: { ...cargo!.distribuicao, especificos: 0 } })
+    .where(eq(schema.cargos.id, cargo!.id));
+  expect(await ver()).not.toContain('especificos');
+});
