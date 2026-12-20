@@ -3,7 +3,7 @@
  * concursos `vendendo` ou `em_preparacao` que têm edital público (o de `concursos.edital` ou, sem
  * ele, o do pacote do edital); o concurso à venda com a prova já feita sai da vitrine.
  */
-import { inArray } from 'drizzle-orm';
+import { and, eq, inArray } from 'drizzle-orm';
 import { schema } from '@fuse/db';
 import {
   EditalPublicoSchema,
@@ -13,7 +13,7 @@ import {
   vendaEfetiva,
   type EditalPublico,
 } from '@fuse/shared/editais';
-import type { ConcursoPublicoResposta, ConcursoVitrine } from '@fuse/shared/api';
+import type { CargoPreparatorio, ConcursoPublicoResposta, ConcursoVitrine } from '@fuse/shared/api';
 import { diaSP, diferencaDias, precoVigenteConcurso } from '@fuse/shared';
 import { RE_GRUPO_WHATSAPP } from '@fuse/shared/api';
 import type { Config } from '../config.js';
@@ -29,7 +29,7 @@ export const grupoDoConcurso = (links: Concurso['links']): string | null =>
 const diasParaProva = (d: string | null, agora: Date) =>
   d ? Math.max(0, diferencaDias(d, diaSP(agora))) : null;
 
-const { concursos } = schema;
+const { concursos, cargos } = schema;
 type Concurso = typeof concursos.$inferSelect;
 
 /** Nome do arquivo do brasão em ARQUIVOS_DIR/brasoes (o mesmo filtro da rota que o serve). */
@@ -53,7 +53,39 @@ export function editalDoConcurso(c: Pick<Concurso, 'slug' | 'edital'>): EditalPu
   return pacoteDoConcurso(c.slug)?.edital ?? null;
 }
 
-function itemDaVitrine(c: Concurso, e: EditalPublico, global: Global, agora: Date): ConcursoVitrine {
+type CargoDoApp = Omit<CargoPreparatorio, 'aberto'> & { ativo: boolean };
+
+/** Os cargos do edital no app, por concurso (os genéricos de antes do edital ficam de fora). */
+async function cargosPorConcurso(db: Db, ids: string[]): Promise<Map<string, CargoDoApp[]>> {
+  const mapa = new Map<string, CargoDoApp[]>();
+  if (!ids.length) return mapa;
+  const linhas = await db
+    .select({
+      concursoId: cargos.concursoId,
+      id: cargos.id,
+      nome: cargos.nome,
+      area: cargos.area,
+      ativo: cargos.ativo,
+    })
+    .from(cargos)
+    .where(and(inArray(cargos.concursoId, ids), eq(cargos.generico, false)))
+    .orderBy(cargos.ordem, cargos.nome);
+  for (const { concursoId, ...c } of linhas) {
+    const lista = mapa.get(concursoId);
+    if (lista) lista.push(c);
+    else mapa.set(concursoId, [c]);
+  }
+  return mapa;
+}
+
+function itemDaVitrine(
+  c: Concurso,
+  e: EditalPublico,
+  doApp: CargoDoApp[],
+  global: Global,
+  agora: Date,
+): ConcursoVitrine {
+  const venda = vendaEfetiva(c, agora);
   const preco = precoVigenteConcurso({ global, concurso: c, agora });
   return {
     id: c.id,
@@ -66,10 +98,12 @@ function itemDaVitrine(c: Concurso, e: EditalPublico, global: Global, agora: Dat
     uf: c.uf,
     dataProva: c.dataProva,
     diasParaProva: diasParaProva(c.dataProva, agora),
-    venda: vendaEfetiva(c, agora),
+    venda,
     brasaoUrl: urlDoBrasao(c.brasao),
     inscricoes: e.inscricoes ?? null,
+    inscricoesEncerradas: !!e.inscricoes && diaSP(agora) > e.inscricoes.fim,
     cargos: e.cargos.length,
+    cargosAbertos: venda === 'vendendo' ? doApp.filter((g) => g.ativo).length : 0,
     vagas: totalDeVagas(e),
     maiorSalario: maiorSalario(e)?.texto ?? null,
     precoCentavos: preco.centavos,
@@ -94,8 +128,10 @@ async function naVitrine(db: Db, agora: Date) {
 
 export async function vitrine(db: Db, config: Config, agora: Date): Promise<ConcursoVitrine[]> {
   const { valores } = await lerPrecos(db, config);
-  return (await naVitrine(db, agora))
-    .map(({ c, e }) => itemDaVitrine(c, e, valores, agora))
+  const lista = await naVitrine(db, agora);
+  const doApp = await cargosPorConcurso(db, lista.map(({ c }) => c.id));
+  return lista
+    .map(({ c, e }) => itemDaVitrine(c, e, doApp.get(c.id) ?? [], valores, agora))
     .sort(
       (a, b) =>
         Number(b.venda === 'vendendo') - Number(a.venda === 'vendendo') ||
@@ -110,5 +146,15 @@ export async function concursoPublico(
   agora: Date,
 ): Promise<ConcursoPublicoResposta | null> {
   const x = (await naVitrine(db, agora)).find(({ c }) => c.slug === slug);
-  return x ? { ...itemDaVitrine(x.c, x.e, (await lerPrecos(db, config)).valores, agora), edital: x.e } : null;
+  if (!x) return null;
+  const doApp = (await cargosPorConcurso(db, [x.c.id])).get(x.c.id) ?? [];
+  const item = itemDaVitrine(x.c, x.e, doApp, (await lerPrecos(db, config)).valores, agora);
+  return {
+    ...item,
+    edital: x.e,
+    preparatorio: doApp.map(({ ativo, ...g }) => ({
+      ...g,
+      aberto: ativo && item.venda === 'vendendo',
+    })),
+  };
 }

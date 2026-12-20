@@ -960,7 +960,16 @@ const H: Partial<Record<NomeRota, Handler>> = {
   publicoConcurso: ({ params }) => {
     if ((params as { slug: string }).slug !== 'vila-modelo-pr-2026')
       throw new Falha(404, 'nao_encontrado', 'Concurso não encontrado.');
-    return { ...vitrineMock(), edital: EDITAL_MOCK };
+    return {
+      ...vitrineMock(),
+      edital: EDITAL_MOCK,
+      preparatorio: EDITAL_MOCK.cargos.map((g, i) => ({
+        id: `00000000-0000-4000-8000-00000000090${i}`,
+        nome: g.nome,
+        area: i === 0 ? ('saude_superior' as const) : ('operacional' as const),
+        aberto: true,
+      })),
+    };
   },
   meuConcursoSeguir: ({ corpo }) => {
     const c = corpo as { concursoId: string };
@@ -1948,7 +1957,9 @@ function vitrineMock() {
     venda: 'vendendo' as const,
     brasaoUrl: null,
     inscricoes: null,
+    inscricoesEncerradas: false,
     cargos: 2,
+    cargosAbertos: 2,
     vagas: 2,
     maiorSalario: 'R$ 5.000,00',
     precoCentavos: 39700,

@@ -1,3 +1,6 @@
+import { createHash } from 'node:crypto';
+import { readFile, writeFile } from 'node:fs/promises';
+import { resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { defineConfig, type Plugin } from 'vite';
 import react from '@vitejs/plugin-react';
@@ -40,6 +43,33 @@ function arquivosDoPainel(): { plugin: Plugin; arquivos: Set<string> } {
           for (const css of meta?.importedCss ?? []) arquivos.add(css);
         }
       },
+    },
+  };
+}
+
+/**
+ * A landing (public/lp) sai do Vite sem hash no nome e o nginx a guarda por 1 h: o HTML novo chegava
+ * com o CSS velho do aparelho. O build põe `?v=<hash do conteúdo>`, e cada publicação vale na hora.
+ */
+function versaoDaLanding(): Plugin {
+  let saida = '';
+  return {
+    name: 'fuse-versao-da-landing',
+    apply: 'build',
+    configResolved(c) {
+      saida = resolve(c.root, c.build.outDir);
+    },
+    async closeBundle() {
+      const pagina = resolve(saida, 'lp/index.html');
+      let html = await readFile(pagina, 'utf8');
+      for (const nome of ['landing.css', 'landing.js']) {
+        const conteudo = await readFile(resolve(saida, 'lp', nome));
+        const v = createHash('sha256').update(conteudo).digest('hex').slice(0, 10);
+        const novo = html.replace(`"/lp/${nome}"`, `"/lp/${nome}?v=${v}"`);
+        if (novo === html) throw new Error(`landing: não achei /lp/${nome} no HTML.`);
+        html = novo;
+      }
+      await writeFile(pagina, html);
     },
   };
 }
@@ -92,6 +122,7 @@ export default defineConfig(({ mode }) => {
       react(),
       mock ? apiSimulada() : null,
       app ? null : painel.plugin,
+      app ? null : versaoDaLanding(),
       app
         ? null
         : VitePWA({

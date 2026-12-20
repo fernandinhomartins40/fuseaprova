@@ -21,6 +21,14 @@ export function linkDaCompra(c: { id: string; slug: string }, logado: boolean): 
   return logado ? pix : `/cadastro?concurso=${c.slug}&voltar=${encodeURIComponent(pix)}`;
 }
 
+/** Só os cargos com o preparatório aberto; sem venda, os do edital. */
+export function textoCargos(c: Pick<ConcursoVitrine, 'venda' | 'cargos' | 'cargosAbertos'>): string {
+  const n = c.venda === 'vendendo' ? c.cargosAbertos : c.cargos;
+  const nome = n === 1 ? 'cargo' : 'cargos';
+  if (c.venda !== 'vendendo') return `${n} ${nome} no edital`;
+  return `${n} ${nome} ${n === 1 ? 'disponível' : 'disponíveis'}`;
+}
+
 /** "R$ 197" e, na promoção, "até 21/12" (D85). */
 export function textoPreco(c: Pick<ConcursoVitrine, 'precoCentavos' | 'precoDeCentavos' | 'promoAte'>): {
   preco: string;

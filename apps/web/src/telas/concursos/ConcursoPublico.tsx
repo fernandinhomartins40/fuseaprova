@@ -6,7 +6,7 @@ import { chamar, ErroApi, mensagemDeErro } from '../../api/cliente';
 import { useMe } from '../../api/consultas';
 import { Botao3D, CabecalhoVoltar, Campo, Carregando, Cartao, ErroTela, Pagina } from '../../ui';
 import NaoEncontrada from '../NaoEncontrada';
-import { CabecalhoConcurso, dataBR, linkDaCompra, NOMES_NIVEL, textoPreco } from './comum';
+import { CabecalhoConcurso, dataBR, linkDaCompra, NOMES_NIVEL, textoCargos, textoPreco } from './comum';
 import s from './Concursos.module.css';
 
 export function useConcursoPublico(slug: string) {
@@ -39,6 +39,7 @@ export default function ConcursoPublico() {
   const c = q.data;
   const e = c.edital;
   const vendendo = c.venda === 'vendendo';
+  const abertos = new Set(c.preparatorio.filter((p) => p.aberto).map((p) => p.nome));
   return (
     <Pagina>
       <CabecalhoVoltar para="/concursos" />
@@ -87,7 +88,9 @@ export default function ConcursoPublico() {
               <div>
                 <dt>Inscrições</dt>
                 <dd>
-                  {dataBR(e.inscricoes.inicio)} a {dataBR(e.inscricoes.fim)}
+                  {c.inscricoesEncerradas
+                    ? `Encerradas em ${dataBR(e.inscricoes.fim)}`
+                    : `${dataBR(e.inscricoes.inicio)} a ${dataBR(e.inscricoes.fim)}`}
                 </dd>
               </div>
             ) : null}
@@ -150,6 +153,7 @@ export default function ConcursoPublico() {
 
         <Cartao como="section">
           <h2 className={s.subtitulo}>Cargos</h2>
+          {vendendo ? <p className={s.ajuda}>Preparatório: {textoCargos(c)}.</p> : null}
           <Campo
             rotulo="Buscar cargo"
             valor={busca}
@@ -159,7 +163,12 @@ export default function ConcursoPublico() {
           {cargos.length === 0 ? <p className={s.ajuda}>Nenhum cargo com esse nome.</p> : null}
           {cargos.map((g) => (
             <details key={`${g.codigo ?? ''}${g.nome}`} className={s.cargo}>
-              <summary>{g.nome}</summary>
+              <summary>
+                {g.nome}
+                {abertos.has(g.nome) ? (
+                  <span className={s.seloAberto}>Preparatório aberto</span>
+                ) : null}
+              </summary>
               <p className={s.meta}>
                 {NOMES_NIVEL[g.nivel]} · {g.vagas} vaga(s) · {g.salario}
                 {g.carga ? ` · ${g.carga}` : ''}

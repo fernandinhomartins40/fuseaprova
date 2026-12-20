@@ -70,6 +70,34 @@ describe('vitrine pública (D77)', () => {
       inscricoes: { inicio: '2026-11-25', fim: '2026-12-27' },
     });
     expect(lista[1].venda).toBe('em_preparacao');
+    expect(lista[1].cargosAbertos).toBe(0);
+  });
+
+  it('conta só os cargos abertos e avisa quando as inscrições acabaram', async () => {
+    const pagina = async () =>
+      (await t.chamar('publicoConcurso', { params: { slug: 'palmital-pr-2026' } })).json();
+    const antes = await pagina();
+    expect(antes.inscricoesEncerradas).toBe(false);
+    const nomes = EDITAL_PUBLICO_PALMITAL.cargos.slice(0, 2).map((c) => c.nome);
+    for (const [i, nome] of nomes.entries()) {
+      await t.db
+        .insert(schema.cargos)
+        .values({ concursoId: palmitalId, nome, area: 'saude_superior', generico: false, ativo: i === 0 })
+        .onConflictDoUpdate({
+          target: [schema.cargos.concursoId, schema.cargos.nome],
+          set: { ativo: i === 0, generico: false },
+        });
+    }
+    const p = await pagina();
+    const aberto = (n: string) => p.preparatorio.find((x: { nome: string }) => x.nome === n).aberto;
+    expect([aberto(nomes[0]!), aberto(nomes[1]!)]).toEqual([true, false]);
+    expect(p.cargosAbertos).toBe(p.preparatorio.filter((x: { aberto: boolean }) => x.aberto).length);
+    expect(p.cargos).toBe(EDITAL_PUBLICO_PALMITAL.cargos.length);
+
+    const agora = t.relogio.agora();
+    t.relogio.definir(new Date('2026-12-28T00:30:00-03:00'));
+    expect((await pagina()).inscricoesEncerradas).toBe(true);
+    t.relogio.definir(agora);
   });
 
   it('a página do concurso traz o edital; concurso sem edital público ou encerrado não aparece', async () => {
