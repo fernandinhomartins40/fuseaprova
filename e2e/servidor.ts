@@ -77,6 +77,31 @@ const app = await criarApp({
 
 const db = banco.db;
 
+/**
+ * O navegador vence o cookie pela data REAL, e a API calcula o `Expires` pelo relógio simulado. Com a
+ * data simulada mais de 60 dias atrás (DIAS_SESSAO), a sessão já nascia vencida e tudo dava 401. Aqui o
+ * `Expires` mantém a mesma duração, contada da data real; cookie apagado (no passado) segue no passado.
+ */
+const comValidadeReal = (cookie: string): string =>
+  cookie.replace(/(;\s*Expires=)([^;]+)/i, (_, chave: string, data: string) => {
+    const restante = new Date(data).getTime() - relogio.agora().getTime();
+    return chave + new Date(Date.now() + restante).toUTCString();
+  });
+
+app.server.prependListener('request', (_req, res) => {
+  const original = res.writeHead.bind(res) as (status: number, ...resto: unknown[]) => typeof res;
+  res.writeHead = ((status: number, ...resto: unknown[]) => {
+    const cabecalhos = resto.at(-1) as Record<string, unknown> | undefined;
+    const cookie = cabecalhos?.['set-cookie'];
+    if (cabecalhos && cookie) {
+      cabecalhos['set-cookie'] = Array.isArray(cookie)
+        ? cookie.map((c) => comValidadeReal(String(c)))
+        : comValidadeReal(String(cookie));
+    }
+    return original(status, ...resto);
+  }) as typeof res.writeHead;
+});
+
 app.get('/__e2e/agora', async () => ({ agora: relogio.agora().toISOString() }));
 
 app.post<{ Body: { definir?: string; avancarMs?: number } }>('/__e2e/relogio', async (req) => {
