@@ -82,8 +82,8 @@ def falas(d: dict, tipo: str) -> dict[str, list[str]]:
 
 
 # ---- anúncios de 12 s: cada fala é um clipe; o que é igual entre concursos é gravado uma vez (economia de cota) --------
-ARQUIVO.update({'1': '1-salario', '2': '2-questao', '3': '3-prazo', '4': '4-oferta', 'grupo': '6-grupo', 'apresentador': '7-apresentador',
-                'grupo-sala': '8-grupo-sala', 'grupo-paroquia': '9-grupo-paroquia'})
+ARQUIVO.update({'1': '1-salario', '2': '2-questao', '3': '3-prazo', '4': '4-oferta', 'apresentador': '7-apresentador',
+                'grupo-sala': '8-grupo-sala', 'grupo-paroquia': '6-grupo-paroquia'})  # dono 20/12: a paróquia é o vídeo do grupo; o 6-grupo antigo saiu
 # 7-apresentador: abre com um clipe de apresentador gerado por IA (aprovado pelo dono), que entra como dado do concurso:
 # {"<slug>": {"video": "<mp4 de origem, 9:16>", "texto": "<o que ele fala, palavra por palavra>"}}
 APRESENTADORES = RAIZ / 'dados' / 'apresentadores.json'  # {slug: {tipo: {video, texto ({{tela|voz}}), destaques?, cargo_curto?}}}
@@ -436,10 +436,6 @@ def legendas_txt(d: dict) -> None:
         '5-mega': ['A Mega da Virada paga mais de R$ 1 bilhão, mas a chance é de 1 em 50 milhões. Concurso não é sorteio.', '',
                    (f"{e['nome']} no {d['alvo']}: {sal} por mês, perto de quem você ama." if e else 'Salário todo mês, perto de quem você ama.'),
                    f'{curso}, no Fuse Aprova.', preco],
-        '6-grupo': ['Uma questão por dia, grátis no WhatsApp.', '',
-                    f"É o grupo do Fuse Aprova pro {d['alvo']}: às 8h a questão da {d['banca']}, às 20h a resposta comentada.",
-                    'E no app do Fuse Aprova, a trilha completa e simulados.', '',
-                    'Entre no grupo: <LINK DO GRUPO>'],
         '7-apresentador': [f"Vai fazer o {d['alvo']}? Olha isso!", '',
                            f"{cargo}: {sal} por mês, trabalhando na sua cidade. {vagas}, prova em {dm(d['prova'])}.",
                            f"No Fuse Aprova você estuda só o que cai pra {cargo}, com {banco} (a banca da prova) e simulados.",
@@ -450,7 +446,7 @@ def legendas_txt(d: dict) -> None:
                 f"É o grupo do Fuse Aprova: todo dia, às 8h, uma questão da {d['banca']} (a banca da prova) e às 20h a resposta comentada.",
                 f"E quem quer ir além tem o curso completo no app do Fuse Aprova: trilha do cargo, {banco} e simulados no estilo da banca.", '',
                 'Entre no grupo: <LINK DO GRUPO>']
-    for t, nome in (('grupo-sala', '8-grupo-sala'), ('grupo-paroquia', '9-grupo-paroquia')):
+    for t, nome in (('grupo-sala', '8-grupo-sala'), ('grupo-paroquia', '6-grupo-paroquia')):
         if t in tem:
             blocos[nome] = grupo_ia
     if 'apresentador' not in tem:
@@ -468,7 +464,7 @@ def legendas_txt(d: dict) -> None:
 def leia_me(dados: list[dict]) -> None:
     nomes = {1: 'provas até 17/01', 2: 'provas de 18 a 31/01', 3: 'provas de 01 a 21/02', 4: 'provas depois de 21/02'}
     linhas = ['CAMPANHAS DOS CONCURSOS · anúncios de 12 s', '',
-              'Cada pasta: 1-salario, 2-questao, 3-prazo, 4-oferta, 5-mega (só até 31/12), 6-grupo (convite do grupo) e LEGENDAS.txt.',
+              'Cada pasta: 1-salario, 2-questao, 3-prazo, 4-oferta, 5-mega (só até 31/12), 6-grupo-paroquia (duas mulheres na frente da paróquia falando do grupo), 7-apresentador e LEGENDAS.txt.',
               'Link dos anúncios: https://www.fuseaprova.com.br/cadastro?concurso=<slug> (já escrito em cada LEGENDAS.txt).', '']
     for n in range(1, 5):
         linhas.append(f'ONDA {n} ({nomes[n]})')
@@ -481,7 +477,7 @@ def leia_me(dados: list[dict]) -> None:
 
 def andamento(dados: list[dict]) -> None:
     """out/concursos/ANDAMENTO.md: o que já está pronto em cada pasta de entrega (para retomar se a sessão cair)."""
-    nomes = ['1-salario', '2-questao', '3-prazo', '4-oferta', '5-mega', '6-grupo']
+    nomes = ['1-salario', '2-questao', '3-prazo', '4-oferta', '5-mega', '6-grupo-paroquia', '7-apresentador']
     linhas = ['# Andamento dos anúncios dos concursos (plano de 19/12)', '',
               f'Atualizado em {datetime.datetime.now():%d/%m %H:%M}. Entrega em ~/Downloads/Campanhas Concursos/Onda N/.', '',
               '| Onda | Prova | Concurso | ' + ' | '.join(nomes) + ' |', '|' + '---|' * (3 + len(nomes))]
