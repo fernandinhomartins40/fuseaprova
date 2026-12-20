@@ -276,108 +276,144 @@ const FechoParoquia: React.FC<PropsCena> = ({ falas }) => {
   );
 };
 
-/* ---- telas do WhatsApp por cima do diálogo (pedido do dono em 19/12) ------------------------------------- */
-// índices das palavras do diálogo (legendas.json): 21 "É o grupo…" até 41 "Nossa"; 44 "Me manda o link?" até 50 "A prova"
-type Msg = { em: number; lado: 'e' | 'd' | 'meio'; h: number; quem?: string; cor?: string; hora?: string; c: React.ReactNode };
+/* ---- celular com o WhatsApp por cima do diálogo (pedido do dono em 19/12) --------------------------------- */
+// Regra de tempo do dono: o elemento entra ANTES da fala (ANTES quadros), já cheio de conteúdo, e sai logo depois da
+// última mensagem; nunca fica parado esperando a fala. Índices = palavras do diálogo (legendas.json): 21 "É o grupo…",
+// 27 "Todo dia", 30 "chega", 33 "da", 36 "às 20h", 39 "resposta", 41 "Nossa", 44 "Me manda", 48 "Mando", 50 "A prova".
+const ANTES = 6;
+type Msg = { em: number; lado: 'e' | 'd' | 'meio'; h: number; quem?: string; hora?: string; c: React.ReactNode };
 
-/** Corta o clipe para uma tela cheia: entra com zoom e desfoque, sai do mesmo jeito; o áudio do diálogo continua. */
-const Inserto: React.FC<{ de: number; ate: number; children: React.ReactNode }> = ({ de, ate, children }) => {
+/** O celular realista entra rápido de baixo (mola firme, giro e rastro), fica no ar e sai caindo com desfoque. */
+const CelularZap: React.FC<{ de: number; ate: number; tela: React.ReactNode; giro: number }> = ({ de, ate, tela, giro }) => {
   const f = useCurrentFrame();
-  if (f < de - 1 || f > ate + 8) return null;
-  const e = interpolate(f, [de, de + 9], [0, 1], { ...CLAMP, easing: Easing.bezier(0.2, 0.8, 0.2, 1) }) * interpolate(f, [ate, ate + 7], [1, 0], CLAMP);
+  const { fps } = useVideoConfig();
+  if (f < de - 1 || f > ate + 10) return null;
+  const m = mola(f, fps, de, { damping: 15, stiffness: 210 });
+  const s = interpolate(f, [ate, ate + 9], [0, 1], { ...CLAMP, easing: Easing.bezier(0.5, 0, 0.75, 0) });
+  const fundo = Math.min(1, m * 1.6) * (1 - s);
+  const rastro = Math.abs(1 - m) * 22 + s * 18;
   return (
-    <AbsoluteFill style={{ backdropFilter: `blur(${e * 34}px) brightness(${1 - e * 0.5})` }}>
-      <AbsoluteFill style={{ opacity: e, transform: `scale(${1.08 - 0.08 * e})`, filter: e < 0.8 ? `blur(${(0.8 - e) * 16}px)` : undefined }}>{children}</AbsoluteFill>
-      <Efeito nome="whoosh" em={de - 2} volume={0.3} />
+    <AbsoluteFill>
+      <AbsoluteFill style={{ backdropFilter: `blur(${fundo * 26}px) brightness(${1 - fundo * 0.45}) saturate(${1 - fundo * 0.3})` }} />
+      <AbsoluteFill style={{ transform: `translateY(${(1 - m) * 1500 + s * 1500}px) rotate(${(1 - m) * 16 - s * 10}deg) scale(${0.9 + 0.1 * m})`, filter: rastro > 1 ? `blur(${Math.min(rastro, 14)}px)` : undefined }}>
+        <Celular modelo="cel-frente" x={540} y={800} largura={660} em={-999} giro={giro} sombra="rgba(0,0,0,0.6)" telas={[{ em: -999, conteudo: tela }]} />
+      </AbsoluteFill>
+      <Efeito nome="whoosh" em={de - 3} volume={0.32} />
+      <Efeito nome="whoosh" em={ate - 1} volume={0.22} />
     </AbsoluteFill>
   );
 };
 
-/** Conversa do WhatsApp em tela grande: cada mensagem cai de baixo e empurra as anteriores para cima. */
-const Conversa: React.FC<{ titulo: string; sub: string; msgs: Msg[]; destaque: string }> = ({ titulo, sub, msgs, destaque }) => {
+/** Tela do WhatsApp em 390×844: barra de status, cabeçalho, papel de parede, mensagens que sobem e a caixa de texto. */
+const TelaZap: React.FC<{ titulo: string; sub: string; foto: React.ReactNode; msgs: Msg[] }> = ({ titulo, sub, foto, msgs }) => {
   const f = useCurrentFrame();
   const { fps } = useVideoConfig();
-  const ms = msgs.map((m) => (f < m.em ? 0 : mola(f, fps, m.em, { damping: 14, stiffness: 170 })));
+  const ms = msgs.map((m) => (f < m.em ? 0 : mola(f, fps, m.em, { damping: 15, stiffness: 190 })));
+  const Z = 1.32;
+  const BASE = 844 / Z - 64;
   return (
-    <div style={{ position: 'absolute', left: 56, right: 56, top: 170, height: 1240, borderRadius: 60, overflow: 'hidden', background: '#ECE5DD', boxShadow: `0 50px 110px rgba(0,0,0,0.45), 0 0 0 8px ${destaque}`, fontFamily: fonte.corpo }}>
-      <div style={{ height: 150, background: ZAP, display: 'flex', alignItems: 'center', gap: 24, padding: '0 34px' }}>
-        <IconeZap t={88} />
-        <div style={{ color: '#fff' }}>
-          <div style={{ fontWeight: 800, fontSize: 40 }}>{titulo}</div>
-          <div style={{ fontSize: 26, opacity: 0.85 }}>{sub}</div>
-        </div>
-      </div>
+    <div style={{ position: 'absolute', left: 0, top: 0, width: 390 / Z, height: 844 / Z, transform: `scale(${Z})`, transformOrigin: '0 0', background: '#EFE7DD', fontFamily: fonte.corpo, overflow: 'hidden' }}>
+      <div style={{ position: 'absolute', inset: 0, backgroundImage: 'radial-gradient(rgba(120,100,70,0.09) 1.2px, transparent 1.4px)', backgroundSize: '18px 18px' }} />
       {msgs.map((m, i) => {
         if (!ms[i]) return null;
-        const acima = msgs.reduce((s, o, k) => (k > i ? s + (o.h + 22) * ms[k] : s), 0);
-        const base = 1240 - 40 - m.h - acima;
-        const lado = m.lado === 'meio' ? { left: '50%', transform: `translate(-50%, ${(1 - ms[i]) * 140}px)` } : m.lado === 'e' ? { left: 34, transform: `translateY(${(1 - ms[i]) * 140}px) scale(${0.85 + 0.15 * ms[i]})`, transformOrigin: '0 100%' } : { right: 34, transform: `translateY(${(1 - ms[i]) * 140}px) scale(${0.85 + 0.15 * ms[i]})`, transformOrigin: '100% 100%' };
+        const acima = msgs.reduce((s, o, k) => (k > i ? s + (o.h + 8) * ms[k] : s), 0);
+        const top = BASE - 10 - m.h - acima;
+        const p = ms[i];
+        const pos: React.CSSProperties = m.lado === 'meio' ? { left: '50%', transform: `translate(-50%, ${(1 - p) * 40}px)` } : m.lado === 'e' ? { left: 10, transform: `translateY(${(1 - p) * 50}px) scale(${0.8 + 0.2 * p})`, transformOrigin: '0 100%' } : { right: 10, transform: `translateY(${(1 - p) * 50}px) scale(${0.8 + 0.2 * p})`, transformOrigin: '100% 100%' };
         return (
-          <div key={i} style={{ position: 'absolute', top: base, maxWidth: m.lado === 'meio' ? undefined : 800, minHeight: m.h, opacity: Math.min(1, ms[i] * 2), padding: m.lado === 'meio' ? '10px 26px' : '18px 26px 14px', borderRadius: m.lado === 'meio' ? 18 : 30, background: m.lado === 'd' ? '#D9FDD3' : m.lado === 'meio' ? '#FFF3C4' : '#fff', boxShadow: '0 2px 2px rgba(0,0,0,0.12)', boxSizing: 'border-box', ...lado }}>
-            {m.quem && <div style={{ fontSize: 28, fontWeight: 800, color: m.cor ?? VERDE_ESC }}>{m.quem}</div>}
-            <div style={{ fontSize: m.lado === 'meio' ? 28 : 38, fontWeight: m.lado === 'meio' ? 700 : 500, color: m.lado === 'meio' ? '#5B4B12' : '#111', lineHeight: 1.25 }}>{m.c}</div>
-            {m.hora && <div style={{ fontSize: 22, color: '#667781', textAlign: 'right', marginTop: 4 }}>{m.hora}</div>}
+          <div key={i} style={{ position: 'absolute', top, minHeight: m.h, maxWidth: m.lado === 'meio' ? undefined : 240, boxSizing: 'border-box', opacity: Math.min(1, p * 2.2), padding: m.lado === 'meio' ? '4px 12px' : '7px 10px 5px', borderRadius: m.lado === 'meio' ? 8 : m.lado === 'e' ? '0 12px 12px 12px' : '12px 0 12px 12px', background: m.lado === 'd' ? '#D9FDD3' : m.lado === 'meio' ? '#FFF5C7' : '#fff', boxShadow: '0 1px 1.5px rgba(0,0,0,0.13)', ...pos }}>
+            {m.quem && <div style={{ fontSize: 13, fontWeight: 800, color: VERDE_ESC }}>{m.quem}</div>}
+            <div style={{ fontSize: m.lado === 'meio' ? 12.5 : 16.5, fontWeight: m.lado === 'meio' ? 700 : 500, color: m.lado === 'meio' ? '#5B4B12' : '#111B21', lineHeight: 1.28 }}>{m.c}</div>
+            {m.hora && <div style={{ fontSize: 10.5, color: '#667781', textAlign: 'right', marginTop: 1 }}>{m.hora}</div>}
           </div>
         );
       })}
-      {msgs.map((m, i) => <Efeito key={i} nome="pop" em={m.em} volume={0.22} />)}
+      <div style={{ position: 'absolute', left: 0, right: 0, top: 0, height: 118, background: ZAP, boxShadow: '0 2px 6px rgba(0,0,0,0.2)' }}>
+        <div style={{ display: 'flex', justifyContent: 'space-between', padding: '14px 26px 0', color: '#fff', fontSize: 14, fontWeight: 700 }}>
+          <span>20:10</span><span>▂▄▆ 5G ▮</span>
+        </div>
+        <div style={{ display: 'flex', alignItems: 'center', gap: 10, padding: '16px 12px 0' }}>
+          <span style={{ color: '#fff', fontSize: 26, lineHeight: 1 }}>‹</span>
+          {foto}
+          <div style={{ color: '#fff', flex: 1 }}>
+            <div style={{ fontWeight: 800, fontSize: 17 }}>{titulo}</div>
+            <div style={{ fontSize: 12, opacity: 0.85 }}>{sub}</div>
+          </div>
+          <span style={{ color: '#fff', fontSize: 22, fontWeight: 900 }}>⋮</span>
+        </div>
+      </div>
+      <div style={{ position: 'absolute', left: 8, right: 8, bottom: 14, height: 46, display: 'flex', gap: 8 }}>
+        <div style={{ flex: 1, borderRadius: 23, background: '#fff', display: 'flex', alignItems: 'center', padding: '0 16px', color: '#8696A0', fontSize: 16, boxShadow: '0 1px 1px rgba(0,0,0,0.1)' }}>😊  Mensagem</div>
+        <div style={{ width: 46, height: 46, borderRadius: 23, background: VERDE_ESC, display: 'flex', alignItems: 'center', justifyContent: 'center', color: '#fff', fontSize: 20 }}>🎤</div>
+      </div>
+      {msgs.map((m, i) => (m.em > -900 ? <Efeito key={i} nome="pop" em={m.em} volume={0.2} /> : null))}
     </div>
   );
 };
 
-/** Prévia do convite do grupo (sem link real), com o toque do dedo e o "Entrar no grupo" pulsando. */
+/** Prévia do convite do grupo (sem link real), com o toque e o "Entrar no grupo" pulsando. */
 const Convite: React.FC<{ toque: number }> = ({ toque }) => {
   const d = useD();
   const f = useCurrentFrame();
-  const pulso = f > toque ? 1 + 0.05 * Math.sin((f - toque) / 3) : 1;
-  const onda = interpolate(f, [toque, toque + 16], [0, 1], CLAMP);
+  const pulso = f > toque ? 1 + 0.06 * Math.sin((f - toque) / 2.5) : 1;
+  const onda = interpolate(f, [toque, toque + 14], [0, 1], CLAMP);
   return (
-    <div style={{ width: 640 }}>
-      <div style={{ display: 'flex', gap: 20, alignItems: 'center', padding: 18, borderRadius: 20, background: 'rgba(0,0,0,0.05)' }}>
-        <IconeZap t={110} />
+    <div style={{ width: 215 }}>
+      <div style={{ display: 'flex', gap: 8, alignItems: 'center', padding: 7, borderRadius: 8, background: 'rgba(0,0,0,0.05)' }}>
+        <IconeZap t={46} />
         <div>
-          <div style={{ fontSize: 34, fontWeight: 800 }}>Fuse Aprova · {d.cidade}</div>
-          <div style={{ fontSize: 26, color: '#667781' }}>Convite para grupo do WhatsApp</div>
+          <div style={{ fontSize: 14.5, fontWeight: 800 }}>Fuse Aprova · {d.cidade}</div>
+          <div style={{ fontSize: 11.5, color: '#667781' }}>Convite para grupo do WhatsApp</div>
         </div>
       </div>
-      <div style={{ position: 'relative', marginTop: 16, padding: '16px 0', borderRadius: 18, background: VERDE, color: '#fff', fontSize: 34, fontWeight: 800, textAlign: 'center', transform: `scale(${pulso})` }}>
+      <div style={{ position: 'relative', marginTop: 7, padding: '7px 0', borderRadius: 8, background: VERDE, color: '#fff', fontSize: 15, fontWeight: 800, textAlign: 'center', transform: `scale(${pulso})` }}>
         Entrar no grupo
-        {f > toque && onda < 1 && <div style={{ position: 'absolute', left: '50%', top: '50%', width: 300 * onda, height: 300 * onda, marginLeft: -150 * onda, marginTop: -150 * onda, borderRadius: '50%', border: `6px solid rgba(255,255,255,${1 - onda})` }} />}
+        {f > toque && onda < 1 && <div style={{ position: 'absolute', left: '50%', top: '50%', width: 130 * onda, height: 130 * onda, marginLeft: -65 * onda, marginTop: -65 * onda, borderRadius: '50%', background: `rgba(255,255,255,${0.6 * (1 - onda)})` }} />}
       </div>
     </div>
   );
 };
 
-const meioGrupo = (destaque: string): React.FC<{ t: (i: number) => number }> => ({ t }) => {
+const Avatar: React.FC<{ letra?: string }> = ({ letra }) => (letra ? <div style={{ width: 38, height: 38, borderRadius: 19, background: '#F2A97E', color: '#fff', fontWeight: 800, fontSize: 18, display: 'flex', alignItems: 'center', justifyContent: 'center' }}>{letra}</div> : <IconeZap t={38} />);
+
+const meioGrupo = (giro: number): React.FC<{ t: (i: number) => number }> => ({ t }) => {
   const d = useD();
   const qq = useQ();
+  const w = (i: number) => t(i) - ANTES;  // aparece um pouco antes da palavra, nunca depois
+  const ja = -999;  // já está na tela quando o celular entra
   const grupo: Msg[] = [
-    { em: t(21), lado: 'meio', h: 56, c: 'Questão do dia · 8h' },
-    { em: t(27), lado: 'e', h: 140, quem: 'Fuse Aprova', hora: '08:00', c: `☀️ Bom dia! A questão de hoje é da ${qq.banca}.` },
-    { em: t(30), lado: 'e', h: 330, quem: 'Enquete', hora: '08:00', c: (
+    { em: ja, lado: 'meio', h: 24, c: 'ONTEM' },
+    { em: ja, lado: 'e', h: 62, quem: 'Fuse Aprova', hora: '08:00', c: `☀️ Questão do dia da ${qq.banca}` },
+    { em: ja, lado: 'd', h: 44, hora: '08:20 ✓✓', c: 'Marquei a B 🤞' },
+    { em: ja, lado: 'e', h: 62, quem: 'Fuse Aprova', hora: '20:00', c: 'Resposta comentada de ontem ✅' },
+    { em: ja, lado: 'd', h: 44, hora: '20:02 ✓✓', c: 'Errei essa 😅' },
+    { em: ja, lado: 'meio', h: 24, c: 'HOJE' },
+    { em: ja, lado: 'e', h: 62, quem: 'Fuse Aprova', hora: '07:58', c: `📚 Bom dia, grupo de ${d.cidade}!` },
+    { em: w(27), lado: 'e', h: 62, quem: 'Fuse Aprova', hora: '08:00', c: `☀️ Bom dia! Questão do dia da ${qq.banca}` },
+    { em: w(30), lado: 'e', h: 150, quem: 'Enquete', hora: '08:00', c: (
       <>
         <div style={{ fontWeight: 700, display: '-webkit-box', WebkitLineClamp: 2, WebkitBoxOrient: 'vertical', overflow: 'hidden' }}>{qq.enunciado}</div>
-        {qq.alternativas.slice(0, 3).map(([l, x]) => <div key={l} style={{ fontSize: 32, marginTop: 8, whiteSpace: 'nowrap', overflow: 'hidden', textOverflow: 'ellipsis', maxWidth: 700 }}>◯ {l}) {x}</div>)}
+        {qq.alternativas.slice(0, 3).map(([l, x]) => <div key={l} style={{ fontSize: 14.5, marginTop: 3, whiteSpace: 'nowrap', overflow: 'hidden', textOverflow: 'ellipsis', maxWidth: 210 }}>◯ {l}) {x}</div>)}
       </>
     ) },
-    { em: t(34), lado: 'd', h: 100, hora: '08:12 ✓✓', c: 'Marquei! 🙋‍♀️' },
-    { em: t(36), lado: 'e', h: 140, quem: 'Fuse Aprova', hora: '20:00', c: 'Resposta comentada ✅ Veja por que a certa é a certa.' },
-    { em: t(39) + 6, lado: 'd', h: 100, hora: '20:03 ✓✓', c: 'Acertei! 🎉' },
+    { em: w(33), lado: 'd', h: 44, hora: '08:12 ✓✓', c: 'Marquei! 🙋‍♀️' },
+    { em: w(36), lado: 'e', h: 62, quem: 'Fuse Aprova', hora: '20:00', c: 'Resposta comentada ✅' },
+    { em: w(39), lado: 'd', h: 44, hora: '20:03 ✓✓', c: 'Acertei! 🎉' },
   ];
   const link: Msg[] = [
-    { em: t(44), lado: 'e', h: 100, hora: '20:10', c: 'Me manda o link? 🙏' },
-    { em: t(48), lado: 'd', h: 330, hora: '20:10 ✓✓', c: <Convite toque={t(49) + 10} /> },
+    { em: ja, lado: 'meio', h: 24, c: 'HOJE' },
+    { em: ja, lado: 'e', h: 62, hora: '19:52', c: 'Vou fazer o concurso da prefeitura 🙏' },
+    { em: ja, lado: 'd', h: 62, hora: '20:05 ✓✓', c: 'Eu também! Tô estudando todo dia 💪' },
+    { em: ja, lado: 'd', h: 44, hora: '20:09 ✓✓', c: `Viu o grupo de ${d.cidade}? 👀` },
+    { em: w(44), lado: 'e', h: 44, hora: '20:10', c: 'Me manda o link? 🙏' },
+    { em: w(48), lado: 'd', h: 112, hora: '20:10 ✓✓', c: <Convite toque={t(49) + 4} /> },
   ];
   return (
     <>
-      <Inserto de={t(21) - 4} ate={t(41) - 6}>
-        <Conversa titulo={`Fuse Aprova · ${d.cidade}`} sub="grupo de estudos · de graça" msgs={grupo} destaque={destaque} />
-      </Inserto>
-      <Inserto de={t(44) - 4} ate={t(50) - 4}>
-        <Conversa titulo="Amiga" sub="online" msgs={link} destaque={destaque} />
-      </Inserto>
-      <Etiqueta icone="icone_calendario" texto={`Prova ${d.prova.slice(8, 10)}/${d.prova.slice(5, 7)}`} em={t(53)} x={40} y={200} largura={400} letra={40} de="esquerda" />
-      <Etiqueta icone="icone_acerto" texto="Grupo de graça" em={t(55)} x={640} y={200} largura={400} letra={40} />
+      <CelularZap de={w(21)} ate={w(39) + 26} giro={giro} tela={<TelaZap titulo="Fuse Aprova" sub={`grupo de ${d.cidade} · de graça`} foto={<Avatar />} msgs={grupo} />} />
+      <CelularZap de={w(44) - 4} ate={t(50) - 4} giro={-giro} tela={<TelaZap titulo="Amiga" sub="online" foto={<Avatar letra="A" />} msgs={link} />} />
+      <Etiqueta icone="icone_calendario" texto={`Prova ${d.prova.slice(8, 10)}/${d.prova.slice(5, 7)}`} em={w(52)} x={40} y={200} largura={400} letra={40} de="esquerda" />
+      <Etiqueta icone="icone_acerto" texto="Grupo de graça" em={w(55)} x={640} y={200} largura={400} letra={40} />
     </>
   );
 };
@@ -386,6 +422,6 @@ const meioGrupo = (destaque: string): React.FC<{ t: (i: number) => number }> => 
 const ordem = ['gancho', 'enquete', 'app', 'botao'];
 const sobra = { gancho: -12, enquete: -6, app: -8, botao: 16 };
 export const GRUPO_IA = {
-  'grupo-sala': { ordem, sobra, cenas: { gancho: cenaClipe({ y: 1540, cor: VERDE_ESC, sombraCor: 'rgba(7,94,84,0.45)', letra: 0.7, Meio: meioGrupo(VERDE) }), enquete: EnqueteSala, app: AppSala, botao: FechoSala }, transicoes: [notifica(), balao(), balao()], trilha: 'audio/concursos/_trilha/2.wav' },
-  'grupo-paroquia': { ordem, sobra, cenas: { gancho: cenaClipe({ y: 1540, cor: M.laranjaVivo, letra: 0.7, Meio: meioGrupo(M.laranjaVivo) }), enquete: EnqueteParoquia, app: AppParoquia, botao: FechoParoquia }, transicoes: [luzQuente(), luzQuente(), luzQuente()], trilha: 'audio/concursos/_trilha/5.wav' },
+  'grupo-sala': { ordem, sobra, cenas: { gancho: cenaClipe({ y: 1540, cor: VERDE_ESC, sombraCor: 'rgba(7,94,84,0.45)', letra: 0.7, Meio: meioGrupo(-3) }), enquete: EnqueteSala, app: AppSala, botao: FechoSala }, transicoes: [notifica(), balao(), balao()], trilha: 'audio/concursos/_trilha/2.wav' },
+  'grupo-paroquia': { ordem, sobra, cenas: { gancho: cenaClipe({ y: 1540, cor: M.laranjaVivo, letra: 0.7, Meio: meioGrupo(3) }), enquete: EnqueteParoquia, app: AppParoquia, botao: FechoParoquia }, transicoes: [luzQuente(), luzQuente(), luzQuente()], trilha: 'audio/concursos/_trilha/5.wav' },
 };
