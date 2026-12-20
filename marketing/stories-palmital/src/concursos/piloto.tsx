@@ -520,7 +520,7 @@ export const blocos = (ws: string[], destaques: string[]): { de: number; ws: str
 type Clipe = { video: string; texto: string; palavras?: [string, number][]; destaques?: string[] };
 /** Cena do clipe de IA em tela cheia, sem logo, com a legenda grande no tempo da fala. `y`: centro da legenda
  *  (fora dos rostos); `cor`: a tarja dos destaques. */
-export const cenaClipe = ({ y = 1300, cor = M.laranjaVivo, sombraCor = 'rgba(168,56,11,0.45)' }: { y?: number; cor?: string; sombraCor?: string } = {}): React.FC<PropsCena> => ({ falas }) => {
+export const cenaClipe = ({ y = 1300, cor = M.laranjaVivo, sombraCor = 'rgba(168,56,11,0.45)', letra = 1, Meio }: { y?: number; cor?: string; sombraCor?: string; letra?: number; Meio?: React.FC<{ t: (i: number) => number }> } = {}): React.FC<PropsCena> => ({ falas }) => {
   const [a] = falas;
   const d = useD() as DadosAnuncio;
   const f = useCurrentFrame();
@@ -552,8 +552,9 @@ export const cenaClipe = ({ y = 1300, cor = M.laranjaVivo, sombraCor = 'rgba(168
       </AbsoluteFill>
       <Vinheta forca={0.35} />
       <Sombra de={emCima ? 'topo' : 'base'} altura={emCima ? 700 : 1000} forca={emCima ? 0.45 : 0.55} />
+      {Meio && <Meio t={t} />}
       <div style={{ position: 'absolute', left: 60, right: 60, top: y - 150, height: 300, display: 'flex', alignItems: 'center', justifyContent: 'center', transform: `scale(${0.6 + 0.4 * m})`, opacity: Math.min(1, m * 2.5), filter: m < 0.6 ? `blur(${(0.6 - m) * 14}px)` : undefined }}>
-        <div style={{ fontFamily: fonte.display, fontWeight: 800, fontSize: atual.tarja ? 150 : 124, lineHeight: 1.05, textAlign: 'center', color: '#fff', textShadow: atual.tarja ? 'none' : '0 6px 0 rgba(0,40,45,0.55), 0 14px 40px rgba(0,0,0,0.45)', ...(atual.tarja ? { background: cor, padding: '10px 44px 22px', borderRadius: 26, transform: 'rotate(-3deg)', boxShadow: `0 24px 50px ${sombraCor}, inset 0 -10px 0 rgba(0,0,0,0.12)` } : {}) }}>
+        <div style={{ fontFamily: fonte.display, fontWeight: 800, fontSize: (atual.tarja ? 150 : 124) * letra, lineHeight: 1.05, textAlign: 'center', color: '#fff', textShadow: atual.tarja ? 'none' : '0 6px 0 rgba(0,40,45,0.55), 0 14px 40px rgba(0,0,0,0.45)', ...(atual.tarja ? { background: cor, padding: '10px 44px 22px', borderRadius: 26, transform: 'rotate(-3deg)', boxShadow: `0 24px 50px ${sombraCor}, inset 0 -10px 0 rgba(0,0,0,0.12)` } : {}) }}>
           {atual.ws.join(' ')}
         </div>
       </div>

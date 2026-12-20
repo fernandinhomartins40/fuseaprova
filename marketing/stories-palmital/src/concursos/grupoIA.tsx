@@ -276,10 +276,116 @@ const FechoParoquia: React.FC<PropsCena> = ({ falas }) => {
   );
 };
 
+/* ---- telas do WhatsApp por cima do diálogo (pedido do dono em 19/12) ------------------------------------- */
+// índices das palavras do diálogo (legendas.json): 21 "É o grupo…" até 41 "Nossa"; 44 "Me manda o link?" até 50 "A prova"
+type Msg = { em: number; lado: 'e' | 'd' | 'meio'; h: number; quem?: string; cor?: string; hora?: string; c: React.ReactNode };
+
+/** Corta o clipe para uma tela cheia: entra com zoom e desfoque, sai do mesmo jeito; o áudio do diálogo continua. */
+const Inserto: React.FC<{ de: number; ate: number; children: React.ReactNode }> = ({ de, ate, children }) => {
+  const f = useCurrentFrame();
+  if (f < de - 1 || f > ate + 8) return null;
+  const e = interpolate(f, [de, de + 9], [0, 1], { ...CLAMP, easing: Easing.bezier(0.2, 0.8, 0.2, 1) }) * interpolate(f, [ate, ate + 7], [1, 0], CLAMP);
+  return (
+    <AbsoluteFill style={{ backdropFilter: `blur(${e * 34}px) brightness(${1 - e * 0.5})` }}>
+      <AbsoluteFill style={{ opacity: e, transform: `scale(${1.08 - 0.08 * e})`, filter: e < 0.8 ? `blur(${(0.8 - e) * 16}px)` : undefined }}>{children}</AbsoluteFill>
+      <Efeito nome="whoosh" em={de - 2} volume={0.3} />
+    </AbsoluteFill>
+  );
+};
+
+/** Conversa do WhatsApp em tela grande: cada mensagem cai de baixo e empurra as anteriores para cima. */
+const Conversa: React.FC<{ titulo: string; sub: string; msgs: Msg[]; destaque: string }> = ({ titulo, sub, msgs, destaque }) => {
+  const f = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  const ms = msgs.map((m) => (f < m.em ? 0 : mola(f, fps, m.em, { damping: 14, stiffness: 170 })));
+  return (
+    <div style={{ position: 'absolute', left: 56, right: 56, top: 170, height: 1240, borderRadius: 60, overflow: 'hidden', background: '#ECE5DD', boxShadow: `0 50px 110px rgba(0,0,0,0.45), 0 0 0 8px ${destaque}`, fontFamily: fonte.corpo }}>
+      <div style={{ height: 150, background: ZAP, display: 'flex', alignItems: 'center', gap: 24, padding: '0 34px' }}>
+        <IconeZap t={88} />
+        <div style={{ color: '#fff' }}>
+          <div style={{ fontWeight: 800, fontSize: 40 }}>{titulo}</div>
+          <div style={{ fontSize: 26, opacity: 0.85 }}>{sub}</div>
+        </div>
+      </div>
+      {msgs.map((m, i) => {
+        if (!ms[i]) return null;
+        const acima = msgs.reduce((s, o, k) => (k > i ? s + (o.h + 22) * ms[k] : s), 0);
+        const base = 1240 - 40 - m.h - acima;
+        const lado = m.lado === 'meio' ? { left: '50%', transform: `translate(-50%, ${(1 - ms[i]) * 140}px)` } : m.lado === 'e' ? { left: 34, transform: `translateY(${(1 - ms[i]) * 140}px) scale(${0.85 + 0.15 * ms[i]})`, transformOrigin: '0 100%' } : { right: 34, transform: `translateY(${(1 - ms[i]) * 140}px) scale(${0.85 + 0.15 * ms[i]})`, transformOrigin: '100% 100%' };
+        return (
+          <div key={i} style={{ position: 'absolute', top: base, maxWidth: m.lado === 'meio' ? undefined : 800, minHeight: m.h, opacity: Math.min(1, ms[i] * 2), padding: m.lado === 'meio' ? '10px 26px' : '18px 26px 14px', borderRadius: m.lado === 'meio' ? 18 : 30, background: m.lado === 'd' ? '#D9FDD3' : m.lado === 'meio' ? '#FFF3C4' : '#fff', boxShadow: '0 2px 2px rgba(0,0,0,0.12)', boxSizing: 'border-box', ...lado }}>
+            {m.quem && <div style={{ fontSize: 28, fontWeight: 800, color: m.cor ?? VERDE_ESC }}>{m.quem}</div>}
+            <div style={{ fontSize: m.lado === 'meio' ? 28 : 38, fontWeight: m.lado === 'meio' ? 700 : 500, color: m.lado === 'meio' ? '#5B4B12' : '#111', lineHeight: 1.25 }}>{m.c}</div>
+            {m.hora && <div style={{ fontSize: 22, color: '#667781', textAlign: 'right', marginTop: 4 }}>{m.hora}</div>}
+          </div>
+        );
+      })}
+      {msgs.map((m, i) => <Efeito key={i} nome="pop" em={m.em} volume={0.22} />)}
+    </div>
+  );
+};
+
+/** Prévia do convite do grupo (sem link real), com o toque do dedo e o "Entrar no grupo" pulsando. */
+const Convite: React.FC<{ toque: number }> = ({ toque }) => {
+  const d = useD();
+  const f = useCurrentFrame();
+  const pulso = f > toque ? 1 + 0.05 * Math.sin((f - toque) / 3) : 1;
+  const onda = interpolate(f, [toque, toque + 16], [0, 1], CLAMP);
+  return (
+    <div style={{ width: 640 }}>
+      <div style={{ display: 'flex', gap: 20, alignItems: 'center', padding: 18, borderRadius: 20, background: 'rgba(0,0,0,0.05)' }}>
+        <IconeZap t={110} />
+        <div>
+          <div style={{ fontSize: 34, fontWeight: 800 }}>Fuse Aprova · {d.cidade}</div>
+          <div style={{ fontSize: 26, color: '#667781' }}>Convite para grupo do WhatsApp</div>
+        </div>
+      </div>
+      <div style={{ position: 'relative', marginTop: 16, padding: '16px 0', borderRadius: 18, background: VERDE, color: '#fff', fontSize: 34, fontWeight: 800, textAlign: 'center', transform: `scale(${pulso})` }}>
+        Entrar no grupo
+        {f > toque && onda < 1 && <div style={{ position: 'absolute', left: '50%', top: '50%', width: 300 * onda, height: 300 * onda, marginLeft: -150 * onda, marginTop: -150 * onda, borderRadius: '50%', border: `6px solid rgba(255,255,255,${1 - onda})` }} />}
+      </div>
+    </div>
+  );
+};
+
+const meioGrupo = (destaque: string): React.FC<{ t: (i: number) => number }> => ({ t }) => {
+  const d = useD();
+  const qq = useQ();
+  const grupo: Msg[] = [
+    { em: t(21), lado: 'meio', h: 56, c: 'Questão do dia · 8h' },
+    { em: t(27), lado: 'e', h: 140, quem: 'Fuse Aprova', hora: '08:00', c: `☀️ Bom dia! A questão de hoje é da ${qq.banca}.` },
+    { em: t(30), lado: 'e', h: 330, quem: 'Enquete', hora: '08:00', c: (
+      <>
+        <div style={{ fontWeight: 700, display: '-webkit-box', WebkitLineClamp: 2, WebkitBoxOrient: 'vertical', overflow: 'hidden' }}>{qq.enunciado}</div>
+        {qq.alternativas.slice(0, 3).map(([l, x]) => <div key={l} style={{ fontSize: 32, marginTop: 8, whiteSpace: 'nowrap', overflow: 'hidden', textOverflow: 'ellipsis', maxWidth: 700 }}>◯ {l}) {x}</div>)}
+      </>
+    ) },
+    { em: t(34), lado: 'd', h: 100, hora: '08:12 ✓✓', c: 'Marquei! 🙋‍♀️' },
+    { em: t(36), lado: 'e', h: 140, quem: 'Fuse Aprova', hora: '20:00', c: 'Resposta comentada ✅ Veja por que a certa é a certa.' },
+    { em: t(39) + 6, lado: 'd', h: 100, hora: '20:03 ✓✓', c: 'Acertei! 🎉' },
+  ];
+  const link: Msg[] = [
+    { em: t(44), lado: 'e', h: 100, hora: '20:10', c: 'Me manda o link? 🙏' },
+    { em: t(48), lado: 'd', h: 330, hora: '20:10 ✓✓', c: <Convite toque={t(49) + 10} /> },
+  ];
+  return (
+    <>
+      <Inserto de={t(21) - 4} ate={t(41) - 6}>
+        <Conversa titulo={`Fuse Aprova · ${d.cidade}`} sub="grupo de estudos · de graça" msgs={grupo} destaque={destaque} />
+      </Inserto>
+      <Inserto de={t(44) - 4} ate={t(50) - 4}>
+        <Conversa titulo="Amiga" sub="online" msgs={link} destaque={destaque} />
+      </Inserto>
+      <Etiqueta icone="icone_calendario" texto={`Prova ${d.prova.slice(8, 10)}/${d.prova.slice(5, 7)}`} em={t(53)} x={40} y={200} largura={400} letra={40} de="esquerda" />
+      <Etiqueta icone="icone_acerto" texto="Grupo de graça" em={t(55)} x={640} y={200} largura={400} letra={40} />
+    </>
+  );
+};
+
 /* ---- montagem ------------------------------------------------------------------------------------------ */
 const ordem = ['gancho', 'enquete', 'app', 'botao'];
 const sobra = { gancho: -12, enquete: -6, app: -8, botao: 16 };
 export const GRUPO_IA = {
-  'grupo-sala': { ordem, sobra, cenas: { gancho: cenaClipe({ y: 1330, cor: VERDE_ESC, sombraCor: 'rgba(7,94,84,0.45)' }), enquete: EnqueteSala, app: AppSala, botao: FechoSala }, transicoes: [notifica(), balao(), balao()], trilha: 'audio/concursos/_trilha/2.wav' },
-  'grupo-paroquia': { ordem, sobra, cenas: { gancho: cenaClipe({ y: 250, cor: M.laranjaVivo }), enquete: EnqueteParoquia, app: AppParoquia, botao: FechoParoquia }, transicoes: [luzQuente(), luzQuente(), luzQuente()], trilha: 'audio/concursos/_trilha/5.wav' },
+  'grupo-sala': { ordem, sobra, cenas: { gancho: cenaClipe({ y: 1540, cor: VERDE_ESC, sombraCor: 'rgba(7,94,84,0.45)', letra: 0.7, Meio: meioGrupo(VERDE) }), enquete: EnqueteSala, app: AppSala, botao: FechoSala }, transicoes: [notifica(), balao(), balao()], trilha: 'audio/concursos/_trilha/2.wav' },
+  'grupo-paroquia': { ordem, sobra, cenas: { gancho: cenaClipe({ y: 1540, cor: M.laranjaVivo, letra: 0.7, Meio: meioGrupo(M.laranjaVivo) }), enquete: EnqueteParoquia, app: AppParoquia, botao: FechoParoquia }, transicoes: [luzQuente(), luzQuente(), luzQuente()], trilha: 'audio/concursos/_trilha/5.wav' },
 };
