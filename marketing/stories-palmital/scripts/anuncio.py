@@ -148,12 +148,14 @@ def clipes(d: dict, tipo: str) -> dict[str, list[tuple[str, str, str | None]]]:
                 'fecho': [oferta]}
     if tipo == '2':
         q = questao(d)
-        app = (f"No Fuse Aprova são {{{{mais de {mil} mil|mais de {molde.por_extenso(mil)} mil}}}} da {bf}, com simulados."
-               if mil else f"No Fuse Aprova tem questões da {bf} e simulados.")
+        # dono 20/12: frase com nexo ("mais de 9 mil QUESTÕES"), simulado e acesso no fim; nunca "explicadas" para a UniFil
+        app = (f"No Fuse Aprova você tem {{{{mais de {mil} mil|mais de {molde.por_extenso(mil)} mil}}}} questões da {bf} e simulados no estilo da banca."
+               if mil else f"No Fuse Aprova você tem questões da {bf} e simulados no estilo da banca.")
         return {'gancho': [comum('q-acerta', 'Você acerta esta questão?')],
                 'banca': [meu('q-banca2', f"Ela é da {bf}, banca do concurso de {d['cidade']}.")],
                 'resposta': [comum(f"letra-{q['gabarito']}", f"Resposta certa: letra {q['gabarito']}.")],
-                'app': [comum(f"q-app2b-{chave(b)}", app)], 'fecho': [oferta]}
+                'app': [comum(f"q-app2c-{chave(b)}-{mil}", app)],
+                'fecho': [meu('q-fecho2', f"É o curso preparatório pra você passar no {d['alvo']}. Acesso completo por {R197}, só até {data(ate)}.")]}
     if tipo == '3':
         return {'gancho': [meu('q-prova', f"Prova em {data(d['prova'])}.")],
                 'concurso': [meu('q-concurso3b', f"É o {d['alvo']}: {num_vagas}.")],

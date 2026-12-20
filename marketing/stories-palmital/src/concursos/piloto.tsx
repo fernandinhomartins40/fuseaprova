@@ -182,19 +182,27 @@ const Fecho: React.FC<PropsCena> = ({ falas }) => {
   const d = useD();
   const f = useCurrentFrame();
   const ult = falas[falas.length - 1];
-  const preco = q(a, ['cento', 'r'], 0.1);
+  // regra do dono: cada linha entra um pouco antes da palavra; sem tela parada esperando a fala
+  const preco = q(a, ['cento', 'r'], 0.1) - 6;
+  const acesso = Math.min(q(a, 'acesso', 0.5) - 6, preco - 10);
   return (
     <FundoMarca a={AMB.petroleo}>
       <div style={{ position: 'absolute', left: 540 - 380, top: 0, width: 760, height: 1500, background: 'linear-gradient(180deg, rgba(255,226,180,0), rgba(255,226,180,0.2) 60%, rgba(255,226,180,0))', clipPath: 'polygon(42% 0, 58% 0, 100% 100%, 0 100%)', opacity: interpolate(f, [a.ini - 8, a.ini + 8], [0, 1], CLAMP) }} />
-      <Titulo texto="Estude com / *o Fuse Aprova.*" em={a.ini - 8} tamanho={106} />
+      <Titulo texto={`Se prepare pro / *concurso de ${d.cidade}.*`} em={a.ini - 8} tamanho={cabe(`Se prepare pro / *concurso de ${d.cidade}.*`, 106)} />
       <Logo3D src="img/app/icone.png" raio={0.225} x={540} y={860} tamanho={340} em={a.ini - 6} />
-      <Revela em={preco} style={{ position: 'absolute', left: 0, right: 0, top: 1110, textAlign: 'center' }}>
+      <Revela em={a.ini + 6} style={{ position: 'absolute', left: 0, right: 0, top: 1035, textAlign: 'center' }}>
+        <div style={{ fontFamily: fonte.corpo, fontWeight: 900, fontSize: 36, letterSpacing: '0.12em', color: '#7FE3DA' }}>CURSO PREPARATÓRIO · {d.cidade.toUpperCase()}</div>
+      </Revela>
+      <Revela em={acesso} style={{ position: 'absolute', left: 0, right: 0, top: 1095, textAlign: 'center' }}>
+        <div style={{ fontFamily: fonte.display, fontWeight: 800, fontSize: 52, color: '#fff' }}>Acesso completo ao app</div>
+      </Revela>
+      <Revela em={preco} style={{ position: 'absolute', left: 0, right: 0, top: 1170, textAlign: 'center' }}>
         <div style={{ fontFamily: fonte.display, fontWeight: 800, fontSize: 86, color: '#fff' }}>R$ 197 <span style={{ color: '#FFB27A', fontSize: 60 }}>até {dm(d.r197_ate)}</span></div>
       </Revela>
-      <Revela em={preco + 10} style={{ position: 'absolute', left: 0, right: 0, top: 1225, textAlign: 'center' }}>
-        <div style={{ fontFamily: fonte.display, fontWeight: 800, fontSize: 48, color: 'rgba(255,255,255,0.85)' }}>em até 6x de R$ 32,83</div>
+      <Revela em={preco + 8} style={{ position: 'absolute', left: 0, right: 0, top: 1285, textAlign: 'center' }}>
+        <div style={{ fontFamily: fonte.display, fontWeight: 800, fontSize: 46, color: 'rgba(255,255,255,0.85)' }}>em até 6x de R$ 32,83</div>
       </Revela>
-      <BotaoSite em={Math.min(ult.fim - 20, preco + 24)} y={1360} />
+      <BotaoSite em={Math.min(ult.fim - 20, preco + 18)} y={1420} />
       <Efeito nome="ding" em={a.ini} volume={0.35} />
       <Efeito nome="pop" em={preco} volume={0.35} />
       <Aviso />
@@ -376,7 +384,7 @@ const App2 = cenaApp('No Fuse Aprova / *tem muito mais.*', (d) => {
   const mil = Math.floor((d.questao?.questoes_banca ?? 0) / 1000);
   return [
     { icone: 'icone_acerto', texto: mil ? `+${mil} mil questões da ${d.banca}` : `Questões da ${d.banca}`, k: 'questoes' },
-    { icone: 'icone_simulados', texto: 'Simulados', k: 'simulados' },
+    { icone: 'icone_simulados', texto: `Simulados no estilo da ${d.banca}`, k: 'simulados' },
     { icone: 'icone_revisao', texto: 'Revisão do que errou', k: 'revisao' },
   ];
 });
