@@ -902,3 +902,10 @@ Decisão do dono: um cargo com 200 ou mais questões da profissão, nenhuma de o
 - **Biblioteca:** a autoral vale para a profissão, não para o edital. `packages/shared/src/editais/biblioteca.ts` diz quais profissões estudam cada assunto, e `comBiblioteca` traduz para os cargos dos concursos de `CONCURSOS_COM_BIBLIOTECA`. Os arquivos novos ficam em `dados/autorais/biblioteca/` (regras no `LEIA-ME.md`, conferência com `conferir.py`). Palmital fica de fora e não muda.
 - **Como ligar:** `autorais:biblioteca <pasta> [--concurso <slug,slug>] --confirmar` cria as seções e importa o que falta, sem duplicar.
 - **Prova sem específicos:** 72 cargos (quase todos de ensino fundamental, com prova prática) não têm conhecimentos específicos na objetiva. A auditoria pedia 200 questões da profissão mesmo assim; agora pede 200 das matérias que a prova tem, e a trilha desses cargos não mostra a unidade da área.
+
+## D87: "Encontre o seu cargo" para todos os editais (20/12/2026, pedido do dono)
+
+- `/descubra-seu-cargo` escolhe o concurso (busca por cidade; `?meu=1` vai direto ao do aluno; `?cargo=` continua abrindo a conferência antiga de Palmital). `/concursos/<slug>/descubra-seu-cargo` faz as perguntas uma a uma, no site e no app.
+- As perguntas dependem do edital (`packages/shared/src/editais/perfil.ts`): escolaridade, formação (só os cursos que o edital pede), conselho, pós, CNH, sexo, altura, idade, experiência e residência só quando mudam o resultado daquele edital; depois área de interesse e prioridade (salário, vagas ou horas).
+- **Sexo** só é perguntado onde o edital separa vagas ou altura por sexo, com o motivo na tela e a opção "Prefiro não dizer". Nunca recomenda profissão por sexo. Nada do perfil é guardado.
+- O resultado separa "Você atende", "Falta conferir" e "Não atende", sempre com o texto literal do edital. Só diz "não atende" quando o texto é claro. O botão leva à compra (site), troca o cargo (quem já estuda o concurso) ou avisa que o cargo abre em breve; o app não vende (D20).

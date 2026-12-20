@@ -1,0 +1,1600 @@
+{
+ "assunto": "bib-contabil-lei-4320-orcamento",
+ "nome": "Orçamento público e Lei 4.320/1964",
+ "cargos": "todos",
+ "status": "rascunho",
+ "origem": "autoral",
+ "questoes": [
+  {
+   "enunciado": "De acordo com a Lei nº 4.320/1964, pertencem ao exercício financeiro:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "as receitas nele recolhidas e as despesas nele contratadas."
+    },
+    {
+     "letra": "B",
+     "texto": "as receitas nele arrecadadas e as despesas nele liquidadas."
+    },
+    {
+     "letra": "C",
+     "texto": "as receitas nele lançadas e as despesas nele efetivamente pagas."
+    },
+    {
+     "letra": "D",
+     "texto": "as receitas nele arrecadadas e as despesas nele legalmente empenhadas."
+    },
+    {
+     "letra": "E",
+     "texto": "as receitas nele previstas e as despesas nele fixadas em lei."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "O art. 35 vincula a receita à arrecadação e a despesa ao empenho. Lançamento, previsão e recolhimento são outras etapas da receita, e liquidação, pagamento ou assinatura de contrato não definem a que ano a despesa pertence.",
+   "aula": {
+    "titulo": "Regime orçamentário",
+    "texto": "Saber a que **exercício** pertence cada valor evita misturar contas de anos diferentes. A lei de 1964 adotou critérios distintos para os dois lados, e por isso se fala em **regime misto** na ótica orçamentária.",
+    "exemplos": [],
+    "atencao": "Na ótica patrimonial a regra é outra: lá vale a competência dos fatos."
+   },
+   "dica": "São dois critérios diferentes, um para cada lado do orçamento.",
+   "dicaBolso": "Receita: arrecadada. Despesa: empenhada.",
+   "fonte": "Lei nº 4.320/1964, art. 35 (planalto.gov.br)",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Pela Lei nº 4.320/1964, o exercício financeiro:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "tem duração igual à do mandato do prefeito."
+    },
+    {
+     "letra": "B",
+     "texto": "coincide com o ano civil."
+    },
+    {
+     "letra": "C",
+     "texto": "começa com a publicação da lei orçamentária."
+    },
+    {
+     "letra": "D",
+     "texto": "vai de 1º de julho a 30 de junho."
+    },
+    {
+     "letra": "E",
+     "texto": "é definido por decreto de cada ente."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "O art. 34 determina a coincidência com o ano civil, de 1º de janeiro a 31 de dezembro. A data de publicação da lei orçamentária, o mandato e a vontade do Executivo não mudam esse período.",
+   "aula": {
+    "titulo": "Exercício financeiro",
+    "texto": "O **exercício financeiro** é o período em que o orçamento é executado e em que as contas são apuradas. Ele é a base do princípio orçamentário da **anualidade**.",
+    "exemplos": [],
+    "atencao": "O plano plurianual dura mais, mas o orçamento continua sendo de um ano."
+   },
+   "dica": "Pense no calendário comum.",
+   "dicaBolso": "Exercício financeiro = 1º de janeiro a 31 de dezembro.",
+   "fonte": "Lei nº 4.320/1964, art. 34 (planalto.gov.br)",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "O ato emanado de autoridade competente que cria para o Estado obrigação de pagamento, pendente ou não de implemento de condição, é:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "a dotação."
+    },
+    {
+     "letra": "B",
+     "texto": "o pagamento."
+    },
+    {
+     "letra": "C",
+     "texto": "a liquidação."
+    },
+    {
+     "letra": "D",
+     "texto": "a licitação."
+    },
+    {
+     "letra": "E",
+     "texto": "o empenho."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "É a definição de empenho do art. 58. A liquidação verifica o direito do credor, o pagamento quita a obrigação, a licitação escolhe o fornecedor e a dotação é o valor autorizado na lei orçamentária.",
+   "aula": {
+    "titulo": "Conceito de empenho",
+    "texto": "A execução da despesa segue uma **ordem** que protege o dinheiro público: primeiro se reserva, depois se confere e só então se paga. Pular uma etapa é irregularidade.",
+    "exemplos": [],
+    "macete": "ELP: Empenho, Liquidação e Pagamento."
+   },
+   "dica": "É a primeira etapa da execução da despesa.",
+   "dicaBolso": "Empenho reserva a dotação e vem antes de tudo.",
+   "fonte": "Lei nº 4.320/1964, art. 58 (planalto.gov.br)",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Ao receber a entrega de carteiras escolares, o servidor confere o contrato, a nota de empenho e o comprovante da entrega para apurar o direito do fornecedor. Essa etapa da despesa é:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "o empenho."
+    },
+    {
+     "letra": "B",
+     "texto": "o recolhimento."
+    },
+    {
+     "letra": "C",
+     "texto": "a liquidação."
+    },
+    {
+     "letra": "D",
+     "texto": "o pagamento."
+    },
+    {
+     "letra": "E",
+     "texto": "a fixação."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "O art. 63 define a liquidação como a verificação do direito adquirido pelo credor, com base nos títulos e documentos do crédito. O empenho veio antes, o pagamento virá depois, a fixação ocorre na lei orçamentária e o recolhimento é estágio da receita.",
+   "aula": {
+    "titulo": "Liquidação da despesa",
+    "texto": "Nessa fase se apura **o que** se deve pagar, **quanto** é devido e **a quem**. Para fornecimentos e serviços, a lei manda usar o contrato, a nota de empenho e a prova da entrega ou da prestação.",
+    "exemplos": [],
+    "macete": "Três perguntas: o quê, quanto e a quem."
+   },
+   "dica": "Conferir antes de pagar tem nome próprio na Lei 4.320.",
+   "dicaBolso": "Liquidar é verificar o direito do credor.",
+   "fonte": "Lei nº 4.320/1964, art. 63 (planalto.gov.br)",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Sobre a regra do empenho prévio, assinale a alternativa correta.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "É vedada a despesa sem prévio empenho, embora a nota de empenho possa ser dispensada em casos especiais."
+    },
+    {
+     "letra": "B",
+     "texto": "É permitida a despesa sem empenho quando o valor é pequeno e o pagamento é feito à vista."
+    },
+    {
+     "letra": "C",
+     "texto": "A nota de empenho é obrigatória em todos os casos, sem exceção prevista em lei."
+    },
+    {
+     "letra": "D",
+     "texto": "O empenho pode ser feito depois da entrega do bem, se houver saldo de dotação no exercício."
+    },
+    {
+     "letra": "E",
+     "texto": "O empenho é dispensado nas contratações feitas por inexigibilidade de licitação."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "O art. 60 veda despesa sem prévio empenho, e o §1º permite dispensar apenas a emissão do documento, em casos previstos em legislação específica. Não há exceção por valor, por forma de contratação ou por existência de saldo.",
+   "aula": {
+    "titulo": "Empenho prévio",
+    "texto": "O **empenho** é o ato, e a **nota de empenho** é o documento que o comprova, com o nome do credor, a descrição e o valor da despesa. A lei trata os dois de maneira diferente.",
+    "exemplos": [],
+    "atencao": "Dispensar o documento não é dispensar o ato."
+   },
+   "dica": "Separe o ato do papel que o registra.",
+   "dicaBolso": "Dispensa-se a nota, nunca o empenho.",
+   "fonte": "Lei nº 4.320/1964, art. 60 (planalto.gov.br)",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "A conta de energia elétrica de uma escola varia todo mês e não pode ter o valor definido antes. O empenho adequado para essa despesa é:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "complementar."
+    },
+    {
+     "letra": "B",
+     "texto": "global."
+    },
+    {
+     "letra": "C",
+     "texto": "por estimativa."
+    },
+    {
+     "letra": "D",
+     "texto": "ordinário."
+    },
+    {
+     "letra": "E",
+     "texto": "extraordinário."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "O §2º do art. 60 prevê o empenho por estimativa quando não se pode determinar o montante da despesa. O ordinário serve para valor certo pago de uma vez, e o global para despesas contratuais e outras sujeitas a parcelamento. Extraordinário e complementar não são tipos de empenho.",
+   "aula": {
+    "titulo": "Empenho por estimativa",
+    "texto": "A escolha do tipo de empenho depende de duas perguntas: o **valor é conhecido**? O pagamento será **único ou parcelado**? Água, luz e telefone são os exemplos clássicos de consumo variável.",
+    "exemplos": [],
+    "macete": "Conta de luz varia, então se estima."
+   },
+   "dica": "O valor exato só aparece quando a fatura chega.",
+   "dicaBolso": "Valor incerto: empenho por estimativa.",
+   "fonte": "Lei nº 4.320/1964, art. 60, §2º (planalto.gov.br)",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "A prefeitura assinou contrato de vigilância com valor anual definido, a ser pago em doze parcelas mensais iguais. O tipo de empenho indicado é o:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "suplementar."
+    },
+    {
+     "letra": "B",
+     "texto": "ordinário."
+    },
+    {
+     "letra": "C",
+     "texto": "por estimativa."
+    },
+    {
+     "letra": "D",
+     "texto": "por adiantamento."
+    },
+    {
+     "letra": "E",
+     "texto": "global."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "O §3º do art. 60 permite o empenho global de despesas contratuais e outras sujeitas a parcelamento, com montante conhecido. A estimativa é para valor incerto, e o ordinário para pagamento único. Suplementar é tipo de crédito adicional, e adiantamento é regime de execução.",
+   "aula": {
+    "titulo": "Empenho global",
+    "texto": "Contratos com valor certo e **pagamento dividido** pedem um só empenho para o total do exercício, com várias liquidações ao longo dos meses. Isso evita repetir o ato a cada fatura.",
+    "exemplos": [],
+    "atencao": "Se o valor total não é conhecido, o caso deixa de ser este."
+   },
+   "dica": "O valor total é certo, mas será pago em partes.",
+   "dicaBolso": "Valor certo e parcelado: empenho global.",
+   "fonte": "Lei nº 4.320/1964, art. 60, §3º (planalto.gov.br)",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Conforme a Lei nº 4.320/1964, no último mês do mandato do prefeito é vedado ao Município empenhar mais do que:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "o valor das receitas arrecadadas até novembro."
+    },
+    {
+     "letra": "B",
+     "texto": "o saldo de restos a pagar não processados."
+    },
+    {
+     "letra": "C",
+     "texto": "a metade da despesa liquidada no exercício anterior."
+    },
+    {
+     "letra": "D",
+     "texto": "o duodécimo da despesa prevista no orçamento vigente."
+    },
+    {
+     "letra": "E",
+     "texto": "um terço da dotação destinada a pessoal."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "O §1º do art. 59 limita o empenho ao duodécimo (1/12) da despesa prevista no orçamento em vigor. O §3º afasta a regra em casos comprovados de calamidade pública. Os demais limites citados não existem na lei.",
+   "aula": {
+    "titulo": "Empenho no último mês de mandato",
+    "texto": "As regras de **fim de mandato** evitam que o gestor deixe contas para o sucessor. Além da Lei 4.320, a Lei de Responsabilidade Fiscal traz vedações próprias para os **dois últimos quadrimestres**.",
+    "exemplos": [],
+    "atencao": "O art. 59 trata do último mês; o art. 42 da LRF, dos últimos oito meses."
+   },
+   "dica": "Um ano tem doze meses. Que fração corresponde a um deles?",
+   "dicaBolso": "Último mês do mandato: no máximo 1/12.",
+   "fonte": "Lei nº 4.320/1964, art. 59 e §§ (planalto.gov.br)",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Consideram-se restos a pagar as despesas:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "autorizadas por créditos especiais reabertos."
+    },
+    {
+     "letra": "B",
+     "texto": "empenhadas e não pagas até 31 de dezembro."
+    },
+    {
+     "letra": "C",
+     "texto": "liquidadas e pagas até 31 de dezembro."
+    },
+    {
+     "letra": "D",
+     "texto": "pagas no ano sem autorização orçamentária."
+    },
+    {
+     "letra": "E",
+     "texto": "previstas no orçamento e não empenhadas."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "O art. 36 define restos a pagar como despesas empenhadas mas não pagas até 31 de dezembro, separando as processadas das não processadas. Dotação não empenhada simplesmente perde a validade, e despesa paga não deixa resto.",
+   "aula": {
+    "titulo": "Restos a pagar",
+    "texto": "O fim do ano não apaga os compromissos já assumidos. A lei cria uma ponte entre exercícios, com a **inscrição** dos valores que ainda serão pagos, para manter o **controle** da dívida de curto prazo.",
+    "exemplos": [],
+    "atencao": "Restos a pagar integram a dívida flutuante (art. 92)."
+   },
+   "dica": "A reserva foi feita, mas o dinheiro não saiu.",
+   "dicaBolso": "Empenhou e não pagou até 31/12: resto a pagar.",
+   "fonte": "Lei nº 4.320/1964, art. 36 (planalto.gov.br)",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Em 31 de dezembro, havia dois empenhos não pagos: o de n° 10, de material já entregue e conferido, e o de nº 11, de serviço que ainda não foi prestado. Devem ser inscritos, respectivamente, como restos a pagar:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "processados e não processados."
+    },
+    {
+     "letra": "B",
+     "texto": "não processados e processados."
+    },
+    {
+     "letra": "C",
+     "texto": "cancelados e processados."
+    },
+    {
+     "letra": "D",
+     "texto": "não processados e não processados."
+    },
+    {
+     "letra": "E",
+     "texto": "processados e processados."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "O que separa as categorias é a liquidação. O empenho 10 já foi liquidado, porque o material foi entregue e conferido, e por isso é processado. O empenho 11 não passou pela liquidação e fica como não processado.",
+   "aula": {
+    "titulo": "Processados e não processados",
+    "texto": "Nos restos **processados**, o credor já cumpriu a sua parte e tem **direito adquirido**, por isso não é correto cancelá-los sem motivo. Nos outros, a entrega ainda depende de acontecer.",
+    "exemplos": [],
+    "macete": "Processado = liquidado."
+   },
+   "dica": "Em qual dos dois casos o fornecedor já pode cobrar?",
+   "dicaBolso": "Liquidado é processado; só empenhado é não processado.",
+   "fonte": "Lei nº 4.320/1964, arts. 36 e 63 (planalto.gov.br)",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "No encerramento do exercício, uma entidade apresentou: despesa fixada de R$ 2.000.000; empenhada de R$ 1.800.000; liquidada de R$ 1.500.000; e paga de R$ 1.420.000. Os restos a pagar processados e não processados foram, respectivamente:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "R$ 80.000 e R$ 300.000."
+    },
+    {
+     "letra": "B",
+     "texto": "R$ 300.000 e R$ 80.000."
+    },
+    {
+     "letra": "C",
+     "texto": "R$ 380.000 e R$ 200.000."
+    },
+    {
+     "letra": "D",
+     "texto": "R$ 300.000 e R$ 380.000."
+    },
+    {
+     "letra": "E",
+     "texto": "R$ 80.000 e R$ 200.000."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "Processados: liquidada menos paga, 1.500.000 − 1.420.000 = 80.000. Não processados: empenhada menos liquidada, 1.800.000 − 1.500.000 = 300.000. O valor de 200.000 é a economia orçamentária, e 380.000 é o total de restos.",
+   "aula": {
+    "titulo": "Cálculo de restos a pagar",
+    "texto": "Coloque os estágios em **fila**: fixada, empenhada, liquidada e paga. Cada diferença entre vizinhos tem um nome, e a soma de algumas delas forma o **total inscrito** no fim do ano.",
+    "exemplos": [],
+    "atencao": "A dotação não empenhada não vira resto a pagar."
+   },
+   "dica": "Compare a despesa liquidada com a paga e a empenhada com a liquidada.",
+   "dicaBolso": "Processado: liquidado menos pago. Não processado: empenhado menos liquidado.",
+   "fonte": "Lei nº 4.320/1964, arts. 35, 36 e 63 (planalto.gov.br)",
+   "dificuldade": 3
+  },
+  {
+   "enunciado": "Em maio, a prefeitura reconheceu que devia a um servidor diferença salarial referente ao ano anterior, para a qual havia saldo no orçamento da época, mas que não foi processada. O pagamento deve correr por conta de:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "dívida fundada, com resgate em prazo superior a doze meses."
+    },
+    {
+     "letra": "B",
+     "texto": "receita extraorçamentária, por não constar do orçamento atual."
+    },
+    {
+     "letra": "C",
+     "texto": "restos a pagar processados, inscritos com data do ano anterior."
+    },
+    {
+     "letra": "D",
+     "texto": "despesas de exercícios anteriores, com dotação do orçamento corrente."
+    },
+    {
+     "letra": "E",
+     "texto": "crédito extraordinário, por se tratar de despesa imprevisível."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "O art. 37 permite pagar à conta de dotação específica do orçamento atual as despesas de exercícios encerrados que não se processaram na época própria. Não há restos a pagar, porque nada foi empenhado no ano certo, nem urgência que justifique crédito extraordinário.",
+   "aula": {
+    "titulo": "Despesas de exercícios anteriores",
+    "texto": "O art. 37 cita três situações: despesa com saldo no orçamento da época e **não processada**, restos a pagar com **prescrição interrompida** e compromisso **reconhecido após o encerramento** do exercício.",
+    "exemplos": [],
+    "atencao": "Restos a pagar são extraorçamentários no pagamento; as DEA são despesa orçamentária do ano atual."
+   },
+   "dica": "Não houve empenho no ano passado. Então, qual orçamento paga?",
+   "dicaBolso": "DEA: fato do passado, dotação do presente.",
+   "fonte": "Lei nº 4.320/1964, art. 37 (planalto.gov.br)",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "As autorizações de despesa não computadas ou insuficientemente dotadas na Lei de Orçamento são chamadas de:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "receitas de capital."
+    },
+    {
+     "letra": "B",
+     "texto": "reservas de contingência."
+    },
+    {
+     "letra": "C",
+     "texto": "operações de crédito."
+    },
+    {
+     "letra": "D",
+     "texto": "restos a pagar."
+    },
+    {
+     "letra": "E",
+     "texto": "créditos adicionais."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "É a definição do art. 40. Restos a pagar são despesas empenhadas e não pagas, operações de crédito são empréstimos, receitas de capital são categoria de receita, e a reserva de contingência é dotação global já prevista no orçamento.",
+   "aula": {
+    "titulo": "Créditos adicionais",
+    "texto": "O orçamento é uma previsão e pode precisar de **ajustes** durante o ano. A Lei 4.320 oferece três espécies de ajuste, conforme a despesa já exista, não exista ou seja **urgente e imprevista**.",
+    "exemplos": [],
+    "macete": "SEE: Suplementares, Especiais e Extraordinários."
+   },
+   "dica": "São autorizações que se somam ao orçamento aprovado.",
+   "dicaBolso": "Créditos adicionais ajustam o orçamento em execução.",
+   "fonte": "Lei nº 4.320/1964, art. 40 (planalto.gov.br)",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "A dotação para merenda escolar existe no orçamento, mas não será suficiente até o fim do ano. O crédito adicional adequado para reforçá-la é o:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "rotativo."
+    },
+    {
+     "letra": "B",
+     "texto": "extraordinário."
+    },
+    {
+     "letra": "C",
+     "texto": "suplementar."
+    },
+    {
+     "letra": "D",
+     "texto": "especial."
+    },
+    {
+     "letra": "E",
+     "texto": "ilimitado."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "O art. 41, I, reserva os créditos suplementares ao reforço de dotação orçamentária. O especial é para despesa sem dotação específica, o extraordinário para urgência imprevista, e créditos ilimitados são proibidos pela Constituição.",
+   "aula": {
+    "titulo": "Reforço de dotação",
+    "texto": "Para escolher a espécie, faça a primeira pergunta: **já existe dotação** para essa despesa? Se existe, trata-se de reforço. Se não existe, é preciso ver se o caso é comum ou **urgente**.",
+    "exemplos": [],
+    "macete": "Suplemento reforça o que já existe."
+   },
+   "dica": "A dotação existe, só ficou pequena.",
+   "dicaBolso": "Dotação insuficiente: crédito suplementar.",
+   "fonte": "Lei nº 4.320/1964, art. 41, I (planalto.gov.br)",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "A prefeitura decidiu criar, no meio do ano, um programa de castração de animais que não tem dotação na lei orçamentária. Sem urgência, o instrumento correto é o crédito:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "especial, aberto sem indicar recursos."
+    },
+    {
+     "letra": "B",
+     "texto": "especial, autorizado por lei."
+    },
+    {
+     "letra": "C",
+     "texto": "extraordinário, aberto por decreto."
+    },
+    {
+     "letra": "D",
+     "texto": "suplementar, autorizado na própria LOA."
+    },
+    {
+     "letra": "E",
+     "texto": "suplementar, aberto por portaria."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "Despesa sem dotação específica pede crédito especial, que exige lei e indicação de recursos. O suplementar só reforça dotação existente, e o extraordinário depende de situação urgente e imprevista, o que o caso não apresenta.",
+   "aula": {
+    "titulo": "Despesa sem dotação específica",
+    "texto": "O crédito **especial** abre um espaço novo no orçamento. Por isso, precisa passar pelo **Legislativo** em lei própria, além de mostrar de onde sairá o dinheiro.",
+    "exemplos": [],
+    "atencao": "A autorização na própria LOA vale para suplementares, não para especiais."
+   },
+   "dica": "A despesa é nova, e não há emergência.",
+   "dicaBolso": "Programa novo e sem urgência: crédito especial.",
+   "fonte": "Lei nº 4.320/1964, art. 41, II (planalto.gov.br)",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Uma enchente destruiu pontes e exigiu gastos imediatos não previstos no orçamento municipal. Sobre o crédito extraordinário nesse caso, é correto afirmar que:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "só pode ser aberto depois de lei aprovada pela Câmara de Vereadores."
+    },
+    {
+     "letra": "B",
+     "texto": "depende da indicação prévia de recursos disponíveis para cobri-lo."
+    },
+    {
+     "letra": "C",
+     "texto": "precisa de autorização expressa do Tribunal de Contas do Estado."
+    },
+    {
+     "letra": "D",
+     "texto": "serve também para reforçar dotações de publicidade da prefeitura."
+    },
+    {
+     "letra": "E",
+     "texto": "é aberto por decreto do Executivo, que dará conhecimento imediato ao Legislativo."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "O art. 44 da Lei 4.320 prevê a abertura por decreto do Executivo, com comunicação imediata ao Legislativo. A urgência dispensa autorização prévia e indicação de recursos, e a Constituição restringe o uso a despesas imprevisíveis e urgentes, como calamidade pública.",
+   "aula": {
+    "titulo": "Crédito extraordinário",
+    "texto": "A Constituição exemplifica as situações que justificam esse crédito: **guerra**, **comoção interna** e **calamidade pública**. Na União, o instrumento é a medida provisória.",
+    "exemplos": [],
+    "atencao": "Má programação do gestor não transforma a despesa em imprevisível."
+   },
+   "dica": "Na emergência, o que vem primeiro: gastar ou pedir autorização?",
+   "dicaBolso": "Calamidade: decreto primeiro, comunicação em seguida.",
+   "fonte": "Constituição Federal, art. 167, §3º; Lei nº 4.320/1964, arts. 41, III, e 44 (planalto.gov.br)",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "NÃO é fonte de recursos prevista no art. 43 da Lei nº 4.320/1964 para abrir créditos suplementares e especiais:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "a anulação parcial ou total de dotações."
+    },
+    {
+     "letra": "B",
+     "texto": "o superávit financeiro do balanço do exercício anterior."
+    },
+    {
+     "letra": "C",
+     "texto": "o total de restos a pagar inscritos no exercício."
+    },
+    {
+     "letra": "D",
+     "texto": "o excesso de arrecadação do exercício."
+    },
+    {
+     "letra": "E",
+     "texto": "o produto de operações de crédito autorizadas."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "O §1º do art. 43 lista superávit financeiro, excesso de arrecadação, anulação de dotações ou de créditos e produto de operações de crédito autorizadas. Os restos a pagar são obrigações, portanto consomem dinheiro em vez de fornecer.",
+   "aula": {
+    "titulo": "Recursos para créditos adicionais",
+    "texto": "Quem aumenta despesa precisa mostrar **de onde virá o dinheiro**. Os recursos devem existir e **não estar comprometidos**, e a abertura deve ser precedida de exposição justificada.",
+    "exemplos": [],
+    "macete": "SEAO: Superávit, Excesso, Anulação e Operação de crédito."
+   },
+   "dica": "Uma das opções é dívida a pagar, e não recurso a usar.",
+   "dicaBolso": "Dívida a pagar não financia crédito adicional.",
+   "fonte": "Lei nº 4.320/1964, art. 43, §1º (planalto.gov.br)",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Até julho, um município previa arrecadar R$ 14.000.000 e arrecadou R$ 15.200.000. A tendência do ano indica que a diferença será mantida. Já foi aberto crédito extraordinário de R$ 500.000 sem indicação de recurso. O excesso de arrecadação disponível para novos créditos é de:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "R$ 600.000."
+    },
+    {
+     "letra": "B",
+     "texto": "R$ 700.000."
+    },
+    {
+     "letra": "C",
+     "texto": "R$ 1.200.000."
+    },
+    {
+     "letra": "D",
+     "texto": "R$ 1.700.000."
+    },
+    {
+     "letra": "E",
+     "texto": "R$ 500.000."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "O excesso é o saldo positivo entre arrecadação realizada e prevista: 15.200.000 − 14.000.000 = 1.200.000. O §4º manda deduzir os créditos extraordinários abertos no exercício, o que deixa 700.000. Esquecer a dedução leva a 1.200.000, e somar em vez de subtrair leva a 1.700.000.",
+   "aula": {
+    "titulo": "Cálculo do excesso de arrecadação",
+    "texto": "O excesso de arrecadação é apurado **mês a mês** e leva em conta a **tendência do exercício**. Uma sobra pontual em um mês não garante, sozinha, recurso para nova despesa.",
+    "exemplos": [],
+    "atencao": "O crédito extraordinário já gasto consome parte da sobra."
+   },
+   "dica": "Ache a diferença e depois veja o que já foi comprometido pela emergência.",
+   "dicaBolso": "Excesso = arrecadado menos previsto menos extraordinários.",
+   "fonte": "Lei nº 4.320/1964, art. 43, §§3º e 4º (planalto.gov.br)",
+   "dificuldade": 3
+  },
+  {
+   "enunciado": "Um crédito especial foi autorizado em outubro e parte dele não foi usada até 31 de dezembro. Segundo a Constituição Federal, esse saldo:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "converte-se automaticamente em restos a pagar processados."
+    },
+    {
+     "letra": "B",
+     "texto": "é transferido para o superávit orçamentário do exercício."
+    },
+    {
+     "letra": "C",
+     "texto": "depende de nova licitação para poder ser utilizado."
+    },
+    {
+     "letra": "D",
+     "texto": "pode ser reaberto no exercício seguinte, nos limites do saldo."
+    },
+    {
+     "letra": "E",
+     "texto": "perde a validade, pois todo crédito termina no fim do ano."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "Créditos especiais e extraordinários autorizados nos últimos quatro meses do ano podem ser reabertos no limite dos saldos e se incorporam ao orçamento seguinte. Outubro está nesse período (setembro a dezembro). Saldo não empenhado não vira resto a pagar.",
+   "aula": {
+    "titulo": "Vigência dos créditos",
+    "texto": "A regra geral é que os créditos valem só no **exercício em que são autorizados**. A exceção existe porque, no fim do ano, quase não sobra tempo para executar uma despesa nova.",
+    "exemplos": [],
+    "atencao": "O crédito suplementar nunca é reaberto, porque apenas reforça dotação anual."
+   },
+   "dica": "Conte os meses: outubro está nos últimos quatro do ano?",
+   "dicaBolso": "Especial ou extraordinário de setembro em diante pode ser reaberto.",
+   "fonte": "Constituição Federal, art. 167, §2º (planalto.gov.br)",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "A arrecadação de impostos municipais, como IPTU e ISS, classifica-se como receita:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "corrente."
+    },
+    {
+     "letra": "B",
+     "texto": "intraorçamentária."
+    },
+    {
+     "letra": "C",
+     "texto": "de capital."
+    },
+    {
+     "letra": "D",
+     "texto": "extraorçamentária."
+    },
+    {
+     "letra": "E",
+     "texto": "não efetiva."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "O §1º do art. 11 inclui as receitas tributárias entre as correntes. As de capital vêm, entre outras, de operações de crédito e venda de bens, as extraorçamentárias são valores de terceiros, e a arrecadação de impostos aumenta o patrimônio, sendo portanto efetiva.",
+   "aula": {
+    "titulo": "Categorias econômicas da receita",
+    "texto": "A lei divide a receita em **duas categorias econômicas**. Uma reúne as entradas que mantêm a máquina funcionando, e a outra as que vêm de **dívida**, **venda de bens** ou transferências para investimento.",
+    "exemplos": [],
+    "macete": "Correntes: tributa contribui, patri agro indus servi, transfere e outras."
+   },
+   "dica": "É o dinheiro do dia a dia, que entra todo ano.",
+   "dicaBolso": "Tributo é receita corrente.",
+   "fonte": "Lei nº 4.320/1964, art. 11 (planalto.gov.br)",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Assinale a alternativa que apresenta uma receita de capital.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Valor obtido com a venda de um terreno público."
+    },
+    {
+     "letra": "B",
+     "texto": "Receita da venda de mudas do viveiro municipal."
+    },
+    {
+     "letra": "C",
+     "texto": "Juros de mora cobrados de contribuintes."
+    },
+    {
+     "letra": "D",
+     "texto": "Taxa de coleta de lixo paga pelos moradores."
+    },
+    {
+     "letra": "E",
+     "texto": "Aluguel recebido por imóvel do município."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "A alienação de bens é receita de capital, pois converte um bem do patrimônio em dinheiro. Taxa é receita tributária, aluguel é patrimonial, multas e juros são outras receitas correntes e a venda de mudas é agropecuária, todas correntes.",
+   "aula": {
+    "titulo": "Receitas de capital",
+    "texto": "A lei lista como receitas de capital a **constituição de dívidas**, a **conversão de bens e direitos em espécie**, as transferências para despesas de capital e o superávit do orçamento corrente.",
+    "exemplos": [],
+    "macete": "Capital: opera, aliena, amortiza, transfere."
+   },
+   "dica": "Em qual caso o ente fica sem um bem para ter o dinheiro?",
+   "dicaBolso": "Vendeu bem público: receita de capital.",
+   "fonte": "Lei nº 4.320/1964, art. 11, §2º (planalto.gov.br)",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Sobre o superávit do orçamento corrente, a Lei nº 4.320/1964 estabelece que ele:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "equivale ao superávit financeiro apurado no Balanço Patrimonial."
+    },
+    {
+     "letra": "B",
+     "texto": "é receita corrente e deve ser lançado como item da receita tributária."
+    },
+    {
+     "letra": "C",
+     "texto": "resulta da diferença entre as receitas de capital e as despesas de capital."
+    },
+    {
+     "letra": "D",
+     "texto": "só pode ser usado para pagar despesas com pessoal e encargos."
+    },
+    {
+     "letra": "E",
+     "texto": "é receita de capital, mas não constitui item de receita orçamentária."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "O §2º inclui o superávit do orçamento corrente entre as receitas de capital, e o §3º explica que ele não constitui item de receita orçamentária, para não contar duas vezes o mesmo dinheiro. Ele nasce da diferença entre receitas e despesas correntes.",
+   "aula": {
+    "titulo": "Superávit do orçamento corrente",
+    "texto": "Quando sobra dinheiro das atividades do dia a dia, essa **poupança** pode financiar obras e equipamentos. O valor já entrou como receita corrente, então somá-lo de novo **duplicaria** a arrecadação.",
+    "exemplos": [],
+    "atencao": "Superávit corrente, orçamentário e financeiro são três conceitos distintos."
+   },
+   "dica": "O dinheiro já foi contado uma vez como receita corrente.",
+   "dicaBolso": "Superávit corrente financia capital, mas não é contado duas vezes.",
+   "fonte": "Lei nº 4.320/1964, art. 11, §§2º e 3º (planalto.gov.br)",
+   "dificuldade": 3
+  },
+  {
+   "enunciado": "A compra, pela prefeitura, de um prédio já construído e em uso, para instalar uma secretaria, classifica-se pela Lei nº 4.320/1964 como:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "transferência de capital."
+    },
+    {
+     "letra": "B",
+     "texto": "inversão financeira."
+    },
+    {
+     "letra": "C",
+     "texto": "transferência corrente."
+    },
+    {
+     "letra": "D",
+     "texto": "despesa de custeio."
+    },
+    {
+     "letra": "E",
+     "texto": "investimento."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "O §5º do art. 12 trata como inversão financeira a aquisição de imóveis ou bens de capital já em utilização. Construir um prédio novo seria investimento. Custeio mantém serviços já criados, e as transferências não têm contraprestação direta em bens.",
+   "aula": {
+    "titulo": "Investimento e inversão financeira",
+    "texto": "As duas classificações são despesas **de capital**. O que muda é o efeito na economia: uma aumenta o estoque de bens do país, e a outra apenas **troca o dono** de algo que já existia.",
+    "exemplos": [],
+    "macete": "Novo é investimento; usado é inversão."
+   },
+   "dica": "O prédio já existia e já era usado antes da compra.",
+   "dicaBolso": "Imóvel já em uso: inversão financeira.",
+   "fonte": "Lei nº 4.320/1964, art. 12 (planalto.gov.br)",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Pela Lei nº 4.320/1964, as transferências destinadas a instituições públicas ou privadas de caráter assistencial ou cultural, sem finalidade lucrativa, para cobrir despesas de custeio, são:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "auxílios para investimento."
+    },
+    {
+     "letra": "B",
+     "texto": "inversões financeiras."
+    },
+    {
+     "letra": "C",
+     "texto": "subvenções econômicas."
+    },
+    {
+     "letra": "D",
+     "texto": "subvenções sociais."
+    },
+    {
+     "letra": "E",
+     "texto": "contribuições de melhoria."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "O §3º do art. 12 separa as subvenções sociais, para entidades assistenciais ou culturais sem lucro, das econômicas, para empresas de caráter industrial, comercial, agrícola ou pastoril. Auxílios destinam-se a investimentos, e contribuição de melhoria é tributo.",
+   "aula": {
+    "titulo": "Subvenções",
+    "texto": "**Subvencionar** é ajudar a cobrir o custeio de uma entidade. O repasse é uma transferência corrente e exige previsão em lei, além de **prestação de contas** do que foi gasto.",
+    "exemplos": [],
+    "atencao": "O critério que separa as duas espécies é a finalidade da entidade que recebe."
+   },
+   "dica": "Entidade sem fins lucrativos, da área assistencial ou cultural.",
+   "dicaBolso": "Sem lucro: subvenção social. Empresa: subvenção econômica.",
+   "fonte": "Lei nº 4.320/1964, art. 12, §3º (planalto.gov.br)",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "A Lei nº 4.320/1964 determina que a Lei do Orçamento obedeça expressamente aos princípios de:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "legalidade, publicidade e economicidade."
+    },
+    {
+     "letra": "B",
+     "texto": "unidade, exclusividade e eficiência."
+    },
+    {
+     "letra": "C",
+     "texto": "unidade, universalidade e anualidade."
+    },
+    {
+     "letra": "D",
+     "texto": "universalidade, especificação e moralidade."
+    },
+    {
+     "letra": "E",
+     "texto": "anualidade, equilíbrio e impessoalidade."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "O art. 2º cita unidade, universalidade e anualidade. A exclusividade está na Constituição, a especificação aparece em outros artigos da lei, e moralidade, impessoalidade, publicidade e eficiência são princípios gerais da administração.",
+   "aula": {
+    "titulo": "Princípios do art. 2º",
+    "texto": "Um orçamento **único**, com **tudo dentro** e válido por **um período determinado** permite ao Legislativo controlar o conjunto das contas. Essa é a ideia por trás dos princípios clássicos.",
+    "exemplos": [],
+    "macete": "UUA: Unidade, Universalidade e Anualidade."
+   },
+   "dica": "Três ideias: um só, com tudo e por um ano.",
+   "dicaBolso": "Art. 2º: UUA.",
+   "fonte": "Lei nº 4.320/1964, art. 2º (planalto.gov.br)",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "A Constituição proíbe que a lei orçamentária anual trate de assunto estranho à previsão da receita e à fixação da despesa. Esse é o princípio da:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "unidade."
+    },
+    {
+     "letra": "B",
+     "texto": "não afetação."
+    },
+    {
+     "letra": "C",
+     "texto": "especificação."
+    },
+    {
+     "letra": "D",
+     "texto": "exclusividade."
+    },
+    {
+     "letra": "E",
+     "texto": "universalidade."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "A vedação do art. 165, §8º, é o princípio da exclusividade. A universalidade manda incluir todas as receitas e despesas, a especificação exige detalhamento, a não afetação trata da vinculação de impostos e a unidade pede um só orçamento.",
+   "aula": {
+    "titulo": "Exclusividade",
+    "texto": "A regra nasceu para acabar com as chamadas **caudas orçamentárias**, assuntos sem relação com o orçamento que pegavam carona na sua votação. A Constituição admite **duas ressalvas**.",
+    "exemplos": [],
+    "atencao": "Podem constar da LOA a autorização para créditos suplementares e para operações de crédito."
+   },
+   "dica": "O orçamento deve tratar só de orçamento.",
+   "dicaBolso": "LOA só fala de receita e despesa: exclusividade.",
+   "fonte": "Constituição Federal, art. 165, §8º (planalto.gov.br)",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Entre os dispositivos a seguir, aquele que pode constar validamente da lei orçamentária anual é o que:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "autoriza a abertura de créditos suplementares até certo limite."
+    },
+    {
+     "letra": "B",
+     "texto": "cria cargos efetivos na secretaria de saúde."
+    },
+    {
+     "letra": "C",
+     "texto": "muda o nome de uma escola municipal."
+    },
+    {
+     "letra": "D",
+     "texto": "altera o plano de carreira dos professores."
+    },
+    {
+     "letra": "E",
+     "texto": "concede isenção de IPTU a aposentados."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "A Constituição ressalva da proibição a autorização para abrir créditos suplementares e contratar operações de crédito. Criar cargos, conceder isenção, alterar carreira e denominar escola são matérias estranhas ao orçamento e exigem leis próprias.",
+   "aula": {
+    "titulo": "Exceções à exclusividade",
+    "texto": "As ressalvas existem porque têm **ligação direta com a execução** do orçamento. Sem elas, o Executivo teria de pedir uma lei nova a cada pequeno reforço de dotação.",
+    "exemplos": [],
+    "atencao": "A autorização prévia vale para créditos suplementares, não para os especiais."
+   },
+   "dica": "Qual dispositivo tem relação direta com a execução do orçamento?",
+   "dicaBolso": "LOA pode autorizar crédito suplementar e operação de crédito.",
+   "fonte": "Constituição Federal, art. 165, §8º (planalto.gov.br)",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Um município registrou no orçamento apenas o valor líquido de uma receita, já descontada a parcela que repassaria a outra entidade. Ele descumpriu o princípio do:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "orçamento impositivo."
+    },
+    {
+     "letra": "B",
+     "texto": "orçamento participativo."
+    },
+    {
+     "letra": "C",
+     "texto": "orçamento bruto."
+    },
+    {
+     "letra": "D",
+     "texto": "exercício financeiro."
+    },
+    {
+     "letra": "E",
+     "texto": "equilíbrio orçamentário."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "O art. 6º manda incluir todas as receitas e despesas pelos seus totais, vedadas quaisquer deduções. O equilíbrio compara receitas e despesas, o participativo envolve a população nas escolhas, e o impositivo trata da execução obrigatória.",
+   "aula": {
+    "titulo": "Orçamento bruto",
+    "texto": "Registrar só a diferença **esconde** parte do dinheiro que entrou e do que saiu. Mostrar os dois lados por inteiro dá **transparência** e permite conferir cada valor.",
+    "exemplos": [],
+    "atencao": "Não se confunde com a universalidade, que exige incluir todas as receitas e despesas."
+   },
+   "dica": "O problema está no desconto feito antes do registro.",
+   "dicaBolso": "Nada de desconto: receita e despesa pelos totais.",
+   "fonte": "Lei nº 4.320/1964, art. 6º (planalto.gov.br)",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "O princípio da não afetação proíbe, em regra, vincular a órgão, fundo ou despesa a receita de:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "contribuições de melhoria."
+    },
+    {
+     "letra": "B",
+     "texto": "impostos."
+    },
+    {
+     "letra": "C",
+     "texto": "taxas."
+    },
+    {
+     "letra": "D",
+     "texto": "contribuições sociais."
+    },
+    {
+     "letra": "E",
+     "texto": "operações de crédito."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "O art. 167, IV, veda a vinculação da receita de impostos, com ressalvas como saúde e ensino. Taxas, contribuições e empréstimos podem ter destinação ligada ao motivo da cobrança ou da contratação.",
+   "aula": {
+    "titulo": "Não afetação de impostos",
+    "texto": "O imposto não depende de uma atividade estatal específica em favor de quem paga. Por isso, sua receita fica **livre** para as prioridades do orçamento, salvo as **exceções** escritas na Constituição.",
+    "exemplos": [],
+    "atencao": "Saúde, ensino e garantia de operações por antecipação de receita são exceções."
+   },
+   "dica": "É o tributo que não promete nada específico em troca.",
+   "dicaBolso": "Não afetação vale para impostos, com exceções na Constituição.",
+   "fonte": "Constituição Federal, art. 167, IV (planalto.gov.br)",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "A lei que estabelece, de forma regionalizada, as diretrizes, objetivos e metas da administração para as despesas de capital e para os programas de duração continuada é:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "a lei orçamentária anual."
+    },
+    {
+     "letra": "B",
+     "texto": "a lei de diretrizes orçamentárias."
+    },
+    {
+     "letra": "C",
+     "texto": "o plano diretor municipal."
+    },
+    {
+     "letra": "D",
+     "texto": "o relatório de gestão fiscal."
+    },
+    {
+     "letra": "E",
+     "texto": "o plano plurianual."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "O §1º do art. 165 descreve o plano plurianual (PPA). A LDO fixa metas e prioridades e orienta a LOA, a LOA prevê receita e fixa despesa, o relatório de gestão fiscal é instrumento da LRF e o plano diretor trata da política urbana.",
+   "aula": {
+    "titulo": "Plano plurianual",
+    "texto": "As três leis orçamentárias formam uma **escada**: a primeira olha para o médio prazo, a segunda faz a ligação e a terceira executa. Todas são de iniciativa do **Poder Executivo**.",
+    "exemplos": [],
+    "macete": "PPA fala DOM: Diretrizes, Objetivos e Metas."
+   },
+   "dica": "O prazo dela ultrapassa um exercício.",
+   "dicaBolso": "Diretrizes, objetivos e metas: PPA.",
+   "fonte": "Constituição Federal, art. 165, §1º (planalto.gov.br)",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Cabe à lei de diretrizes orçamentárias, entre outras funções:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "orientar a elaboração da lei orçamentária anual."
+    },
+    {
+     "letra": "B",
+     "texto": "fixar o valor de cada dotação do exercício."
+    },
+    {
+     "letra": "C",
+     "texto": "julgar as contas do chefe do Poder Executivo."
+    },
+    {
+     "letra": "D",
+     "texto": "definir os programas para quatro exercícios."
+    },
+    {
+     "letra": "E",
+     "texto": "abrir créditos extraordinários para calamidades."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "O §2º do art. 165 atribui à LDO a orientação da LOA, além de metas, prioridades e alterações na legislação tributária. As dotações ficam na LOA, os programas de médio prazo no PPA, as contas são julgadas pelo Legislativo e o crédito extraordinário é aberto pelo Executivo.",
+   "aula": {
+    "titulo": "Lei de diretrizes orçamentárias",
+    "texto": "A LDO foi criada pela Constituição de 1988 para ligar o planejamento à execução. A **Lei de Responsabilidade Fiscal** ampliou seu papel, com os anexos de **metas** e de **riscos fiscais**.",
+    "exemplos": [],
+    "macete": "LDO é a ponte entre o PPA e a LOA."
+   },
+   "dica": "O próprio nome já fala em dar diretrizes a outra lei.",
+   "dicaBolso": "LDO: metas, prioridades e orientação da LOA.",
+   "fonte": "Constituição Federal, art. 165, §2º (planalto.gov.br)",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "A lei orçamentária anual compreende os orçamentos:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "plurianual, anual e de diretrizes do exercício."
+    },
+    {
+     "letra": "B",
+     "texto": "da administração direta, dos fundos e dos consórcios."
+    },
+    {
+     "letra": "C",
+     "texto": "corrente, de capital e extraorçamentário dos Poderes."
+    },
+    {
+     "letra": "D",
+     "texto": "fiscal, de investimento das estatais e da seguridade social."
+    },
+    {
+     "letra": "E",
+     "texto": "fiscal, monetário e da dívida pública consolidada."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "O §5º do art. 165 lista o orçamento fiscal, o de investimento das empresas em que o ente tem maioria do capital votante e o da seguridade social. Corrente e capital são categorias econômicas, e PPA e LDO são outras leis.",
+   "aula": {
+    "titulo": "Orçamentos da LOA",
+    "texto": "Os três orçamentos são **partes de uma mesma lei**, o que respeita o princípio da unidade, também chamado de totalidade. A **seguridade** abrange saúde, previdência e assistência social.",
+    "exemplos": [],
+    "macete": "FIS: Fiscal, Investimento e Seguridade."
+   },
+   "dica": "Um deles cuida de saúde, previdência e assistência.",
+   "dicaBolso": "LOA = fiscal + investimento + seguridade.",
+   "fonte": "Constituição Federal, art. 165, §5º (planalto.gov.br)",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Na falta da lei complementar prevista na Constituição, o plano plurianual da União segue o ADCT e vigora:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "até o encerramento da sessão legislativa em que foi votado."
+    },
+    {
+     "letra": "B",
+     "texto": "por cinco anos, contados da publicação da lei que o aprovou."
+    },
+    {
+     "letra": "C",
+     "texto": "por dois exercícios, renováveis por decreto do Executivo."
+    },
+    {
+     "letra": "D",
+     "texto": "do primeiro ao último dia do mandato do Presidente que o enviou."
+    },
+    {
+     "letra": "E",
+     "texto": "até o final do primeiro exercício financeiro do mandato subsequente."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "O art. 35, §2º, I, do ADCT prevê vigência até o final do primeiro exercício do mandato seguinte, com envio até quatro meses antes do fim do primeiro exercício do mandato. Assim, o plano dura quatro anos, mas não coincide com o mandato.",
+   "aula": {
+    "titulo": "Vigência do PPA",
+    "texto": "O primeiro ano de governo é usado para **elaborar** o plano, enquanto ainda vale o do antecessor. Essa passagem dá **continuidade** às ações públicas quando muda o governante.",
+    "exemplos": [],
+    "atencao": "Quatro anos de plano e quatro de mandato não são o mesmo período."
+   },
+   "dica": "O novo governante trabalha o primeiro ano com o plano de quem?",
+   "dicaBolso": "PPA começa no 2º ano do mandato e termina no 1º do seguinte.",
+   "fonte": "ADCT, art. 35, §2º, I; Constituição Federal, art. 165, §9º (planalto.gov.br)",
+   "dificuldade": 3
+  },
+  {
+   "enunciado": "Uma emenda parlamentar ao projeto de lei orçamentária pode indicar como recurso a anulação de despesa. A Constituição exclui dessa possibilidade as dotações para:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "obras de infraestrutura."
+    },
+    {
+     "letra": "B",
+     "texto": "aquisição de equipamentos."
+    },
+    {
+     "letra": "C",
+     "texto": "pessoal e seus encargos."
+    },
+    {
+     "letra": "D",
+     "texto": "publicidade institucional."
+    },
+    {
+     "letra": "E",
+     "texto": "diárias e passagens."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "O art. 166, §3º, II, protege as dotações de pessoal e encargos, o serviço da dívida e as transferências tributárias constitucionais. Obras, equipamentos, publicidade e diárias podem ser reduzidos para financiar a emenda.",
+   "aula": {
+    "titulo": "Emendas ao projeto de LOA",
+    "texto": "Para ser aprovada, a emenda precisa ser **compatível com o PPA e a LDO** e mostrar de onde sairá o recurso. Certas despesas ficam protegidas porque são **obrigações** de que o ente não pode fugir.",
+    "exemplos": [],
+    "macete": "Não mexa em PDT: Pessoal, Dívida e Transferências."
+   },
+   "dica": "Qual dessas despesas é obrigatória e ligada a salários?",
+   "dicaBolso": "Emenda não pode anular pessoal, dívida nem transferências.",
+   "fonte": "Constituição Federal, art. 166, §3º (planalto.gov.br)",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "O prefeito quer transferir recursos de uma categoria de programação para outra, fora da área de ciência, tecnologia e inovação. Segundo a Constituição, isso:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "é proibido em qualquer circunstância."
+    },
+    {
+     "letra": "B",
+     "texto": "exige prévia autorização legislativa."
+    },
+    {
+     "letra": "C",
+     "texto": "pode ser feito por portaria do secretário."
+    },
+    {
+     "letra": "D",
+     "texto": "depende só de parecer do controle interno."
+    },
+    {
+     "letra": "E",
+     "texto": "é livre até o fim do primeiro semestre."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "O art. 167, VI, veda transposição, remanejamento ou transferência sem prévia autorização legislativa. Não é uma proibição absoluta. A exceção do §5º permite ato do Executivo só para atividades de ciência, tecnologia e inovação.",
+   "aula": {
+    "titulo": "Remanejamento de recursos",
+    "texto": "O orçamento é aprovado pelo Legislativo, e mudar a **destinação** do dinheiro é mudar essa decisão. Por isso, o Executivo precisa de permissão, que pode vir em **lei específica** ou na LDO.",
+    "exemplos": [],
+    "atencao": "Transposição, remanejamento e transferência não são créditos adicionais."
+   },
+   "dica": "Quem aprovou a distribuição original dos recursos?",
+   "dicaBolso": "Remanejar entre programas só com autorização legislativa.",
+   "fonte": "Constituição Federal, art. 167, VI (planalto.gov.br)",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Um ente fixou despesas de capital de R$ 8.000.000 e pretende contratar operações de crédito de R$ 9.000.000 no exercício. De acordo com a regra de ouro constitucional, a operação:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "depende apenas de decreto do Executivo que justifique o interesse público da contratação."
+    },
+    {
+     "letra": "B",
+     "texto": "é proibida de forma absoluta, sem nenhuma ressalva no texto constitucional."
+    },
+    {
+     "letra": "C",
+     "texto": "é permitida se o excesso de R$ 1.000.000 for usado para pagar salários atrasados."
+    },
+    {
+     "letra": "D",
+     "texto": "só é possível com crédito suplementar ou especial de finalidade precisa, aprovado por maioria absoluta do Legislativo."
+    },
+    {
+     "letra": "E",
+     "texto": "é livre, porque a Constituição limita apenas o gasto com pessoal e encargos sociais."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "O art. 167, III, veda operações de crédito acima das despesas de capital, mas ressalva as autorizadas por créditos suplementares ou especiais com finalidade precisa, aprovados por maioria absoluta. Não basta decreto, e usar dívida para salários é justamente o que a regra quer evitar.",
+   "aula": {
+    "titulo": "Regra de ouro",
+    "texto": "A lógica é simples: **dívida nova deve financiar bens que duram**, e não o consumo do dia a dia. Assim, quem paga a dívida no futuro também aproveita o que foi construído.",
+    "exemplos": [],
+    "atencao": "O quórum exigido para a ressalva é maior que o das leis orçamentárias comuns."
+   },
+   "dica": "A regra tem uma saída, mas com quórum reforçado.",
+   "dicaBolso": "Regra de ouro: crédito até o total das despesas de capital.",
+   "fonte": "Constituição Federal, art. 167, III (planalto.gov.br)",
+   "dificuldade": 3
+  },
+  {
+   "enunciado": "O contribuinte pagou o IPTU no banco credenciado. Dois dias depois, o banco transferiu o dinheiro para a conta única do município. Esses fatos correspondem, na ordem, aos estágios da receita de:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "lançamento e recolhimento."
+    },
+    {
+     "letra": "B",
+     "texto": "arrecadação e recolhimento."
+    },
+    {
+     "letra": "C",
+     "texto": "recolhimento e arrecadação."
+    },
+    {
+     "letra": "D",
+     "texto": "lançamento e arrecadação."
+    },
+    {
+     "letra": "E",
+     "texto": "previsão e lançamento."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "A arrecadação ocorre quando o contribuinte paga ao agente arrecadador, e o recolhimento quando o agente entrega o valor ao Tesouro. A previsão está na LOA, e o lançamento apura quem deve e quanto deve, antes do pagamento.",
+   "aula": {
+    "titulo": "Estágios da receita",
+    "texto": "A receita passa por **previsão**, **lançamento**, **arrecadação** e **recolhimento**. Nem toda receita tem lançamento: doações, por exemplo, não passam por ele.",
+    "exemplos": [],
+    "macete": "PLAR: Previsão, Lançamento, Arrecadação e Recolhimento."
+   },
+   "dica": "Primeiro o dinheiro chega ao banco, depois ao Tesouro.",
+   "dicaBolso": "Contribuinte arrecada no banco; banco recolhe ao Tesouro.",
+   "fonte": "Lei nº 4.320/1964, arts. 51 a 56; MCASP, 11ª edição, Parte I (planalto.gov.br)",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "A regra segundo a qual o recolhimento das receitas é feito com observância da unidade de tesouraria, vedada a criação de caixas especiais, busca:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "concentrar a guarda e o controle do dinheiro público."
+    },
+    {
+     "letra": "B",
+     "texto": "autorizar o pagamento de despesas sem empenho."
+    },
+    {
+     "letra": "C",
+     "texto": "garantir que todo órgão tenha seu próprio orçamento."
+    },
+    {
+     "letra": "D",
+     "texto": "permitir que cada escola administre seus impostos."
+    },
+    {
+     "letra": "E",
+     "texto": "substituir a prestação de contas dos gestores."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "O art. 56 proíbe a fragmentação da receita em caixas especiais, para que o ente controle em conjunto suas disponibilidades. A regra não dispensa prestação de contas nem empenho, e a unidade orçamentária é um princípio diferente.",
+   "aula": {
+    "titulo": "Unidade de tesouraria",
+    "texto": "Com muitas contas separadas, o ente pode **tomar empréstimo** tendo dinheiro parado em outro lugar. A centralização melhora a gestão do caixa e dificulta desvios.",
+    "exemplos": [],
+    "atencao": "Unidade de caixa trata do dinheiro; unidade orçamentária trata da lei."
+   },
+   "dica": "Um só caixa ou vários? Pense na vantagem para quem controla.",
+   "dicaBolso": "Unidade de tesouraria: proibido criar caixas especiais.",
+   "fonte": "Lei nº 4.320/1964, art. 56 (planalto.gov.br)",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Sobre o regime de adiantamento, também chamado de suprimento de fundos, assinale a alternativa correta.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Pode ser usado para qualquer compra, mesmo as que seguem o processo normal."
+    },
+    {
+     "letra": "B",
+     "texto": "Dispensa o empenho prévio na dotação própria da despesa."
+    },
+    {
+     "letra": "C",
+     "texto": "Dispensa a prestação de contas quando o valor é baixo."
+    },
+    {
+     "letra": "D",
+     "texto": "Pode ser concedido a empresa contratada pela administração."
+    },
+    {
+     "letra": "E",
+     "texto": "É vedado fazer adiantamento a servidor responsável por dois adiantamentos."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "O art. 69 proíbe o adiantamento a servidor em alcance e a responsável por dois adiantamentos. O art. 68 exige empenho na dotação própria e restringe o uso a despesas definidas em lei que não possam seguir o processo normal, sempre com entrega a servidor.",
+   "aula": {
+    "titulo": "Adiantamento",
+    "texto": "O adiantamento serve para gastos **miúdos e urgentes**, como um conserto em viagem. Como o dinheiro é entregue antes da despesa, o controle é feito depois, na **prestação de contas**.",
+    "exemplos": [],
+    "atencao": "Servidor em alcance é quem não prestou contas no prazo ou teve as contas recusadas."
+   },
+   "dica": "O que a lei faz para evitar que alguém acumule valores sem prestar contas?",
+   "dicaBolso": "Dois adiantamentos em aberto: não recebe o terceiro.",
+   "fonte": "Lei nº 4.320/1964, arts. 68 e 69 (planalto.gov.br)",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Na classificação da despesa por natureza, o grupo 1 corresponde a:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "juros e encargos da dívida."
+    },
+    {
+     "letra": "B",
+     "texto": "investimentos em obras."
+    },
+    {
+     "letra": "C",
+     "texto": "pessoal e encargos sociais."
+    },
+    {
+     "letra": "D",
+     "texto": "outras despesas correntes."
+    },
+    {
+     "letra": "E",
+     "texto": "amortização da dívida."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "Os grupos são: 1, pessoal e encargos; 2, juros e encargos da dívida; 3, outras despesas correntes; 4, investimentos; 5, inversões financeiras; e 6, amortização da dívida.",
+   "aula": {
+    "titulo": "Grupos de natureza da despesa",
+    "texto": "O código da natureza reúne **categoria econômica**, **grupo**, **modalidade de aplicação** e **elemento**. Os três primeiros grupos são de despesas correntes, e os três últimos, de capital.",
+    "exemplos": [],
+    "macete": "Pe-Ju-Ou, In-In-Am: de 1 a 6."
+   },
+   "dica": "É o maior gasto corrente da maioria das prefeituras.",
+   "dicaBolso": "Grupo 1: pessoal e encargos sociais.",
+   "fonte": "Portaria Interministerial STN/SOF nº 163/2001; MCASP, 11ª edição, Parte I",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Na classificação funcional da despesa, a combinação da função Educação com uma subfunção típica de outra função:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "é proibida, porque cada subfunção pertence a uma só função, sem exceção."
+    },
+    {
+     "letra": "B",
+     "texto": "depende de autorização do Tribunal de Contas competente."
+    },
+    {
+     "letra": "C",
+     "texto": "é permitida, pois as subfunções podem ser combinadas com funções diferentes."
+    },
+    {
+     "letra": "D",
+     "texto": "só é aceita nos orçamentos da União, por força da lei complementar."
+    },
+    {
+     "letra": "E",
+     "texto": "transforma a despesa corrente em despesa de capital."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "A Portaria nº 42/1999 permite combinar subfunções com funções diferentes daquelas a que estão vinculadas. A regra vale para todos os entes, não depende de autorização do Tribunal de Contas e não altera a categoria econômica da despesa.",
+   "aula": {
+    "titulo": "Classificação funcional",
+    "texto": "A função mostra a **grande área** de atuação do governo e a subfunção detalha a **parte** dela. A classificação responde à pergunta: em que área o dinheiro será gasto?",
+    "exemplos": [],
+    "atencao": "A classificação é de aplicação obrigatória em todos os entes, o que permite comparar os gastos."
+   },
+   "dica": "Pense em alimentação servida dentro de uma escola.",
+   "dicaBolso": "Função e subfunção podem ser cruzadas.",
+   "fonte": "Portaria MOG nº 42/1999; MCASP, 11ª edição, Parte I",
+   "dificuldade": 3
+  },
+  {
+   "enunciado": "Em agosto, um empenho de R$ 12.000 feito no mesmo exercício foi anulado porque o serviço não será mais prestado. O valor:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "deve ser devolvido ao contribuinte em dinheiro."
+    },
+    {
+     "letra": "B",
+     "texto": "é inscrito em restos a pagar não processados."
+    },
+    {
+     "letra": "C",
+     "texto": "fica bloqueado até a abertura do próximo orçamento."
+    },
+    {
+     "letra": "D",
+     "texto": "reverte à dotação, que volta a ter saldo disponível."
+    },
+    {
+     "letra": "E",
+     "texto": "é contabilizado como receita do exercício corrente."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "O art. 38 determina que a importância de despesa anulada no exercício reverte à dotação. Se a anulação ocorresse depois do encerramento, o valor seria considerado receita do ano em que ela se efetivasse. Como o empenho foi desfeito, não há resto a pagar.",
+   "aula": {
+    "titulo": "Anulação de despesa",
+    "texto": "O momento da anulação é decisivo. **Dentro do ano**, o dinheiro autorizado ainda pode ser usado. **Depois do ano**, aquela autorização já acabou, e a lei dá outro tratamento ao valor.",
+    "exemplos": [],
+    "atencao": "Anulação em exercício seguinte recebe tratamento diferente."
+   },
+   "dica": "O orçamento do ano ainda está aberto em agosto.",
+   "dicaBolso": "Anulou no mesmo ano: volta para a dotação.",
+   "fonte": "Lei nº 4.320/1964, art. 38 (planalto.gov.br)",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Analise os itens sobre as vedações em matéria orçamentária:\nI. É vedado iniciar programas ou projetos não incluídos na lei orçamentária anual.\nII. É permitida a concessão de créditos ilimitados, desde que por lei específica.\nIII. É vedado assumir obrigações diretas que excedam os créditos orçamentários ou adicionais.\nEstá correto o que se afirma em:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "I, II e III."
+    },
+    {
+     "letra": "B",
+     "texto": "II e III, apenas."
+    },
+    {
+     "letra": "C",
+     "texto": "III, apenas."
+    },
+    {
+     "letra": "D",
+     "texto": "I e II, apenas."
+    },
+    {
+     "letra": "E",
+     "texto": "I e III, apenas."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "Os itens I e III repetem vedações do art. 167, I e II. O item II está errado, pois o inciso VII proíbe a concessão ou utilização de créditos ilimitados, sem ressalva para lei específica.",
+   "aula": {
+    "titulo": "Vedações orçamentárias",
+    "texto": "O **art. 167** é a lista do que não se pode fazer com o orçamento. Quase tudo ali protege a mesma ideia: nenhum gasto sem **autorização** e sem **limite definido**.",
+    "exemplos": [],
+    "atencao": "Nem toda vedação é absoluta: algumas caem com autorização legislativa."
+   },
+   "dica": "Algum desses itens deixa o gasto sem teto?",
+   "dicaBolso": "Crédito sem limite é sempre proibido.",
+   "fonte": "Constituição Federal, art. 167, I, II e VII; Lei nº 4.320/1964, art. 59 (planalto.gov.br)",
+   "dificuldade": 3
+  }
+ ]
+}

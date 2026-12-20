@@ -1,0 +1,1592 @@
+{
+  "assunto": "bib-endemias-zoonoses-vigilancia",
+  "nome": "Zoonoses, animais peçonhentos e vigilância no território",
+  "cargos": "todos",
+  "status": "rascunho",
+  "origem": "autoral",
+  "questoes": [
+    {
+      "enunciado": "Zoonose é:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "a doença causada apenas por picada de mosquito dentro de residências urbanas."
+        },
+        {
+          "letra": "B",
+          "texto": "a doença hereditária, passada dos pais para os filhos pelos genes da família."
+        },
+        {
+          "letra": "C",
+          "texto": "a doença que atinge só os animais de criação e nunca chega a infectar o ser humano."
+        },
+        {
+          "letra": "D",
+          "texto": "a doença causada pela falta de vitaminas e minerais na alimentação dos animais."
+        },
+        {
+          "letra": "E",
+          "texto": "a doença ou infecção transmitida naturalmente entre animais vertebrados e o ser humano."
+        }
+      ],
+      "gabarito": "E",
+      "explicacao": "Zoonose é a doença transmitida naturalmente entre animais vertebrados e pessoas, como raiva e leptospirose. Doença que não passa ao ser humano, carência nutricional e herança genética não entram no conceito.",
+      "aula": {
+        "titulo": "O que é zoonose",
+        "texto": "**Zoonose** é a doença que circula **entre animais vertebrados e o ser humano**. São exemplos **raiva, leptospirose, leishmaniose visceral, doença de Chagas e febre maculosa**. A transmissão pode ser direta, pela mordida, ou indireta, pela água ou por um vetor.",
+        "exemplos": []
+      },
+      "dica": "O termo grego \"zoon\" quer dizer animal.",
+      "dicaBolso": "Zoonose: do animal para a gente, e vice-versa.",
+      "fonte": "Manual de Vigilância, Prevenção e Controle de Zoonoses, Ministério da Saúde, 2016 (bvsms.saude.gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "São animais sinantrópicos, isto é, que se adaptaram a viver perto do ser humano contra a vontade dele:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "ratos, baratas, pombos e escorpiões."
+        },
+        {
+          "letra": "B",
+          "texto": "galinhas, patos, perus e codornas."
+        },
+        {
+          "letra": "C",
+          "texto": "bois, cavalos, cabras e ovelhas."
+        },
+        {
+          "letra": "D",
+          "texto": "cães, gatos, canários e coelhos."
+        },
+        {
+          "letra": "E",
+          "texto": "onças, antas, jacarés e tatus-canastra."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "Animal sinantrópico vive junto das pessoas sem ser desejado, atraído por alimento, água e abrigo. Bois, cães e galinhas são domésticos ou de criação, e onças e antas são silvestres.",
+      "aula": {
+        "titulo": "Animais sinantrópicos",
+        "texto": "**Sinantrópico** é o animal que se **adaptou à convivência com o ser humano**, sem ser convidado: ratos, baratas, pombos, escorpiões, mosquitos e formigas. Ele depende de quatro fatores: **água, alimento, abrigo e acesso**. Tirar esses fatores é a base do controle.",
+        "exemplos": [],
+        "macete": "Quatro As: água, alimento, abrigo e acesso."
+      },
+      "dica": "Pense nos bichos que aparecem em casa sem ninguém querer.",
+      "dicaBolso": "Sem os quatro As, a praga vai embora.",
+      "fonte": "Manual de Vigilância, Prevenção e Controle de Zoonoses, Ministério da Saúde, 2016 (bvsms.saude.gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "A leishmaniose visceral é transmitida às pessoas pela picada do:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "pernilongo comum, que se cria em água poluída."
+        },
+        {
+          "letra": "B",
+          "texto": "flebotomíneo, conhecido como mosquito-palha ou birigui."
+        },
+        {
+          "letra": "C",
+          "texto": "barbeiro, conhecido como chupão ou bicudo."
+        },
+        {
+          "letra": "D",
+          "texto": "mosquito-prego, que transmite também a malária."
+        },
+        {
+          "letra": "E",
+          "texto": "carrapato-estrela, comum em cavalos e capivaras."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O vetor é o flebotomíneo fêmea, sobretudo o Lutzomyia longipalpis. Barbeiro transmite a doença de Chagas, carrapato-estrela a febre maculosa, pernilongo comum a filariose e mosquito-prego a malária.",
+      "aula": {
+        "titulo": "Vetor da leishmaniose",
+        "texto": "A leishmaniose é causada por um **protozoário** e transmitida pela fêmea do **flebotomíneo**, o **mosquito-palha, birigui ou tatuquira**. Ele é pequeno, cor de palha, e pica do **entardecer à noite**. Não passa de pessoa a pessoa.",
+        "exemplos": [],
+        "atencao": "O cão não transmite pela mordida nem pela lambida: é preciso o vetor."
+      },
+      "dica": "O apelido do inseto lembra a cor dele.",
+      "dicaBolso": "Leishmaniose: mosquito-palha.",
+      "fonte": "Guia de Vigilância em Saúde, volume 2, 6ª edição revisada, Ministério da Saúde, 2024 (bvsms.saude.gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Na área urbana, o principal reservatório da leishmaniose visceral, isto é, a principal fonte de infecção para o vetor, é:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "o rato."
+        },
+        {
+          "letra": "B",
+          "texto": "a galinha."
+        },
+        {
+          "letra": "C",
+          "texto": "o gato."
+        },
+        {
+          "letra": "D",
+          "texto": "o cão."
+        },
+        {
+          "letra": "E",
+          "texto": "o pombo."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "O cão doméstico é a principal fonte de infecção urbana, e a doença nos cães costuma anteceder os casos humanos. A galinha pode atrair o inseto para o quintal, mas não é reservatório do parasito.",
+      "aula": {
+        "titulo": "Reservatório urbano",
+        "texto": "Na cidade, o **cão** é o principal **reservatório** da leishmaniose visceral. No ambiente silvestre, são as **raposas e os gambás**. Cães com feridas na pele, emagrecimento e unhas muito grandes levantam suspeita, mas muitos estão **infectados sem sinais**.",
+        "exemplos": [],
+        "atencao": "Galinheiro não é reservatório, mas atrai e alimenta o mosquito-palha."
+      },
+      "dica": "É um animal doméstico muito comum nos quintais.",
+      "dicaBolso": "Cão doente aparece antes do caso humano.",
+      "fonte": "Guia de Vigilância em Saúde, volume 2, 6ª edição revisada, Ministério da Saúde, 2024 (bvsms.saude.gov.br).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "O mosquito transmissor da leishmaniose visceral se reproduz principalmente em:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "água salobra de regiões litorâneas, exposta ao sol durante todo o dia."
+        },
+        {
+          "letra": "B",
+          "texto": "rios e lagos de água corrente, com bastante oxigênio e pouca vegetação."
+        },
+        {
+          "letra": "C",
+          "texto": "solo úmido e sombreado, com folhas, fezes de animais e outra matéria orgânica."
+        },
+        {
+          "letra": "D",
+          "texto": "água limpa e parada, guardada em caixas de água, tambores e vasos de planta."
+        },
+        {
+          "letra": "E",
+          "texto": "frestas de paredes de barro, colchões velhos e atrás de quadros antigos."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "O flebotomíneo se cria na terra úmida com matéria orgânica em decomposição, não na água. Água limpa e parada é criadouro do Aedes, e frestas de parede são abrigo do barbeiro.",
+      "aula": {
+        "titulo": "Criadouro do mosquito-palha",
+        "texto": "Diferente do Aedes, o **mosquito-palha não se cria na água**. Suas formas jovens vivem em **solo úmido, sombreado e rico em matéria orgânica**: folhas, frutos caídos, fezes de animais. Por isso o controle pede **limpeza do quintal**, poda e destino correto do lixo orgânico.",
+        "exemplos": [],
+        "macete": "Aedes quer água; palha quer folha."
+      },
+      "dica": "O manejo é limpar o quintal, não esvaziar vasilha.",
+      "dicaBolso": "Mosquito-palha nasce na terra úmida com folhas.",
+      "fonte": "Guia de Vigilância em Saúde, volume 2, 6ª edição revisada, Ministério da Saúde, 2024 (bvsms.saude.gov.br).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "São manifestações típicas da leishmaniose visceral humana:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "tosse com sangue, dor ao urinar e manchas brancas sem sensibilidade na pele."
+        },
+        {
+          "letra": "B",
+          "texto": "coceira noturna entre os dedos, com bolhas pequenas e caminhos finos na pele."
+        },
+        {
+          "letra": "C",
+          "texto": "paralisia súbita de um lado do corpo, com fala enrolada e boca torta."
+        },
+        {
+          "letra": "D",
+          "texto": "febre prolongada, emagrecimento, palidez e aumento do baço e do fígado."
+        },
+        {
+          "letra": "E",
+          "texto": "dor forte nas juntas das mãos por dois dias, com cura rápida e completa."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "A forma visceral, ou calazar, causa febre por longo tempo, perda de peso, anemia e aumento do baço e do fígado, e pode matar sem tratamento. Os outros quadros sugerem tuberculose, hanseníase, escabiose, AVC e dor articular passageira.",
+      "aula": {
+        "titulo": "Calazar",
+        "texto": "A **leishmaniose visceral (calazar)** atinge órgãos internos: **febre de longa duração, emagrecimento, palidez, barriga aumentada** por causa do **baço e do fígado**. Crianças pequenas e idosos correm mais risco. Sem tratamento, costuma ser fatal. O agente que suspeita **encaminha** à unidade de saúde.",
+        "exemplos": []
+      },
+      "dica": "Visceral vem de vísceras, os órgãos internos.",
+      "dicaBolso": "Febre longa e barriga grande: suspeitar de calazar.",
+      "fonte": "Guia de Vigilância em Saúde, volume 2, 6ª edição revisada, Ministério da Saúde, 2024 (bvsms.saude.gov.br).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "A leishmaniose tegumentar se diferencia da visceral porque:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "atinge a pele e as mucosas, com feridas que em geral não doem e têm bordas elevadas."
+        },
+        {
+          "letra": "B",
+          "texto": "passa diretamente de uma pessoa para outra quando há contato com a ferida aberta."
+        },
+        {
+          "letra": "C",
+          "texto": "é transmitida pela água contaminada e causa diarreia forte nos primeiros dois dias."
+        },
+        {
+          "letra": "D",
+          "texto": "é causada por um vírus e, por isso, cura sozinha em poucos dias de repouso em casa."
+        },
+        {
+          "letra": "E",
+          "texto": "atinge o fígado e o baço, com febre longa e grande aumento do volume do abdome."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "A forma tegumentar atinge pele e mucosas, com úlcera geralmente indolor, de bordas elevadas. A visceral atinge órgãos internos. As duas são causadas por protozoário, dependem do flebotomíneo e não passam de pessoa a pessoa.",
+      "aula": {
+        "titulo": "Leishmaniose tegumentar",
+        "texto": "A forma **tegumentar** causa **úlcera na pele, em geral indolor**, com **bordas elevadas em moldura** e fundo avermelhado. Pode atingir **nariz, boca e garganta**. O vetor é o **flebotomíneo**, o mesmo grupo da forma visceral, e há tratamento gratuito no SUS.",
+        "exemplos": [],
+        "atencao": "Ferida que não dói e não cicatriza precisa de avaliação."
+      },
+      "dica": "Tegumento é outro nome para a pele.",
+      "dicaBolso": "Tegumentar: pele. Visceral: órgãos.",
+      "fonte": "Guia de Vigilância em Saúde, volume 2, 6ª edição revisada, Ministério da Saúde, 2024 (bvsms.saude.gov.br).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "O inseto transmissor do Trypanosoma cruzi, causador da doença de Chagas, é conhecido como:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "borrachudo."
+        },
+        {
+          "letra": "B",
+          "texto": "maruim."
+        },
+        {
+          "letra": "C",
+          "texto": "barbeiro."
+        },
+        {
+          "letra": "D",
+          "texto": "piolho."
+        },
+        {
+          "letra": "E",
+          "texto": "mutuca."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "O barbeiro, ou chupão, é o triatomíneo que transmite o Trypanosoma cruzi. Maruim se liga à febre do Oropouche e borrachudo à oncocercose; mutuca e piolho não transmitem a doença de Chagas.",
+      "aula": {
+        "titulo": "O barbeiro",
+        "texto": "O **barbeiro** (triatomíneo) se alimenta de sangue em **todas as fases da vida**, tanto o macho quanto a fêmea. Esconde-se de dia em **frestas de paredes, camas, galinheiros e ninhos** e pica à noite. O agente da doença é o **protozoário Trypanosoma cruzi**.",
+        "exemplos": [],
+        "macete": "Ele pica o rosto de quem dorme: por isso barbeiro."
+      },
+      "dica": "O apelido vem do hábito de picar o rosto.",
+      "dicaBolso": "Chagas: barbeiro.",
+      "fonte": "Guia de Vigilância em Saúde, volume 2, 6ª edição revisada, Ministério da Saúde, 2024 (bvsms.saude.gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Na transmissão vetorial da doença de Chagas, o parasito entra no corpo da pessoa:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "pela água da torneira que entrou em contato com as asas do inseto."
+        },
+        {
+          "letra": "B",
+          "texto": "pelas fezes do barbeiro infectado, quando ela coça o local da picada."
+        },
+        {
+          "letra": "C",
+          "texto": "pela respiração, ao dormir no mesmo quarto que uma pessoa infectada."
+        },
+        {
+          "letra": "D",
+          "texto": "pela saliva do barbeiro, injetada na pele no momento exato da picada."
+        },
+        {
+          "letra": "E",
+          "texto": "pelo aperto de mão com uma pessoa que tenha a forma crônica da doença."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O barbeiro defeca durante ou logo depois da picada, e o parasito presente nas fezes entra pela lesão ou pela mucosa quando a pessoa se coça. A saliva do inseto não transmite, nem o contato com o doente.",
+      "aula": {
+        "titulo": "Como o barbeiro transmite",
+        "texto": "O barbeiro infectado **pica e defeca**. O **Trypanosoma cruzi está nas fezes** e penetra pela **picada coçada, por ferida ou pelo olho**. Outras vias importantes são a **oral** (alimento contaminado), a da **gestante para o bebê** e a **transfusão**.",
+        "exemplos": [],
+        "atencao": "Não é a saliva do inseto que transmite."
+      },
+      "dica": "A coceira participa da história.",
+      "dicaBolso": "O parasito está nas fezes do barbeiro.",
+      "fonte": "Guia de Vigilância em Saúde, volume 2, 6ª edição revisada, Ministério da Saúde, 2024 (bvsms.saude.gov.br).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "A doença de Chagas também pode ser adquirida por via oral, principalmente pelo consumo de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "leite pasteurizado de vaca vendido em caixa ou saquinho no supermercado."
+        },
+        {
+          "letra": "B",
+          "texto": "água fervida e depois resfriada em recipiente limpo e com tampa."
+        },
+        {
+          "letra": "C",
+          "texto": "ovos cozidos de galinha criada solta em quintal com árvores frutíferas."
+        },
+        {
+          "letra": "D",
+          "texto": "carne de porco bem cozida e guardada em geladeira por mais de uma semana."
+        },
+        {
+          "letra": "E",
+          "texto": "açaí ou caldo de cana preparados com o barbeiro ou suas fezes misturados."
+        }
+      ],
+      "gabarito": "E",
+      "explicacao": "Alimentos crus moídos com o inseto ou com suas fezes, como açaí e caldo de cana, causam surtos de Chagas aguda. Alimentos cozidos, leite pasteurizado e água fervida passam por calor que elimina o parasito.",
+      "aula": {
+        "titulo": "Transmissão oral de Chagas",
+        "texto": "Quando o barbeiro é **triturado junto com o alimento**, o parasito chega pela boca e causa surtos familiares de **Chagas aguda**, com **febre por mais de sete dias, inchaço no rosto e mal-estar**. Previne-se com **higiene, peneiramento, lavagem e tratamento térmico**, como o branqueamento do açaí.",
+        "exemplos": [],
+        "atencao": "Congelar o alimento não é garantia de eliminar o parasito."
+      },
+      "dica": "Pense em alimento cru que é moído ou batido.",
+      "dicaBolso": "Açaí e cana sem cuidado podem levar Chagas.",
+      "fonte": "Guia de Vigilância em Saúde, volume 2, 6ª edição revisada, Ministério da Saúde, 2024 (bvsms.saude.gov.br).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Um morador encontra no quarto um inseto parecido com o barbeiro. A orientação correta é:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "pegar com os dedos e levar ao vizinho para confirmar se é mesmo um barbeiro."
+        },
+        {
+          "letra": "B",
+          "texto": "passar inseticida em todos os cômodos e não avisar a equipe de saúde."
+        },
+        {
+          "letra": "C",
+          "texto": "esmagar com o chinelo e jogar no lixo, para evitar que outros insetos apareçam."
+        },
+        {
+          "letra": "D",
+          "texto": "soltar no quintal, porque o inseto só transmite a doença dentro de casa."
+        },
+        {
+          "letra": "E",
+          "texto": "capturar sem tocar com a mão, guardar em pote fechado e entregar ao serviço de saúde."
+        }
+      ],
+      "gabarito": "E",
+      "explicacao": "O inseto deve ser capturado com proteção e entregue, para identificação e exame. Esmagar pode espalhar fezes com o parasito, pegar com os dedos traz risco e deixar de avisar impede a investigação do domicílio.",
+      "aula": {
+        "titulo": "Achou um barbeiro?",
+        "texto": "A entrega do inseto permite **identificar a espécie e ver se está infectado**. O morador deve usar **luva ou saco plástico** na mão, colocar o inseto em **pote com furos na tampa** e anotar **onde e quando** achou. Os locais que recebem o material se chamam **Postos de Informação de Triatomíneos**.",
+        "exemplos": []
+      },
+      "dica": "O serviço de saúde precisa examinar o inseto.",
+      "dicaBolso": "Barbeiro: capturar com proteção e entregar.",
+      "fonte": "Guia de Vigilância em Saúde, volume 2, 6ª edição revisada, Ministério da Saúde, 2024 (bvsms.saude.gov.br); Doença de Chagas, Ministério da Saúde (gov.br/saude).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Para evitar que o barbeiro se instale nas casas da área rural, a medida mais indicada é:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "tomar antibiótico uma vez por ano, antes do período das chuvas de verão."
+        },
+        {
+          "letra": "B",
+          "texto": "rebocar as paredes, vedar frestas e afastar da casa galinheiros e depósitos de lenha."
+        },
+        {
+          "letra": "C",
+          "texto": "guardar lenha, palha e telhas encostadas na parede externa, para proteger a casa."
+        },
+        {
+          "letra": "D",
+          "texto": "criar galinhas dentro de casa, porque elas comem todos os insetos que aparecem."
+        },
+        {
+          "letra": "E",
+          "texto": "manter sempre cheios os reservatórios de água e plantar árvores junto às janelas."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O barbeiro se abriga em frestas, entulho, lenha e ninhos, então a melhoria da casa e a limpeza do entorno tiram seu esconderijo. Lenha encostada e galinhas dentro de casa fazem o contrário: dão abrigo e alimento.",
+      "aula": {
+        "titulo": "Melhoria da moradia",
+        "texto": "O barbeiro gosta de **parede de barro sem reboco, teto de palha, entulho e galinheiro** colado à casa. O controle combina **melhoria da moradia, organização do peridomicílio, telas** e, quando indicado, **inseticida de ação residual** aplicado pela equipe.",
+        "exemplos": []
+      },
+      "dica": "Pense em fechar os esconderijos.",
+      "dicaBolso": "Sem fresta, sem barbeiro.",
+      "fonte": "Guia de Vigilância em Saúde, volume 2, 6ª edição revisada, Ministério da Saúde, 2024 (bvsms.saude.gov.br).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "A raiva é transmitida ao ser humano principalmente:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "pela picada do mosquito que antes se alimentou do sangue de um cão doente."
+        },
+        {
+          "letra": "B",
+          "texto": "pela ingestão de carne bem cozida de um animal que não foi vacinado."
+        },
+        {
+          "letra": "C",
+          "texto": "pela saliva do mamífero infectado, por mordida, arranhão ou lambida em ferida."
+        },
+        {
+          "letra": "D",
+          "texto": "pelo pelo dos cães e gatos, quando a pessoa dorme no mesmo cômodo."
+        },
+        {
+          "letra": "E",
+          "texto": "pela urina do rato, quando a pessoa pisa descalça na água de enchente."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "O vírus da raiva está na saliva e entra por mordida, arranhão ou lambida de ferida e de mucosa. A urina do rato se liga à leptospirose, e mosquito, carne cozida e pelos não transmitem raiva.",
+      "aula": {
+        "titulo": "Como se pega raiva",
+        "texto": "A **raiva** é causada por um **vírus** presente na **saliva** de **mamíferos** infectados, como cães, gatos, morcegos, saguis e bovinos. Ataca o **sistema nervoso** e, depois dos sintomas, é **quase sempre fatal**. Por isso a prevenção logo após a agressão é decisiva.",
+        "exemplos": [],
+        "atencao": "Ave, cobra e lagarto não transmitem raiva."
+      },
+      "dica": "O vírus sai pela boca do animal.",
+      "dicaBolso": "Raiva: saliva de mamífero.",
+      "fonte": "Guia de Vigilância em Saúde, volume 3, 6ª edição, Ministério da Saúde, 2023 (bvsms.saude.gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Uma criança foi mordida por um cachorro. A primeira providência é:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "lavar o ferimento com água corrente e sabão e procurar a unidade de saúde."
+        },
+        {
+          "letra": "B",
+          "texto": "dar leite e analgésico para a criança e observar se aparece febre alta."
+        },
+        {
+          "letra": "C",
+          "texto": "passar pomada na ferida e procurar a unidade só se o cachorro morrer."
+        },
+        {
+          "letra": "D",
+          "texto": "cobrir o ferimento com pó de café e esperar dez dias para ver se infecciona."
+        },
+        {
+          "letra": "E",
+          "texto": "sacrificar o cachorro no mesmo dia para evitar que ele morda outras pessoas."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "A lavagem abundante com água e sabão reduz a quantidade de vírus na ferida, e a avaliação de saúde define vacina e soro. Cães devem ser observados, não sacrificados de imediato, e esperar sintomas é fatal na raiva.",
+      "aula": {
+        "titulo": "Primeiro cuidado na mordida",
+        "texto": "Depois de mordida, arranhão ou lambida de mamífero em ferida: **lavar com água corrente e sabão, sem demora**, e **ir à unidade de saúde**. Lá a equipe decide sobre **vacina e soro** e sobre a vacina de tétano. Pó de café, pomada caseira e fumo só pioram a ferida.",
+        "exemplos": [],
+        "macete": "Mordeu? Lavou e correu para o posto."
+      },
+      "dica": "Água e sabão agem contra o vírus.",
+      "dicaBolso": "Água, sabão e posto de saúde.",
+      "fonte": "Guia de Vigilância em Saúde, volume 3, 6ª edição, Ministério da Saúde, 2023 (bvsms.saude.gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Na agressão por cão ou gato sadio e que pode ser acompanhado, o animal deve ser observado por:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "2 dias."
+        },
+        {
+          "letra": "B",
+          "texto": "5 dias."
+        },
+        {
+          "letra": "C",
+          "texto": "10 dias."
+        },
+        {
+          "letra": "D",
+          "texto": "40 dias."
+        },
+        {
+          "letra": "E",
+          "texto": "90 dias."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "O cão e o gato eliminam o vírus pela saliva poucos dias antes dos sinais e morrem logo depois. Se, em dez dias, o animal continua vivo e saudável, não havia risco de transmissão na hora da agressão.",
+      "aula": {
+        "titulo": "Observação de 10 dias",
+        "texto": "A observação por **10 dias** vale para **cão e gato** que possam ser acompanhados. Mudança de comportamento, dificuldade de engolir, salivação, paralisia, morte ou desaparecimento devem ser **comunicados à unidade de saúde**. Para morcegos e outros silvestres **não existe observação**: a conduta é imediata.",
+        "exemplos": [],
+        "atencao": "Observação não vale para morcego, sagui ou bovino."
+      },
+      "dica": "O prazo é de pouco mais de uma semana.",
+      "dicaBolso": "Cão e gato: dez dias de observação.",
+      "fonte": "Guia de Vigilância em Saúde, volume 3, 6ª edição, Ministério da Saúde, 2023 (bvsms.saude.gov.br).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Um morador acordou com um morcego dentro do quarto e acha que houve contato com ele durante o sono. A orientação correta é:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "soltar o morcego e não fazer nada, porque as espécies brasileiras comem só frutas."
+        },
+        {
+          "letra": "B",
+          "texto": "aguardar o aparecimento de febre ou formigamento antes de procurar atendimento."
+        },
+        {
+          "letra": "C",
+          "texto": "lavar o quarto com cloro e vacinar apenas os cães da casa, sem atender o morador."
+        },
+        {
+          "letra": "D",
+          "texto": "procurar logo a unidade de saúde, porque contato com morcego é exposição grave para raiva."
+        },
+        {
+          "letra": "E",
+          "texto": "observar o morcego por dez dias em uma gaiola e procurar a unidade só se ele morrer."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "Qualquer contato com morcego é tratado como grave, pois a mordida pode passar despercebida e o animal pode levar o vírus sem sinais. Não há período de observação para morcego, e esperar sintomas tira a chance de prevenção.",
+      "aula": {
+        "titulo": "Morcego é risco grave",
+        "texto": "**Morcegos de qualquer espécie** podem transmitir raiva. A exposição é classificada como **grave**, e a pessoa recebe **vacina e soro** conforme avaliação. O animal **não deve ser tocado**: cobre-se com balde ou caixa e chama-se o serviço de zoonoses.",
+        "exemplos": [],
+        "atencao": "Morcego caído no chão ou voando de dia é suspeito de raiva."
+      },
+      "dica": "O dente do animal é tão fino que a mordida pode não ser notada.",
+      "dicaBolso": "Morcego: sem espera e sem observação.",
+      "fonte": "Guia de Vigilância em Saúde, volume 3, 6ª edição, Ministério da Saúde, 2023 (bvsms.saude.gov.br).",
+      "dificuldade": 3
+    },
+    {
+      "enunciado": "Sobre o esquema de vacina antirrábica humana pós-exposição indicado no Guia de Vigilância em Saúde, as doses são aplicadas nos dias:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "0, 3, 7 e 14."
+        },
+        {
+          "letra": "B",
+          "texto": "0 e 60."
+        },
+        {
+          "letra": "C",
+          "texto": "0, 30 e 180."
+        },
+        {
+          "letra": "D",
+          "texto": "0, 10 e 20."
+        },
+        {
+          "letra": "E",
+          "texto": "1, 15, 30 e 60."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "O esquema tem quatro doses, nos dias 0, 3, 7 e 14, e o dia 0 é o da primeira dose. O esquema 0, 30 e 180 dias lembra o da hepatite B, e intervalos longos não protegem a tempo.",
+      "aula": {
+        "titulo": "Vacina depois da agressão",
+        "texto": "A profilaxia pós-exposição usa **quatro doses: dias 0, 3, 7 e 14**. Em exposição grave, a equipe pode indicar também o **soro ou a imunoglobulina**. O agente orienta a pessoa a **não abandonar o esquema** e ajuda na **busca de quem faltou**.",
+        "exemplos": [],
+        "macete": "0, 3, 7, 14: dobra a partir do 7."
+      },
+      "dica": "São quatro doses em duas semanas.",
+      "dicaBolso": "Raiva: 0, 3, 7 e 14.",
+      "fonte": "Guia de Vigilância em Saúde, volume 3, 6ª edição, Ministério da Saúde, 2023 (bvsms.saude.gov.br).",
+      "dificuldade": 3
+    },
+    {
+      "enunciado": "A principal medida de controle da raiva em cães e gatos nas áreas urbanas é:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "o uso de ração no lugar de restos de comida."
+        },
+        {
+          "letra": "B",
+          "texto": "a castração feita logo após a mordida."
+        },
+        {
+          "letra": "C",
+          "texto": "o banho semanal com sabão contra pulgas."
+        },
+        {
+          "letra": "D",
+          "texto": "a vacinação antirrábica anual dos animais."
+        },
+        {
+          "letra": "E",
+          "texto": "a distribuição de coleiras com repelente."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "A vacinação de cães e gatos interrompe o ciclo urbano da raiva. Coleira repelente ajuda contra a leishmaniose, e castração, banho e ração são bons cuidados, mas não protegem do vírus da raiva.",
+      "aula": {
+        "titulo": "Vacinação animal",
+        "texto": "A **vacina antirrábica** em **cães e gatos**, repetida **todo ano**, derrubou a raiva urbana no Brasil. O agente de combate às endemias pode **participar da vacinação animal**, com assistência de profissional de nível superior. A **guarda responsável**, sem animal solto na rua, completa a proteção.",
+        "exemplos": []
+      },
+      "dica": "É a mesma estratégia usada em campanhas de rua para animais.",
+      "dicaBolso": "Cão e gato: antirrábica todo ano.",
+      "fonte": "Guia de Vigilância em Saúde, volume 3, 6ª edição, Ministério da Saúde, 2023 (bvsms.saude.gov.br); Lei nº 11.350/2006, art. 4º, § 2º, I.",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "O risco de leptospirose aumenta depois de enchentes porque:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "os barbeiros saem das casas alagadas e se escondem dentro dos abrigos."
+        },
+        {
+          "letra": "B",
+          "texto": "a urina de ratos infectados se mistura à água e à lama em contato com a pele."
+        },
+        {
+          "letra": "C",
+          "texto": "os peixes mortos soltam no ar um vírus que entra pela respiração das pessoas."
+        },
+        {
+          "letra": "D",
+          "texto": "os mosquitos adultos se multiplicam na água corrente e picam mais pessoas."
+        },
+        {
+          "letra": "E",
+          "texto": "o frio da água da chuva baixa a imunidade e dispensa a presença de animais."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "A bactéria Leptospira é eliminada na urina dos roedores, mistura-se à água e à lama e entra pela pele machucada ou muito tempo molhada. Mosquito, barbeiro e ar não participam da transmissão.",
+      "aula": {
+        "titulo": "Leptospirose e enchente",
+        "texto": "A **leptospirose** é causada por uma **bactéria** eliminada na **urina de ratos**. Na enchente, ela chega às pessoas pela **água e pela lama**, entra por **ferimentos** e também pela **pele íntegra muito tempo na água**. Quem precisa entrar na água usa **botas e luvas impermeáveis**.",
+        "exemplos": []
+      },
+      "dica": "O rato contamina a água sem precisar morder ninguém.",
+      "dicaBolso": "Enchente, urina de rato, leptospirose.",
+      "fonte": "Guia de Vigilância em Saúde, volume 3, 6ª edição, Ministério da Saúde, 2023 (bvsms.saude.gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Dez dias depois de limpar a casa inundada, um morador tem febre alta, dor de cabeça e dor forte na panturrilha. O agente deve suspeitar de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "leishmaniose tegumentar e procurar feridas nas mucosas."
+        },
+        {
+          "letra": "B",
+          "texto": "raiva humana e pedir a observação dos cães por dez dias."
+        },
+        {
+          "letra": "C",
+          "texto": "doença de Chagas crônica e marcar visita no outro semestre."
+        },
+        {
+          "letra": "D",
+          "texto": "esquistossomose e orientar repouso em casa por um mês."
+        },
+        {
+          "letra": "E",
+          "texto": "leptospirose e encaminhá-lo logo à unidade de saúde."
+        }
+      ],
+      "gabarito": "E",
+      "explicacao": "Febre, dor de cabeça e dor muscular, em especial na panturrilha, após contato com lama de enchente sugerem leptospirose, que incuba de 1 a 30 dias. É doença que pode se agravar rápido, por isso o encaminhamento é imediato.",
+      "aula": {
+        "titulo": "Suspeita de leptospirose",
+        "texto": "O quadro começa como uma gripe forte: **febre, dor de cabeça e dor muscular, principalmente na panturrilha**. Os sintomas surgem de **1 a 30 dias** após a exposição, em média de **5 a 14**. **Pele amarelada, pouca urina e sangramento** indicam gravidade.",
+        "exemplos": [],
+        "atencao": "Contar ao médico que houve contato com enchente muda o diagnóstico."
+      },
+      "dica": "Junte o contato com a lama e a dor na batata da perna.",
+      "dicaBolso": "Enchente + febre + dor na panturrilha.",
+      "fonte": "Guia de Vigilância em Saúde, volume 3, 6ª edição, Ministério da Saúde, 2023 (bvsms.saude.gov.br).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Na limpeza da lama que ficou na casa depois da enchente, a orientação correta é usar:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "vassoura seca para levantar a poeira e, após a limpeza, inseticida no piso."
+        },
+        {
+          "letra": "B",
+          "texto": "pés descalços para não escorregar e, após a limpeza, perfume nas superfícies."
+        },
+        {
+          "letra": "C",
+          "texto": "luvas de tecido e chinelo e, após a limpeza, só água fria nas superfícies."
+        },
+        {
+          "letra": "D",
+          "texto": "botas e luvas de borracha e, após a limpeza, água sanitária diluída nas superfícies."
+        },
+        {
+          "letra": "E",
+          "texto": "gasolina para soltar a lama e, após a limpeza, fogo controlado no quintal."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "Botas e luvas impermeáveis evitam o contato com a bactéria, e o hipoclorito de sódio elimina a Leptospira nas superfícies lavadas. Pés descalços, luva de pano e varrer a seco aumentam a exposição, e gasolina é perigosa.",
+      "aula": {
+        "titulo": "Limpeza depois da enchente",
+        "texto": "Primeiro, **retira-se a lama com bota e luva de borracha**. Depois, lava-se o local e aplica-se **solução de água sanitária (hipoclorito de sódio)**, que mata a bactéria. Alimentos e remédios que tiveram contato com a água devem ser **descartados**, e a caixa de água, limpa e desinfetada.",
+        "exemplos": []
+      },
+      "dica": "Barreira impermeável no corpo e desinfetante no chão.",
+      "dicaBolso": "Bota, luva e água sanitária.",
+      "fonte": "Guia de Vigilância em Saúde, volume 3, 6ª edição, Ministério da Saúde, 2023 (bvsms.saude.gov.br).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "No controle de roedores, a antirratização consiste em:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "criar gatos em número suficiente para caçar os ratos de cada quarteirão."
+        },
+        {
+          "letra": "B",
+          "texto": "aplicar raticida nas tocas para matar os ratos que já vivem no local infestado."
+        },
+        {
+          "letra": "C",
+          "texto": "eliminar água, alimento, abrigo e acesso, para impedir que os ratos se instalem."
+        },
+        {
+          "letra": "D",
+          "texto": "vacinar os roedores para que deixem de eliminar bactérias pela urina."
+        },
+        {
+          "letra": "E",
+          "texto": "capturar ratos vivos com armadilhas e soltá-los em áreas de mata afastadas."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "Antirratização é a prevenção, com mudança do ambiente para que o rato não encontre condições de viver ali. O uso de raticida e de armadilhas para eliminar os que já existem é a desratização.",
+      "aula": {
+        "titulo": "Antirratização e desratização",
+        "texto": "**Antirratização** é **prevenir**: lixo em recipiente fechado, alimento guardado, buracos vedados, quintal sem entulho. **Desratização** é **eliminar os ratos já presentes**, com raticida ou armadilha, por equipe capacitada. Sem a primeira, a segunda tem efeito curto.",
+        "exemplos": [],
+        "macete": "ANTI vem antes; DES desfaz a infestação."
+      },
+      "dica": "O prefixo indica ação contra a instalação, isto é, prevenção.",
+      "dicaBolso": "Antirratização previne, desratização elimina.",
+      "fonte": "Guia de Vigilância em Saúde, volume 3, 6ª edição, Ministério da Saúde, 2023 (bvsms.saude.gov.br).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "O ser humano adquire a esquistossomose quando:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "a cercária liberada pelo caramujo penetra na pele em contato com água doce."
+        },
+        {
+          "letra": "B",
+          "texto": "a larva entra pelo pé descalço que pisa em fezes secas de cães e gatos."
+        },
+        {
+          "letra": "C",
+          "texto": "a carne de porco mal cozida leva cistos do verme para dentro do intestino."
+        },
+        {
+          "letra": "D",
+          "texto": "o ovo do verme é engolido junto com verduras cruas mal lavadas em casa."
+        },
+        {
+          "letra": "E",
+          "texto": "o mosquito pica uma pessoa doente e depois uma pessoa sadia da família."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "A infecção ocorre pela pele, quando a cercária presente na água doce penetra ativamente. Verdura mal lavada e carne de porco se ligam a outras verminoses, e mosquito não participa do ciclo.",
+      "aula": {
+        "titulo": "Como se pega esquistossomose",
+        "texto": "A **esquistossomose (barriga d'água)** é causada pelo verme **Schistosoma mansoni**. Os ovos saem nas **fezes humanas**, chegam à água, e o **caramujo Biomphalaria** libera **cercárias**, que **penetram na pele** de quem entra na água. Daí o nome popular lagoa de coceira.",
+        "exemplos": [],
+        "macete": "Fezes, água, caramujo, cercária, pele."
+      },
+      "dica": "A porta de entrada é a pele, dentro da água.",
+      "dicaBolso": "Cercária entra pela pele na água doce.",
+      "fonte": "Guia de Vigilância em Saúde, volume 2, 6ª edição revisada, Ministério da Saúde, 2024 (bvsms.saude.gov.br).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "No ciclo da esquistossomose, o caramujo do gênero Biomphalaria é o hospedeiro:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "definitivo, que elimina na água os ovos por meio de suas fezes."
+        },
+        {
+          "letra": "B",
+          "texto": "acidental, que morre antes de liberar qualquer forma do parasito."
+        },
+        {
+          "letra": "C",
+          "texto": "definitivo, no qual vivem os vermes adultos que põem ovos."
+        },
+        {
+          "letra": "D",
+          "texto": "intermediário, que transmite a doença quando serve de alimento."
+        },
+        {
+          "letra": "E",
+          "texto": "intermediário, no qual o parasito se multiplica e vira cercária."
+        }
+      ],
+      "gabarito": "E",
+      "explicacao": "No caramujo ocorre a fase assexuada e a formação das cercárias, por isso ele é o hospedeiro intermediário. O hospedeiro definitivo é o ser humano, onde vivem os vermes adultos. Comer caramujo não é a via de transmissão da doença.",
+      "aula": {
+        "titulo": "Hospedeiro definitivo e intermediário",
+        "texto": "**Definitivo** é quem abriga a **forma adulta** e a reprodução sexuada: na esquistossomose, o **ser humano**. **Intermediário** é quem abriga a **forma jovem**: o **caramujo Biomphalaria**, de água doce parada ou com pouca correnteza. A coleta e a identificação de caramujos se chamam **pesquisa malacológica**.",
+        "exemplos": [],
+        "macete": "Adulto na gente, jovem no caramujo."
+      },
+      "dica": "Os vermes adultos vivem nas veias do intestino da pessoa.",
+      "dicaBolso": "Caramujo é intermediário; gente é definitivo.",
+      "fonte": "Guia de Vigilância em Saúde, volume 2, 6ª edição revisada, Ministério da Saúde, 2024 (bvsms.saude.gov.br).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Entre as medidas contra a esquistossomose, a que interrompe a contaminação da água por ovos do parasito é:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "o consumo de água filtrada dentro do domicílio."
+        },
+        {
+          "letra": "B",
+          "texto": "a construção de rede de esgoto e de fossas adequadas."
+        },
+        {
+          "letra": "C",
+          "texto": "o uso de repelente na pele antes do banho de rio."
+        },
+        {
+          "letra": "D",
+          "texto": "a vacinação anual dos cães que bebem água no rio."
+        },
+        {
+          "letra": "E",
+          "texto": "a colocação de telas finas nas portas e janelas."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "Os ovos chegam à água com as fezes humanas, então esgoto tratado e fossa impedem o início do ciclo. Repelente e tela servem contra insetos, e filtrar a água de beber não evita a entrada da cercária pela pele.",
+      "aula": {
+        "titulo": "Saneamento quebra o ciclo",
+        "texto": "O ciclo só continua se **fezes com ovos chegarem à água com caramujos**. O **saneamento básico** é a medida **mais duradoura**. Também ajudam **diagnóstico e tratamento dos doentes, controle do caramujo e educação em saúde** para evitar contato com coleções suspeitas.",
+        "exemplos": []
+      },
+      "dica": "Por onde os ovos saem do corpo da pessoa?",
+      "dicaBolso": "Esgoto tratado corta a esquistossomose.",
+      "fonte": "Guia de Vigilância em Saúde, volume 2, 6ª edição revisada, Ministério da Saúde, 2024 (bvsms.saude.gov.br).",
+      "dificuldade": 3
+    },
+    {
+      "enunciado": "A malária é transmitida pela picada da fêmea infectada do mosquito do gênero:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Culex."
+        },
+        {
+          "letra": "B",
+          "texto": "Anopheles."
+        },
+        {
+          "letra": "C",
+          "texto": "Sabethes."
+        },
+        {
+          "letra": "D",
+          "texto": "Aedes."
+        },
+        {
+          "letra": "E",
+          "texto": "Lutzomyia."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O vetor da malária é o Anopheles, chamado de mosquito-prego ou carapanã. Aedes transmite dengue, Culex a filariose, Sabethes a febre amarela silvestre e Lutzomyia a leishmaniose.",
+      "aula": {
+        "titulo": "Malária",
+        "texto": "A **malária** é causada por **protozoários do gênero Plasmodium** (no Brasil, principalmente **P. vivax** e P. falciparum) e transmitida pela fêmea do **Anopheles**. Causa **febre com calafrios e suor**. A maior parte dos casos ocorre na **região amazônica**, mas há casos em áreas de Mata Atlântica.",
+        "exemplos": [],
+        "macete": "Anopheles: \"prego\", porque pousa inclinado."
+      },
+      "dica": "É o mosquito-prego.",
+      "dicaBolso": "Malária: Plasmodium e Anopheles.",
+      "fonte": "Guia de Vigilância em Saúde, volume 2, 6ª edição revisada, Ministério da Saúde, 2024 (bvsms.saude.gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Um caminhoneiro chegou há 12 dias da região amazônica e está com febre e calafrios. A conduta do agente é:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "isolá-lo da família, porque a malária passa pela tosse e pela saliva."
+        },
+        {
+          "letra": "B",
+          "texto": "orientar que espere a febre passar, porque malária só existe na Amazônia."
+        },
+        {
+          "letra": "C",
+          "texto": "encaminhá-lo com urgência para exame de malária, informando a viagem recente."
+        },
+        {
+          "letra": "D",
+          "texto": "indicar a vacina da febre amarela para curar os sintomas apresentados."
+        },
+        {
+          "letra": "E",
+          "texto": "tratá-lo em casa com antitérmico e marcar nova visita depois de um mês."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "Febre em quem esteve em área de transmissão é suspeita de malária e exige exame rápido, como a gota espessa. Fora da região amazônica, o caso é de notificação imediata. Não há transmissão pela tosse, e vacina não cura a doença.",
+      "aula": {
+        "titulo": "Malária fora da Amazônia",
+        "texto": "Fora da área endêmica, a malária é **pouco lembrada** e, por isso, mais perigosa. A pergunta-chave é: **viajou nos últimos 30 dias?** O diagnóstico é pela **gota espessa** ou por teste rápido, e o tratamento é gratuito. Na **região extra-amazônica**, a notificação é **imediata**.",
+        "exemplos": [],
+        "atencao": "Havendo Anopheles no local, o doente pode iniciar transmissão ali."
+      },
+      "dica": "A história de viagem é a pista principal.",
+      "dicaBolso": "Febre + viagem à Amazônia = exame de malária.",
+      "fonte": "Guia de Vigilância em Saúde, volume 2, 6ª edição revisada, Ministério da Saúde, 2024 (bvsms.saude.gov.br); Lista Nacional de Notificação Compulsória, Portaria de Consolidação GM/MS nº 4/2017, Anexo V, com a redação da Portaria GM/MS nº 11.211/2026.",
+      "dificuldade": 3
+    },
+    {
+      "enunciado": "A febre maculosa brasileira é transmitida:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "pela picada do mosquito-palha, que se cria em solo com folhas em decomposição."
+        },
+        {
+          "letra": "B",
+          "texto": "pela ingestão de leite cru de vaca que pasta em áreas próximas de córregos."
+        },
+        {
+          "letra": "C",
+          "texto": "pelo contato com a urina de ratos, misturada à água e à lama das enchentes."
+        },
+        {
+          "letra": "D",
+          "texto": "pela mordida da capivara, que elimina a bactéria na saliva durante o verão."
+        },
+        {
+          "letra": "E",
+          "texto": "pela picada do carrapato-estrela infectado, que fica aderido à pele por horas."
+        }
+      ],
+      "gabarito": "E",
+      "explicacao": "A bactéria Rickettsia rickettsii é transmitida pelo carrapato, sobretudo o carrapato-estrela, que precisa ficar aderido por algumas horas. A capivara participa do ciclo, mas não transmite pela mordida.",
+      "aula": {
+        "titulo": "Febre maculosa",
+        "texto": "A **febre maculosa** é causada por **bactéria (Rickettsia)** e transmitida pelo **carrapato-estrela (Amblyomma)**. Capivaras e cavalos ajudam a manter os carrapatos. Os sintomas são **febre súbita, dor de cabeça e no corpo e manchas na pele**, e o tratamento tem de começar **na suspeita**, sem esperar exame.",
+        "exemplos": [],
+        "atencao": "Sem tratamento precoce, a letalidade é muito alta."
+      },
+      "dica": "O vetor não é um inseto: tem oito patas quando adulto.",
+      "dicaBolso": "Febre maculosa: carrapato-estrela.",
+      "fonte": "Guia de Vigilância em Saúde, volume 3, 6ª edição, Ministério da Saúde, 2023 (bvsms.saude.gov.br).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Para se proteger de carrapatos em área de mata ou pasto, a orientação correta é:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "tomar antibiótico preventivo sempre que voltar de uma área com mato alto."
+        },
+        {
+          "letra": "B",
+          "texto": "esmagar com as unhas os carrapatos achados, antes que eles se prendam na pele."
+        },
+        {
+          "letra": "C",
+          "texto": "usar bermuda e chinelo, para perceber logo quando o carrapato subir pela perna."
+        },
+        {
+          "letra": "D",
+          "texto": "usar roupa clara e comprida, com a calça dentro da meia, e examinar o corpo com frequência."
+        },
+        {
+          "letra": "E",
+          "texto": "encostar fósforo aceso no carrapato preso, para que ele solte a pele mais depressa."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "Roupa clara e fechada dificulta o acesso e facilita ver o carrapato, e o exame do corpo permite tirá-lo cedo. Esmagar com as unhas e queimar expõem a pessoa à bactéria, e antibiótico preventivo não é recomendado.",
+      "aula": {
+        "titulo": "Prevenção contra carrapatos",
+        "texto": "Em área de risco: **roupa clara, manga longa, calça dentro da meia ou da bota** e **vistoria do corpo a cada poucas horas**. O carrapato é retirado com **pinça**, rente à pele, sem apertar o corpo dele. Se houver **febre nos 15 dias seguintes**, procurar atendimento e **contar sobre o carrapato**.",
+        "exemplos": [],
+        "macete": "Roupa clara mostra bicho escuro."
+      },
+      "dica": "Quanto menos tempo aderido, menor o risco.",
+      "dicaBolso": "Roupa clara, corpo examinado, pinça na retirada.",
+      "fonte": "Guia de Vigilância em Saúde, volume 3, 6ª edição, Ministério da Saúde, 2023 (bvsms.saude.gov.br).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Diante de uma picada de escorpião, a conduta correta é:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "lavar o local com água e sabão e levar a pessoa depressa a um serviço de saúde."
+        },
+        {
+          "letra": "B",
+          "texto": "cortar o local e chupar o veneno, antes de procurar qualquer atendimento."
+        },
+        {
+          "letra": "C",
+          "texto": "passar álcool, fumo e alho no local e dar bebida alcoólica à pessoa."
+        },
+        {
+          "letra": "D",
+          "texto": "observar por 24 horas e só procurar atendimento se surgir mancha roxa."
+        },
+        {
+          "letra": "E",
+          "texto": "amarrar o braço acima da picada e esperar a dor passar dentro de casa."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "Lavar, manter a calma e buscar atendimento rápido é o que salva, sobretudo crianças. Torniquete, corte, sucção, álcool e fumo pioram a lesão ou atrasam o soro, que em casos graves precisa ser aplicado logo.",
+      "aula": {
+        "titulo": "Primeiros socorros na picada",
+        "texto": "**Pode**: lavar com **água e sabão**, usar **compressa morna** para a dor do escorpião, manter a vítima calma e **ir ao serviço de saúde**. Se for seguro, levar foto do animal. **Não pode**: torniquete, corte, sucção, fumo, álcool ou café no local.",
+        "exemplos": [],
+        "atencao": "Criança picada por escorpião é sempre urgência."
+      },
+      "dica": "Tire da lista tudo o que aperta, corta ou suga.",
+      "dicaBolso": "Lavar e levar: sem amarrar e sem cortar.",
+      "fonte": "Guia de Vigilância em Saúde, volume 3, 6ª edição, Ministério da Saúde, 2023 (bvsms.saude.gov.br); Acidentes por animais peçonhentos, Ministério da Saúde (gov.br/saude).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "O escorpião-amarelo (Tityus serrulatus) é difícil de controlar nas cidades porque:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "ele só vive em matas fechadas e é trazido às casas por pássaros e morcegos."
+        },
+        {
+          "letra": "B",
+          "texto": "ele voa longas distâncias à noite e entra nas casas pelas janelas abertas."
+        },
+        {
+          "letra": "C",
+          "texto": "ele morre com qualquer inseticida, mas renasce dos ovos deixados no solo seco."
+        },
+        {
+          "letra": "D",
+          "texto": "a fêmea se reproduz sozinha, sem macho, e se abriga em esgotos, frestas e entulho."
+        },
+        {
+          "letra": "E",
+          "texto": "ele põe milhares de ovos na água parada, junto com os ovos do mosquito da dengue."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "A espécie se reproduz por partenogênese: uma só fêmea gera filhotes sem macho. Escorpião não voa, não põe ovos na água e tem boa resistência a inseticidas, que ainda podem desalojá-lo e aumentar os acidentes.",
+      "aula": {
+        "titulo": "Escorpião-amarelo",
+        "texto": "O **Tityus serrulatus** é o que causa mais acidentes graves no país. Uma única fêmea dá origem a uma população inteira, por **partenogênese**. Vive em **esgoto, caixas de gordura, entulho e frestas** e se alimenta de **baratas**. Controle: **limpeza, vedação de ralos e frestas, combate às baratas** e captura com pinça.",
+        "exemplos": [],
+        "atencao": "Inseticida em geral não é recomendado: ele espanta o bicho para dentro de casa."
+      },
+      "dica": "Basta uma fêmea para começar a infestação.",
+      "dicaBolso": "Uma fêmea sozinha já infesta.",
+      "fonte": "Manual de Controle de Escorpiões, Ministério da Saúde, 2009 (bvsms.saude.gov.br).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "A medida que mais ajuda a prevenir escorpiões dentro das residências é:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "vedar ralos e frestas, manter o quintal sem entulho e combater as baratas."
+        },
+        {
+          "letra": "B",
+          "texto": "deixar a luz externa acesa a noite toda e manter as janelas sem telas."
+        },
+        {
+          "letra": "C",
+          "texto": "espalhar água com açúcar nos cantos, para prender os escorpiões menores."
+        },
+        {
+          "letra": "D",
+          "texto": "plantar trepadeiras junto às paredes, para atrair o escorpião para fora."
+        },
+        {
+          "letra": "E",
+          "texto": "guardar telhas, tijolos e lenha encostados nas paredes internas da casa."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "O escorpião busca abrigo e alimento, que é a barata. Vedar passagens, tirar entulho e controlar baratas quebra essas condições. Material empilhado e trepadeiras oferecem esconderijo.",
+      "aula": {
+        "titulo": "Prevenção de escorpiões",
+        "texto": "Sem **abrigo, acesso e baratas**, o escorpião não fica. **Telas em ralos, frestas vedadas, quintal limpo e lixo fechado** resolvem boa parte. Em casa, **sacudir roupas e calçados**, afastar a cama da parede e não deixar lençol tocando o chão evita acidentes.",
+        "exemplos": [],
+        "macete": "Sem barata, sem escorpião."
+      },
+      "dica": "Qual é o alimento preferido dele?",
+      "dicaBolso": "Vedou, limpou, acabou a barata.",
+      "fonte": "Manual de Controle de Escorpiões, Ministério da Saúde, 2009 (bvsms.saude.gov.br).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "A jararaca, a cascavel e a surucucu causam, respectivamente, os acidentes:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "laquético, elapídico e crotálico."
+        },
+        {
+          "letra": "B",
+          "texto": "botrópico, crotálico e laquético."
+        },
+        {
+          "letra": "C",
+          "texto": "elapídico, laquético e botrópico."
+        },
+        {
+          "letra": "D",
+          "texto": "botrópico, elapídico e crotálico."
+        },
+        {
+          "letra": "E",
+          "texto": "crotálico, botrópico e elapídico."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "Jararaca é do gênero Bothrops (botrópico), cascavel é do gênero Crotalus (crotálico) e surucucu é do gênero Lachesis (laquético). O acidente elapídico é causado pela coral-verdadeira, que não está na lista.",
+      "aula": {
+        "titulo": "Acidentes com serpentes",
+        "texto": "São quatro grupos: **botrópico (jararaca)**, o mais comum no Brasil; **crotálico (cascavel)**; **laquético (surucucu)**; **elapídico (coral-verdadeira)**. Cada um tem **soro próprio**, aplicado em hospital. Botas de cano alto e luvas evitam grande parte das picadas.",
+        "exemplos": [],
+        "macete": "Bothrops, jararaca; Crotalus, cascavel (chocalho)."
+      },
+      "dica": "Comece pela cascavel: crótalo é chocalho.",
+      "dicaBolso": "Jararaca é botrópico, o mais comum.",
+      "fonte": "Guia de Vigilância em Saúde, volume 3, 6ª edição, Ministério da Saúde, 2023 (bvsms.saude.gov.br).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "O tratamento específico do acidente por serpente peçonhenta é:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "o soro caseiro com sal e açúcar, bebido em pequenos goles várias vezes."
+        },
+        {
+          "letra": "B",
+          "texto": "o antibiótico em dose única, tomado em casa logo depois da picada."
+        },
+        {
+          "letra": "C",
+          "texto": "o soro antiveneno indicado para o tipo de serpente, aplicado em serviço de saúde."
+        },
+        {
+          "letra": "D",
+          "texto": "o torniquete mantido por duas horas, seguido de compressa com gelo."
+        },
+        {
+          "letra": "E",
+          "texto": "a vacina antiofídica anual, oferecida aos trabalhadores rurais nos postos."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "Só o antiveneno neutraliza o veneno, e cada tipo de acidente tem o seu. Não existe vacina contra veneno de serpente, antibiótico não age no veneno e o torniquete aumenta o risco de perda do membro.",
+      "aula": {
+        "titulo": "Soro antiveneno",
+        "texto": "O **soro (antiveneno)** é **gratuito no SUS** e aplicado em **hospital de referência**, pela veia, com a pessoa observada. Quanto **mais cedo**, melhor o resultado. Durante o transporte, a pessoa fica **deitada, calma e com o membro elevado**, sem amarras.",
+        "exemplos": [],
+        "atencao": "Soro caseiro hidrata; não combate veneno."
+      },
+      "dica": "O nome popular é o mesmo de uma bebida caseira, mas é outra coisa.",
+      "dicaBolso": "Veneno se trata com antiveneno.",
+      "fonte": "Guia de Vigilância em Saúde, volume 3, 6ª edição, Ministério da Saúde, 2023 (bvsms.saude.gov.br).",
+      "dificuldade": 3
+    },
+    {
+      "enunciado": "Notificação compulsória é:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "o convite para a família participar da reunião do conselho de saúde."
+        },
+        {
+          "letra": "B",
+          "texto": "a autorização assinada pelo paciente para iniciar um tratamento."
+        },
+        {
+          "letra": "C",
+          "texto": "o atestado que libera o trabalhador doente de suas atividades."
+        },
+        {
+          "letra": "D",
+          "texto": "o aviso de multa entregue ao morador que mantém criadouros no quintal."
+        },
+        {
+          "letra": "E",
+          "texto": "a comunicação obrigatória de doença ou agravo à autoridade de saúde."
+        }
+      ],
+      "gabarito": "E",
+      "explicacao": "Notificação compulsória é a comunicação obrigatória, à autoridade de saúde, de suspeita ou confirmação de doença, agravo ou evento da lista nacional. Não se confunde com multa, convite, consentimento ou atestado.",
+      "aula": {
+        "titulo": "Notificação compulsória",
+        "texto": "A **notificação compulsória** é **obrigatória** para profissionais e serviços de saúde, **públicos e privados**. Vale já na **suspeita**. Pode ser **imediata (até 24 horas)** ou **semanal**, conforme a lista do Ministério da Saúde. Ela dispara a investigação e as medidas de controle.",
+        "exemplos": [],
+        "atencao": "Não se espera a confirmação para notificar."
+      },
+      "dica": "Compulsória quer dizer obrigatória.",
+      "dicaBolso": "Suspeitou? Notifique.",
+      "fonte": "Lei nº 6.259/1975, arts. 7º e 8º; Lista Nacional de Notificação Compulsória, Portaria de Consolidação GM/MS nº 4/2017, Anexo V, com a redação da Portaria GM/MS nº 11.211/2026.",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Na lista nacional, têm notificação imediata, em até 24 horas, mesmo quando há só suspeita:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "hanseníase e esquistossomose."
+        },
+        {
+          "letra": "B",
+          "texto": "raiva humana e febre maculosa."
+        },
+        {
+          "letra": "C",
+          "texto": "leishmaniose tegumentar e hanseníase."
+        },
+        {
+          "letra": "D",
+          "texto": "doença de Chagas crônica e esquistossomose."
+        },
+        {
+          "letra": "E",
+          "texto": "leishmaniose visceral e esporotricose humana."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "Raiva humana e febre maculosa são graves e exigem resposta rápida, por isso a comunicação é imediata. Hanseníase, esquistossomose, leishmanioses, esporotricose humana e Chagas crônica têm notificação semanal.",
+      "aula": {
+        "titulo": "Imediata ou semanal",
+        "texto": "São **imediatas** as doenças que pedem **ação urgente**: raiva humana, febre maculosa, febre amarela, sarampo, hantavirose, peste, cólera. São **semanais** as de evolução mais lenta: hanseníase, leishmanioses, esquistossomose, Chagas crônica, hepatites virais.",
+        "exemplos": [],
+        "macete": "Corre risco de vida ou de surto? Imediata."
+      },
+      "dica": "Procure as duas que matam em poucos dias.",
+      "dicaBolso": "Raiva e maculosa: 24 horas.",
+      "fonte": "Lista Nacional de Notificação Compulsória, Portaria de Consolidação GM/MS nº 4/2017, Anexo V, com a redação da Portaria GM/MS nº 11.211/2026.",
+      "dificuldade": 3
+    },
+    {
+      "enunciado": "Quando o número de casos de uma doença aumenta de repente em um local restrito, como uma escola, a situação é chamada de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "pandemia."
+        },
+        {
+          "letra": "B",
+          "texto": "letalidade."
+        },
+        {
+          "letra": "C",
+          "texto": "incidência."
+        },
+        {
+          "letra": "D",
+          "texto": "surto."
+        },
+        {
+          "letra": "E",
+          "texto": "endemia."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "Surto é o aumento repentino de casos em área ou grupo limitado. Pandemia atinge vários países ou continentes, endemia é a presença habitual da doença na região, e incidência e letalidade são medidas, não situações.",
+      "aula": {
+        "titulo": "Surto, epidemia, endemia e pandemia",
+        "texto": "**Surto**: aumento inesperado em **local restrito**. **Epidemia**: aumento acima do esperado em **região maior**. **Endemia**: doença **sempre presente** em uma área, dentro do esperado. **Pandemia**: epidemia espalhada por **vários países**.",
+        "exemplos": [
+          "Diarreia em uma creche: surto. Malária na Amazônia: endemia."
+        ],
+        "macete": "Surto é pequeno; pandemia é planeta."
+      },
+      "dica": "O local é pequeno e bem definido.",
+      "dicaBolso": "Creche, escola, festa: surto.",
+      "fonte": "Manual de Vigilância, Prevenção e Controle de Zoonoses, Ministério da Saúde, 2016 (bvsms.saude.gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Caso autóctone de uma doença é aquele em que a pessoa:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "se infectou no próprio município ou área onde vive e onde o caso foi registrado."
+        },
+        {
+          "letra": "B",
+          "texto": "teve contato com um doente, mas não apresentou sintomas nem exame positivo."
+        },
+        {
+          "letra": "C",
+          "texto": "se infectou em viagem a outro estado e adoeceu só depois de voltar para casa."
+        },
+        {
+          "letra": "D",
+          "texto": "teve a doença descartada pelo laboratório depois de investigação completa."
+        },
+        {
+          "letra": "E",
+          "texto": "teve a doença na infância e apresentou novos sintomas na vida adulta."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "Autóctone é o caso contraído no local de residência ou da investigação. Quem se infectou em viagem é caso importado. Os demais textos descrevem recaída, contato e caso descartado.",
+      "aula": {
+        "titulo": "Caso autóctone e importado",
+        "texto": "**Autóctone**: a infecção aconteceu **ali mesmo**. **Importado**: a infecção veio **de fora**. A diferença é decisiva: um caso autóctone mostra que **há transmissão local** e exige ação imediata no território. Daí a pergunta sobre viagens recentes.",
+        "exemplos": [],
+        "macete": "AUTÓctone: do próprio lugar."
+      },
+      "dica": "O começo da palavra significa próprio.",
+      "dicaBolso": "Autóctone pegou aqui; importado trouxe de fora.",
+      "fonte": "Guia de Vigilância em Saúde, volume 2, 6ª edição revisada, Ministério da Saúde, 2024 (bvsms.saude.gov.br).",
+      "dificuldade": 3
+    },
+    {
+      "enunciado": "O reconhecimento geográfico (RG), feito pelos agentes de combate às endemias, serve para:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "medir a altitude e o relevo do município para definir o preço dos terrenos."
+        },
+        {
+          "letra": "B",
+          "texto": "escolher os bairros que ficarão sem visita por terem poucos moradores."
+        },
+        {
+          "letra": "C",
+          "texto": "numerar e registrar quarteirões e imóveis, com mapas que apoiam o planejamento."
+        },
+        {
+          "letra": "D",
+          "texto": "registrar os donos dos imóveis para a cobrança de impostos e de taxas."
+        },
+        {
+          "letra": "E",
+          "texto": "identificar os moradores doentes e divulgar seus nomes para a vizinhança."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "O RG levanta a quantidade, o tipo e a localização de quarteirões e imóveis e permite planejar visitas, equipes e insumos. Ele não tem fim tributário, não serve para excluir bairros e não expõe dados de doentes.",
+      "aula": {
+        "titulo": "Reconhecimento geográfico",
+        "texto": "O **RG** é a base do trabalho de campo: **mapear o território, numerar quarteirões e contar os imóveis por tipo** (residência, comércio, terreno baldio, ponto estratégico). Precisa ser **atualizado**, porque a cidade muda. Sem RG, não se calcula quantos agentes e quanto material são necessários.",
+        "exemplos": [],
+        "macete": "Primeiro o mapa, depois a visita."
+      },
+      "dica": "Só se planeja bem o que se conhece.",
+      "dicaBolso": "RG: mapa, quarteirão e imóvel.",
+      "fonte": "Lei nº 11.350/2006, art. 4º, § 1º, VI; Diretrizes Nacionais para Prevenção e Controle das Arboviroses Urbanas: vigilância entomológica e controle vetorial, Ministério da Saúde, 2025 (bvsms.saude.gov.br).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "São atividades típicas do Agente de Combate às Endemias, segundo a Lei nº 11.350/2006:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "a interdição de estabelecimentos e a aplicação de multas sanitárias."
+        },
+        {
+          "letra": "B",
+          "texto": "a cirurgia de castração de cães e gatos e a venda de vacinas para animais."
+        },
+        {
+          "letra": "C",
+          "texto": "a prescrição de antibióticos e a aplicação de soro antiveneno em domicílio."
+        },
+        {
+          "letra": "D",
+          "texto": "o diagnóstico médico das doenças e a emissão de atestados aos moradores."
+        },
+        {
+          "letra": "E",
+          "texto": "a pesquisa entomológica e a malacológica e o cadastro da base de imóveis."
+        }
+      ],
+      "gabarito": "E",
+      "explicacao": "O art. 4º, § 1º, inclui pesquisa entomológica e malacológica, coleta de reservatórios e cadastramento de imóveis. Prescrição, diagnóstico e atestado são atos médicos, cirurgia animal é do veterinário e multa é da fiscalização sanitária.",
+      "aula": {
+        "titulo": "O que faz o ACE",
+        "texto": "Entre as atividades do ACE na lei estão: **ações educativas**, **identificação de casos suspeitos e encaminhamento**, **pesquisa entomológica (insetos) e malacológica (moluscos)**, **cadastro de imóveis**, **controle químico, biológico e manejo ambiental** e **registro das informações**.",
+        "exemplos": [],
+        "macete": "Entomo, inseto; malaco, molusco."
+      },
+      "dica": "Uma palavra estuda insetos e a outra estuda moluscos.",
+      "dicaBolso": "ACE pesquisa vetor, caramujo e imóvel.",
+      "fonte": "Lei nº 11.350/2006, art. 4º, § 1º, V e VI (planalto.gov.br).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Segundo a Lei nº 11.350/2006, a participação do Agente de Combate às Endemias na vacinação animal contra zoonoses:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "é proibida, por ser atividade exclusiva do médico veterinário."
+        },
+        {
+          "letra": "B",
+          "texto": "é livre, sem necessidade de acompanhamento ou de treinamento."
+        },
+        {
+          "letra": "C",
+          "texto": "é permitida somente em clínicas particulares conveniadas ao SUS."
+        },
+        {
+          "letra": "D",
+          "texto": "é possível, desde que assistida por profissional de nível superior."
+        },
+        {
+          "letra": "E",
+          "texto": "é obrigação do agente comunitário de saúde, e não do agente de endemias."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "O art. 4º, § 2º, I, prevê a participação do agente em planejamento, execução e avaliação da vacinação animal, assistida por profissional de nível superior e condicionada à estrutura de vigilância. Não é proibida nem livre de supervisão.",
+      "aula": {
+        "titulo": "Atividades assistidas do ACE",
+        "texto": "O **§ 2º do art. 4º** lista atividades que o ACE faz **com assistência de profissional de nível superior**: **vacinação animal**, coleta e transporte de **amostras de animais**, auxílio em **necropsia** e investigação laboratorial de zoonoses, além do controle de população animal **em caráter excepcional**.",
+        "exemplos": []
+      },
+      "dica": "A lei permite, com uma condição.",
+      "dicaBolso": "Vacinar animal: sim, com supervisão.",
+      "fonte": "Lei nº 11.350/2006, art. 4º, § 2º, I (planalto.gov.br).",
+      "dificuldade": 3
+    },
+    {
+      "enunciado": "Considere as associações entre doença e via de transmissão.\nI. Leptospirose: contato com água ou lama com urina de ratos.\nII. Esquistossomose: penetração da cercária na pele dentro da água.\nIII. Raiva: picada do mosquito-palha infectado.\nEstá correto o que se afirma em:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "II, apenas."
+        },
+        {
+          "letra": "B",
+          "texto": "III, apenas."
+        },
+        {
+          "letra": "C",
+          "texto": "I e II, apenas."
+        },
+        {
+          "letra": "D",
+          "texto": "I e III, apenas."
+        },
+        {
+          "letra": "E",
+          "texto": "I, II e III."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "As associações I e II estão certas. A III erra, porque a raiva passa pela saliva de mamíferos infectados; o mosquito-palha transmite as leishmanioses.",
+      "aula": {
+        "titulo": "Doença e transmissão",
+        "texto": "Vale montar pares: **leptospirose, urina de rato na água**; **esquistossomose, cercária na água doce**; **raiva, saliva de mamífero**; **leishmaniose, mosquito-palha**; **Chagas, barbeiro**; **febre maculosa, carrapato**; **malária, Anopheles**.",
+        "exemplos": []
+      },
+      "dica": "Reveja o que o mosquito-palha transmite.",
+      "dicaBolso": "Cada doença, sua porta de entrada.",
+      "fonte": "Guia de Vigilância em Saúde, volume 2, 6ª edição revisada, Ministério da Saúde, 2024 (bvsms.saude.gov.br); Guia de Vigilância em Saúde, volume 3, 6ª edição, Ministério da Saúde, 2023 (bvsms.saude.gov.br).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "A esporotricose, que vem crescendo em áreas urbanas, é causada por:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "fungo e pode passar do gato doente para a pessoa por arranhão ou mordida."
+        },
+        {
+          "letra": "B",
+          "texto": "bactéria e pode passar do rato para a pessoa pela água de enchente."
+        },
+        {
+          "letra": "C",
+          "texto": "vírus e pode passar do pombo para a pessoa pela respiração de poeira."
+        },
+        {
+          "letra": "D",
+          "texto": "protozoário e pode passar do cão para a pessoa pela picada do barbeiro."
+        },
+        {
+          "letra": "E",
+          "texto": "verme e pode passar do porco para a pessoa pela carne mal cozida."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "A esporotricose é uma micose causada por fungo do gênero Sporothrix, transmitida por arranhão ou mordida de gato doente e também por plantas e solo contaminados. As outras combinações trocam o agente ou o animal.",
+      "aula": {
+        "titulo": "Esporotricose",
+        "texto": "A **esporotricose** é uma **micose** que causa **feridas na pele**, muitas vezes em fileira. O **gato** adoece com lesões no focinho e nas patas e pode transmitir por **arranhadura ou mordedura**. Tem **tratamento** para pessoas e para gatos: o animal **não deve ser abandonado nem sacrificado** por causa da doença.",
+        "exemplos": [],
+        "atencao": "O gato é vítima: abandoná-lo espalha o fungo."
+      },
+      "dica": "É uma micose.",
+      "dicaBolso": "Esporotricose: fungo, arranhão de gato.",
+      "fonte": "Guia de Vigilância em Saúde, volume 2, 6ª edição revisada, Ministério da Saúde, 2024 (bvsms.saude.gov.br); Lista Nacional de Notificação Compulsória, Portaria de Consolidação GM/MS nº 4/2017, Anexo V, com a redação da Portaria GM/MS nº 11.211/2026.",
+      "dificuldade": 3
+    }
+  ]
+}

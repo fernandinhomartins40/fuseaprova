@@ -1,0 +1,1685 @@
+{
+  "assunto": "bib-endemias-controle-vetores",
+  "nome": "Controle de vetores: dengue, Zika, chikungunya e febre amarela",
+  "cargos": "todos",
+  "status": "rascunho",
+  "origem": "autoral",
+  "questoes": [
+    {
+      "enunciado": "A sequência correta das fases do ciclo de vida do mosquito Aedes aegypti é:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "larva, ovo, pupa e adulto."
+        },
+        {
+          "letra": "B",
+          "texto": "ovo, ninfa, larva e adulto."
+        },
+        {
+          "letra": "C",
+          "texto": "ovo, pupa, larva e adulto."
+        },
+        {
+          "letra": "D",
+          "texto": "ovo, larva, pupa e adulto."
+        },
+        {
+          "letra": "E",
+          "texto": "pupa, larva, ovo e adulto."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "O Aedes aegypti tem metamorfose completa: do ovo nasce a larva, que vira pupa e depois mosquito adulto. A ninfa é fase de insetos de metamorfose incompleta, como o barbeiro.",
+      "aula": {
+        "titulo": "Ciclo de vida do Aedes aegypti",
+        "texto": "O mosquito passa por **quatro fases**: ovo, larva, pupa e adulto. **Ovo, larva e pupa** dependem da água ou ficam junto dela; só o **adulto voa**. Por isso o controle mira os depósitos com água, onde estão três das quatro fases.",
+        "exemplos": [],
+        "macete": "OLPA: Ovo, Larva, Pupa, Adulto."
+      },
+      "dica": "A forma que sai do ovo se alimenta bastante na água antes de ficar em repouso.",
+      "dicaBolso": "Ovo, larva, pupa, adulto.",
+      "fonte": "Diretrizes Nacionais para Prevenção e Controle das Arboviroses Urbanas: vigilância entomológica e controle vetorial, Ministério da Saúde, 2025 (bvsms.saude.gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Na transmissão da dengue, quem pica a pessoa e transmite o vírus é:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "o macho, que precisa de sangue para se reproduzir."
+        },
+        {
+          "letra": "B",
+          "texto": "a fêmea, que precisa de sangue para amadurecer os ovos."
+        },
+        {
+          "letra": "C",
+          "texto": "a pupa, quando entra em contato com a pele."
+        },
+        {
+          "letra": "D",
+          "texto": "a larva, quando a pessoa bebe água parada."
+        },
+        {
+          "letra": "E",
+          "texto": "o macho e a fêmea, que se alimentam só de sangue."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "Só a fêmea adulta faz repasto sanguíneo, porque o sangue fornece nutrientes para a maturação dos ovos. O macho se alimenta de seiva e néctar, e larva e pupa vivem na água e não picam.",
+      "aula": {
+        "titulo": "Quem transmite é a fêmea",
+        "texto": "A **fêmea** do Aedes aegypti pica porque precisa de **sangue para maturar os ovos**. Ao picar uma pessoa com vírus no sangue, ela se infecta e, depois de alguns dias, passa a transmitir. O macho vive de seiva e néctar.",
+        "exemplos": [],
+        "atencao": "Larva não transmite dengue a quem bebe ou toca na água."
+      },
+      "dica": "Pense em quem põe os ovos.",
+      "dicaBolso": "Fêmea pica para amadurecer os ovos.",
+      "fonte": "Guia de Vigilância em Saúde, volume 2, 6ª edição revisada, Ministério da Saúde, 2024 (bvsms.saude.gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Os ovos do Aedes aegypti são um desafio para o controle porque:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "resistem por meses em local seco e eclodem quando voltam a ter contato com a água."
+        },
+        {
+          "letra": "B",
+          "texto": "são postos no solo seco e eclodem sem precisar de contato com a água."
+        },
+        {
+          "letra": "C",
+          "texto": "são postos soltos no meio da água e morrem poucas horas depois de secarem."
+        },
+        {
+          "letra": "D",
+          "texto": "só sobrevivem em água corrente, limpa e com bastante sombra."
+        },
+        {
+          "letra": "E",
+          "texto": "precisam de água salgada para manter o embrião vivo por mais tempo."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "O ovo fica aderido à parede do recipiente, perto da linha da água, e suporta longos períodos de seca. Quando a água sobe e o molha, a larva nasce. Por isso, só esvaziar o recipiente não basta.",
+      "aula": {
+        "titulo": "Ovo resistente à seca",
+        "texto": "A fêmea cola os ovos na **parede interna do recipiente**, logo acima da água. Eles **resistem à falta de água por meses** e eclodem quando o depósito enche de novo. Daí a orientação de **escovar e lavar com água e sabão** as bordas, e não apenas jogar a água fora.",
+        "exemplos": [
+          "Pratinho esvaziado no inverno pode gerar larvas na primeira chuva do verão."
+        ],
+        "macete": "Esvaziou? Agora esfregue."
+      },
+      "dica": "Por que a orientação é escovar a parede da vasilha, e não só jogar a água fora?",
+      "dicaBolso": "Ovo seca, espera e eclode.",
+      "fonte": "Diretrizes Nacionais para Prevenção e Controle das Arboviroses Urbanas: vigilância entomológica e controle vetorial, Ministério da Saúde, 2025 (bvsms.saude.gov.br).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Qual característica ajuda a reconhecer o mosquito adulto Aedes aegypti?",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Corpo verde metálico com asas transparentes e zumbido forte e contínuo."
+        },
+        {
+          "letra": "B",
+          "texto": "Corpo marrom sem manchas, com hábito de picar somente durante a madrugada."
+        },
+        {
+          "letra": "C",
+          "texto": "Corpo escuro com listras brancas nas pernas e desenho em forma de lira no dorso."
+        },
+        {
+          "letra": "D",
+          "texto": "Corpo achatado, sem asas, com seis pernas curtas e cabeça alongada."
+        },
+        {
+          "letra": "E",
+          "texto": "Corpo amarelado e pelos densos, com as asas erguidas em forma de V no repouso."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "O Aedes aegypti é escuro, tem anéis brancos nas pernas e escamas brancas em forma de lira no tórax. Corpo amarelado com asas em V lembra o flebotomíneo, vetor da leishmaniose; o marrom de hábito noturno lembra o Culex.",
+      "aula": {
+        "titulo": "Como reconhecer o Aedes aegypti",
+        "texto": "O **Aedes aegypti** é pequeno, escuro, com **listras brancas nas pernas** e um desenho em **forma de lira** no dorso. O **Aedes albopictus** é parecido, mas tem **uma única linha branca** no dorso. O **Culex** (pernilongo comum) é marrom e pica à noite.",
+        "exemplos": [],
+        "macete": "Lira no dorso: aegypti. Uma faixa só: albopictus."
+      },
+      "dica": "Lembre do apelido de mosquito listrado e do instrumento musical no dorso.",
+      "dicaBolso": "Pernas listradas e lira no dorso.",
+      "fonte": "Diretrizes Nacionais para Prevenção e Controle das Arboviroses Urbanas: vigilância entomológica e controle vetorial, Ministério da Saúde, 2025 (bvsms.saude.gov.br).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "O hábito mais comum da fêmea do Aedes aegypti é:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "picar apenas animais silvestres e, raramente, o ser humano."
+        },
+        {
+          "letra": "B",
+          "texto": "picar somente à noite, em áreas de praia e de água salobra."
+        },
+        {
+          "letra": "C",
+          "texto": "picar somente em dias frios, em locais abertos e com vento."
+        },
+        {
+          "letra": "D",
+          "texto": "picar somente de madrugada, em matas distantes das casas."
+        },
+        {
+          "letra": "E",
+          "texto": "picar principalmente durante o dia, dentro e ao redor das casas."
+        }
+      ],
+      "gabarito": "E",
+      "explicacao": "O Aedes aegypti é um mosquito urbano e doméstico, com atividade sobretudo diurna, que prefere o sangue humano. Hábito noturno é típico do pernilongo comum, e a vida na mata é própria de Haemagogus e Sabethes.",
+      "aula": {
+        "titulo": "Hábitos do Aedes aegypti",
+        "texto": "O Aedes aegypti vive **dentro e em volta das casas** e pica mais **durante o dia**, em geral no começo da manhã e no fim da tarde. Também pode picar à noite, se houver oportunidade. Prefere **sangue humano** e repousa em locais escuros e baixos.",
+        "exemplos": [],
+        "atencao": "Pode picar à noite: o hábito diurno é o principal, não o único."
+      },
+      "dica": "É um mosquito que vive perto das pessoas, não na mata.",
+      "dicaBolso": "Diurno e doméstico.",
+      "fonte": "Guia de Vigilância em Saúde, volume 2, 6ª edição revisada, Ministério da Saúde, 2024 (bvsms.saude.gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "O período de incubação extrínseco das arboviroses é o tempo:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "entre o mosquito ingerir sangue com vírus e o vírus aparecer em sua saliva."
+        },
+        {
+          "letra": "B",
+          "texto": "em que a pessoa doente continua com o vírus circulando no sangue."
+        },
+        {
+          "letra": "C",
+          "texto": "que o ovo do mosquito leva para se transformar em inseto adulto."
+        },
+        {
+          "letra": "D",
+          "texto": "entre o início da febre e o aparecimento das manchas na pele."
+        },
+        {
+          "letra": "E",
+          "texto": "entre a picada do mosquito infectado e o início dos sintomas na pessoa."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "O período extrínseco acontece no vetor, da refeição de sangue infectado até o vírus chegar à saliva do mosquito. O tempo entre a picada e os sintomas é o período de incubação intrínseco, que ocorre na pessoa.",
+      "aula": {
+        "titulo": "Incubação intrínseca e extrínseca",
+        "texto": "**Intrínseco** é o período que se passa **no ser humano**, da picada aos sintomas. **Extrínseco** é o que se passa **no mosquito**, até o vírus chegar à saliva. No vetor, para dengue e Zika, dura de **8 a 14 dias** e varia com a temperatura. Depois disso, o mosquito transmite até morrer.",
+        "exemplos": [],
+        "macete": "EXtrínseco: EXterno à pessoa, ou seja, no mosquito."
+      },
+      "dica": "Extrínseco quer dizer fora da pessoa.",
+      "dicaBolso": "Extrínseco é no mosquito.",
+      "fonte": "Guia de Vigilância em Saúde, volume 2, 6ª edição revisada, Ministério da Saúde, 2024 (bvsms.saude.gov.br).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Segundo o Guia de Vigilância em Saúde, o período de incubação da dengue no ser humano varia de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "1 a 2 dias."
+        },
+        {
+          "letra": "B",
+          "texto": "4 a 10 dias."
+        },
+        {
+          "letra": "C",
+          "texto": "15 a 30 dias."
+        },
+        {
+          "letra": "D",
+          "texto": "40 a 60 dias."
+        },
+        {
+          "letra": "E",
+          "texto": "90 a 120 dias."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O período de incubação intrínseco da dengue vai de 4 a 10 dias após a picada. Prazos de semanas ou meses não correspondem à dengue e aparecem em outras doenças, como a leishmaniose e a raiva.",
+      "aula": {
+        "titulo": "Incubação da dengue",
+        "texto": "Depois da picada do mosquito infectado, os sintomas da dengue surgem em **4 a 10 dias**. O vírus circula no sangue desde cerca de **um dia antes da febre até o quinto dia** da doença. Nesse intervalo, o doente pode infectar novos mosquitos.",
+        "exemplos": [],
+        "atencao": "Doente também precisa se proteger da picada, para não infectar novos mosquitos."
+      },
+      "dica": "É um prazo curto, de cerca de uma semana.",
+      "dicaBolso": "Dengue incuba de 4 a 10 dias.",
+      "fonte": "Guia de Vigilância em Saúde, volume 2, 6ª edição revisada, Ministério da Saúde, 2024 (bvsms.saude.gov.br).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Uma moradora que já teve dengue diz ao agente que está protegida para sempre. A orientação correta é que:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "a dengue não gera nenhuma defesa, e a pessoa pode repetir o mesmo sorotipo várias vezes."
+        },
+        {
+          "letra": "B",
+          "texto": "a proteção só existe se a pessoa tiver tomado antibiótico na época da doença."
+        },
+        {
+          "letra": "C",
+          "texto": "a dengue dá proteção permanente contra qualquer vírus transmitido pelo Aedes aegypti."
+        },
+        {
+          "letra": "D",
+          "texto": "quem já teve dengue não pode ter de novo, mas ainda pode transmitir a doença pelo contato."
+        },
+        {
+          "letra": "E",
+          "texto": "a proteção duradoura vale só para o sorotipo que causou a doença, e há quatro sorotipos."
+        }
+      ],
+      "gabarito": "E",
+      "explicacao": "Existem quatro sorotipos do vírus (DENV-1 a DENV-4). A infecção dá imunidade permanente para o sorotipo que a causou e só parcial e passageira para os outros. Logo, a pessoa pode adoecer mais de uma vez, com risco maior de forma grave.",
+      "aula": {
+        "titulo": "Quatro sorotipos da dengue",
+        "texto": "O vírus da dengue tem **quatro sorotipos**: DENV-1, DENV-2, DENV-3 e DENV-4. A imunidade é **permanente para o mesmo sorotipo** e **temporária** para os demais. Por isso uma pessoa pode ter dengue até quatro vezes, e a segunda infecção pede mais atenção.",
+        "exemplos": [],
+        "macete": "Quatro tipos, quatro chances."
+      },
+      "dica": "O vírus da dengue não é um só.",
+      "dicaBolso": "Imunidade só para o sorotipo que pegou.",
+      "fonte": "Guia de Vigilância em Saúde, volume 2, 6ª edição revisada, Ministério da Saúde, 2024 (bvsms.saude.gov.br).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Na dengue, os sinais de alarme costumam aparecer:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "no momento da picada, junto com a mancha vermelha no local."
+        },
+        {
+          "letra": "B",
+          "texto": "somente depois de um mês, quando o paciente já voltou ao trabalho."
+        },
+        {
+          "letra": "C",
+          "texto": "quando a febre começa a baixar, entre o terceiro e o sétimo dia da doença."
+        },
+        {
+          "letra": "D",
+          "texto": "apenas em crianças, sempre antes do início da febre alta."
+        },
+        {
+          "letra": "E",
+          "texto": "nas primeiras duas horas de febre, antes de qualquer outro sintoma."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "A fase crítica começa com a queda da febre, entre o terceiro e o sétimo dia, e é nela que surgem os sinais de alarme. O erro comum é achar que a febre baixa significa cura e deixar de observar o doente.",
+      "aula": {
+        "titulo": "Fase crítica da dengue",
+        "texto": "A dengue tem três fases: **febril, crítica e de recuperação**. A fase crítica começa com o **declínio da febre, do 3º ao 7º dia**. Dor abdominal forte e contínua, vômitos persistentes e sangramento de mucosa nessa fase exigem **atendimento imediato**.",
+        "exemplos": [],
+        "atencao": "Febre que baixou não é alta: é hora de observar mais."
+      },
+      "dica": "O perigo aumenta quando parece que a pessoa melhorou.",
+      "dicaBolso": "Febre baixou? Atenção redobrada.",
+      "fonte": "Guia de Vigilância em Saúde, volume 2, 6ª edição revisada, Ministério da Saúde, 2024 (bvsms.saude.gov.br).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "A queixa mais marcante da chikungunya, que pode durar meses, é:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "a pele amarelada com urina escura desde o primeiro dia."
+        },
+        {
+          "letra": "B",
+          "texto": "a perda de sensibilidade em manchas claras da pele."
+        },
+        {
+          "letra": "C",
+          "texto": "a tosse seca com falta de ar e chiado no peito."
+        },
+        {
+          "letra": "D",
+          "texto": "a dor intensa nas articulações, muitas vezes com inchaço."
+        },
+        {
+          "letra": "E",
+          "texto": "a salivação intensa com medo de água e de vento."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "A chikungunya causa febre e dor forte nas articulações, que pode se tornar crônica. Mancha com perda de sensibilidade sugere hanseníase, e medo de água e de vento é sinal de raiva.",
+      "aula": {
+        "titulo": "Chikungunya e as articulações",
+        "texto": "A **chikungunya** provoca **febre e dor articular intensa**, em geral nas mãos, punhos, tornozelos e pés, com ou sem inchaço. A dor pode **persistir por meses** e atrapalhar o trabalho. O vetor é o mesmo da dengue, o Aedes aegypti.",
+        "exemplos": [],
+        "macete": "Chikungunya: a doença das juntas."
+      },
+      "dica": "O nome africano da doença lembra andar curvado.",
+      "dicaBolso": "Chikungunya dói nas juntas.",
+      "fonte": "Guia de Vigilância em Saúde, volume 2, 6ª edição revisada, Ministério da Saúde, 2024 (bvsms.saude.gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "A infecção pelo vírus Zika preocupa em especial na gestação porque pode causar:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "diabetes permanente na mãe após o parto."
+        },
+        {
+          "letra": "B",
+          "texto": "perda definitiva da audição apenas na mãe."
+        },
+        {
+          "letra": "C",
+          "texto": "tuberculose no bebê nos primeiros dias de vida."
+        },
+        {
+          "letra": "D",
+          "texto": "raiva no recém-nascido durante a amamentação."
+        },
+        {
+          "letra": "E",
+          "texto": "microcefalia e outras malformações no bebê."
+        }
+      ],
+      "gabarito": "E",
+      "explicacao": "O vírus Zika pode passar da gestante para o feto e causar a síndrome congênita, que inclui microcefalia. As outras doenças citadas não têm relação com esse vírus.",
+      "aula": {
+        "titulo": "Zika na gestação",
+        "texto": "O vírus **Zika** atravessa a placenta e pode causar a **síndrome congênita**, com **microcefalia** e outras alterações, em diferentes fases da gravidez. Gestante deve usar **repelente, roupa comprida e telas** e procurar o pré-natal ao notar manchas na pele.",
+        "exemplos": [],
+        "atencao": "Zika também se transmite por relação sexual: gestante deve usar preservativo."
+      },
+      "dica": "Lembre do aumento de casos em recém-nascidos registrado em 2015.",
+      "dicaBolso": "Zika na gravidez: risco de microcefalia.",
+      "fonte": "Guia de Vigilância em Saúde, volume 2, 6ª edição revisada, Ministério da Saúde, 2024 (bvsms.saude.gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Além da picada do Aedes aegypti, a forma de transmissão bem documentada para o vírus Zika, que o agente deve citar na orientação a casais, é a:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "via respiratória, pela tosse e pelo espirro em locais fechados."
+        },
+        {
+          "letra": "B",
+          "texto": "via alimentar, por frutas lavadas com água de torneira."
+        },
+        {
+          "letra": "C",
+          "texto": "via fecal, pelo contato com fezes de aves e morcegos."
+        },
+        {
+          "letra": "D",
+          "texto": "via sexual, mesmo quando a pessoa infectada não tem sintomas."
+        },
+        {
+          "letra": "E",
+          "texto": "via cutânea, pelo aperto de mão e pelo uso de toalhas."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "O vírus Zika pode ser transmitido por relação sexual, por pessoa com ou sem sintomas, durante meses depois da infecção. Não há transmissão por tosse, alimento, aperto de mão ou fezes de animais.",
+      "aula": {
+        "titulo": "Formas de transmissão do Zika",
+        "texto": "As arboviroses urbanas passam principalmente pela **picada da fêmea do Aedes**. O **Zika** também pode passar por **via sexual**, de pessoa sintomática ou não, e da **gestante para o feto**. Por isso, o uso de **preservativo** faz parte da orientação a gestantes e casais.",
+        "exemplos": []
+      },
+      "dica": "Por que o preservativo entra na orientação à gestante?",
+      "dicaBolso": "Zika também passa na relação sexual.",
+      "fonte": "Guia de Vigilância em Saúde, volume 2, 6ª edição revisada, Ministério da Saúde, 2024 (bvsms.saude.gov.br).",
+      "dificuldade": 3
+    },
+    {
+      "enunciado": "Sobre a febre amarela no Brasil, é correto afirmar que:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "no ciclo silvestre, os principais transmissores são mosquitos dos gêneros Haemagogus e Sabethes."
+        },
+        {
+          "letra": "B",
+          "texto": "no ciclo silvestre, os macacos transmitem a doença diretamente às pessoas pela mordida."
+        },
+        {
+          "letra": "C",
+          "texto": "no ciclo urbano, o transmissor é o barbeiro, que vive nas frestas das paredes."
+        },
+        {
+          "letra": "D",
+          "texto": "a doença passa de pessoa a pessoa pela tosse, sem participação de mosquitos."
+        },
+        {
+          "letra": "E",
+          "texto": "o ciclo urbano é hoje o único registrado, com casos todos os anos desde 1942."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "No ciclo silvestre, os vetores são Haemagogus e Sabethes. O macaco é vítima, não transmissor. O ciclo urbano, ligado ao Aedes aegypti, não é registrado no país desde 1942, e não há transmissão de pessoa a pessoa.",
+      "aula": {
+        "titulo": "Ciclos da febre amarela",
+        "texto": "A febre amarela é uma só doença, com **dois ciclos**. No **silvestre**, circula entre macacos e mosquitos **Haemagogus e Sabethes**, e a pessoa se infecta ao entrar na mata sem vacina. No **urbano**, o vetor é o **Aedes aegypti**; no Brasil, não há registro desse ciclo desde **1942**.",
+        "exemplos": [],
+        "macete": "Na mata, Haemagogus e Sabethes; na cidade, Aedes."
+      },
+      "dica": "O mosquito da mata não é o mesmo da cidade.",
+      "dicaBolso": "Silvestre: Haemagogus e Sabethes.",
+      "fonte": "Guia de Vigilância em Saúde, volume 2, 6ª edição revisada, Ministério da Saúde, 2024 (bvsms.saude.gov.br).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Durante o trabalho, o agente recebe a informação de que há um macaco morto perto de um sítio. A conduta correta é:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "enterrar o animal sem avisar ninguém, para evitar alarme entre os moradores da região."
+        },
+        {
+          "letra": "B",
+          "texto": "comunicar logo a vigilância, porque a morte do animal pode indicar febre amarela na área."
+        },
+        {
+          "letra": "C",
+          "texto": "orientar os moradores a afastar ou matar os outros macacos que aparecerem no local."
+        },
+        {
+          "letra": "D",
+          "texto": "recolher o animal com as mãos e levá-lo para a unidade de saúde mais próxima."
+        },
+        {
+          "letra": "E",
+          "texto": "aguardar trinta dias para ver se outro animal aparece morto antes de registrar o fato."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "A morte de macacos é um alerta de circulação do vírus da febre amarela e deve ser comunicada de imediato. Os macacos não transmitem a doença às pessoas e não devem ser agredidos; mexer no animal sem proteção é arriscado.",
+      "aula": {
+        "titulo": "Macaco morto é sinal de alerta",
+        "texto": "Os macacos **adoecem e morrem** de febre amarela e, por isso, funcionam como **sentinelas da doença**. Essa ocorrência se chama **epizootia** e exige **comunicação imediata** à vigilância, que investiga e reforça a vacinação.",
+        "exemplos": [],
+        "atencao": "Matar macaco é crime ambiental e destrói o alarme da vigilância."
+      },
+      "dica": "O animal serve de aviso para as equipes de saúde.",
+      "dicaBolso": "Macaco morto: avisar a vigilância.",
+      "fonte": "Guia de Vigilância em Saúde, volume 2, 6ª edição revisada, Ministério da Saúde, 2024 (bvsms.saude.gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "O principal meio de prevenção da febre amarela para as pessoas é:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "o consumo de água fervida durante todo o período de chuvas."
+        },
+        {
+          "letra": "B",
+          "texto": "o isolamento das famílias que moram em área rural."
+        },
+        {
+          "letra": "C",
+          "texto": "a vacina, que integra o Calendário Nacional de Vacinação."
+        },
+        {
+          "letra": "D",
+          "texto": "a captura dos macacos que vivem perto das casas."
+        },
+        {
+          "letra": "E",
+          "texto": "o antibiótico tomado antes de cada viagem para área de mata."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "A vacina contra a febre amarela é a medida mais eficaz e faz parte do calendário do SUS. Antibiótico não age em vírus, macacos não transmitem a doença e a água de beber não participa da transmissão.",
+      "aula": {
+        "titulo": "Vacina contra a febre amarela",
+        "texto": "A **vacina** é a principal proteção contra a febre amarela. No SUS, a criança recebe a dose aos **9 meses** e o reforço aos **4 anos**. Para viagem a área de risco, o ideal é vacinar pelo menos **10 dias antes**. A vacina tem vírus vivo atenuado e exige avaliação em pessoas com imunidade baixa.",
+        "exemplos": [],
+        "macete": "Vai para a mata? Vacina dez dias antes."
+      },
+      "dica": "O SUS oferece essa proteção no posto de saúde.",
+      "dicaBolso": "Febre amarela se previne com vacina.",
+      "fonte": "Instrução Normativa do Calendário Nacional de Vacinação 2026, Ministério da Saúde (gov.br/saude); Guia de Vigilância em Saúde, volume 2, 6ª edição revisada, Ministério da Saúde, 2024 (bvsms.saude.gov.br).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "O controle mecânico do Aedes aegypti consiste em:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "aplicar larvicida em todos os recipientes encontrados no imóvel."
+        },
+        {
+          "letra": "B",
+          "texto": "multar os moradores que não abrem a casa durante as visitas."
+        },
+        {
+          "letra": "C",
+          "texto": "remover, vedar ou dar destino certo aos recipientes que juntam água."
+        },
+        {
+          "letra": "D",
+          "texto": "soltar peixes e bactérias que se alimentam das larvas do mosquito."
+        },
+        {
+          "letra": "E",
+          "texto": "aplicar inseticida com equipamento costal nas ruas e nos quintais."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "O controle mecânico, ou manejo ambiental, retira ou veda o criadouro sem usar produto. Inseticida e larvicida químico são controle químico; peixes e bactérias são controle biológico; multa é medida legal.",
+      "aula": {
+        "titulo": "Controle mecânico em primeiro lugar",
+        "texto": "O **controle mecânico** elimina o foco na hora: **remover, tampar, virar, lavar ou descartar** o recipiente. O Ministério da Saúde o considera o método **mais eficaz e seguro**, porque não expõe ninguém a inseticida. É tarefa de todo morador, com orientação do agente.",
+        "exemplos": [],
+        "macete": "Sem água parada, sem mosquito e sem veneno."
+      },
+      "dica": "É o método que não usa produto químico nem ser vivo.",
+      "dicaBolso": "Mecânico é tirar, tampar ou virar.",
+      "fonte": "Diretrizes Nacionais para Prevenção e Controle das Arboviroses Urbanas: vigilância entomológica e controle vetorial, Ministério da Saúde, 2025 (bvsms.saude.gov.br), item 7.1.1.",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "O larvicida à base de Bti (Bacillus thuringiensis israelensis) é um exemplo de controle:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "genético, pois altera o mosquito macho em laboratório."
+        },
+        {
+          "letra": "B",
+          "texto": "legal, pois depende de notificação e multa ao morador."
+        },
+        {
+          "letra": "C",
+          "texto": "químico, pois usa um inseticida em forma de névoa."
+        },
+        {
+          "letra": "D",
+          "texto": "mecânico, pois elimina o recipiente onde está a água."
+        },
+        {
+          "letra": "E",
+          "texto": "biológico, pois usa uma bactéria que age contra as larvas."
+        }
+      ],
+      "gabarito": "E",
+      "explicacao": "O Bti é uma bactéria cujas toxinas matam a larva que as ingere, o que o torna um larvicida biológico. A névoa com inseticida é controle químico e mira o mosquito adulto.",
+      "aula": {
+        "titulo": "Controle biológico com Bti",
+        "texto": "No **controle biológico**, usa-se um ser vivo ou o que ele produz contra o vetor. O **Bti** é uma bactéria que, ao ser engolida pela larva, **destrói seu intestino**. É seletivo, com baixo risco para pessoas e animais quando usado na dose certa.",
+        "exemplos": []
+      },
+      "dica": "O B da sigla vem do nome de um micro-organismo.",
+      "dicaBolso": "Bti é bactéria: controle biológico.",
+      "fonte": "Diretrizes Nacionais para Prevenção e Controle das Arboviroses Urbanas: vigilância entomológica e controle vetorial, Ministério da Saúde, 2025 (bvsms.saude.gov.br).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Antes de aplicar o larvicida em um depósito de água que não pode ser vedado, o agente deve:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "pedir que o morador escolha a quantidade conforme o cheiro do produto."
+        },
+        {
+          "letra": "B",
+          "texto": "calcular a capacidade total do depósito para usar a dose certa do produto."
+        },
+        {
+          "letra": "C",
+          "texto": "esvaziar o depósito por completo e aplicar o produto na parede seca."
+        },
+        {
+          "letra": "D",
+          "texto": "misturar dois larvicidas diferentes para evitar a resistência das larvas."
+        },
+        {
+          "letra": "E",
+          "texto": "dobrar a quantidade do produto para garantir efeito por mais tempo."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "A dose do larvicida depende da capacidade total do depósito, por isso o agente faz a cubagem. Excesso de produto não aumenta a segurança, e misturar produtos por conta própria contraria a orientação técnica.",
+      "aula": {
+        "titulo": "Cubagem do depósito",
+        "texto": "**Cubagem** é o cálculo do **volume do depósito**, que define a **dose do larvicida**. O cálculo usa a **capacidade total**, não a água que está ali no dia, porque o nível muda. Para caixa retangular: comprimento x largura x altura.",
+        "exemplos": [
+          "Caixa de 1 m x 1 m x 0,5 m: 0,5 m³, ou 500 litros."
+        ],
+        "atencao": "Conta-se a capacidade total, mesmo com o depósito pela metade."
+      },
+      "dica": "O nome dessa medição é cubagem.",
+      "dicaBolso": "Primeiro a cubagem, depois a dose.",
+      "fonte": "Diretrizes Nacionais para Prevenção e Controle das Arboviroses Urbanas: vigilância entomológica e controle vetorial, Ministério da Saúde, 2025 (bvsms.saude.gov.br), item 7.1.2.",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Uma caixa de água retangular mede 2 m de comprimento, 1 m de largura e 1 m de altura. Para calcular a dose do larvicida, o agente deve considerar a capacidade de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "200 litros."
+        },
+        {
+          "letra": "B",
+          "texto": "400 litros."
+        },
+        {
+          "letra": "C",
+          "texto": "1.000 litros."
+        },
+        {
+          "letra": "D",
+          "texto": "2.000 litros."
+        },
+        {
+          "letra": "E",
+          "texto": "4.000 litros."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "O volume é 2 x 1 x 1 = 2 m³. Como cada metro cúbico equivale a 1.000 litros, a capacidade é de 2.000 litros. Os outros valores vêm de erro na multiplicação ou na conversão.",
+      "aula": {
+        "titulo": "Volume em litros",
+        "texto": "Para depósito retangular, multiplique **comprimento x largura x altura** em metros. O resultado sai em **metros cúbicos**, e cada metro cúbico tem **1.000 litros**.",
+        "exemplos": [
+          "2 m x 1 m x 1 m = 2 m³ = 2.000 litros."
+        ],
+        "macete": "Um metro cúbico, mil litros."
+      },
+      "dica": "Quantos litros cabem em um metro cúbico?",
+      "dicaBolso": "1 m³ é igual a 1.000 litros.",
+      "fonte": "Diretrizes Nacionais para Prevenção e Controle das Arboviroses Urbanas: vigilância entomológica e controle vetorial, Ministério da Saúde, 2025 (bvsms.saude.gov.br), item 7.1.2 (cubagem dos depósitos).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Segundo as diretrizes nacionais, o larvicida NÃO deve ser aplicado em:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "latas e plásticos descartáveis, que podem ser eliminados no local."
+        },
+        {
+          "letra": "B",
+          "texto": "tanque fixo de obra que não pode ser esvaziado nem coberto."
+        },
+        {
+          "letra": "C",
+          "texto": "depósito de água ao nível do solo que não pode ser vedado."
+        },
+        {
+          "letra": "D",
+          "texto": "cisterna aberta cuja vedação não é viável naquele momento."
+        },
+        {
+          "letra": "E",
+          "texto": "tambor usado para guardar água de limpeza, sem tampa possível."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "O larvicida fica para o depósito que não admite controle mecânico. Latas, plásticos e garrafas devem ser recolhidos, virados ou descartados. Também não se aplica em bebedouro de animais, aquário com peixe e utensílio de cozinha.",
+      "aula": {
+        "titulo": "Onde não usar larvicida",
+        "texto": "O larvicida é para o depósito que **não pode ser eliminado, vedado ou manejado**. Não se trata **descartável, garrafa, pratinho de planta, utensílio de cozinha, aquário com peixe, bebedouro de animal e depósito natural**, como bromélia. Nesses casos, a solução é mecânica.",
+        "exemplos": [],
+        "atencao": "Usar produto em lata vazia é gastar larvicida e deixar o criadouro no quintal."
+      },
+      "dica": "Se dá para jogar fora, não precisa de produto.",
+      "dicaBolso": "Dá para eliminar? Não use larvicida.",
+      "fonte": "Diretrizes Nacionais para Prevenção e Controle das Arboviroses Urbanas: vigilância entomológica e controle vetorial, Ministério da Saúde, 2025 (bvsms.saude.gov.br), item 7.1.2.",
+      "dificuldade": 3
+    },
+    {
+      "enunciado": "O foco da nebulização espacial com inseticida a ultrabaixo volume (UBV), conhecida como fumacê, é:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "manter o quintal protegido por vários meses seguidos."
+        },
+        {
+          "letra": "B",
+          "texto": "impedir que as larvas virem pupas na caixa de água."
+        },
+        {
+          "letra": "C",
+          "texto": "matar mosquitos adultos no bloqueio da transmissão."
+        },
+        {
+          "letra": "D",
+          "texto": "substituir a retirada dos criadouros pelos moradores."
+        },
+        {
+          "letra": "E",
+          "texto": "matar os ovos colados na parede dos recipientes."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "O UBV atinge mosquitos adultos e tem efeito passageiro. Ovos e larvas não são eliminados por essa névoa, por isso a retirada de criadouros continua indispensável.",
+      "aula": {
+        "titulo": "Para que serve o UBV",
+        "texto": "A **nebulização a UBV** usa gotas muito finas de inseticida e atinge o **mosquito adulto**. É medida **transitória**, usada no **bloqueio de transmissão** e em surtos, sempre junto com a busca e a eliminação de focos. Passou a névoa, os ovos e as larvas continuam lá.",
+        "exemplos": [],
+        "macete": "Fumacê mata quem voa, não quem nada."
+      },
+      "dica": "A gotinha suspensa no ar atinge quem está no ar.",
+      "dicaBolso": "UBV mira o mosquito adulto.",
+      "fonte": "Diretrizes Nacionais para Prevenção e Controle das Arboviroses Urbanas: vigilância entomológica e controle vetorial, Ministério da Saúde, 2025 (bvsms.saude.gov.br), item 7.1.4.",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "No bloqueio de transmissão, a busca e a eliminação de focos do mosquito devem cobrir, a partir da casa do caso notificado, um raio mínimo de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "10 metros."
+        },
+        {
+          "letra": "B",
+          "texto": "50 metros."
+        },
+        {
+          "letra": "C",
+          "texto": "150 metros."
+        },
+        {
+          "letra": "D",
+          "texto": "1.000 metros."
+        },
+        {
+          "letra": "E",
+          "texto": "5.000 metros."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "As diretrizes nacionais indicam raio mínimo de 150 m a partir do imóvel do caso, cerca de nove quarteirões. Raio de poucos metros deixaria focos próximos ativos, e quilômetros tornariam a ação inviável.",
+      "aula": {
+        "titulo": "Bloqueio de transmissão",
+        "texto": "Diante de **caso suspeito notificado**, a equipe faz o **bloqueio**: vistoria, elimina e trata focos em um raio mínimo de **150 m**, cerca de **nove quarteirões**, e aplica a nebulização espacial. Quanto mais rápida a notificação, melhor o resultado.",
+        "exemplos": [],
+        "macete": "Bloqueio: 150 metros, nove quarteirões."
+      },
+      "dica": "A área equivale a cerca de nove quarteirões em torno do caso.",
+      "dicaBolso": "Bloqueio em 150 metros.",
+      "fonte": "Diretrizes Nacionais para Prevenção e Controle das Arboviroses Urbanas: vigilância entomológica e controle vetorial, Ministério da Saúde, 2025 (bvsms.saude.gov.br), item 7.1.4.",
+      "dificuldade": 3
+    },
+    {
+      "enunciado": "São exemplos de pontos estratégicos para o controle do Aedes aegypti:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "apartamentos altos, escritórios e salas de aula."
+        },
+        {
+          "letra": "B",
+          "texto": "borracharias, ferros-velhos e cemitérios."
+        },
+        {
+          "letra": "C",
+          "texto": "praças sem árvores, avenidas e calçadas."
+        },
+        {
+          "letra": "D",
+          "texto": "farmácias, padarias e agências bancárias."
+        },
+        {
+          "letra": "E",
+          "texto": "escolas, igrejas e bibliotecas públicas."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "Ponto estratégico é o local com muitos depósitos propícios à desova, como borracharia, ferro-velho, cemitério, depósito de sucata e garagem de ônibus. Os demais locais não concentram recipientes com água acumulada.",
+      "aula": {
+        "titulo": "Pontos estratégicos",
+        "texto": "**Ponto estratégico (PE)** é o local com **grande concentração de recipientes** preferidos pela fêmea ou muito vulnerável à entrada do vetor: **borracharias, ferros-velhos, cemitérios, depósitos de sucata e de material de construção, garagens de ônibus**. Recebe visita mais frequente do que as casas.",
+        "exemplos": []
+      },
+      "dica": "Onde há muito pneu, sucata ou vaso acumulando chuva?",
+      "dicaBolso": "Muito recipiente exposto: ponto estratégico.",
+      "fonte": "Diretrizes Nacionais para Prevenção e Controle das Arboviroses Urbanas: vigilância entomológica e controle vetorial, Ministério da Saúde, 2025 (bvsms.saude.gov.br), item 7.1.3.",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "De acordo com as diretrizes nacionais, as atividades de vigilância nos pontos estratégicos devem ocorrer com periodicidade:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "anual."
+        },
+        {
+          "letra": "B",
+          "texto": "trimestral."
+        },
+        {
+          "letra": "C",
+          "texto": "semestral."
+        },
+        {
+          "letra": "D",
+          "texto": "quinzenal."
+        },
+        {
+          "letra": "E",
+          "texto": "diária."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "Como reúnem muitos criadouros, os pontos estratégicos são vistoriados a cada 15 dias. Intervalos de meses dariam tempo para várias gerações do mosquito se completarem.",
+      "aula": {
+        "titulo": "De quanto em quanto tempo visitar o PE",
+        "texto": "Nos **pontos estratégicos**, a vigilância é **quinzenal**. O ciclo do mosquito, do ovo ao adulto, leva em torno de **7 a 10 dias** em clima quente, por isso o intervalo tem de ser curto. O tratamento com produto depende da presença de focos e da norma técnica.",
+        "exemplos": [],
+        "macete": "PE: a cada quinzena."
+      },
+      "dica": "O intervalo é menor do que o das visitas comuns às casas.",
+      "dicaBolso": "Ponto estratégico: de 15 em 15 dias.",
+      "fonte": "Diretrizes Nacionais para Prevenção e Controle das Arboviroses Urbanas: vigilância entomológica e controle vetorial, Ministério da Saúde, 2025 (bvsms.saude.gov.br), item 7.1.3.",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "A ovitrampa, usada no monitoramento do Aedes, é:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "uma rede fina usada para capturar mosquitos adultos em pleno voo."
+        },
+        {
+          "letra": "B",
+          "texto": "um pedaço de pneu com água usado para contar as larvas encontradas."
+        },
+        {
+          "letra": "C",
+          "texto": "um aparelho com luz que atrai e elimina os mosquitos durante a noite."
+        },
+        {
+          "letra": "D",
+          "texto": "uma bomba de aspiração que recolhe o mosquito parado nas paredes."
+        },
+        {
+          "letra": "E",
+          "texto": "um vaso preto com água e uma palheta, onde a fêmea deposita os ovos."
+        }
+      ],
+      "gabarito": "E",
+      "explicacao": "A ovitrampa é um vaso preto de 500 mL com uma palheta de Eucatex, que coleta ovos e mostra a presença do vetor. O pedaço de pneu com água é a larvitrampa, voltada à inspeção de larvas.",
+      "aula": {
+        "titulo": "Ovitrampa",
+        "texto": "A **ovitrampa** é uma **armadilha de ovos**: um vaso **preto de 500 mL** com água e uma **palheta** áspera. A fêmea põe os ovos na palheta, que vai para o laboratório. É barata, simples e **muito sensível**, pois acusa o vetor mesmo com poucos mosquitos.",
+        "exemplos": [],
+        "macete": "Ovi vem de ovo."
+      },
+      "dica": "O começo do nome diz o que ela coleta.",
+      "dicaBolso": "Ovitrampa coleta ovos.",
+      "fonte": "Diretrizes Nacionais para Prevenção e Controle das Arboviroses Urbanas: vigilância entomológica e controle vetorial, Ministério da Saúde, 2025 (bvsms.saude.gov.br), item 5.2.1.",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Em um bairro, foram examinadas 50 ovitrampas, e 20 tinham ovos do Aedes. O Índice de Positividade de Ovitrampas (IPO) é de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "20%."
+        },
+        {
+          "letra": "B",
+          "texto": "30%."
+        },
+        {
+          "letra": "C",
+          "texto": "40%."
+        },
+        {
+          "letra": "D",
+          "texto": "50%."
+        },
+        {
+          "letra": "E",
+          "texto": "60%."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "O IPO é o número de armadilhas positivas dividido pelas examinadas, vezes 100: 20 ÷ 50 x 100 = 40%. O total de ovos não entra nesse índice; ele entra no Índice de Densidade de Ovos.",
+      "aula": {
+        "titulo": "Cálculo do IPO",
+        "texto": "O **IPO** mostra a **porcentagem de armadilhas com ovos**: positivas ÷ examinadas x 100. Já o **IDO** mostra a **média de ovos por armadilha positiva**: total de ovos ÷ armadilhas positivas. O primeiro indica espalhamento, e o segundo indica intensidade.",
+        "exemplos": [
+          "20 positivas em 50 examinadas: 40%."
+        ],
+        "macete": "P de positividade e de porcentagem."
+      },
+      "dica": "Divida as positivas pelas examinadas.",
+      "dicaBolso": "IPO: positivas ÷ examinadas x 100.",
+      "fonte": "Diretrizes Nacionais para Prevenção e Controle das Arboviroses Urbanas: vigilância entomológica e controle vetorial, Ministério da Saúde, 2025 (bvsms.saude.gov.br), item 5.2.1.3.",
+      "dificuldade": 3
+    },
+    {
+      "enunciado": "Foram recolhidos 600 ovos em 15 ovitrampas positivas, de um total de 60 examinadas. O Índice de Densidade de Ovos (IDO) é de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "4 ovos por armadilha positiva."
+        },
+        {
+          "letra": "B",
+          "texto": "10 ovos por armadilha positiva."
+        },
+        {
+          "letra": "C",
+          "texto": "15 ovos por armadilha positiva."
+        },
+        {
+          "letra": "D",
+          "texto": "40 ovos por armadilha positiva."
+        },
+        {
+          "letra": "E",
+          "texto": "60 ovos por armadilha positiva."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "O IDO divide o total de ovos pelas armadilhas positivas: 600 ÷ 15 = 40. Dividir pelas 60 examinadas daria 10, que é o Índice de Densidade Vetorial, outro indicador.",
+      "aula": {
+        "titulo": "IDO e IDV",
+        "texto": "**IDO**: ovos ÷ armadilhas **positivas**. **IDV**: ovos ÷ armadilhas **examinadas**, positivas ou não. A diferença está só no divisor, e é ali que a prova costuma armar a confusão.",
+        "exemplos": [
+          "600 ovos: IDO = 600 ÷ 15 = 40; IDV = 600 ÷ 60 = 10."
+        ],
+        "atencao": "Leia com calma qual é o divisor pedido."
+      },
+      "dica": "Use somente as armadilhas em que havia ovos.",
+      "dicaBolso": "IDO divide pelas positivas.",
+      "fonte": "Diretrizes Nacionais para Prevenção e Controle das Arboviroses Urbanas: vigilância entomológica e controle vetorial, Ministério da Saúde, 2025 (bvsms.saude.gov.br), item 5.2.1.3.",
+      "dificuldade": 3
+    },
+    {
+      "enunciado": "O Índice de Infestação Predial (IIP) expressa:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "a porcentagem de imóveis pesquisados com larvas do Aedes aegypti."
+        },
+        {
+          "letra": "B",
+          "texto": "o número de mosquitos adultos capturados em cada quarteirão."
+        },
+        {
+          "letra": "C",
+          "texto": "a quantidade média de ovos em cada armadilha instalada na rua."
+        },
+        {
+          "letra": "D",
+          "texto": "a porcentagem de moradores que já tiveram dengue no bairro."
+        },
+        {
+          "letra": "E",
+          "texto": "a proporção de casas fechadas em relação ao total de visitas."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "O IIP é o percentual de imóveis com presença de larvas entre os pesquisados. Ele não mede pessoas doentes, mosquitos adultos nem ovos; casas fechadas entram no cálculo da pendência.",
+      "aula": {
+        "titulo": "Índice de Infestação Predial",
+        "texto": "O **IIP** responde: **de cada 100 imóveis pesquisados, quantos têm larvas?** Fórmula: imóveis positivos ÷ imóveis pesquisados x 100. Mostra a **dispersão** do mosquito no território e é um dos resultados do LIRAa.",
+        "exemplos": [
+          "6 imóveis com larvas em 300 pesquisados: 2%."
+        ]
+      },
+      "dica": "Predial vem de prédio, isto é, imóvel.",
+      "dicaBolso": "IIP: imóveis com larva em cada 100.",
+      "fonte": "Diretrizes Nacionais para Prevenção e Controle das Arboviroses Urbanas: vigilância entomológica e controle vetorial, Ministério da Saúde, 2025 (bvsms.saude.gov.br), item 5.2.2.",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Em 400 imóveis pesquisados, 12 tinham larvas do Aedes aegypti, em um total de 20 recipientes positivos. O Índice de Infestação Predial e o Índice de Breteau são, respectivamente:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "3% e 5."
+        },
+        {
+          "letra": "B",
+          "texto": "3% e 12."
+        },
+        {
+          "letra": "C",
+          "texto": "5% e 3."
+        },
+        {
+          "letra": "D",
+          "texto": "6% e 5."
+        },
+        {
+          "letra": "E",
+          "texto": "12% e 20."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "O IIP é 12 ÷ 400 x 100 = 3%. O Breteau usa os recipientes positivos: 20 ÷ 400 x 100 = 5. Trocar a ordem ou usar os números sem dividir leva às respostas erradas.",
+      "aula": {
+        "titulo": "IIP e Índice de Breteau",
+        "texto": "O **IIP** conta **imóveis** positivos; o **Índice de Breteau** conta **recipientes** positivos, ambos para cada 100 imóveis pesquisados. Como um imóvel pode ter vários recipientes com larva, o Breteau é igual ou maior.",
+        "exemplos": [
+          "12 imóveis e 20 recipientes em 400 imóveis: IIP 3%, Breteau 5."
+        ],
+        "macete": "Predial conta prédio; Breteau conta balde."
+      },
+      "dica": "O primeiro conta imóveis, e o segundo conta recipientes.",
+      "dicaBolso": "IIP conta imóvel, Breteau conta recipiente.",
+      "fonte": "Diretrizes Nacionais para Prevenção e Controle das Arboviroses Urbanas: vigilância entomológica e controle vetorial, Ministério da Saúde, 2025 (bvsms.saude.gov.br), item 5.2.2.",
+      "dificuldade": 3
+    },
+    {
+      "enunciado": "No LIRAa, a classificação de risco de surto é dada ao município ou estrato com Índice de Infestação Predial:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "abaixo de 1%."
+        },
+        {
+          "letra": "B",
+          "texto": "entre 2% e 3%."
+        },
+        {
+          "letra": "C",
+          "texto": "igual a 0%."
+        },
+        {
+          "letra": "D",
+          "texto": "entre 1% e 2%."
+        },
+        {
+          "letra": "E",
+          "texto": "acima de 3,9%."
+        }
+      ],
+      "gabarito": "E",
+      "explicacao": "No LIRAa, índice abaixo de 1% é satisfatório, de 1% a 3,9% é alerta e acima de 3,9% é risco. As demais faixas citadas ficam em situação satisfatória ou de alerta.",
+      "aula": {
+        "titulo": "Faixas do LIRAa",
+        "texto": "O **LIRAa** classifica o resultado em três faixas: **menos de 1%, satisfatório**; **de 1% a 3,9%, alerta**; **mais de 3,9%, risco**. Faixa satisfatória não quer dizer que se pode parar o trabalho.",
+        "exemplos": [
+          "IIP de 2%: alerta. IIP de 4,5%: risco."
+        ],
+        "macete": "Até 1, bom; até 3,9, atenção; passou, risco."
+      },
+      "dica": "Comparada a um semáforo, a pergunta é sobre a faixa vermelha.",
+      "dicaBolso": "Passou de 3,9%: risco.",
+      "fonte": "Levantamento Rápido de Índices para Aedes aegypti (LIRAa), Ministério da Saúde, 2013 (bvsms.saude.gov.br).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "O objetivo principal do Levantamento Rápido de Índices para Aedes aegypti (LIRAa) é:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "cadastrar as famílias que precisam de acompanhamento pelo ACS."
+        },
+        {
+          "letra": "B",
+          "texto": "obter, por amostragem, índices de infestação e os criadouros mais comuns."
+        },
+        {
+          "letra": "C",
+          "texto": "capturar mosquitos adultos para identificar o sorotipo do vírus."
+        },
+        {
+          "letra": "D",
+          "texto": "visitar todos os imóveis do município e aplicar inseticida em cada um."
+        },
+        {
+          "letra": "E",
+          "texto": "contar os casos de dengue confirmados em laboratório a cada semana."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O LIRAa é um método de amostragem rápida que fornece índices de infestação e mostra os criadouros predominantes. Ele não cobre todos os imóveis, não mede casos da doença nem substitui o cadastro do ACS.",
+      "aula": {
+        "titulo": "Para que serve o LIRAa",
+        "texto": "O **LIRAa** pesquisa uma **amostra de imóveis** e entrega, de forma rápida, o **IIP, o Índice de Breteau e o tipo de criadouro** mais frequente. Com isso, o gestor decide **onde** agir e **que mensagem** levar aos moradores. Deve ser feito ao menos uma vez por ano, antes da época de maior transmissão.",
+        "exemplos": []
+      },
+      "dica": "Repare nas palavras rápido e índices.",
+      "dicaBolso": "LIRAa é amostra que orienta a ação.",
+      "fonte": "Diretrizes Nacionais para Prevenção e Controle das Arboviroses Urbanas: vigilância entomológica e controle vetorial, Ministério da Saúde, 2025 (bvsms.saude.gov.br), item 5.2.2.",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Na classificação dos criadouros usada no controle do Aedes, os pneus pertencem ao grupo dos depósitos:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "passíveis de remoção ou proteção."
+        },
+        {
+          "letra": "B",
+          "texto": "móveis, como vasos e pratinhos."
+        },
+        {
+          "letra": "C",
+          "texto": "fixos, como calhas e ralos."
+        },
+        {
+          "letra": "D",
+          "texto": "naturais, como bromélias e bambus."
+        },
+        {
+          "letra": "E",
+          "texto": "de água para consumo humano."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "Pneus são o subgrupo D1, e o lixo é o D2, ambos passíveis de remoção ou proteção. Caixa de água fica no grupo A, vaso no B, calha no C e bromélia no E.",
+      "aula": {
+        "titulo": "Grupos de criadouros",
+        "texto": "São cinco grupos. **A**: água para consumo (A1, elevado; A2, ao nível do solo). **B**: móveis, como vasos e bebedouros. **C**: fixos, como calhas, ralos e piscinas. **D**: removíveis (**D1, pneus; D2, lixo**). **E**: naturais, como bromélias e ocos de árvore.",
+        "exemplos": [],
+        "macete": "A de água; D de descarte; E de ecologia."
+      },
+      "dica": "Pneu pode ser levado embora ou guardado em local coberto.",
+      "dicaBolso": "Pneu é D1, lixo é D2.",
+      "fonte": "Diretrizes Nacionais para Prevenção e Controle das Arboviroses Urbanas: vigilância entomológica e controle vetorial, Ministério da Saúde, 2025 (bvsms.saude.gov.br), item 5.2.2.",
+      "dificuldade": 3
+    },
+    {
+      "enunciado": "Em um bairro com falta de água frequente, os moradores guardam água em tambores no chão. Nesse caso, a melhor orientação é:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "parar de guardar água, mesmo que a família fique sem ter o que beber."
+        },
+        {
+          "letra": "B",
+          "texto": "deixar os tambores abertos para que o sol elimine as larvas da água armazenada."
+        },
+        {
+          "letra": "C",
+          "texto": "usar inseticida doméstico em spray dentro da água guardada para consumo."
+        },
+        {
+          "letra": "D",
+          "texto": "manter os tambores bem tampados e lavar as paredes internas com escova e sabão."
+        },
+        {
+          "letra": "E",
+          "texto": "trocar só a água de cima, sem mexer nas paredes internas do tambor."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "Tambor vedado impede a entrada da fêmea, e a escovação retira os ovos colados na parede. Inseticida doméstico na água é perigoso, o sol não elimina as larvas e deixar a família sem água não é orientação aceitável.",
+      "aula": {
+        "titulo": "Água guardada com segurança",
+        "texto": "Onde falta água, o depósito no chão (**grupo A2**) costuma ser criadouro importante. A solução é **tampar sem frestas** e **escovar as paredes** toda semana. Se a vedação for impossível, o agente avalia o **larvicida** na dose correta.",
+        "exemplos": [],
+        "atencao": "Pano folgado ou tábua com fresta não vedam: a fêmea entra."
+      },
+      "dica": "Pense em barrar a fêmea e em remover os ovos grudados.",
+      "dicaBolso": "Tampar bem e escovar por dentro.",
+      "fonte": "Diretrizes Nacionais para Prevenção e Controle das Arboviroses Urbanas: vigilância entomológica e controle vetorial, Ministério da Saúde, 2025 (bvsms.saude.gov.br).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Durante a visita, o agente encontra larvas em um pratinho de planta. Além de eliminar a água, ele deve:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "aplicar larvicida no pratinho e voltar somente no ano seguinte."
+        },
+        {
+          "letra": "B",
+          "texto": "mostrar o foco ao morador e explicar como evitar que ele se forme de novo."
+        },
+        {
+          "letra": "C",
+          "texto": "retirar a planta do imóvel sem conversar com a família."
+        },
+        {
+          "letra": "D",
+          "texto": "anotar o foco e deixar a água no lugar até a próxima visita."
+        },
+        {
+          "letra": "E",
+          "texto": "resolver o problema em silêncio, para não constranger o dono da casa."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "A visita tem função educativa: ver a larva ajuda o morador a entender e a manter o cuidado. Pratinho não recebe larvicida, o foco não pode ser deixado e levar a planta sem conversar rompe o vínculo.",
+      "aula": {
+        "titulo": "A visita também educa",
+        "texto": "Na visita domiciliar, o agente **inspeciona, elimina o foco e orienta**. Mostrar a larva ao morador torna o risco concreto. A solução combinada com a família, como **areia até a borda** ou retirada do pratinho, dura mais do que a ação feita só pelo agente.",
+        "exemplos": [],
+        "macete": "Achou, mostrou, ensinou."
+      },
+      "dica": "O mosquito volta se o morador não mudar o hábito.",
+      "dicaBolso": "Foco eliminado e morador orientado.",
+      "fonte": "Lei nº 11.350/2006, art. 4º, § 1º, I e IV; Diretrizes Nacionais para Prevenção e Controle das Arboviroses Urbanas: vigilância entomológica e controle vetorial, Ministério da Saúde, 2025 (bvsms.saude.gov.br).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Ao chegar a uma casa para a vistoria, a primeira atitude correta do agente é:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "entrar pelo portão aberto e começar a vistoria antes de chamar alguém."
+        },
+        {
+          "letra": "B",
+          "texto": "pedir a uma criança que está sozinha que abra a porta e acompanhe a vistoria."
+        },
+        {
+          "letra": "C",
+          "texto": "pedir ao morador os documentos e o comprovante de renda da família."
+        },
+        {
+          "letra": "D",
+          "texto": "avisar que a casa será multada caso seja encontrado qualquer recipiente."
+        },
+        {
+          "letra": "E",
+          "texto": "identificar-se com crachá, explicar o motivo da visita e pedir licença para entrar."
+        }
+      ],
+      "gabarito": "E",
+      "explicacao": "O agente se apresenta, explica o trabalho e entra com autorização de um adulto. Entrar sem licença viola o domicílio, criança sozinha não deve autorizar a visita, e ameaçar o morador dificulta a colaboração.",
+      "aula": {
+        "titulo": "Abordagem na visita",
+        "texto": "A visita começa com **identificação** (uniforme e crachá), **explicação do motivo** e **pedido de licença**. O agente deve ser **acompanhado por um adulto** da casa, falar com respeito e guardar sigilo sobre o que vê.",
+        "exemplos": []
+      },
+      "dica": "Casa é lugar protegido: entra quem é autorizado.",
+      "dicaBolso": "Crachá, motivo e licença.",
+      "fonte": "Constituição Federal, art. 5º, XI (planalto.gov.br); Diretrizes Nacionais para Prevenção e Controle das Arboviroses Urbanas: vigilância entomológica e controle vetorial, Ministério da Saúde, 2025 (bvsms.saude.gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Na vistoria de um imóvel, a sequência mais indicada para não deixar nenhum ponto sem inspeção é:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "olhar apenas a caixa de água, porque nela está a maior parte dos focos."
+        },
+        {
+          "letra": "B",
+          "texto": "começar pela área externa e seguir um percurso ordenado, até vistoriar o interior."
+        },
+        {
+          "letra": "C",
+          "texto": "escolher os cômodos ao acaso, para terminar a visita mais depressa."
+        },
+        {
+          "letra": "D",
+          "texto": "começar pelos quartos e dispensar o quintal quando ele parecer limpo."
+        },
+        {
+          "letra": "E",
+          "texto": "vistoriar somente os lugares apontados pelo morador e encerrar a visita."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O percurso ordenado, começando pela parte externa e terminando no interior, reduz a chance de esquecer recipientes. Confiar só na indicação do morador ou olhar um único depósito deixa focos para trás.",
+      "aula": {
+        "titulo": "Vistoria com método",
+        "texto": "A vistoria segue **uma ordem fixa**: começa pelo **quintal e pelas laterais**, sempre no mesmo sentido, e termina **dentro da casa**. O agente olha **para cima** (calhas, caixas de água, lajes) e **para baixo** (ralos, vasos, lixo). No fim, registra tudo.",
+        "exemplos": [
+          "Calha entupida e bandeja da geladeira são focos muito esquecidos."
+        ]
+      },
+      "dica": "Método evita esquecimento.",
+      "dicaBolso": "De fora para dentro, sempre na mesma ordem.",
+      "fonte": "Diretrizes Nacionais para Prevenção e Controle das Arboviroses Urbanas: vigilância entomológica e controle vetorial, Ministério da Saúde, 2025 (bvsms.saude.gov.br).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "O agente foi a um imóvel e encontrou a casa fechada, sem ninguém. A conduta correta é:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "pular o muro e fazer a vistoria do quintal sem a presença do morador."
+        },
+        {
+          "letra": "B",
+          "texto": "retirar o imóvel do cadastro, porque casas fechadas não criam mosquitos."
+        },
+        {
+          "letra": "C",
+          "texto": "registrar a pendência e programar nova visita, em outro horário, para recuperá-la."
+        },
+        {
+          "letra": "D",
+          "texto": "pedir ao vizinho que preencha e assine a ficha da visita daquela casa."
+        },
+        {
+          "letra": "E",
+          "texto": "registrar como imóvel vistoriado, para não prejudicar a meta de produção."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "Casa fechada é pendência e precisa ser registrada e recuperada. Registrar visita que não ocorreu é falsificar dado, pular o muro é invasão e um imóvel fechado pode, sim, ter criadouros.",
+      "aula": {
+        "titulo": "Pendência e recuperação",
+        "texto": "**Pendência** é o imóvel **fechado ou recusado**, que não foi vistoriado. Ela deve ser **registrada** e **recuperada** com retorno em outro horário ou dia. Com muita pendência, focos ficam sem controle e o índice de infestação perde valor.",
+        "exemplos": [],
+        "atencao": "Visita não feita nunca pode constar como feita."
+      },
+      "dica": "O dado precisa ser verdadeiro e a casa precisa ser vista.",
+      "dicaBolso": "Casa fechada: registra e volta.",
+      "fonte": "Lei nº 11.350/2006, art. 4º, § 1º, VI e IX; Diretrizes Nacionais para Prevenção e Controle das Arboviroses Urbanas: vigilância entomológica e controle vetorial, Ministério da Saúde, 2025 (bvsms.saude.gov.br).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Ao manusear e aplicar inseticidas, o agente deve:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "guardar o produto em garrafa de refrigerante, para facilitar o transporte."
+        },
+        {
+          "letra": "B",
+          "texto": "comer e beber durante o preparo da calda, para não perder tempo."
+        },
+        {
+          "letra": "C",
+          "texto": "tirar as luvas para sentir melhor o bico do equipamento de aplicação."
+        },
+        {
+          "letra": "D",
+          "texto": "levar o uniforme usado para lavar em casa, junto com a roupa da família."
+        },
+        {
+          "letra": "E",
+          "texto": "usar os equipamentos de proteção individual indicados para aquele produto."
+        }
+      ],
+      "gabarito": "E",
+      "explicacao": "O uso do EPI indicado reduz a absorção do produto pela pele, pelos olhos e pela respiração. Comer durante o preparo, trocar a embalagem e misturar a roupa contaminada com a da família são causas conhecidas de intoxicação.",
+      "aula": {
+        "titulo": "Segurança ao usar inseticida",
+        "texto": "Inseticida entra no corpo pela **pele, pela respiração e pela boca**. Por isso o agente usa o **EPI indicado** (como luvas, óculos, respirador, botas e avental), **não come nem fuma** durante a aplicação e **lava o corpo** ao terminar. O produto fica sempre na **embalagem original**.",
+        "exemplos": [],
+        "atencao": "Produto químico em garrafa de bebida é causa de intoxicação em crianças."
+      },
+      "dica": "O que protege pele, olhos e pulmões?",
+      "dicaBolso": "Inseticida só com o EPI certo.",
+      "fonte": "Lei nº 11.350/2006, art. 4º-B; NR-6 (gov.br/trabalho-e-emprego).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Segundo a Lei nº 11.350/2006, na execução das atividades dos agentes de combate às endemias devem ser observadas as ações de segurança e saúde do trabalhador, com destaque para:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "o trabalho sempre em dupla e a proibição de visitas rurais."
+        },
+        {
+          "letra": "B",
+          "texto": "o rodízio mensal de bairros e a troca anual de município."
+        },
+        {
+          "letra": "C",
+          "texto": "a dispensa do trabalho de campo durante os meses de verão."
+        },
+        {
+          "letra": "D",
+          "texto": "o uso de EPI e a realização dos exames de saúde ocupacional."
+        },
+        {
+          "letra": "E",
+          "texto": "a compra do próprio uniforme e o custeio do transporte."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "O art. 4º-B da lei cita de forma expressa o uso de equipamentos de proteção individual e os exames de saúde ocupacional. Uniforme e transporte por conta do agente, rodízio e dispensa no verão não estão na lei.",
+      "aula": {
+        "titulo": "Proteção do agente na lei",
+        "texto": "O **art. 4º-B** da Lei nº 11.350/2006 manda observar a **segurança e a saúde do trabalhador**, \"notadamente\" o **uso de EPI** e os **exames de saúde ocupacional**. A locomoção para o serviço é responsabilidade do ente a que o agente está vinculado (art. 9º-H).",
+        "exemplos": [],
+        "macete": "4º-B: B de blindagem do agente."
+      },
+      "dica": "Pense em proteção no corpo e acompanhamento médico.",
+      "dicaBolso": "Lei manda: EPI e exame ocupacional.",
+      "fonte": "Lei nº 11.350/2006, art. 4º-B (planalto.gov.br).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Quanto às tecnologias complementares de controle vetorial, a estação disseminadora de larvicida (EDL) funciona porque:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "a fêmea pousa na armadilha e leva partículas de larvicida para outros criadouros."
+        },
+        {
+          "letra": "B",
+          "texto": "o recipiente guarda peixes que comem as larvas e são levados para outras casas."
+        },
+        {
+          "letra": "C",
+          "texto": "o aparelho solta inseticida na rua em horários marcados para matar os adultos."
+        },
+        {
+          "letra": "D",
+          "texto": "a bactéria Wolbachia é espalhada pelo vento e elimina os ovos nos quintais."
+        },
+        {
+          "letra": "E",
+          "texto": "a armadilha libera machos estéreis que impedem o nascimento de novos mosquitos."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "Na EDL, a própria fêmea se contamina com o pó do larvicida e o espalha ao visitar outros depósitos. Machos estéreis são outra técnica, e a Wolbachia é uma bactéria presente em mosquitos liberados, não levada pelo vento.",
+      "aula": {
+        "titulo": "Estação disseminadora de larvicida",
+        "texto": "Na **EDL**, o pó de larvicida gruda no corpo da fêmea. Como ela põe ovos em **vários recipientes**, acaba levando o produto até **criadouros escondidos**, que o agente não alcança. Outras tecnologias são a **borrifação residual dentro de imóveis**, o método **Wolbachia** e o **inseto estéril**.",
+        "exemplos": [],
+        "macete": "Na EDL, o mosquito trabalha para o agente."
+      },
+      "dica": "Disseminar é espalhar: quem faz o transporte?",
+      "dicaBolso": "A fêmea leva o larvicida até o foco.",
+      "fonte": "Diretrizes Nacionais para Prevenção e Controle das Arboviroses Urbanas: vigilância entomológica e controle vetorial, Ministério da Saúde, 2025 (bvsms.saude.gov.br), item 7.2.2.2.",
+      "dificuldade": 3
+    },
+    {
+      "enunciado": "No método Wolbachia, os mosquitos Aedes aegypti liberados no ambiente:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "são machos irradiados que não conseguem gerar descendentes viáveis."
+        },
+        {
+          "letra": "B",
+          "texto": "recebem a vacina da dengue e passam a imunizar as pessoas picadas."
+        },
+        {
+          "letra": "C",
+          "texto": "recebem uma dose de inseticida para contaminar os outros mosquitos."
+        },
+        {
+          "letra": "D",
+          "texto": "comem as larvas de outros mosquitos e limpam os recipientes com água."
+        },
+        {
+          "letra": "E",
+          "texto": "têm uma bactéria que dificulta o desenvolvimento dos vírus dentro do inseto."
+        }
+      ],
+      "gabarito": "E",
+      "explicacao": "A Wolbachia é uma bactéria que, presente no Aedes aegypti, reduz a capacidade de o vírus se multiplicar nele. Machos irradiados pertencem à técnica do inseto estéril, e nenhum mosquito vacina pessoas.",
+      "aula": {
+        "titulo": "Método Wolbachia",
+        "texto": "A **Wolbachia** é uma bactéria comum em muitos insetos, mas não no Aedes aegypti. Quando introduzida nele, **reduz a transmissão** de dengue, Zika e chikungunya. Ela passa da **fêmea para os filhotes**, e aos poucos a população local fica com a bactéria. Continua sendo preciso eliminar criadouros.",
+        "exemplos": [],
+        "atencao": "O mosquito continua picando; o que cai é a transmissão do vírus."
+      },
+      "dica": "O efeito é sobre a transmissão, não sobre a picada.",
+      "dicaBolso": "Wolbachia atrapalha o vírus no mosquito.",
+      "fonte": "Diretrizes Nacionais para Prevenção e Controle das Arboviroses Urbanas: vigilância entomológica e controle vetorial, Ministério da Saúde, 2025 (bvsms.saude.gov.br), item 7.2.2.4.",
+      "dificuldade": 3
+    },
+    {
+      "enunciado": "O Aedes albopictus, encontrado em grande parte do Brasil, diferencia-se do Aedes aegypti por:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "não ter fase de larva nem de pupa durante o desenvolvimento."
+        },
+        {
+          "letra": "B",
+          "texto": "ter corpo claro e picar somente durante a madrugada."
+        },
+        {
+          "letra": "C",
+          "texto": "ser mais comum no peridomicílio e em ambientes com vegetação."
+        },
+        {
+          "letra": "D",
+          "texto": "pôr ovos no solo seco, sem relação com recipientes com água."
+        },
+        {
+          "letra": "E",
+          "texto": "viver apenas dentro de casas, sem presença em quintais e matas."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "O Aedes albopictus prefere o peridomicílio e locais com vegetação, enquanto o Aedes aegypti é mais ligado ao interior das casas. Os dois têm as mesmas quatro fases de vida e usam recipientes com água.",
+      "aula": {
+        "titulo": "Aedes albopictus",
+        "texto": "O **Aedes albopictus** é parecido com o aegypti, mas tem **uma única faixa branca no dorso** e é mais encontrado **fora da casa**, em áreas com plantas e ambientes naturais. No Brasil, o principal vetor das arboviroses urbanas é o **aegypti**, mas o albopictus não pode ser ignorado pelo controle.",
+        "exemplos": [],
+        "macete": "Aegypti em casa; albopictus no mato."
+      },
+      "dica": "O segundo mosquito gosta mais de plantas.",
+      "dicaBolso": "Albopictus: peridomicílio e vegetação.",
+      "fonte": "Guia de Vigilância em Saúde, volume 2, 6ª edição revisada, Ministério da Saúde, 2024 (bvsms.saude.gov.br).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Analise as afirmativas sobre a desova do Aedes aegypti.\nI. A fêmea costuma distribuir os ovos de uma mesma postura em vários recipientes.\nII. Os ovos são colados na parede do recipiente, próximos à linha da água.\nIII. O mosquito se reproduz apenas em água suja e com mau cheiro.\nEstá correto o que se afirma em:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "I, apenas."
+        },
+        {
+          "letra": "B",
+          "texto": "III, apenas."
+        },
+        {
+          "letra": "C",
+          "texto": "I e II, apenas."
+        },
+        {
+          "letra": "D",
+          "texto": "II e III, apenas."
+        },
+        {
+          "letra": "E",
+          "texto": "I, II e III."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "As afirmativas I e II estão certas: a fêmea espalha a postura e cola os ovos na parede, junto à água. A III erra, porque o mosquito prefere água limpa e parada, embora também use água com matéria orgânica.",
+      "aula": {
+        "titulo": "Desova em vários recipientes",
+        "texto": "A fêmea do Aedes **não põe todos os ovos no mesmo lugar**: ela os distribui em **vários recipientes** e os cola na **parede, junto à água**. Prefere água **limpa e parada**, mas se adapta a outras. Por isso, eliminar um único foco quase nunca resolve.",
+        "exemplos": [],
+        "atencao": "\"Só em água limpa\" também está errado: é preferência, não regra."
+      },
+      "dica": "Desconfie da palavra apenas na terceira afirmativa.",
+      "dicaBolso": "Uma postura, vários recipientes.",
+      "fonte": "Diretrizes Nacionais para Prevenção e Controle das Arboviroses Urbanas: vigilância entomológica e controle vetorial, Ministério da Saúde, 2025 (bvsms.saude.gov.br).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "A febre do Oropouche, arbovirose em expansão no Brasil, tem como principal transmissor:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "o maruim, inseto muito pequeno também chamado de mosquito-pólvora."
+        },
+        {
+          "letra": "B",
+          "texto": "o rato-preto, que contamina com a urina os alimentos mal guardados."
+        },
+        {
+          "letra": "C",
+          "texto": "o caramujo de água doce, encontrado em córregos, valas e represas."
+        },
+        {
+          "letra": "D",
+          "texto": "o carrapato-estrela, encontrado em pastos e em áreas com capivaras."
+        },
+        {
+          "letra": "E",
+          "texto": "o barbeiro, inseto que vive em frestas de paredes de barro e pica à noite."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "O vírus Oropouche é transmitido sobretudo pelo maruim (Culicoides paraensis). O barbeiro se liga à doença de Chagas, o carrapato-estrela à febre maculosa, o caramujo à esquistossomose e o rato à leptospirose.",
+      "aula": {
+        "titulo": "Febre do Oropouche",
+        "texto": "A **febre do Oropouche** tem sintomas parecidos com os da dengue, mas o principal vetor é o **maruim** (Culicoides paraensis), inseto minúsculo que se cria em **locais úmidos com matéria orgânica**, como folhas e cascas em decomposição. Por isso o quintal limpo, sem restos de plantas, faz diferença.",
+        "exemplos": [],
+        "atencao": "Aqui o alvo não é só a água parada: é também o material orgânico úmido."
+      },
+      "dica": "O inseto é tão pequeno que passa pela malha de muitos mosquiteiros.",
+      "dicaBolso": "Oropouche: quem pica é o maruim.",
+      "fonte": "Febre do Oropouche, Saúde de A a Z, Ministério da Saúde (gov.br/saude).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Na Lista Nacional de Notificação Compulsória, a comunicação em até 24 horas é exigida para:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "os casos de dengue com exame positivo, com dispensa dos suspeitos."
+        },
+        {
+          "letra": "B",
+          "texto": "todo caso de dengue, enquanto os óbitos têm notificação semanal."
+        },
+        {
+          "letra": "C",
+          "texto": "os casos de dengue em crianças, com dispensa para os casos em adultos."
+        },
+        {
+          "letra": "D",
+          "texto": "o óbito suspeito de dengue, enquanto os casos têm notificação semanal."
+        },
+        {
+          "letra": "E",
+          "texto": "os imóveis com larvas do Aedes, com dispensa para os casos da doença."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "A lista separa as duas situações: casos de dengue têm notificação semanal, e óbitos têm notificação imediata, em até 24 horas. A suspeita já basta para notificar, sem esperar exame e sem distinção por idade.",
+      "aula": {
+        "titulo": "Notificação da dengue",
+        "texto": "A **dengue** é de notificação compulsória. **Casos** são notificados **semanalmente**; **óbitos**, de forma **imediata (até 24 horas)**. Basta a **suspeita**: esperar o resultado do exame atrasa o bloqueio de transmissão.",
+        "exemplos": [],
+        "macete": "Caso, semana; óbito, na hora."
+      },
+      "dica": "A situação mais grave é a mais urgente.",
+      "dicaBolso": "Óbito por dengue: avisar em 24 horas.",
+      "fonte": "Lista Nacional de Notificação Compulsória, Portaria de Consolidação GM/MS nº 4/2017, Anexo V, com a redação da Portaria GM/MS nº 11.211/2026.",
+      "dificuldade": 3
+    }
+  ]
+}

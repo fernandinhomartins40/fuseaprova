@@ -1,0 +1,1674 @@
+{
+ "assunto": "bib-contabil-mcasp-demonstracoes",
+ "nome": "Contabilidade pública: MCASP, PCASP e balanços",
+ "cargos": "todos",
+ "status": "rascunho",
+ "origem": "autoral",
+ "questoes": [
+  {
+   "enunciado": "No Plano de Contas Aplicado ao Setor Público (PCASP), a classe 3 reúne as contas de:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "passivo e patrimônio líquido."
+    },
+    {
+     "letra": "B",
+     "texto": "variações patrimoniais aumentativas."
+    },
+    {
+     "letra": "C",
+     "texto": "controles da execução do orçamento."
+    },
+    {
+     "letra": "D",
+     "texto": "controles devedores."
+    },
+    {
+     "letra": "E",
+     "texto": "variações patrimoniais diminutivas."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "A classe 3 é a das variações patrimoniais diminutivas (VPD). As aumentativas ficam na classe 4, o passivo e o patrimônio líquido na classe 2, os controles devedores na classe 7 e a execução do orçamento na classe 6.",
+   "aula": {
+    "titulo": "Classes do PCASP",
+    "texto": "O PCASP tem **oito classes**, numeradas de 1 a 8. As quatro primeiras contam a história do **patrimônio**, o par seguinte trata do **orçamento** e o último par reúne os **controles**.",
+    "exemplos": [],
+    "macete": "Ímpar é devedora, par é credora: 1, 3, 5 e 7 contra 2, 4, 6 e 8."
+   },
+   "dica": "Lembre que as classes ímpares têm saldo devedor, como as despesas na contabilidade geral.",
+   "dicaBolso": "PCASP: classe 3 é VPD e classe 4 é VPA.",
+   "fonte": "MCASP, 11ª edição, Parte IV (PCASP)",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "As contas das classes 5 e 6 do PCASP registram informações de natureza:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "de compensação ativa."
+    },
+    {
+     "letra": "B",
+     "texto": "patrimonial."
+    },
+    {
+     "letra": "C",
+     "texto": "exclusivamente financeira."
+    },
+    {
+     "letra": "D",
+     "texto": "orçamentária."
+    },
+    {
+     "letra": "E",
+     "texto": "de controle."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "As classes 5 e 6 guardam a aprovação e a execução do planejamento e do orçamento, portanto a natureza é orçamentária. A patrimonial está nas classes 1 a 4 e a de controle nas classes 7 e 8.",
+   "aula": {
+    "titulo": "Natureza da informação",
+    "texto": "O PCASP separa os registros em **três naturezas de informação**. Um lançamento deve debitar e creditar contas da **mesma natureza**, o que mantém cada conjunto equilibrado.",
+    "exemplos": [],
+    "macete": "POC em ordem: Patrimonial (1 a 4), Orçamentária (5 e 6), Controle (7 e 8)."
+   },
+   "dica": "Pense em qual par de classes acompanha a lei orçamentária desde a aprovação.",
+   "dicaBolso": "1 a 4 patrimônio, 5 e 6 orçamento, 7 e 8 controle.",
+   "fonte": "MCASP, 11ª edição, Parte IV (PCASP)",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Sobre a lógica de registro do PCASP, assinale a alternativa correta.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Um lançamento fecha o débito e o crédito dentro de contas da mesma natureza de informação."
+    },
+    {
+     "letra": "B",
+     "texto": "Um lançamento pode debitar conta patrimonial e creditar conta orçamentária, se os valores forem iguais."
+    },
+    {
+     "letra": "C",
+     "texto": "Cada fato administrativo deve gerar obrigatoriamente registros nas três naturezas de informação."
+    },
+    {
+     "letra": "D",
+     "texto": "As contas de controle dispensam o uso de partidas dobradas, pois não afetam o patrimônio."
+    },
+    {
+     "letra": "E",
+     "texto": "As contas orçamentárias são encerradas contra o resultado patrimonial do exercício."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "Cada conjunto (patrimonial, orçamentário e de controle) é fechado em si, com débito e crédito na mesma natureza. Todas as contas seguem partidas dobradas, e há fatos que só geram registro em uma natureza, como a depreciação, que é apenas patrimonial.",
+   "aula": {
+    "titulo": "Lançamentos e naturezas",
+    "texto": "Um mesmo fato pode gerar **vários lançamentos**, um em cada natureza afetada. A arrecadação de uma receita, por exemplo, mexe no caixa, na execução da receita e no controle das disponibilidades por destinação.",
+    "exemplos": [],
+    "atencao": "Nem todo fato patrimonial passa pelo orçamento, e nem todo ato orçamentário muda o patrimônio na hora."
+   },
+   "dica": "Imagine três livros separados: o que entra em um deles precisa fechar ali mesmo.",
+   "dicaBolso": "Débito e crédito ficam na mesma natureza de informação.",
+   "fonte": "MCASP, 11ª edição, Parte IV (PCASP)",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "A conta contábil do PCASP é formada por níveis de desdobramento. O quinto nível, chamado subtítulo, serve para:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "indicar a fonte de recursos que financiou a despesa."
+    },
+    {
+     "letra": "B",
+     "texto": "permitir a consolidação das contas, separando os saldos internos e entre entes."
+    },
+    {
+     "letra": "C",
+     "texto": "identificar o credor ou o devedor de cada lançamento."
+    },
+    {
+     "letra": "D",
+     "texto": "mostrar a função e a subfunção de governo da despesa."
+    },
+    {
+     "letra": "E",
+     "texto": "informar se a conta tem saldo devedor ou credor."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "O quinto nível traz dígitos próprios para consolidação, intra orçamento e inter orçamento (União, Estado e Município), o que evita contar duas vezes as transações recíprocas. Fonte de recursos, função e credor são informações de outros classificadores ou de contas correntes.",
+   "aula": {
+    "titulo": "Níveis da conta contábil",
+    "texto": "A conta do PCASP tem **sete níveis**: classe, grupo, subgrupo, título, subtítulo, item e subitem. Os primeiros são padronizados para todo o país, e cada ente detalha a partir do nível permitido.",
+    "exemplos": [],
+    "macete": "Cla-Gru-Sub-Tí-Subtí-It-Subit: sete níveis."
+   },
+   "dica": "Pense no que é preciso para somar os balanços de todos os entes sem duplicar valores.",
+   "dicaBolso": "Quinto nível do PCASP = consolidação das contas.",
+   "fonte": "MCASP, 11ª edição, Parte IV (PCASP)",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "A demonstração que evidencia as alterações ocorridas no patrimônio e indica o resultado patrimonial do exercício é:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "a Demonstração dos Fluxos de Caixa."
+    },
+    {
+     "letra": "B",
+     "texto": "o Balanço Patrimonial."
+    },
+    {
+     "letra": "C",
+     "texto": "a Demonstração das Variações Patrimoniais."
+    },
+    {
+     "letra": "D",
+     "texto": "o Balanço Orçamentário."
+    },
+    {
+     "letra": "E",
+     "texto": "o Balanço Financeiro."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "O art. 104 da Lei 4.320 atribui essa função à Demonstração das Variações Patrimoniais (DVP). O Balanço Orçamentário compara previsto e realizado, o Financeiro mostra ingressos e dispêndios, e o Patrimonial retrata a posição de bens, direitos e obrigações.",
+   "aula": {
+    "titulo": "Demonstração das Variações Patrimoniais",
+    "texto": "Cada peça contábil responde a uma pergunta diferente. Umas mostram a **posição em uma data**, como uma fotografia, e outras mostram o **movimento do ano**, como um filme.",
+    "exemplos": [],
+    "atencao": "O resultado patrimonial não é lucro: no setor público ele não mede o bom desempenho do serviço."
+   },
+   "dica": "Procure o demonstrativo que funciona como a DRE das empresas.",
+   "dicaBolso": "DVP mostra VPA, VPD e o resultado patrimonial.",
+   "fonte": "MCASP, 11ª edição, Parte V (DCASP); Lei nº 4.320/1964, art. 104 (planalto.gov.br)",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Segundo a Lei nº 4.320/1964, o Balanço Orçamentário demonstra:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "as alterações do patrimônio e o resultado patrimonial do exercício."
+    },
+    {
+     "letra": "B",
+     "texto": "os bens, os direitos e as obrigações da entidade pública."
+    },
+    {
+     "letra": "C",
+     "texto": "a dívida fundada interna e externa contraída no exercício."
+    },
+    {
+     "letra": "D",
+     "texto": "as receitas e despesas previstas em confronto com as realizadas."
+    },
+    {
+     "letra": "E",
+     "texto": "as receitas e despesas orçamentárias e os recebimentos extraorçamentários."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "O art. 102 define o Balanço Orçamentário como o confronto entre o previsto e o realizado. Bens, direitos e obrigações estão no Balanço Patrimonial, e os recebimentos extraorçamentários aparecem no Balanço Financeiro.",
+   "aula": {
+    "titulo": "Balanço Orçamentário",
+    "texto": "A Lei 4.320 descreve, nos **arts. 102 a 105**, o que cada balanço precisa mostrar. O nome do balanço já dá a pista do seu conteúdo: orçamento, finanças, variações e patrimônio.",
+    "exemplos": [],
+    "macete": "Orçamentário = plano x realidade."
+   },
+   "dica": "Um orçamento é um plano: o que faz sentido comparar com ele?",
+   "dicaBolso": "Balanço Orçamentário: previsto x realizado.",
+   "fonte": "Lei nº 4.320/1964, art. 102 (planalto.gov.br)",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "O demonstrativo que apresenta a receita e a despesa orçamentárias, os recebimentos e pagamentos extraorçamentários e os saldos em espécie do exercício anterior e do seguinte é o:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Balanço Financeiro."
+    },
+    {
+     "letra": "B",
+     "texto": "Relatório de Gestão Fiscal."
+    },
+    {
+     "letra": "C",
+     "texto": "Quadro da Dívida Fundada."
+    },
+    {
+     "letra": "D",
+     "texto": "Balanço Patrimonial."
+    },
+    {
+     "letra": "E",
+     "texto": "Balanço Orçamentário."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "O art. 103 da Lei 4.320 descreve exatamente o Balanço Financeiro, que parte do saldo inicial de caixa e chega ao saldo final. O Orçamentário não traz fatos extraorçamentários, e o Patrimonial mostra a posição dos elementos do patrimônio.",
+   "aula": {
+    "titulo": "Balanço Financeiro",
+    "texto": "O dinheiro que passa pelo caixa público nem sempre pertence ao orçamento. **Cauções** e **retenções** são ingressos extraorçamentários, porque o ente apenas guarda valores de terceiros.",
+    "exemplos": [],
+    "atencao": "Extraorçamentário não quer dizer irregular: é só o recurso que não pertence ao ente."
+   },
+   "dica": "Saldo em espécie no começo e no fim lembra o extrato de uma conta bancária.",
+   "dicaBolso": "Saldo inicial, entradas, saídas e saldo final: Balanço Financeiro.",
+   "fonte": "Lei nº 4.320/1964, art. 103 (planalto.gov.br)",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "No Balanço Financeiro, os restos a pagar inscritos no exercício são computados na receita extraorçamentária para:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "demonstrar que a despesa foi cancelada antes do fim do exercício."
+    },
+    {
+     "letra": "B",
+     "texto": "compensar sua inclusão na despesa orçamentária, pois ainda não foram pagos."
+    },
+    {
+     "letra": "C",
+     "texto": "registrar a entrada de dinheiro obtida com operação de crédito."
+    },
+    {
+     "letra": "D",
+     "texto": "reduzir a despesa orçamentária empenhada que aparece no balanço."
+    },
+    {
+     "letra": "E",
+     "texto": "aumentar o superávit financeiro apurado no Balanço Patrimonial."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "A despesa orçamentária entra no balanço pelo valor empenhado, mesmo a parte que não saiu do caixa. Para o saldo final fechar, o parágrafo único do art. 103 manda somar os restos a pagar do exercício do lado dos ingressos. Não há cancelamento, empréstimo nem entrada real de dinheiro.",
+   "aula": {
+    "titulo": "Restos a pagar no Balanço Financeiro",
+    "texto": "O Balanço Financeiro combina **despesa empenhada** com **saldo de caixa**, que são conceitos diferentes. Por isso, aparecem ajustes extraorçamentários de um lado e do outro para que a conta feche.",
+    "exemplos": [],
+    "atencao": "O pagamento de restos a pagar de anos anteriores faz o caminho inverso: é dispêndio extraorçamentário."
+   },
+   "dica": "Se a despesa foi contada inteira, mas parte não saiu do caixa, o que falta para a conta fechar?",
+   "dicaBolso": "RP inscrito = ingresso extra; RP pago = dispêndio extra.",
+   "fonte": "Lei nº 4.320/1964, art. 103, parágrafo único (planalto.gov.br)",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "De acordo com a Lei nº 4.320/1964, o ativo financeiro compreende:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "os bens, créditos e valores cuja mobilização ou alienação dependa de autorização legislativa."
+    },
+    {
+     "letra": "B",
+     "texto": "os compromissos exigíveis cujo pagamento independa de autorização orçamentária."
+    },
+    {
+     "letra": "C",
+     "texto": "os créditos e valores realizáveis independentemente de autorização orçamentária e os valores numerários."
+    },
+    {
+     "letra": "D",
+     "texto": "os valores e obrigações de terceiros que possam, no futuro, afetar o patrimônio."
+    },
+    {
+     "letra": "E",
+     "texto": "os bens móveis e imóveis de uso especial registrados no patrimônio da entidade."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "O §1º do art. 105 define o ativo financeiro pela independência de autorização orçamentária, incluindo o dinheiro. O que depende de autorização legislativa é ativo permanente; os compromissos exigíveis são passivo financeiro; e as situações que podem afetar o patrimônio ficam nas contas de compensação.",
+   "aula": {
+    "titulo": "Ativo financeiro e permanente",
+    "texto": "A Lei 4.320 separa os elementos em **financeiros** e **permanentes**. O critério é a **autorização orçamentária**, e não o prazo de realização usado na classificação em circulante e não circulante.",
+    "exemplos": [],
+    "atencao": "Circulante e financeiro não são sinônimos: os critérios são diferentes."
+   },
+   "dica": "Pergunte: para usar ou realizar esse valor é preciso passar pelo orçamento?",
+   "dicaBolso": "Financeiro independe do orçamento; permanente depende de autorização.",
+   "fonte": "Lei nº 4.320/1964, art. 105 (planalto.gov.br)",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Em 31 de dezembro, o balanço de uma autarquia mostrou ativo financeiro de R$ 900.000, ativo permanente de R$ 4.000.000, passivo financeiro de R$ 650.000 e passivo permanente de R$ 1.200.000. Não havia créditos adicionais transferidos nem operações de crédito vinculadas. O superávit financeiro foi de:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "R$ 3.050.000."
+    },
+    {
+     "letra": "B",
+     "texto": "R$ 2.800.000."
+    },
+    {
+     "letra": "C",
+     "texto": "R$ 900.000."
+    },
+    {
+     "letra": "D",
+     "texto": "R$ 3.350.000."
+    },
+    {
+     "letra": "E",
+     "texto": "R$ 250.000."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "O superávit financeiro é a diferença positiva entre ativo financeiro e passivo financeiro: 900.000 − 650.000 = 250.000. Os itens permanentes não entram nessa conta, por isso os valores que usam 4.000.000 ou 1.200.000 estão errados.",
+   "aula": {
+    "titulo": "Cálculo do superávit financeiro",
+    "texto": "O **superávit financeiro** é apurado no **Balanço Patrimonial** do exercício anterior e mostra quanto sobrou de recursos financeiros livres de compromissos. Ele pode servir de fonte para abrir créditos adicionais.",
+    "exemplos": [],
+    "atencao": "Não confunda com superávit orçamentário, que compara receita e despesa do ano."
+   },
+   "dica": "Use apenas os dois itens que têm a palavra \"financeiro\" no nome.",
+   "dicaBolso": "Superávit financeiro = ativo financeiro menos passivo financeiro.",
+   "fonte": "Lei nº 4.320/1964, art. 43, §2º, e art. 105 (planalto.gov.br)",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Para o reconhecimento das variações patrimoniais, o MCASP adota o regime de:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "competência, com registro no momento do fato gerador."
+    },
+    {
+     "letra": "B",
+     "texto": "gestão, com registro quando o credor é notificado."
+    },
+    {
+     "letra": "C",
+     "texto": "caixa, com registro no recebimento ou no pagamento."
+    },
+    {
+     "letra": "D",
+     "texto": "exercício, com registro sempre em 31 de dezembro."
+    },
+    {
+     "letra": "E",
+     "texto": "empenho, com registro na reserva da dotação."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "Na ótica patrimonial vale a competência: o efeito é reconhecido quando o fato ocorre, haja ou não movimento de dinheiro. O recebimento e o empenho interessam ao regime orçamentário da Lei 4.320, que não define o momento da variação patrimonial.",
+   "aula": {
+    "titulo": "Regime das variações patrimoniais",
+    "texto": "No setor público convivem duas óticas. A **orçamentária** segue a Lei 4.320, com receitas arrecadadas e despesas empenhadas. A **patrimonial** segue as normas contábeis e olha para o **fato gerador**.",
+    "exemplos": [],
+    "macete": "Orçamento olha a lei; patrimônio olha o fato."
+   },
+   "dica": "É o mesmo regime usado na contabilidade das empresas.",
+   "dicaBolso": "Variação patrimonial se reconhece por competência.",
+   "fonte": "MCASP, 11ª edição, Parte II (PCP)",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Um município lançou o IPTU do ano em janeiro, e os contribuintes pagarão em março. Pela ótica patrimonial, no momento do lançamento deve-se:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "debitar créditos tributários a receber e creditar passivo por tributo antecipado."
+    },
+    {
+     "letra": "B",
+     "texto": "debitar caixa e equivalentes de caixa e creditar receita orçamentária corrente."
+    },
+    {
+     "letra": "C",
+     "texto": "debitar créditos tributários a receber e creditar variação patrimonial aumentativa."
+    },
+    {
+     "letra": "D",
+     "texto": "debitar variação patrimonial diminutiva e creditar créditos tributários a receber."
+    },
+    {
+     "letra": "E",
+     "texto": "aguardar o pagamento, pois antes dele não existe nenhum registro patrimonial."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "Com o lançamento, o ente passa a ter um direito a receber, o que aumenta o ativo e o resultado. O caixa só é debitado em março, quando o direito é baixado. Não há passivo, pois o imposto já pertence ao município.",
+   "aula": {
+    "titulo": "Reconhecimento do crédito tributário",
+    "texto": "O **tributo** nasce para a contabilidade patrimonial antes de virar dinheiro. Quando o contribuinte paga, ocorre apenas a **troca de um ativo por outro**, e é nessa hora que a receita orçamentária é reconhecida.",
+    "exemplos": [],
+    "atencao": "Receita orçamentária (arrecadação) e VPA (fato gerador) podem ocorrer em meses diferentes."
+   },
+   "dica": "Antes de receber, o município já tem alguma coisa contra o contribuinte?",
+   "dicaBolso": "Lançou o IPTU: nasce o crédito a receber e a VPA.",
+   "fonte": "MCASP, 11ª edição, Parte II (PCP) e Parte III",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Uma receita orçamentária é considerada não efetiva quando:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "o recurso pertence a terceiros e terá de ser devolvido."
+    },
+    {
+     "letra": "B",
+     "texto": "a entrada do recurso não altera a situação líquida patrimonial."
+    },
+    {
+     "letra": "C",
+     "texto": "o contribuinte paga o tributo com multa e juros de mora."
+    },
+    {
+     "letra": "D",
+     "texto": "o valor arrecadado fica abaixo do previsto na lei orçamentária."
+    },
+    {
+     "letra": "E",
+     "texto": "a arrecadação ocorre depois do encerramento do exercício."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "Receita não efetiva decorre de fato permutativo: entra dinheiro, mas sai um bem ou nasce uma dívida de igual valor, como na operação de crédito. Arrecadar menos que o previsto é frustração de receita, e recurso de terceiros é ingresso extraorçamentário.",
+   "aula": {
+    "titulo": "Receita orçamentária sem efeito no resultado",
+    "texto": "A classificação em **efetiva** e **não efetiva** olha para o **patrimônio líquido**. Impostos costumam aumentar a riqueza do ente; empréstimos, não, porque trazem junto uma obrigação.",
+    "exemplos": [],
+    "macete": "Efetiva mexe no PL; não efetiva só troca."
+   },
+   "dica": "Pense no que acontece com o patrimônio líquido quando o ente toma um empréstimo.",
+   "dicaBolso": "Não efetiva = troca, sem mudar o patrimônio líquido.",
+   "fonte": "MCASP, 11ª edição, Parte II (PCP)",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Assinale o exemplo de despesa orçamentária não efetiva, isto é, que não diminui a situação líquida patrimonial no momento da execução.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Pagamento da folha dos servidores do mês."
+    },
+    {
+     "letra": "B",
+     "texto": "Concessão de subvenção social a uma entidade."
+    },
+    {
+     "letra": "C",
+     "texto": "Pagamento de juros da dívida fundada."
+    },
+    {
+     "letra": "D",
+     "texto": "Contratação de serviço de limpeza do mês."
+    },
+    {
+     "letra": "E",
+     "texto": "Aquisição à vista de um veículo para a frota."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "Na compra do veículo sai dinheiro e entra um bem de igual valor, portanto ocorre um fato permutativo. Folha, juros, serviço de limpeza e subvenção consomem recursos sem entrada de ativo, o que reduz o patrimônio líquido.",
+   "aula": {
+    "titulo": "Despesa orçamentária não efetiva",
+    "texto": "A despesa **efetiva** reduz o patrimônio líquido, e a **não efetiva** apenas o recompõe, com troca entre caixa e outro elemento. Em geral, as despesas de capital são não efetivas, mas há exceções, como as transferências de capital.",
+    "exemplos": [],
+    "atencao": "Amortizar o principal da dívida também é não efetiva: sai caixa e cai o passivo."
+   },
+   "dica": "Procure o gasto em que o ente fica com um bem no lugar do dinheiro.",
+   "dicaBolso": "Comprou bem permanente: troca caixa por imobilizado.",
+   "fonte": "MCASP, 11ª edição, Partes I e II",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "No mês, um ente registrou: lançamento de impostos de R$ 500.000 (R$ 300.000 já recebidos); folha de pessoal do mês de R$ 280.000, ainda não paga; depreciação de R$ 20.000; contratação de empréstimo de R$ 100.000; e compra de computadores por R$ 40.000. O resultado patrimonial do mês foi de:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "R$ 80.000."
+    },
+    {
+     "letra": "B",
+     "texto": "R$ 160.000."
+    },
+    {
+     "letra": "C",
+     "texto": "R$ 260.000."
+    },
+    {
+     "letra": "D",
+     "texto": "R$ 200.000."
+    },
+    {
+     "letra": "E",
+     "texto": "R$ 300.000."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "São VPA os impostos lançados (500.000) e VPD a folha (280.000) e a depreciação (20.000): 500.000 − 300.000 = 200.000. O empréstimo e a compra dos computadores são fatos permutativos e não entram. Quem considera só o imposto recebido ou desconta os computadores chega a outro valor.",
+   "aula": {
+    "titulo": "Cálculo do resultado patrimonial",
+    "texto": "Para apurar o resultado patrimonial, some as **VPA** e subtraia as **VPD**, sem olhar para o caixa. Antes de somar, descarte os fatos que só **trocam** elementos do patrimônio.",
+    "exemplos": [],
+    "atencao": "Despesa ainda não paga já conta, pois o fato gerador ocorreu."
+   },
+   "dica": "Separe primeiro os fatos permutativos e só depois faça a conta.",
+   "dicaBolso": "Resultado patrimonial = VPA menos VPD, por competência.",
+   "fonte": "MCASP, 11ª edição, Parte II (PCP)",
+   "dificuldade": 3
+  },
+  {
+   "enunciado": "Segundo as normas aplicadas ao setor público, a depreciação de um bem do imobilizado começa quando ele:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "está disponível para uso, no local e nas condições previstas."
+    },
+    {
+     "letra": "B",
+     "texto": "completa o primeiro ano de efetiva utilização."
+    },
+    {
+     "letra": "C",
+     "texto": "é incluído no inventário anual da entidade."
+    },
+    {
+     "letra": "D",
+     "texto": "é empenhado pela unidade que vai utilizá-lo."
+    },
+    {
+     "letra": "E",
+     "texto": "tem a nota fiscal paga ao fornecedor."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "O marco é a disponibilidade para uso, ou seja, o bem no lugar e em condições de funcionar. Empenho, pagamento e inventário são etapas administrativas que não dizem quando o bem começa a perder valor, e não existe carência de um ano.",
+   "aula": {
+    "titulo": "Início da depreciação",
+    "texto": "**Depreciar** é distribuir o valor de um bem ao longo de sua vida útil. A perda acontece pelo uso, pelo desgaste natural e pela **obsolescência**, e por isso um bem ocioso continua a ser depreciado.",
+    "exemplos": [],
+    "atencao": "A depreciação só termina com a baixa ou quando o valor contábil alcança o valor residual."
+   },
+   "dica": "Pense no momento em que o equipamento já poderia trabalhar, mesmo parado.",
+   "dicaBolso": "Disponível para uso: começou a depreciar.",
+   "fonte": "MCASP, 11ª edição, Parte II (PCP); NBC TSP 07",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Uma secretaria comprou uma máquina por R$ 66.000, com vida útil de 5 anos e valor residual de R$ 6.000. Pelo método das quotas constantes, após 2 anos completos de uso, o valor contábil líquido da máquina será de:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "R$ 54.000."
+    },
+    {
+     "letra": "B",
+     "texto": "R$ 42.000."
+    },
+    {
+     "letra": "C",
+     "texto": "R$ 39.600."
+    },
+    {
+     "letra": "D",
+     "texto": "R$ 36.000."
+    },
+    {
+     "letra": "E",
+     "texto": "R$ 24.000."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "O valor depreciável é 66.000 − 6.000 = 60.000, ou 12.000 por ano. Em 2 anos são 24.000 de depreciação acumulada, e 66.000 − 24.000 = 42.000. O valor de 39.600 surge quando se esquece o residual, e 24.000 é a depreciação acumulada, não o valor líquido.",
+   "aula": {
+    "titulo": "Depreciação linear",
+    "texto": "No método linear, a quota anual é o **valor depreciável** dividido pela **vida útil**. O valor depreciável é o custo do bem menos o que se espera recuperar no fim, o **valor residual**.",
+    "exemplos": [],
+    "macete": "Tire o residual antes de dividir."
+   },
+   "dica": "Calcule a quota anual, multiplique pelos anos e subtraia do custo.",
+   "dicaBolso": "Valor líquido = custo menos depreciação acumulada.",
+   "fonte": "MCASP, 11ª edição, Parte II (PCP); NBC TSP 07",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "A redução do valor de um software adquirido pela prefeitura, com vida útil definida, é registrada como:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "reavaliação."
+    },
+    {
+     "letra": "B",
+     "texto": "provisão."
+    },
+    {
+     "letra": "C",
+     "texto": "amortização."
+    },
+    {
+     "letra": "D",
+     "texto": "exaustão."
+    },
+    {
+     "letra": "E",
+     "texto": "depreciação."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "A amortização se aplica aos ativos intangíveis com vida útil definida, como softwares. A depreciação vale para bens corpóreos, a exaustão para recursos naturais, a provisão é um passivo e a reavaliação ajusta o valor do ativo ao valor justo.",
+   "aula": {
+    "titulo": "Depreciação, amortização e exaustão",
+    "texto": "Os três nomes tratam da mesma ideia, a **alocação do valor ao longo do uso**. O que muda é o tipo do ativo: corpóreo, intangível ou recurso natural explorado.",
+    "exemplos": [],
+    "macete": "Bem que se toca deprecia; direito amortiza; mina se exaure."
+   },
+   "dica": "Um programa de computador pode ser tocado?",
+   "dicaBolso": "Intangível com vida útil definida: amortização.",
+   "fonte": "MCASP, 11ª edição, Parte II (PCP)",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Entre os bens de um município listados a seguir, o que em regra NÃO sofre depreciação é:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "o computador sem uso em uma secretaria."
+    },
+    {
+     "letra": "B",
+     "texto": "o mobiliário do setor de protocolo."
+    },
+    {
+     "letra": "C",
+     "texto": "o prédio onde funciona a prefeitura."
+    },
+    {
+     "letra": "D",
+     "texto": "a ambulância do pronto atendimento."
+    },
+    {
+     "letra": "E",
+     "texto": "o terreno onde será construída uma escola."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "Terrenos têm, em regra, vida útil ilimitada e não são depreciados. Prédios, veículos, móveis e computadores perdem valor com o tempo, mesmo quando estão sem uso, por causa da obsolescência.",
+   "aula": {
+    "titulo": "Bens sem depreciação",
+    "texto": "Só se deprecia o que tem **vida útil limitada**. Quando um imóvel reúne **terreno e edificação**, os dois valores devem ser separados na contabilidade, porque têm tratamentos diferentes.",
+    "exemplos": [],
+    "atencao": "Ficar ocioso não interrompe a depreciação do bem."
+   },
+   "dica": "Qual desses bens não se desgasta nem fica ultrapassado?",
+   "dicaBolso": "Terreno não deprecia; a construção, sim.",
+   "fonte": "MCASP, 11ª edição, Parte II (PCP); NBC TSP 07",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Para reconhecer uma provisão, a entidade precisa ter, entre outros requisitos:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "sentença judicial definitiva que fixe o valor exato a pagar."
+    },
+    {
+     "letra": "B",
+     "texto": "dotação orçamentária suficiente e empenho emitido no exercício."
+    },
+    {
+     "letra": "C",
+     "texto": "obrigação apenas possível, dependente de evento futuro e incerto."
+    },
+    {
+     "letra": "D",
+     "texto": "obrigação presente, saída provável de recursos e estimativa confiável do valor."
+    },
+    {
+     "letra": "E",
+     "texto": "autorização legislativa específica e saldo reservado em banco."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "A provisão é um passivo de prazo ou valor incerto e depende dos três requisitos somados: obrigação presente, saída provável e estimativa confiável. Se a obrigação é apenas possível, trata-se de passivo contingente. Orçamento, sentença definitiva e saldo em banco não são condições.",
+   "aula": {
+    "titulo": "Provisão",
+    "texto": "A palavra **provável** é a chave do tema, porque separa o que vai para o **balanço** do que vai apenas para as **notas explicativas**. A incerteza sobre prazo e valor não impede o registro se houver boa estimativa.",
+    "exemplos": [],
+    "macete": "Provável provisiona; possível se divulga; remota se esquece."
+   },
+   "dica": "Lembre das três palavras: presente, provável e confiável.",
+   "dicaBolso": "Provável e mensurável: reconheça a provisão.",
+   "fonte": "MCASP, 11ª edição, Parte II (PCP); NBC TSP 03",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "A procuradoria informou que uma ação judicial contra o município tem chance de perda apenas possível. A contabilidade deve:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "registrar metade do valor no passivo circulante."
+    },
+    {
+     "letra": "B",
+     "texto": "empenhar o valor da causa no exercício corrente."
+    },
+    {
+     "letra": "C",
+     "texto": "ignorar o fato, pois ainda não existe sentença."
+    },
+    {
+     "letra": "D",
+     "texto": "reconhecer provisão pelo valor total pedido na ação."
+    },
+    {
+     "letra": "E",
+     "texto": "divulgar a situação em notas explicativas, sem reconhecer o passivo."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "Perda possível caracteriza passivo contingente, que não é reconhecido no balanço, mas é divulgado. A provisão exige perda provável, ignorar só seria aceito para chance remota, e não há obrigação a empenhar nem regra de registrar metade.",
+   "aula": {
+    "titulo": "Passivo contingente",
+    "texto": "As ações judiciais são avaliadas conforme a **chance de perda**. A avaliação deve ser revista a cada período, pois um processo pode mudar de faixa e exigir novo tratamento contábil.",
+    "exemplos": [],
+    "atencao": "O passivo contingente é controlado em contas de controle, não nas contas patrimoniais."
+   },
+   "dica": "Pense em informar o leitor sem mexer no balanço.",
+   "dicaBolso": "Perda possível: só nota explicativa.",
+   "fonte": "MCASP, 11ª edição, Parte II (PCP); NBC TSP 03",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "A inscrição em dívida ativa de um crédito tributário já reconhecido no ativo pelo município:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "elimina o crédito do ativo até a cobrança judicial."
+    },
+    {
+     "letra": "B",
+     "texto": "representa um fato permutativo entre contas do ativo."
+    },
+    {
+     "letra": "C",
+     "texto": "gera nova variação patrimonial aumentativa do mesmo valor."
+    },
+    {
+     "letra": "D",
+     "texto": "constitui receita orçamentária no ato da inscrição."
+    },
+    {
+     "letra": "E",
+     "texto": "dá origem a uma dívida do município com terceiros."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "O crédito vencido e não pago troca de conta: sai de créditos a receber e entra em dívida ativa, sem mudar o patrimônio líquido. Uma nova VPA contaria o mesmo direito duas vezes, e a receita orçamentária só ocorre na arrecadação.",
+   "aula": {
+    "titulo": "Inscrição em dívida ativa",
+    "texto": "Apesar do nome, a **dívida ativa** é um conjunto de **direitos** do ente contra quem não pagou no prazo. Ela pode ser tributária ou não tributária e passa por apuração de certeza e liquidez.",
+    "exemplos": [],
+    "atencao": "Dívida ativa é ativo; dívida pública é passivo."
+   },
+   "dica": "O direito já estava registrado. O que muda é só o lugar dele.",
+   "dicaBolso": "Inscrever em dívida ativa é trocar de conta dentro do ativo.",
+   "fonte": "MCASP, 11ª edição, Parte III (PCE), Dívida Ativa",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "O ajuste para perdas em créditos da dívida ativa tem a função de:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "cancelar os créditos que já prescreveram."
+    },
+    {
+     "letra": "B",
+     "texto": "reservar dinheiro para cobrir a inadimplência."
+    },
+    {
+     "letra": "C",
+     "texto": "apresentar o ativo pelo valor que se espera realizar."
+    },
+    {
+     "letra": "D",
+     "texto": "perdoar os débitos de difícil cobrança."
+    },
+    {
+     "letra": "E",
+     "texto": "aumentar a receita prevista na lei orçamentária."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "O ajuste é uma conta redutora do ativo e mostra quanto dos créditos dificilmente será recebido. Ele não perdoa nem cancela débito, o que exigiria lei ou ato próprio, e também não separa dinheiro em caixa.",
+   "aula": {
+    "titulo": "Ajuste para perdas",
+    "texto": "Contas **redutoras** (ou retificadoras) diminuem o valor de um ativo sem apagar o registro original. A **depreciação acumulada** segue essa mesma ideia no imobilizado.",
+    "exemplos": [],
+    "atencao": "A cobrança do contribuinte continua normalmente, mesmo com o ajuste."
+   },
+   "dica": "Pense em quanto do valor inscrito costuma ser pago de verdade.",
+   "dicaBolso": "Ajuste para perdas mostra o valor provável de realização.",
+   "fonte": "MCASP, 11ª edição, Partes II e III",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Segundo a Lei nº 4.320/1964, os bens de almoxarifado são avaliados pelo:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "preço da primeira compra do estoque."
+    },
+    {
+     "letra": "B",
+     "texto": "preço da última compra realizada."
+    },
+    {
+     "letra": "C",
+     "texto": "valor de reposição na data do inventário."
+    },
+    {
+     "letra": "D",
+     "texto": "preço médio ponderado das compras."
+    },
+    {
+     "letra": "E",
+     "texto": "maior preço encontrado no mercado."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "O art. 106, III, fixa o preço médio ponderado das compras para os bens de almoxarifado. Usar o último preço, o primeiro preço ou valores de mercado contraria a regra expressa da lei.",
+   "aula": {
+    "titulo": "Avaliação do almoxarifado",
+    "texto": "O **art. 106** traz uma regra de avaliação para cada grupo: débitos, créditos e títulos pelo valor nominal, bens móveis e imóveis pelo **custo** de aquisição, produção ou construção, e o estoque por critério próprio.",
+    "exemplos": [],
+    "macete": "Almoxarifado é média."
+   },
+   "dica": "Com várias compras a preços diferentes, qual conta equilibra todas elas?",
+   "dicaBolso": "Estoque público: média ponderada das compras.",
+   "fonte": "Lei nº 4.320/1964, art. 106, III (planalto.gov.br)",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "O almoxarifado tinha 100 resmas de papel a R$ 20,00 cada. Comprou mais 300 resmas a R$ 24,00 e depois entregou 150 resmas aos setores. Pelo preço médio ponderado, o valor do estoque final é de:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "R$ 5.750,00."
+    },
+    {
+     "letra": "B",
+     "texto": "R$ 6.000,00."
+    },
+    {
+     "letra": "C",
+     "texto": "R$ 5.500,00."
+    },
+    {
+     "letra": "D",
+     "texto": "R$ 5.000,00."
+    },
+    {
+     "letra": "E",
+     "texto": "R$ 3.450,00."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "O total é 100 × 20 + 300 × 24 = 9.200 para 400 resmas, ou R$ 23,00 cada. Restaram 250 resmas, que valem 250 × 23 = 5.750. O valor de 5.500 usa a média simples de R$ 22,00, e 3.450 é o valor das resmas entregues.",
+   "aula": {
+    "titulo": "Cálculo do custo médio",
+    "texto": "O preço médio ponderado divide o **valor total** do estoque pela **quantidade total**. Assim, as compras maiores pesam mais no resultado do que as menores.",
+    "exemplos": [],
+    "atencao": "Não faça a média simples entre os dois preços: as quantidades são diferentes."
+   },
+   "dica": "Primeiro ache o preço médio com todas as resmas, depois veja quantas sobraram.",
+   "dicaBolso": "Custo médio = valor total dividido pela quantidade total.",
+   "fonte": "Lei nº 4.320/1964, art. 106, III (planalto.gov.br); MCASP, 11ª edição, Parte II",
+   "dificuldade": 3
+  },
+  {
+   "enunciado": "Assinale o item que se classifica como ativo intangível de um órgão público.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Obra de ampliação de hospital ainda em andamento."
+    },
+    {
+     "letra": "B",
+     "texto": "Estoque de medicamentos da farmácia municipal."
+    },
+    {
+     "letra": "C",
+     "texto": "Crédito a receber de contribuinte inadimplente."
+    },
+    {
+     "letra": "D",
+     "texto": "Terreno recebido em doação para construir uma creche."
+    },
+    {
+     "letra": "E",
+     "texto": "Licença de uso de sistema de gestão adquirida por cinco anos."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "O intangível é um ativo não monetário, sem substância física e identificável, como a licença de sistema. Terreno e obra em andamento são imobilizado, medicamentos são estoque e o crédito a receber é ativo monetário.",
+   "aula": {
+    "titulo": "Conceito de intangível",
+    "texto": "Para entrar no balanço como intangível, o item deve ser **controlado pela entidade**, gerar benefícios ou potencial de serviços e ter **custo medido com segurança**. Gastos com treinamento, por exemplo, não passam nesse teste.",
+    "exemplos": [],
+    "atencao": "Nem tudo que não se toca é intangível: créditos a receber são ativos monetários."
+   },
+   "dica": "Procure algo sem corpo físico e que não seja dinheiro a receber.",
+   "dicaBolso": "Intangível: sem corpo físico, identificável e controlado.",
+   "fonte": "MCASP, 11ª edição, Parte II (PCP), Intangível",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "O quadro que compõe o Balanço Patrimonial e detalha, por fonte de recursos, a sobra ou a falta de recursos financeiros é o quadro:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "do superávit ou déficit financeiro."
+    },
+    {
+     "letra": "B",
+     "texto": "dos juros e encargos da dívida."
+    },
+    {
+     "letra": "C",
+     "texto": "da execução de restos a pagar processados."
+    },
+    {
+     "letra": "D",
+     "texto": "das variações patrimoniais qualitativas."
+    },
+    {
+     "letra": "E",
+     "texto": "das receitas e despesas intraorçamentárias."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "O Balanço Patrimonial traz o quadro principal, o dos ativos e passivos financeiros e permanentes, o das contas de compensação e o do superávit ou déficit financeiro, este por fonte de recursos. O quadro de execução de restos a pagar pertence ao Balanço Orçamentário.",
+   "aula": {
+    "titulo": "Quadros do Balanço Patrimonial",
+    "texto": "Os quadros anexos ligam o modelo contábil moderno às exigências da **Lei 4.320**. O quadro principal segue circulante e não circulante, e os demais recuperam as classificações de que o **orçamento** precisa.",
+    "exemplos": [],
+    "atencao": "Fonte com déficit não pode ser coberta, sem critério, com sobra de fonte vinculada."
+   },
+   "dica": "O nome do quadro repete o conceito usado para abrir créditos adicionais.",
+   "dicaBolso": "Sobra por fonte fica no quadro do superávit financeiro.",
+   "fonte": "MCASP, 11ª edição, Parte V (DCASP)",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Além do quadro principal, o Balanço Orçamentário é acompanhado por quadros que demonstram a execução:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "das contas de compensação ativas e das passivas."
+    },
+    {
+     "letra": "B",
+     "texto": "dos precatórios alimentares e dos comuns."
+    },
+    {
+     "letra": "C",
+     "texto": "dos restos a pagar não processados e dos processados."
+    },
+    {
+     "letra": "D",
+     "texto": "das operações de crédito internas e das externas."
+    },
+    {
+     "letra": "E",
+     "texto": "dos fluxos operacionais e dos de investimento."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "O MCASP prevê um quadro para os restos a pagar não processados e outro para os processados e não processados liquidados. Contas de compensação ficam no Balanço Patrimonial, e os fluxos por atividade na Demonstração dos Fluxos de Caixa.",
+   "aula": {
+    "titulo": "Quadros do Balanço Orçamentário",
+    "texto": "Como a despesa empenhada em um ano pode ser paga em outro, é preciso acompanhar **o que sobrou dos anos anteriores**. Esse acompanhamento ajuda o controle e mostra quanto foi pago, cancelado ou continua pendente.",
+    "exemplos": [],
+    "atencao": "Restos a pagar de anos anteriores não entram na despesa orçamentária do ano corrente."
+   },
+   "dica": "Pense nas despesas empenhadas em anos anteriores que ainda estão em aberto.",
+   "dicaBolso": "Balanço Orçamentário traz dois quadros de restos a pagar.",
+   "fonte": "MCASP, 11ª edição, Parte V (DCASP)",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Um município previu arrecadar R$ 10.000.000 e fixou despesas no mesmo valor. No ano, arrecadou R$ 9.400.000, empenhou R$ 9.100.000, liquidou R$ 8.800.000 e pagou R$ 8.500.000. O resultado orçamentário do exercício foi de:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "déficit de R$ 600.000."
+    },
+    {
+     "letra": "B",
+     "texto": "superávit de R$ 900.000."
+    },
+    {
+     "letra": "C",
+     "texto": "superávit de R$ 600.000."
+    },
+    {
+     "letra": "D",
+     "texto": "superávit de R$ 300.000."
+    },
+    {
+     "letra": "E",
+     "texto": "déficit de R$ 900.000."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "O resultado orçamentário compara a receita arrecadada com a despesa empenhada: 9.400.000 − 9.100.000 = 300.000 de superávit. Usar a liquidada ou a paga leva a 600.000 ou 900.000, e o valor de 600.000 negativo é apenas a frustração da receita.",
+   "aula": {
+    "titulo": "Leitura do Balanço Orçamentário",
+    "texto": "Pela Lei 4.320, pertencem ao exercício as **receitas arrecadadas** e as **despesas legalmente empenhadas**. O Balanço Orçamentário mostra várias colunas, mas o resultado do ano usa só essas duas medidas.",
+    "exemplos": [],
+    "macete": "Arrecadou menos empenhou."
+   },
+   "dica": "Lembre do regime previsto no art. 35 da Lei 4.320.",
+   "dicaBolso": "Resultado orçamentário = receita arrecadada menos despesa empenhada.",
+   "fonte": "MCASP, 11ª edição, Parte V (DCASP)",
+   "dificuldade": 3
+  },
+  {
+   "enunciado": "Na Demonstração dos Fluxos de Caixa, a compra à vista de um terreno pela prefeitura aparece no fluxo das atividades de:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "compensação."
+    },
+    {
+     "letra": "B",
+     "texto": "investimento."
+    },
+    {
+     "letra": "C",
+     "texto": "operação."
+    },
+    {
+     "letra": "D",
+     "texto": "transferência."
+    },
+    {
+     "letra": "E",
+     "texto": "financiamento."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "Aquisições e vendas de ativos de longo prazo, como terrenos, ficam no fluxo de investimento. Financiamento reúne empréstimos e amortizações, e o operacional reúne tributos, pessoal e serviços. Compensação e transferência não são grupos da demonstração.",
+   "aula": {
+    "titulo": "Fluxos de caixa",
+    "texto": "A DFC separa as entradas e saídas de dinheiro em **três grupos**, o que permite saber se o ente financia suas obras com sobra do dia a dia ou com **dívida nova**.",
+    "exemplos": [],
+    "macete": "OIF: Operacional, Investimento e Financiamento."
+   },
+   "dica": "O terreno vai servir ao ente por muitos anos.",
+   "dicaBolso": "Ativo de longo prazo: fluxo de investimento.",
+   "fonte": "MCASP, 11ª edição, Parte V (DCASP); NBC TSP 12",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Um Estado contratou operação de crédito para construir uma rodovia. O dinheiro recebido do banco é apresentado na Demonstração dos Fluxos de Caixa como:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "ingresso das atividades operacionais."
+    },
+    {
+     "letra": "B",
+     "texto": "desembolso das atividades de financiamento."
+    },
+    {
+     "letra": "C",
+     "texto": "ingresso das atividades de investimento."
+    },
+    {
+     "letra": "D",
+     "texto": "ingresso das atividades de financiamento."
+    },
+    {
+     "letra": "E",
+     "texto": "variação patrimonial aumentativa do período."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "A entrada por operação de crédito é ingresso de financiamento, pois muda o endividamento do ente. A construção da rodovia, e não o empréstimo, é que aparece como desembolso de investimento. Também não há VPA, já que nasce uma dívida no mesmo valor.",
+   "aula": {
+    "titulo": "Empréstimo na DFC",
+    "texto": "Para classificar um fluxo, olhe para a **origem do dinheiro** ou o seu uso direto, e não para o objetivo final. A mesma obra pode gerar lançamentos em dois grupos diferentes.",
+    "exemplos": [],
+    "atencao": "Finalidade do empréstimo não muda a classificação da entrada."
+   },
+   "dica": "Pergunte o que esse dinheiro é para o ente no momento em que entra.",
+   "dicaBolso": "Dinheiro de empréstimo entra como financiamento.",
+   "fonte": "MCASP, 11ª edição, Parte V (DCASP); NBC TSP 12",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Pela Lei nº 4.320/1964, os resultados gerais do exercício são demonstrados em quatro peças. Assinale a que NÃO está entre elas.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Demonstração das Variações Patrimoniais."
+    },
+    {
+     "letra": "B",
+     "texto": "Balanço Financeiro."
+    },
+    {
+     "letra": "C",
+     "texto": "Demonstração dos Fluxos de Caixa."
+    },
+    {
+     "letra": "D",
+     "texto": "Balanço Patrimonial."
+    },
+    {
+     "letra": "E",
+     "texto": "Balanço Orçamentário."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "O art. 101 cita os balanços Orçamentário, Financeiro e Patrimonial e a Demonstração das Variações Patrimoniais. A Demonstração dos Fluxos de Caixa passou a ser exigida depois, pelas normas contábeis do setor público e pelo MCASP.",
+   "aula": {
+    "titulo": "Balanços exigidos por lei",
+    "texto": "O conjunto atual das demonstrações é **maior** que o da lei de 1964. As normas contábeis acrescentaram peças como a demonstração das **mutações do patrimônio líquido** e as notas explicativas.",
+    "exemplos": [],
+    "macete": "Lei de 1964: O, F, P e variações."
+   },
+   "dica": "Qual dessas peças é mais recente e veio das normas contábeis?",
+   "dicaBolso": "Art. 101: três balanços e uma demonstração.",
+   "fonte": "Lei nº 4.320/1964, art. 101 (planalto.gov.br)",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Sobre as notas explicativas às demonstrações contábeis do setor público, assinale a alternativa correta.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Limitam-se a repetir, em texto, os valores que já estão nos quadros."
+    },
+    {
+     "letra": "B",
+     "texto": "Substituem o Balanço Patrimonial nos municípios de pequeno porte."
+    },
+    {
+     "letra": "C",
+     "texto": "Devem ser escritas em linguagem técnica restrita aos contadores do órgão."
+    },
+    {
+     "letra": "D",
+     "texto": "São facultativas e servem apenas para corrigir erros dos balanços publicados."
+    },
+    {
+     "letra": "E",
+     "texto": "Integram as demonstrações e trazem informações úteis que não cabem nos quadros."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "As notas são parte integrante das demonstrações e detalham critérios contábeis, riscos e composição de saldos. Elas não corrigem erros, não substituem balanços e devem ser claras e relevantes, sem repetição inútil.",
+   "aula": {
+    "titulo": "Notas explicativas",
+    "texto": "Um número isolado diz pouco. As notas contam **qual critério** foi usado, que **riscos** existem e por que um saldo mudou, o que ajuda o cidadão e os órgãos de controle a entender as contas.",
+    "exemplos": [],
+    "atencao": "Nota explicativa não conserta tratamento contábil errado."
+   },
+   "dica": "Pense no complemento que faz o leitor entender o número.",
+   "dicaBolso": "Nota explicativa integra as demonstrações contábeis.",
+   "fonte": "MCASP, 11ª edição, Parte V (DCASP)",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Pela estrutura conceitual do setor público, ativo é:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "um valor que a entidade espera receber por fato ainda não ocorrido."
+    },
+    {
+     "letra": "B",
+     "texto": "um recurso controlado no presente pela entidade como resultado de evento passado."
+    },
+    {
+     "letra": "C",
+     "texto": "um bem de propriedade da entidade registrado em cartório ou em inventário."
+    },
+    {
+     "letra": "D",
+     "texto": "a diferença positiva entre os bens e as dívidas da entidade."
+    },
+    {
+     "letra": "E",
+     "texto": "uma obrigação presente que deve ser paga com saída de recursos."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "O conceito se apoia em controle presente, evento passado e em um recurso com potencial de serviços ou benefícios econômicos. A propriedade formal não é indispensável, obrigação é passivo, a diferença é o patrimônio líquido e fato futuro não gera ativo.",
+   "aula": {
+    "titulo": "Conceito de ativo",
+    "texto": "No setor público, muitos bens não geram dinheiro, mas prestam **serviços à população**. Por isso, a definição de recurso aceita tanto benefícios econômicos quanto **potencial de serviços**.",
+    "exemplos": [],
+    "atencao": "Ser dono e controlar são coisas diferentes: conta mais quem usa e decide."
+   },
+   "dica": "Controle é a palavra que importa, mais do que propriedade.",
+   "dicaBolso": "Ativo: recurso controlado hoje, vindo de evento passado.",
+   "fonte": "MCASP, 11ª edição, Parte II; NBC TSP Estrutura Conceitual",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Uma informação contábil que representa o fenômeno de modo completo, neutro e livre de erro material atende à característica qualitativa da:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "representação fidedigna."
+    },
+    {
+     "letra": "B",
+     "texto": "comparabilidade."
+    },
+    {
+     "letra": "C",
+     "texto": "compreensibilidade."
+    },
+    {
+     "letra": "D",
+     "texto": "tempestividade."
+    },
+    {
+     "letra": "E",
+     "texto": "verificabilidade."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "Completude, neutralidade e ausência de erro material descrevem a representação fidedigna. Tempestividade é chegar a tempo, comparabilidade é permitir confronto, compreensibilidade é ser clara, e verificabilidade é permitir que outros cheguem a conclusão parecida.",
+   "aula": {
+    "titulo": "Características qualitativas",
+    "texto": "As **características qualitativas** são os atributos que tornam a informação útil para decidir e prestar contas. A estrutura conceitual lista seis, começando pela **relevância**.",
+    "exemplos": [],
+    "atencao": "Materialidade, custo-benefício e equilíbrio são restrições, e não características."
+   },
+   "dica": "O retrato precisa ser fiel ao que aconteceu.",
+   "dicaBolso": "Completa, neutra e sem erro: representação fidedigna.",
+   "fonte": "MCASP, 11ª edição, Parte II; NBC TSP Estrutura Conceitual",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "No momento do empenho de uma despesa, o registro de natureza orçamentária no PCASP consiste em:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "debitar crédito empenhado a liquidar e creditar crédito liquidado a pagar."
+    },
+    {
+     "letra": "B",
+     "texto": "debitar variação patrimonial diminutiva e creditar fornecedores a pagar."
+    },
+    {
+     "letra": "C",
+     "texto": "debitar dotação inicial e creditar crédito disponível."
+    },
+    {
+     "letra": "D",
+     "texto": "debitar crédito disponível e creditar crédito empenhado a liquidar."
+    },
+    {
+     "letra": "E",
+     "texto": "debitar fornecedores a pagar e creditar caixa e equivalentes de caixa."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "O empenho tira o valor do crédito disponível e o leva para crédito empenhado a liquidar, tudo na classe 6. Debitar dotação inicial ocorre na aprovação do orçamento, a passagem para crédito liquidado é a liquidação, e as outras opções são registros patrimoniais.",
+   "aula": {
+    "titulo": "Registro do empenho",
+    "texto": "A execução da despesa no PCASP é uma **caminhada entre contas da classe 6**. A cada estágio, o valor sai de uma conta de controle e entra na seguinte, até chegar ao crédito pago.",
+    "exemplos": [],
+    "macete": "Disponível, empenhado, liquidado, pago."
+   },
+   "dica": "O valor sai de onde estava livre e vai para onde fica comprometido.",
+   "dicaBolso": "Empenho: sai do crédito disponível.",
+   "fonte": "MCASP, 11ª edição, Partes I, II e IV",
+   "dificuldade": 3
+  },
+  {
+   "enunciado": "A aprovação da lei orçamentária gera, quanto à previsão inicial da receita, o seguinte registro:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "débito em créditos a receber e crédito em receita orçamentária."
+    },
+    {
+     "letra": "B",
+     "texto": "débito em previsão inicial da receita e crédito em receita a realizar."
+    },
+    {
+     "letra": "C",
+     "texto": "débito em receita a realizar e crédito em previsão inicial da receita."
+    },
+    {
+     "letra": "D",
+     "texto": "débito em caixa e crédito em variação patrimonial aumentativa."
+    },
+    {
+     "letra": "E",
+     "texto": "débito em receita a realizar e crédito em receita realizada."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "A previsão é debitada na classe 5 e tem como contrapartida a receita a realizar, na classe 6. A passagem de receita a realizar para receita realizada só ocorre na arrecadação, e a aprovação da lei não gera efeito no caixa nem no patrimônio.",
+   "aula": {
+    "titulo": "Registro da previsão da receita",
+    "texto": "Na classe 5 fica o que foi **aprovado** e, na classe 6, o que está sendo **executado**. Comparando os saldos das duas, sabe-se quanto do orçamento falta cumprir.",
+    "exemplos": [],
+    "atencao": "A lei orçamentária não cria direito a receber: é só uma estimativa."
+   },
+   "dica": "A classe 5 é devedora. O que fica do lado credor antes de qualquer arrecadação?",
+   "dicaBolso": "Previsão: D classe 5, C receita a realizar.",
+   "fonte": "MCASP, 11ª edição, Partes I e IV",
+   "dificuldade": 3
+  },
+  {
+   "enunciado": "Variações patrimoniais qualitativas são aquelas que:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "reduzem o patrimônio líquido pelo consumo de bens e serviços."
+    },
+    {
+     "letra": "B",
+     "texto": "corrigem erros de exercícios anteriores diretamente no resultado."
+    },
+    {
+     "letra": "C",
+     "texto": "registram apenas atos potenciais, sem reflexo em bens ou direitos."
+    },
+    {
+     "letra": "D",
+     "texto": "aumentam o patrimônio líquido por meio de tributos e transferências."
+    },
+    {
+     "letra": "E",
+     "texto": "alteram a composição dos elementos patrimoniais sem afetar o patrimônio líquido."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "As variações qualitativas decorrem de fatos permutativos, como a compra de um bem à vista. As que aumentam ou reduzem o patrimônio líquido são quantitativas, e os atos potenciais ficam nas contas de controle.",
+   "aula": {
+    "titulo": "Variações qualitativas",
+    "texto": "As variações **quantitativas** se dividem em aumentativas e diminutivas e aparecem no resultado. As **qualitativas** trocam elementos de lugar e não passam pelo resultado patrimonial.",
+    "exemplos": [],
+    "macete": "Quantitativa muda a quantidade do PL; qualitativa muda só a qualidade."
+   },
+   "dica": "Qualidade muda, quantidade não.",
+   "dicaBolso": "Qualitativa: troca sem mexer no patrimônio líquido.",
+   "fonte": "MCASP, 11ª edição, Parte II (PCP)",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Para decidir se um item é material de consumo, o MCASP considera critérios como durabilidade, fragilidade, perecibilidade, incorporabilidade e transformabilidade. Pelo critério da durabilidade, é de consumo o material que:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "perde a identidade física ou tem funcionamento reduzido, em uso normal, em até dois anos."
+    },
+    {
+     "letra": "B",
+     "texto": "custa menos que o valor definido pela lei orçamentária do ente para bens duráveis."
+    },
+    {
+     "letra": "C",
+     "texto": "se destina à produção de bens vendidos pela administração indireta."
+    },
+    {
+     "letra": "D",
+     "texto": "foi comprado por dispensa de licitação para atender necessidade imediata."
+    },
+    {
+     "letra": "E",
+     "texto": "pode ser retirado de outro bem sem prejuízo para o conjunto principal."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "A durabilidade toma como marco o prazo de dois anos de uso normal. Preço baixo e forma de contratação não definem a natureza do gasto, e a possibilidade de retirada sem prejuízo tem relação com a incorporabilidade.",
+   "aula": {
+    "titulo": "Material de consumo e permanente",
+    "texto": "Basta atender a **um** dos critérios para o item ser tratado como consumo. Um pen drive, por exemplo, pode durar muito, mas a análise leva em conta também a relação entre **custo de controle e benefício**.",
+    "exemplos": [],
+    "atencao": "A classificação não depende do valor da nota fiscal, e sim da natureza do material."
+   },
+   "dica": "Durabilidade tem a ver com tempo de vida em uso normal.",
+   "dicaBolso": "Durou até dois anos em uso normal: consumo.",
+   "fonte": "MCASP, 11ª edição, Parte I (PCO); Portaria STN nº 448/2002",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Um prédio público com valor contábil de R$ 800.000 foi reavaliado, pela primeira vez, para R$ 950.000. Para manter a uniformidade, a entidade deve:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "reavaliar apenas os bens que tiveram aumento de valor."
+    },
+    {
+     "letra": "B",
+     "texto": "deixar de depreciar o prédio a partir da reavaliação."
+    },
+    {
+     "letra": "C",
+     "texto": "reavaliar toda a classe de ativos à qual o prédio pertence."
+    },
+    {
+     "letra": "D",
+     "texto": "manter o valor antigo, pois o aumento nunca é reconhecido."
+    },
+    {
+     "letra": "E",
+     "texto": "registrar o aumento de R$ 150.000 como receita orçamentária."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "Se um item do imobilizado é reavaliado, toda a classe a que ele pertence também deve ser, para evitar escolha seletiva. O bem continua sendo depreciado sobre o novo valor, e o aumento não é receita orçamentária, pois não entra dinheiro.",
+   "aula": {
+    "titulo": "Reavaliação do imobilizado",
+    "texto": "Depois do registro inicial, a entidade pode seguir o **modelo do custo** ou o **modelo da reavaliação**. A escolha é uma política contábil que vale para o grupo, e não para bens isolados.",
+    "exemplos": [],
+    "atencao": "A reavaliação deve ser feita com regularidade, para o valor não ficar defasado."
+   },
+   "dica": "Escolher só os bens que valorizaram seria justo com o leitor do balanço?",
+   "dicaBolso": "Reavaliou um, reavalie a classe inteira.",
+   "fonte": "MCASP, 11ª edição, Parte II (PCP); NBC TSP 07",
+   "dificuldade": 3
+  },
+  {
+   "enunciado": "Um ente iniciou o ano com R$ 200.000 em caixa. No exercício, arrecadou R$ 1.000.000 de receita orçamentária, empenhou R$ 950.000 (dos quais R$ 80.000 foram inscritos em restos a pagar), recebeu R$ 30.000 em cauções e pagou R$ 60.000 de restos a pagar de anos anteriores. O saldo em espécie para o exercício seguinte é de:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "R$ 220.000."
+    },
+    {
+     "letra": "B",
+     "texto": "R$ 360.000."
+    },
+    {
+     "letra": "C",
+     "texto": "R$ 250.000."
+    },
+    {
+     "letra": "D",
+     "texto": "R$ 270.000."
+    },
+    {
+     "letra": "E",
+     "texto": "R$ 300.000."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "Ingressos: 200.000 + 1.000.000 + 80.000 (restos inscritos) + 30.000 (cauções) = 1.310.000. Dispêndios: 950.000 + 60.000 = 1.010.000. O saldo final é 300.000. Quem não soma os restos inscritos chega a 220.000, e quem esquece as cauções chega a 270.000.",
+   "aula": {
+    "titulo": "Cálculo do Balanço Financeiro",
+    "texto": "O Balanço Financeiro iguala **saldo inicial mais ingressos** a **dispêndios mais saldo final**. A despesa entra pelo empenho, por isso os restos a pagar do ano aparecem como ingresso de ajuste.",
+    "exemplos": [],
+    "atencao": "Pagar restos de anos anteriores é dispêndio extraorçamentário."
+   },
+   "dica": "Confira pelo caixa: some tudo o que entrou e tire só o que de fato foi pago.",
+   "dicaBolso": "Restos inscritos somam; restos pagos subtraem.",
+   "fonte": "MCASP, 11ª edição, Parte V (DCASP); Lei nº 4.320/1964, art. 103 (planalto.gov.br)",
+   "dificuldade": 3
+  },
+  {
+   "enunciado": "Pela ótica patrimonial, o décimo terceiro salário dos servidores deve ser reconhecido:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "mês a mês, na proporção do trabalho prestado."
+    },
+    {
+     "letra": "B",
+     "texto": "na data do empenho estimativo da folha."
+    },
+    {
+     "letra": "C",
+     "texto": "quando a lei orçamentária é publicada."
+    },
+    {
+     "letra": "D",
+     "texto": "apenas em dezembro, quando ocorre o pagamento."
+    },
+    {
+     "letra": "E",
+     "texto": "em janeiro, pelo valor total estimado do ano."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "A cada mês trabalhado o servidor adquire 1/12 do direito, e a obrigação deve ser registrada nesse ritmo, por competência. Esperar o pagamento usaria o regime de caixa, e lançar tudo em janeiro anteciparia fatos que ainda não ocorreram.",
+   "aula": {
+    "titulo": "Décimo terceiro por competência",
+    "texto": "A **apropriação mensal** vale também para as férias e o adicional de um terço. Ela evita que o resultado de um único mês receba o peso de um custo formado durante o ano inteiro.",
+    "exemplos": [],
+    "atencao": "A apropriação patrimonial não depende do empenho."
+   },
+   "dica": "Quando o servidor ganha o direito: de uma vez ou aos poucos?",
+   "dicaBolso": "Décimo terceiro: 1/12 de VPD por mês.",
+   "fonte": "MCASP, 11ª edição, Parte II (PCP)",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Os atos que ainda não afetam o patrimônio, mas podem vir a afetá-lo, como contratos assinados e garantias concedidas, são registrados no PCASP:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "nas classes 3 e 4, de variações patrimoniais."
+    },
+    {
+     "letra": "B",
+     "texto": "nas classes 1 e 2, de ativo e passivo."
+    },
+    {
+     "letra": "C",
+     "texto": "nas classes 7 e 8, de controles devedores e credores."
+    },
+    {
+     "letra": "D",
+     "texto": "nas classes 5 e 6, de planejamento e orçamento."
+    },
+    {
+     "letra": "E",
+     "texto": "fora da contabilidade, em planilhas auxiliares."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "Os atos potenciais ficam nas contas de controle, classes 7 e 8. Nas classes 1 a 4 só entram fatos que já atingiram o patrimônio, e as classes 5 e 6 tratam do orçamento. O registro é contábil, não uma planilha à parte.",
+   "aula": {
+    "titulo": "Contas de controle",
+    "texto": "Assinar um contrato não cria dívida na hora, pois nada foi entregue. Mesmo assim, convém **acompanhar** o compromisso, e é para isso que existem as contas de **atos potenciais**.",
+    "exemplos": [],
+    "atencao": "No Balanço Patrimonial, esses atos aparecem no quadro das contas de compensação."
+   },
+   "dica": "São registros de acompanhamento, no fim da numeração das classes.",
+   "dicaBolso": "Ato potencial: classes 7 e 8.",
+   "fonte": "MCASP, 11ª edição, Parte IV (PCASP)",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "No Balanço Patrimonial do setor público, um ativo é classificado como circulante quando, entre outros casos, se espera realizá-lo:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "dentro do prazo do plano plurianual em vigor."
+    },
+    {
+     "letra": "B",
+     "texto": "até o fim do mandato do chefe do Executivo."
+    },
+    {
+     "letra": "C",
+     "texto": "em até trinta dias após a data das demonstrações contábeis."
+    },
+    {
+     "letra": "D",
+     "texto": "em até doze meses após a data das demonstrações contábeis."
+    },
+    {
+     "letra": "E",
+     "texto": "em qualquer prazo, se houver dotação orçamentária."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "O critério é o prazo de doze meses após a data das demonstrações. O mandato e o plano plurianual são marcos políticos e de planejamento, e a existência de dotação se relaciona com o critério financeiro da Lei 4.320.",
+   "aula": {
+    "titulo": "Circulante e não circulante",
+    "texto": "A separação ajuda a avaliar a **liquidez**, isto é, a capacidade de pagar as contas próximas com os recursos que entrarão logo. O mesmo corte de prazo é usado para o **passivo**.",
+    "exemplos": [],
+    "atencao": "Caixa e equivalentes são circulantes, salvo se houver restrição de uso por prazo maior."
+   },
+   "dica": "É o mesmo corte usado na contabilidade das empresas.",
+   "dicaBolso": "Circulante: até doze meses após o balanço.",
+   "fonte": "MCASP, 11ª edição, Parte II (PCP)",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "A demonstração que detalha, coluna por coluna, o que mudou no capital social, nas reservas e nos resultados acumulados de uma entidade pública é a:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Demonstração das Variações Patrimoniais."
+    },
+    {
+     "letra": "B",
+     "texto": "Demonstração das Mutações do Patrimônio Líquido."
+    },
+    {
+     "letra": "C",
+     "texto": "Demonstração da Dívida Flutuante."
+    },
+    {
+     "letra": "D",
+     "texto": "Demonstração da Execução da Despesa."
+    },
+    {
+     "letra": "E",
+     "texto": "Demonstração dos Fluxos de Caixa."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "A Demonstração das Mutações do Patrimônio Líquido (DMPL) abre cada componente do patrimônio líquido, do saldo inicial ao final. A DVP mostra como se formou o resultado, e a dos Fluxos de Caixa trata apenas do dinheiro.",
+   "aula": {
+    "titulo": "Mutações do patrimônio líquido",
+    "texto": "O patrimônio líquido pode mudar por **resultado do período**, por ajustes de exercícios anteriores, por aumento de capital ou por reservas. Ver só o saldo final não permite saber **qual desses fatos** causou a mudança.",
+    "exemplos": [],
+    "atencao": "Uma demonstração apura o resultado; outra mostra para onde ele foi."
+   },
+   "dica": "Capital, reservas e resultados acumulados pertencem a qual grupo do balanço?",
+   "dicaBolso": "DMPL acompanha cada conta do patrimônio líquido.",
+   "fonte": "MCASP, 11ª edição, Parte V (DCASP); NBC TSP 11",
+   "dificuldade": 1
+  }
+ ]
+}
