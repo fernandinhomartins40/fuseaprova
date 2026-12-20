@@ -182,7 +182,7 @@ export const VideoAnuncio: React.FC<PropsAnuncio> = (p) => {
     const linha = linhaAnuncio(p);
     const t = ANUNCIOS[p.tipo];
     const marca = linha.cenas.find((c) => c.nome === 'marca')?.inicio ?? linha.duracao;
-    const logo = linha.cenas.find((c) => c.nome === 'logo');
+    const fecho = linha.cenas.find((c) => c.nome === 'fecho');
     return criarVideo({
       linha,
       componentes: { ...t.cenas, marca: Assinatura },
@@ -190,7 +190,8 @@ export const VideoAnuncio: React.FC<PropsAnuncio> = (p) => {
       trilha: t.trilha,
       sobreposicao: () => (
         <>
-          <BarraMarca ate={marca} fora={logo ? [logo.inicio, logo.inicio + logo.duracao - 12] : undefined} />
+          {/* 7-apresentador: sem logo enquanto ele fala e no encerramento (lá o logo é grande) */}
+          <BarraMarca ate={p.tipo === 'apresentador' ? (fecho?.inicio ?? marca) + 6 : marca} fora={p.tipo === 'apresentador' ? [-20, linha.cenas[0].duracao - 12] : undefined} />
           <Legenda linha={linha} legendas={p.legendas} tam={64} y={1800} frases pula={['fecho', 'parcelas', 'botao', 'oferta', ...(p.tipo === 'apresentador' ? ['gancho'] : [])]} />
         </>
       ),

@@ -159,14 +159,18 @@ def clipes(d: dict, tipo: str) -> dict[str, list[tuple[str, str, str | None]]]:
                 'app': [comum(f"q-app4b-{chave(b)}", f"No app: trilha do cargo, questões da {bf}, simulados e revisão.")],
                 'parcelas': [comum('q-parcelas2', 'Depois, {{R$ 297|duzentos e noventa e sete}}. Em até {{6x|seis vezes}} no cartão.')]}
     if tipo == 'apresentador':
-        # ~23 s: a fala dele (5 s), a marca, o salário, o app, a frase da oferta e o preço no fecho (reaproveita clipes)
-        dado = f"{cargo}: {reais_falado(e['valor']).replace(' reais', '')} por mês." if e else 'Salário todo mês, com estabilidade.'
+        # roteiro aprovado pelo dono em 19/12, palavra por palavra: apresentador → salário → vaga → app → oferta → fecho
+        ap = json.loads(APRESENTADORES.read_text(encoding='utf-8'))[s]
+        cc = ap.get('cargo_curto', cargo)  # "Guarda Civil"
+        v = e['valor']
+        sal = f"{{{{R$ {v:,.0f}|{molde.por_extenso(int(v)).capitalize()} reais}}}}".replace(',', '.')
+        nivel = nivel_falado(e['nivel'])
         return {'gancho': [(f'concursos/{s}/c-apresentador', 'fala', None)],  # o clipe dele (apresentador())
-                'logo': [comum('ap-marca', 'Esse é o Fuse Aprova.')],
-                'dado': [meu('ap-dado2', dado)],
-                'app': [comum(f"q-app1b-{chave(b)}", f"No app: trilha do cargo, questões da {bf} e simulados.")],
-                'oferta': [curso],
-                'fecho': [oferta]}
+                'salario': [meu('ap-salario', f"{sal} por mês… trabalhando na sua cidade.")],
+                'vaga': [meu('ap-vaga', f"São {num_vagas} de {cc}, e só pede {nivel}. A prova é dia {data(d['prova'])}.")],
+                'app': [meu('ap-app', f"Quem vai passar já começou a estudar. No Fuse Aprova você estuda só o que cai pra {cc}, com questões da {bf}, que é a banca da prova, e simulado igualzinho ao dia.")],
+                'oferta': [meu('ap-oferta', f"É o curso preparatório pra você passar no concurso de {d['cidade']}. {R197}, só até {data(ate)}, e dá pra parcelar.")],
+                'fecho': [comum('ap-toca', 'Toca no botão e começa hoje.')]}
     if tipo == 'grupo':
         return {'gancho': [comum('q-grupo1', 'Uma questão por dia, grátis no WhatsApp.')],
                 'grupo': [meu('q-grupo2', f"É o grupo do Fuse Aprova pro {d['alvo']}.")],
@@ -397,8 +401,8 @@ def legendas_txt(d: dict) -> None:
                     'E no app do Fuse Aprova, a trilha completa e simulados.', '',
                     'Entre no grupo: <LINK DO GRUPO>'],
         '7-apresentador': [f"Vai fazer o {d['alvo']}? Olha isso!", '',
-                           f"{cargo}: {sal} por mês. {vagas}, prova em {dm(d['prova'])}." if e else f"{vagas}, prova em {dm(d['prova'])}.",
-                           f"No app do Fuse Aprova: a trilha de {cargo}, {banco}, simulados e revisão do que errou.",
+                           f"{cargo}: {sal} por mês, trabalhando na sua cidade. {vagas}, prova em {dm(d['prova'])}.",
+                           f"No Fuse Aprova você estuda só o que cai pra {cargo}, com {banco} (a banca da prova) e simulados.",
                            f"{curso}. {preco}"],
     }
     if not (APRESENTADORES.exists() and d['slug'] in json.loads(APRESENTADORES.read_text(encoding='utf-8'))):

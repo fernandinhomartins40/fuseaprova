@@ -1,0 +1,93 @@
+{
+  "voz": "Qrdut83w0Cr152Yb4Xn3",
+  "nomeVoz": "Paulo",
+  "modelo": "eleven_v4",
+  "semente": 1414,
+  "ajustes": {
+    "stability": 0.45,
+    "similarity_boost": 0.8,
+    "style": 0.45,
+    "use_speaker_boost": true,
+    "speed": 1.2
+  },
+  "nomeOrigem": {
+    "wav": "audio/nome-paulo.wav",
+    "texto": "o aplicativo do Fúzi Apróva."
+  },
+  "titulo": "concursos/senges-pr-2026/c-ap-vaga",
+  "pronuncia": {
+    "Fuse": "Fúzi",
+    "Aprova": "Apróva"
+  },
+  "falas": {
+    "fala": [
+      "São treze vagas de Guarda Civil, e só pede ensino médio. A prova é dia dezessete de janeiro."
+    ]
+  },
+  "legendas": {
+    "fala": [
+      [
+        [
+          "São",
+          0
+        ],
+        [
+          "13 vagas",
+          1
+        ],
+        [
+          "de",
+          3
+        ],
+        [
+          "Guarda",
+          4
+        ],
+        [
+          "Civil,",
+          5
+        ],
+        [
+          "e",
+          6
+        ],
+        [
+          "só",
+          7
+        ],
+        [
+          "pede",
+          8
+        ],
+        [
+          "ensino",
+          9
+        ],
+        [
+          "médio.",
+          10
+        ],
+        [
+          "A",
+          11
+        ],
+        [
+          "prova",
+          12
+        ],
+        [
+          "é",
+          13
+        ],
+        [
+          "dia",
+          14
+        ],
+        [
+          "17/01.",
+          15
+        ]
+      ]
+    ]
+  }
+}

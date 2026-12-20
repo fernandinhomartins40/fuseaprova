@@ -149,7 +149,7 @@ const Contagem: React.FC<{ em: number; x: number; y: number }> = ({ em, x, y }) 
 
 /* ---- cenas comuns: app e fecho -------------------------------------------------------------------- */
 type Item = { icone: Nome3D; texto: string; k: string };
-const TELAS: Record<string, string> = { trilha: 'telas/real-trilha.png', questoes: 'telas/real-acerto.png', simulados: 'telas/real-simulado.png', revisao: 'telas/real-revisao.png', licao: 'telas/real-trilha.png' };
+const TELAS: Record<string, string> = { cai: 'telas/real-trilha.png', simulado: 'telas/real-simulado.png', trilha: 'telas/real-trilha.png', questoes: 'telas/real-acerto.png', simulados: 'telas/real-simulado.png', revisao: 'telas/real-revisao.png', licao: 'telas/real-trilha.png' };
 
 /** O app: celular de lado com as telas reais trocando e as etiquetas que entram uma a uma (padrão do v87). */
 const cenaApp = (titulo: string, itens: (d: DadosAnuncio, e: ReturnType<typeof useE>) => Item[]): React.FC<PropsCena> => ({ falas }) => {
@@ -638,12 +638,123 @@ const Oferta7: React.FC<PropsCena> = ({ falas }) => {
   );
 };
 
+
+/** "R$ 2.832 por mês… trabalhando na sua cidade": o valor enorme em cima e o crachá 3D do cargo no centro. */
+const Salario7: React.FC<PropsCena> = ({ falas }) => {
+  const [a] = falas;
+  const e = useE()!; // o formato do apresentador exige um cargo com salário (scripts/anuncio.py)
+  const f = useCurrentFrame();
+  const cidade = q(a, 'trabalhando', 0.6);
+  const conta = Math.round(interpolate(f, [a.ini - 4, a.ini + 22], [0, e.valor], { ...CLAMP, easing: (t) => 1 - (1 - t) ** 3 }));
+  const corte = e.nome.indexOf(' ', 8) > 0 ? e.nome.indexOf(' ', 8) : e.nome.length;
+  return (
+    <FundoMarca a={AMB.pessego}>
+      <Revela em={a.ini - 8} style={{ position: 'absolute', left: 0, right: 0, top: 250, textAlign: 'center', fontFamily: fonte.display, fontWeight: 800, color: M.laranja, lineHeight: 1 }}>
+        <span style={{ fontSize: 90, verticalAlign: 'top', marginRight: 10 }}>R$</span>
+        <span style={{ fontSize: 230 }}>{valor(conta)}</span>
+        <div style={{ fontSize: 70, color: M.petroleo, marginTop: 6 }}>por mês</div>
+      </Revela>
+      <Cracha em={a.ini} linhas={[e.nome.slice(0, corte), e.nome.slice(corte + 1)]} topo={640} escala={0.86} />
+      <Obj nome="icone_localizacao" x={850} y={1260} tamanho={210} em={cidade} de="cima" />
+      <Efeito nome="ding" em={a.ini + 22} volume={0.4} />
+      <Efeito nome="pop" em={cidade} volume={0.3} />
+      <Aviso claro />
+    </FundoMarca>
+  );
+};
+
+/** A vaga: três cartões entram um a um no tempo da fala (vagas, escolaridade, data da prova). */
+const Vaga7: React.FC<PropsCena> = ({ falas }) => {
+  const [a] = falas;
+  const d = useD();
+  const e = useE()!; // o formato do apresentador exige um cargo com salário (scripts/anuncio.py)
+  const nivel = /médio/i.test(e.nivel) ? 'Só ensino médio' : /fundamental/i.test(e.nivel) ? 'Só ensino fundamental' : /técnico/i.test(e.nivel) ? 'Ensino técnico' : 'Ensino superior';
+  const itens: [number, string, Nome3D][] = [
+    [q(a, ['vagas', 'vaga'], 0.15) - 4, d.vagas ? `${d.vagas} ${d.vagas === 1 ? 'vaga' : 'vagas'}` : 'Cadastro reserva', 'icone_perfil'],
+    [q(a, 'ensino', 0.45) - 4, nivel, 'icone_livro_portugues'],
+    [q(a, 'prova', 0.7) - 4, `Prova ${dm(d.prova)}`, 'icone_calendario'],
+  ];
+  const titulo = `Concurso da / *${d.orgao}*`;
+  return (
+    <FundoMarca a={AMB.agua}>
+      <Titulo texto={titulo} em={a.ini - 6} tamanho={cabe(titulo, 100)} claro />
+      {itens.map(([em, texto, icone], i) => (
+        <Revela key={texto} em={em} style={{ position: 'absolute', left: 120, right: 120, top: 560 + i * 300 }}>
+          <div style={{ display: 'flex', alignItems: 'center', gap: 36, padding: '28px 44px', borderRadius: 40, background: '#fff', boxShadow: '0 30px 60px rgba(0,69,76,0.2)' }}>
+            <Img src={staticFile(`img/marca3d/${icone}.png`)} style={{ width: 150, height: 150, objectFit: 'contain' }} />
+            <div style={{ fontFamily: fonte.display, fontWeight: 800, fontSize: 78, lineHeight: 1.05, color: i === 2 ? M.laranja : M.petroleo }}>{texto}</div>
+          </div>
+        </Revela>
+      ))}
+      {itens.map(([em, texto]) => <Efeito key={texto} nome="pop" em={em} volume={0.35} />)}
+      <Aviso claro />
+    </FundoMarca>
+  );
+};
+
+const AppAp = cenaApp('Quem vai passar / *já começou.*', (d, e) => {
+  const mil = Math.floor((d.questao?.questoes_banca ?? 0) / 1000);
+  return [
+    { icone: 'icone_especificos_cargo', texto: `Só o que cai pra ${e!.nome}`, k: 'cai' },
+    { icone: 'icone_acerto', texto: mil ? `+${mil} mil questões da ${d.banca}` : `Questões da ${d.banca}`, k: 'questoes' },
+    { icone: 'icone_simulados', texto: 'Simulado igual ao dia da prova', k: 'simulado' },
+  ];
+});
+
+/** Oferta: a frase da regra de copy, o cartão de R$ 197 e a data com o parcelamento. */
+const OfertaAp: React.FC<PropsCena> = ({ falas }) => {
+  const [a] = falas;
+  const d = useD();
+  const frase = fraseOferta(d);
+  const preco = q(a, 'cento', 0.5);
+  const parcela = q(a, 'parcelar', 0.85);
+  return (
+    <FundoMarca a={AMB.pessego}>
+      <Titulo texto={frase} em={a.ini - 6} tamanho={cabe(frase, 78)} claro />
+      <Carne em={a.ini + 6} abre={parcela} destaca={parcela + 6} />
+      <Revela em={preco + 10} style={{ position: 'absolute', left: 0, right: 0, top: 1430, textAlign: 'center' }}>
+        <div style={{ fontFamily: fonte.display, fontWeight: 800, fontSize: 60, color: M.petroleo }}>
+          R$ 197 até {dm(d.r197_ate)} · <span style={{ color: M.laranja }}>6x de R$ 32,83</span>
+        </div>
+      </Revela>
+      <Efeito nome="whoosh" em={a.ini + 6} volume={0.35} />
+      <Efeito nome="pop" em={preco + 10} volume={0.3} />
+      <Efeito nome="whoosh" em={parcela} volume={0.3} />
+      <Aviso claro />
+    </FundoMarca>
+  );
+};
+
+/** Encerramento: o logo grande (só aqui), faísca e o botão do site. */
+const FechoAp: React.FC<PropsCena> = ({ falas }) => {
+  const [a] = falas;
+  const f = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  const em = a.ini - 6;
+  const m = mola(f, fps, em, { damping: 9, stiffness: 170 });
+  const brilho = interpolate(f, [em + 6, em + 34], [-40, 140], CLAMP);
+  return (
+    <FundoMarca a={AMB.petroleo}>
+      <Clarao x={540} y={760} cor="255,178,122" raio={640} forca={0.35} />
+      <div style={{ position: 'absolute', left: 540 - 440, top: 760 - 170, width: 880, height: 340, display: 'flex', alignItems: 'center', justifyContent: 'center', borderRadius: 56, background: '#fff', overflow: 'hidden', boxShadow: '0 40px 90px rgba(0,0,0,0.35)', transform: `scale(${0.5 + 0.5 * m}) rotate(${(1 - m) * -6}deg)`, opacity: Math.min(1, m * 2) }}>
+        <Img src={staticFile('img/logo-completa.webp')} style={{ width: 760 }} />
+        <div style={{ position: 'absolute', inset: 0, background: `linear-gradient(115deg, transparent ${brilho - 15}%, rgba(255,255,255,0.8) ${brilho}%, transparent ${brilho + 15}%)` }} />
+      </div>
+      <Faisca em={em + 2} x={540} y={760} raio={440} />
+      <BotaoSite em={em + 12} y={1130} />
+      <Efeito nome="pop" em={em + 2} volume={0.45} />
+      <Efeito nome="pop" em={em + 12} volume={0.35} />
+      <Aviso />
+    </FundoMarca>
+  );
+};
+
 /* ---- montagem ------------------------------------------------------------------------------------- */
 export const PILOTO = {
   '1': { ordem: ['gancho', 'concurso', 'prep', 'app', 'fecho'], cenas: { gancho: Salario1, concurso: Concurso, prep: Preparatorio, app: App1, fecho: Fecho }, sobra: { gancho: -4, concurso: -6, prep: -6, app: -6, fecho: 10 }, trilha: 'audio/concursos/_trilha/1.wav' },
   '2': { ordem: ['gancho', 'banca', 'resposta', 'app', 'fecho'], cenas: { gancho: Acerta2, banca: Banca2, resposta: Resposta2, app: App2, fecho: Fecho }, sobra: { gancho: -6, banca: 40, resposta: -4, app: -6, fecho: 10 }, trilha: 'audio/concursos/_trilha/3.wav' },
   '3': { ordem: ['gancho', 'concurso', 'agora', 'app', 'fecho'], cenas: { gancho: Prova3, concurso: Concurso3, agora: Agora3, app: App3, fecho: Fecho }, sobra: { gancho: 0, concurso: -6, agora: -6, app: -6, fecho: 10 }, trilha: 'audio/concursos/_trilha/5.wav' },
   '4': { ordem: ['gancho', 'curso', 'app', 'parcelas'], cenas: { gancho: Preco4, curso: Curso4, app: App4, parcelas: Parcelas4 }, sobra: { gancho: -4, curso: -6, app: -6, parcelas: 24 }, trilha: 'audio/concursos/_trilha/4.wav' },
-  apresentador: { ordem: ['gancho', 'logo', 'dado', 'app', 'oferta', 'fecho'], cenas: { gancho: Apresentador7, logo: Logo7, dado: Dado7, app: App7, oferta: Oferta7, fecho: Fecho }, sobra: { gancho: -12, logo: -8, dado: -8, app: -8, oferta: -6, fecho: -6 }, trilha: 'audio/concursos/_trilha/1.wav' },
+  apresentador: { ordem: ['gancho', 'salario', 'vaga', 'app', 'oferta', 'fecho'], cenas: { gancho: Apresentador7, salario: Salario7, vaga: Vaga7, app: AppAp, oferta: OfertaAp, fecho: FechoAp }, sobra: { gancho: -12, salario: -8, vaga: -8, app: -8, oferta: -6, fecho: 14 }, trilha: 'audio/concursos/_trilha/1.wav' },
   grupo: { ordem: ['gancho', 'grupo', 'horarios', 'app', 'botao'], cenas: { gancho: Grupo1, grupo: Grupo2, horarios: Horarios, app: App6, botao: Botao6 }, sobra: { gancho: -4, grupo: -6, horarios: -6, app: -6, botao: 14 }, trilha: 'audio/concursos/_trilha/2.wav' },
 };
