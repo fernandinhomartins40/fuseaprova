@@ -169,7 +169,7 @@ export const ANUNCIOS: Record<string, Tipo> = {
   // identidade Fuse Aprova do piloto de Sengés (src/concursos/piloto.tsx); o CENAS12 antigo fica só de referência
   '1': { ...PILOTO['1'], transicoes: [chicote(), luzQuente(), chicote(), luzQuente(), luzQuente()] },
   '2': { ...PILOTO['2'], transicoes: [continua(), continua(), luzQuente(), chicote(), luzQuente()] },  // corte invisível: a questão segue na frente
-  '3': { ...PILOTO['3'], transicoes: [glitch(), luzQuente()] },
+  '3': { ...PILOTO['3'], transicoes: [chicote(), continua(), luzQuente(), chicote(), luzQuente()] },
   '4': { ...PILOTO['4'], transicoes: [glitch(), chicote()] },
   grupo: { ...PILOTO.grupo, transicoes: [chicote(), luzQuente()] },
   ...GRUPO_IA,

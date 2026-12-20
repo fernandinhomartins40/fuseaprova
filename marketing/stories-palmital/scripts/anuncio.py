@@ -171,11 +171,15 @@ def clipes(d: dict, tipo: str) -> dict[str, list[tuple[str, str, str | None]]]:
                 # dono 20/12: o vídeo precisa de um fechamento; é o mesmo do 7-apresentador aprovado (logo grande e botão)
                 'encerra': [comum('ap-toca', 'Toca no botão e começa hoje.')]}
     if tipo == '3':
-        return {'gancho': [meu('q-prova', f"Prova em {data(d['prova'])}.")],
-                'concurso': [meu('q-concurso3b', f"É o {d['alvo']}: {num_vagas}.")],
-                'agora': [comum('q-agora', 'Dá tempo, se começar hoje com o Fuse Aprova.')],
-                'app': [comum('q-app3b', 'No app: trilha do cargo, lição curta por dia e simulados.')],
-                'fecho': [oferta]}
+        # dono 20/12: mesma técnica do 1-salário (dado mais forte primeiro, cada frase puxa a próxima); sem "faltam N dias"
+        treina = f"com {{{{mais de {mil} mil|mais de {molde.por_extenso(mil)} mil}}}} questões dela" if mil else 'com as questões dela'
+        dia1 = f"{{{{{int(d['prova'][8:])} de {molde.dia(d['prova']).split(' de ')[-1]}|{molde.dia(d['prova']).capitalize()}}}}}"
+        return {'gancho': [meu('p3-data2', f"{dia1}. É o dia da prova do concurso da Prefeitura de {d['cidade']}.")],
+                'tempo': [comum('p3-tempo', 'Até lá, não dá tempo de estudar tudo. Dá tempo de estudar o que cai.')],
+                'banca': [comum(f'p3-banca-{chave(b)}', f"E quem decide o que cai é a {bf}, a banca da prova.")],
+                'app': [comum(f'p3-app-{chave(b)}-{mil}', f"No Fuse Aprova você treina {treina}, em lições curtas, e faz simulados no estilo da banca.")],
+                'fecho': [meu('t-fecho', f"É o curso preparatório pra você passar no {d['alvo']}. Na promoção, {R197}, em até {{{{6x|seis vezes}}}} sem juros. Depois de {data(ate)}, {R_CHEIO}.")],
+                'encerra': [comum('ap-toca', 'Toca no botão e começa hoje.')]}
     if tipo == '4':
         return {'gancho': [oferta], 'curso': [curso],
                 'app': [comum(f"q-app4b-{chave(b)}", f"No app: trilha do cargo, questões da {bf}, simulados e revisão.")],
@@ -276,7 +280,7 @@ def props_clipes(d: dict, tipo: str) -> dict:
             n, l = carrega(cid)
             nar[cena] += n[nome]
             leg.update({k: v for k, v in l.items() if any(f['arquivo'] == k for f in n[nome])})
-    extra = {'questao': questao(d)} if tipo in ('1', '2', 'grupo') else {}
+    extra = {'questao': questao(d)} if tipo in ('1', '2', '3', 'grupo') else {}
     if tipo == '1' and d['slug'] in CARGO_CURTO:
         extra['cargo_curto'] = CARGO_CURTO[d['slug']]
     if tipo in CLIPE_IA:
