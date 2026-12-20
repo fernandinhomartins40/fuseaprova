@@ -162,7 +162,10 @@ export const cenaApp = (titulo: string, itens: (d: DadosAnuncio, e: ReturnType<t
     const fa = falas.find((x) => x.palavras?.some(([w]) => w === k)) ?? ult;
     return Math.min(q(fa, k, frac), fa.fim - 10);
   };
-  const lista = itens(d, e).map((it, i) => ({ ...it, em: quando(it.k, 0.2 + i * 0.2) }));
+  // dono 20/12: a etiqueta de cima entra primeiro, depois a do meio, depois a de baixo (ordenadas pelo tempo da fala),
+  // cada uma um pouco antes da palavra e com pelo menos 8 quadros entre elas
+  const lista = itens(d, e).map((it, i) => ({ ...it, em: quando(it.k, 0.2 + i * 0.2) - 6 })).sort((x, y) => x.em - y.em);
+  lista.forEach((it, i) => { if (i > 0) it.em = Math.max(it.em, lista[i - 1].em + 8); });
   return (
     <FundoMarca a={amb}>
       {extra}
@@ -176,36 +179,59 @@ export const cenaApp = (titulo: string, itens: (d: DadosAnuncio, e: ReturnType<t
   );
 };
 
-/** Fecho (o do v87): "Estude com o Fuse Aprova", ícone do app em 3D, o preço e o botão do site. */
+/** Fecho: título do concurso, ícone do app em 3D e o CARTÃO de preço (pedido do dono em 20/12: card com destaque e
+ *  objetos 3D, nada de texto solto). Cada linha entra um pouco antes da palavra; nada fica parado esperando a fala. */
 const Fecho: React.FC<PropsCena> = ({ falas }) => {
   const [a] = falas;
   const d = useD();
   const f = useCurrentFrame();
+  const { fps } = useVideoConfig();
   const ult = falas[falas.length - 1];
-  // regra do dono: cada linha entra um pouco antes da palavra; sem tela parada esperando a fala
-  const preco = q(a, ['cento', 'r'], 0.1) - 6;
-  const acesso = Math.min(q(a, 'promoção', 0.5) - 6, preco - 10);
-  const depois = Math.max(q(a, 'depois', 0.9) - 6, preco + 8);
+  const promo = Math.min(q(a, 'promoção', 0.5) - 6, q(a, ['cento', 'r'], 0.1) - 16);
+  const preco = promo + 10;  // o preço já vem com o cartão: cartão vazio esperando a voz é proibido
+  const depois = Math.max(q(a, 'depois', 0.9) - 6, preco + 12);
+  const cheio = (d as { preco?: { cheio: number } }).preco?.cheio ?? 297;
+  const cartao = promo - 12;  // 1ª frase: o ícone grande; na promoção ele sobe e o cartão chega
+  const m = mola(f, fps, cartao, { damping: 15, stiffness: 150 });
+  const brilho = interpolate(f, [cartao + 8, cartao + 34], [-30, 130], CLAMP);
+  const vp = mola(f, fps, preco, { damping: 11, stiffness: 190 });
+  const linha = (em: number) => {
+    const p = mola(f, fps, em, { damping: 15, stiffness: 170 });
+    return { opacity: Math.min(1, p * 2), transform: `translateY(${(1 - p) * 26}px)`, filter: p < 0.7 ? `blur(${(0.7 - p) * 10}px)` : undefined };
+  };
+  const titulo = `Se prepare pro / *concurso de ${d.cidade}.*`;
   return (
     <FundoMarca a={AMB.petroleo}>
-      <div style={{ position: 'absolute', left: 540 - 380, top: 0, width: 760, height: 1500, background: 'linear-gradient(180deg, rgba(255,226,180,0), rgba(255,226,180,0.2) 60%, rgba(255,226,180,0))', clipPath: 'polygon(42% 0, 58% 0, 100% 100%, 0 100%)', opacity: interpolate(f, [a.ini - 8, a.ini + 8], [0, 1], CLAMP) }} />
-      <Titulo texto={`Se prepare pro / *concurso de ${d.cidade}.*`} em={a.ini - 8} tamanho={cabe(`Se prepare pro / *concurso de ${d.cidade}.*`, 106)} />
-      <Logo3D src="img/app/icone.png" raio={0.225} x={540} y={860} tamanho={340} em={a.ini - 6} />
-      <Revela em={a.ini + 6} style={{ position: 'absolute', left: 0, right: 0, top: 1035, textAlign: 'center' }}>
-        <div style={{ fontFamily: fonte.corpo, fontWeight: 900, fontSize: 36, letterSpacing: '0.12em', color: '#7FE3DA' }}>CURSO PREPARATÓRIO · {d.cidade.toUpperCase()}</div>
-      </Revela>
-      <Revela em={acesso} style={{ position: 'absolute', left: 0, right: 0, top: 1095, textAlign: 'center' }}>
-        <div style={{ fontFamily: fonte.display, fontWeight: 800, fontSize: 52, color: '#fff' }}>Promoção · acesso completo</div>
-      </Revela>
-      <Revela em={preco} style={{ position: 'absolute', left: 0, right: 0, top: 1170, textAlign: 'center' }}>
-        <div style={{ fontFamily: fonte.display, fontWeight: 800, fontSize: 86, color: '#fff' }}>R$ 197 <span style={{ color: '#FFB27A', fontSize: 60 }}>até {dm(d.r197_ate)}</span></div>
-      </Revela>
-      <Revela em={depois} style={{ position: 'absolute', left: 0, right: 0, top: 1285, textAlign: 'center' }}>
-        <div style={{ fontFamily: fonte.display, fontWeight: 800, fontSize: 46, color: 'rgba(255,255,255,0.85)' }}>depois R$ {(d as { preco?: { cheio: number } }).preco?.cheio ?? 297} · em até 6x</div>
-      </Revela>
-      <BotaoSite em={Math.min(ult.fim - 20, depois + 10)} y={1420} />
-      <Efeito nome="ding" em={a.ini} volume={0.35} />
-      <Efeito nome="pop" em={preco} volume={0.35} />
+      <Clarao x={540} y={980} cor="0,190,190" raio={820} forca={0.35} />
+      <Titulo texto={titulo} em={a.ini - 8} tamanho={cabe(titulo, 104)} />
+      <div style={{ position: 'absolute', inset: 0, transformOrigin: '540px 900px', transform: `translateY(${-360 * m}px) scale(${1 - 0.5 * m})` }}>
+        <Logo3D src="img/app/icone.png" raio={0.225} x={540} y={900} tamanho={360} em={a.ini - 6} />
+      </div>
+      <div style={{ position: 'absolute', left: 0, right: 0, top: 1130, textAlign: 'center', fontFamily: fonte.corpo, fontWeight: 900, fontSize: 40, letterSpacing: '0.14em', color: '#7FE3DA', opacity: Math.min(1, mola(f, fps, a.ini + 4) * 2) * (1 - m), transform: `translateY(${m * 60}px)` }}>CURSO PREPARATÓRIO · {d.cidade.toUpperCase()}</div>
+      {/* cartão */}
+      <div style={{ position: 'absolute', left: 90, top: 700, width: 900, height: 690, borderRadius: 56, background: 'linear-gradient(170deg, #FFFFFF 0%, #F3FBFA 60%, #E3F4F2 100%)', boxShadow: '0 50px 100px rgba(0,20,25,0.55), 0 14px 0 #9CCFCB, inset 0 2px 0 #fff', transform: `translateY(${(1 - m) * 260}px) scale(${0.85 + 0.15 * m}) rotateX(${(1 - m) * 18}deg)`, opacity: Math.min(1, m * 2), overflow: 'hidden', fontFamily: fonte.display, textAlign: 'center' }}>
+        <div style={{ position: 'absolute', inset: 0, background: `linear-gradient(115deg, transparent ${brilho - 12}%, rgba(255,255,255,0.9) ${brilho}%, transparent ${brilho + 12}%)`, pointerEvents: 'none' }} />
+        <div style={{ marginTop: 84, fontFamily: fonte.corpo, fontWeight: 900, fontSize: 32, letterSpacing: '0.14em', color: M.turquesa }}>CURSO PREPARATÓRIO · {d.cidade.toUpperCase()}</div>
+        <div style={{ marginTop: 6, fontWeight: 800, fontSize: 50, color: M.petroleo, ...linha(promo) }}>Acesso completo ao app</div>
+        <div style={{ marginTop: 4, fontWeight: 800, fontSize: 210, lineHeight: 1, color: M.laranjaVivo, textShadow: `0 3px 0 ${M.laranja}, 0 6px 0 #B9400D, 0 9px 0 #9E360B, 0 24px 30px rgba(168,56,11,0.35)`, transform: `scale(${0.6 + 0.4 * vp})`, opacity: Math.min(1, vp * 2.5) }}>
+          <span style={{ fontSize: 92, verticalAlign: 'top', marginRight: 8 }}>R$</span>197
+        </div>
+        <div style={{ display: 'flex', justifyContent: 'center', gap: 18, marginTop: 18, ...linha(preco + 6) }}>
+          <div style={{ display: 'flex', alignItems: 'center', gap: 10, padding: '12px 26px', borderRadius: 40, background: M.petroleo, color: '#fff', fontWeight: 800, fontSize: 40, boxShadow: `0 6px 0 ${M.petroleoEsc}` }}>até {dm(d.r197_ate)}</div>
+          <div style={{ display: 'flex', alignItems: 'center', padding: '12px 26px', borderRadius: 40, background: '#E3F4F2', color: M.petroleo, fontWeight: 800, fontSize: 40, boxShadow: '0 6px 0 #B5DCD8' }}>em até 6x</div>
+        </div>
+        <div style={{ margin: '30px 70px 0', borderTop: '3px dashed #C4E2DF', paddingTop: 22, fontWeight: 800, fontSize: 40, color: '#5F7A7C', ...linha(depois) }}>
+          Depois de {dm(d.r197_ate)}: R$ {cheio}
+        </div>
+      </div>
+      {/* selo PROMOÇÃO e objetos 3D presos ao cartão */}
+      <div style={{ position: 'absolute', left: 56, top: 652, padding: '12px 30px 16px', borderRadius: 22, background: `linear-gradient(160deg, ${M.laranjaVivo}, ${M.laranja})`, color: '#fff', fontFamily: fonte.display, fontWeight: 800, fontSize: 40, letterSpacing: '0.04em', boxShadow: '0 16px 30px rgba(168,56,11,0.5), inset 0 -6px 0 rgba(0,0,0,0.18)', ...(() => { const p = mola(f, fps, promo, { damping: 9, stiffness: 200 }); return { transform: `rotate(-8deg) scale(${p})`, opacity: Math.min(1, p * 2) }; })() }}>PROMOÇÃO</div>
+      <Obj nome="icone_coroa_acesso" x={965} y={690} tamanho={160} em={promo + 4} de="gira" />
+      <BotaoSite em={Math.min(ult.fim - 20, depois + 8)} y={1530} />
+      <Efeito nome="whoosh" em={cartao - 2} volume={0.3} />
+      <Efeito nome="pop" em={promo} volume={0.35} />
+      <Efeito nome="ding" em={preco} volume={0.45} />
+      <Efeito nome="pop" em={depois} volume={0.25} />
       <Aviso />
     </FundoMarca>
   );
