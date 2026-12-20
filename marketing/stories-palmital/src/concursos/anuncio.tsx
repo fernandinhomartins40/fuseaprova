@@ -11,7 +11,7 @@ import { Linha, montarLinha, Narracao } from '../linhaDoTempo';
 import { fonte } from '../tema';
 import { criarVideo } from '../Video';
 import { ANO, Bokeh, CHAMPANHE, Explosao, MarDeBolas, Ouro, Peca3D, Placar, Poeira, Raios, Tag3D, TituloAno } from '../mundos/fimdeano';
-import { chicote, glitch, luzQuente } from '../mundos/kit';
+import { chicote, continua, glitch, luzQuente } from '../mundos/kit';
 import { PILOTO } from './piloto';
 import { GRUPO_IA } from './grupoIA';
 import { Assinatura, BarraMarca, Camera, JA, reais, useE, type DadosAnuncio } from './anuncio12';
@@ -168,7 +168,7 @@ export const ANUNCIOS: Record<string, Tipo> = {
   },
   // identidade Fuse Aprova do piloto de Sengés (src/concursos/piloto.tsx); o CENAS12 antigo fica só de referência
   '1': { ...PILOTO['1'], transicoes: [chicote(), luzQuente()] },
-  '2': { ...PILOTO['2'], transicoes: [luzQuente(), chicote()] },
+  '2': { ...PILOTO['2'], transicoes: [continua(), continua(), luzQuente(), chicote()] },  // corte invisível: a questão segue na frente
   '3': { ...PILOTO['3'], transicoes: [glitch(), luzQuente()] },
   '4': { ...PILOTO['4'], transicoes: [glitch(), chicote()] },
   grupo: { ...PILOTO.grupo, transicoes: [chicote(), luzQuente()] },

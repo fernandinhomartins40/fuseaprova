@@ -267,14 +267,75 @@ const App1 = cenaApp('Tudo / *no app.*', (d, e) => [
 ]);
 
 /* ---- 2 · questão ---------------------------------------------------------------------------------- */
-const CelQuestao: React.FC<{ em: number; certa: number }> = ({ em, certa }) => (
-  <Celular modelo="cel-frente" x={540} y={1060} largura={430} em={em} de="zoom" flutua={false} telas={[{ em: -999, conteudo: <TelaQuestao certa={certa} /> }]} />
-);
+// Pedido do dono (20/12): o celular fica, mas a TELA salta para a frente, grande, para a pessoa ler e responder; mostra a
+// resposta e volta para dentro do celular. As três cenas (gancho, banca, resposta) têm corte invisível entre si.
+const CEL = { y: 1060, l: 620 };
+const kc = CEL.l / 703;  // cel-frente: 703×1404, tela de (40, 20) a (682, 1382)
+const DENTRO = { x: 540 - CEL.l / 2 + 40 * kc, y: CEL.y - (1404 * kc) / 2 + 20 * kc, e: (642 * kc) / 390 };
+const FRENTE = { x: 140, y: 490, e: 800 / 390 };
+
+/** A questão com o mesmo desenho da tela do app (390 de largura), para encaixar certinho na tela do celular. */
+const CartaoQuestao: React.FC<{ certa: number }> = ({ certa }) => {
+  const f = useCurrentFrame();
+  const qq = useQ();
+  const c = interpolate(f, [certa, certa + 8], [0, 1], CLAMP);
+  return (
+    <div style={{ width: 390, background: '#F7FAFA', fontFamily: fonte.corpo, padding: '62px 18px 20px', boxSizing: 'border-box' }}>
+      <div style={{ display: 'flex', alignItems: 'center', gap: 10 }}>
+        <div style={{ fontSize: 18, color: '#9AA4A6' }}>✕</div>
+        <div style={{ flex: 1, height: 10, borderRadius: 5, background: '#E3ECEC' }}>
+          <div style={{ width: '60%', height: '100%', borderRadius: 5, background: M.turquesa }} />
+        </div>
+      </div>
+      <div style={{ marginTop: 18, fontSize: 12, fontWeight: 800, color: M.turquesa, letterSpacing: '0.06em' }}>QUESTÃO REAL · {qq.banca.toUpperCase()}</div>
+      <div style={{ marginTop: 8, fontSize: 19, fontWeight: 800, lineHeight: 1.25, color: M.tinta }}>{qq.enunciado}</div>
+      {qq.alternativas.map(([l, t]) => {
+        const ok = l === qq.gabarito;
+        return (
+          <div key={l} style={{ display: 'flex', alignItems: 'center', gap: 12, marginTop: 10, padding: '10px 14px', borderRadius: 16, background: ok && c > 0 ? `rgba(34,197,94,${0.16 * c})` : '#fff', border: `2px solid ${ok && c > 0 ? `rgba(22,163,74,${c})` : '#E3ECEC'}`, borderBottomWidth: 4, opacity: ok ? 1 : 1 - c * 0.55, transform: ok ? `scale(${1 + 0.04 * Math.sin(Math.min(c, 1) * Math.PI)})` : undefined }}>
+            <div style={{ width: 30, height: 30, borderRadius: 15, display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: 14, fontWeight: 900, color: ok && c > 0.5 ? '#fff' : M.petroleo, background: ok && c > 0.5 ? '#16A34A' : '#EEF5F5' }}>{ok && c > 0.5 ? '✓' : l}</div>
+            <div style={{ fontSize: 16, fontWeight: 700, color: M.tinta }}>{t}</div>
+          </div>
+        );
+      })}
+    </div>
+  );
+};
+
+/** Celular grande e a tela que salta dele: `sai` = quando a tela vem para a frente (-999 = já está na frente),
+ *  `volta` = quando volta para dentro. Com rastro e sombra que cresce no voo. */
+const QuestaoSalta: React.FC<{ celEm: number; sai: number; volta?: number; certa: number }> = ({ celEm, sai, volta, certa }) => {
+  const f = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  const ida = sai < -900 ? 1 : mola(f, fps, sai, { damping: 16, stiffness: 170 });
+  const vol = volta === undefined ? 0 : mola(f, fps, volta, { damping: 18, stiffness: 190 });
+  const p = Math.max(0, Math.min(1.04, ida - vol));  // 0 = dentro do celular, 1 = na frente
+  const x = interpolate(p, [0, 1], [DENTRO.x, FRENTE.x]);
+  const y = interpolate(p, [0, 1], [DENTRO.y, FRENTE.y]);
+  const e = interpolate(p, [0, 1], [DENTRO.e, FRENTE.e]);
+  const voando = Math.abs(ida - Math.round(ida)) + Math.abs(vol - Math.round(vol));
+  const naFrente = Math.min(1, p);
+  return (
+    <>
+      <AbsoluteFill style={{ filter: `blur(${naFrente * 6}px) brightness(${1 - naFrente * 0.25})` }}>
+        <Celular modelo="cel-frente" x={540} y={CEL.y} largura={CEL.l} em={celEm} de="baixo" flutua={false} telas={[{ em: -999, conteudo: <TelaQuestao certa={certa} /> }]} />
+      </AbsoluteFill>
+      {f >= celEm + 4 && (
+        <div style={{ position: 'absolute', left: x, top: y, transform: `scale(${e}) rotate(${Math.sin(p * Math.PI) * -3}deg)`, transformOrigin: '0 0', borderRadius: 26 + naFrente * 10, overflow: 'hidden', boxShadow: `0 ${20 + naFrente * 30}px ${30 + naFrente * 50}px rgba(8,40,45,${0.15 + naFrente * 0.25})`, filter: voando > 0.08 ? `blur(${Math.min(voando * 10, 5)}px)` : undefined, opacity: p > 0.02 || f > celEm + 10 ? 1 : 0 }}>
+          <CartaoQuestao certa={certa} />
+        </div>
+      )}
+      {sai > -900 && <Efeito nome="whoosh" em={sai - 2} volume={0.35} />}
+      {sai > -900 && <Efeito nome="pop" em={sai + 6} volume={0.3} />}
+      {volta !== undefined && <Efeito nome="whoosh" em={volta - 2} volume={0.3} />}
+    </>
+  );
+};
 
 const Acerta2: React.FC<PropsCena> = () => (
   <FundoMarca a={AMB.agua}>
     <Titulo texto="Você acerta / *esta questão?*" em={-40} tamanho={110} claro />
-    <CelQuestao em={-30} certa={99999} />
+    <QuestaoSalta celEm={-6} sai={10} certa={99999} />
     <Aviso claro />
   </FundoMarca>
 );
@@ -286,24 +347,25 @@ const Banca2: React.FC<PropsCena> = ({ falas }) => {
   const titulo = `Questão da ${qq.banca}, / *banca do concurso de ${d.cidade}*`;
   return (
     <FundoMarca a={AMB.agua}>
-      <Titulo texto={titulo} em={a.ini - 6} tamanho={cabe(titulo, 92)} claro />
-      <CelQuestao em={-30} certa={99999} />
-      <Contagem em={a.fim + 4} x={870} y={1420} />
-      {[0, 15, 30].map((k) => <Efeito key={k} nome="pop" em={a.fim + 4 + k} volume={0.3} />)}
+      <Titulo texto={titulo} em={a.ini - 10} tamanho={cabe(titulo, 92)} claro />
+      <QuestaoSalta celEm={-999} sai={-999} certa={99999} />
+      <Contagem em={a.fim} x={900} y={1580} />
+      {[0, 15, 30].map((k) => <Efeito key={k} nome="pop" em={a.fim + k} volume={0.3} />)}
       <Aviso claro />
     </FundoMarca>
   );
 };
 
-const Resposta2: React.FC<PropsCena> = ({ falas }) => {
+const Resposta2: React.FC<PropsCena> = ({ falas, duracao }) => {
   const [a] = falas;
   const qq = useQ();
-  const certa = q(a, 'letra', 0.5);
+  const certa = q(a, 'letra', 0.5) - 6;  // regra do dono: o destaque vem um pouco antes da palavra
+  const volta = Math.min(certa + 22, duracao - 16);
   return (
     <FundoMarca a={AMB.agua}>
-      <Titulo texto={`Resposta: / *letra ${qq.gabarito}*`} em={a.ini - 6} tamanho={110} claro />
-      <CelQuestao em={-30} certa={certa} />
-      <Obj nome="icone_acerto" x={860} y={760} tamanho={200} em={certa} de="gira" />
+      <Titulo texto={`Resposta: / *letra ${qq.gabarito}*`} em={a.ini - 10} tamanho={110} claro />
+      <QuestaoSalta celEm={-999} sai={-999} volta={volta} certa={certa} />
+      <Obj nome="icone_acerto" x={880} y={1500} tamanho={220} em={certa} de="gira" />
       <Efeito nome="ding" em={certa} volume={0.45} />
       <Aviso claro />
     </FundoMarca>
