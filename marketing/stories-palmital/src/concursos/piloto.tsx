@@ -219,7 +219,7 @@ const Fecho: React.FC<PropsCena> = ({ falas }) => {
 /* ---- 1 · salário ---------------------------------------------------------------------------------- */
 // Dono 20/12: roteiro aprovado (valor primeiro). Visual: UM objeto com sentido por cena, realista, e o resto quieto. O valor é
 // 3D de verdade (Three.js, luz de estúdio); crachá, calendário e caderno são peças geradas, com a área de texto em branco.
-const PECAS = { cracha: [1024, 1536], calendario: [1122, 1402], prova: [1122, 1402], livros: [1122, 1402] } as const;
+const PECAS = { cracha: [1024, 1536], calendario: [1122, 1402], prova: [1122, 1402], livros: [1122, 1402], maquina: [1122, 1402] } as const;
 const Peca: React.FC<{ nome: keyof typeof PECAS; x: number; y: number; largura: number; ry?: number; rz?: number; children?: React.ReactNode }> = ({ nome, x, y, largura, ry = 0, rz = 0, children }) => {
   const [w, h] = PECAS[nome];
   return (
@@ -354,12 +354,12 @@ const Vagas1: React.FC<PropsCena> = (p) => {
 };
 
 /** Calendário de argolas realista; as folhas viram pelas argolas até o dia. */
-const Calendario1: React.FC<{ em: number; chega: number }> = ({ em, chega: fim }) => {
+const Calendario1: React.FC<{ em: number; chega: number; data?: string; rotulo?: string; titulo?: string; carimbo?: React.ReactNode }> = ({ em, chega: fim, data, rotulo = 'dia da prova', titulo, carimbo }) => {
   const d = useD();
   const f = useCurrentFrame();
   const { fps } = useVideoConfig();
   const m = mola(f, fps, em, { damping: 14, stiffness: 120 });
-  const [ano, mes, dia] = d.prova.split('-').map(Number);
+  const [ano, mes, dia] = (data ?? d.prova).split('-').map(Number);
   const MES = ['JANEIRO', 'FEVEREIRO', 'MARÇO', 'ABRIL', 'MAIO', 'JUNHO', 'JULHO', 'AGOSTO', 'SETEMBRO', 'OUTUBRO', 'NOVEMBRO', 'DEZEMBRO'][mes - 1];
   const passos = Math.min(4, dia - 1);
   const p = interpolate(f, [em + 4, fim], [0, passos], { ...CLAMP, easing: (t) => 1 - (1 - t) ** 1.6 });
@@ -371,13 +371,13 @@ const Calendario1: React.FC<{ em: number; chega: number }> = ({ em, chega: fim }
     <>
       <div style={{ position: 'absolute', left: 75, top: 205, width: 972, height: 180, display: 'flex', alignItems: 'center', justifyContent: 'center', fontFamily: fonte.corpo, fontWeight: 900, fontSize: 92, letterSpacing: '0.08em', color: '#fff' }}>{MES} {ano}</div>
       <div style={{ position: 'absolute', left: 75, top: 430, width: 972, textAlign: 'center', fontFamily: fonte.display, fontWeight: 800, fontSize: 620, lineHeight: 1, color: M.petroleo }}>{num}</div>
-      <div style={{ position: 'absolute', left: 75, top: 1090, width: 972, textAlign: 'center', fontFamily: fonte.display, fontWeight: 800, fontSize: 104, lineHeight: 1, color: M.laranja, opacity: num === dia ? 1 : 0 }}>dia da prova</div>
+      <div style={{ position: 'absolute', left: 75, top: 1090, width: 972, textAlign: 'center', fontFamily: fonte.display, fontWeight: 800, fontSize: 104, lineHeight: 1, color: M.laranja, opacity: num === dia ? 1 : 0 }}>{rotulo}</div>
     </>
   );
   const pulo = Math.sin(interpolate(f, [fim, fim + 14], [0, 1], CLAMP) * Math.PI) * 0.04;
   return (
     <>
-      <Titulo texto={`A prova é dia / *${dia} de ${MES.toLowerCase()}.*`} em={em} tamanho={110} y={30} claro />
+      <Titulo texto={titulo ?? `A prova é dia / *${dia} de ${MES.toLowerCase()}.*`} em={em} tamanho={110} y={30} claro />
       <div style={{ position: 'absolute', inset: 0, transform: `translateX(${(1 - m) * 900}px)` }}>
         <Peca nome="calendario" x={540} y={1080} largura={780 * (1 + pulo)} ry={(1 - m) * 34 + Math.sin(f / 30) * 3}>
           <Folha n={vira > 0 ? n + 1 : n} />
@@ -391,6 +391,7 @@ const Calendario1: React.FC<{ em: number; chega: number }> = ({ em, chega: fim }
             </div>
           ) : null}
           <div style={{ position: 'absolute', inset: 0, clipPath: 'inset(0 0 1206px 0)' }}><Img src={url} style={{ width: 1122, height: 1402 }} /></div>
+          {carimbo}
         </Peca>
       </div>
       <Efeito nome="whoosh" em={em} volume={0.35} />
@@ -698,52 +699,86 @@ const Preco4: React.FC<PropsCena> = ({ falas }) => {
   );
 };
 
-/** "Dá menos de R$ 33 por mês, em 6x sem juros." */
+/** "Dá menos de R$ 33 por mês, em 6x sem juros.": a maquininha entra com a parcela já na tela. */
 const Parcelas4: React.FC<PropsCena> = ({ falas }) => {
   const [a] = falas;
+  const f = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  const m = mola(f, fps, a.ini - 10, { damping: 15, stiffness: 120 });
+  const sj = mola(f, fps, q(a, 'seis', 0.3) - 4, { damping: 12, stiffness: 190 });
   return (
-    <FundoMarca a={AMB.petroleo}>
-      <Numero4 texto="32,83" largura={6.6} troca={a.ini - 6} acima="6x de" legenda="sem juros" />
-      <Titulo texto="Menos de R$ 33 / *por mês.*" em={a.ini - 6} tamanho={110} y={30} />
-      <Efeito nome="whoosh" em={a.ini - 6} volume={0.25} />
-      <Aviso />
+    <FundoMarca a={AMB.pessego}>
+      <Titulo texto="Menos de R$ 33 / *por mês.*" em={a.ini - 10} tamanho={110} y={30} claro />
+      <div style={{ position: 'absolute', inset: 0, transform: `translateY(${(1 - m) * 1200}px) rotate(${(1 - m) * 8}deg)` }}>
+        <Peca nome="maquina" x={540} y={1120} largura={1000} ry={Math.sin(f / 30) * 3}>
+          <div style={{ position: 'absolute', left: 368, top: 243, width: 389, height: 359, display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'center', fontFamily: fonte.display, fontWeight: 800, lineHeight: 1, color: M.petroleo, background: 'linear-gradient(180deg, #FFFFFF, #EEF7F6)' }}>
+            <div style={{ fontSize: 70 }}>6x de</div>
+            <div style={{ fontSize: 112, color: M.laranja, marginTop: 6 }}><span style={{ fontSize: 50 }}>R$ </span>32,83</div>
+            <div style={{ marginTop: 18, padding: '8px 22px', borderRadius: 30, background: M.petroleo, color: '#fff', fontSize: 44, transform: `scale(${sj})` }}>sem juros</div>
+          </div>
+        </Peca>
+      </div>
+      <Efeito nome="whoosh" em={a.ini - 10} volume={0.3} />
+      <Efeito nome="pop" em={q(a, 'seis', 0.3) - 4} volume={0.3} />
+      <Aviso claro />
     </FundoMarca>
   );
 };
 
-/** "Pra disputar uma vaga de guarda civil que paga R$ 2.832 por mês." (o mesmo valor 3D do 1-salário) */
+/** "Pra disputar uma vaga de guarda civil que paga R$ 2.832 por mês.": o crachá do cargo desce com o salário. */
 const Salario4: React.FC<PropsCena> = ({ falas }) => {
   const [a] = falas;
   const d = useD() as DadosAnuncio & { cargo_curto?: string };
   const e = useE();
-  const curto = (d.cargo_curto ?? e?.nome ?? '').toLowerCase();
-  const t = `Vaga de / *${curto}* / em ${d.cidade}`;
+  const f = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  const m = mola(f, fps, a.ini - 10, { damping: 13, stiffness: 95 });
+  const v = mola(f, fps, a.ini + 2, { damping: 12, stiffness: 170 });
+  const curto = d.cargo_curto ?? e?.nome ?? '';
+  const t = `Vaga de / *${curto.toLowerCase()}* / em ${d.cidade}`;
   return (
-    <FundoMarca a={AMB.petroleo}>
-      <Numero4 texto={valor(e?.valor ?? 0)} largura={7.2} troca={a.ini - 6} legenda="por mês" />
-      <Titulo texto={t} em={a.ini - 6} tamanho={Math.min(104, cabe(t, 104))} y={30} />
-      <Efeito nome="whoosh" em={a.ini - 6} volume={0.25} />
-      <Aviso />
+    <FundoMarca a={AMB.agua}>
+      <Titulo texto={t} em={a.ini - 10} tamanho={Math.min(104, cabe(t, 104))} y={30} claro />
+      <div style={{ position: 'absolute', inset: 0, WebkitMaskImage: 'linear-gradient(180deg, transparent 560px, #000 700px)' }}>
+        <div style={{ position: 'absolute', inset: 0, transformOrigin: '540px -400px', transform: `translateY(${(1 - m) * -1300}px) rotate(${(1 - m) * 9 + Math.sin(f / 20) * 1.1}deg)` }}>
+          <Peca nome="cracha" x={540} y={-300 + 922} largura={1230}>
+            <div style={{ position: 'absolute', left: 315, top: 936, width: 394, height: 102, display: 'flex', alignItems: 'center', justifyContent: 'center', fontFamily: fonte.corpo, fontWeight: 900, fontSize: curto.length > 16 ? 28 : 40, color: '#fff' }}>{curto}</div>
+            <div style={{ position: 'absolute', left: 300, top: 1090, width: 424, textAlign: 'center', fontFamily: fonte.display, fontWeight: 800, lineHeight: 1, color: M.petroleo, transform: `scale(${0.7 + 0.3 * v})`, opacity: Math.min(1, v * 2) }}>
+              <div style={{ fontSize: 50, color: M.petroleo }}>salário</div>
+              <div style={{ fontSize: 118, color: M.laranja, marginTop: 6 }}><span style={{ fontSize: 56 }}>R$ </span>{valor(e?.valor ?? 0)}</div>
+              <div style={{ fontSize: 56, marginTop: 6 }}>por mês</div>
+            </div>
+          </Peca>
+        </div>
+      </div>
+      <Efeito nome="whoosh" em={a.ini - 10} volume={0.3} />
+      <Efeito nome="ding" em={a.ini + 2} volume={0.35} />
+      <Aviso claro />
     </FundoMarca>
   );
 };
 
-/** "Mas o R$ 197 é promoção e vai só até 6 de janeiro. Depois, fica R$ 297.": o 197 gira e volta como o preço cheio. */
+/** "Mas o R$ 197 é promoção e vai só até 6 de janeiro. Depois, fica R$ 297.": o calendário vira até o dia; depois cai o carimbo. */
 const Prazo4: React.FC<PropsCena> = ({ falas }) => {
   const [a] = falas;
   const d = useD() as DadosAnuncio & { preco?: { cheio: number } };
   const f = useCurrentFrame();
-  const vira = q(a, 'depois', 0.9) - 4;
-  const g = interpolate(f, [vira, vira + 16], [0, 1], { ...CLAMP, easing: (t) => (t < 0.5 ? 2 * t * t : 1 - (-2 * t + 2) ** 2 / 2) });
-  const depois = g >= 0.5;
+  const { fps } = useVideoConfig();
+  const [, mes, dia] = d.r197_ate.split('-').map(Number);
+  const depois = q(a, 'depois', 0.9) - 4;
+  const c = mola(f, fps, depois, { damping: 10, stiffness: 210 });
+  const carimbo = f >= depois ? (
+    <div style={{ position: 'absolute', left: 326, top: 1000, width: 470, height: 250, borderRadius: 30, border: '12px solid #D9480F', color: '#D9480F', display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'center', fontFamily: fonte.display, fontWeight: 800, lineHeight: 1, background: 'rgba(255,248,240,0.9)', transform: `rotate(-12deg) scale(${2.2 - 1.2 * c})`, opacity: Math.min(1, c * 2), boxShadow: '0 18px 30px rgba(120,40,0,0.25)' }}>
+      <div style={{ fontSize: 54 }}>depois</div>
+      <div style={{ fontSize: 120 }}>R$ {d.preco?.cheio ?? 297}</div>
+    </div>
+  ) : null;
   return (
-    <FundoMarca a={AMB.petroleo}>
-      <Numero4 texto={depois ? String(d.preco?.cheio ?? 297) : '197'} largura={6} cor={depois ? '#B9C9C8' : '#FF5A0A'} troca={a.ini - 6} giro={g * Math.PI * 2}
-        legenda={depois ? `depois de ${dm(d.r197_ate)}` : `até ${dm(d.r197_ate)}`} />
-      <Titulo texto={`Promoção só até / *${dm(d.r197_ate)}.*`} em={a.ini - 6} tamanho={110} y={30} />
-      <Efeito nome="whoosh" em={a.ini - 6} volume={0.25} />
-      <Efeito nome="whoosh" em={vira} volume={0.4} />
-      <Aviso />
+    <FundoMarca a={AMB.pessego}>
+      <Calendario1 em={a.ini - 8} chega={Math.max(a.ini + 14, q(a, 'janeiro', 0.6) - 2)} data={d.r197_ate} rotulo={f >= depois ? '' : 'último dia do R$ 197'}
+        titulo={`R$ 197 só até / *${dia} de ${MESES3[mes - 1]}.*`} carimbo={carimbo} />
+      <Efeito nome="pop" em={depois} volume={0.45} />
+      <Aviso claro />
     </FundoMarca>
   );
 };
