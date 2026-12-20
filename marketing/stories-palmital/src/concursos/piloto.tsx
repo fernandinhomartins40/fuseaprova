@@ -259,20 +259,41 @@ const Peca: React.FC<{ nome: keyof typeof PECAS; x: number; y: number; largura: 
   );
 };
 
+/** Contornos de um glifo em formas com furos: furo é o contorno que fica dentro de um número ímpar de outros (não depende
+ *  do sentido do traçado, que varia entre fontes). */
+const formasGlifo = (sp: THREE.ShapePath): THREE.Shape[] => {
+  const cs = sp.subPaths.map((c) => c.getPoints(24));
+  const dentro = (pt: THREE.Vector2, poly: THREE.Vector2[]) => {
+    let r = false;
+    for (let i = 0, j = poly.length - 1; i < poly.length; j = i++) {
+      const [a, b] = [poly[i], poly[j]];
+      if (a.y > pt.y !== b.y > pt.y && pt.x < ((b.x - a.x) * (pt.y - a.y)) / (b.y - a.y) + a.x) r = !r;
+    }
+    return r;
+  };
+  const nivel = cs.map((c, i) => cs.filter((o, j) => j !== i && dentro(c[0], o)).length);
+  const fora = cs.map((c, i) => ({ c, i })).filter(({ i }) => nivel[i] % 2 === 0);
+  return fora.map(({ c, i }) => {
+    const forma = new THREE.Shape(THREE.ShapeUtils.isClockWise(c) ? [...c].reverse() : c);
+    cs.forEach((h, j) => {
+      if (nivel[j] === nivel[i] + 1 && dentro(h[0], c)) forma.holes.push(new THREE.Path(THREE.ShapeUtils.isClockWise(h) ? h : [...h].reverse()));
+    });
+    return forma;
+  });
+};
+
 type Glifos = { upm: number; g: Record<string, { d: string; a: number }> };
 /** Texto 3D com a fonte da marca (só "R$", algarismos, ponto e vírgula). `altura` = tamanho da letra em unidades do palco. */
 const Valor3D: React.FC<{ texto: string; largura: number; cor: string }> = ({ texto, largura, cor }) => {
   const letras = React.useMemo(() => {
     const { upm, g } = glifos as Glifos;
     let x = 0;
-    const r: { geo: THREE.ExtrudeGeometry; x: number; y: number; k: number }[] = [];
-    texto.split('').forEach((c, i) => {
-      if (c === ' ') { x += upm * 0.12; return; }
-      const k = i < 2 ? 0.5 : 1;  // "R$" menor, alinhado pelo topo dos algarismos
-      const formas = new SVGLoader().parse(`<svg xmlns="http://www.w3.org/2000/svg"><path d="${g[c].d}"/></svg>`).paths.flatMap((p) => SVGLoader.createShapes(p));
-      const geo = new THREE.ExtrudeGeometry(formas, { depth: upm * 0.09, bevelEnabled: true, bevelSize: upm * 0.034, bevelThickness: upm * 0.05, bevelOffset: -upm * 0.03, bevelSegments: 14, curveSegments: 32 });
-      r.push({ geo, x, y: k === 1 ? 0 : upm * 0.3, k });
-      x += (g[c].a + upm * 0.022) * k;  // folga para os algarismos não se fundirem
+    const r: { geo: THREE.ExtrudeGeometry; x: number }[] = [];
+    texto.split('').forEach((c) => {
+            const formas = new SVGLoader().parse(`<svg xmlns="http://www.w3.org/2000/svg"><path d="${g[c].d}"/></svg>`).paths.flatMap((p) => formasGlifo(p));
+      const geo = new THREE.ExtrudeGeometry(formas, { depth: upm * 0.16, bevelEnabled: true, bevelSize: upm * 0.012, bevelThickness: upm * 0.016, bevelOffset: -upm * 0.006, bevelSegments: 8, curveSegments: 40 });
+      r.push({ geo, x });
+      x += g[c].a + upm * 0.012;
     });
     return { r, total: x, upm };
   }, [texto]);
@@ -280,8 +301,8 @@ const Valor3D: React.FC<{ texto: string; largura: number; cor: string }> = ({ te
   return (
     <group scale={e} position={[-largura / 2, -letras.upm * 0.31 * e, 0]}>
       {letras.r.map((l, i) => (
-        <mesh key={i} geometry={l.geo} position={[l.x, l.y, 0]} scale={[l.k, l.k, 1]} castShadow receiveShadow>
-          <meshPhysicalMaterial color={cor} roughness={0.34} metalness={0.05} clearcoat={1} clearcoatRoughness={0.12} envMapIntensity={0.9} />
+        <mesh key={i} geometry={l.geo} position={[l.x, 0, 0]} castShadow receiveShadow>
+          <meshPhysicalMaterial color={cor} roughness={0.42} metalness={0} clearcoat={0.55} clearcoatRoughness={0.25} envMapIntensity={0.7} />
         </mesh>
       ))}
     </group>
@@ -302,21 +323,22 @@ const Salario1: React.FC<PropsCena> = ({ falas }) => {
   const giro = interpolate(f, [0, troca], [-0.34, 0.16], { ...CLAMP, easing: (t) => 1 - (1 - t) ** 2 }) * (1 - m);
   const t = `Salário de / *${curto}* / em ${d.cidade}`;
   return (
-    <FundoMarca a={AMB.marfim}>
-      {/* sombra macia de estúdio: nada de sombra dura recortada na parede */}
-      <div style={{ position: 'absolute', left: 150, width: 780, top: 1065 + 110 * m, height: 46, borderRadius: '50%', background: 'rgba(90,45,15,0.34)', filter: 'blur(26px)' }} />
-      <div style={{ position: 'absolute', inset: 0, filter: 'drop-shadow(0 26px 30px rgba(110,45,10,0.22))' }}>
-        <Palco ambiente={0.62} forcaLuz={2.4} luz={[-4, 9, 8]}>
-          <group position={px(540, 930 + 110 * m)} rotation={[-0.1, giro + Math.sin(f / 40) * 0.05, 0]} scale={1.2 - 0.2 * abre}>
-            <Valor3D texto={`R$ ${valor(e?.valor ?? 0)}`} largura={9.1} cor="#FF5A0A" />
-          </group>
-        </Palco>
-      </div>
-      <Titulo texto={t} em={troca} tamanho={Math.min(104, cabe(t, 104))} y={30} claro />
-      <div style={{ position: 'absolute', left: 0, right: 0, top: 1150 + 110 * m, textAlign: 'center', fontFamily: fonte.display, fontWeight: 800, fontSize: 104, lineHeight: 1, color: M.petroleo }}>por mês</div>
+    <FundoMarca a={AMB.petroleo}>
+      <Clarao x={540} y={960 + 110 * m} cor="0,175,180" raio={760} forca={0.5} />
+      {/* R$ em cima, à esquerda; o valor ocupa a largura toda; uma luz de estúdio atravessa as letras */}
+      <div style={{ position: 'absolute', left: 110, width: 860, top: 1120 + 110 * m, height: 54, borderRadius: '50%', background: 'rgba(0,14,18,0.6)', filter: 'blur(28px)' }} />
+      <Palco ambiente={0.7} forcaLuz={2.1} luz={[-4, 9, 9]}>
+        <pointLight position={[interpolate(f, [0, 110], [-7, 7], CLAMP), 1.6, 3.2]} intensity={30} color="#FFA640" />
+        <group position={px(540, 970 + 110 * m)} rotation={[0.14, giro * 0.6 + Math.sin(f / 40) * 0.04, 0]} scale={1.06 - 0.06 * abre}>
+          <group position={[-3.75, 2.15, 0]}><Valor3D texto="R$" largura={1.7} cor="#FFF4E6" /></group>
+          <Valor3D texto={valor(e?.valor ?? 0)} largura={9.2} cor="#FF5A0A" />
+        </group>
+      </Palco>
+      <Titulo texto={t} em={troca} tamanho={Math.min(104, cabe(t, 104))} y={30} />
+      <div style={{ position: 'absolute', left: 0, right: 0, top: 1200 + 110 * m, textAlign: 'center', fontFamily: fonte.display, fontWeight: 800, fontSize: 110, lineHeight: 1, color: '#FFF4E6' }}>por mês</div>
       <Efeito nome="ding" em={2} volume={0.3} />
       <Efeito nome="whoosh" em={troca} volume={0.25} />
-      <Aviso claro />
+      <Aviso />
     </FundoMarca>
   );
 };
