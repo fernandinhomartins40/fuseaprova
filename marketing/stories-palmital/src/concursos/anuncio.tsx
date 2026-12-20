@@ -170,7 +170,7 @@ export const ANUNCIOS: Record<string, Tipo> = {
   '1': { ...PILOTO['1'], transicoes: [chicote(), luzQuente(), chicote(), luzQuente(), luzQuente()] },
   '2': { ...PILOTO['2'], transicoes: [continua(), continua(), luzQuente(), chicote(), luzQuente()] },  // corte invisível: a questão segue na frente
   '3': { ...PILOTO['3'], transicoes: [chicote(), continua(), luzQuente(), chicote(), luzQuente()] },
-  '4': { ...PILOTO['4'], transicoes: [glitch(), chicote()] },
+  '4': { ...PILOTO['4'], transicoes: [continua(), continua(), chicote(), chicote(), luzQuente()] },
   grupo: { ...PILOTO.grupo, transicoes: [chicote(), luzQuente()] },
   ...GRUPO_IA,
   apresentador: { ...PILOTO.apresentador, transicoes: [chicote(), luzQuente(), chicote(), glitch(), luzQuente()] },

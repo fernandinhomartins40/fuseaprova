@@ -655,52 +655,95 @@ const Banca3: React.FC<PropsCena> = ({ falas }) => {
 };
 
 /* ---- 4 · oferta ----------------------------------------------------------------------------------- */
-const Preco4: React.FC<PropsCena> = () => {
-  const d = useD();
+// Dono 20/12: padrão do 1-salário. Preço em 3D → parcela → salário → app → o 197 gira e vira o preço cheio → botão.
+/** Número 3D no centro com legenda; desce quando o título entra (igual ao salário). A animação nunca espera a fala. */
+const Numero4: React.FC<{ texto: string; largura: number; cor?: string; troca: number; giro?: number; legenda: React.ReactNode; acima?: string }> = ({ texto, largura, cor = '#FF5A0A', troca, giro: volta = 0, legenda, acima }) => {
+  const f = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  const abre = interpolate(f, [0, 22], [0, 1], { ...CLAMP, easing: (t) => 1 - (1 - t) ** 4 });
+  const m = mola(f, fps, troca, { damping: 18, stiffness: 90 });
+  const giro = interpolate(f, [0, troca], [-0.3, 0.12], { ...CLAMP, easing: (t) => 1 - (1 - t) ** 2 }) * (1 - m);
+  const y = 950 + 110 * m;
   return (
-    <FundoMarca a={AMB.pessego}>
-      <Titulo texto={`R$ 197, / *só até ${dm(d.r197_ate)}*`} em={-40} tamanho={120} claro />
-      <Carne em={-30} abre={99999} destaca={99999} />
-      <Obj nome="icone_relogio" x={860} y={760} tamanho={190} em={10} de="cima" giro={12} />
-      <Aviso claro />
-    </FundoMarca>
+    <>
+      <Clarao x={540} y={y} cor="0,175,180" raio={760} forca={0.5} />
+      <div style={{ position: 'absolute', left: 160, width: 760, top: y + 170, height: 54, borderRadius: '50%', background: 'rgba(0,14,18,0.6)', filter: 'blur(28px)' }} />
+      {acima ? <div style={{ position: 'absolute', left: 0, right: 0, top: y - 410, textAlign: 'center', fontFamily: fonte.display, fontWeight: 800, fontSize: 100, lineHeight: 1, color: '#FFF4E6' }}>{acima}</div> : null}
+      <Palco ambiente={0.7} forcaLuz={2.1} luz={[-4, 9, 9]}>
+        <pointLight position={[interpolate(f, [0, 110], [-7, 7], CLAMP), 1.6, 3.2]} intensity={30} color="#FFA640" />
+        <group position={px(540, y)} rotation={[0.14, giro * 0.6 + volta + Math.sin(f / 40) * 0.04, 0]} scale={1.06 - 0.06 * abre}>
+          <group position={[-largura / 2 + 0.55, 1.95, 0]}><Valor3D texto="R$" largura={1.3} cor="#FFF4E6" /></group>
+          <Valor3D texto={texto} largura={largura} cor={cor} />
+        </group>
+      </Palco>
+      <div style={{ position: 'absolute', left: 0, right: 0, top: y + 240, textAlign: 'center', fontFamily: fonte.display, fontWeight: 800, fontSize: 100, lineHeight: 1, color: '#FFF4E6' }}>{legenda}</div>
+    </>
   );
 };
 
-const Curso4: React.FC<PropsCena> = ({ falas }) => {
+/** "R$ 197. Esse é o preço do curso preparatório pra você passar no concurso de Sengés." */
+const Preco4: React.FC<PropsCena> = ({ falas }) => {
   const [a] = falas;
   const d = useD();
-  const frase = fraseOferta(d);
+  const troca = q(a, 'esse', 0.5) - 8;
+  const t = `Curso preparatório / pro concurso / *de ${d.cidade}*`;
   return (
-    <FundoMarca a={AMB.marfim}>
-      <Titulo texto={frase} em={a.ini - 6} tamanho={cabe(frase, 78)} claro />
-      <Logo3D src="img/app/icone.png" raio={0.225} x={540} y={1000} tamanho={420} em={a.ini} />
-      <Efeito nome="whoosh" em={a.ini} volume={0.35} />
-      <Aviso claro />
+    <FundoMarca a={AMB.petroleo}>
+      <Numero4 texto="197" largura={6} troca={troca} legenda="na promoção" />
+      <Titulo texto={t} em={troca} tamanho={Math.min(100, cabe(t, 100))} y={30} />
+      <Efeito nome="ding" em={2} volume={0.3} />
+      <Efeito nome="whoosh" em={troca} volume={0.25} />
+      <Aviso />
     </FundoMarca>
   );
 };
 
-const App4 = cenaApp('O curso / *é um app.*', (d, e) => [
-  { icone: 'icone_especificos_cargo', texto: e ? `Trilha de ${e.nome}` : 'Trilha do cargo', k: 'trilha' },
-  { icone: 'icone_acerto', texto: `Questões da ${d.banca}`, k: 'questoes' },
-  { icone: 'icone_simulados', texto: 'Simulados', k: 'simulados' },
-  { icone: 'icone_revisao', texto: 'Revisão do que errou', k: 'revisao' },
-]);
-
-/** Depois R$ 297, ou 6x: o carnê se abre em leque; o botão entra no fim. */
+/** "Dá menos de R$ 33 por mês, em 6x sem juros." */
 const Parcelas4: React.FC<PropsCena> = ({ falas }) => {
   const [a] = falas;
-  const seis = q(a, 'seis', 0.5);
-  const trinta = q(a, 'trinta', 0.7);
   return (
-    <FundoMarca a={AMB.pessego}>
-      <Titulo texto="Depois, R$ 297. / *Ou 6x de R$ 32,83.*" em={a.ini - 6} tamanho={96} claro />
-      <Carne em={a.ini - 8} abre={seis} destaca={trinta} />
-      <BotaoSite em={a.fim - 4} y={1420} />
-      <Efeito nome="whoosh" em={seis} volume={0.35} />
-      <Efeito nome="pop" em={a.fim - 4} volume={0.4} />
-      <Aviso claro />
+    <FundoMarca a={AMB.petroleo}>
+      <Numero4 texto="32,83" largura={6.6} troca={a.ini - 6} acima="6x de" legenda="sem juros" />
+      <Titulo texto="Menos de R$ 33 / *por mês.*" em={a.ini - 6} tamanho={110} y={30} />
+      <Efeito nome="whoosh" em={a.ini - 6} volume={0.25} />
+      <Aviso />
+    </FundoMarca>
+  );
+};
+
+/** "Pra disputar uma vaga de guarda civil que paga R$ 2.832 por mês." (o mesmo valor 3D do 1-salário) */
+const Salario4: React.FC<PropsCena> = ({ falas }) => {
+  const [a] = falas;
+  const d = useD() as DadosAnuncio & { cargo_curto?: string };
+  const e = useE();
+  const curto = (d.cargo_curto ?? e?.nome ?? '').toLowerCase();
+  const t = `Vaga de / *${curto}* / em ${d.cidade}`;
+  return (
+    <FundoMarca a={AMB.petroleo}>
+      <Numero4 texto={valor(e?.valor ?? 0)} largura={7.2} troca={a.ini - 6} legenda="por mês" />
+      <Titulo texto={t} em={a.ini - 6} tamanho={Math.min(104, cabe(t, 104))} y={30} />
+      <Efeito nome="whoosh" em={a.ini - 6} volume={0.25} />
+      <Aviso />
+    </FundoMarca>
+  );
+};
+
+/** "Mas o R$ 197 é promoção e vai só até 6 de janeiro. Depois, fica R$ 297.": o 197 gira e volta como o preço cheio. */
+const Prazo4: React.FC<PropsCena> = ({ falas }) => {
+  const [a] = falas;
+  const d = useD() as DadosAnuncio & { preco?: { cheio: number } };
+  const f = useCurrentFrame();
+  const vira = q(a, 'depois', 0.9) - 4;
+  const g = interpolate(f, [vira, vira + 16], [0, 1], { ...CLAMP, easing: (t) => (t < 0.5 ? 2 * t * t : 1 - (-2 * t + 2) ** 2 / 2) });
+  const depois = g >= 0.5;
+  return (
+    <FundoMarca a={AMB.petroleo}>
+      <Numero4 texto={depois ? String(d.preco?.cheio ?? 297) : '197'} largura={6} cor={depois ? '#B9C9C8' : '#FF5A0A'} troca={a.ini - 6} giro={g * Math.PI * 2}
+        legenda={depois ? `depois de ${dm(d.r197_ate)}` : `até ${dm(d.r197_ate)}`} />
+      <Titulo texto={`Promoção só até / *${dm(d.r197_ate)}.*`} em={a.ini - 6} tamanho={110} y={30} />
+      <Efeito nome="whoosh" em={a.ini - 6} volume={0.25} />
+      <Efeito nome="whoosh" em={vira} volume={0.4} />
+      <Aviso />
     </FundoMarca>
   );
 };
@@ -1087,7 +1130,7 @@ export const PILOTO = {
   '1': { ordem: ['gancho', 'vagas', 'banca', 'app', 'fecho', 'encerra'], cenas: { gancho: Salario1, vagas: Vagas1, banca: Banca1, app: App1, fecho: Fecho, encerra: Encerra }, sobra: { gancho: -4, vagas: -4, banca: 4, app: -6, fecho: -2, encerra: 14 }, trilha: 'audio/concursos/_trilha/1.wav' },
   '2': { ordem: ['gancho', 'banca', 'resposta', 'app', 'fecho', 'encerra'], cenas: { gancho: Acerta2, banca: Banca2, resposta: Resposta2, app: App2, fecho: Fecho, encerra: Encerra }, sobra: { gancho: -6, banca: 40, resposta: -4, app: -6, fecho: -2, encerra: 14 }, trilha: 'audio/concursos/_trilha/3.wav' },
   '3': { ordem: ['gancho', 'tempo', 'banca', 'app', 'fecho', 'encerra'], cenas: { gancho: Prova3, tempo: Tempo3, banca: Banca3, app: App1, fecho: Fecho, encerra: Encerra }, sobra: { gancho: -4, tempo: -4, banca: 4, app: -6, fecho: -2, encerra: 14 }, trilha: 'audio/concursos/_trilha/5.wav' },
-  '4': { ordem: ['gancho', 'curso', 'app', 'parcelas'], cenas: { gancho: Preco4, curso: Curso4, app: App4, parcelas: Parcelas4 }, sobra: { gancho: -4, curso: -6, app: -6, parcelas: 24 }, trilha: 'audio/concursos/_trilha/4.wav' },
+  '4': { ordem: ['gancho', 'parcelas', 'salario', 'app', 'prazo', 'encerra'], cenas: { gancho: Preco4, parcelas: Parcelas4, salario: Salario4, app: App1, prazo: Prazo4, encerra: Encerra }, sobra: { gancho: -4, parcelas: -4, salario: -4, app: -6, prazo: -2, encerra: 14 }, trilha: 'audio/concursos/_trilha/4.wav' },
   apresentador: { ordem: ['gancho', 'salario', 'vaga', 'app', 'oferta', 'fecho'], cenas: { gancho: Apresentador7, salario: Salario7, vaga: Vaga7, app: AppAp, oferta: OfertaAp, fecho: FechoAp }, sobra: { gancho: -12, salario: -8, vaga: -8, app: -8, oferta: -6, fecho: 14 }, trilha: 'audio/concursos/_trilha/1.wav' },
   grupo: { ordem: ['gancho', 'grupo', 'horarios', 'app', 'botao'], cenas: { gancho: Grupo1, grupo: Grupo2, horarios: Horarios, app: App6, botao: Botao6 }, sobra: { gancho: -4, grupo: -6, horarios: -6, app: -6, botao: 14 }, trilha: 'audio/concursos/_trilha/2.wav' },
 };
