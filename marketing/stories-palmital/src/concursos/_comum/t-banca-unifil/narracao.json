@@ -1,0 +1,63 @@
+{
+  "fala": [
+    {
+      "arquivo": "audio/concursos/_comum/t-banca-unifil/voz-fala-1.wav",
+      "segundos": 4.235,
+      "texto": "Quem faz a prova é a Unifíl. Então estude pelas questões da Unifíl.",
+      "palavras": [
+        [
+          "quem",
+          0.04
+        ],
+        [
+          "faz",
+          0.26
+        ],
+        [
+          "a",
+          0.46
+        ],
+        [
+          "prova",
+          0.58
+        ],
+        [
+          "e",
+          1.06
+        ],
+        [
+          "a",
+          1.14
+        ],
+        [
+          "unifil",
+          1.26
+        ],
+        [
+          "entao",
+          2.14
+        ],
+        [
+          "estude",
+          2.44
+        ],
+        [
+          "pelas",
+          2.98
+        ],
+        [
+          "questoes",
+          3.22
+        ],
+        [
+          "da",
+          3.66
+        ],
+        [
+          "unifil",
+          3.76
+        ]
+      ]
+    }
+  ]
+}

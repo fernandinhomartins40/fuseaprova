@@ -1,0 +1,133 @@
+{
+  "voz": "Qrdut83w0Cr152Yb4Xn3",
+  "nomeVoz": "Paulo",
+  "modelo": "eleven_v4",
+  "semente": 1414,
+  "ajustes": {
+    "stability": 0.45,
+    "similarity_boost": 0.8,
+    "style": 0.45,
+    "use_speaker_boost": true,
+    "speed": 1.2
+  },
+  "nomeOrigem": {
+    "wav": "audio/nome-paulo.wav",
+    "texto": "o aplicativo do Fúzi Apróva."
+  },
+  "titulo": "concursos/senges-pr-2026/c-t-fecho",
+  "pronuncia": {
+    "Fuse": "Fúzi",
+    "Aprova": "Apróva"
+  },
+  "falas": {
+    "fala": [
+      "É o curso preparatório pra você passar no concurso da Prefeitura de Sengés. Na promoção, Cento e noventa e sete reais, em até seis vezes sem juros. Depois de seis de janeiro, duzentos e noventa e sete reais."
+    ]
+  },
+  "legendas": {
+    "fala": [
+      [
+        [
+          "É",
+          0
+        ],
+        [
+          "o",
+          1
+        ],
+        [
+          "curso",
+          2
+        ],
+        [
+          "preparatório",
+          3
+        ],
+        [
+          "pra",
+          4
+        ],
+        [
+          "você",
+          5
+        ],
+        [
+          "passar",
+          6
+        ],
+        [
+          "no",
+          7
+        ],
+        [
+          "concurso",
+          8
+        ],
+        [
+          "da",
+          9
+        ],
+        [
+          "Prefeitura",
+          10
+        ],
+        [
+          "de",
+          11
+        ],
+        [
+          "Sengés.",
+          12
+        ],
+        [
+          "Na",
+          13
+        ],
+        [
+          "promoção,",
+          14
+        ],
+        [
+          "R$ 197,",
+          15
+        ],
+        [
+          "em",
+          21
+        ],
+        [
+          "até",
+          22
+        ],
+        [
+          "6x",
+          23
+        ],
+        [
+          "sem",
+          25
+        ],
+        [
+          "juros.",
+          26
+        ],
+        [
+          "Depois",
+          27
+        ],
+        [
+          "de",
+          28
+        ],
+        [
+          "06/01,",
+          29
+        ],
+        [
+          "R$ 297.",
+          32
+        ]
+      ]
+    ]
+  }
+}

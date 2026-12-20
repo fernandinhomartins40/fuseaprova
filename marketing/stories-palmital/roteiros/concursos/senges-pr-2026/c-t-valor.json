@@ -1,0 +1,81 @@
+{
+  "voz": "Qrdut83w0Cr152Yb4Xn3",
+  "nomeVoz": "Paulo",
+  "modelo": "eleven_v4",
+  "semente": 1414,
+  "ajustes": {
+    "stability": 0.45,
+    "similarity_boost": 0.8,
+    "style": 0.45,
+    "use_speaker_boost": true,
+    "speed": 1.2
+  },
+  "nomeOrigem": {
+    "wav": "audio/nome-paulo.wav",
+    "texto": "o aplicativo do Fúzi Apróva."
+  },
+  "titulo": "concursos/senges-pr-2026/c-t-valor",
+  "pronuncia": {
+    "Fuse": "Fúzi",
+    "Aprova": "Apróva"
+  },
+  "falas": {
+    "fala": [
+      "Dois mil oitocentos e trinta e dois reais por mês. Esse é o salário de guarda civil em Sengés."
+    ]
+  },
+  "legendas": {
+    "fala": [
+      [
+        [
+          "R$ 2.832",
+          0
+        ],
+        [
+          "por",
+          8
+        ],
+        [
+          "mês.",
+          9
+        ],
+        [
+          "Esse",
+          10
+        ],
+        [
+          "é",
+          11
+        ],
+        [
+          "o",
+          12
+        ],
+        [
+          "salário",
+          13
+        ],
+        [
+          "de",
+          14
+        ],
+        [
+          "guarda",
+          15
+        ],
+        [
+          "civil",
+          16
+        ],
+        [
+          "em",
+          17
+        ],
+        [
+          "Sengés.",
+          18
+        ]
+      ]
+    ]
+  }
+}

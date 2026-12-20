@@ -1,0 +1,83 @@
+{
+  "fala": [
+    {
+      "arquivo": "audio/concursos/_comum/t-app-unifil-9/voz-fala-1.wav",
+      "segundos": 5.824,
+      "texto": "No Fuse Aprova você tem mais de nove mil, com lições curtas e simulados no estilo da banca.",
+      "palavras": [
+        [
+          "no",
+          0.08
+        ],
+        [
+          "fuzi",
+          0.26
+        ],
+        [
+          "aprova",
+          0.54
+        ],
+        [
+          "voce",
+          1.14
+        ],
+        [
+          "tem",
+          1.4
+        ],
+        [
+          "mais",
+          1.58
+        ],
+        [
+          "de",
+          1.84
+        ],
+        [
+          "nove",
+          2.1
+        ],
+        [
+          "mil",
+          2.5
+        ],
+        [
+          "com",
+          3.04
+        ],
+        [
+          "licoes",
+          3.16
+        ],
+        [
+          "curtas",
+          3.58
+        ],
+        [
+          "e",
+          4.08
+        ],
+        [
+          "simulados",
+          4.2
+        ],
+        [
+          "no",
+          4.8
+        ],
+        [
+          "estilo",
+          4.9
+        ],
+        [
+          "da",
+          5.28
+        ],
+        [
+          "banca",
+          5.42
+        ]
+      ]
+    }
+  ]
+}

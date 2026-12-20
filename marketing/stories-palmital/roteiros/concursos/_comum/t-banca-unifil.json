@@ -1,0 +1,85 @@
+{
+  "voz": "Qrdut83w0Cr152Yb4Xn3",
+  "nomeVoz": "Paulo",
+  "modelo": "eleven_v4",
+  "semente": 1414,
+  "ajustes": {
+    "stability": 0.45,
+    "similarity_boost": 0.8,
+    "style": 0.45,
+    "use_speaker_boost": true,
+    "speed": 1.2
+  },
+  "nomeOrigem": {
+    "wav": "audio/nome-paulo.wav",
+    "texto": "o aplicativo do Fúzi Apróva."
+  },
+  "titulo": "concursos/_comum/t-banca-unifil",
+  "pronuncia": {
+    "Fuse": "Fúzi",
+    "Aprova": "Apróva"
+  },
+  "falas": {
+    "fala": [
+      "Quem faz a prova é a Unifíl. Então estude pelas questões da Unifíl."
+    ]
+  },
+  "legendas": {
+    "fala": [
+      [
+        [
+          "Quem",
+          0
+        ],
+        [
+          "faz",
+          1
+        ],
+        [
+          "a",
+          2
+        ],
+        [
+          "prova",
+          3
+        ],
+        [
+          "é",
+          4
+        ],
+        [
+          "a",
+          5
+        ],
+        [
+          "UniFil.",
+          6
+        ],
+        [
+          "Então",
+          7
+        ],
+        [
+          "estude",
+          8
+        ],
+        [
+          "pelas",
+          9
+        ],
+        [
+          "questões",
+          10
+        ],
+        [
+          "da",
+          11
+        ],
+        [
+          "UniFil.",
+          12
+        ]
+      ]
+    ]
+  }
+}

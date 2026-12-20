@@ -1,0 +1,55 @@
+{
+  "fala": [
+    {
+      "arquivo": "audio/concursos/senges-pr-2026/c-t-vagas/voz-fala-1.wav",
+      "segundos": 3.856,
+      "texto": "São treze vagas, e a prova é dia dezessete de janeiro.",
+      "palavras": [
+        [
+          "sao",
+          0.1
+        ],
+        [
+          "treze",
+          0.36
+        ],
+        [
+          "vagas",
+          0.78
+        ],
+        [
+          "e",
+          1.5
+        ],
+        [
+          "a",
+          1.6
+        ],
+        [
+          "prova",
+          1.72
+        ],
+        [
+          "e",
+          2.2
+        ],
+        [
+          "dia",
+          2.32
+        ],
+        [
+          "dezessete",
+          2.58
+        ],
+        [
+          "de",
+          3.28
+        ],
+        [
+          "janeiro",
+          3.4
+        ]
+      ]
+    }
+  ]
+}

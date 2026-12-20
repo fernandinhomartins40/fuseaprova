@@ -119,9 +119,7 @@ def nivel_falado(n: str) -> str:
     return 'ensino médio' if 'médio' in n else 'ensino técnico' if 'técnico' in n else 'ensino fundamental' if 'fundamental' in n else 'ensino superior'
 
 
-# cargo com artigo e nome curto na fala do 1-salário (o artigo não dá para tirar do nome do cargo)
-GANCHO_SALARIO = {'senges-pr-2026': 'Quanto ganha um guarda civil em Sengés?'}
-TITULO_SALARIO = {'senges-pr-2026': 'Quanto ganha um / guarda civil / *em Sengés?*'}
+# nome curto do cargo na fala e na tela do 1-salário
 CARGO_CURTO = {'senges-pr-2026': 'Guarda Civil'}
 
 
@@ -150,15 +148,16 @@ def clipes(d: dict, tipo: str) -> dict[str, list[tuple[str, str, str | None]]]:
     num_vagas = molde.num(d['vagas'], 'vaga', 'vagas', True) if d['vagas'] else 'cadastro reserva'
     mil = questao(d)['questoes_banca'] // 1000
     if tipo == '1':
-        # dono 20/12: roteiro aprovado no artefato "Roteiros do piloto Sengés": pergunta → valor → prova → app → oferta → fecho
+        # dono 20/12: roteiro APROVADO como "perfeito": o valor primeiro e cada frase puxa a próxima (memória roteiro-que-funciona)
         curto1 = CARGO_CURTO.get(s, cargo)
-        app = f"questões da {bf} e simulados no estilo da banca."
-        oferta1 = clipes(d, '2')  # a oferta completa e o fechamento são os mesmos do 2-questão
-        return {'gancho': [meu('s-quanto', GANCHO_SALARIO.get(s, f"Sabe quanto ganha {cargo} em {d['cidade']}?"))],
-                'valor': [meu('s-valor', f"{{{{R$ {int(e['valor']):,}|{molde.por_extenso(int(e['valor'])).capitalize()} reais}}}} por mês. ".replace(',', '.', 1) + (f"E são {num_vagas}." if d['vagas'] else 'E tem cadastro reserva.'))],
-                'prova': [meu('s-prova', f"O primeiro passo é a prova, dia {data(d['prova'])}.")],
-                'app': [meu('s-app', f"No Fuse Aprova você estuda só o que cai pra {curto1}, com {app}")],
-                'fecho': oferta1['fecho'], 'encerra': oferta1['encerra']}
+        v1 = int(e['valor'])
+        val = f"{{{{R$ {f'{v1:,}'.replace(',', '.')}|{molde.por_extenso(v1).capitalize()} reais}}}}"
+        return {'gancho': [meu('t-valor', f"{val} por mês. Esse é o salário de {curto1.lower()} em {d['cidade']}.")],
+                'vagas': [meu('t-vagas', f"{'É' if d['vagas'] == 1 else 'São' if d['vagas'] else 'Tem'} {num_vagas}, e a prova é dia {data(d['prova'])}.")],
+                'banca': [comum(f't-banca-{chave(b)}', f"Quem faz a prova é a {bf}. Então estude pelas questões da {bf}.")],
+                'app': [comum(f't-app-{chave(b)}-{mil}', f"No Fuse Aprova você tem {f'{{{{mais de {mil} mil|mais de {molde.por_extenso(mil)} mil}}}}' if mil else 'as questões dela'}, com lições curtas e simulados no estilo da banca.")],
+                'fecho': [meu('t-fecho', f"É o curso preparatório pra você passar no {d['alvo']}. Na promoção, {R197}, em até {{{{6x|seis vezes}}}} sem juros. Depois de {data(ate)}, {R_CHEIO}.")],
+                'encerra': [comum('ap-toca', 'Toca no botão e começa hoje.')]}
     if tipo == '2':
         q = questao(d)
         # dono 20/12: frase com nexo ("mais de 9 mil QUESTÕES"), simulado e acesso no fim; nunca "explicadas" para a UniFil
@@ -279,7 +278,7 @@ def props_clipes(d: dict, tipo: str) -> dict:
             leg.update({k: v for k, v in l.items() if any(f['arquivo'] == k for f in n[nome])})
     extra = {'questao': questao(d)} if tipo in ('1', '2', 'grupo') else {}
     if tipo == '1' and d['slug'] in CARGO_CURTO:
-        extra |= {'cargo_curto': CARGO_CURTO[d['slug']], 'titulo_gancho': TITULO_SALARIO[d['slug']]}
+        extra['cargo_curto'] = CARGO_CURTO[d['slug']]
     if tipo in CLIPE_IA:
         extra = {'apresentador': apresentador(d, tipo), 'questao': questao(d)}
     return {'tipo': tipo, 'dados': {**d, 'escolhido': escolhido(d), **extra}, 'narracao': nar, 'legendas': leg}
