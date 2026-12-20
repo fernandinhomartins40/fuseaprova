@@ -168,7 +168,9 @@ def clipes(d: dict, tipo: str) -> dict[str, list[tuple[str, str, str | None]]]:
         return {'gancho': [(f'concursos/{s}/c-apresentador', 'fala', None)],  # o clipe dele (apresentador())
                 'salario': [meu('ap-salario', f"{sal} por mês… trabalhando na sua cidade.")],
                 'vaga': [meu('ap-vaga', f"São {num_vagas} de {cc}, e só pede {nivel}. A prova é dia {data(d['prova'])}.")],
-                'app': [meu('ap-app', f"Quem vai passar já começou a estudar. No Fuse Aprova você estuda só o que cai pra {cc}, com questões da {bf}, que é a banca da prova, e simulado igualzinho ao dia.")],
+                # nunca "igual à prova": não temos a prova (risco jurídico apontado pelo dono em 19/12)
+                'app': [meu('ap-app1', 'Quem vai passar já começou a estudar.'),
+                        meu('ap-app2', f"No Fuse Aprova você estuda só o que cai pra {cc}, com questões da {bf}, que é a banca da prova, e simulados no estilo que a banca cobra.")],
                 'oferta': [meu('ap-oferta', f"É o curso preparatório pra você passar no concurso de {d['cidade']}. {R197}, só até {data(ate)}, e dá pra parcelar.")],
                 'fecho': [comum('ap-toca', 'Toca no botão e começa hoje.')]}
     if tipo == 'grupo':

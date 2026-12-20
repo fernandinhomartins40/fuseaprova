@@ -1,0 +1,62 @@
+{
+  "voz": "Qrdut83w0Cr152Yb4Xn3",
+  "nomeVoz": "Paulo",
+  "modelo": "eleven_v4",
+  "semente": 1414,
+  "ajustes": {
+    "stability": 0.45,
+    "similarity_boost": 0.8,
+    "style": 0.45,
+    "use_speaker_boost": true,
+    "speed": 1.2
+  },
+  "nomeOrigem": {
+    "wav": "audio/nome-paulo.wav",
+    "texto": "o aplicativo do Fúzi Apróva."
+  },
+  "titulo": "concursos/senges-pr-2026/c-ap-app1",
+  "pronuncia": {
+    "Fuse": "Fúzi",
+    "Aprova": "Apróva"
+  },
+  "falas": {
+    "fala": [
+      "Quem vai passar já começou a estudar."
+    ]
+  },
+  "legendas": {
+    "fala": [
+      [
+        [
+          "Quem",
+          0
+        ],
+        [
+          "vai",
+          1
+        ],
+        [
+          "passar",
+          2
+        ],
+        [
+          "já",
+          3
+        ],
+        [
+          "começou",
+          4
+        ],
+        [
+          "a",
+          5
+        ],
+        [
+          "estudar.",
+          6
+        ]
+      ]
+    ]
+  },
+  "origem": "primeira frase cortada de c-ap-app (gravação aprovada em 19/12)"
+}

@@ -191,7 +191,7 @@ export const VideoAnuncio: React.FC<PropsAnuncio> = (p) => {
       sobreposicao: () => (
         <>
           {/* 7-apresentador: sem logo enquanto ele fala e no encerramento (lá o logo é grande) */}
-          <BarraMarca ate={p.tipo === 'apresentador' ? (fecho?.inicio ?? marca) + 6 : marca} fora={p.tipo === 'apresentador' ? [-20, linha.cenas[0].duracao - 12] : undefined} />
+          <BarraMarca ate={p.tipo === 'apresentador' ? (fecho?.inicio ?? marca) + 6 : marca} fora={p.tipo === 'apresentador' ? [-20, linha.cenas[0].duracao + 4] : undefined} />
           <Legenda linha={linha} legendas={p.legendas} tam={64} y={1800} frases pula={['fecho', 'parcelas', 'botao', 'oferta', ...(p.tipo === 'apresentador' ? ['gancho'] : [])]} />
         </>
       ),

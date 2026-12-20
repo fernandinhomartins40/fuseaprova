@@ -156,7 +156,13 @@ const cenaApp = (titulo: string, itens: (d: DadosAnuncio, e: ReturnType<typeof u
   const [a] = falas;
   const d = useD() as DadosAnuncio;
   const e = useE();
-  const lista = itens(d, e).map((it, i) => ({ ...it, em: Math.min(q(a, it.k, 0.2 + i * 0.2), a.fim - 10) }));
+  const ult = falas[falas.length - 1];
+  // a palavra pode estar em qualquer fala da cena (ex.: 7-apresentador tem duas)
+  const quando = (k: string, frac: number) => {
+    const fa = falas.find((x) => x.palavras?.some(([w]) => w === k)) ?? ult;
+    return Math.min(q(fa, k, frac), fa.fim - 10);
+  };
+  const lista = itens(d, e).map((it, i) => ({ ...it, em: quando(it.k, 0.2 + i * 0.2) }));
   return (
     <FundoMarca a={AMB.agua}>
       <Titulo texto={titulo} em={a.ini - 6} tamanho={cabe(titulo, 104)} claro />
@@ -612,7 +618,7 @@ const App7 = cenaApp('Estude / *pelo app.*', (d) => {
   return [
     { icone: 'icone_especificos_cargo', texto: 'Só o que cai no seu cargo', k: 'trilha' },
     { icone: 'icone_acerto', texto: mil ? `+${mil} mil questões da ${d.banca}` : `Questões da ${d.banca}`, k: 'questoes' },
-    { icone: 'icone_simulados', texto: 'Simulados no estilo da prova', k: 'simulados' },
+    { icone: 'icone_simulados', texto: `Simulados no estilo da ${d.banca}`, k: 'simulados' },
     { icone: 'icone_revisao', texto: 'Revisão do que errou', k: 'revisao' },
   ];
 });
@@ -697,7 +703,7 @@ const AppAp = cenaApp('Quem vai passar / *já começou.*', (d, e) => {
   return [
     { icone: 'icone_especificos_cargo', texto: `Só o que cai pra ${e!.nome}`, k: 'cai' },
     { icone: 'icone_acerto', texto: mil ? `+${mil} mil questões da ${d.banca}` : `Questões da ${d.banca}`, k: 'questoes' },
-    { icone: 'icone_simulados', texto: 'Simulado igual ao dia da prova', k: 'simulado' },
+    { icone: 'icone_simulados', texto: `Simulados no estilo da ${d.banca}`, k: 'simulados' },
   ];
 });
 
