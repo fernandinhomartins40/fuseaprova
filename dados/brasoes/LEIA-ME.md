@@ -88,3 +88,17 @@ Achados pela caixa de informações da Wikipédia de cada município, com a lice
 Também em 20/12 foram ligados no banco os arquivos que já estavam aqui: Defensoria do DF (distrito-federal.png), Câmara de Cachoeiro de Itapemirim (cachoeiro-de-itapemirim-es.png), CIM-AMFRI (santa-catarina.png), CONISCA (sao-paulo.png) e Piratini (piratini-rs.png).
 
 Sem brasão de licença livre (20/12/2026): Itaguajé-PR, São Jorge do Ivaí-PR e Guiratinga-MT (a Wikipédia deixa o campo vazio). Ficam sem brasão até aparecer um arquivo livre.
+
+## Brasões refeitos em alta resolução (20/12/2026)
+
+Os 10 brasões que só existiam abaixo de 200 px foram refeitos pelo Codex (imagegen), a pedido do dono, com o arquivo do Commons como referência e o pedido de upscale fiel: mesma composição, mesmas cores e mesmos textos, sem acrescentar nem tirar nada. Cada um foi conferido lado a lado com a referência. Agora todos têm 960 px.
+
+| Arquivo | Observação |
+|---|---|
+| paicandu-pr.png | Referência de 65 px: o detalhe do emblema interno foi deduzido; as datas ilegíveis das pontas do listel ficaram lisas |
+| costa-rica-ms.png, extrema-mg.png, mesopolis-sp.png, piraquara-pr.png, borborema-sp.png, vila-flores-rs.png | Fiéis na primeira tentativa (datas ilegíveis omitidas) |
+| pinhao-pr.png | Refeito: a primeira tentativa trocou a data 18-02 |
+| barra-do-garcas-mt.png | Refeito: a primeira tentativa pôs uma coroa mural que o brasão não tem. As duas figuras brancas pequenas à esquerda saíram como garças (na referência são um borrão) |
+| tio-hugo-rs.png | Refeito: a primeira tentativa tirou o "RS" do listel |
+
+A licença continua a do arquivo de origem (tabelas acima). As versões de baixa resolução ficam no histórico do Git.
