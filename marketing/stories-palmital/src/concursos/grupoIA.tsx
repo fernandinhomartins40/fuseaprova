@@ -3,7 +3,7 @@
 // logo grande e o botão do grupo. Cada um com uma estética própria (pedido do dono: cidade pequena cansa do mesmo visual).
 import type { TransitionPresentation, TransitionPresentationComponentProps } from '@remotion/transitions';
 import React from 'react';
-import { AbsoluteFill, Easing, Img, interpolate, random, spring, staticFile, useCurrentFrame, useVideoConfig } from 'remotion';
+import { AbsoluteFill, Easing, Img, interpolate, spring, staticFile, useCurrentFrame, useVideoConfig } from 'remotion';
 import type { PropsCena } from '../comum';
 import { Efeito } from '../componentes';
 import { fonte } from '../tema';
@@ -57,53 +57,6 @@ const IconeZap: React.FC<{ t: number }> = ({ t }) => (
   </div>
 );
 
-/** Notificação do celular que cai do topo e assenta. */
-const Notificacao: React.FC<{ em: number; y: number; hora: string; titulo: string; texto: string }> = ({ em, y, hora, titulo, texto }) => {
-  const f = useCurrentFrame();
-  const { fps } = useVideoConfig();
-  if (f < em - 1) return null;
-  const m = mola(f, fps, em, { damping: 13, stiffness: 150 });
-  return (
-    <div style={{ position: 'absolute', left: 50, right: 50, top: y, display: 'flex', alignItems: 'center', gap: 26, padding: '24px 30px', borderRadius: 40, background: 'rgba(255,255,255,0.9)', backdropFilter: 'blur(20px)', boxShadow: '0 24px 50px rgba(0,60,50,0.22)', transform: `translateY(${-(1 - m) * 320}px) scale(${0.9 + 0.1 * m})`, opacity: Math.min(1, m * 2), filter: m < 0.7 ? `blur(${(0.7 - m) * 10}px)` : undefined }}>
-      <IconeZap t={96} />
-      <div style={{ flex: 1, fontFamily: fonte.corpo }}>
-        <div style={{ display: 'flex', justifyContent: 'space-between', fontSize: 30, fontWeight: 800, color: '#1C2B2D' }}>
-          <span>{titulo}</span>
-          <span style={{ fontWeight: 600, color: '#7A8A8C' }}>{hora}</span>
-        </div>
-        <div style={{ fontSize: 34, fontWeight: 700, color: '#33484B', marginTop: 4 }}>{texto}</div>
-      </div>
-    </div>
-  );
-};
-
-/** Enquete do WhatsApp com a questão real da banca, desenhada no tamanho do vídeo (legível, sem celular). */
-const EnqueteGrande: React.FC<{ em: number; top: number }> = ({ em, top }) => {
-  const f = useCurrentFrame();
-  const { fps } = useVideoConfig();
-  const qq = useQ();
-  const m = mola(f, fps, em, { damping: 14, stiffness: 110 });
-  return (
-    <div style={{ position: 'absolute', left: 70, right: 70, top, padding: '34px 40px 26px', borderRadius: '44px 44px 44px 12px', background: '#fff', boxShadow: '0 40px 80px rgba(0,60,50,0.22), inset 0 -8px 0 rgba(0,0,0,0.04)', fontFamily: fonte.corpo, transform: `translateY(${(1 - m) * 500}px) rotate(${(1 - m) * -4}deg)`, opacity: Math.min(1, m * 2) }}>
-      <div style={{ fontSize: 30, fontWeight: 900, letterSpacing: '0.06em', color: VERDE_ESC }}>QUESTÃO DO DIA · {qq.banca.toUpperCase()}</div>
-      <div style={{ fontSize: 50, fontWeight: 800, lineHeight: 1.18, color: '#14231F', marginTop: 12 }}>{qq.enunciado}</div>
-      {qq.alternativas.map(([l, t], i) => {
-        const o = interpolate(f, [em + 8 + i * 4, em + 16 + i * 4], [0, 1], CLAMP);
-        return (
-          <div key={l} style={{ display: 'flex', alignItems: 'center', gap: 22, marginTop: 20, opacity: o, transform: `translateX(${(1 - o) * 40}px)` }}>
-            <div style={{ width: 44, height: 44, borderRadius: 22, border: `5px solid ${VERDE_ESC}`, flexShrink: 0 }} />
-            <div style={{ flex: 1 }}>
-              <div style={{ fontSize: 44, fontWeight: 700, color: '#14231F' }}>{l}) {t}</div>
-              <div style={{ marginTop: 10, height: 10, borderRadius: 5, background: '#E6ECEA' }} />
-            </div>
-          </div>
-        );
-      })}
-      <div style={{ fontSize: 26, color: '#7A8A8C', marginTop: 18, textAlign: 'right' }}>ENQUETE · 08:00 ✓✓</div>
-    </div>
-  );
-};
-
 /** A mesma enquete como tela de celular (390×844), com letra grande para ler no celular inclinado. */
 const TelaEnquete: React.FC<{ em: number }> = ({ em }) => {
   const f = useCurrentFrame();
@@ -139,32 +92,6 @@ const TelaEnquete: React.FC<{ em: number }> = ({ em }) => {
   );
 };
 
-/** Balões de conversa 3D flutuando nas bordas (profundidade com desfoque). */
-const Baloes: React.FC = () => {
-  const f = useCurrentFrame();
-  const itens = [
-    { x: 70, y: 1480, l: 150, verde: true, z: 0.2 },
-    { x: 880, y: 560, l: 120, verde: false, z: 0.6 },
-    { x: 900, y: 1600, l: 100, verde: false, z: 0.9 },
-    { x: 40, y: 380, l: 90, verde: true, z: 1 },
-  ];
-  return (
-    <AbsoluteFill style={{ pointerEvents: 'none' }}>
-      {itens.map((b, i) => {
-        const fase = random(`b${i}`) * 6;
-        const dy = Math.sin(f / (30 + i * 7) + fase) * 18;
-        return (
-          <div key={i} style={{ position: 'absolute', left: b.x, top: b.y + dy, width: b.l, height: b.l * 0.72, borderRadius: `${b.l * 0.36}px ${b.l * 0.36}px ${b.l * 0.36}px 8px`, background: b.verde ? `linear-gradient(160deg, #7BE8A6, ${VERDE})` : '#fff', boxShadow: `0 ${10 + b.z * 10}px 30px rgba(0,60,50,0.2), inset 0 -6px 0 rgba(0,0,0,0.06)`, filter: b.z > 0.8 ? 'blur(3px)' : undefined, opacity: 0.9, display: 'flex', alignItems: 'center', justifyContent: 'center', gap: b.l * 0.08 }}>
-            {[0, 1, 2].map((k) => (
-              <div key={k} style={{ width: b.l * 0.1, height: b.l * 0.1, borderRadius: '50%', background: b.verde ? '#fff' : '#9AB0AC', opacity: 0.5 + 0.5 * Math.max(0, Math.sin(f / 5 - k)) }} />
-            ))}
-          </div>
-        );
-      })}
-    </AbsoluteFill>
-  );
-};
-
 /** O logo grande num cartão branco (só no encerramento). */
 const LogoGrande: React.FC<{ em: number; y: number }> = ({ em, y }) => {
   const f = useCurrentFrame();
@@ -193,32 +120,32 @@ const itensApp = (d: DadosAnuncio) => {
 };
 
 /* ---- 8 · grupo na sala: marfim quente, verde WhatsApp suave e petróleo ---------------------------------- */
+// Dono 20/12: peças realistas; a enquete vai no celular 3D (como no 6), nada de cartão chapado nem relógio desenhado.
 const EnqueteSala: React.FC<PropsCena> = ({ falas }) => {
   const [a] = falas;
   const d = useD();
-  const qq = useQ();
   const vinte = q(a, 'graca', 0.75);
+  const titulo = `Todo dia, no grupo / *de ${d.cidade}.*`;
   return (
     <FundoMarca a={SALA}>
-      <Notificacao em={a.ini - 8} y={205} hora="08:00" titulo={`Fuse Aprova · ${d.cidade}`} texto={`Questão do dia da ${qq.banca}`} />
-      <Notificacao em={vinte} y={375} hora="20:00" titulo={`Fuse Aprova · ${d.cidade}`} texto="Resposta comentada ✅" />
-      <EnqueteGrande em={a.ini} top={575} />
-      <Obj nome="icone_relogio" x={930} y={1560} tamanho={190} em={a.ini + 14} de="gira" />
-      <Efeito nome="pop" em={a.ini - 8} volume={0.35} />
-      <Efeito nome="whoosh" em={a.ini} volume={0.3} />
-      <Efeito nome="pop" em={vinte} volume={0.35} />
+      <Titulo texto={titulo} em={a.ini - 8} tamanho={100} claro />
+      <Celular modelo="cel-esquerda" x={735} y={1130} largura={590} em={a.ini - 6} de="direita" sombra="rgba(0,60,50,0.35)" telas={[{ em: -999, conteudo: <TelaEnquete em={a.ini} /> }]} />
+      <Etiqueta icone="icone_relogio" texto="8h · a questão" em={a.ini + 8} x={36} y={760} largura={400} letra={38} de="esquerda" />
+      <Etiqueta icone="icone_acerto" texto="20h · a resposta comentada" em={vinte} x={36} y={920} largura={400} letra={36} de="esquerda" />
+      <Efeito nome="whoosh" em={a.ini - 6} volume={0.35} />
+      <Efeito nome="pop" em={a.ini + 8} volume={0.3} />
+      <Efeito nome="pop" em={vinte} volume={0.3} />
       <Aviso claro />
     </FundoMarca>
   );
 };
 
-const AppSala = cenaApp('Quer ir além? / *Tem o curso no app.*', itensApp, SALA, <Baloes />);
+const AppSala = cenaApp('Quer ir além? / *Tem o curso no app.*', itensApp, SALA);
 
 const FechoSala: React.FC<PropsCena> = ({ falas }) => {
   const [a] = falas;
   return (
     <FundoMarca a={SALA}>
-      <Baloes />
       <Titulo texto="Toque no botão / *e entre no grupo.*" em={a.ini - 8} tamanho={100} claro />
       <LogoGrande em={a.ini - 6} y={760} />
       <BotaoGrupo em={a.ini + 6} y={1040} />
@@ -261,15 +188,13 @@ const AppParoquia = cenaApp('Quer ir além? / *O curso está no app.*', itensApp
 
 const FechoParoquia: React.FC<PropsCena> = ({ falas }) => {
   const [a] = falas;
-  const d = useD();
   return (
     <FundoMarca a={POENTE}>
       <Sol />
       <Titulo texto="Toque no botão / *e entre no grupo.*" em={a.ini - 8} tamanho={100} />
       <LogoGrande em={a.ini - 6} y={720} />
       <BotaoGrupo em={a.ini + 6} y={1000} />
-      <Etiqueta icone="icone_localizacao" texto={d.cidade} em={a.ini + 12} x={110} y={1250} largura={400} letra={42} de="esquerda" />
-      <Etiqueta icone="icone_calendario" texto={`Prova ${d.prova.slice(8, 10)}/${d.prova.slice(5, 7)}`} em={a.ini + 16} x={570} y={1250} largura={400} letra={42} />
+      <Obj nome="mascote_celebrando" x={540} y={1420} tamanho={420} em={a.ini + 10} de="baixo" />
       <Efeito nome="pop" em={a.ini + 6} volume={0.4} />
       <Aviso />
     </FundoMarca>
