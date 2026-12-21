@@ -417,7 +417,7 @@ const CartaoQuestao: React.FC<{ certa: number }> = ({ certa }) => {
   const qq = useQ();
   const c = interpolate(f, [certa, certa + 8], [0, 1], CLAMP);
   return (
-    <div style={{ width: 390, background: '#F7FAFA', fontFamily: fonte.corpo, padding: '62px 18px 20px', boxSizing: 'border-box' }}>
+    <div style={{ width: 390, background: '#F7FAFA', fontFamily: fonte.corpo, padding: `${qq.alternativas.length > 4 && qq.enunciado.length > 110 ? 28 : 62}px 18px 20px`, boxSizing: 'border-box' }}>
       <div style={{ display: 'flex', alignItems: 'center', gap: 10 }}>
         <div style={{ fontSize: 18, color: '#9AA4A6' }}>✕</div>
         <div style={{ flex: 1, height: 10, borderRadius: 5, background: '#E3ECEC' }}>
@@ -555,7 +555,7 @@ const Prova3: React.FC<PropsCena> = ({ falas }) => {
 const Caderno3: React.FC<{ capa: string; tam: number; salto?: number }> = ({ capa, tam, salto = 1 }) => (
   <Peca nome="prova" x={536} y={1090} largura={960}>
     <div style={{ position: 'absolute', left: 138, top: 138, width: 844, height: 302, display: 'flex', alignItems: 'center', justifyContent: 'center', fontFamily: fonte.display, fontWeight: 800, fontSize: 130, color: '#FBF7EF' }}>Prova</div>
-    <div style={{ position: 'absolute', left: 138, top: 600, width: 844, height: 230, display: 'flex', alignItems: 'center', justifyContent: 'center', fontFamily: fonte.display, fontWeight: 800, fontSize: tam, lineHeight: 1, color: M.petroleo, transform: `scale(${0.8 + 0.2 * salto})`, opacity: Math.min(1, salto * 2) }}>{capa}</div>
+    <div style={{ position: 'absolute', left: 138, top: 600, width: 844, height: 230, display: 'flex', alignItems: 'center', justifyContent: 'center', textAlign: 'center', fontFamily: fonte.display, fontWeight: 800, fontSize: tam, lineHeight: 1, color: M.petroleo, transform: `scale(${0.8 + 0.2 * salto})`, opacity: Math.min(1, salto * 2) }}>{capa}</div>
   </Peca>
 );
 

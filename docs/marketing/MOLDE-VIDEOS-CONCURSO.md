@@ -165,3 +165,14 @@ Para variar entre as cidades, mude o cabelo e a cor da blusa.
 > The city name <CIDADE FALADA> is pronounced <sí-la-BA>, stress on <SÍLABA>. No text on screen, no subtitles, no logos.
 
 O apresentador segue o mesmo caminho: um homem de uns 30 anos, camisa polo lisa, num lugar da cidade, dizendo "Vai fazer o concurso da Prefeitura de <CIDADE>? Olha isso!". O roteiro do resto do vídeo é o de `anuncio.py` (tipo `apresentador`).
+
+## Regras acrescentadas em 21/12/2026
+
+- **Conversa do grupo (6):** clipe do Wan 3.0 de 15 s em 480p (cerca de US$ 0,45 por cidade). O apresentador (7) tem 5 s (US$ 0,15). A voz é sempre trocada no ElevenLabs pelas vozes padrão.
+- **Lugar da conversa:** a paróquia ou outro ponto conhecido da cidade, sentadas ou em pé. A foto do lugar vem do dono ou de fonte confirmada.
+- **Foto do grupo no WhatsApp:** 3D, gerada inteira pelo Codex (`marketing/grupos-concursos/capa_grupo.py`), com paisagem e nome da cidade, logo e a nossa Capi sem mudança. Sem círculo e sem montagem.
+- **Questão do anúncio:** só de caderno público, fonte livre ou autoral. Questão da Quest não sai do app, e o `anuncio.py` recusa.
+- **Banca sem caderno público** (Actio, GL Consultoria): a questão é nossa, com "no estilo da banca" na tela, na fala e na legenda. O diálogo do grupo também não pode dizer "questão da banca".
+- **Vagas:** o crachá e a fala dizem o total do concurso. Cargo sem vaga imediata sai como "cadastro reserva". Se a cidade tem um cargo só, vale o nome do cargo.
+- **Processo seletivo** (slug com `-ps`): nunca chamar de concurso, na tela ou na fala.
+- **Conferência antes de entregar:** mosaico de cada tipo com todas as cidades, texto longe das bordas, legenda sem cobrir a questão e a pronúncia da cidade conferida por transcrição.

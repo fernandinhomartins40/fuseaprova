@@ -223,7 +223,9 @@ def clipes(d: dict, tipo: str) -> dict[str, list[tuple[str, str, str | None]]]:
     if tipo in ('grupo-sala', 'grupo-paroquia'):
         # convite do grupo (8 e 9): o diálogo gerado por IA abre; o objetivo é o grupo, então o app vem sem preço
         return {'gancho': [(f'concursos/{s}/c-{tipo}', 'fala', None)],
-                'enquete': [comum('g-enquete', 'Uma questão por dia, da banca da sua prova. De graça.')],
+                # banca sem caderno público: a questão do grupo é nossa, então a fala não pode dizer "da banca"
+                'enquete': [comum('g-enquete-est', 'Uma questão por dia, no estilo da banca da sua prova. De graça.') if questao(d).get('autoral')
+                            else comum('g-enquete', 'Uma questão por dia, da banca da sua prova. De graça.')],
                 'app': [comum(f"g-app-{chave(b)}", f"E quem quer ir além tem o curso completo no app do Fuse Aprova: trilha do cargo, questões da {bf} e simulados no estilo da banca.")],
                 'botao': [comum('grupo-botao', 'Toque no botão e entre no grupo.')]}
     if tipo == 'grupo':
@@ -441,6 +443,7 @@ def legendas_txt(d: dict) -> None:
     vagas = (f"{d['vagas']} {'vaga' if d['vagas'] == 1 else 'vagas'}" + (f" de {e['nome']}" if e and d['cargos'] == 1 else f" em {d['cargos']} cargos")
              if d['vagas'] else 'Cadastro reserva')
     mil = questao(d)['questoes_banca'] // 1000
+    autoral = json.loads(QUESTOES.read_text(encoding='utf-8')).get(d['slug'], {}).get('autoral')
     banco = f"mais de {mil} mil questões da {d['banca']}" if mil else f"questões da {d['banca']}"
     blocos = {
         '1-salario': [f"{cargo}: {sal} por mês." if e else 'Salário todo mês, com estabilidade.',
@@ -464,7 +467,7 @@ def legendas_txt(d: dict) -> None:
     }
     tem = json.loads(APRESENTADORES.read_text(encoding='utf-8')).get(d['slug'], {}) if APRESENTADORES.exists() else {}
     grupo_ia = [f"Você viu que dá pra estudar pro {d['alvo']} no grupo do WhatsApp, de graça?", '',
-                f"É o grupo do Fuse Aprova: todo dia, às 8h, uma questão da {d['banca']} (a banca da prova) e às 20h a resposta comentada.",
+                f"É o grupo do Fuse Aprova: todo dia, às 8h, uma questão {'no estilo ' if autoral else ''}da {d['banca']} (a banca da prova) e às 20h a resposta comentada.",
                 f"E quem quer ir além tem o curso completo no app do Fuse Aprova: trilha do cargo, {banco} e simulados no estilo da banca.", '',
                 'Entre no grupo: <LINK DO GRUPO>']
     for t, nome in (('grupo-sala', '8-grupo-sala'), ('grupo-paroquia', '6-grupo-paroquia')):

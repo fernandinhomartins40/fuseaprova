@@ -75,7 +75,7 @@ const TelaEnquete: React.FC<{ em: number }> = ({ em }) => {
       </div>
       <div style={{ margin: '14px auto 0', width: 190, padding: '6px 10px', borderRadius: 8, background: '#FFF3C4', fontSize: 14, fontWeight: 700, color: '#5B4B12', textAlign: 'center' }}>Questão do dia · 8h</div>
       <div style={{ margin: '12px 10px 0 22px', padding: 14, borderRadius: 14, background: '#fff', boxShadow: '0 1px 1px rgba(0,0,0,0.12)', transform: `translateY(${(1 - m) * 60}px)`, opacity: m }}>
-        <div style={{ fontSize: 14, fontWeight: 800, color: VERDE_ESC }}>Banca {qq.banca}</div>
+        <div style={{ fontSize: 14, fontWeight: 800, color: VERDE_ESC }}>{qq.autoral ? 'No estilo da' : 'Banca'} {qq.banca}</div>
         <div style={{ fontSize: 20, fontWeight: 800, color: '#111', lineHeight: 1.22, marginTop: 4 }}>{qq.enunciado}</div>
         {qq.alternativas.map(([l, t]) => (
           <div key={l} style={{ display: 'flex', alignItems: 'center', gap: 9, marginTop: 12, fontSize: 19, fontWeight: 600, color: '#111' }}>
@@ -128,7 +128,7 @@ const EnqueteSala: React.FC<PropsCena> = ({ falas }) => {
   const titulo = `Todo dia, no grupo / *de ${d.cidade}.*`;
   return (
     <FundoMarca a={SALA}>
-      <Titulo texto={titulo} em={a.ini - 8} tamanho={100} claro />
+      <Titulo texto={titulo} em={a.ini - 8} tamanho={d.cidade.length > 14 ? 86 : 100} claro />
       <Celular modelo="cel-esquerda" x={735} y={1130} largura={590} em={a.ini - 6} de="direita" sombra="rgba(0,60,50,0.35)" telas={[{ em: -999, conteudo: <TelaEnquete em={a.ini} /> }]} />
       <Etiqueta icone="icone_relogio" texto="8h · a questão" em={a.ini + 8} x={36} y={760} largura={400} letra={38} de="esquerda" />
       <Etiqueta icone="icone_acerto" texto="20h · a resposta comentada" em={vinte} x={36} y={920} largura={400} letra={36} de="esquerda" />
@@ -172,7 +172,7 @@ const EnqueteParoquia: React.FC<PropsCena> = ({ falas }) => {
   return (
     <FundoMarca a={POENTE}>
       <Sol />
-      <Titulo texto={titulo} em={a.ini - 8} tamanho={100} />
+      <Titulo texto={titulo} em={a.ini - 8} tamanho={d.cidade.length > 14 ? 86 : 100} />
       <Celular modelo="cel-esquerda" x={735} y={1130} largura={590} em={a.ini - 6} de="direita" sombra="rgba(0,0,0,0.55)" telas={[{ em: -999, conteudo: <TelaEnquete em={a.ini} /> }]} />
       <Etiqueta icone="icone_relogio" texto="8h · a questão" em={a.ini + 8} x={36} y={760} largura={400} letra={38} de="esquerda" />
       <Etiqueta icone="icone_acerto" texto="20h · a resposta comentada" em={vinte} x={36} y={920} largura={400} letra={36} de="esquerda" />
