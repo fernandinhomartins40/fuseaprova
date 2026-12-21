@@ -66,15 +66,19 @@ def nome_grupo(c: dict) -> str:
     return f'Grupo de Estudos - {base}'
 
 
-# banca sem caderno público: a questão do dia é nossa, no estilo da banca (a da Quest não pode sair do app)
-AUTORAL = {'braco-do-trombudo-sc-2026', 'paraiso-sp-2026'}
+# só estas bancas têm caderno público lido por nós; nas outras a questão do dia é nossa, no estilo da banca (a da Quest não pode sair do app)
+COM_CADERNO = {'FURB', 'AMEOSC', 'FEPESE', 'FAFIPA', 'UniFil', 'EDUCA', 'EDUCA-PB'}
+
+
+def autoral(c: dict) -> bool:
+    return c['banca'] not in COM_CADERNO
 
 
 def descricao(c: dict) -> str:
     prova = dt.date.fromisoformat(c['dataProva'][:10]).strftime('%d/%m/%Y')
     alvo = c['nome'].replace(' 2026/27', '')
     return (f'Grupo de estudos gratuito para quem vai fazer o {alvo} (banca {c["banca"]}, prova em {prova}).\n\n'
-            f'Todo dia às 8h05 uma questão {"no estilo da banca" if c["slug"] in AUTORAL else "da banca"} em enquete '
+            f'Todo dia às 8h05 uma questão {"no estilo da banca" if autoral(c) else "da banca"} em enquete '
             'e às 20h a resposta comentada.\n\n'
             f'Página do concurso, edital mastigado e "Encontre o seu cargo": {SITE}/concursos/{c["slug"]}\n\n'
             'Organizado pelo Fuse Aprova, curso preparatório independente, sem vínculo com a prefeitura, '
@@ -84,8 +88,8 @@ def descricao(c: dict) -> str:
 def boas_vindas(c: dict) -> str:
     alvo = c['nome'].replace(' 2026/27', '')
     return (f'👋 Bem-vindo ao grupo de estudos do {alvo}!\n\n'
-            f'Aqui você treina com questões {"no estilo " if c["slug"] in AUTORAL else ""}da banca {c["banca"]}, '
-            f'{"" if c["slug"] in AUTORAL else "a mesma "}que vai aplicar a sua prova:\n'
+            f'Aqui você treina com questões {"no estilo " if autoral(c) else ""}da banca {c["banca"]}, '
+            f'{"" if autoral(c) else "a mesma "}que vai aplicar a sua prova:\n'
             '📌 8h05: a questão do dia, em enquete\n'
             '✅ 20h: a resposta comentada\n\n'
             f'Edital mastigado, datas e o cargo certo para você: {SITE}/concursos/{c["slug"]}\n\n'
