@@ -13,7 +13,7 @@ import { Aviso, cabe, dm, fraseOferta, q, tl, useD, type Dados } from './molde';
 const CLAMP = { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' } as const;
 export const JA = -40; // "já na tela no 1º quadro": a mola terminou antes do vídeo começar
 
-export type Escolhido = { nome: string; valor: number; nivel: string } | null;
+export type Escolhido = { nome: string; valor: number; nivel: string; vagas?: number } | null;
 export type Questao = { banca: string; prova: string; enunciado: string; alternativas: [string, string][]; gabarito: string; explicacao: string; questoes_banca: number };
 export type DadosAnuncio = Dados & { escolhido: Escolhido; questao?: Questao; anuncios?: string[]; apresentador?: { video: string; texto: string } };
 export const useE = () => (useD() as DadosAnuncio).escolhido;

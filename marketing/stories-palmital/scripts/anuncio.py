@@ -59,7 +59,7 @@ def escolhido(d: dict) -> dict | None:
     base = [c for c in com if 'superior' not in c['escolaridade'].lower()]
     c = max(base, key=lambda c: c['salario']) if base and max(c['salario'] for c in base) >= 2500 else max(com, key=lambda c: c['salario'])
     nome = cargo_falado(c['nome']).replace('“', '').replace('”', '').strip()
-    return {'nome': nome, 'valor': c['salario'], 'nivel': c['escolaridade']}
+    return {'nome': nome, 'valor': c['salario'], 'nivel': c['escolaridade'], 'vagas': c.get('vagas')}
 
 
 def reais_falado(v: float) -> str:
@@ -145,6 +145,13 @@ def clipes(d: dict, tipo: str) -> dict[str, list[tuple[str, str, str | None]]]:
     # Gancho primeiro (cargo e salário, a questão, a data, o preço), depois de qual concurso é e o Fuse Aprova;
     # todo vídeo termina em app → preço → fecho (pedido do dono em 27/12). UniFil e outras bancas sem explicação no
     # banco: nunca dizer "explicadas" para elas.
+    k_vagas = 't-vagas2' if d['cargos'] > 1 and d['vagas'] else 't-vagas'  # a fala antiga dava o total como se fosse do cargo
+    varios = d['cargos'] > 1  # o total é do concurso, nunca do cargo; cargo sem vaga imediata é cadastro reserva
+    if varios and e and e.get('vagas') == 0:
+        vagas = 'Tem cadastro reserva'
+        d = {**d, 'vagas': 0}
+    tipo_c = d['tipo']  # 'concurso' ou 'processo seletivo': a fala e a tela dizem o certo
+    sf = '-ps' if tipo_c == 'processo seletivo' else ''
     num_vagas = molde.num(d['vagas'], 'vaga', 'vagas', True) if d['vagas'] else 'cadastro reserva'
     mil = questao(d)['questoes_banca'] // 1000
     if tipo == '1':
@@ -153,7 +160,7 @@ def clipes(d: dict, tipo: str) -> dict[str, list[tuple[str, str, str | None]]]:
         v1 = int(e['valor'])
         val = f"{{{{R$ {f'{v1:,}'.replace(',', '.')}|{molde.por_extenso(v1).capitalize()} reais}}}}"
         return {'gancho': [meu('t-valor', f"{val} por mês. Esse é o salário de {curto1.lower()} em {d['cidade']}.")],
-                'vagas': [meu('t-vagas', f"{'É' if d['vagas'] == 1 else 'São' if d['vagas'] else 'Tem'} {num_vagas}, e a prova é dia {data(d['prova'])}.")],
+                'vagas': [meu(k_vagas, f"{'É' if d['vagas'] == 1 else 'São' if d['vagas'] else 'Tem'} {num_vagas}{f' no {tipo_c}' if varios and d['vagas'] else ''}, e a prova é dia {data(d['prova'])}.")],
                 'banca': [comum(f't-banca-{chave(b)}', f"Quem faz a prova é a {bf}. Então estude pelas questões da {bf}.")],
                 'app': [comum(f't-app-{chave(b)}-{mil}', f"No Fuse Aprova você tem {f'{{{{mais de {mil} mil|mais de {molde.por_extenso(mil)} mil}}}}' if mil else 'as questões dela'}, com lições curtas e simulados no estilo da banca.")],
                 'fecho': [meu('t-fecho', f"É o curso preparatório pra você passar no {d['alvo']}. Na promoção, {R197}, em até {{{{6x|seis vezes}}}} sem juros. Depois de {data(ate)}, {R_CHEIO}.")],
@@ -164,7 +171,7 @@ def clipes(d: dict, tipo: str) -> dict[str, list[tuple[str, str, str | None]]]:
         app = (f"No Fuse Aprova você tem {{{{mais de {mil} mil|mais de {molde.por_extenso(mil)} mil}}}} questões da {bf} e simulados no estilo da banca."
                if mil else f"No Fuse Aprova você tem questões da {bf} e simulados no estilo da banca.")
         return {'gancho': [comum('q-acerta', 'Você acerta esta questão?')],
-                'banca': [meu('q-banca2', f"Ela é da {bf}, banca do concurso de {d['cidade']}.")],
+                'banca': [meu(f'q-banca2{sf}', f"Ela é da {bf}, banca do {tipo_c} de {d['cidade']}.")],
                 'resposta': [comum(f"letra-{q['gabarito']}", f"Resposta certa: letra {q['gabarito']}.")],
                 'app': [comum(f"q-app2c-{chave(b)}-{mil}", app)],
                 'fecho': [meu('q-fecho2c', f"É o curso preparatório pra você passar no {d['alvo']}. Na promoção, o acesso completo sai por {R197} até {data(ate)}, em até {{{{6x|seis vezes}}}} sem juros. Depois, fica {R_CHEIO}.")],
@@ -174,7 +181,7 @@ def clipes(d: dict, tipo: str) -> dict[str, list[tuple[str, str, str | None]]]:
         # dono 20/12: mesma técnica do 1-salário (dado mais forte primeiro, cada frase puxa a próxima); sem "faltam N dias"
         treina = f"com {{{{mais de {mil} mil|mais de {molde.por_extenso(mil)} mil}}}} questões dela" if mil else 'com as questões dela'
         dia1 = f"{{{{{int(d['prova'][8:])} de {molde.dia(d['prova']).split(' de ')[-1]}|{molde.dia(d['prova']).capitalize()}}}}}"
-        return {'gancho': [meu('p3-data2', f"{dia1}. É o dia da prova do concurso da Prefeitura de {d['cidade']}.")],
+        return {'gancho': [meu(f'p3-data2{sf}', f"{dia1}. É o dia da prova do {tipo_c} da Prefeitura de {d['cidade']}.")],
                 'tempo': [comum('p3-tempo', 'Até lá, não dá tempo de estudar tudo. Dá tempo de estudar o que cai.')],
                 'banca': [comum(f'p3-banca-{chave(b)}', f"E quem decide o que cai é a {bf}, a banca da prova.")],
                 'app': [comum(f'p3-app-{chave(b)}-{mil}', f"No Fuse Aprova você treina {treina}, em lições curtas, e faz simulados no estilo da banca.")],
@@ -197,13 +204,13 @@ def clipes(d: dict, tipo: str) -> dict[str, list[tuple[str, str, str | None]]]:
         ap = clipe_ia(d, tipo)
         cc = ap.get('cargo_curto', cargo)  # "Guarda Civil"
         v = e['valor']
-        sal = f"{{{{R$ {v:,.0f}|{molde.por_extenso(int(v)).capitalize()} reais}}}}".replace(',', '.')
+        sal = f"{{{{R$ {int(v):,}|{molde.por_extenso(int(v)).capitalize()} reais}}}}".replace(',', '.')
         nivel = nivel_falado(e['nivel'])
         return {'gancho': [(f'concursos/{s}/c-apresentador', 'fala', None)],  # o clipe dele (apresentador())
                 'salario': [meu('ap-salario', f"{sal} por mês… trabalhando na sua cidade.")],
                 # vários cargos: o total é do concurso, não do cargo (Vaga7 marca 'ensino' e 'prova' na fala)
-                'vaga': [meu('ap-vaga', f"São {num_vagas} de {cc}, e só pede {nivel}. A prova é dia {data(d['prova'])}." if d['cargos'] == 1 and d['vagas']
-                              else f"{vagas} no concurso, e a vaga de {cc} pede {nivel}. A prova é dia {data(d['prova'])}.")],
+                'vaga': [meu(f'ap-vaga{sf}', f"São {num_vagas} de {cc}, e só pede {nivel}. A prova é dia {data(d['prova'])}." if d['cargos'] == 1 and d['vagas']
+                              else f"{vagas}{f' no {tipo_c}' if d['vagas'] else ''}, e a vaga de {cc} pede {nivel}. A prova é dia {data(d['prova'])}.")],
                 # nunca "igual à prova": não temos a prova (risco jurídico apontado pelo dono em 19/12)
                 'app': [meu('ap-app1', 'Quem vai passar já começou a estudar.'),
                         meu('ap-app2', f"No Fuse Aprova você estuda só o que cai pra {cc}, com questões da {bf}, que é a banca da prova, e simulados no estilo que a banca cobra.")],

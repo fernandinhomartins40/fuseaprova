@@ -102,6 +102,10 @@ export const cenaApp = (titulo: string, itens: (d: DadosAnuncio, e: ReturnType<t
   );
 };
 
+const ps = (d: { tipo: string }) => d.tipo === 'processo seletivo';
+/** "CURSO PREPARATÓRIO · CIDADE" sempre numa linha, com respiro nas bordas. */
+const cabeLinha = (cidade: string, max: number, largura: number) => Math.min(max, Math.floor(largura / (0.79 * (21 + cidade.length))));
+
 /** Fecho: título do concurso, ícone do app em 3D e o CARTÃO de preço (pedido do dono em 20/12: card com destaque e
  *  objetos 3D, nada de texto solto). Cada linha entra um pouco antes da palavra; nada fica parado esperando a fala. */
 const Fecho: React.FC<PropsCena> = ({ falas }) => {
@@ -123,19 +127,19 @@ const Fecho: React.FC<PropsCena> = ({ falas }) => {
     const p = mola(f, fps, em, { damping: 15, stiffness: 170 });
     return { opacity: Math.min(1, p * 2), transform: `translateY(${(1 - p) * 26}px)`, filter: p < 0.7 ? `blur(${(0.7 - p) * 10}px)` : undefined };
   };
-  const titulo = `Se prepare pro / *concurso de ${d.cidade}.*`;
+  const titulo = ps(d) ? `Se prepare pro / *processo seletivo* / *de ${d.cidade}.*` : `Se prepare pro / *concurso de ${d.cidade}.*`;
   return (
     <FundoMarca a={AMB.petroleo}>
       <Clarao x={540} y={980} cor="0,190,190" raio={820} forca={0.35} />
-      <Titulo texto={titulo} em={a.ini - 8} tamanho={cabe(titulo, 104)} y={30} />
+      <Titulo texto={titulo} em={a.ini - 8} tamanho={cabe(titulo, ps(d) ? 82 : 104)} y={30} />
       <div style={{ position: 'absolute', inset: 0, transformOrigin: '540px 980px', opacity: 1 - Math.min(1, m * 1.6), transform: `translateY(${-160 * m}px) scale(${1 - 0.3 * m})` }}>
         <Logo3D src="img/app/icone.png" raio={0.225} x={540} y={980} tamanho={400} em={a.ini - 6} />
       </div>
-      <div style={{ position: 'absolute', left: 0, right: 0, top: 1270, textAlign: 'center', fontFamily: fonte.corpo, fontWeight: 900, fontSize: 40, letterSpacing: '0.14em', color: '#7FE3DA', opacity: Math.min(1, mola(f, fps, a.ini + 4) * 2) * (1 - m), transform: `translateY(${m * 60}px)` }}>CURSO PREPARATÓRIO · {d.cidade.toUpperCase()}</div>
+      <div style={{ position: 'absolute', left: 0, right: 0, top: 1270, textAlign: 'center', fontFamily: fonte.corpo, fontWeight: 900, fontSize: cabeLinha(d.cidade, 40, 940), whiteSpace: 'nowrap', letterSpacing: '0.14em', color: '#7FE3DA', opacity: Math.min(1, mola(f, fps, a.ini + 4) * 2) * (1 - m), transform: `translateY(${m * 60}px)` }}>CURSO PREPARATÓRIO · {d.cidade.toUpperCase()}</div>
       {/* cartão */}
       <div style={{ position: 'absolute', left: 100, top: 630, width: 880, height: 730, borderRadius: 56, background: 'linear-gradient(170deg, #FFFFFF 0%, #F3FBFA 60%, #E3F4F2 100%)', boxShadow: '0 50px 100px rgba(0,20,25,0.55), 0 14px 0 #9CCFCB, inset 0 2px 0 #fff', transform: `translateY(${(1 - m) * 260}px) scale(${0.85 + 0.15 * m}) rotateX(${(1 - m) * 18}deg)`, opacity: Math.min(1, m * 2), overflow: 'hidden', fontFamily: fonte.display, textAlign: 'center' }}>
         <div style={{ position: 'absolute', inset: 0, background: `linear-gradient(115deg, transparent ${brilho - 12}%, rgba(255,255,255,0.9) ${brilho}%, transparent ${brilho + 12}%)`, pointerEvents: 'none' }} />
-        <div style={{ marginTop: 84, fontFamily: fonte.corpo, fontWeight: 900, fontSize: 32, letterSpacing: '0.14em', color: M.turquesa }}>CURSO PREPARATÓRIO · {d.cidade.toUpperCase()}</div>
+        <div style={{ marginTop: 84, fontFamily: fonte.corpo, fontWeight: 900, fontSize: cabeLinha(d.cidade, 32, 780), whiteSpace: 'nowrap', letterSpacing: '0.14em', color: M.turquesa }}>CURSO PREPARATÓRIO · {d.cidade.toUpperCase()}</div>
         <div style={{ marginTop: 6, fontWeight: 800, fontSize: 50, color: M.petroleo, ...linha(promo) }}>Acesso completo ao app</div>
         <div style={{ marginTop: 22, display: 'flex', justifyContent: 'center', alignItems: 'flex-start', fontWeight: 800, fontSize: 210, lineHeight: 0.92, color: M.laranjaVivo, textShadow: `0 3px 0 ${M.laranja}, 0 6px 0 #B9400D, 0 9px 0 #9E360B, 0 24px 30px rgba(168,56,11,0.35)`, transform: `scale(${0.6 + 0.4 * vp})`, opacity: Math.min(1, vp * 2.5) }}>
           <span style={{ fontSize: 92, marginTop: 20, marginRight: 14 }}>R$</span>197
@@ -260,6 +264,9 @@ const Salario1: React.FC<PropsCena> = ({ falas }) => {
   );
 };
 
+/** O crachá nunca põe o total do concurso embaixo do nome de um cargo; cargo sem vaga imediata é cadastro reserva. */
+const vagasDoCargo = (d: { vagas: number; cargos: number }, e: ReturnType<typeof useE>) => (d.cargos > 1 && e?.vagas === 0 ? 0 : d.vagas);
+
 /** "São 13 vagas, e a prova é dia 17": primeiro o crachá, sozinho; depois o calendário, sozinho. */
 const Vagas1: React.FC<PropsCena> = (p) => {
   const [a] = p.falas;
@@ -270,8 +277,9 @@ const Vagas1: React.FC<PropsCena> = (p) => {
   const troca = q(a, 'prova', 0.42) - 12;
   const m = mola(f, fps, a.ini - 8, { damping: 13, stiffness: 95 });
   const s = interpolate(f, [troca, troca + 10], [0, 1], { ...CLAMP, easing: (t) => t * t });
-  const curto = d.cargo_curto ?? e?.nome ?? '';
-  const titulo = `Concurso da / *${d.orgao}*`;
+  const nVagas = vagasDoCargo(d, e);
+  const curto = nVagas && d.cargos > 1 ? `Total do ${ps(d) ? 'processo' : 'concurso'}` : d.cargo_curto ?? e?.nome ?? '';
+  const titulo = `${ps(d) ? 'Processo seletivo' : 'Concurso'} da / *${d.orgao}*`;
   return (
     <FundoMarca a={AMB.agua}>
       {s < 1 ? (
@@ -283,8 +291,8 @@ const Vagas1: React.FC<PropsCena> = (p) => {
               <Peca nome="cracha" x={540} y={-350 + 922} largura={1230}>
                 <div style={{ position: 'absolute', left: 315, top: 936, width: 394, height: 102, display: 'flex', alignItems: 'center', justifyContent: 'center', fontFamily: fonte.corpo, fontWeight: 900, fontSize: curto.length > 16 ? 28 : 40, color: '#fff' }}>{curto}</div>
                 <div style={{ position: 'absolute', left: 315, top: 1062, width: 394, textAlign: 'center', fontFamily: fonte.display, fontWeight: 800, color: M.petroleo, lineHeight: 1 }}>
-                  <div style={{ fontSize: d.vagas ? 260 : 92, color: M.laranja, marginTop: d.vagas ? 0 : 70 }}>{d.vagas || 'Cadastro'}</div>
-                  <div style={{ fontSize: 96, marginTop: d.vagas ? -14 : 10 }}>{d.vagas ? (d.vagas === 1 ? 'vaga' : 'vagas') : 'reserva'}</div>
+                  <div style={{ fontSize: nVagas ? (nVagas > 99 ? 210 : 260) : 92, color: M.laranja, marginTop: nVagas ? 0 : 70 }}>{nVagas || 'Cadastro'}</div>
+                  <div style={{ fontSize: 96, marginTop: nVagas ? -14 : 10 }}>{nVagas ? (nVagas === 1 ? 'vaga' : 'vagas') : 'reserva'}</div>
                 </div>
               </Peca>
             </div>
@@ -473,7 +481,7 @@ const Banca2: React.FC<PropsCena> = ({ falas }) => {
   const [a] = falas;
   const d = useD();
   const qq = useQ();
-  const titulo = `Questão da ${qq.banca}, / *banca do concurso de ${d.cidade}*`;
+  const titulo = `Questão da ${qq.banca}, / *banca do ${ps(d) ? 'processo seletivo* / *de' : 'concurso de'} ${d.cidade}*`;
   return (
     <FundoMarca a={AMB.agua}>
       <Titulo texto={titulo} em={a.ini - 10} tamanho={cabe(titulo, 92)} claro />
@@ -523,7 +531,7 @@ const Prova3: React.FC<PropsCena> = ({ falas }) => {
   const abre = interpolate(f, [0, 22], [0, 1], { ...CLAMP, easing: (t) => 1 - (1 - t) ** 4 });
   const m = mola(f, fps, troca, { damping: 18, stiffness: 90 });
   const giro = interpolate(f, [0, troca], [-0.22, 0.1], { ...CLAMP, easing: (t) => 1 - (1 - t) ** 2 }) * (1 - m);
-  const t = `Dia da prova / do *concurso* / *de ${d.cidade}*`;
+  const t = `Dia da prova / do *${d.tipo}* / *de ${d.cidade}*`;
   return (
     <FundoMarca a={AMB.petroleo}>
       <Clarao x={540} y={930 + 110 * m} cor="0,175,180" raio={760} forca={0.5} />
@@ -633,7 +641,7 @@ const Preco4: React.FC<PropsCena> = ({ falas }) => {
   const [a] = falas;
   const d = useD();
   const troca = q(a, 'esse', 0.5) - 8;
-  const t = `Curso preparatório / pro concurso / *de ${d.cidade}*`;
+  const t = `Curso preparatório / pro ${d.tipo} / *de ${d.cidade}*`;
   return (
     <FundoMarca a={AMB.petroleo}>
       <Numero4 texto="197" largura={6} troca={troca} legenda="na promoção" />
@@ -928,9 +936,12 @@ const Salario7: React.FC<PropsCena> = ({ falas }) => {
 const Vaga7: React.FC<PropsCena> = (p) => {
   const [a] = p.falas;
   const e = useE()!;
+  const d = useD();
   const f = useCurrentFrame();
   const { fps } = useVideoConfig();
-  const nivel = /médio/i.test(e.nivel) ? 'Só ensino médio' : /fundamental/i.test(e.nivel) ? 'Só ensino fundamental' : /técnico/i.test(e.nivel) ? 'Ensino técnico' : 'Ensino superior';
+  const nivelSo = /médio/i.test(e.nivel) ? 'Só ensino médio' : /fundamental/i.test(e.nivel) ? 'Só ensino fundamental' : /técnico/i.test(e.nivel) ? 'Ensino técnico' : 'Ensino superior';
+  // com vários cargos o crachá mostra o total: a escolaridade sai com o nome do cargo
+  const nivel = d.cargos > 1 && vagasDoCargo(d, e) ? `${e.nome}: ${nivelSo.replace(/^Só /, '').toLowerCase()}` : nivelSo;
   const em = q(a, 'ensino', 0.45) - 4;
   const sai = q(a, 'prova', 0.42) - 12;
   const m = mola(f, fps, em, { damping: 12, stiffness: 180 });
@@ -939,7 +950,7 @@ const Vaga7: React.FC<PropsCena> = (p) => {
       <Vagas1 {...p} />
       {f < sai + 10 ? (
         <div style={{ position: 'absolute', left: 0, right: 0, top: 1500, display: 'flex', justifyContent: 'center', opacity: Math.min(1, m * 2) * interpolate(f, [sai, sai + 8], [1, 0], CLAMP), transform: `translateY(${(1 - m) * 60}px) scale(${0.8 + 0.2 * m})` }}>
-          <div style={{ padding: '12px 36px', borderRadius: 50, background: M.petroleo, color: '#fff', fontFamily: fonte.display, fontWeight: 800, fontSize: 50, boxShadow: `0 10px 0 ${M.petroleoEsc}, 0 26px 40px rgba(0,40,45,0.3)` }}>{nivel}</div>
+          <div style={{ padding: '12px 36px', borderRadius: 50, background: M.petroleo, color: '#fff', fontFamily: fonte.display, fontWeight: 800, fontSize: Math.min(50, Math.floor(1600 / nivel.length)), whiteSpace: 'nowrap', boxShadow: `0 10px 0 ${M.petroleoEsc}, 0 26px 40px rgba(0,40,45,0.3)` }}>{nivel}</div>
         </div>
       ) : null}
       <Efeito nome="pop" em={em} volume={0.3} />
