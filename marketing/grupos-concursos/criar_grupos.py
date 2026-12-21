@@ -4,7 +4,7 @@ Cria pelo WhatsApp 1 do painel de campanhas (MCP), põe o WhatsApp 2 como segund
 (decisão do dono em 20/12, para ter admin de reserva se um número for bloqueado), configura, pega o
 link de convite e grava o link na página do concurso (concursos.links, auditoria `concurso.grupo`).
 
-No máximo 5 grupos por dia (São Paulo), na ordem da data da prova: criar muitos grupos seguidos
+No máximo 5 grupos a cada 24 horas, na ordem da data da prova: criar muitos grupos seguidos
 bloqueia o número. O estado (ids e links) fica FORA do repositório, em ~/.zapfuse/grupos-concursos.json,
 porque o repositório é público e link de convite exposto atrai spam.
 
@@ -117,7 +117,8 @@ def main() -> None:
     a = ap.parse_args()
     estado = json.loads(ESTADO.read_text(encoding='utf-8')) if ESTADO.exists() else {}
     hoje = dt.datetime.now(SP).date().isoformat()
-    feitos_hoje = sum(1 for g in estado.values() if g.get('criado_em', '').startswith(hoje))
+    limite = (dt.datetime.now(SP) - dt.timedelta(hours=24)).isoformat(timespec='seconds')
+    feitos_hoje = sum(1 for g in estado.values() if g.get('criado_em', '') > limite)  # janela de 24 h, não dia do calendário
     vagas = min(a.max, LIMITE_DIA - feitos_hoje)
     vit = json.loads(urllib.request.urlopen(f'{VITRINE}?t={time.time():.0f}', timeout=60).read().decode('utf-8'))['concursos']
     fila = sorted((c for c in vit if c['venda'] == 'vendendo' and c['slug'] not in FORA and c['dataProva']
@@ -125,7 +126,7 @@ def main() -> None:
                   key=lambda c: (c['dataProva'], c['slug']))
     if a.so:
         fila = [c for c in fila if c['slug'] in a.so.split(',')]
-    print(f'hoje {hoje}: {feitos_hoje} já criados, {vagas} vagas, {len(fila)} na fila')
+    print(f'hoje {hoje}: {feitos_hoje} criados nas últimas 24 h, {vagas} vagas, {len(fila)} na fila')
     for c in fila[:max(vagas, 0)]:
         nome = nome_grupo(c)
         print('->', c['slug'], '|', nome)
