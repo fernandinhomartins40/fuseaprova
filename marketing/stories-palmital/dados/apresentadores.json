@@ -86,6 +86,10 @@
     "Paraíso",
     "de graça"
    ]
+  },
+  "apresentador": {
+   "video": "C:/Users/fusea/Downloads/Campanhas Concursos/_clipes-ia/paraiso-sp-2026/apresentador.mp4",
+   "texto": "Vai fazer o concurso da Prefeitura de Paraíso? Olha isso!"
   }
  },
  "belmonte-sc-2026": {
@@ -96,6 +100,20 @@
     "Belmonte",
     "de graça"
    ]
+  }
+ },
+ "lajeado-grande-sc-2026-ps": {
+  "grupo-paroquia": {
+   "video": "C:/Users/fusea/Downloads/Campanhas Concursos/_clipes-ia/lajeado-grande-sc-2026-ps/conversa.mp4",
+   "texto": "Você viu que tem grupo de graça no WhatsApp pro processo seletivo da Prefeitura de Lajeado Grande? Sério? Como funciona? Todo dia chega uma questão da banca, e de noite a resposta comentada. É do Fuse Aprova! Me manda o link!",
+   "destaques": [
+    "Lajeado Grande",
+    "de graça"
+   ]
+  },
+  "apresentador": {
+   "video": "C:/Users/fusea/Downloads/Campanhas Concursos/_clipes-ia/lajeado-grande-sc-2026-ps/apresentador.mp4",
+   "texto": "Vai fazer o processo seletivo da Prefeitura de Lajeado Grande? Olha isso!"
   }
  }
 }
