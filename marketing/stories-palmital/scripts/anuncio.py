@@ -442,15 +442,18 @@ def legendas_txt(d: dict) -> None:
     cargo = e['nome'] if e else 'seu cargo'
     vagas = (f"{d['vagas']} {'vaga' if d['vagas'] == 1 else 'vagas'}" + (f" de {e['nome']}" if e and d['cargos'] == 1 else f" em {d['cargos']} cargos")
              if d['vagas'] else 'Cadastro reserva')
-    mil = questao(d)['questoes_banca'] // 1000
-    autoral = json.loads(QUESTOES.read_text(encoding='utf-8')).get(d['slug'], {}).get('autoral')
+    # cargo sem vaga imediata: o total do concurso não pode parecer vaga dele
+    reserva = e and d['cargos'] > 1 and not e.get('vagas')
+    vaga_cargo = f"É cadastro reserva no {d['alvo']}" if reserva else f"É vaga do {d['alvo']}: {vagas}"
+    qq = json.loads(QUESTOES.read_text(encoding='utf-8'))[d['slug']]  # só os números: legenda não mostra a questão
+    mil, autoral = qq['questoes_banca'] // 1000, qq.get('autoral')
     banco = f"mais de {mil} mil questões da {d['banca']}" if mil else f"questões da {d['banca']}"
     blocos = {
-        '1-salario': [f"{cargo}: {sal} por mês." if e else 'Salário todo mês, com estabilidade.',
-                      f"É vaga do {d['alvo']}: {vagas}. Prova em {dm(d['prova'])}.", '',
+        '1-salario': [f"{cargo}: {sal} por mês." if e else 'Salário todo mês, perto de casa.',
+                      f"{vaga_cargo}. Prova em {dm(d['prova'])}.", '',
                       f"E tem curso preparatório pra você passar: o Fuse Aprova. No app, a trilha de {cargo}, {banco}, simulados e revisão do que errou.",
                       preco],
-        '2-questao': [f"Você acerta esta questão? Ela é da {d['banca']}, a banca do {d['alvo']}. Responda nos comentários.", '',
+        '2-questao': [f"Você acerta esta questão? Ela é {'no estilo ' if autoral else ''}da {d['banca']}, a banca do {d['alvo']}. Responda nos comentários.", '',
                       f"No Fuse Aprova: {banco}, simulados e revisão do que errou. {curso}.", preco],
         '3-prazo': [f"Prova em {dm(d['prova'])}: é o {d['alvo']}, {vagas}.", '',
                     f"Dá tempo, se começar hoje com o Fuse Aprova: a trilha de {cargo}, uma lição curta por dia e simulados. {curso}.", preco],
@@ -461,7 +464,7 @@ def legendas_txt(d: dict) -> None:
                    (f"{e['nome']} no {d['alvo']}: {sal} por mês, perto de quem você ama." if e else 'Salário todo mês, perto de quem você ama.'),
                    f'{curso}, no Fuse Aprova.', preco],
         '7-apresentador': [f"Vai fazer o {d['alvo']}? Olha isso!", '',
-                           f"{cargo}: {sal} por mês, trabalhando na sua cidade. {vagas}, prova em {dm(d['prova'])}.",
+                           f"{cargo}: {sal} por mês, trabalhando na sua cidade. {'Cadastro reserva' if reserva else vagas}, prova em {dm(d['prova'])}.",
                            f"No Fuse Aprova você estuda só o que cai pra {cargo}, com {banco} (a banca da prova) e simulados.",
                            f"{curso}. {preco}"],
     }
@@ -475,6 +478,9 @@ def legendas_txt(d: dict) -> None:
             blocos[nome] = grupo_ia
     if 'apresentador' not in tem:
         del blocos['7-apresentador']
+    prontos = {v.stem for v in pasta(d).glob('*.mp4')}
+    if prontos:  # legenda só do vídeo que está na pasta
+        blocos = {n: c for n, c in blocos.items() if n in prontos}
     linhas = [f"LEGENDAS · {d['selo']}", f"Prova: {dm(d['prova'])} · anúncios de {dm(d['anuncios'][0])} a {dm(d['anuncios'][1])} · "
               f"R$ 197 até {dm(d['r197_ate'])}", f"Link do anúncio: {link(d)}", '']
     for nome, corpo in blocos.items():
