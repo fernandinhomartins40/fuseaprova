@@ -74,6 +74,23 @@ def trechos(ws: list[dict], falas: list[str]) -> list[list[float]]:
     return out
 
 
+def troca_conferida(bruto: pathlib.Path, final: pathlib.Path, voz1: str, voz2: str, tr: list, ws: list[dict], livres: set[str]) -> None:
+    """Troca a voz e ouve o resultado: a troca embola palavras ("me manda o link" virou "que nódo limpe", dono em 21/12).
+
+    Compara com a transcrição do clipe bruto, que o Wan fala certo. `livres` = palavras que o transcritor escreve de vários jeitos
+    (nome da cidade e Fuse Aprova). Tenta 6 sementes e para com erro se nenhuma sair igual."""
+    norm = lambda xs: [x for x in (molde.sem_acento(w['text']).lower().strip('.,!?…') for w in xs)  # noqa: E731
+                       if x and x not in livres and not x.startswith('fuz') and not x.startswith('fus')]
+    alvo = norm(ws)
+    for semente in range(1, 7):
+        subprocess.run([sys.executable, str(RAIZ / 'scripts' / 'troca_voz.py'), str(bruto), str(final), voz1, voz2, json.dumps(tr), str(semente)], check=True)
+        saiu = norm(palavras(final))
+        if saiu == alvo:
+            return
+        print(f'semente {semente}: saiu diferente:', ' '.join(saiu))
+    raise SystemExit(f'troca de voz não saiu limpa em 6 tentativas: {final}')
+
+
 def registra(slug: str, tipo: str, dado: dict) -> None:
     # relê na hora de gravar: duas cidades geradas ao mesmo tempo não apagam o registro uma da outra
     db = json.loads(APRES.read_text(encoding='utf-8'))
@@ -125,8 +142,8 @@ def main() -> None:
         ws = palavras(bruto)
         print('conversa:', ' '.join(w['text'] for w in ws))
         final = pasta / 'conversa.mp4'
-        subprocess.run([sys.executable, str(RAIZ / 'scripts' / 'troca_voz.py'), str(bruto), str(final), NINA, BEA,
-                        json.dumps(trechos(ws, ['Sério? Como funciona?', 'Me manda o link']))], check=True)
+        livres = {'e', 'a', 'aprova', 'prova', *molde.sem_acento(cid).lower().split(), *molde.sem_acento(falada).lower().split()}
+        troca_conferida(bruto, final, NINA, BEA, trechos(ws, ['Sério? Como funciona?', 'Me manda o link']), ws, livres)
         registra(slug, 'grupo-paroquia', {
             'video': final.as_posix(),
             'texto': f'Você viu que tem grupo de graça no WhatsApp pro {d["alvo"]}? Sério? Como funciona? Todo dia chega uma questão da '
@@ -146,10 +163,11 @@ def main() -> None:
              'the speech, realistic, handheld phone camera. No text on screen, no subtitles, no logos.')
         bruto = pasta / 'apresentador-wan.mp4'
         wan(bruto, 5, pasta / 'quadro-ap.png', p)
-        print('apresentador:', ' '.join(w['text'] for w in palavras(bruto)))
+        ws = palavras(bruto)
+        print('apresentador:', ' '.join(w['text'] for w in ws))
         voz = '--voz-ap' in a and a[a.index('--voz-ap') + 1] or VOZ_AP.get(REGIAO.get(uf, ''), DAVI)
         final = pasta / 'apresentador.mp4'
-        subprocess.run([sys.executable, str(RAIZ / 'scripts' / 'troca_voz.py'), str(bruto), str(final), voz, voz, '[]'], check=True)
+        troca_conferida(bruto, final, voz, voz, [], ws, {*molde.sem_acento(cid).lower().split(), *molde.sem_acento(falada).lower().split()})
         registra(slug, 'apresentador', {'video': final.as_posix(), 'texto': frase[0].upper() + frase[1:]})
     print('ok', slug)
 
