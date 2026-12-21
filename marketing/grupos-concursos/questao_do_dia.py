@@ -4,6 +4,8 @@ Recebe uma seleção já lida por uma pessoa (ou pelo Claude), em JSON fora do r
   {"slug": "...", "inicio": "AAAA-MM-DD", "questoes": [{disc, en, alt:[{letra,texto}], gab, exp, dica, ano, prova:{orgao,fonte}}]}
 Uma questão por dia, a partir de `inicio`, até a véspera da prova.
 
+Fonte `autoral` (banca sem caderno público) sai com o cabeçalho "questão nossa, no estilo da banca".
+
 REGRA: questão da Quest não sai do app (os termos só permitem mostrar ao aluno), então a fonte `quest` é recusada.
 
 Uso: python -I -X utf8 questao_do_dia.py <selecao.json> [--confirmar]     # sem --confirmar só simula
@@ -40,6 +42,11 @@ def orgao(q: dict) -> str:
         'Secretaria de Estado da Educação', 'Sec. de Educação SC')
 
 
+def origem(q: dict, banca: str) -> str:
+    """Autoral nunca passa por questão da banca: o cabeçalho diz que é nossa."""
+    return f'questão nossa, no estilo da {banca}' if q['prova']['fonte'] == 'autoral' else f'{banca} · {orgao(q)} · {q["ano"]}'
+
+
 def envios(sel: dict, c: dict) -> list[dict]:
     prova = dt.date.fromisoformat(c['dataProva'][:10])
     ini = dt.date.fromisoformat(sel['inicio'])
@@ -57,7 +64,7 @@ def envios(sel: dict, c: dict) -> list[dict]:
         alt = [(a['letra'], limpo(a['texto'])) for a in q['alt']]
         certa = next(t for letra, t in alt if letra == q['gab'])
         out.append({'quando': f'{d} 08:00', 'texto':
-                    f'📌 QUESTÃO DO DIA · {disc}\n({c["banca"]} · {orgao(q)} · {q["ano"]})\n\n{limpo(q["en"])}\n\n'
+                    f'📌 QUESTÃO DO DIA · {disc}\n({origem(q, c["banca"])})\n\n{limpo(q["en"])}\n\n'
                     + '\n'.join(f'{letra}) {t}' for letra, t in alt)
                     + '\n\nVote na enquete logo abaixo. A resposta comentada sai hoje às 20h! 👀\n'
                     + (f'⏳ Faltam {falta} dias para a prova ({prova:%d/%m}).' if falta > 1 else f'⏳ A prova é amanhã, {prova:%d/%m}!')})
