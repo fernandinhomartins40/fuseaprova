@@ -37,12 +37,17 @@ def troca(inp: pathlib.Path, voz: str, out: pathlib.Path) -> None:
     out.write_bytes(r.content)
 
 
-so(True, T / 'a.wav')
-so(False, T / 'b.wav')
-troca(T / 'a.wav', VA, T / 'a_novo.mp3')
-troca(T / 'b.wav', VB, T / 'b_novo.mp3')
-subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', str(T / 'a_novo.mp3'), '-i', str(T / 'b_novo.mp3'), '-filter_complex',
-                f'[0][1]amix=inputs=2:normalize=0,apad=whole_dur={dur}[m]', '-map', '[m]', '-ac', '2', '-ar', '48000', str(T / 'voz.wav')], check=True)
+if B:
+    so(True, T / 'a.wav')
+    so(False, T / 'b.wav')
+    troca(T / 'a.wav', VA, T / 'a_novo.mp3')
+    troca(T / 'b.wav', VB, T / 'b_novo.mp3')
+    subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', str(T / 'a_novo.mp3'), '-i', str(T / 'b_novo.mp3'), '-filter_complex',
+                    f'[0][1]amix=inputs=2:normalize=0,apad=whole_dur={dur}[m]', '-map', '[m]', '-ac', '2', '-ar', '48000', str(T / 'voz.wav')], check=True)
+else:  # uma pessoa só (apresentador): trechos = []
+    troca(T / 'orig.wav', VA, T / 'a_novo.mp3')
+    subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', str(T / 'a_novo.mp3'), '-af', f'apad=whole_dur={dur}', '-ac', '2', '-ar', '48000',
+                    str(T / 'voz.wav')], check=True)
 subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', SRC, '-i', str(T / 'voz.wav'), '-map', '0:v', '-map', '1:a', '-c:v', 'copy',
                 '-c:a', 'aac', '-b:a', '192k', '-shortest', OUT], check=True)
 print(OUT, dur)

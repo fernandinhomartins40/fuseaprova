@@ -8,6 +8,7 @@ Uso:
 A chave fica em .env (ELEVENLABS_API_KEY), nunca no código.
 """
 import json
+import os
 import pathlib
 import sys
 import urllib.parse
@@ -31,7 +32,8 @@ def env() -> dict[str, str]:
 
 
 def chave() -> str:
-    k = env().get('ELEVENLABS_API_KEY', '')
+    # ELEVEN_RESERVA=1 usa a conta reserva (quando a cota da principal acaba antes de renovar)
+    k = env().get('RESERVA_ELEVENLABS_API_KEY' if os.environ.get('ELEVEN_RESERVA') else 'ELEVENLABS_API_KEY', '')
     if not k:
         sys.exit('Preencha ELEVENLABS_API_KEY no arquivo .env do projeto.')
     return k

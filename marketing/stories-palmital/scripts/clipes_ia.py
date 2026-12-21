@@ -1,0 +1,148 @@
+"""Os 2 clipes de IA de uma cidade (molde de 20/12, docs/marketing/MOLDE-VIDEOS-CONCURSO.md), da foto da igreja ao apresentadores.json.
+
+    python scripts/clipes_ia.py <slug> <igreja.jpg> "<descrição da igreja em inglês>" <pronúncia> [--so ap|conversa] [--voz-ap ID]
+
+  ex.: python scripts/clipes_ia.py canelinha-sc-2026 igreja.jpg "modern church with a tall square bell tower and a blue mosaic facade" ca-ne-LI-nha
+
+Para cada clipe: o Codex gera o primeiro quadro com a igreja real ao fundo → Wan 3.0 em 480p (dono, 20/12) → troca de voz no
+ElevenLabs com as vozes padrão (REGRA do dono: a voz do Wan nunca vai ao ar) → grava em dados/apresentadores.json.
+  - conversa (6-grupo-paroquia): 15 s, Nina (esquerda) e Bea (direita); ~US$ 0,45
+  - apresentador (7): 5 s, Eduardo no Sul, Thiago no Sudeste, Davi no resto; ~US$ 0,15
+Arquivos de trabalho em ~/Downloads/Campanhas Concursos/_clipes-ia/<slug>/ (fora do repositório). Olhe os quadros antes de publicar.
+"""
+import json
+import pathlib
+import shutil
+import subprocess
+import sys
+
+import requests
+
+RAIZ = pathlib.Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(RAIZ / 'scripts'))
+from anuncio import ENTREGA  # noqa: E402
+import molde  # noqa: E402
+
+NINA, BEA = 'GM2UA3fbsIaLHcswCDX9', 'cabLxBh81HurPAAJfEHo'
+VOZ_AP = {'Sul': '4J31DrhygVjvFsoj7BsM', 'Sudeste': 'th5FCJmMnbjdtjRCPt3A'}  # Eduardo sulista, Thiago; resto: Davi Andrei
+DAVI = '2CECaLAGTS5NRGxgbcxr'
+REGIAO = {'PR': 'Sul', 'SC': 'Sul', 'RS': 'Sul', 'SP': 'Sudeste', 'RJ': 'Sudeste', 'MG': 'Sudeste', 'ES': 'Sudeste'}
+APRES = RAIZ / 'dados' / 'apresentadores.json'
+K = [l.split('=', 1)[1].strip() for l in open(RAIZ / '.env', encoding='utf8') if l.startswith('RESERVA_ELEVENLABS_API_KEY=')][0]
+
+
+def codex(pasta: pathlib.Path, prompt: str, saida: str) -> None:
+    if (pasta / saida).exists():
+        return
+    ext = sorted((pathlib.Path.home() / '.vscode' / 'extensions').glob('openai.chatgpt-*-win32-x64'))[-1]
+    exe = ext / 'bin' / 'windows-x86_64' / 'codex.exe'
+    subprocess.run([str(exe), 'exec', '--skip-git-repo-check', '-s', 'workspace-write', '-i', 'igreja.jpg', '-'], cwd=pasta,
+                   input=prompt, text=True, encoding='utf-8', capture_output=True, check=True)
+    if not (pasta / saida).exists():
+        raise SystemExit(f'Codex não salvou {saida}')
+
+
+def wan(saida: pathlib.Path, seg: int, quadro: pathlib.Path, prompt: str) -> None:
+    if saida.exists():
+        return
+    extra = json.dumps({'duration': seg, 'resolution': '480p', 'first_frame_file': str(quadro)})
+    subprocess.run([sys.executable, str(RAIZ / 'scripts' / 'video_ia.py'), 'alibaba/wan-3.0', str(saida), extra, prompt], check=True)
+
+
+def palavras(mp4: pathlib.Path) -> list[dict]:
+    wav = mp4.with_suffix('.16k.wav')
+    subprocess.run(['ffmpeg', '-loglevel', 'error', '-y', '-i', str(mp4), '-vn', '-ac', '1', '-ar', '16000', str(wav)], check=True)
+    r = requests.post('https://api.elevenlabs.io/v1/speech-to-text', headers={'xi-api-key': K}, timeout=300,
+                      data={'model_id': 'scribe_v1', 'language_code': 'por'}, files={'file': open(wav, 'rb')})
+    r.raise_for_status()
+    return [w for w in r.json()['words'] if w['type'] == 'word']
+
+
+def trechos(ws: list[dict], falas: list[str]) -> list[list[float]]:
+    """Onde cada fala da pessoa 2 aparece na transcrição (pelas palavras, sem diarize, que junta vozes parecidas)."""
+    norm = lambda s: molde.sem_acento(s).lower().strip('.,!?…')  # noqa: E731
+    seq = [norm(w['text']) for w in ws]
+    out = []
+    for f in falas:
+        alvo = [norm(p) for p in f.split()]
+        for i in range(len(seq) - len(alvo) + 1):
+            if seq[i:i + len(alvo)] == alvo:
+                out.append([round(ws[i]['start'] - 0.25, 2), round(ws[i + len(alvo) - 1]['end'] + 0.3, 2)])
+                break
+        else:
+            raise SystemExit(f'fala da pessoa 2 não encontrada na transcrição: {f!r}\n{" ".join(seq)}')
+    return out
+
+
+def main() -> None:
+    a = sys.argv[1:]
+    so = a[a.index('--so') + 1] if '--so' in a else None
+    slug, foto, desc, pron = a[:4]
+    d = next(c for c in json.loads(molde.DADOS.read_text(encoding='utf-8')) if c['slug'] == slug)
+    cid, uf = d['cidade'], d['uf']
+    falada = d.get('pronuncia', {}).get(cid, cid)
+    tonica = next((s for s in pron.split('-') if s.isupper()), pron)
+    pasta = ENTREGA / '_clipes-ia' / slug
+    pasta.mkdir(parents=True, exist_ok=True)
+    if not (pasta / 'igreja.jpg').exists():
+        shutil.copy(foto, pasta / 'igreja.jpg')
+    lugar = f'{d["orgao"].replace("Prefeitura de ", "a igreja matriz de ")}'
+    sem = 'Sem texto, sem legenda, sem logos nas roupas, sem marca d\'água. Não escreva nada na imagem.'
+    ref = (f'Use a imagem igreja.jpg desta pasta como referência da igreja ({lugar}). A igreja aparece inteira e reconhecível ao '
+           'fundo, um pouco desfocada, céu azul, luz de fim de tarde. Aparência de vídeo real de celular, natural, nada de IA artificial.')
+    db = json.loads(APRES.read_text(encoding='utf-8'))
+    db.setdefault(slug, {})
+
+    if so in (None, 'conversa'):
+        codex(pasta, 'Use a skill de imagegen para gerar UMA foto fotorrealista, vertical 9:16 (1080x1920), que vai ser o primeiro '
+              f'quadro de um vídeo. {ref}\nCena: duas amigas brasileiras de uns 28 anos sentadas lado a lado num banco no gramado em '
+              'frente à igreja. Mulher 1 à esquerda: cabelo castanho cacheado, blusa lisa de cor viva, segurando o celular, sorrindo e '
+              'começando a falar com a amiga. Mulher 2 à direita: cabelo liso, camiseta branca lisa, olhando para ela com curiosidade. '
+              'Enquadramento de celular na mão (selfie de terceiro, plano médio, rostos nítidos no terço superior-médio).\n'
+              f'{sem}\nSalve o PNG nesta pasta como quadro.png.', 'quadro.png')
+        p = (f'Realistic vertical video continuing from the first frame: two Brazilian women friends sitting on a bench on the lawn in '
+             f'front of the {desc}, keep the church, background and the two women exactly as in the first frame. Natural handheld phone '
+             'camera, late afternoon light, subtle natural movement. They speak Brazilian Portuguese with natural lip sync, quick lively turns.\n'
+             f'Woman on the left, holding a phone, excited: "Você viu que tem grupo de graça no WhatsApp pro {d["alvo"].replace(cid, falada)}?"\n'
+             'Woman on the right, surprised: "Sério? Como funciona?"\n'
+             'Woman on the left, showing her phone screen: "Todo dia chega uma questão da banca, e de noite a resposta comentada. É do Fúzi Apróva!"\n'
+             'Woman on the right, smiling: "Me manda o link!"\n'
+             f'The name {falada} is pronounced {pron}, stress on {tonica}. No text on screen, no subtitles, no logos.')
+        bruto = pasta / 'conversa-wan.mp4'
+        wan(bruto, 15, pasta / 'quadro.png', p)
+        ws = palavras(bruto)
+        print('conversa:', ' '.join(w['text'] for w in ws))
+        final = pasta / 'conversa.mp4'
+        subprocess.run([sys.executable, str(RAIZ / 'scripts' / 'troca_voz.py'), str(bruto), str(final), NINA, BEA,
+                        json.dumps(trechos(ws, ['Sério? Como funciona?', 'Me manda o link']))], check=True)
+        db[slug]['grupo-paroquia'] = {
+            'video': final.as_posix(),
+            'texto': f'Você viu que tem grupo de graça no WhatsApp pro {d["alvo"]}? Sério? Como funciona? Todo dia chega uma questão da '
+                     'banca, e de noite a resposta comentada. É do Fuse Aprova! Me manda o link!',
+            'destaques': [cid, 'de graça']}
+        APRES.write_text(json.dumps(db, ensure_ascii=False, indent=1), encoding='utf-8')
+
+    if so in (None, 'ap'):
+        codex(pasta, 'Use a skill de imagegen para gerar UMA foto fotorrealista, vertical 9:16 (1080x1920), que vai ser o primeiro '
+              f'quadro de um vídeo. {ref}\nCena: selfie de celular de um homem brasileiro de uns 30 anos, simpático, cabelo escuro curto, '
+              'camisa polo azul-clara totalmente lisa (sem logo, sem bordado), em pé em frente à igreja, olhando direto para a câmera, '
+              f'boca levemente aberta começando a falar, rosto nítido no terço superior.\n{sem}\nSalve o PNG nesta pasta como quadro-ap.png.',
+              'quadro-ap.png')
+        frase = f'Vai fazer o {d["alvo"]}? Olha isso!'
+        p = (f'Vertical selfie video continuing from the first frame: the same Brazilian man in front of the {desc}, keep the church and '
+             'the man exactly as in the first frame. He looks straight at the camera and speaks enthusiastically in Brazilian Portuguese: '
+             f'"{frase.replace(cid, falada)}" (the name {falada} is pronounced {pron}, stress on {tonica}). Natural lip movement matching '
+             'the speech, realistic, handheld phone camera. No text on screen, no subtitles, no logos.')
+        bruto = pasta / 'apresentador-wan.mp4'
+        wan(bruto, 5, pasta / 'quadro-ap.png', p)
+        print('apresentador:', ' '.join(w['text'] for w in palavras(bruto)))
+        voz = '--voz-ap' in a and a[a.index('--voz-ap') + 1] or VOZ_AP.get(REGIAO.get(uf, ''), DAVI)
+        final = pasta / 'apresentador.mp4'
+        subprocess.run([sys.executable, str(RAIZ / 'scripts' / 'troca_voz.py'), str(bruto), str(final), voz, voz, '[]'], check=True)
+        db[slug]['apresentador'] = {'video': final.as_posix(), 'texto': frase[0].upper() + frase[1:]}
+        APRES.write_text(json.dumps(db, ensure_ascii=False, indent=1), encoding='utf-8')
+    print('ok', slug)
+
+
+if __name__ == '__main__':
+    main()

@@ -273,7 +273,9 @@
    "2027-01-06"
   ],
   "verba_dia": 6,
-  "pronuncia": {},
+  "pronuncia": {
+   "Trombudo": "Trombúdo"
+  },
   "conferir": false,
   "avisos": []
  },

@@ -201,7 +201,9 @@ def clipes(d: dict, tipo: str) -> dict[str, list[tuple[str, str, str | None]]]:
         nivel = nivel_falado(e['nivel'])
         return {'gancho': [(f'concursos/{s}/c-apresentador', 'fala', None)],  # o clipe dele (apresentador())
                 'salario': [meu('ap-salario', f"{sal} por mês… trabalhando na sua cidade.")],
-                'vaga': [meu('ap-vaga', f"São {num_vagas} de {cc}, e só pede {nivel}. A prova é dia {data(d['prova'])}.")],
+                # vários cargos: o total é do concurso, não do cargo (Vaga7 marca 'ensino' e 'prova' na fala)
+                'vaga': [meu('ap-vaga', f"São {num_vagas} de {cc}, e só pede {nivel}. A prova é dia {data(d['prova'])}." if d['cargos'] == 1 and d['vagas']
+                              else f"{vagas} no concurso, e a vaga de {cc} pede {nivel}. A prova é dia {data(d['prova'])}.")],
                 # nunca "igual à prova": não temos a prova (risco jurídico apontado pelo dono em 19/12)
                 'app': [meu('ap-app1', 'Quem vai passar já começou a estudar.'),
                         meu('ap-app2', f"No Fuse Aprova você estuda só o que cai pra {cc}, com questões da {bf}, que é a banca da prova, e simulados no estilo que a banca cobra.")],
