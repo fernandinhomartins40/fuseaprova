@@ -52,3 +52,39 @@ Sem brasão no Commons (18/12/2026), só bandeira ou mapa: Guiratinga-MT e São 
 | distrito-federal.png | Distrito Federal (órgãos distritais) | Wikimedia Commons, "Brasão do Distrito Federal (Brasil).svg", PNG de 960 px | Domínio público |
 | piranguinho-mg.png | Piranguinho-MG | Wikimedia Commons, "Brasão de Piranguinho, MG.jpg", convertido para PNG | Domínio público |
 | sao-goncalo-rj.png | São Gonçalo-RJ | Wikimedia Commons, "Brasão de São Gonçalo, RJ.svg" (autor: Município de São Gonçalo), PNG de 960 px | Domínio público |
+
+## Lote de 20/12/2026
+
+Achados pela caixa de informações da Wikipédia de cada município, com a licença conferida no Commons e a imagem conferida à mão (todos são brasões, nenhum é logo de gestão).
+
+| Arquivo | Município | Fonte | Licença |
+|---|---|---|---|
+| canelinha-sc.png | Canelinha-SC | Wikimedia Commons, "Brasao canelinha.jpg" (autor: Prefeitura de Canelinha), PNG de 960 px | Domínio público |
+| uniao-do-oeste-sc.png | União do Oeste-SC | Wikimedia Commons, "Brasão do município de União do Oeste (SC).png" (autor: Prefeitura Municipal de União do Oeste (SC)), PNG de 960 px | Domínio público |
+| braco-do-trombudo-sc.png | Braço do Trombudo-SC | Wikimedia Commons, "Brasão do município de Braço do Trombudo (SC).svg" (autor: Prefeitura Municipal de Braço do Trombudo (SC)), PNG de 960 px | Domínio público |
+| pinhao-pr.png | Pinhão-PR (Câmara; brasão do município) | Wikimedia Commons, "Brasaopinhaopr.jpg" (autor: Prefeitura Municipal de Pinhão), PNG de 160 px (baixa resolução) | Domínio público |
+| paraiso-sp.png | Paraíso-SP | Wikimedia Commons, "Paraíso.PNG" (autor: Emerson Silva), PNG de 609 px | CC BY-SA 3.0 (citar o autor) |
+| penapolis-sp.png | Penápolis-SP | Wikimedia Commons, "Brasao pliss.jpg", PNG de 475 px | Domínio público |
+| correia-pinto-sc.png | Correia Pinto-SC | Wikimedia Commons, "Brasão de Correia Pinto.png" (autor: Ght sulista), PNG de 960 px | CC0 |
+| vila-flores-rs.png | Vila Flores-RS | Wikimedia Commons, "Vila Floresrsbrasoes.jpg" (autor: Prefeitura de Vila Flores), PNG de 190 px (baixa resolução) | Domínio público |
+| borborema-sp.png | Borborema-SP | Wikimedia Commons, "Brasao borborema.jpg" (autor: Municipal Prefecture of Borborema), PNG de 150 px (baixa resolução) | Domínio público |
+| costa-rica-ms.png | Costa Rica-MS | Wikimedia Commons, "Brasão de Costa Rica - MS.jpg", PNG de 90 px (baixa resolução) | Domínio público |
+| santana-da-boa-vista-rs.png | Santana da Boa Vista-RS | Wikimedia Commons, "Brasão de Santana da Boa Vista, RS.png" (autor: C.P.D.), PNG de 960 px | CC0 |
+| curitibanos-sc.png | Curitibanos-SC | Wikimedia Commons, "Brasão do município de Curitibanos (SC).svg" (autor: Prefeitura Municipal de Curitibanos (SC)), PNG de 960 px | Domínio público |
+| barra-do-garcas-mt.png | Barra do Garças-MT | Wikimedia Commons, "Brasao Barra do Garças.png" (autor: Preifeitura de Barra do Garças - MT), PNG de 150 px (baixa resolução) | Domínio público |
+| tijucas-sc.png | Tijucas-SC | Wikimedia Commons, "Brasão do município de Tijucas (SC).png" (autor: Prefeitura Municipal de Tijucas (SC)), PNG de 528 px | Domínio público |
+| santa-teresa-es.png | Santa Teresa-ES | Wikimedia Commons, "Brasão de Santa Teresa.jpg" (autor: Gui gerber), PNG de 960 px | CC0 |
+| palmital-pr.png | Palmital-PR | Wikimedia Commons, "municipio-palmital-brasao-simb-brsspr0802817800.jpg" (autor: Degaveio), PNG de 960 px | CC BY-SA 4.0 (citar o autor) |
+| imbuia-sc.png | Imbuia-SC | Wikimedia Commons, "Brasão do município de Imbuia (SC).svg" (autor: Prefeitura Municipal de Imbuia (SC)), PNG de 960 px | Domínio público |
+| senges-pr.png | Sengés-PR | Wikimedia Commons, "Brasao.senges.jpg" (autor: Secretaria - Sengés), PNG de 800 px | CC BY-SA 4.0 (citar o autor) |
+| paicandu-pr.png | Paiçandu-PR | Wikimedia Commons, "BR paiçandu.jpg" (autor: Paiçandu), PNG de 80 px (baixa resolução) | Domínio público |
+| aguas-frias-sc.png | Águas Frias-SC (Câmara; brasão do município) | Wikimedia Commons, "Brasão do município de Águas Frias (SC).png" (autor: Prefeitura Municipal de Águas Frias), PNG de 808 px | Domínio público |
+| quatro-barras-pr.png | Quatro Barras-PR (Câmara; brasão do município) | Wikimedia Commons, "Brasao Quatro Barras PR.jpg" (autor: Renato dos Santos), PNG de 946 px | CC BY-SA 4.0 (citar o autor) |
+| piraquara-pr.png | Piraquara-PR | Wikimedia Commons, "Brasão de Piraquara.jpg" (autor: Prefeitura Municipal de Piraquara), PNG de 150 px (baixa resolução) | Uso livre com direitos autorais (Copyrighted free use) |
+| tapes-rs.png | Tapes-RS | Wikimedia Commons, "Brasaotapes.jpg" (autor: Guilherme R), PNG de 317 px | Uso livre com direitos autorais (Copyrighted free use) |
+| belmonte-sc.png | Belmonte-SC | Wikimedia Commons, "Brasão Município Belmonte SC.png", PNG de 294 px | Domínio público |
+| vargem-sc.png | Vargem-SC | Wikimedia Commons, "Brasão do município de Vargem (SC).png" (autor: Prefeitura Municipal de Vargem (SC)), PNG de 960 px | Domínio público |
+
+Também em 20/12 foram ligados no banco os arquivos que já estavam aqui: Defensoria do DF (distrito-federal.png), Câmara de Cachoeiro de Itapemirim (cachoeiro-de-itapemirim-es.png), CIM-AMFRI (santa-catarina.png), CONISCA (sao-paulo.png) e Piratini (piratini-rs.png).
+
+Sem brasão de licença livre (20/12/2026): Itaguajé-PR, São Jorge do Ivaí-PR e Guiratinga-MT (a Wikipédia deixa o campo vazio). Ficam sem brasão até aparecer um arquivo livre.
