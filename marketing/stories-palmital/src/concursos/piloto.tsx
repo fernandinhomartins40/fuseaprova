@@ -39,7 +39,7 @@ const TelaQuestao: React.FC<{ certa: number }> = ({ certa }) => {
           <div style={{ width: '60%', height: '100%', borderRadius: 5, background: M.turquesa }} />
         </div>
       </div>
-      <div style={{ marginTop: 18, fontSize: 12, fontWeight: 800, color: M.turquesa, letterSpacing: '0.06em' }}>QUESTÃO REAL · {qq.banca.toUpperCase()}</div>
+      <div style={{ marginTop: 18, fontSize: 12, fontWeight: 800, color: M.turquesa, letterSpacing: '0.06em' }}>{qq.autoral ? `NO ESTILO DA ${qq.banca.toUpperCase()}` : `QUESTÃO REAL · ${qq.banca.toUpperCase()}`}</div>
       <div style={{ marginTop: 8, fontSize: 19, fontWeight: 800, lineHeight: 1.25, color: M.tinta }}>{qq.enunciado}</div>
       {qq.alternativas.map(([l, t]) => {
         const ok = l === qq.gabarito;
@@ -424,7 +424,7 @@ const CartaoQuestao: React.FC<{ certa: number }> = ({ certa }) => {
           <div style={{ width: '60%', height: '100%', borderRadius: 5, background: M.turquesa }} />
         </div>
       </div>
-      <div style={{ marginTop: 18, fontSize: 12, fontWeight: 800, color: M.turquesa, letterSpacing: '0.06em' }}>QUESTÃO REAL · {qq.banca.toUpperCase()}</div>
+      <div style={{ marginTop: 18, fontSize: 12, fontWeight: 800, color: M.turquesa, letterSpacing: '0.06em' }}>{qq.autoral ? `NO ESTILO DA ${qq.banca.toUpperCase()}` : `QUESTÃO REAL · ${qq.banca.toUpperCase()}`}</div>
       <div style={{ marginTop: 8, fontSize: 19, fontWeight: 800, lineHeight: 1.25, color: M.tinta }}>{qq.enunciado}</div>
       {qq.alternativas.map(([l, t]) => {
         const ok = l === qq.gabarito;
@@ -481,7 +481,7 @@ const Banca2: React.FC<PropsCena> = ({ falas }) => {
   const [a] = falas;
   const d = useD();
   const qq = useQ();
-  const titulo = `Questão da ${qq.banca}, / *banca do ${ps(d) ? 'processo seletivo* / *de' : 'concurso de'} ${d.cidade}*`;
+  const titulo = `Questão ${qq.autoral ? 'no estilo da' : 'da'} ${qq.banca}, / *banca do ${ps(d) ? 'processo seletivo* / *de' : 'concurso de'} ${d.cidade}*`;
   return (
     <FundoMarca a={AMB.agua}>
       <Titulo texto={titulo} em={a.ini - 10} tamanho={cabe(titulo, 92)} claro />

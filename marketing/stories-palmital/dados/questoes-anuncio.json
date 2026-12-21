@@ -1,36 +1,34 @@
 {
  "lajeado-grande-sc-2026-ps": {
-  "id": "fb3ae50b-d346-5566-8191-0f695614d3a0",
+  "id": null,
   "banca": "FAFIPA",
-  "prova": "Gravataí-RS 2024",
-  "disciplina": "Matemática e Raciocínio Lógico",
-  "enunciado": "Quantos segundos tem 1 horas e 22 minutos?",
+  "prova": "Paranaguá-PR 2017",
+  "disciplina": "Língua Portuguesa",
+  "enunciado": "O pronome de tratamento “Vossa Magnificência” (abreviado V.Mag.ª) é usado para se referir a:",
   "alternativas": [
    [
     "A",
-    "4920."
+    "Reitores de universidade."
    ],
    [
     "B",
-    "4890."
+    "Altas autoridades do estado."
    ],
    [
     "C",
-    "3680."
+    "Sacerdotes em geral."
    ],
    [
     "D",
-    "5900."
-   ],
-   [
-    "E",
-    "3780."
+    "Cardeais."
    ]
   ],
   "gabarito": "A",
-  "explicacao": "82 minutos × 60 = 4.920 segundos.",
-  "explicacao_fonte": "nossa (resumo do gabarito oficial)",
-  "questoes_banca": 4587
+  "explicacao": "Vossa Magnificência é o tratamento de reitores.",
+  "explicacao_fonte": "nossa",
+  "fonte": "caderno",
+  "questoes_banca": 4587,
+  "url": "https://www.paranagua.pr.gov.br/imgbank2/file/concursos/PSS-04-2017/PROVAS.zip"
  },
  "pinhais-pr-2026": {
   "id": "88a354c9-3148-5db3-a7d8-75e3e005c69a",
@@ -282,39 +280,41 @@
   "gabarito": "D",
   "explicacao": "Final 2 ou 4 e 4 opções de dezena: 2 × 4 = 8.",
   "explicacao_fonte": "banco",
-  "questoes_banca": 53855
+  "questoes_banca": 53855,
+  "fonte": "pci"
  },
  "porto-belo-sc-2026-ps": {
-  "id": "76f60bd4-2b5c-5435-b8b6-8b140a82cd03",
+  "id": "532d99ca-a914-5400-8af2-c9daf7b455dd",
   "banca": "FURB",
-  "prova": "Guabiruba-SC 2024",
+  "prova": "Maravilha-SC 2026",
   "disciplina": "Matemática e Raciocínio Lógico",
-  "enunciado": "Um atleta percorreu seu treino de 12 km em 45 minutos. Pode-se afirmar que a velocidade média desse atleta foi, em km por hora, de:",
+  "enunciado": "Um motorista iniciou uma viagem às 7h45 e chegou ao destino às 10h20. O tempo gasto no percurso foi de:",
   "alternativas": [
    [
     "A",
-    "16."
+    "3h e 25min."
    ],
    [
     "B",
-    "18."
+    "2h e 35min."
    ],
    [
     "C",
-    "20."
+    "2h e 45min."
    ],
    [
     "D",
-    "26."
+    "2h e 25min."
    ],
    [
     "E",
-    "22."
+    "3h e 15min."
    ]
   ],
-  "gabarito": "A",
-  "explicacao": "45 min = 0,75 h; 12 ÷ 0,75 = 16 km/h.",
-  "explicacao_fonte": "nossa (resumo do gabarito oficial)",
+  "gabarito": "B",
+  "explicacao": "De 7h45 a 9h45 são 2h; até 10h20, mais 35min.",
+  "explicacao_fonte": "nossa",
+  "fonte": "pci",
   "questoes_banca": 53855
  },
  "furb-sc-2026": {
@@ -653,32 +653,33 @@
   "questoes_banca": 37074
  },
  "belmonte-sc-2026": {
-  "id": "a932ee7d-0b4f-5698-9f65-4d1dda9ba3c5",
+  "id": "0a1baca9-653a-5ec4-84d0-c154b506c79a",
   "banca": "AMEOSC",
-  "prova": "Sao Joao Do Oeste-SC 2022",
-  "disciplina": "Conhecimentos Gerais",
-  "enunciado": "O estado de Santa Catarina está situado na região sul do Brasil e NÃO faz fronteira com:",
+  "prova": "Bandeirante-SC 2026",
+  "disciplina": "Língua Portuguesa",
+  "enunciado": "\"Pesquisas conduzidas ao longo dos últimos anos chegaram a conclusões distintas sobre o tema.\" A forma verbal 'chegaram' está flexionada no plural para concordar com:",
   "alternativas": [
    [
     "A",
-    "Chile."
+    "Pesquisas."
    ],
    [
     "B",
-    "Argentina."
+    "O tema."
    ],
    [
     "C",
-    "Paraná."
+    "Conclusões distintas."
    ],
    [
     "D",
-    "Rio Grande do Sul."
+    "Últimos anos."
    ]
   ],
   "gabarito": "A",
-  "explicacao": "SC faz fronteira com Argentina, PR e RS.",
-  "explicacao_fonte": "nossa (resumo do gabarito oficial)",
+  "explicacao": "O sujeito é \"Pesquisas\": o verbo vai para o plural.",
+  "explicacao_fonte": "nossa",
+  "fonte": "pci",
   "questoes_banca": 57178
  },
  "anchieta-sc-2026": {
@@ -740,37 +741,39 @@
   "questoes_banca": 57178
  },
  "braco-do-trombudo-sc-2026": {
-  "id": "e762ea3c-7265-550c-b0bb-87d65ebf53cb",
+  "id": null,
   "banca": "Actio",
-  "prova": "Imbuia-SC 2022",
-  "disciplina": "Conhecimentos Específicos",
-  "enunciado": "Pintora brasileira que marcou história com a obra Abaporu:",
+  "prova": "autoral",
+  "disciplina": "Matemática e Raciocínio Lógico",
+  "enunciado": "Quantos minutos há em 2 horas e 45 minutos?",
   "alternativas": [
    [
     "A",
-    "Abigail de Andrade."
+    "145."
    ],
    [
     "B",
-    "Anita Malfatti."
+    "155."
    ],
    [
     "C",
-    "Beatriz Milhazes."
+    "165."
    ],
    [
     "D",
-    "Tarsila do Amaral."
+    "175."
    ],
    [
     "E",
-    "Tomie Ohtake."
+    "185."
    ]
   ],
-  "gabarito": "D",
-  "explicacao": "Abaporu (1928) é de Tarsila do Amaral.",
-  "explicacao_fonte": "nossa (resumo do gabarito oficial)",
-  "questoes_banca": 216
+  "gabarito": "C",
+  "explicacao": "2 × 60 + 45 = 165 minutos.",
+  "explicacao_fonte": "nossa",
+  "fonte": "autoral",
+  "questoes_banca": 216,
+  "autoral": true
  },
  "santa-luzia-mg-2026": {
   "id": "0a2bc3ad-a4e9-5608-a133-70bb7dd6e382",
@@ -922,37 +925,39 @@
   "questoes_banca": 25362
  },
  "baia-da-traicao-pb-2026": {
-  "id": "a287c9c8-a6fd-56de-9fbe-e6165aa4f864",
+  "id": null,
   "banca": "EDUCA",
-  "prova": "São João do Rio do Peixe-PB 2025",
+  "prova": "Santa Teresinha-PB 2022",
   "disciplina": "Conhecimentos Gerais",
-  "enunciado": "São Capitais da Região Sudeste, EXCETO:",
+  "enunciado": "Dentre as Regiões do País, qual é caracterizada como a menor Região em extensão territorial:",
   "alternativas": [
    [
     "A",
-    "Vitória."
+    "Região Nordeste."
    ],
    [
     "B",
-    "Florianópolis."
+    "Região Norte."
    ],
    [
     "C",
-    "Belo Horizonte."
+    "Região Sul."
    ],
    [
     "D",
-    "Rio de Janeiro."
+    "Região Centro-Oeste."
    ],
    [
     "E",
-    "São Paulo."
+    "Região Sudeste."
    ]
   ],
-  "gabarito": "B",
-  "explicacao": "Florianópolis é capital de SC, no Sul.",
-  "explicacao_fonte": "nossa (resumo do gabarito oficial)",
-  "questoes_banca": 6651
+  "gabarito": "C",
+  "explicacao": "O Sul é a menor região do Brasil em área.",
+  "explicacao_fonte": "nossa",
+  "fonte": "caderno",
+  "questoes_banca": 6651,
+  "url": "https://educapb.com.br/wp-content/uploads/2022/07/Motorista-D.docxOKOK.pdf"
  },
  "santa-luzia-pb-2026": {
   "id": "266a23df-7721-5c0b-9f0e-f80592cd084d",
@@ -1018,36 +1023,39 @@
   "gabarito": "B",
   "explicacao": "Sa-ú-de: o a e o u ficam separados, é hiato.",
   "explicacao_fonte": "banco",
-  "questoes_banca": 38708
+  "questoes_banca": 38708,
+  "fonte": "pci"
  },
  "paraiso-sp-2026": {
-  "id": "f8c236e2-803e-58b3-b434-8c81a23513fd",
+  "id": null,
   "banca": "GL Consultoria",
-  "prova": "José Bonifácio-SP 2021",
-  "disciplina": "Conhecimentos Específicos",
-  "enunciado": "Com relação ao sistema de criação de animais, como é denominada a criação de abelhas?",
+  "prova": "autoral",
+  "disciplina": "Língua Portuguesa",
+  "enunciado": "Assinale a alternativa em que a palavra está escrita corretamente:",
   "alternativas": [
    [
     "A",
-    "Cunicultura"
+    "Excessão"
    ],
    [
     "B",
-    "Apicultura"
+    "Exceção"
    ],
    [
     "C",
-    "Coprocultura"
+    "Esceção"
    ],
    [
     "D",
-    "Piscicultura"
+    "Excesão"
    ]
   ],
   "gabarito": "B",
-  "explicacao": "Apicultura é a criação de abelhas.",
-  "explicacao_fonte": "nossa (resumo do gabarito oficial)",
-  "questoes_banca": 29
+  "explicacao": "Exceção se escreve com xc e ç.",
+  "explicacao_fonte": "nossa",
+  "fonte": "autoral",
+  "questoes_banca": 29,
+  "autoral": true
  },
  "lagoa-santa-mg-2026": {
   "id": "2456473f-b372-5830-99e2-61fc221ed4e4",
@@ -1381,37 +1389,35 @@
   "questoes_banca": 20988
  },
  "senges-pr-2026": {
-  "id": "0aafcec1-c54a-5ece-81cf-b3777e1e03f7",
+  "id": null,
   "banca": "UniFil",
-  "prova": "Agudos do Sul-PR 2018",
-  "disciplina": "Língua Portuguesa",
-  "enunciado": "Assinale a alternativa que não apresenta um ditongo.",
+  "prova": "Centenário do Sul-PR, Concurso 001/2025",
+  "disciplina": "Matemática e Raciocínio Lógico",
+  "enunciado": "Uma gráfica produz 900 panfletos em 6 horas, usando 3 máquinas. Quantos panfletos serão produzidos em 8 horas, utilizando 4 máquinas, no mesmo ritmo?",
   "alternativas": [
    [
     "A",
-    "Pai."
+    "1.200"
    ],
    [
     "B",
-    "Frágeis."
+    "1.400"
    ],
    [
     "C",
-    "Mentais."
+    "1.600"
    ],
    [
     "D",
-    "Saí."
-   ],
-   [
-    "E",
-    "Foi."
+    "1.800"
    ]
   ],
-  "gabarito": "D",
-  "explicacao": "Em “saí”, a e í ficam separados: hiato.",
-  "explicacao_fonte": "nossa (resumo do gabarito oficial)",
-  "questoes_banca": 9926
+  "gabarito": "C",
+  "explicacao": "50 panfletos por máquina por hora: 50 × 4 × 8 = 1.600.",
+  "explicacao_fonte": "nossa",
+  "fonte": "caderno",
+  "questoes_banca": 9926,
+  "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/146587/instituto-unifil-2026-prefeitura-de-centenario-do-sul-pr-professor-prova.pdf"
  },
  "tijucas-sc-2026": {
   "id": "75e4d00f-0a10-5abb-a3cb-a06e2481fbf9",

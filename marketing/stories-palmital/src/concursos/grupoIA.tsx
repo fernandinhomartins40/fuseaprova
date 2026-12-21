@@ -308,13 +308,13 @@ const meioGrupo = (giro: number): React.FC<{ t: (i: number) => number }> => ({ t
   const ja = -999;  // já está na tela quando o celular entra
   const grupo: Msg[] = [
     { em: ja, lado: 'meio', h: 24, c: 'ONTEM' },
-    { em: ja, lado: 'e', h: 62, quem: 'Fuse Aprova', hora: '08:00', c: `☀️ Questão do dia da ${qq.banca}` },
+    { em: ja, lado: 'e', h: 62, quem: 'Fuse Aprova', hora: '08:00', c: qq.autoral ? '☀️ Questão do dia' : `☀️ Questão do dia da ${qq.banca}` },
     { em: ja, lado: 'd', h: 44, hora: '08:20 ✓✓', c: 'Marquei a B 🤞' },
     { em: ja, lado: 'e', h: 62, quem: 'Fuse Aprova', hora: '20:00', c: 'Resposta comentada de ontem ✅' },
     { em: ja, lado: 'd', h: 44, hora: '20:02 ✓✓', c: 'Errei essa 😅' },
     { em: ja, lado: 'meio', h: 24, c: 'HOJE' },
     { em: ja, lado: 'e', h: 62, quem: 'Fuse Aprova', hora: '07:58', c: `📚 Bom dia, grupo de ${d.cidade}!` },
-    { em: w(27), lado: 'e', h: 62, quem: 'Fuse Aprova', hora: '08:00', c: `☀️ Bom dia! Questão do dia da ${qq.banca}` },
+    { em: w(27), lado: 'e', h: 62, quem: 'Fuse Aprova', hora: '08:00', c: qq.autoral ? '☀️ Bom dia! Questão do dia' : `☀️ Bom dia! Questão do dia da ${qq.banca}` },
     { em: w(30), lado: 'e', h: 150, quem: 'Enquete', hora: '08:00', c: (
       <>
         <div style={{ fontWeight: 700, display: '-webkit-box', WebkitLineClamp: 2, WebkitBoxOrient: 'vertical', overflow: 'hidden' }}>{qq.enunciado}</div>

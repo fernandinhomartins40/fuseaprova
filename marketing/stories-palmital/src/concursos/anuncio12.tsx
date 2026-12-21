@@ -14,7 +14,7 @@ const CLAMP = { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' } as const;
 export const JA = -40; // "já na tela no 1º quadro": a mola terminou antes do vídeo começar
 
 export type Escolhido = { nome: string; valor: number; nivel: string; vagas?: number } | null;
-export type Questao = { banca: string; prova: string; enunciado: string; alternativas: [string, string][]; gabarito: string; explicacao: string; questoes_banca: number };
+export type Questao = { banca: string; prova: string; enunciado: string; alternativas: [string, string][]; gabarito: string; explicacao: string; questoes_banca: number; autoral?: boolean };
 export type DadosAnuncio = Dados & { escolhido: Escolhido; questao?: Questao; anuncios?: string[]; apresentador?: { video: string; texto: string } };
 export const useE = () => (useD() as DadosAnuncio).escolhido;
 const useQ = () => (useD() as DadosAnuncio).questao as Questao;
@@ -476,7 +476,7 @@ const TelaGrupo: React.FC<{ em: number }> = ({ em }) => {
       </div>
       <div style={{ margin: '14px auto 0', width: 150, padding: '5px 10px', borderRadius: 8, background: '#FFF3C4', fontSize: 11, color: '#5B4B12', textAlign: 'center' }}>Questão do dia · 8h</div>
       <div style={{ margin: '12px 12px 0 36px', padding: 12, borderRadius: 12, background: '#fff', boxShadow: '0 1px 1px rgba(0,0,0,0.12)', transform: `translateY(${(1 - m) * 60}px)`, opacity: m }}>
-        <div style={{ fontSize: 11, fontWeight: 800, color: '#128C7E' }}>Banca {qq.banca}</div>
+        <div style={{ fontSize: 11, fontWeight: 800, color: '#128C7E' }}>{qq.autoral ? `No estilo da ${qq.banca}` : `Banca ${qq.banca}`}</div>
         <div style={{ fontSize: 13, fontWeight: 700, color: '#111', lineHeight: 1.25, marginTop: 4 }}>{qq.enunciado}</div>
         {qq.alternativas.map(([l, t], i) => (
           <div key={l} style={{ marginTop: 9 }}>

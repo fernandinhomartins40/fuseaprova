@@ -100,7 +100,11 @@ BANCA_FALADA = {'FAFIPA': 'Fafípa', 'FURB': 'Fúrbi', 'AMEOSC': 'Ameósqui', 'L
 
 
 def questao(d: dict) -> dict:
-    return json.loads(QUESTOES.read_text(encoding='utf-8'))[d['slug']]
+    q = json.loads(QUESTOES.read_text(encoding='utf-8'))[d['slug']]
+    # os termos da Quest só deixam mostrar a questão ao aluno, no app: em vídeo, só caderno público, fonte livre ou autoral
+    if q.get('fonte') not in ('pci', 'caderno', 'autoral'):
+        raise SystemExit(f"{d['slug']}: a questão do anúncio precisa de fonte pública ou autoral (dados/questoes-anuncio.json)")
+    return q
 
 
 def chave(s: str) -> str:
@@ -171,7 +175,7 @@ def clipes(d: dict, tipo: str) -> dict[str, list[tuple[str, str, str | None]]]:
         app = (f"No Fuse Aprova você tem {{{{mais de {mil} mil|mais de {molde.por_extenso(mil)} mil}}}} questões da {bf} e simulados no estilo da banca."
                if mil else f"No Fuse Aprova você tem questões da {bf} e simulados no estilo da banca.")
         return {'gancho': [comum('q-acerta', 'Você acerta esta questão?')],
-                'banca': [meu(f'q-banca2{sf}', f"Ela é da {bf}, banca do {tipo_c} de {d['cidade']}.")],
+                'banca': [meu(f"q-banca2{'-est' if questao(d).get('autoral') else ''}{sf}", f"Ela é {'no estilo da' if questao(d).get('autoral') else 'da'} {bf}, banca do {tipo_c} de {d['cidade']}.")],
                 'resposta': [comum(f"letra-{q['gabarito']}", f"Resposta certa: letra {q['gabarito']}.")],
                 'app': [comum(f"q-app2c-{chave(b)}-{mil}", app)],
                 'fecho': [meu('q-fecho2c', f"É o curso preparatório pra você passar no {d['alvo']}. Na promoção, o acesso completo sai por {R197} até {data(ate)}, em até {{{{6x|seis vezes}}}} sem juros. Depois, fica {R_CHEIO}.")],
