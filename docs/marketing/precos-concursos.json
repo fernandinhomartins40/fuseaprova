@@ -1,0 +1,520 @@
+[
+ {
+  "slug": "canelinha-sc-2026",
+  "precoCentavos": 29700,
+  "precoDeCentavos": null,
+  "promoCentavos": 19700,
+  "promoAte": "2027-01-02"
+ },
+ {
+  "slug": "sete-barras-sp-2026",
+  "precoCentavos": 29700,
+  "precoDeCentavos": null,
+  "promoCentavos": 19700,
+  "promoAte": "2027-01-02"
+ },
+ {
+  "slug": "baia-da-traicao-pb-2026",
+  "precoCentavos": 29700,
+  "precoDeCentavos": null,
+  "promoCentavos": 19700,
+  "promoAte": "2027-01-06"
+ },
+ {
+  "slug": "braco-do-trombudo-sc-2026",
+  "precoCentavos": 29700,
+  "precoDeCentavos": null,
+  "promoCentavos": 19700,
+  "promoAte": "2027-01-06"
+ },
+ {
+  "slug": "camara-pinhao-pr-2026",
+  "precoCentavos": 29700,
+  "precoDeCentavos": null,
+  "promoCentavos": 19700,
+  "promoAte": "2027-01-06"
+ },
+ {
+  "slug": "imbuia-sc-2026",
+  "precoCentavos": 29700,
+  "precoDeCentavos": null,
+  "promoCentavos": 19700,
+  "promoAte": "2027-01-02"
+ },
+ {
+  "slug": "irapua-sp-2026",
+  "precoCentavos": 29700,
+  "precoDeCentavos": null,
+  "promoCentavos": 19700,
+  "promoAte": "2027-01-02"
+ },
+ {
+  "slug": "lajeado-grande-sc-2026-ps",
+  "precoCentavos": 29700,
+  "precoDeCentavos": null,
+  "promoCentavos": 19700,
+  "promoAte": "2027-01-06"
+ },
+ {
+  "slug": "paraiso-sp-2026",
+  "precoCentavos": 29700,
+  "precoDeCentavos": null,
+  "promoCentavos": 19700,
+  "promoAte": "2027-01-06"
+ },
+ {
+  "slug": "porto-belo-sc-2026-ps",
+  "precoCentavos": 29700,
+  "precoDeCentavos": null,
+  "promoCentavos": 19700,
+  "promoAte": "2027-01-02"
+ },
+ {
+  "slug": "senges-pr-2026",
+  "precoCentavos": 29700,
+  "precoDeCentavos": null,
+  "promoCentavos": 19700,
+  "promoAte": "2027-01-06"
+ },
+ {
+  "slug": "uniao-do-oeste-sc-2026",
+  "precoCentavos": 29700,
+  "precoDeCentavos": null,
+  "promoCentavos": 19700,
+  "promoAte": "2027-01-02"
+ },
+ {
+  "slug": "anchieta-sc-2026",
+  "precoCentavos": 29700,
+  "precoDeCentavos": null,
+  "promoCentavos": 19700,
+  "promoAte": "2027-01-04"
+ },
+ {
+  "slug": "nova-alianca-do-ivai-pr-2026",
+  "precoCentavos": 29700,
+  "precoDeCentavos": null,
+  "promoCentavos": 19700,
+  "promoAte": "2027-01-13"
+ },
+ {
+  "slug": "paicandu-pr-2026",
+  "precoCentavos": 29700,
+  "precoDeCentavos": null,
+  "promoCentavos": 19700,
+  "promoAte": "2027-01-04"
+ },
+ {
+  "slug": "penapolis-sp-2026",
+  "precoCentavos": 29700,
+  "precoDeCentavos": null,
+  "promoCentavos": 19700,
+  "promoAte": "2027-01-04"
+ },
+ {
+  "slug": "pinhais-pr-2026",
+  "precoCentavos": 29700,
+  "precoDeCentavos": null,
+  "promoCentavos": 19700,
+  "promoAte": "2027-01-04"
+ },
+ {
+  "slug": "sao-goncalo-rj-2026",
+  "precoCentavos": 29700,
+  "precoDeCentavos": null,
+  "promoCentavos": 19700,
+  "promoAte": "2027-01-04"
+ },
+ {
+  "slug": "tio-hugo-rs-2026",
+  "precoCentavos": 29700,
+  "precoDeCentavos": null,
+  "promoCentavos": 19700,
+  "promoAte": "2027-01-13"
+ },
+ {
+  "slug": "correia-pinto-sc-2026",
+  "precoCentavos": 29700,
+  "precoDeCentavos": null,
+  "promoCentavos": 19700,
+  "promoAte": "2027-01-10"
+ },
+ {
+  "slug": "vila-flores-rs-2026",
+  "precoCentavos": 29700,
+  "precoDeCentavos": null,
+  "promoCentavos": 19700,
+  "promoAte": "2027-01-19"
+ },
+ {
+  "slug": "barra-do-garcas-mt-2026",
+  "precoCentavos": 29700,
+  "precoDeCentavos": null,
+  "promoCentavos": 19700,
+  "promoAte": "2027-01-11"
+ },
+ {
+  "slug": "borborema-sp-2026",
+  "precoCentavos": 29700,
+  "precoDeCentavos": null,
+  "promoCentavos": 19700,
+  "promoAte": "2027-01-11"
+ },
+ {
+  "slug": "camara-aguas-frias-sc-2026",
+  "precoCentavos": 29700,
+  "precoDeCentavos": null,
+  "promoCentavos": 19700,
+  "promoAte": "2027-01-20"
+ },
+ {
+  "slug": "camara-quatro-barras-pr-2026",
+  "precoCentavos": 29700,
+  "precoDeCentavos": null,
+  "promoCentavos": 19700,
+  "promoAte": "2027-01-20"
+ },
+ {
+  "slug": "cim-amfri-sc-2026",
+  "precoCentavos": 29700,
+  "precoDeCentavos": null,
+  "promoCentavos": 19700,
+  "promoAte": "2027-01-20"
+ },
+ {
+  "slug": "costa-rica-ms-2026",
+  "precoCentavos": 29700,
+  "precoDeCentavos": null,
+  "promoCentavos": 19700,
+  "promoAte": "2027-01-20"
+ },
+ {
+  "slug": "curitibanos-sc-2026",
+  "precoCentavos": 29700,
+  "precoDeCentavos": null,
+  "promoCentavos": 19700,
+  "promoAte": "2027-01-11"
+ },
+ {
+  "slug": "divinolandia-sp-2026",
+  "precoCentavos": 29700,
+  "precoDeCentavos": null,
+  "promoCentavos": 19700,
+  "promoAte": "2027-01-11"
+ },
+ {
+  "slug": "furb-sc-2026",
+  "precoCentavos": 29700,
+  "precoDeCentavos": null,
+  "promoCentavos": 19700,
+  "promoAte": "2027-01-20"
+ },
+ {
+  "slug": "itaguaje-pr-2026",
+  "precoCentavos": 29700,
+  "precoDeCentavos": null,
+  "promoCentavos": 19700,
+  "promoAte": "2027-01-11"
+ },
+ {
+  "slug": "major-gercino-sc-2026",
+  "precoCentavos": 29700,
+  "precoDeCentavos": null,
+  "promoCentavos": 19700,
+  "promoAte": "2027-01-20"
+ },
+ {
+  "slug": "pareci-novo-rs-2026",
+  "precoCentavos": 29700,
+  "precoDeCentavos": null,
+  "promoCentavos": 19700,
+  "promoAte": "2027-01-11"
+ },
+ {
+  "slug": "pareci-novo-rs-2026-ps",
+  "precoCentavos": 29700,
+  "precoDeCentavos": null,
+  "promoCentavos": 19700,
+  "promoAte": "2027-01-20"
+ },
+ {
+  "slug": "piraquara-pr-2026",
+  "precoCentavos": 29700,
+  "precoDeCentavos": null,
+  "promoCentavos": 19700,
+  "promoAte": "2027-01-11"
+ },
+ {
+  "slug": "princesa-sc-2026",
+  "precoCentavos": 29700,
+  "precoDeCentavos": null,
+  "promoCentavos": 19700,
+  "promoAte": "2027-01-20"
+ },
+ {
+  "slug": "salto-do-lontra-pr-2026",
+  "precoCentavos": 29700,
+  "precoDeCentavos": null,
+  "promoCentavos": 19700,
+  "promoAte": "2027-01-20"
+ },
+ {
+  "slug": "santana-da-boa-vista-rs-2026",
+  "precoCentavos": 29700,
+  "precoDeCentavos": null,
+  "promoCentavos": 19700,
+  "promoAte": "2027-01-11"
+ },
+ {
+  "slug": "santana-do-acarau-ce-2026",
+  "precoCentavos": 29700,
+  "precoDeCentavos": null,
+  "promoCentavos": 19700,
+  "promoAte": "2027-01-11"
+ },
+ {
+  "slug": "tapes-rs-2026",
+  "precoCentavos": 29700,
+  "precoDeCentavos": null,
+  "promoCentavos": 19700,
+  "promoAte": "2027-01-11"
+ },
+ {
+  "slug": "tijucas-sc-2026",
+  "precoCentavos": 29700,
+  "precoDeCentavos": null,
+  "promoCentavos": 19700,
+  "promoAte": "2027-01-11"
+ },
+ {
+  "slug": "brochier-rs-2026",
+  "precoCentavos": 29700,
+  "precoDeCentavos": null,
+  "promoCentavos": 19700,
+  "promoAte": "2027-02-02"
+ },
+ {
+  "slug": "birigui-sp-2026",
+  "precoCentavos": 29700,
+  "precoDeCentavos": null,
+  "promoCentavos": 19700,
+  "promoAte": "2027-01-25"
+ },
+ {
+  "slug": "chapeco-sc-2026",
+  "precoCentavos": 29700,
+  "precoDeCentavos": null,
+  "promoCentavos": 19700,
+  "promoAte": "2027-01-10"
+ },
+ {
+  "slug": "guiratinga-mt-2026",
+  "precoCentavos": 29700,
+  "precoDeCentavos": null,
+  "promoCentavos": 19700,
+  "promoAte": "2027-01-25"
+ },
+ {
+  "slug": "ima-sc-2026",
+  "precoCentavos": 29700,
+  "precoDeCentavos": null,
+  "promoCentavos": 19700,
+  "promoAte": "2027-01-25"
+ },
+ {
+  "slug": "lajeado-grande-sc-2026",
+  "precoCentavos": 29700,
+  "precoDeCentavos": null,
+  "promoCentavos": 19700,
+  "promoAte": "2027-02-03"
+ },
+ {
+  "slug": "lucas-do-rio-verde-mt-2026",
+  "precoCentavos": 29700,
+  "precoDeCentavos": null,
+  "promoCentavos": 19700,
+  "promoAte": "2027-01-25"
+ },
+ {
+  "slug": "mesopolis-sp-2026",
+  "precoCentavos": 29700,
+  "precoDeCentavos": null,
+  "promoCentavos": 19700,
+  "promoAte": "2027-01-25"
+ },
+ {
+  "slug": "paranagua-pr-2026",
+  "precoCentavos": 29700,
+  "precoDeCentavos": null,
+  "promoCentavos": 19700,
+  "promoAte": "2027-02-03"
+ },
+ {
+  "slug": "riqueza-sc-2026",
+  "precoCentavos": 29700,
+  "precoDeCentavos": null,
+  "promoCentavos": 19700,
+  "promoAte": "2027-01-25"
+ },
+ {
+  "slug": "riqueza-sc-2026-ps",
+  "precoCentavos": 29700,
+  "precoDeCentavos": null,
+  "promoCentavos": 19700,
+  "promoAte": "2027-02-03"
+ },
+ {
+  "slug": "santa-teresa-es-2026",
+  "precoCentavos": 29700,
+  "precoDeCentavos": null,
+  "promoCentavos": 19700,
+  "promoAte": "2027-01-25"
+ },
+ {
+  "slug": "sao-jorge-do-ivai-pr-2026",
+  "precoCentavos": 29700,
+  "precoDeCentavos": null,
+  "promoCentavos": 19700,
+  "promoAte": "2027-02-03"
+ },
+ {
+  "slug": "vera-cruz-rs-2026",
+  "precoCentavos": 29700,
+  "precoDeCentavos": null,
+  "promoCentavos": 19700,
+  "promoAte": "2027-02-03"
+ },
+ {
+  "slug": "defensoria-df-2026",
+  "precoCentavos": 29700,
+  "precoDeCentavos": null,
+  "promoCentavos": 19700,
+  "promoAte": "2027-02-01"
+ },
+ {
+  "slug": "gurjao-pb-2026",
+  "precoCentavos": 29700,
+  "precoDeCentavos": null,
+  "promoCentavos": 19700,
+  "promoAte": "2027-02-01"
+ },
+ {
+  "slug": "itapema-sc-2026",
+  "precoCentavos": 29700,
+  "precoDeCentavos": null,
+  "promoCentavos": 19700,
+  "promoAte": "2027-01-17"
+ },
+ {
+  "slug": "lagoa-santa-mg-2026",
+  "precoCentavos": 29700,
+  "precoDeCentavos": null,
+  "promoCentavos": 19700,
+  "promoAte": "2027-02-01"
+ },
+ {
+  "slug": "piratini-rs-2026",
+  "precoCentavos": 29700,
+  "precoDeCentavos": null,
+  "promoCentavos": 19700,
+  "promoAte": "2027-02-10"
+ },
+ {
+  "slug": "santa-luzia-pb-2026",
+  "precoCentavos": 29700,
+  "precoDeCentavos": null,
+  "promoCentavos": 19700,
+  "promoAte": "2027-02-01"
+ },
+ {
+  "slug": "balneario-camboriu-sc-2026",
+  "precoCentavos": 29700,
+  "precoDeCentavos": null,
+  "promoCentavos": 19700,
+  "promoAte": "2027-02-08"
+ },
+ {
+  "slug": "camara-cachoeiro-de-itapemirim-es-2026",
+  "precoCentavos": 29700,
+  "precoDeCentavos": null,
+  "promoCentavos": 19700,
+  "promoAte": "2027-02-17"
+ },
+ {
+  "slug": "conisca-sp-2026",
+  "precoCentavos": 29700,
+  "precoDeCentavos": null,
+  "promoCentavos": 19700,
+  "promoAte": "2027-02-08"
+ },
+ {
+  "slug": "sapucaia-do-sul-rs-2026",
+  "precoCentavos": 29700,
+  "precoDeCentavos": null,
+  "promoCentavos": 19700,
+  "promoAte": "2027-02-17"
+ },
+ {
+  "slug": "simoes-filho-ba-2026",
+  "precoCentavos": 29700,
+  "precoDeCentavos": null,
+  "promoCentavos": 19700,
+  "promoAte": "2027-02-17"
+ },
+ {
+  "slug": "vitoria-das-missoes-rs-2026",
+  "precoCentavos": 29700,
+  "precoDeCentavos": null,
+  "promoCentavos": 19700,
+  "promoAte": "2027-02-08"
+ },
+ {
+  "slug": "pinhais-pr-2026-edital-003",
+  "precoCentavos": 29700,
+  "precoDeCentavos": null,
+  "promoCentavos": 19700,
+  "promoAte": "2027-02-22"
+ },
+ {
+  "slug": "piranguinho-mg-2026",
+  "precoCentavos": 29700,
+  "precoDeCentavos": null,
+  "promoCentavos": 19700,
+  "promoAte": "2027-03-03"
+ },
+ {
+  "slug": "santa-luzia-mg-2026",
+  "precoCentavos": 29700,
+  "precoDeCentavos": null,
+  "promoCentavos": 19700,
+  "promoAte": "2027-02-07"
+ },
+ {
+  "slug": "itu-sp-2026",
+  "precoCentavos": 29700,
+  "precoDeCentavos": null,
+  "promoCentavos": 19700,
+  "promoAte": "2027-03-01"
+ },
+ {
+  "slug": "claudio-mg-2026",
+  "precoCentavos": 29700,
+  "precoDeCentavos": null,
+  "promoCentavos": 19700,
+  "promoAte": "2027-03-15"
+ },
+ {
+  "slug": "sao-jose-dos-pinhais-pr-2026",
+  "precoCentavos": 29700,
+  "precoDeCentavos": null,
+  "promoCentavos": 19700,
+  "promoAte": "2027-02-28"
+ },
+ {
+  "slug": "extrema-mg-2026",
+  "precoCentavos": 29700,
+  "precoDeCentavos": null,
+  "promoCentavos": 19700,
+  "promoAte": "2027-03-14"
+ }
+]
