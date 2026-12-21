@@ -5,6 +5,7 @@ import type { TransitionPresentation, TransitionPresentationComponentProps } fro
 import React from 'react';
 import { AbsoluteFill, Easing, Img, interpolate, random, spring, staticFile, useCurrentFrame, useVideoConfig } from 'remotion';
 import { Cabeca } from '../campanha/Cabeca';
+import { TextoAviso } from '../comum';
 import { fonte } from '../tema';
 import celulares from './celulares.json';
 import { homografia, ItemTela, SH, SW, Grao } from './kit';
@@ -200,7 +201,7 @@ export const BotaoSite: React.FC<{ em: number; y: number; cor?: string; sombra?:
 
 /** Aviso legal (rodapé). */
 export const AvisoMarca: React.FC<{ claro?: boolean }> = ({ claro }) => (
-  <div style={{ position: 'absolute', left: 0, right: 0, bottom: 46, textAlign: 'center', fontFamily: fonte.corpo, fontWeight: 700, fontSize: 21, color: claro ? 'rgba(0,69,76,0.6)' : 'rgba(255,255,255,0.7)' }}>Fuse Aprova não tem vínculo com a FAU-Unicentro nem com a Prefeitura de Palmital.</div>
+  <div style={{ position: 'absolute', left: 0, right: 0, bottom: 46, textAlign: 'center', fontFamily: fonte.corpo, fontWeight: 700, fontSize: 21, color: claro ? 'rgba(0,69,76,0.6)' : 'rgba(255,255,255,0.7)' }}>{React.useContext(TextoAviso)}</div>
 );
 
 /* Transição da marca: cortina diagonal laranja + petróleo ---------------------------------------- */

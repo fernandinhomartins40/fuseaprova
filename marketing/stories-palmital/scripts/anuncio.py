@@ -205,7 +205,7 @@ def clipes(d: dict, tipo: str) -> dict[str, list[tuple[str, str, str | None]]]:
                 # nunca "igual à prova": não temos a prova (risco jurídico apontado pelo dono em 19/12)
                 'app': [meu('ap-app1', 'Quem vai passar já começou a estudar.'),
                         meu('ap-app2', f"No Fuse Aprova você estuda só o que cai pra {cc}, com questões da {bf}, que é a banca da prova, e simulados no estilo que a banca cobra.")],
-                'oferta': [meu('ap-oferta2', f"É o curso preparatório pra você passar no concurso de {d['cidade']}. Na promoção, {R197} até {data(ate)}, e dá pra parcelar. Depois, fica {R_CHEIO}.")],
+                'oferta': [meu('ap-oferta3', f"É o curso preparatório pra você passar no {d['alvo']}. Na promoção, {R197} até {data(ate)}, em até {{{{6x|seis vezes}}}} sem juros. Depois, fica {R_CHEIO}.")],
                 'fecho': [comum('ap-toca', 'Toca no botão e começa hoje.')]}
     if tipo in ('grupo-sala', 'grupo-paroquia'):
         # convite do grupo (8 e 9): o diálogo gerado por IA abre; o objetivo é o grupo, então o app vem sem preço

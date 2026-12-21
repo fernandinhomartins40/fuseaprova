@@ -5,7 +5,8 @@
 // v90 "O presente que dura" · v91 "Carta ao Papai Noel" · v92 "Contagem regressiva" · v93 "A meta que muda a vida".
 import React from 'react';
 import { AbsoluteFill, Img, interpolate, random, spring, staticFile, useCurrentFrame, useVideoConfig } from 'remotion';
-import { CenaMarcaSite, type PropsCena } from '../comum';
+import { CONCURSO, TextoSelo } from '../campanha/Cabeca';
+import { CenaMarcaSite, TextoAviso, type PropsCena } from '../comum';
 import { Efeito } from '../componentes';
 import { fonte } from '../tema';
 import { chicote, luzQuente, quando } from './kit';
@@ -28,6 +29,17 @@ const DOURADO_TEXTO: React.CSSProperties = { background: 'linear-gradient(180deg
 // Letra dourada com volume: degradê de ouro + "extrusão" em camadas de sombra (o degradê some com text-shadow).
 const OURO_3D: React.CSSProperties = { ...DOURADO_TEXTO, filter: 'drop-shadow(0 2px 0 #B07A1E) drop-shadow(0 2px 0 #8F5E12) drop-shadow(0 2px 0 #6E460C) drop-shadow(0 14px 18px rgba(80,50,8,0.35))' };
 const OFERTA = 'Curso preparatório / pra você passar no concurso / da *Prefeitura de Palmital.*';
+/** Dados da cidade nas cenas do v94 (dono 20/12: duplicar a Mega de Palmital para outro concurso mudando só o nome). */
+type CidadeAno = { cidade: string; chave: string; salario: string; questoes: string; simulados: string; depois?: string; selo?: string; aviso?: string; cargo?: string; valor?: string };
+const PALMITAL: CidadeAno = { cidade: 'Palmital', chave: 'palmital', salario: 'Salário todo mês', questoes: 'Questões da FAU explicadas', simulados: 'Simulados como a prova' };
+const CtxCidade = React.createContext<CidadeAno>(PALMITAL);
+const comCidade = (C: React.FC<PropsCena>, v: CidadeAno): React.FC<PropsCena> => (p) => (
+  <CtxCidade.Provider value={v}>
+    <TextoSelo.Provider value={v.selo ?? CONCURSO}>
+      <TextoAviso.Provider value={v.aviso ?? 'Fuse Aprova não tem vínculo com a FAU-Unicentro nem com a Prefeitura de Palmital.'}><C {...p} /></TextoAviso.Provider>
+    </TextoSelo.Provider>
+  </CtxCidade.Provider>
+);
 const MAO = '"Segoe Print", "Bradley Hand", cursive';
 
 /** Manchete de Natal: tarja dourada com texto vinho. */
@@ -652,10 +664,11 @@ const App92: React.FC<PropsCena> = ({ falas }) => {
   const f = useCurrentFrame();
   const t = { lic: quando(a, 'licoes'), que: quando(a, 'questoes'), sim: quando(a, 'simulados'), pouco: quando(a, 'pouco') };
   const recua = interpolate(f, [a.ini - 6, a.ini + 44], [0, 1], { ...CLAMP, easing: suave });
+  const c = React.useContext(CtxCidade);
   const itens: { icone: Nome3D; texto: string; em: number }[] = [
     { icone: 'icone_relogio', texto: 'Lições curtas', em: t.lic },
-    { icone: 'icone_acerto', texto: 'Questões da FAU explicadas', em: t.que },
-    { icone: 'icone_simulados', texto: 'Simulados como a prova', em: t.sim },
+    { icone: 'icone_acerto', texto: c.questoes, em: t.que },
+    { icone: 'icone_simulados', texto: c.simulados, em: t.sim },
   ];
   return (
     <FundoMarca a={CHAMPANHE}>
@@ -716,6 +729,7 @@ const Oferta92: React.FC<PropsCena> = ({ falas }) => {
   const cento = quando(a, 'cento');
   const seis = quando(a, 'seis');
   const juros = quando(a, 'juros');
+  const c = React.useContext(CtxCidade);
   return (
     <FundoMarca a={ANO}>
       <Bokeh cor="226,176,74" />
@@ -724,6 +738,7 @@ const Oferta92: React.FC<PropsCena> = ({ falas }) => {
       <Placar texto="R$ 197" em={cento - 8} y={760} tam={180} />
       <Placar texto="6x" em={seis - 4} y={1060} tam={140} />
       <div style={{ position: 'absolute', left: 0, right: 0, top: 1250, textAlign: 'center', fontFamily: fonte.display, fontWeight: 800, fontSize: 64, color: '#5A4210', opacity: interpolate(f, [juros, juros + 8], [0, 1], CLAMP) }}>sem juros no cartão</div>
+      {c.depois ? <div style={{ position: 'absolute', left: 0, right: 0, top: 1335, textAlign: 'center', fontFamily: fonte.display, fontWeight: 800, fontSize: 46, color: '#8A6A2A', opacity: interpolate(f, [quando(a, 'depois') - 4, quando(a, 'depois') + 4], [0, 1], CLAMP) }}>{c.depois}</div> : null}
       <Peca src="tacas_brinde" x={540} y={1560} tamanho={420} em={seis + 10} de="baixo" />
       <Explosao em={seis + 14} x={540} y={1450} n={30} />
       <Poeira n={36} />
@@ -1106,10 +1121,32 @@ const Virada94: React.FC<PropsCena> = ({ falas }) => {
   );
 };
 
+/** Crachá realista (public/img/pecas3d/cracha_3d.png, o mesmo dos anúncios dos concursos) com o cargo e o salário. */
+const CrachaReal: React.FC<{ em: number; cargo: string; valor: string }> = ({ em, cargo, valor }) => {
+  const f = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  const m = spring({ frame: f - em, fps, config: { damping: 14, stiffness: 110 } });
+  const e = 700 / 1024;
+  return (
+    <div style={{ position: 'absolute', inset: 0, WebkitMaskImage: 'linear-gradient(180deg, transparent 580px, #000 700px)' }}>
+    <div style={{ position: 'absolute', left: 450 - 350, top: 1130 - 768 * e - 230, width: 1024, height: 1536, transformOrigin: '0 0', transform: `translateY(${(1 - m) * 1300}px) scale(${e}) rotate(${-4 + Math.sin(f / 24) * 1.2}deg)`, opacity: Math.min(1, m * 2), filter: 'drop-shadow(0 40px 50px rgba(90,60,10,0.3))' }}>
+      <Img src={staticFile('img/pecas3d/cracha_3d.png')} style={{ width: 1024, height: 1536 }} />
+      <div style={{ position: 'absolute', left: 315, top: 936, width: 394, height: 102, display: 'flex', alignItems: 'center', justifyContent: 'center', fontFamily: fonte.corpo, fontWeight: 900, fontSize: 40, color: '#fff' }}>{cargo}</div>
+      <div style={{ position: 'absolute', left: 300, top: 1100, width: 424, textAlign: 'center', fontFamily: fonte.display, fontWeight: 800, lineHeight: 1, color: '#00545D' }}>
+        <div style={{ fontSize: 54 }}>salário</div>
+        <div style={{ fontSize: 112, color: '#FF6A1F', marginTop: 8 }}><span style={{ fontSize: 54 }}>R$ </span>{valor}</div>
+        <div style={{ fontSize: 56, marginTop: 8 }}>por mês</div>
+      </div>
+    </div>
+    </div>
+  );
+};
+
 const Vida94: React.FC<PropsCena> = ({ falas }) => {
   const [a] = falas;
   const f = useCurrentFrame();
-  const t = { sal: quando(a, 'salario'), est: quando(a, 'estabilidade'), perto: quando(a, 'perto'), existe: quando(a, 'existe'), palmital: quando(a, 'palmital') };
+  const c = React.useContext(CtxCidade);
+  const t = { sal: quando(a, 'salario'), est: quando(a, 'estabilidade'), perto: quando(a, 'perto'), existe: quando(a, 'existe'), palmital: quando(a, c.chave) };
   const someTags = interpolate(f, [t.existe - 10, t.existe], [1, 0], CLAMP);
   return (
     <FundoMarca a={ANO}>
@@ -1119,15 +1156,15 @@ const Vida94: React.FC<PropsCena> = ({ falas }) => {
       <div style={{ opacity: someTags }}>
         {someTags > 0 ? (
           <>
-            <Tag3D icone="icone_pagamento_pix" texto="Salário todo mês" em={t.sal} x={150} y={1180} largura={640} letra={44} />
+            <Tag3D icone="icone_pagamento_pix" texto={c.salario} em={t.sal} x={150} y={1180} largura={640} letra={44} />
             <Tag3D icone="icone_cadeado" texto="Estabilidade" em={t.est} x={290} y={1355} largura={640} letra={44} de="esquerda" />
             <Tag3D icone="icone_localizacao" texto="Perto de quem você ama" em={t.perto} x={150} y={1530} largura={640} letra={40} dourada />
           </>
         ) : null}
       </div>
-      <TituloAno texto={OFERTA} em={t.existe} tamanho={74} />
+      <TituloAno texto={OFERTA.replace('Palmital', c.cidade)} em={t.existe} tamanho={74} />
       <Raios em={t.existe + 2} x={540} y={1140} cor="226,176,74" />
-      <Peca src="cracha_servidor" x={450} y={1130} tamanho={900} em={t.existe - 4} de="baixo" giro={-5} brilho="rgba(255,226,150,0.55)" />
+      {c.cargo ? <CrachaReal em={t.existe - 4} cargo={c.cargo} valor={c.valor ?? ''} /> : <Peca src="cracha_servidor" x={450} y={1130} tamanho={900} em={t.existe - 4} de="baixo" giro={-5} brilho="rgba(255,226,150,0.55)" />}
       <Peca src="capi_festa" x={830} y={1430} tamanho={440} em={t.palmital - 6} de="direita" />
       <Explosao em={t.palmital} x={540} y={1150} n={30} />
       <Poeira n={36} />
@@ -1144,6 +1181,10 @@ export const V91 = { cenas: { gancho: Gancho91, pedido: Pedido91, virada: Virada
 export const V92 = { cenas: { gancho: Gancho92, escolha: Escolha92, app: App92, oferta: Oferta92, fecho: Fecho92, marca: CenaMarcaSite }, transicoes: [luzQuente(), chicote()] };
 export const V93 = { cenas: { gancho: Gancho93, meta: Meta93, plano: Plano93, app: App93, oferta: Oferta93, fecho: Fecho93, marca: CenaMarcaSite }, transicoes: [luzQuente()] };
 export const V94 = { cenas: { gancho: Gancho94, chance: Chance94, virada: Virada94, vida: Vida94, app: App92, oferta: Oferta92, fecho: Fecho92, marca: CenaMarcaSite }, transicoes: [luzQuente(), chicote()] };
+/** v94 de Sengés: o mesmo vídeo, com o salário do guarda civil, as questões da UniFil (sem "explicadas") e a promoção. */
+const SENGES: CidadeAno = { cidade: 'Sengés', chave: 'senges', salario: 'R$ 2.832 todo mês', questoes: '+9 mil questões da UniFil', simulados: 'Simulados no estilo da banca', depois: 'até 06/01 · depois, R$ 297',
+  selo: 'Concurso da Prefeitura de Sengés', cargo: 'Guarda Civil', valor: '2.832', aviso: 'Curso preparatório independente. O Fuse Aprova não tem vínculo com a Prefeitura de Sengés nem com a banca UniFil.' };
+export const V94S = { ...V94, cenas: Object.fromEntries(Object.entries(V94.cenas).map(([k, C]) => [k, comCidade(C, SENGES)])) as typeof V94.cenas };
 
 // Peças reaproveitadas nos anúncios dos concursos (src/concursos/anuncio.tsx).
 export { ANO, Bokeh, CHAMPANHE, DOURADO_TEXTO, Explosao, MarDeBolas, Moeda, Numero3D, Ouro, OURO_3D, Peca as Peca3D, Placar, Poeira, Raios, Tag3D, TituloAno };

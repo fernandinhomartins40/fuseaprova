@@ -1,0 +1,48 @@
+{
+  "voz": "Qrdut83w0Cr152Yb4Xn3",
+  "nomeVoz": "Paulo",
+  "modelo": "eleven_v4",
+  "semente": 1494,
+  "ajustes": {
+    "stability": 0.5,
+    "similarity_boost": 0.8,
+    "style": 0.35,
+    "use_speaker_boost": true,
+    "speed": 1.05
+  },
+  "nomeOrigem": {
+    "wav": "audio/nome-paulo.wav",
+    "texto": "o aplicativo do Fúzi Apróva."
+  },
+  "pronuncia": {
+    "Fuse": "Fúzi",
+    "Aprova": "Apróva",
+    "FAU": "Fáu",
+    "UniFil": "Unifíl"
+  },
+  "titulo": "Mega da Virada · Sengés (5-mega)",
+  "dia": "fim-de-ano",
+  "falas": {
+    "gancho": [
+      "A Mega da Virada vai pagar mais de um bilhão de reais."
+    ],
+    "chance": [
+      "Mas a chance de ganhar com uma aposta simples é de uma em cinquenta milhões."
+    ],
+    "virada": [
+      "Concurso público não é sorteio. Quem estuda tem muito mais chance de passar e mudar de vida."
+    ],
+    "vida": [
+      "Guarda civil em Sengés tem salário de dois mil oitocentos e trinta e dois reais todo mês, estabilidade e trabalho perto de quem você ama. É pra isso que existe um curso preparatório pra você passar no concurso da Prefeitura de Sengés."
+    ],
+    "app": [
+      "No aplicativo do Fuse Aprova, é um pouco por dia, pelo celular: lições curtas, mais de nove mil questões da UniFil e simulados no estilo da banca."
+    ],
+    "oferta": [
+      "Na promoção, tudo isso por cento e noventa e sete reais até seis de janeiro, em até seis vezes sem juros no cartão. Depois, fica duzentos e noventa e sete."
+    ],
+    "fecho": [
+      "Acesse: Fuse Aprova, ponto com, ponto bê érre."
+    ]
+  }
+}
