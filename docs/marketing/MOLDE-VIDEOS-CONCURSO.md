@@ -90,7 +90,7 @@ Os dois clipes passam pelo mesmo caminho. **A voz original do Wan nunca vai ao a
    - Mulher 1 fica à esquerda, com o celular. Mulher 2 fica à direita.
    - Roupas lisas, sem texto e sem logo.
    - Olhar o quadro antes de seguir: a igreja tem que ser reconhecível.
-3. **Vídeo no Wan 3.0** em **480p** (US$ 0,05/s; 30 s ≈ US$ 1,50). Use 720p só se o teste de 480p não passar.
+3. **Vídeo no Wan 3.0** em **480p** (US$ 0,05/s; 30 s ≈ US$ 1,50). Aprovado pelo dono em 20/12 (teste de Canelinha, US$ 0,90).
    ```
    python scripts/video_ia.py alibaba/wan-3.0 <saida.mp4> '{"duration":30,"resolution":"480p","first_frame_file":"<quadro.png>"}' "<prompt do Anexo B>"
    ```
