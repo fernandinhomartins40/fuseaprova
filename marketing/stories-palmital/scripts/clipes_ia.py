@@ -74,21 +74,39 @@ def trechos(ws: list[dict], falas: list[str]) -> list[list[float]]:
     return out
 
 
+def link_limpo(mp4: pathlib.Path, ws: list[dict]) -> bool:
+    """Ouve a palavra "link" sozinha: com a frase inteira o transcritor adivinha "link" pelo contexto, mas a troca de voz
+    deixava "lint", "Lincoln", "Limpinho" (dono, 21/12). Sem "link" na fala, passa."""
+    ks = [w for w in ws if molde.sem_acento(w['text']).lower().startswith('lin')]
+    if not ks:
+        return True
+    a, b = ks[-1]['start'] - 0.05, ks[-1]['end'] + 0.25
+    wav = mp4.with_suffix('.link.wav')
+    subprocess.run(['ffmpeg', '-v', 'error', '-y', '-ss', str(a), '-t', str(b - a), '-i', str(mp4), '-ac', '1', '-ar', '16000', str(wav)], check=True)
+    r = requests.post('https://api.elevenlabs.io/v1/speech-to-text', headers={'xi-api-key': K}, timeout=120,
+                      data={'model_id': 'scribe_v1', 'language_code': 'por'}, files={'file': open(wav, 'rb')})
+    r.raise_for_status()
+    ouvido = molde.sem_acento(r.json().get('text', '')).lower().strip(' .,!?')
+    print('link ouvido sozinho:', ouvido)
+    return ouvido in ('link', 'linque', 'linki')
+
+
 def troca_conferida(bruto: pathlib.Path, final: pathlib.Path, voz1: str, voz2: str, tr: list, ws: list[dict], livres: set[str]) -> None:
     """Troca a voz e ouve o resultado: a troca embola palavras ("me manda o link" virou "que nódo limpe", dono em 21/12).
 
     Compara com a transcrição do clipe bruto, que o Wan fala certo. `livres` = palavras que o transcritor escreve de vários jeitos
-    (nome da cidade e Fuse Aprova). Tenta 6 sementes e para com erro se nenhuma sair igual."""
+    (nome da cidade e Fuse Aprova). Tenta 10 sementes e para com erro se nenhuma sair igual."""
     norm = lambda xs: [x for x in (molde.sem_acento(w['text']).lower().strip('.,!?…') for w in xs)  # noqa: E731
                        if x and x not in livres and not x.startswith('fuz') and not x.startswith('fus')]
     alvo = norm(ws)
-    for semente in range(1, 7):
+    for semente in range(1, 11):
         subprocess.run([sys.executable, str(RAIZ / 'scripts' / 'troca_voz.py'), str(bruto), str(final), voz1, voz2, json.dumps(tr), str(semente)], check=True)
-        saiu = norm(palavras(final))
-        if saiu == alvo:
+        wf = palavras(final)
+        saiu = norm(wf)
+        if saiu == alvo and link_limpo(final, wf):
             return
         print(f'semente {semente}: saiu diferente:', ' '.join(saiu))
-    raise SystemExit(f'troca de voz não saiu limpa em 6 tentativas: {final}')
+    raise SystemExit(f'troca de voz não saiu limpa em 10 tentativas: {final}')
 
 
 def registra(slug: str, tipo: str, dado: dict) -> None:
@@ -134,7 +152,7 @@ def main() -> None:
              'camera, late afternoon light, subtle natural movement. They speak Brazilian Portuguese with natural lip sync, quick lively turns.\n'
              f'Woman on the left, holding a phone, excited: "Você viu que tem grupo de graça no WhatsApp pro {d["alvo"].replace(cid, falada)}?"\n'
              'Woman on the right, surprised: "Sério? Como funciona?"\n'
-             'Woman on the left, showing her phone screen: "Todo dia chega uma questão da banca, e de noite a resposta comentada. É do Fúzi Apróva!"\n'
+             'Woman on the left, showing her phone screen: "Todo dia chega uma questão, e de noite a resposta comentada. É do Fúzi Apróva!"\n'
              'Woman on the right, smiling: "Me manda o link!"\n'
              f'The name {falada} is pronounced {pron}, stress on {tonica}. No text on screen, no subtitles, no logos.')
         bruto = pasta / 'conversa-wan.mp4'
@@ -146,8 +164,8 @@ def main() -> None:
         troca_conferida(bruto, final, NINA, BEA, trechos(ws, ['Sério? Como funciona?', 'Me manda o link']), ws, livres)
         registra(slug, 'grupo-paroquia', {
             'video': final.as_posix(),
-            'texto': f'Você viu que tem grupo de graça no WhatsApp pro {d["alvo"]}? Sério? Como funciona? Todo dia chega uma questão da '
-                     'banca, e de noite a resposta comentada. É do Fuse Aprova! Me manda o link!',
+            'texto': f'Você viu que tem grupo de graça no WhatsApp pro {d["alvo"]}? Sério? Como funciona? Todo dia chega uma questão, '
+                     'e de noite a resposta comentada. É do Fuse Aprova! Me manda o link!',
             'destaques': [cid, 'de graça']})
 
     if so in (None, 'ap'):
