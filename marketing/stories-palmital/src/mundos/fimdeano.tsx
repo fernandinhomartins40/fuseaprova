@@ -1146,7 +1146,7 @@ const Vida94: React.FC<PropsCena> = ({ falas }) => {
   const [a] = falas;
   const f = useCurrentFrame();
   const c = React.useContext(CtxCidade);
-  const t = { sal: quando(a, 'salario'), est: quando(a, 'estabilidade'), perto: quando(a, 'perto'), existe: quando(a, 'existe'), palmital: quando(a, c.chave) };
+  const t = { sal: quando(a, 'salario'), est: quando(a, 'estabilidade'), perto: quando(a, 'perto'), existe: quando(a, 'existe'), palmital: quando(a, c.chave, Math.max(0, (a.palavras ?? []).filter(([w]) => w === c.chave).length - 1)) };  // a última vez que a cidade é dita (a fala de Sengés diz a cidade duas vezes)
   const someTags = interpolate(f, [t.existe - 10, t.existe], [1, 0], CLAMP);
   return (
     <FundoMarca a={ANO}>
