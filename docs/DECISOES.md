@@ -909,3 +909,7 @@ Decisão do dono: um cargo com 200 ou mais questões da profissão, nenhuma de o
 - As perguntas dependem do edital (`packages/shared/src/editais/perfil.ts`): escolaridade, formação (só os cursos que o edital pede), conselho, pós, CNH, sexo, altura, idade, experiência e residência só quando mudam o resultado daquele edital; depois área de interesse e prioridade (salário, vagas ou horas).
 - **Sexo** só é perguntado onde o edital separa vagas ou altura por sexo, com o motivo na tela e a opção "Prefiro não dizer". Nunca recomenda profissão por sexo. Nada do perfil é guardado.
 - O resultado separa "Você atende", "Falta conferir" e "Não atende", sempre com o texto literal do edital. Só diz "não atende" quando o texto é claro. O botão leva à compra (site), troca o cargo (quem já estuda o concurso) ou avisa que o cargo abre em breve; o app não vende (D20).
+
+## D88: Palmital fica em R$ 197 até a prova (20/12/2026, decisão do dono)
+
+O dono decidiu manter Palmital em R$ 197 até a prova (21/02/2027), sem subir para R$ 297 e sem baixar. A divulgação não fala mais em "depois vai para R$ 297" no caso de Palmital. No sistema não muda nada: Palmital não tem preço próprio e segue o preço global (`PRICE_CENTS=19700`), sem promoção com data. Os outros concursos seguem a escada da D85 (R$ 197 até a data do calendário, depois R$ 297).
