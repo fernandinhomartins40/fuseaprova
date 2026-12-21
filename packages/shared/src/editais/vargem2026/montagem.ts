@@ -2,6 +2,7 @@
 import { montarCargo, type MontagemConcurso } from '../montagem.js';
 import { CARGOS_VARGEM, PROVAS_VARGEM } from './cargos.js';
 import { COMUNS_VARGEM, ESPECIFICOS_VARGEM } from './textos.gerado.js';
+import { EDITAL_PUBLICO_VARGEM } from './editalPublico.js';
 
 export const MONTAGEM_VARGEM_2026: MontagemConcurso = {
   slug: 'vargem-sc-2026',
@@ -16,4 +17,5 @@ export const MONTAGEM_VARGEM_2026: MontagemConcurso = {
   cargos: CARGOS_VARGEM.map((c) =>
     montarCargo(c, PROVAS_VARGEM, COMUNS_VARGEM[c.codigo]!, ESPECIFICOS_VARGEM[c.codigo]!),
   ),
+  edital: EDITAL_PUBLICO_VARGEM,
 };

@@ -2,6 +2,7 @@
 import { porCodigo } from '../montagem.js';
 import type { PacoteEdital } from '../pacote.js';
 import { CARGOS_VARGEM } from './cargos.js';
+import { EDITAL_PUBLICO_VARGEM } from './editalPublico.js';
 
 export const PACOTE_VARGEM_2026: PacoteEdital = {
   slug: 'vargem-sc-2026',
@@ -20,4 +21,5 @@ export const PACOTE_VARGEM_2026: PacoteEdital = {
   temasDoEdital: {},
   // D74: só a banca contratada.
   bancasDoConcurso: ['FEPESE'],
+  edital: EDITAL_PUBLICO_VARGEM,
 };

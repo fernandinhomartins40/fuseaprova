@@ -79,6 +79,7 @@ export const EditalPublicoSchema = z.object({
 export type EditalPublico = z.infer<typeof EditalPublicoSchema>;
 export type CargoEdital = z.infer<typeof CargoEditalSchema>;
 export type MateriaEdital = z.infer<typeof MateriaEditalSchema>;
+export type FaseEdital = z.infer<typeof FaseEditalSchema>;
 
 /**
  * D77: o concurso está à venda agora? Só `vendendo` e até o fim do dia da prova (São Paulo).

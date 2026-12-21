@@ -2,6 +2,7 @@
 import { montarCargo, type MontagemConcurso } from '../montagem.js';
 import { CARGOS_BELMONTE, PROVAS_BELMONTE } from './cargos.js';
 import { COMUNS_BELMONTE, ESPECIFICOS_BELMONTE } from './textos.gerado.js';
+import { EDITAL_PUBLICO_BELMONTE } from './editalPublico.js';
 
 export const MONTAGEM_BELMONTE_2026: MontagemConcurso = {
   slug: 'belmonte-sc-2026',
@@ -19,4 +20,5 @@ export const MONTAGEM_BELMONTE_2026: MontagemConcurso = {
   cargos: CARGOS_BELMONTE.map((c) =>
     montarCargo(c, PROVAS_BELMONTE, COMUNS_BELMONTE[c.codigo]!, ESPECIFICOS_BELMONTE[c.codigo]!),
   ),
+  edital: EDITAL_PUBLICO_BELMONTE,
 };

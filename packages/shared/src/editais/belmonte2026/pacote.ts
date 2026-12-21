@@ -2,6 +2,7 @@
 import { porCodigo } from '../montagem.js';
 import type { PacoteEdital } from '../pacote.js';
 import { CARGOS_BELMONTE } from './cargos.js';
+import { EDITAL_PUBLICO_BELMONTE } from './editalPublico.js';
 
 export const PACOTE_BELMONTE_2026: PacoteEdital = {
   slug: 'belmonte-sc-2026',
@@ -20,4 +21,5 @@ export const PACOTE_BELMONTE_2026: PacoteEdital = {
   temasDoEdital: {},
   // D74: só a banca contratada.
   bancasDoConcurso: ['AMEOSC'],
+  edital: EDITAL_PUBLICO_BELMONTE,
 };
