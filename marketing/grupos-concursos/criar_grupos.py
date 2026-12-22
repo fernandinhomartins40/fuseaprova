@@ -1,14 +1,15 @@
 """Grupos de estudos do WhatsApp, um por concurso (D85, plano de lançamento de 19/12/2026).
 
-Cria pelo WhatsApp 1 do painel de campanhas (MCP), põe o WhatsApp 2 como segundo administrador
-(decisão do dono em 20/12, para ter admin de reserva se um número for bloqueado), configura, pega o
-link de convite e grava o link na página do concurso (concursos.links, auditoria `concurso.grupo`).
+Reveza a criação entre os WhatsApps do painel de campanhas (MCP) e põe os outros como administradores
+(dono, 22/12: "5 com cada WhatsApp"). Depois de criado, quem configura, pega o link de convite, manda as
+boas-vindas e agenda as questões é o WhatsApp 1, por isso ele precisa entrar como administrador. O link
+vai para a página do concurso (concursos.links, auditoria `concurso.grupo`).
 
-No máximo 5 grupos a cada 24 horas, na ordem da data da prova: criar muitos grupos seguidos
-bloqueia o número. O estado (ids e links) fica FORA do repositório, em ~/.zapfuse/grupos-concursos.json,
+No máximo 5 grupos por número a cada 24 horas, na ordem da data da prova. O WhatsApp não publica o
+limite; criar muitos seguidos pode bloquear o número. O estado (ids e links) fica FORA do repositório, em ~/.zapfuse/grupos-concursos.json,
 porque o repositório é público e link de convite exposto atrai spam.
 
-Uso: python -I -X utf8 criar_grupos.py [--max 5] [--so slug,slug] [--simular]
+Uso: python -I -X utf8 criar_grupos.py [--max 5 por número] [--numeros 1,2,v] [--so slug,slug] [--simular]
 """
 import argparse
 import datetime as dt
@@ -25,9 +26,10 @@ CHAVE = (CASA / 'chave').read_text().strip()
 MCP = 'https://painel.fuseagencia.com.br/campanhas/mcp'
 VITRINE = 'https://www.fuseaprova.com.br/api/publico/concursos'
 SITE = 'https://www.fuseaprova.com.br'
-ADMIN_RESERVA = '5542999292274'  # WhatsApp 2 do painel
+# WhatsApps do painel que criam grupos; número novo conectado lá entra aqui
+NUMEROS = {'1': '5542988781321', '2': '5542999292274', 'v': '5542988648569'}
 # foto: cada grupo ganha a sua (capa_grupo.py, dono 20/12: 1:1 com o nome da cidade); o logo cortado não serve mais
-LIMITE_DIA = 5
+LIMITE_DIA = 5  # por número
 FORA = {'palmital-pr-2026'}  # já tem o grupo dele
 SP = dt.timezone(dt.timedelta(hours=-3))  # São Paulo, sem horário de verão desde 2019
 
@@ -119,40 +121,57 @@ commit;
         raise RuntimeError(f'gravar link de {slug}: {r.stdout} {r.stderr}')
 
 
+def reveza(fila: list, vagas: dict) -> list:
+    """Dá a cada concurso o número com mais vagas (empate: ordem de NUMEROS); para quando acabam."""
+    vagas, out = dict(vagas), []
+    for c in fila:
+        n = max(vagas, key=vagas.get)
+        if vagas[n] <= 0:
+            break
+        vagas[n] -= 1
+        out.append((c, n))
+    return out
+
+
 def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument('--max', type=int, default=LIMITE_DIA)
+    ap.add_argument('--numeros', default=','.join(NUMEROS))
     ap.add_argument('--so', default='')
     ap.add_argument('--simular', action='store_true')
     a = ap.parse_args()
     estado = json.loads(ESTADO.read_text(encoding='utf-8')) if ESTADO.exists() else {}
     hoje = dt.datetime.now(SP).date().isoformat()
     limite = (dt.datetime.now(SP) - dt.timedelta(hours=24)).isoformat(timespec='seconds')
-    feitos_hoje = sum(1 for g in estado.values() if g.get('criado_em', '') > limite)  # janela de 24 h, não dia do calendário
-    vagas = min(a.max, LIMITE_DIA - feitos_hoje)
+    # janela de 24 h, não dia do calendário; os primeiros grupos, sem criado_por, são do WhatsApp 1
+    feitos = {n: sum(1 for g in estado.values() if g.get('criado_por', '1') == n and g.get('criado_em', '') > limite) for n in NUMEROS}
+    vagas = {n: min(a.max, LIMITE_DIA - feitos[n]) for n in a.numeros.split(',')}
     vit = json.loads(urllib.request.urlopen(f'{VITRINE}?t={time.time():.0f}', timeout=60).read().decode('utf-8'))['concursos']
     fila = sorted((c for c in vit if c['venda'] == 'vendendo' and c['slug'] not in FORA and c['dataProva']
                    and c['dataProva'][:10] > hoje and not estado.get(c['slug'], {}).get('link')),
                   key=lambda c: (c['dataProva'], c['slug']))
     if a.so:
         fila = [c for c in fila if c['slug'] in a.so.split(',')]
-    print(f'hoje {hoje}: {feitos_hoje} criados nas últimas 24 h, {vagas} vagas, {len(fila)} na fila')
-    for c in fila[:max(vagas, 0)]:
+    print(f'hoje {hoje}: criados nas últimas 24 h {feitos}, vagas {vagas}, {len(fila)} na fila')
+    # grupo que ficou pela metade (já criado, sem link) termina primeiro e não gasta vaga
+    meio = [(c, estado[c['slug']].get('criado_por', '1')) for c in fila if estado.get(c['slug'], {}).get('id')]
+    for c, n in meio + reveza([c for c in fila if not estado.get(c['slug'], {}).get('id')], vagas):
         nome = nome_grupo(c)
-        print('->', c['slug'], '|', nome)
+        outros = [t for k, t in NUMEROS.items() if k != n]
+        print('->', c['slug'], '|', nome, '| WhatsApp', n)
         if a.simular:
             continue
         g = estado.get(c['slug'], {})
         if not g.get('id'):
-            r = mcp('criar_grupo', {'nome': nome, 'telefones': [ADMIN_RESERVA], 'descricao': descricao(c)})
+            r = mcp('criar_grupo', {'whatsapp': n, 'nome': nome, 'telefones': outros, 'descricao': descricao(c)})
             print('   criar_grupo:', r[:300])
             gid = json.loads(r).get('id') or json.loads(r).get('grupo', {}).get('id')
-            g = {'id': gid, 'nome': nome, 'criado_em': dt.datetime.now(SP).isoformat(timespec='seconds')}
+            g = {'id': gid, 'nome': nome, 'criado_por': n, 'criado_em': dt.datetime.now(SP).isoformat(timespec='seconds')}
             estado[c['slug']] = g
             ESTADO.write_text(json.dumps(estado, ensure_ascii=False, indent=1), encoding='utf-8')
             time.sleep(8)
-        print('   promover:', mcp('membros_grupo', {'grupo': g['id'], 'acao': 'promover', 'telefones': [ADMIN_RESERVA]})[:200])
-        time.sleep(4)
+        print('   promover:', mcp('membros_grupo', {'whatsapp': n, 'grupo': g['id'], 'acao': 'promover', 'telefones': outros})[:300])
+        time.sleep(8)
         print('   configurar:', mcp('configurar_grupo', {'grupo': g['id'], 'travar': True, 'fechar': True})[:200])
         time.sleep(4)
         r = mcp('convite_grupo', {'grupo': g['id']})
