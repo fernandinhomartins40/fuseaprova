@@ -156,27 +156,27 @@
   "id": null,
   "prova": "Paranaguá-PR 2017",
   "disciplina": "Língua Portuguesa",
-  "enunciado": "Marque a alternativa em que o termo entre parênteses é antônimo da palavra destacada.",
+  "enunciado": "O hiperônimo é:",
   "alternativas": [
    [
     "A",
-    "Todos trabalharam com DILIGÊNCIA. (rapidez)"
+    "Um vocábulo com sentido mais genérico em relação a outro."
    ],
    [
     "B",
-    "Ela aceitou TACITAMENTE os termos do contrato. (confiantemente)"
+    "Um vocábulo com sentido contrário ao de outro."
    ],
    [
     "C",
-    "Marcos sempre foi um homem ORGULHOSO. (feliz)"
+    "Um vocábulo com sentido igual ao de outro."
    ],
    [
     "D",
-    "O rosto GLABRO de Paulo revelava a sua imaturidade. (barbado)"
+    "Um vocábulo com sentido menos genérico em relação a outro."
    ]
   ],
-  "gabarito": "D",
-  "explicacao": "Glabro é sem pelos, sem barba: o oposto de barbado.",
+  "gabarito": "A",
+  "explicacao": "\"Fruta\" é hiperônimo de \"maçã\": é a palavra mais ampla.",
   "explicacao_fonte": "nossa",
   "fonte": "caderno"
  },
@@ -692,64 +692,64 @@
   "questoes_banca": 57178
  },
  "anchieta-sc-2026": {
+  "id": "0a1baca9-653a-5ec4-84d0-c154b506c79a",
   "banca": "AMEOSC",
-  "questoes_banca": 57178,
-  "id": "4de9c1f7-a242-5dc1-a021-58ce2bd96a22",
-  "prova": "Descanso-SC 2026",
+  "prova": "Bandeirante-SC 2026",
   "disciplina": "Língua Portuguesa",
-  "enunciado": "Na palavra \"filha\", as letras \"lh\" formam um dígrafo: duas letras que representam um único fonema. Assinale a alternativa em que a palavra também apresenta um dígrafo consonantal.",
+  "enunciado": "\"Pesquisas conduzidas ao longo dos últimos anos chegaram a conclusões distintas sobre o tema.\" A forma verbal 'chegaram' está flexionada no plural para concordar com:",
   "alternativas": [
    [
     "A",
-    "Sangue."
+    "Pesquisas."
    ],
    [
     "B",
-    "Mãe."
+    "O tema."
    ],
    [
     "C",
-    "Fome."
+    "Conclusões distintas."
    ],
    [
     "D",
-    "Voz."
+    "Últimos anos."
    ]
   ],
   "gabarito": "A",
-  "explicacao": "Em \"sangue\", o \"gu\" representa um único som: é dígrafo.",
+  "explicacao": "O sujeito é \"Pesquisas\": o verbo vai para o plural.",
   "explicacao_fonte": "nossa",
-  "fonte": "pci"
+  "fonte": "pci",
+  "questoes_banca": 57178
  },
  "princesa-sc-2026": {
+  "id": "0a1baca9-653a-5ec4-84d0-c154b506c79a",
   "banca": "AMEOSC",
-  "questoes_banca": 57178,
-  "id": "fb76bee7-59df-558a-a5e7-683ae651a7a0",
-  "prova": "Descanso-SC 2026",
-  "disciplina": "Conhecimentos Específicos",
-  "enunciado": "Foram prescritos 500 mL de soro fisiológico a 0,9% para infusão em 4 horas, em equipo de macrogotas, o que corresponde a um gotejamento de ____ gotas por minuto.",
+  "prova": "Bandeirante-SC 2026",
+  "disciplina": "Língua Portuguesa",
+  "enunciado": "\"Pesquisas conduzidas ao longo dos últimos anos chegaram a conclusões distintas sobre o tema.\" A forma verbal 'chegaram' está flexionada no plural para concordar com:",
   "alternativas": [
    [
     "A",
-    "166,7"
+    "Pesquisas."
    ],
    [
     "B",
-    "13,9"
+    "O tema."
    ],
    [
     "C",
-    "125"
+    "Conclusões distintas."
    ],
    [
     "D",
-    "41,7"
+    "Últimos anos."
    ]
   ],
-  "gabarito": "D",
-  "explicacao": "500 ÷ (4 × 3) = 41,7 gotas por minuto.",
+  "gabarito": "A",
+  "explicacao": "O sujeito é \"Pesquisas\": o verbo vai para o plural.",
   "explicacao_fonte": "nossa",
-  "fonte": "pci"
+  "fonte": "pci",
+  "questoes_banca": 57178
  },
  "braco-do-trombudo-sc-2026": {
   "id": null,
@@ -981,38 +981,39 @@
   "url": "https://educapb.com.br/wp-content/uploads/2022/07/Motorista-D.docxOKOK.pdf"
  },
  "santa-luzia-pb-2026": {
-  "banca": "EDUCA",
-  "questoes_banca": 6651,
   "id": null,
+  "banca": "EDUCA",
   "prova": "Santa Teresinha-PB 2022",
   "disciplina": "Conhecimentos Gerais",
-  "enunciado": "É um bioma brasileiro cujo nome tem origem tupi-guarani e significa \"floresta branca\", por causa dos troncos brancos da vegetação sem folhas durante a seca. Esse bioma é a:",
+  "enunciado": "Dentre as Regiões do País, qual é caracterizada como a menor Região em extensão territorial:",
   "alternativas": [
    [
     "A",
-    "Aposematismo."
+    "Região Nordeste."
    ],
    [
     "B",
-    "Caatinga."
+    "Região Norte."
    ],
    [
     "C",
-    "Canabismo."
+    "Região Sul."
    ],
    [
     "D",
-    "Cerrado."
+    "Região Centro-Oeste."
    ],
    [
     "E",
-    "Mata Atlântica."
+    "Região Sudeste."
    ]
   ],
-  "gabarito": "B",
-  "explicacao": "Caatinga vem do tupi e quer dizer \"mata branca\".",
+  "gabarito": "C",
+  "explicacao": "O Sul é a menor região do Brasil em área.",
   "explicacao_fonte": "nossa",
-  "fonte": "caderno"
+  "fonte": "caderno",
+  "questoes_banca": 6651,
+  "url": "https://educapb.com.br/wp-content/uploads/2022/07/Motorista-D.docxOKOK.pdf"
  },
  "vargem-sc-2026": {
   "id": "caaa6af1-d20f-53be-ac0d-732766c01cbc",
