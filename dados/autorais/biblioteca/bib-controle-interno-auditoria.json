@@ -1,0 +1,1526 @@
+{
+ "assunto": "bib-controle-interno-auditoria",
+ "nome": "Controle interno, controle externo e auditoria governamental",
+ "cargos": "todos",
+ "status": "rascunho",
+ "origem": "autoral",
+ "questoes": [
+  {
+   "enunciado": "Segundo a Constituição Federal, deve prestar contas:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "apenas o chefe do Poder Executivo, em nome de todos os demais gestores."
+    },
+    {
+     "letra": "B",
+     "texto": "qualquer pessoa física ou jurídica, pública ou privada, que gerencie dinheiro público."
+    },
+    {
+     "letra": "C",
+     "texto": "somente a pessoa jurídica de direito público interno que execute orçamento."
+    },
+    {
+     "letra": "D",
+     "texto": "apenas o servidor efetivo que ocupe cargo na área financeira do órgão."
+    },
+    {
+     "letra": "E",
+     "texto": "somente quem tiver sofrido denúncia formal por desvio de recursos."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "O parágrafo único do art. 70 alcança qualquer pessoa, física ou jurídica, pública ou privada, que utilize, arrecade, guarde, gerencie ou administre dinheiros, bens e valores públicos. Não importa o cargo nem a existência de denúncia. Uma ONG que recebe convênio também presta contas.",
+   "aula": {
+    "titulo": "Dever de prestar contas",
+    "texto": "**Prestar contas** é consequência de lidar com o que é de todos. O dever acompanha o **recurso público**, aonde quer que ele vá.",
+    "exemplos": [],
+    "atencao": "O dever existe mesmo quando o gasto foi feito corretamente."
+   },
+   "dica": "Pense em uma entidade privada que recebe dinheiro por convênio.",
+   "dicaBolso": "Mexeu com dinheiro público, presta contas.",
+   "fonte": "Constituição Federal, art. 70, parágrafo único (planalto.gov.br)",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "De acordo com o art. 70 da Constituição, a fiscalização contábil, financeira e orçamentária é exercida pelo Legislativo, mediante controle externo, e:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "pelo sistema de controle interno de cada Poder."
+    },
+    {
+     "letra": "B",
+     "texto": "pela Controladoria-Geral da União em todos os entes."
+    },
+    {
+     "letra": "C",
+     "texto": "pelos conselhos profissionais de contabilidade."
+    },
+    {
+     "letra": "D",
+     "texto": "pelos partidos com representação parlamentar."
+    },
+    {
+     "letra": "E",
+     "texto": "pelo Ministério Público junto ao Judiciário."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "O art. 70 combina o controle externo, do Legislativo, com o sistema de controle interno de cada Poder. A Controladoria-Geral da União integra o controle interno do Executivo federal e não substitui o dos outros entes. Partidos podem denunciar, mas não compõem o sistema.",
+   "aula": {
+    "titulo": "Quem fiscaliza",
+    "texto": "A fiscalização tem dois lados: um olha **de dentro** da própria estrutura, e outro olha **de fora**. Os dois se completam e devem trocar informações.",
+    "exemplos": [],
+    "atencao": "O controle interno não é subordinado ao Tribunal de Contas, mas o apoia."
+   },
+   "dica": "Se um controle é externo, o outro só pode estar dentro de casa.",
+   "dicaBolso": "Art. 70: controle externo + controle interno de cada Poder.",
+   "fonte": "Constituição Federal, art. 70, caput (planalto.gov.br)",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Na esfera federal, o controle externo é exercido:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "pelo Supremo Tribunal Federal, com o auxílio do Ministério Público."
+    },
+    {
+     "letra": "B",
+     "texto": "pelo Senado Federal, com o auxílio da Câmara dos Deputados."
+    },
+    {
+     "letra": "C",
+     "texto": "pelo Tribunal de Contas da União, com o auxílio do Congresso Nacional."
+    },
+    {
+     "letra": "D",
+     "texto": "pela Presidência da República, com o auxílio da Controladoria-Geral."
+    },
+    {
+     "letra": "E",
+     "texto": "pelo Congresso Nacional, com o auxílio do Tribunal de Contas da União."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "O art. 71 atribui o controle externo ao Congresso Nacional, com auxílio do TCU. A segunda opção inverte os papéis. O Judiciário e a Presidência não são titulares do controle externo, e o Senado não o exerce sozinho.",
+   "aula": {
+    "titulo": "Titular do controle externo",
+    "texto": "O titular do controle externo é o Poder que representa a **população** e aprova o orçamento. O tribunal oferece a **análise técnica** e também tem competências próprias.",
+    "exemplos": [],
+    "atencao": "Auxiliar não significa ser subordinado: o tribunal decide com autonomia nas suas competências."
+   },
+   "dica": "Quem aprova o orçamento também fiscaliza seu uso.",
+   "dicaBolso": "Controle externo: Congresso titular, TCU auxilia.",
+   "fonte": "Constituição Federal, art. 71, caput (planalto.gov.br)",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Quanto às competências do Tribunal de Contas da União, é correto afirmar que ele:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "emite apenas pareceres, pois todo julgamento de contas cabe ao Poder Judiciário."
+    },
+    {
+     "letra": "B",
+     "texto": "julga tanto as contas do Presidente da República quanto as dos demais administradores."
+    },
+    {
+     "letra": "C",
+     "texto": "julga as contas do Presidente e emite parecer prévio sobre as dos demais administradores."
+    },
+    {
+     "letra": "D",
+     "texto": "emite parecer prévio sobre as contas do Presidente e julga as dos demais administradores."
+    },
+    {
+     "letra": "E",
+     "texto": "julga as contas dos administradores somente quando houver pedido do Congresso."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "Pelo art. 71, I e II, o TCU aprecia as contas do Presidente com parecer prévio e julga as dos administradores e demais responsáveis por dinheiro público. Quem julga as contas do Presidente é o Congresso (art. 49, IX). O julgamento não depende de pedido.",
+   "aula": {
+    "titulo": "Apreciar e julgar contas",
+    "texto": "Os verbos fazem diferença: **apreciar** é opinar de forma técnica, e **julgar** é decidir. A Constituição reserva a decisão política sobre o chefe do Executivo ao **Legislativo**.",
+    "exemplos": [],
+    "macete": "Chefe do Executivo: parecer. Demais gestores: julgamento."
+   },
+   "dica": "O verbo muda conforme quem presta as contas.",
+   "dicaBolso": "TCU opina sobre o Presidente e julga os outros.",
+   "fonte": "Constituição Federal, art. 71, I e II (planalto.gov.br)",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "O parecer prévio do TCU sobre as contas anuais do Presidente da República deve ser elaborado em:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "sessenta dias a contar do fim do exercício."
+    },
+    {
+     "letra": "B",
+     "texto": "trinta dias a contar do recebimento."
+    },
+    {
+     "letra": "C",
+     "texto": "sessenta dias a contar do recebimento."
+    },
+    {
+     "letra": "D",
+     "texto": "noventa dias a contar do recebimento."
+    },
+    {
+     "letra": "E",
+     "texto": "cento e vinte dias a contar da posse."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "O art. 71, I, fixa sessenta dias a contar do recebimento das contas. O prazo não corre do fim do exercício, porque o Presidente tem sessenta dias, após a abertura da sessão legislativa, para enviá-las ao Congresso.",
+   "aula": {
+    "titulo": "Prazo do parecer prévio",
+    "texto": "As contas seguem um caminho: o chefe do Executivo **presta**, o Tribunal **aprecia** e o Legislativo **julga**. Cada fase tem seu prazo, para que o assunto não fique parado.",
+    "exemplos": [],
+    "atencao": "O prazo para prestar contas e o prazo para dar parecer têm começos diferentes."
+   },
+   "dica": "São dois meses, contados de quando o Tribunal recebe a documentação.",
+   "dicaBolso": "Parecer prévio do TCU: 60 dias do recebimento.",
+   "fonte": "Constituição Federal, art. 71, I (planalto.gov.br)",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "O Tribunal de Contas emitiu parecer prévio pela rejeição das contas anuais do prefeito. Esse parecer só deixará de prevalecer por decisão de:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "dois terços dos membros da Câmara Municipal."
+    },
+    {
+     "letra": "B",
+     "texto": "três quintos dos membros da Câmara Municipal."
+    },
+    {
+     "letra": "C",
+     "texto": "maioria absoluta da Assembleia Legislativa."
+    },
+    {
+     "letra": "D",
+     "texto": "maioria simples dos vereadores presentes."
+    },
+    {
+     "letra": "E",
+     "texto": "unanimidade dos membros da mesa diretora."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "O art. 31, §2º, exige dois terços dos membros da Câmara para afastar o parecer. Maioria simples não basta, três quintos é quórum de emenda constitucional, e a Assembleia Legislativa não julga contas de prefeito.",
+   "aula": {
+    "titulo": "Parecer sobre contas do prefeito",
+    "texto": "O parecer técnico tem **peso reforçado** no Município: a Câmara pode discordar, mas precisa de um número alto de votos. Assim se evita que a decisão dependa só da **força política** do momento.",
+    "exemplos": [],
+    "atencao": "O quórum é contado sobre o total de membros, e não sobre os presentes."
+   },
+   "dica": "É um quórum qualificado, o mesmo usado para aprovar a lei orgânica.",
+   "dicaBolso": "Parecer do TC só cai com 2/3 da Câmara.",
+   "fonte": "Constituição Federal, art. 31, §2º (planalto.gov.br)",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "As contas do Município devem ficar à disposição de qualquer contribuinte, para exame e apreciação, por:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "quinze dias, a cada semestre."
+    },
+    {
+     "letra": "B",
+     "texto": "cento e oitenta dias, a cada dois anos."
+    },
+    {
+     "letra": "C",
+     "texto": "noventa dias, a cada mandato."
+    },
+    {
+     "letra": "D",
+     "texto": "sessenta dias, anualmente."
+    },
+    {
+     "letra": "E",
+     "texto": "trinta dias, anualmente."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "O art. 31, §3º, fixa sessenta dias, todo ano, e permite ao contribuinte questionar a legitimidade das contas, nos termos da lei. Os outros prazos não estão na Constituição.",
+   "aula": {
+    "titulo": "Contas à disposição do contribuinte",
+    "texto": "É uma forma de **controle social**: o morador não precisa de cargo nem de advogado para olhar as contas. A Lei de Responsabilidade Fiscal ampliou a ideia e exige as contas disponíveis **durante todo o exercício**.",
+    "exemplos": [],
+    "atencao": "O prazo da Constituição é o mínimo; a LRF foi além."
+   },
+   "dica": "Equivale a dois meses por ano.",
+   "dicaBolso": "Contas do Município: 60 dias por ano para o contribuinte.",
+   "fonte": "Constituição Federal, art. 31, §3º (planalto.gov.br)",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Pela Constituição, é parte legítima para denunciar irregularidades ao Tribunal de Contas da União:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "apenas o parlamentar em exercício de mandato federal."
+    },
+    {
+     "letra": "B",
+     "texto": "somente a empresa que participou da licitação questionada."
+    },
+    {
+     "letra": "C",
+     "texto": "somente a associação criada há mais de cinco anos."
+    },
+    {
+     "letra": "D",
+     "texto": "apenas o servidor público estável do órgão envolvido."
+    },
+    {
+     "letra": "E",
+     "texto": "qualquer cidadão, partido político, associação ou sindicato."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "O art. 74, §2º, legitima qualquer cidadão, partido político, associação ou sindicato, na forma da lei. Não há exigência de cargo, mandato, tempo de criação da associação nem participação em licitação.",
+   "aula": {
+    "titulo": "Denúncia ao Tribunal de Contas",
+    "texto": "O **controle social** aproxima o cidadão da fiscalização. Muitas auditorias começam com a informação de quem viu o problema de perto.",
+    "exemplos": [],
+    "atencao": "Denunciar é levar a informação, e quem apura é o Tribunal."
+   },
+   "dica": "A Constituição quis ampliar ou restringir quem pode denunciar?",
+   "dicaBolso": "Cidadão, partido, associação e sindicato podem denunciar.",
+   "fonte": "Constituição Federal, art. 74, §2º (planalto.gov.br)",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "NÃO é finalidade do sistema de controle interno prevista no art. 74 da Constituição:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "controlar as operações de crédito, avais e garantias."
+    },
+    {
+     "letra": "B",
+     "texto": "julgar as contas dos administradores públicos."
+    },
+    {
+     "letra": "C",
+     "texto": "avaliar o cumprimento das metas do plano plurianual."
+    },
+    {
+     "letra": "D",
+     "texto": "comprovar a legalidade da gestão orçamentária."
+    },
+    {
+     "letra": "E",
+     "texto": "apoiar o controle externo em sua missão."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "Julgar contas de administradores é competência do Tribunal de Contas (art. 71, II). As outras quatro estão nos incisos I a IV do art. 74, que tratam de metas, legalidade e resultados, operações de crédito e apoio ao controle externo.",
+   "aula": {
+    "titulo": "Finalidades do controle interno",
+    "texto": "O controle interno **avalia**, **comprova**, **controla** e **apoia**. Ele ajuda o gestor a corrigir o rumo e prepara informações para quem fiscaliza de fora.",
+    "exemplos": [],
+    "macete": "ACCA: Avaliar, Comprovar, Controlar e Apoiar."
+   },
+   "dica": "Um dos verbos é próprio de tribunal.",
+   "dicaBolso": "Controle interno não julga contas.",
+   "fonte": "Constituição Federal, art. 74 (planalto.gov.br)",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "A controladora interna de um órgão descobriu um desvio de recursos e decidiu não informar ninguém para evitar conflitos. Conforme a Constituição, ela:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "deve aguardar o fim do mandato do gestor para comunicar o fato."
+    },
+    {
+     "letra": "B",
+     "texto": "cumpriu seu papel, já que o controle interno atua em sigilo permanente."
+    },
+    {
+     "letra": "C",
+     "texto": "pode responder solidariamente por não ter dado ciência ao Tribunal de Contas."
+    },
+    {
+     "letra": "D",
+     "texto": "não responde, pois o dever de comunicar é apenas do gestor do contrato."
+    },
+    {
+     "letra": "E",
+     "texto": "só responde se tiver recebido parte do dinheiro que foi desviado."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "O art. 74, §1º, obriga os responsáveis pelo controle interno a dar ciência ao Tribunal de Contas de qualquer irregularidade que conheçam, sob pena de responsabilidade solidária. O dever independe de ter havido benefício pessoal e não admite espera.",
+   "aula": {
+    "titulo": "Responsabilidade solidária",
+    "texto": "A regra protege a **utilidade** do controle: quem descobre e se cala contribui para que o dano continue. **Solidária** é a responsabilidade em que se pode cobrar o todo de cada responsável.",
+    "exemplos": [],
+    "atencao": "Comunicar o superior hierárquico não dispensa a ciência ao Tribunal."
+   },
+   "dica": "O que a Constituição prevê para quem sabe e se omite?",
+   "dicaBolso": "Soube e calou: responsabilidade solidária.",
+   "fonte": "Constituição Federal, art. 74, §1º (planalto.gov.br)",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "As decisões do Tribunal de Contas que resultem em imputação de débito ou multa:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "só valem depois de aprovadas em lei."
+    },
+    {
+     "letra": "B",
+     "texto": "têm apenas caráter de recomendação."
+    },
+    {
+     "letra": "C",
+     "texto": "têm eficácia de título executivo."
+    },
+    {
+     "letra": "D",
+     "texto": "dependem de confirmação do Judiciário para valer."
+    },
+    {
+     "letra": "E",
+     "texto": "são executadas pelo próprio Tribunal."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "O art. 71, §3º, dá a essas decisões eficácia de título executivo, portanto podem ser cobradas sem novo processo para discutir a dívida. A execução é proposta pelo ente interessado, por seus procuradores, e não pelo Tribunal.",
+   "aula": {
+    "titulo": "Título executivo",
+    "texto": "**Débito** é o valor do dano a ser devolvido, e **multa** é a punição. Os dois podem aparecer na mesma decisão.",
+    "exemplos": [],
+    "atencao": "Ter título não é o mesmo que ter poder de cobrar diretamente em juízo."
+   },
+   "dica": "Pense em um documento que permite ir direto à cobrança.",
+   "dicaBolso": "Débito ou multa do TC = título executivo.",
+   "fonte": "Constituição Federal, art. 71, §3º (planalto.gov.br)",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "O TCU constatou ilegalidade em um contrato administrativo federal, e o órgão não corrigiu o problema no prazo dado. A sustação desse contrato:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "cabe de imediato ao próprio TCU, que apenas comunica a decisão ao Congresso."
+    },
+    {
+     "letra": "B",
+     "texto": "cabe diretamente ao Congresso Nacional, que pedirá providências ao Executivo."
+    },
+    {
+     "letra": "C",
+     "texto": "só pode ser determinada pelo Judiciário, em ação do Ministério Público."
+    },
+    {
+     "letra": "D",
+     "texto": "cabe ao controle interno do órgão, com recurso ao Ministro de Estado."
+    },
+    {
+     "letra": "E",
+     "texto": "é proibida, pois o contrato assinado não pode ser objeto de controle."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "No caso de contrato, o §1º do art. 71 atribui a sustação diretamente ao Congresso. Já o ato administrativo pode ser sustado pelo próprio TCU (inciso X). Se Congresso ou Executivo nada fizerem em noventa dias, o Tribunal decide a respeito (§2º).",
+   "aula": {
+    "titulo": "Sustação de ato e de contrato",
+    "texto": "A Constituição separa **ato** e **contrato** porque o contrato envolve duas partes e efeitos maiores. Antes de qualquer sustação, o Tribunal assina **prazo** para que o órgão cumpra a lei.",
+    "exemplos": [],
+    "atencao": "O Tribunal não fica impedido para sempre: existe a regra dos noventa dias."
+   },
+   "dica": "Ato e contrato têm caminhos diferentes. Qual é o caso aqui?",
+   "dicaBolso": "Ato: TCU susta. Contrato: Congresso, e TCU após 90 dias.",
+   "fonte": "Constituição Federal, art. 71, X e §§1º e 2º (planalto.gov.br)",
+   "dificuldade": 3
+  },
+  {
+   "enunciado": "O Tribunal de Contas aprecia, para fins de registro, a legalidade dos atos de admissão de pessoal, EXCETO:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "as nomeações para cargo de provimento em comissão."
+    },
+    {
+     "letra": "B",
+     "texto": "as contratações por concurso para cargo efetivo."
+    },
+    {
+     "letra": "C",
+     "texto": "as admissões nas fundações instituídas pelo poder público."
+    },
+    {
+     "letra": "D",
+     "texto": "as concessões iniciais de aposentadoria."
+    },
+    {
+     "letra": "E",
+     "texto": "as contratações por tempo determinado."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "O art. 71, III, excetua as nomeações para cargo em comissão. Também ficam fora as melhorias posteriores que não alterem o fundamento legal da aposentadoria, reforma ou pensão, mas a concessão inicial é apreciada.",
+   "aula": {
+    "titulo": "Registro de atos de pessoal",
+    "texto": "O **registro** confirma que o ingresso ou o benefício respeitou a lei. Cargos de **livre nomeação e exoneração** têm natureza transitória, o que explica o tratamento diferente.",
+    "exemplos": [],
+    "atencao": "Ficar fora do registro não significa ficar fora de toda fiscalização."
+   },
+   "dica": "Qual desses vínculos é de livre nomeação?",
+   "dicaBolso": "Cargo em comissão não passa por registro.",
+   "fonte": "Constituição Federal, art. 71, III (planalto.gov.br)",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Sobre a composição do Tribunal de Contas da União, assinale a alternativa correta.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "É integrado por quinze Ministros, um terço indicado pelo Supremo Tribunal."
+    },
+    {
+     "letra": "B",
+     "texto": "É integrado por nove Ministros, todos eleitos pela Câmara dos Deputados."
+    },
+    {
+     "letra": "C",
+     "texto": "É integrado por sete Ministros, dois terços escolhidos pelo Senado Federal."
+    },
+    {
+     "letra": "D",
+     "texto": "É integrado por nove Ministros, um terço escolhido pelo Presidente da República."
+    },
+    {
+     "letra": "E",
+     "texto": "É integrado por onze Ministros, todos escolhidos pelo Presidente da República."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "O art. 73 prevê nove Ministros: um terço escolhido pelo Presidente, com aprovação do Senado, e dois terços pelo Congresso Nacional. Onze é o número de Ministros do STF, e sete é o de Conselheiros dos Tribunais de Contas estaduais.",
+   "aula": {
+    "titulo": "Composição do TCU",
+    "texto": "A escolha é **dividida entre os Poderes** para equilibrar as indicações. Os escolhidos precisam ter notórios conhecimentos jurídicos, contábeis, econômicos, financeiros ou de administração pública.",
+    "exemplos": [],
+    "atencao": "Nos Estados, o número é outro, fixado no parágrafo único do art. 75."
+   },
+   "dica": "Um terço desse total dá três indicações.",
+   "dicaBolso": "TCU: 9 Ministros; TCE: 7 Conselheiros.",
+   "fonte": "Constituição Federal, art. 73 (planalto.gov.br)",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Um prefeito agiu também como ordenador de despesas, e o Tribunal de Contas analisou essas contas de gestão. Para fins de inelegibilidade, segundo a tese fixada pelo STF, o julgamento das contas de governo e das de gestão cabe:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "ao Tribunal de Justiça, por ter o prefeito foro especial."
+    },
+    {
+     "letra": "B",
+     "texto": "à Justiça Eleitoral, no pedido de registro da candidatura."
+    },
+    {
+     "letra": "C",
+     "texto": "ao Tribunal de Contas, sem participação da Câmara."
+    },
+    {
+     "letra": "D",
+     "texto": "à Câmara, só nas contas de governo, e ao Tribunal, nas de gestão."
+    },
+    {
+     "letra": "E",
+     "texto": "à Câmara Municipal, com auxílio do Tribunal de Contas."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "No RE 848.826, o STF fixou que, para os fins da inelegibilidade, a apreciação das contas de prefeito, de governo e de gestão, é da Câmara Municipal, com auxílio do Tribunal de Contas, cujo parecer só cai por dois terços. A divisão entre os dois tipos de conta foi afastada pela tese.",
+   "aula": {
+    "titulo": "Contas de prefeito",
+    "texto": "**Contas de governo** mostram o conjunto da administração no ano. **Contas de gestão** tratam dos atos de quem ordena despesas. Para outros gestores, as de gestão são julgadas pelo próprio tribunal.",
+    "exemplos": [],
+    "atencao": "A tese trata da inelegibilidade; o Tribunal continua fiscalizando e apurando danos."
+   },
+   "dica": "O STF separou ou reuniu os dois tipos de conta no mesmo julgador?",
+   "dicaBolso": "Contas de prefeito, para inelegibilidade: Câmara julga.",
+   "fonte": "Constituição Federal, art. 49, IX, art. 71, I, e art. 31 (planalto.gov.br); STF, RE 848.826",
+   "dificuldade": 3
+  },
+  {
+   "enunciado": "A análise do edital pela assessoria jurídica antes da publicação da licitação é exemplo de controle:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "popular."
+    },
+    {
+     "letra": "B",
+     "texto": "prévio."
+    },
+    {
+     "letra": "C",
+     "texto": "judicial."
+    },
+    {
+     "letra": "D",
+     "texto": "concomitante."
+    },
+    {
+     "letra": "E",
+     "texto": "posterior."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "O controle prévio, ou preventivo, ocorre antes da prática ou da conclusão do ato. O concomitante acompanha a execução, e o posterior examina o que já foi feito. A assessoria jurídica é órgão da administração, e por isso não se trata de controle judicial ou popular.",
+   "aula": {
+    "titulo": "Momento do controle",
+    "texto": "Quanto ao **momento**, o controle pode vir **antes**, **durante** ou **depois**. Quanto mais cedo se descobre o erro, mais barato é corrigi-lo.",
+    "exemplos": [],
+    "atencao": "O mesmo órgão pode atuar em mais de um momento."
+   },
+   "dica": "A licitação ainda não foi publicada. Em que momento estamos?",
+   "dicaBolso": "Antes do ato: controle prévio.",
+   "fonte": "Doutrina de controle da administração; Constituição Federal, art. 74",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "O poder da administração de rever os próprios atos, sem precisar recorrer ao Judiciário, é chamado de:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "tutela administrativa."
+    },
+    {
+     "letra": "B",
+     "texto": "controle externo."
+    },
+    {
+     "letra": "C",
+     "texto": "delegação de competência."
+    },
+    {
+     "letra": "D",
+     "texto": "autotutela."
+    },
+    {
+     "letra": "E",
+     "texto": "autoexecutoriedade."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "Pela autotutela, a administração anula seus atos ilegais e revoga os inconvenientes. A tutela, ou supervisão, é o controle do ente central sobre a administração indireta. Autoexecutoriedade é atributo que permite executar o ato sem ordem judicial, e não revê-lo.",
+   "aula": {
+    "titulo": "Autotutela",
+    "texto": "Esse poder tem limites: respeito ao **direito adquirido**, ao **contraditório** quando houver interessado atingido e ao **prazo** legal para anular atos favoráveis.",
+    "exemplos": [],
+    "atencao": "Ilegalidade leva à anulação; inconveniência leva à revogação."
+   },
+   "dica": "\"Auto\" indica quem faz o controle sobre si mesmo.",
+   "dicaBolso": "Autotutela: a administração revê os próprios atos.",
+   "fonte": "STF, Súmula 473; Lei nº 9.784/1999, art. 53 (planalto.gov.br)",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "A estrutura COSO de controle interno tem cinco componentes. São eles: ambiente de controle, avaliação de riscos, atividades de controle, informação e comunicação e:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "planejamento tributário."
+    },
+    {
+     "letra": "B",
+     "texto": "auditoria independente."
+    },
+    {
+     "letra": "C",
+     "texto": "gestão de estoques."
+    },
+    {
+     "letra": "D",
+     "texto": "julgamento das contas."
+    },
+    {
+     "letra": "E",
+     "texto": "atividades de monitoramento."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "O quinto componente são as atividades de monitoramento, que verificam se os controles existem e funcionam ao longo do tempo. Auditoria independente é serviço externo, e os demais itens não fazem parte da estrutura.",
+   "aula": {
+    "titulo": "Componentes do COSO",
+    "texto": "Os componentes trabalham **juntos**: de nada adianta ter regras no papel se a liderança não dá o exemplo ou se ninguém verifica o resultado. A estrutura serve a empresas e também ao **setor público**.",
+    "exemplos": [],
+    "macete": "A-A-A-I-M: Ambiente, Avaliação, Atividades, Informação e Monitoramento."
+   },
+   "dica": "Falta o componente que acompanha se tudo continua funcionando.",
+   "dicaBolso": "COSO: cinco componentes, e o último monitora.",
+   "fonte": "COSO, Controle Interno: Estrutura Integrada (2013)",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "A integridade, os valores éticos, a postura da alta direção e a definição clara de responsabilidades compõem, no COSO, o componente:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "ambiente de controle."
+    },
+    {
+     "letra": "B",
+     "texto": "atividades de monitoramento."
+    },
+    {
+     "letra": "C",
+     "texto": "atividades de controle."
+    },
+    {
+     "letra": "D",
+     "texto": "avaliação de riscos."
+    },
+    {
+     "letra": "E",
+     "texto": "informação e comunicação."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "O ambiente de controle é a base dos demais componentes e reúne valores, postura da liderança e estrutura de responsabilidades. Atividades de controle são ações como aprovações e conciliações, e a avaliação de riscos identifica o que pode dar errado.",
+   "aula": {
+    "titulo": "Ambiente de controle",
+    "texto": "O exemplo da chefia é chamado de **tom do topo**. Uma equipe dificilmente leva a sério uma regra que a própria **direção** ignora.",
+    "exemplos": [],
+    "atencao": "Um manual bem escrito não compensa uma direção que tolera desvios."
+   },
+   "dica": "É a base cultural da organização, antes de qualquer procedimento.",
+   "dicaBolso": "Ética e exemplo da chefia: ambiente de controle.",
+   "fonte": "COSO, Controle Interno: Estrutura Integrada (2013)",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Em um almoxarifado, a mesma pessoa faz o pedido, recebe o material, registra a entrada e confere o inventário. O princípio de controle desrespeitado é o da:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "competência contábil."
+    },
+    {
+     "letra": "B",
+     "texto": "descentralização territorial."
+    },
+    {
+     "letra": "C",
+     "texto": "segregação de funções."
+    },
+    {
+     "letra": "D",
+     "texto": "padronização de compras."
+    },
+    {
+     "letra": "E",
+     "texto": "continuidade do serviço."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "A segregação separa autorização, execução, registro e conferência entre pessoas diferentes, para que um erro ou fraude não fique escondido. Os demais itens não tratam da divisão de tarefas sensíveis.",
+   "aula": {
+    "titulo": "Segregação de funções",
+    "texto": "Quando uma só pessoa domina **todas as etapas**, ela pode errar e ninguém perceber. Em equipes muito pequenas, usam-se controles **compensatórios**, como revisão da chefia e rodízio.",
+    "exemplos": [],
+    "atencao": "A regra não é desconfiança pessoal: ela também protege o servidor honesto."
+   },
+   "dica": "O problema é a concentração de tarefas em uma só pessoa.",
+   "dicaBolso": "Quem faz não confere.",
+   "fonte": "COSO (2013); TCU, Referencial Básico de Gestão de Riscos",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Assinale a alternativa que apresenta um controle detectivo.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Exigência de duas assinaturas antes da emissão do cheque."
+    },
+    {
+     "letra": "B",
+     "texto": "Senha pessoal exigida para entrar no sistema de pagamentos."
+    },
+    {
+     "letra": "C",
+     "texto": "Conciliação mensal entre o extrato bancário e a contabilidade."
+    },
+    {
+     "letra": "D",
+     "texto": "Treinamento da equipe sobre as regras de diárias."
+    },
+    {
+     "letra": "E",
+     "texto": "Limite de valor bloqueado no sistema de compras."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "A conciliação revela diferenças depois que os fatos ocorreram, por isso é detectiva. Senha, dupla assinatura, bloqueio e treinamento agem antes, para evitar o erro, e são preventivos.",
+   "aula": {
+    "titulo": "Controles preventivos e detectivos",
+    "texto": "Os controles **preventivos** tentam impedir o problema. Os **detectivos** o encontram depois, e os **corretivos** tratam a causa e o efeito. Um bom sistema combina os três.",
+    "exemplos": [],
+    "macete": "Previne antes, detecta depois."
+   },
+   "dica": "Qual deles só funciona depois que a operação já aconteceu?",
+   "dicaBolso": "Conciliar é descobrir diferenças já ocorridas.",
+   "fonte": "COSO (2013)",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "O risco que permanece depois de considerados os controles adotados pela organização é chamado de risco:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "residual."
+    },
+    {
+     "letra": "B",
+     "texto": "de detecção."
+    },
+    {
+     "letra": "C",
+     "texto": "inerente."
+    },
+    {
+     "letra": "D",
+     "texto": "de amostragem."
+    },
+    {
+     "letra": "E",
+     "texto": "sistêmico."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "Residual é o risco que sobra após os controles. Inerente é o risco antes deles. O de detecção é o de o auditor não encontrar uma distorção, e o de amostragem decorre de examinar só parte dos itens.",
+   "aula": {
+    "titulo": "Risco inerente e residual",
+    "texto": "Comparar o risco **antes** e **depois** dos controles mostra se eles valem o que custam. O que sobra deve caber no **apetite a risco** da organização.",
+    "exemplos": [],
+    "atencao": "Risco zero não existe: o objetivo é chegar a um nível aceitável."
+   },
+   "dica": "A palavra lembra \"resíduo\".",
+   "dicaBolso": "Residual é o que sobra depois dos controles.",
+   "fonte": "TCU, Referencial Básico de Gestão de Riscos; ABNT NBR ISO 31000",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Em uma matriz de riscos de escala 1 a 5, o risco X tem probabilidade 4 e impacto 5, e o risco Y tem probabilidade 5 e impacto 2. Usando o produto das notas, é correto afirmar que:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Y é prioritário, pois a probabilidade vale mais que o impacto."
+    },
+    {
+     "letra": "B",
+     "texto": "X tem nível 9 e Y tem nível 7, com prioridade para X."
+    },
+    {
+     "letra": "C",
+     "texto": "Y tem nível 10 e deve receber atenção antes de X."
+    },
+    {
+     "letra": "D",
+     "texto": "X tem nível 20 e deve receber atenção antes de Y."
+    },
+    {
+     "letra": "E",
+     "texto": "X e Y têm o mesmo nível, por terem uma nota 5 cada."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "X = 4 × 5 = 20 e Y = 5 × 2 = 10, portanto X vem primeiro. Somar as notas (9 e 7) contraria o critério pedido, e nesse método as duas dimensões têm o mesmo peso.",
+   "aula": {
+    "titulo": "Nível de risco",
+    "texto": "O **nível de risco** combina a chance de o evento ocorrer com o tamanho do seu **efeito**. A matriz ajuda a distribuir tempo e dinheiro, que são limitados.",
+    "exemplos": [],
+    "atencao": "Um evento muito provável, mas de efeito pequeno, pode ficar para depois."
+   },
+   "dica": "Multiplique as duas notas de cada risco.",
+   "dicaBolso": "Nível de risco = probabilidade x impacto.",
+   "fonte": "TCU, Referencial Básico de Gestão de Riscos; ABNT NBR ISO 31000",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "A prefeitura contratou seguro para a frota de ambulâncias, para que eventual prejuízo por acidente seja coberto pela seguradora. Essa resposta ao risco é denominada:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "explorar ou ampliar."
+    },
+    {
+     "letra": "B",
+     "texto": "compartilhar ou transferir."
+    },
+    {
+     "letra": "C",
+     "texto": "evitar ou eliminar."
+    },
+    {
+     "letra": "D",
+     "texto": "aceitar ou tolerar."
+    },
+    {
+     "letra": "E",
+     "texto": "ignorar ou ocultar."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "O seguro passa parte do efeito financeiro a um terceiro, o que é compartilhar ou transferir. Evitar seria deixar de ter a frota, e aceitar seria assumir o prejuízo sem medida alguma. Ignorar não é resposta válida.",
+   "aula": {
+    "titulo": "Respostas ao risco",
+    "texto": "As respostas mais citadas são **evitar**, **reduzir** (mitigar), **compartilhar** e **aceitar**. A escolha compara o custo da medida com o benefício esperado.",
+    "exemplos": [],
+    "atencao": "Transferir o efeito financeiro não elimina a responsabilidade do ente pelo serviço."
+   },
+   "dica": "Quem vai pagar o conserto se houver acidente?",
+   "dicaBolso": "Seguro = transferir parte do risco.",
+   "fonte": "ABNT NBR ISO 31000; COSO ERM",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "No modelo das três linhas do Instituto dos Auditores Internos, a auditoria interna ocupa a:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "linha externa, ao lado dos tribunais de contas."
+    },
+    {
+     "letra": "B",
+     "texto": "primeira linha, com a execução diária dos processos."
+    },
+    {
+     "letra": "C",
+     "texto": "primeira linha, com a aprovação das despesas do órgão."
+    },
+    {
+     "letra": "D",
+     "texto": "segunda linha, com o apoio ao gerenciamento de riscos."
+    },
+    {
+     "letra": "E",
+     "texto": "terceira linha, com avaliação independente da gestão."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "A auditoria interna é a terceira linha e atua com independência em relação à gestão. A primeira linha são os gestores que executam e controlam seus processos, e a segunda dá apoio e supervisão em riscos e conformidade. Os tribunais de contas são controle externo.",
+   "aula": {
+    "titulo": "Modelo das três linhas",
+    "texto": "O modelo evita **lacunas** e **repetições** de tarefas entre quem faz, quem apoia e quem avalia. A Lei de Licitações usa uma divisão própria em três linhas de **defesa** para as contratações.",
+    "exemplos": [],
+    "atencao": "Na Lei nº 14.133/2021, a composição das linhas não é igual à do modelo do IIA."
+   },
+   "dica": "Quem avalia precisa estar afastado de quem executa.",
+   "dicaBolso": "IIA: 1ª executa, 2ª apoia, 3ª audita.",
+   "fonte": "IIA, Modelo das Três Linhas (2020); Lei nº 14.133/2021, art. 169",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "A auditoria que verifica se a aplicação dos recursos de um convênio seguiu as leis e as normas aplicáveis é chamada de auditoria:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "operacional."
+    },
+    {
+     "letra": "B",
+     "texto": "financeira."
+    },
+    {
+     "letra": "C",
+     "texto": "de conformidade."
+    },
+    {
+     "letra": "D",
+     "texto": "ambiental."
+    },
+    {
+     "letra": "E",
+     "texto": "fiscal."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "A de conformidade compara a atividade com as normas que a regem. A financeira avalia se as demonstrações estão de acordo com a estrutura contábil, e a operacional examina economicidade, eficiência, eficácia e efetividade.",
+   "aula": {
+    "titulo": "Auditoria de conformidade",
+    "texto": "As normas do setor público reconhecem **três tipos principais** de auditoria. O tipo depende da **pergunta** que o trabalho quer responder, e um mesmo trabalho pode combinar mais de um.",
+    "exemplos": [],
+    "macete": "Financeira: números. Conformidade: normas. Operacional: desempenho."
+   },
+   "dica": "O critério usado foi a lei ou o resultado do programa?",
+   "dicaBolso": "Seguiu a norma? Auditoria de conformidade.",
+   "fonte": "NBASP 100 (ISSAI 100), Princípios Fundamentais de Auditoria do Setor Público",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Um programa de vacinação cumpriu a meta de doses aplicadas e, no ano seguinte, as internações pela doença caíram pela metade. A queda das internações está ligada à dimensão da:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "legalidade."
+    },
+    {
+     "letra": "B",
+     "texto": "economicidade."
+    },
+    {
+     "letra": "C",
+     "texto": "eficiência."
+    },
+    {
+     "letra": "D",
+     "texto": "eficácia."
+    },
+    {
+     "letra": "E",
+     "texto": "efetividade."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "A efetividade trata do efeito sobre o problema que o programa queria resolver. Cumprir a meta de doses é eficácia, fazer mais com os mesmos recursos é eficiência, e comprar com menor custo e qualidade adequada é economicidade.",
+   "aula": {
+    "titulo": "Dimensões do desempenho",
+    "texto": "A auditoria operacional examina os **quatro Es**. Um programa pode cumprir toda a meta e ainda assim não mudar a realidade, e por isso as dimensões são analisadas separadamente.",
+    "exemplos": [],
+    "macete": "Eficácia: fez a meta. Efetividade: mudou a vida."
+   },
+   "dica": "O dado fala de meta cumprida ou de impacto na saúde da população?",
+   "dicaBolso": "Impacto na sociedade = efetividade.",
+   "fonte": "NBASP 300 (ISSAI 300), Princípios de Auditoria Operacional",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Em uma auditoria, a equipe constatou que três contratos foram prorrogados sem pesquisa de preços, embora a norma exigisse a pesquisa. No achado, a norma que exige a pesquisa é:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "o efeito."
+    },
+    {
+     "letra": "B",
+     "texto": "o critério."
+    },
+    {
+     "letra": "C",
+     "texto": "a causa."
+    },
+    {
+     "letra": "D",
+     "texto": "a condição."
+    },
+    {
+     "letra": "E",
+     "texto": "a recomendação."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "Critério é o padrão que deveria ser seguido, ou seja, a norma. Condição é a situação encontrada (prorrogação sem pesquisa), causa é o motivo do desvio e efeito é a consequência, como pagar acima do mercado. A recomendação é a proposta para corrigir.",
+   "aula": {
+    "titulo": "Elementos do achado",
+    "texto": "Um achado bem escrito mostra **o que deveria ser**, **o que é**, **por que aconteceu** e **o que resultou**. Essa estrutura deixa a conclusão clara até para quem não é da área.",
+    "exemplos": [],
+    "macete": "4 Cs: Critério, Condição, Causa e Consequência."
+   },
+   "dica": "É a régua usada para medir a situação.",
+   "dicaBolso": "Critério é o que deveria ser; condição é o que é.",
+   "fonte": "NBASP 100 e 400 (ISSAI 100 e 400)",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Na auditoria, dizer que a evidência é suficiente significa avaliar:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "a quantidade de evidência obtida."
+    },
+    {
+     "letra": "B",
+     "texto": "o formato digital dos documentos juntados."
+    },
+    {
+     "letra": "C",
+     "texto": "a relevância e a confiabilidade da evidência."
+    },
+    {
+     "letra": "D",
+     "texto": "a concordância do gestor com o achado."
+    },
+    {
+     "letra": "E",
+     "texto": "o custo do trabalho de campo da equipe."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "Suficiência é a medida da quantidade, e adequação (ou propriedade) é a medida da qualidade, ou seja, relevância e confiabilidade. A concordância do auditado, o custo e o formato não definem nenhuma das duas.",
+   "aula": {
+    "titulo": "Evidência suficiente e apropriada",
+    "texto": "Quanto maior o **risco**, mais evidência é necessária. Porém, juntar muitos documentos fracos não compensa a falta de **qualidade**.",
+    "exemplos": [],
+    "atencao": "Documento obtido direto de fonte externa costuma ser mais confiável que declaração verbal."
+   },
+   "dica": "Uma palavra mede quantidade e a outra mede qualidade.",
+   "dicaBolso": "Suficiente: quantidade. Apropriada: qualidade.",
+   "fonte": "NBASP 100 (ISSAI 100); NBC TA 500 (R1)",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "A auditora pediu ao banco, por escrito, que informasse diretamente a ela o saldo da conta do município. A técnica usada foi a:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "revisão analítica."
+    },
+    {
+     "letra": "B",
+     "texto": "observação direta."
+    },
+    {
+     "letra": "C",
+     "texto": "entrevista com o gestor."
+    },
+    {
+     "letra": "D",
+     "texto": "confirmação externa."
+    },
+    {
+     "letra": "E",
+     "texto": "inspeção física."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "Na confirmação externa, também chamada de circularização, um terceiro responde diretamente ao auditor. A observação acompanha um processo, a inspeção examina documentos ou bens, e a revisão analítica compara dados e tendências.",
+   "aula": {
+    "titulo": "Técnicas de auditoria",
+    "texto": "Cada técnica gera evidência de um tipo. Informação vinda de **fonte independente** e recebida sem intermediários tende a ser mais **confiável**.",
+    "exemplos": [],
+    "atencao": "Se a resposta passar pelas mãos do auditado, a força da evidência diminui."
+   },
+   "dica": "Quem deu a resposta é de fora da entidade auditada.",
+   "dicaBolso": "Resposta direta de terceiro: confirmação externa.",
+   "fonte": "NBC TA 500 (R1); IN SFC/CGU nº 3/2017",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Para verificar se os 40 computadores registrados no inventário existem, o auditor foi às salas e contou os aparelhos. Essa técnica é a:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "recálculo."
+    },
+    {
+     "letra": "B",
+     "texto": "indagação escrita."
+    },
+    {
+     "letra": "C",
+     "texto": "inspeção física."
+    },
+    {
+     "letra": "D",
+     "texto": "circularização."
+    },
+    {
+     "letra": "E",
+     "texto": "extração eletrônica de dados."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "O exame direto dos bens é inspeção física. A circularização pede resposta a terceiros, o recálculo confere contas, a indagação busca respostas de pessoas e a extração trabalha com bases de dados.",
+   "aula": {
+    "titulo": "Inspeção física",
+    "texto": "Ver o bem comprova que ele **existe** e mostra o seu **estado**. Para saber se o ente é o dono ou se o valor está certo, são necessários outros testes.",
+    "exemplos": [],
+    "atencao": "Contar o bem não comprova, sozinho, a propriedade nem o valor."
+   },
+   "dica": "O auditor viu os bens com os próprios olhos.",
+   "dicaBolso": "Ver e contar o bem: inspeção física.",
+   "fonte": "NBC TA 500 (R1); IN SFC/CGU nº 3/2017",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "O risco de auditoria é a possibilidade de o auditor:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "expressar opinião inadequada quando há distorção relevante."
+    },
+    {
+     "letra": "B",
+     "texto": "sofrer ameaça física durante a visita ao órgão auditado."
+    },
+    {
+     "letra": "C",
+     "texto": "encontrar erros de pequeno valor sem importância."
+    },
+    {
+     "letra": "D",
+     "texto": "ter o relatório divulgado antes da data prevista."
+    },
+    {
+     "letra": "E",
+     "texto": "gastar mais horas do que o planejado para o trabalho."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "A norma define risco de auditoria como o de dar opinião inadequada diante de demonstrações com distorção relevante. Ele resulta do risco de distorção relevante, que é da entidade, e do risco de detecção, ligado ao trabalho do auditor.",
+   "aula": {
+    "titulo": "Risco de auditoria",
+    "texto": "O auditor busca segurança **razoável**, e não absoluta. Se o risco da entidade é alto, ele faz **mais testes** para reduzir o risco que está ao seu alcance.",
+    "exemplos": [],
+    "atencao": "O auditor só controla diretamente o risco de detecção."
+   },
+   "dica": "Pense no pior erro que a conclusão do auditor pode ter.",
+   "dicaBolso": "Risco de auditoria: dar a opinião errada.",
+   "fonte": "NBC TA 200 (R1); NBC TA 530",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "O auditor separou os pagamentos em faixas de valor e sorteou itens dentro de cada faixa. O procedimento de separar a população em grupos parecidos é chamado de:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "monitoramento."
+    },
+    {
+     "letra": "B",
+     "texto": "estratificação."
+    },
+    {
+     "letra": "C",
+     "texto": "conciliação."
+    },
+    {
+     "letra": "D",
+     "texto": "circularização."
+    },
+    {
+     "letra": "E",
+     "texto": "materialidade."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "Estratificar é dividir a população em subgrupos com características semelhantes, o que melhora a eficiência da amostra. Circularização é confirmação com terceiros, conciliação compara registros e materialidade é o nível de relevância.",
+   "aula": {
+    "titulo": "Amostragem",
+    "texto": "Examinar **tudo** costuma ser caro e demorado. Com uma **amostra** bem feita, o auditor tira conclusões sobre o conjunto e conhece o risco de errar.",
+    "exemplos": [],
+    "atencao": "A amostra precisa dar a todos os itens chance de seleção para permitir concluir sobre a população."
+   },
+   "dica": "A palavra lembra \"camadas\".",
+   "dicaBolso": "Dividir em camadas parecidas: estratificar.",
+   "fonte": "NBC TA 530",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Os documentos que registram os procedimentos executados, as evidências obtidas e as conclusões do auditor são:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "as notas de empenho."
+    },
+    {
+     "letra": "B",
+     "texto": "os atos de registro."
+    },
+    {
+     "letra": "C",
+     "texto": "os restos a pagar."
+    },
+    {
+     "letra": "D",
+     "texto": "os papéis de trabalho."
+    },
+    {
+     "letra": "E",
+     "texto": "os pareceres prévios."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "Papéis de trabalho são a documentação da auditoria, física ou eletrônica, e sustentam o relatório. Restos a pagar e nota de empenho são da execução da despesa, e parecer prévio e registro são produtos dos tribunais de contas.",
+   "aula": {
+    "titulo": "Papéis de trabalho",
+    "texto": "Um auditor experiente, sem ligação com o trabalho, deve conseguir **entender** pela documentação o que foi feito e por quê. Isso permite **revisão** e defesa das conclusões.",
+    "exemplos": [],
+    "atencao": "Esses documentos podem conter informação sigilosa e precisam de guarda adequada."
+   },
+   "dica": "Eles dão sustentação ao relatório.",
+   "dicaBolso": "Papéis de trabalho provam o que a auditoria fez.",
+   "fonte": "NBC TA 230 (R1); IN SFC/CGU nº 3/2017",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "A definição do objetivo, do escopo, dos riscos e da matriz com os procedimentos que serão aplicados ocorre na etapa de:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "julgamento."
+    },
+    {
+     "letra": "B",
+     "texto": "execução."
+    },
+    {
+     "letra": "C",
+     "texto": "relatório."
+    },
+    {
+     "letra": "D",
+     "texto": "monitoramento."
+    },
+    {
+     "letra": "E",
+     "texto": "planejamento."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "Objetivo, escopo, riscos e matriz são definidos no planejamento. Na execução, os testes são aplicados e as evidências coletadas. Depois vêm o relatório, que comunica os resultados, e o monitoramento, que verifica se as recomendações foram atendidas.",
+   "aula": {
+    "titulo": "Etapas da auditoria",
+    "texto": "A **matriz de planejamento** liga cada **questão de auditoria** às informações necessárias, às fontes e aos procedimentos. Ela evita coletar dados que não servirão para nada.",
+    "exemplos": [],
+    "macete": "PERM: Planejar, Executar, Relatar e Monitorar."
+   },
+   "dica": "Vem antes de coletar a primeira evidência.",
+   "dicaBolso": "Escopo e matriz se definem no planejamento.",
+   "fonte": "IN SFC/CGU nº 3/2017; NBASP 100 (ISSAI 100)",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Seis meses depois do relatório, a auditoria interna voltou à secretaria para verificar se as recomendações foram implementadas. Essa atividade é:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "a inspeção prévia."
+    },
+    {
+     "letra": "B",
+     "texto": "a auditoria independente."
+    },
+    {
+     "letra": "C",
+     "texto": "o monitoramento."
+    },
+    {
+     "letra": "D",
+     "texto": "a tomada de contas especial."
+    },
+    {
+     "letra": "E",
+     "texto": "a supervisão hierárquica."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "Monitorar é acompanhar o atendimento das recomendações e o efeito das medidas. A tomada de contas especial apura dano ao erário, a supervisão hierárquica é da chefia sobre a equipe, e a auditoria independente é feita por empresa externa.",
+   "aula": {
+    "titulo": "Monitoramento",
+    "texto": "O valor da auditoria não está no papel, mas na **melhoria** que ela provoca. Por isso, o ciclo só se fecha quando se verifica se os problemas foram **resolvidos**.",
+    "exemplos": [],
+    "atencao": "O gestor pode não aceitar a recomendação, mas assume o risco da decisão."
+   },
+   "dica": "O relatório já saiu. O que falta acompanhar?",
+   "dicaBolso": "Depois do relatório, vem o monitoramento.",
+   "fonte": "IN SFC/CGU nº 3/2017; NBASP 100 (ISSAI 100)",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Um ente federal repassou recursos por convênio, e a entidade beneficiada não prestou contas. Segundo a Lei Orgânica do TCU, a autoridade administrativa competente deve:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "adotar providências para instaurar tomada de contas especial, sob pena de responsabilidade solidária."
+    },
+    {
+     "letra": "B",
+     "texto": "encerrar o processo, já que convênio não gera dever de devolver recursos."
+    },
+    {
+     "letra": "C",
+     "texto": "esperar a decisão final da Justiça criminal antes de iniciar qualquer apuração dos fatos."
+    },
+    {
+     "letra": "D",
+     "texto": "inscrever a entidade em dívida ativa no mesmo dia, sem direito de defesa."
+    },
+    {
+     "letra": "E",
+     "texto": "perdoar o débito por decisão própria, se o valor for menor que o custo da cobrança."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "O art. 8º da Lei nº 8.443/1992 manda apurar os fatos, identificar os responsáveis e quantificar o dano por tomada de contas especial diante de omissão no dever de prestar contas, desvio ou dano ao erário. A omissão da autoridade gera responsabilidade solidária.",
+   "aula": {
+    "titulo": "Tomada de contas especial",
+    "texto": "A **tomada de contas especial** é um processo de exceção, usado quando as medidas comuns de cobrança **não resolveram**. Ela busca a devolução do dinheiro, com direito de defesa.",
+    "exemplos": [],
+    "atencao": "O processo é instaurado no órgão que repassou o recurso e depois julgado pelo Tribunal."
+   },
+   "dica": "A lei não tolera que a autoridade fique parada diante da omissão.",
+   "dicaBolso": "Não prestou contas: apurar por tomada de contas especial.",
+   "fonte": "Lei nº 8.443/1992, art. 8º (planalto.gov.br)",
+   "dificuldade": 3
+  },
+  {
+   "enunciado": "Ao auditar as demonstrações de um ente, a equipe obteve evidência suficiente e concluiu que existem distorções relevantes e generalizadas. A opinião a ser emitida é:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "sem modificação, com ênfase."
+    },
+    {
+     "letra": "B",
+     "texto": "adversa."
+    },
+    {
+     "letra": "C",
+     "texto": "com ressalva."
+    },
+    {
+     "letra": "D",
+     "texto": "abstenção de opinião."
+    },
+    {
+     "letra": "E",
+     "texto": "sem ressalva."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "Distorção relevante e generalizada, com evidência obtida, leva à opinião adversa. Se fosse relevante, mas restrita a itens específicos, seria com ressalva. A abstenção cabe quando não se consegue evidência e os possíveis efeitos são generalizados.",
+   "aula": {
+    "titulo": "Tipos de opinião",
+    "texto": "Duas perguntas resolvem o tema: o problema é uma **distorção** ou a **falta de evidência**? O efeito é **localizado** ou espalhado por todo o conjunto?",
+    "exemplos": [],
+    "macete": "Distorção geral: adversa. Sem evidência geral: abstém-se."
+   },
+   "dica": "O auditor conseguiu provas e viu que o conjunto não é confiável.",
+   "dicaBolso": "Erro relevante e generalizado: opinião adversa.",
+   "fonte": "NBASP 200 (ISSAI 200); NBC TA 705 (R1)",
+   "dificuldade": 3
+  },
+  {
+   "enunciado": "Segundo as normas de auditoria do setor público, toda auditoria envolve três partes distintas. São elas:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "o Legislativo, o Executivo e o Judiciário."
+    },
+    {
+     "letra": "B",
+     "texto": "o gestor, o fornecedor e o fiscal do contrato."
+    },
+    {
+     "letra": "C",
+     "texto": "o auditor, o juiz da causa e o réu do processo."
+    },
+    {
+     "letra": "D",
+     "texto": "o auditor, a parte responsável e os usuários previstos."
+    },
+    {
+     "letra": "E",
+     "texto": "o contador, o tesoureiro e o ordenador de despesas."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "A ISSAI 100 fala em auditor, parte responsável e usuários previstos. A parte responsável responde pelo objeto auditado, e os usuários são aqueles para quem o relatório é feito, como o Legislativo e a sociedade. Auditoria não é processo judicial.",
+   "aula": {
+    "titulo": "Partes da auditoria",
+    "texto": "A existência de um **usuário** que precisa confiar na informação é o que dá sentido ao trabalho. O auditor fica entre quem **responde** pelo objeto e quem vai **usar** o relatório.",
+    "exemplos": [],
+    "atencao": "A parte responsável também pode estar entre os usuários, mas não pode ser a única."
+   },
+   "dica": "Um audita, outro responde pelo objeto e outros vão ler o relatório.",
+   "dicaBolso": "Auditor, responsável e usuários.",
+   "fonte": "NBASP 100 (ISSAI 100)",
+   "dificuldade": 3
+  },
+  {
+   "enunciado": "Analise os itens sobre o controle da administração pública:\nI. O controle interno é mantido de forma integrada pelos Poderes Legislativo, Executivo e Judiciário.\nII. A existência de controle externo dispensa o órgão de manter controle interno.\nIII. As regras constitucionais sobre o TCU aplicam-se, no que couber, aos Tribunais de Contas dos Estados.\nEstá correto o que se afirma em:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "I, II e III."
+    },
+    {
+     "letra": "B",
+     "texto": "I e II, apenas."
+    },
+    {
+     "letra": "C",
+     "texto": "II e III, apenas."
+    },
+    {
+     "letra": "D",
+     "texto": "I, apenas."
+    },
+    {
+     "letra": "E",
+     "texto": "I e III, apenas."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "O item I repete o art. 74 e o item III repete o art. 75. O item II está errado, porque os dois controles coexistem e o interno tem, entre suas finalidades, apoiar o externo.",
+   "aula": {
+    "titulo": "Itens sobre controle",
+    "texto": "O controle da administração é feito em **camadas**. Há o controle de cada chefia, o do órgão especializado, o do Legislativo com o Tribunal, o do **Judiciário** e o da sociedade.",
+    "exemplos": [],
+    "atencao": "Nenhuma camada de controle substitui a outra."
+   },
+   "dica": "Um dos itens trata um controle como substituto do outro.",
+   "dicaBolso": "Controles interno e externo se somam.",
+   "fonte": "Constituição Federal, art. 70 a 75; doutrina (planalto.gov.br)",
+   "dificuldade": 3
+  },
+  {
+   "enunciado": "Segundo a Lei Orgânica do TCU, as contas que evidenciem impropriedade ou falta de natureza formal, sem dano ao erário, serão julgadas:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "irregulares com multa."
+    },
+    {
+     "letra": "B",
+     "texto": "regulares com quitação plena."
+    },
+    {
+     "letra": "C",
+     "texto": "irregulares com débito."
+    },
+    {
+     "letra": "D",
+     "texto": "regulares com ressalva."
+    },
+    {
+     "letra": "E",
+     "texto": "iliquidáveis."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "O art. 16 separa as contas em regulares, regulares com ressalva e irregulares. A falha formal sem dano leva à ressalva. Contas irregulares pressupõem, por exemplo, omissão, dano, desvio ou ato ilegítimo, e iliquidáveis são as que não podem ser julgadas por caso fortuito ou força maior.",
+   "aula": {
+    "titulo": "Julgamento das contas",
+    "texto": "O julgamento gradua a resposta conforme a **gravidade**. Em falhas leves, o responsável recebe **quitação** e a orientação para corrigir o que for necessário.",
+    "exemplos": [],
+    "atencao": "Repetir a mesma falha depois de advertido pode levar a resultado mais severo."
+   },
+   "dica": "Há um defeito de forma, mas nenhum prejuízo.",
+   "dicaBolso": "Falha formal sem dano: regular com ressalva.",
+   "fonte": "Lei nº 8.443/1992, art. 16 (planalto.gov.br)",
+   "dificuldade": 3
+  }
+ ]
+}

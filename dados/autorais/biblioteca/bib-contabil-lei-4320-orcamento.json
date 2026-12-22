@@ -1595,6 +1595,80 @@
    "dicaBolso": "Crédito sem limite é sempre proibido.",
    "fonte": "Constituição Federal, art. 167, I, II e VII; Lei nº 4.320/1964, art. 59 (planalto.gov.br)",
    "dificuldade": 3
+  },
+  {
+   "enunciado": "Pela Lei nº 4.320/1964, compõem a dívida flutuante:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "os títulos emitidos com resgate previsto para dez anos."
+    },
+    {
+     "letra": "B",
+     "texto": "os restos a pagar, os depósitos e os débitos de tesouraria."
+    },
+    {
+     "letra": "C",
+     "texto": "os financiamentos externos contratados para cobrir desequilíbrio."
+    },
+    {
+     "letra": "D",
+     "texto": "os empréstimos de longo prazo para construção de obras públicas."
+    },
+    {
+     "letra": "E",
+     "texto": "os créditos inscritos contra contribuintes que não pagaram."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "O art. 92 lista restos a pagar, serviços da dívida a pagar, depósitos e débitos de tesouraria. Compromissos de prazo superior a doze meses, para cobrir desequilíbrio orçamentário ou financiar obras, formam a dívida fundada (art. 98). Créditos contra contribuintes são dívida ativa, um direito.",
+   "aula": {
+    "titulo": "Dívida flutuante e fundada",
+    "texto": "A dívida pública é separada pelo **prazo** e pela **finalidade**. Uma parte nasce da rotina do caixa, e a outra de **contratos** e títulos para obras ou desequilíbrios.",
+    "exemplos": [],
+    "atencao": "Dívida ativa, apesar do nome, é valor a receber."
+   },
+   "dica": "Procure as obrigações de curto prazo, ligadas ao caixa.",
+   "dicaBolso": "Flutuante: curto prazo. Fundada: mais de doze meses.",
+   "fonte": "Lei nº 4.320/1964, arts. 92 e 98 (planalto.gov.br)",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Segundo a Lei nº 4.320/1964, o despacho exarado por autoridade competente determinando que a despesa seja paga é:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "a ordem de pagamento."
+    },
+    {
+     "letra": "B",
+     "texto": "a nota de empenho."
+    },
+    {
+     "letra": "C",
+     "texto": "o crédito adicional."
+    },
+    {
+     "letra": "D",
+     "texto": "o termo de recebimento."
+    },
+    {
+     "letra": "E",
+     "texto": "a nota de lançamento."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "É a definição do art. 64, cujo parágrafo único exige que a ordem conste de documento processado pelos serviços de contabilidade. A nota de empenho registra a reserva da dotação, o termo de recebimento atesta a entrega e o crédito adicional ajusta o orçamento.",
+   "aula": {
+    "titulo": "Ordem de pagamento",
+    "texto": "Antes desse despacho, a despesa precisa estar **regularmente liquidada** (art. 62). Assim, quem autoriza a saída do dinheiro sabe que o credor já **cumpriu** a sua parte.",
+    "exemplos": [],
+    "atencao": "O pagamento é feito por tesouraria, por banco credenciado ou, em casos excepcionais, por adiantamento."
+   },
+   "dica": "É o comando que libera o dinheiro para quem já comprovou seu direito.",
+   "dicaBolso": "Só se manda pagar o que já foi liquidado.",
+   "fonte": "Lei nº 4.320/1964, art. 64 (planalto.gov.br)",
+   "dificuldade": 2
   }
  ]
 }

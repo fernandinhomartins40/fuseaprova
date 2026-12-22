@@ -1,0 +1,1670 @@
+{
+  "assunto": "bib-mecanico-chassi-manutencao",
+  "nome": "Freios, suspensão, transmissão, pneus, hidráulica e manutenção",
+  "cargos": "todos",
+  "status": "rascunho",
+  "origem": "autoral",
+  "questoes": [
+    {
+      "enunciado": "O freio hidráulico transmite às rodas a força aplicada no pedal por meio de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "uma correia dentada."
+        },
+        {
+          "letra": "B",
+          "texto": "um jato de ar quente."
+        },
+        {
+          "letra": "C",
+          "texto": "um cabo de aço tracionado."
+        },
+        {
+          "letra": "D",
+          "texto": "uma corrente de rolos."
+        },
+        {
+          "letra": "E",
+          "texto": "um fluido sob pressão."
+        }
+      ],
+      "gabarito": "E",
+      "explicacao": "O cilindro mestre empurra o fluido, que praticamente não se comprime e leva a pressão até as rodas. Cabo de aço costuma acionar o freio de estacionamento, e correia e corrente servem a outras transmissões.",
+      "aula": {
+        "titulo": "Freio hidráulico",
+        "texto": "O pedal aciona o **cilindro mestre**, que pressuriza o **fluido de freio** nas tubulações até as **pinças** (disco) ou os **cilindros de roda** (tambor). Funciona pelo **princípio de Pascal**: a pressão se transmite por igual em todo o líquido.",
+        "exemplos": [],
+        "macete": "Pedal, cilindro mestre, fluido, roda."
+      },
+      "dica": "A palavra hidráulico já indica o meio usado.",
+      "dicaBolso": "Líquido não se comprime: transmite a força.",
+      "fonte": "BOSCH, Robert. Manual de Tecnologia Automotiva. São Paulo: Blucher, 2005.",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "O pedal de freio fica esponjoso e afunda mais que o normal. A causa mais provável é:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "óleo do motor acima da marca máxima."
+        },
+        {
+          "letra": "B",
+          "texto": "ar dentro do sistema hidráulico."
+        },
+        {
+          "letra": "C",
+          "texto": "excesso de graxa no rolamento da roda."
+        },
+        {
+          "letra": "D",
+          "texto": "pastilhas novas recém-assentadas."
+        },
+        {
+          "letra": "E",
+          "texto": "pneus calibrados acima do indicado."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O ar se comprime, ao contrário do fluido, e parte do curso do pedal se perde. A solução é achar o vazamento, se houver, e sangrar o sistema. As demais situações não deixam o pedal esponjoso.",
+      "aula": {
+        "titulo": "Pedal esponjoso",
+        "texto": "**Pedal macio e elástico**: **ar** no circuito ou fluido velho com água, que ferve. **Pedal que desce devagar até o fundo** com o pé parado: **vazamento** ou reparo do **cilindro mestre** gasto. **Pedal duro**: falha no **servofreio**.",
+        "exemplos": [],
+        "macete": "Ar encolhe, fluido não."
+      },
+      "dica": "O que, ao contrário do líquido, pode ser comprimido?",
+      "dicaBolso": "Pedal esponjoso: ar no freio.",
+      "fonte": "BOSCH, Robert. Manual de Tecnologia Automotiva. São Paulo: Blucher, 2005.",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "O fluido de freio deve ser trocado no prazo indicado, mesmo sem vazamento, porque:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "vira graxa com o tempo, o que lubrifica demais as pastilhas e os discos."
+        },
+        {
+          "letra": "B",
+          "texto": "perde a cor com o tempo, o que impede a leitura do nível no reservatório."
+        },
+        {
+          "letra": "C",
+          "texto": "absorve umidade com o tempo, o que reduz seu ponto de ebulição."
+        },
+        {
+          "letra": "D",
+          "texto": "evapora com o tempo, o que deixa o reservatório vazio a cada semana."
+        },
+        {
+          "letra": "E",
+          "texto": "engrossa com o tempo, o que aumenta a pressão e trava as quatro rodas."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "O fluido é higroscópico, isto é, absorve água do ar. Com água, ferve a uma temperatura menor, forma bolhas de vapor e o freio falha em descidas longas. A cor, sozinha, não define a troca.",
+      "aula": {
+        "titulo": "Troca do fluido de freio",
+        "texto": "O fluido comum (**DOT 3, DOT 4**) é **higroscópico**. A água baixa o **ponto de ebulição** e causa **corrosão**. Em geral, troca-se a cada **1 ou 2 anos**, conforme o manual. Use sempre a classificação **DOT** indicada e embalagem **lacrada**.",
+        "exemplos": [],
+        "atencao": "Óleo mineral no lugar do fluido destrói as borrachas do sistema."
+      },
+      "dica": "A umidade do ar é a vilã.",
+      "dicaBolso": "Fluido velho tem água e ferve cedo.",
+      "fonte": "BOSCH, Robert. Manual de Tecnologia Automotiva. São Paulo: Blucher, 2005.",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Ruído metálico agudo ao frear, com desgaste avançado, indica em geral que é preciso verificar:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "as pastilhas e os discos de freio."
+        },
+        {
+          "letra": "B",
+          "texto": "as palhetas do limpador de para-brisa."
+        },
+        {
+          "letra": "C",
+          "texto": "as escovas e a polia do alternador."
+        },
+        {
+          "letra": "D",
+          "texto": "as mangueiras e a tampa do radiador."
+        },
+        {
+          "letra": "E",
+          "texto": "as velas e os cabos de ignição."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "Pastilha no fim encosta metal no disco e risca a peça, com ruído e perda de frenagem. Os outros itens pertencem a sistemas que não atuam durante a frenagem.",
+      "aula": {
+        "titulo": "Pastilha no fim",
+        "texto": "A **pastilha** tem um material de atrito que se gasta. Muitas trazem um **avisador**, que assobia quando está no fim. Se o metal toca o **disco**, ele fica **sulcado** e precisa ser trocado também. Pastilhas são trocadas **no eixo inteiro**, dos dois lados.",
+        "exemplos": []
+      },
+      "dica": "Que peças se encostam quando o pedal é pisado?",
+      "dicaBolso": "Chiou ao frear: olhe a pastilha.",
+      "fonte": "BOSCH, Robert. Manual de Tecnologia Automotiva. São Paulo: Blucher, 2005.",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "A principal função do sistema ABS é:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "corrigir a pressão dos pneus, mantendo a calibragem durante a viagem."
+        },
+        {
+          "letra": "B",
+          "texto": "reduzir o consumo de pastilhas, mantendo o freio acionado o tempo todo."
+        },
+        {
+          "letra": "C",
+          "texto": "aumentar a força do motor nas subidas, mantendo a velocidade constante."
+        },
+        {
+          "letra": "D",
+          "texto": "evitar o travamento das rodas na frenagem, mantendo o controle da direção."
+        },
+        {
+          "letra": "E",
+          "texto": "substituir o freio de estacionamento, mantendo o veículo parado na rampa."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "O ABS alivia e reaplica a pressão nas rodas que tendem a travar, e assim o motorista ainda consegue esterçar. Ele não dá potência, não calibra pneus e não segura o veículo estacionado.",
+      "aula": {
+        "titulo": "ABS",
+        "texto": "**Sensores de rotação** em cada roda avisam a central quando uma delas vai **travar**; a unidade hidráulica **alivia a pressão** várias vezes por segundo. O pedal **pulsa**, o que é normal. Deve-se **manter o pé firme** no freio e desviar.",
+        "exemplos": [],
+        "atencao": "Luz do ABS acesa: o freio comum ainda funciona, mas sem o antitravamento."
+      },
+      "dica": "Roda travada não obedece ao volante.",
+      "dicaBolso": "ABS: roda não trava, carro obedece.",
+      "fonte": "BOSCH, Robert. Manual de Tecnologia Automotiva. São Paulo: Blucher, 2005.",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Nos freios a ar de caminhões e ônibus, a água acumulada nos reservatórios deve ser drenada porque:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "causa corrosão, ocupa o espaço do ar e prejudica a frenagem."
+        },
+        {
+          "letra": "B",
+          "texto": "resfria as lonas e evita a troca dos tambores e das catracas."
+        },
+        {
+          "letra": "C",
+          "texto": "passa ao tanque de combustível e provoca falhas no motor diesel."
+        },
+        {
+          "letra": "D",
+          "texto": "aumenta a pressão do ar e deixa o freio mais forte que o normal."
+        },
+        {
+          "letra": "E",
+          "texto": "lubrifica as válvulas e melhora a resposta do pedal do freio."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "O compressor puxa a umidade do ar, que se condensa nos reservatórios. A água corrói, reduz o volume de ar disponível e pode danificar válvulas. Ela não vai para o tanque nem melhora o freio.",
+      "aula": {
+        "titulo": "Freio a ar",
+        "texto": "O **compressor** enche os **reservatórios**, e a **válvula do pedal** libera ar para as **câmaras (cuícas)**. Muitos veículos têm **secador de ar**, mas a **drenagem dos reservatórios** segue na rotina. Só se movimenta o veículo com a **pressão de trabalho** atingida.",
+        "exemplos": [],
+        "atencao": "Nas cuícas de estacionamento, a mola freia quando falta ar: abrir essa peça sem trava é muito perigoso."
+      },
+      "dica": "O compressor aspira ar com umidade.",
+      "dicaBolso": "Drene os reservatórios do freio a ar.",
+      "fonte": "BOSCH, Robert. Manual de Tecnologia Automotiva. São Paulo: Blucher, 2005.",
+      "dificuldade": 3
+    },
+    {
+      "enunciado": "A função dos amortecedores na suspensão é:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "sustentar sozinhos todo o peso do veículo quando ele está carregado."
+        },
+        {
+          "letra": "B",
+          "texto": "controlar as oscilações das molas e manter os pneus em contato com o solo."
+        },
+        {
+          "letra": "C",
+          "texto": "transmitir a rotação da caixa de câmbio para as rodas de tração do carro."
+        },
+        {
+          "letra": "D",
+          "texto": "manter a pressão dos pneus estável durante as viagens em pista irregular."
+        },
+        {
+          "letra": "E",
+          "texto": "reduzir a rotação do motor quando o veículo passa em lombadas e buracos."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "A mola sustenta o peso e absorve o impacto, e o amortecedor freia o sobe e desce dela. Transmitir rotação é função da transmissão, e amortecedor não interfere no motor nem na calibragem.",
+      "aula": {
+        "titulo": "Mola e amortecedor",
+        "texto": "**Mola** sustenta e absorve; **amortecedor** controla. Amortecedor gasto causa **balanço, perda de contato do pneu com o chão, distância de frenagem maior e desgaste em ondas no pneu**. Vazamento de óleo no corpo da peça é sinal de troca, que se faz **aos pares**, por eixo.",
+        "exemplos": [],
+        "macete": "Mola segura, amortecedor acalma."
+      },
+      "dica": "Sem ele, o carro continuaria pulando depois do buraco.",
+      "dicaBolso": "Amortecedor freia a mola.",
+      "fonte": "BOSCH, Robert. Manual de Tecnologia Automotiva. São Paulo: Blucher, 2005.",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "O alinhamento da direção tem como objetivo:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "distribuir pequenos pesos no aro para eliminar a vibração da roda."
+        },
+        {
+          "letra": "B",
+          "texto": "completar o ar dos pneus conforme a tabela indicada pelo fabricante."
+        },
+        {
+          "letra": "C",
+          "texto": "ajustar os ângulos das rodas conforme a especificação do veículo."
+        },
+        {
+          "letra": "D",
+          "texto": "lubrificar as juntas do eixo cardã conforme a rodagem do veículo."
+        },
+        {
+          "letra": "E",
+          "texto": "trocar os pneus de posição para igualar o desgaste entre os eixos."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "Alinhar é ajustar a geometria: convergência, câmber e cáster. Colocar pesos no aro é balanceamento, trocar de posição é rodízio, e completar o ar é calibragem.",
+      "aula": {
+        "titulo": "Alinhamento, balanceamento e rodízio",
+        "texto": "**Alinhamento**: ângulos (**convergência, câmber, cáster**); falta dele faz o carro **puxar** e gastar o pneu de um lado. **Balanceamento**: distribuição de **peso** na roda; falta dele faz **vibrar**. **Rodízio**: troca de **posição** para igualar o desgaste.",
+        "exemplos": [],
+        "macete": "Alinha o ângulo, balanceia o peso, roda a posição."
+      },
+      "dica": "Pense em geometria.",
+      "dicaBolso": "Alinhamento ajusta ângulos.",
+      "fonte": "BOSCH, Robert. Manual de Tecnologia Automotiva. São Paulo: Blucher, 2005.",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "O volante vibra quando o veículo passa de certa velocidade, em pista lisa, e a vibração some em baixa velocidade. A causa mais provável é:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "bateria com pouca carga."
+        },
+        {
+          "letra": "B",
+          "texto": "embreagem com o disco gasto."
+        },
+        {
+          "letra": "C",
+          "texto": "filtro de óleo obstruído."
+        },
+        {
+          "letra": "D",
+          "texto": "roda dianteira desbalanceada."
+        },
+        {
+          "letra": "E",
+          "texto": "fluido de freio contaminado."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "Roda com peso mal distribuído gera vibração que aparece em determinada faixa de velocidade. O reparo é balancear. Bateria, óleo, embreagem e fluido não produzem esse sintoma no volante.",
+      "aula": {
+        "titulo": "Vibração no volante",
+        "texto": "**Vibra em velocidade**: **balanceamento**, aro torto ou pneu deformado. **Vibra só ao frear**: **disco empenado**. **Puxa para um lado**: **alinhamento**, calibragem desigual ou freio agarrado.",
+        "exemplos": [],
+        "macete": "Vibrou rodando, balanceie; vibrou freando, olhe o disco."
+      },
+      "dica": "Um peso fora do lugar faz a roda sacudir ao girar depressa.",
+      "dicaBolso": "Vibra em velocidade: balanceamento.",
+      "fonte": "BOSCH, Robert. Manual de Tecnologia Automotiva. São Paulo: Blucher, 2005.",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Um pneu que roda com pressão abaixo da recomendada apresenta desgaste maior:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "na parte interna, junto ao talão."
+        },
+        {
+          "letra": "B",
+          "texto": "no centro da banda de rodagem."
+        },
+        {
+          "letra": "C",
+          "texto": "em um só lado da banda de rodagem."
+        },
+        {
+          "letra": "D",
+          "texto": "em um único ponto da circunferência."
+        },
+        {
+          "letra": "E",
+          "texto": "nos dois ombros (laterais) da banda de rodagem."
+        }
+      ],
+      "gabarito": "E",
+      "explicacao": "Com pouca pressão, o pneu se apoia mais nas laterais e gasta os ombros. O excesso de pressão gasta o centro, o desalinhamento gasta um lado só, e uma freada com roda travada gasta um ponto.",
+      "aula": {
+        "titulo": "Lendo o desgaste do pneu",
+        "texto": "**Dois ombros**: **pressão baixa**. **Centro**: **pressão alta**. **Um lado só**: **desalinhamento**. **Escamas ou ondas**: **amortecedor ou balanceamento**. Pressão baixa ainda **aquece o pneu**, aumenta o **consumo** e pode causar **estouro**.",
+        "exemplos": [],
+        "macete": "Murcho gasta a borda; cheio demais gasta o meio."
+      },
+      "dica": "Imagine o pneu murcho: que parte toca mais o chão?",
+      "dicaBolso": "Pouco ar, ombro gasto.",
+      "fonte": "BOSCH, Robert. Manual de Tecnologia Automotiva. São Paulo: Blucher, 2005.",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "A calibragem dos pneus deve ser feita, de preferência:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "com os pneus frios e na mesma pressão para qualquer veículo."
+        },
+        {
+          "letra": "B",
+          "texto": "com os pneus suspensos e na pressão que o motorista preferir."
+        },
+        {
+          "letra": "C",
+          "texto": "com os pneus frios e na pressão indicada no manual do veículo."
+        },
+        {
+          "letra": "D",
+          "texto": "com os pneus quentes, logo depois de uma longa viagem na estrada."
+        },
+        {
+          "letra": "E",
+          "texto": "com os pneus quentes e na pressão máxima gravada na lateral."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "O calor aumenta a pressão e engana a leitura, por isso se mede a frio. O valor correto é o do fabricante do veículo, que muda com a carga. O número gravado na lateral é o limite do pneu, não a recomendação.",
+      "aula": {
+        "titulo": "Calibragem",
+        "texto": "Calibre **a frio** (veículo parado ou que rodou pouco), **toda semana ou quinzena**, com o valor do **manual** para **vazio ou carregado**. Não esqueça o **estepe**. Nunca **esvazie pneu quente** para baixar a pressão.",
+        "exemplos": []
+      },
+      "dica": "O ar quente se expande.",
+      "dicaBolso": "Pneu frio, pressão do manual.",
+      "fonte": "BOSCH, Robert. Manual de Tecnologia Automotiva. São Paulo: Blucher, 2005.",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "De acordo com a regra do Contran, é proibido circular com pneu de automóvel cuja profundidade dos sulcos seja inferior a:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "0,5 mm."
+        },
+        {
+          "letra": "B",
+          "texto": "1,0 mm."
+        },
+        {
+          "letra": "C",
+          "texto": "1,6 mm."
+        },
+        {
+          "letra": "D",
+          "texto": "3,0 mm."
+        },
+        {
+          "letra": "E",
+          "texto": "5,0 mm."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "O limite é de 1,6 mm, indicado pelas saliências TWI no fundo dos sulcos. Quando a banda de rodagem se iguala a elas, o pneu precisa ser trocado. Valores de 3 mm ou mais ainda são permitidos.",
+      "aula": {
+        "titulo": "TWI",
+        "texto": "**TWI** (tread wear indicator) é o **indicador de desgaste**: pequenas barras dentro do sulco com **1,6 mm** de altura. Borracha no nível da barra: **pneu no fim**. Pneu liso perde aderência na chuva e favorece a **aquaplanagem**.",
+        "exemplos": [],
+        "macete": "TWI encostou, pneu acabou."
+      },
+      "dica": "É pouco mais de um milímetro e meio.",
+      "dicaBolso": "Sulco mínimo: 1,6 mm.",
+      "fonte": "Resolução Contran nº 913/2022, art. 4º (gov.br/transportes).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Na lateral de um pneu está gravado 175/70 R13. O número 70 indica que:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "o diâmetro interno do aro é de 70 centímetros."
+        },
+        {
+          "letra": "B",
+          "texto": "a velocidade máxima permitida é de 70 km/h."
+        },
+        {
+          "letra": "C",
+          "texto": "a carga máxima por pneu é de 70 quilogramas."
+        },
+        {
+          "letra": "D",
+          "texto": "a largura da banda de rodagem é de 70 milímetros."
+        },
+        {
+          "letra": "E",
+          "texto": "a altura da lateral equivale a 70% da largura do pneu."
+        }
+      ],
+      "gabarito": "E",
+      "explicacao": "Em 175/70 R13, a largura é de 175 mm, a altura do flanco é 70% dessa largura, R é a construção radial e 13 é o diâmetro do aro em polegadas. Carga e velocidade aparecem em outro código, como 82T.",
+      "aula": {
+        "titulo": "Medida do pneu",
+        "texto": "**175**: largura em **milímetros**. **70**: **perfil**, altura da lateral em **porcentagem** da largura. **R**: construção **radial**. **13**: aro em **polegadas**. O código seguinte, como **82T**, traz o **índice de carga** e o de **velocidade**.",
+        "exemplos": [
+          "175 mm x 0,70 = 122,5 mm de altura lateral."
+        ]
+      },
+      "dica": "É uma porcentagem, ligada ao número anterior.",
+      "dicaBolso": "Largura / perfil / aro.",
+      "fonte": "BOSCH, Robert. Manual de Tecnologia Automotiva. São Paulo: Blucher, 2005.",
+      "dificuldade": 3
+    },
+    {
+      "enunciado": "Ao encher um pneu de caminhão montado em roda com anel de aço, a medida de segurança indispensável é:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "colocar o conjunto em gaiola de proteção e ficar fora da linha de projeção."
+        },
+        {
+          "letra": "B",
+          "texto": "segurar o anel com as mãos até que a pressão final seja atingida no calibrador."
+        },
+        {
+          "letra": "C",
+          "texto": "ficar de frente para o aro, para ver se o anel se encaixa durante o enchimento."
+        },
+        {
+          "letra": "D",
+          "texto": "bater no anel com martelo enquanto o ar entra, para corrigir o encaixe no aro."
+        },
+        {
+          "letra": "E",
+          "texto": "encher de uma só vez na pressão máxima, para o anel se assentar mais rápido."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "O anel mal encaixado pode ser lançado com força mortal. A gaiola contém a peça, e o trabalhador fica de lado, com mangueira longa. Segurar, bater ou ficar na frente do conjunto sob pressão expõe à projeção.",
+      "aula": {
+        "titulo": "Gaiola de enchimento",
+        "texto": "O enchimento é uma das tarefas **mais perigosas da borracharia**. Regra: **gaiola de segurança**, **mangueira com engate rápido e calibrador à distância**, enchimento **por etapas** e trabalhador **ao lado**, nunca em frente. Antes, conferir **aro, anel e talão** limpos e sem trinca.",
+        "exemplos": [],
+        "atencao": "Anel mal encaixado: esvazie tudo antes de tocar."
+      },
+      "dica": "O anel pode virar um projétil.",
+      "dicaBolso": "Encher pneu pesado só na gaiola.",
+      "fonte": "NR-12 (gov.br/trabalho-e-emprego); Telecurso 2000 Profissionalizante, Mecânica: Manutenção (Fundação Roberto Marinho e FIESP).",
+      "dificuldade": 3
+    },
+    {
+      "enunciado": "A função da embreagem é:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "frear o veículo quando o motorista reduz a marcha em uma descida."
+        },
+        {
+          "letra": "B",
+          "texto": "dividir a força entre as rodas do mesmo eixo quando o carro faz a curva."
+        },
+        {
+          "letra": "C",
+          "texto": "aumentar a rotação do motor quando o veículo sobe uma ladeira longa."
+        },
+        {
+          "letra": "D",
+          "texto": "ligar e desligar a transmissão de força do motor para a caixa de câmbio."
+        },
+        {
+          "letra": "E",
+          "texto": "manter a mesma rotação nas quatro rodas em qualquer tipo de terreno."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "A embreagem une ou separa motor e câmbio para permitir a partida e a troca de marchas. Dividir a força entre as rodas em curva é função do diferencial, e ela não aumenta a rotação do motor.",
+      "aula": {
+        "titulo": "Embreagem",
+        "texto": "O conjunto tem **platô, disco e rolamento**. **Pedal solto**: o platô aperta o disco contra o **volante do motor** e a força passa. **Pedal pisado**: o disco se solta e a força é cortada. Descansar o pé no pedal **gasta o conjunto**.",
+        "exemplos": [],
+        "macete": "Pisou, soltou o motor; soltou, prendeu."
+      },
+      "dica": "Qual pedal se pisa para trocar de marcha?",
+      "dicaBolso": "Embreagem liga e desliga motor e câmbio.",
+      "fonte": "BOSCH, Robert. Manual de Tecnologia Automotiva. São Paulo: Blucher, 2005.",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Ao acelerar em uma subida, a rotação do motor aumenta, mas o veículo não ganha velocidade. Isso indica:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "bateria fraca, por defeito nas placas ou falta de água destilada."
+        },
+        {
+          "letra": "B",
+          "texto": "embreagem patinando, por desgaste do disco ou falta de regulagem."
+        },
+        {
+          "letra": "C",
+          "texto": "direção dura, por falta de fluido ou desgaste da bomba hidráulica."
+        },
+        {
+          "letra": "D",
+          "texto": "radiador entupido, por ferrugem ou falta de aditivo no sistema."
+        },
+        {
+          "letra": "E",
+          "texto": "freio sem fluido, por vazamento na pinça ou no cilindro mestre."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O disco gasto escorrega entre o volante e o platô, e a força do motor não chega às rodas. Os demais defeitos têm sintomas próprios: dificuldade na partida, pedal baixo, superaquecimento e volante pesado.",
+      "aula": {
+        "titulo": "Embreagem patinando",
+        "texto": "Sintomas: **motor acelera e o carro não**, **cheiro de queimado** e consumo maior. Causas: **disco gasto, platô fraco, óleo no disco ou pedal sem folga**. O problema contrário, **marcha que arranha** ao engatar, sugere embreagem que **não desacopla** por completo.",
+        "exemplos": [],
+        "macete": "Motor sobe, carro não: patinou."
+      },
+      "dica": "A força do motor está se perdendo pelo caminho.",
+      "dicaBolso": "Gira e não anda: embreagem patinando.",
+      "fonte": "BOSCH, Robert. Manual de Tecnologia Automotiva. São Paulo: Blucher, 2005.",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "O diferencial permite que, em uma curva:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "a roda interna gire mais rápido que a roda externa do mesmo eixo."
+        },
+        {
+          "letra": "B",
+          "texto": "a roda externa gire mais rápido que a roda interna do mesmo eixo."
+        },
+        {
+          "letra": "C",
+          "texto": "o motor reduza a rotação de forma automática para evitar a derrapagem."
+        },
+        {
+          "letra": "D",
+          "texto": "as duas rodas do eixo girem sempre na mesma rotação e força."
+        },
+        {
+          "letra": "E",
+          "texto": "a caixa de câmbio troque a marcha sem o uso do pedal da embreagem."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "Na curva, a roda de fora percorre um caminho maior e precisa girar mais. O diferencial divide o movimento e permite essa diferença. Com rodas presas na mesma rotação, uma delas arrastaria.",
+      "aula": {
+        "titulo": "Diferencial",
+        "texto": "O **diferencial** faz duas coisas: **reduz a rotação** e aumenta o torque (coroa e pinhão) e deixa as rodas do eixo **girarem em velocidades diferentes**. Máquinas e caminhões podem ter **bloqueio do diferencial**, usado só em piso escorregadio, em baixa velocidade e em linha reta.",
+        "exemplos": [],
+        "atencao": "Curva em piso firme com o bloqueio ligado quebra peças."
+      },
+      "dica": "Qual das duas rodas faz o caminho mais longo?",
+      "dicaBolso": "Na curva, a roda de fora gira mais.",
+      "fonte": "BOSCH, Robert. Manual de Tecnologia Automotiva. São Paulo: Blucher, 2005.",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "O eixo cardã tem a função de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "levar a força do pedal de freio às pinças das rodas."
+        },
+        {
+          "letra": "B",
+          "texto": "levar a corrente da bateria ao motor de partida."
+        },
+        {
+          "letra": "C",
+          "texto": "levar o óleo do cárter às bronzinas do virabrequim."
+        },
+        {
+          "letra": "D",
+          "texto": "levar o giro do volante às rodas dianteiras do carro."
+        },
+        {
+          "letra": "E",
+          "texto": "levar a rotação da caixa de câmbio ao diferencial."
+        }
+      ],
+      "gabarito": "E",
+      "explicacao": "O cardã é o eixo longo, com cruzetas, que une o câmbio ao diferencial traseiro em caminhões e em veículos de tração traseira. Óleo, freio, direção e eletricidade usam outros caminhos.",
+      "aula": {
+        "titulo": "Cardã e cruzetas",
+        "texto": "O **cardã** transmite rotação a distância e as **cruzetas (juntas universais)** permitem trabalhar com **ângulo variável**, pois a suspensão sobe e desce. Precisa de **graxa** nas cruzetas. **Estalo ao arrancar** e **vibração** indicam cruzeta gasta ou eixo desbalanceado.",
+        "exemplos": [],
+        "atencao": "Nunca lubrifique ou se aproxime do cardã com ele girando."
+      },
+      "dica": "É aquele eixo comprido visto por baixo do caminhão.",
+      "dicaBolso": "Cardã: câmbio até o diferencial.",
+      "fonte": "BOSCH, Robert. Manual de Tecnologia Automotiva. São Paulo: Blucher, 2005; Telecurso 2000 Profissionalizante, Mecânica: Elementos de Máquinas (Fundação Roberto Marinho e FIESP).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "O conversor de torque, presente em muitas transmissões automáticas e máquinas pesadas, substitui:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "a embreagem de disco, transmitindo a força por meio de fluido."
+        },
+        {
+          "letra": "B",
+          "texto": "o radiador, resfriando o óleo que circula pela transmissão."
+        },
+        {
+          "letra": "C",
+          "texto": "a bomba hidráulica, pressurizando o óleo dos cilindros da lança."
+        },
+        {
+          "letra": "D",
+          "texto": "o diferencial, dividindo a força entre as rodas do mesmo eixo."
+        },
+        {
+          "letra": "E",
+          "texto": "o alternador, gerando energia para as válvulas do câmbio."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "No conversor, uma turbina é movida pelo óleo lançado pela bomba ligada ao motor, sem contato de disco na arrancada. Ele ainda multiplica o torque na saída. As outras peças continuam a existir na máquina.",
+      "aula": {
+        "titulo": "Conversor de torque",
+        "texto": "Três partes em banho de óleo: **impulsor (bomba)**, ligado ao motor; **turbina**, ligada ao câmbio; **estator**, que redireciona o óleo e **multiplica o torque**. Permite parar engrenado sem apagar o motor. Exige **nível e tipo de óleo** corretos.",
+        "exemplos": []
+      },
+      "dica": "A ligação entre motor e câmbio é feita por óleo.",
+      "dicaBolso": "Conversor: embreagem de fluido.",
+      "fonte": "BOSCH, Robert. Manual de Tecnologia Automotiva. São Paulo: Blucher, 2005.",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Na direção hidráulica, a bomba serve para:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "travar o volante quando o veículo está parado e com o motor desligado."
+        },
+        {
+          "letra": "B",
+          "texto": "enviar água do radiador para resfriar a coluna e a caixa de direção."
+        },
+        {
+          "letra": "C",
+          "texto": "aumentar a velocidade das rodas dianteiras quando o volante é girado."
+        },
+        {
+          "letra": "D",
+          "texto": "gerar a pressão do fluido que reduz o esforço do motorista no volante."
+        },
+        {
+          "letra": "E",
+          "texto": "manter o alinhamento das rodas depois de uma batida contra a guia."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "A bomba pressuriza o fluido, e essa pressão ajuda a mover a caixa de direção. Ela não altera velocidade nem ângulos, e o travamento do volante é feito pela trava mecânica da chave.",
+      "aula": {
+        "titulo": "Direção hidráulica",
+        "texto": "A **bomba**, movida pela **correia** ou por motor elétrico, manda fluido para a **caixa de direção**. **Volante pesado e ruído ao esterçar** indicam **nível baixo, correia frouxa ou bomba gasta**. Não segure o volante no **fim do curso** por muito tempo.",
+        "exemplos": [],
+        "atencao": "Sem a assistência, a direção funciona, só que bem mais pesada."
+      },
+      "dica": "O que deixa o volante leve?",
+      "dicaBolso": "Bomba dá pressão, volante fica leve.",
+      "fonte": "BOSCH, Robert. Manual de Tecnologia Automotiva. São Paulo: Blucher, 2005.",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Em um sistema hidráulico de máquina, a válvula de alívio tem a função de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "sugar o óleo do reservatório, enviando-o para os cilindros."
+        },
+        {
+          "letra": "B",
+          "texto": "inverter o movimento do cilindro, mudando o lado do óleo."
+        },
+        {
+          "letra": "C",
+          "texto": "filtrar o óleo, retendo as partículas de metal do sistema."
+        },
+        {
+          "letra": "D",
+          "texto": "resfriar o óleo, trocando o calor com o ar do ambiente."
+        },
+        {
+          "letra": "E",
+          "texto": "limitar a pressão máxima, desviando óleo ao reservatório."
+        }
+      ],
+      "gabarito": "E",
+      "explicacao": "A válvula de alívio protege bomba, mangueiras e cilindros contra sobrepressão. Filtrar é do filtro, resfriar é do trocador de calor, inverter o movimento é da válvula direcional, e sugar é da bomba.",
+      "aula": {
+        "titulo": "Componentes hidráulicos",
+        "texto": "**Reservatório** guarda; **bomba** gera vazão; **válvula direcional** escolhe o caminho; **válvula de alívio** limita a pressão; **cilindro** faz movimento reto; **motor hidráulico** faz giro; **filtro** limpa. Aumentar a regulagem do alívio para \"dar força\" **estoura mangueiras**.",
+        "exemplos": [],
+        "macete": "Passou da pressão, o alívio abre."
+      },
+      "dica": "O nome fala em tirar o excesso.",
+      "dicaBolso": "Alívio limita a pressão.",
+      "fonte": "Telecurso 2000 Profissionalizante, Mecânica: Manutenção (Fundação Roberto Marinho e FIESP).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Em uma retroescavadeira, o componente que transforma a pressão do óleo em movimento reto da lança é:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "a bomba hidráulica."
+        },
+        {
+          "letra": "B",
+          "texto": "a válvula de alívio."
+        },
+        {
+          "letra": "C",
+          "texto": "o cilindro hidráulico."
+        },
+        {
+          "letra": "D",
+          "texto": "o filtro de retorno."
+        },
+        {
+          "letra": "E",
+          "texto": "o reservatório de óleo."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "O óleo entra no cilindro e empurra o êmbolo e a haste, em movimento linear. A bomba gera a vazão, o filtro limpa, o reservatório armazena, e a válvula de alívio protege o circuito.",
+      "aula": {
+        "titulo": "Cilindro hidráulico",
+        "texto": "O **cilindro** tem **camisa, êmbolo, haste e vedações**. Óleo de um lado **estende** a haste; do outro, **recolhe**. **Haste riscada** estraga a vedação e causa vazamento. Lança que **desce sozinha** sugere vedação interna ou válvula com fuga.",
+        "exemplos": []
+      },
+      "dica": "É a peça com a haste brilhante que entra e sai.",
+      "dicaBolso": "Pressão vira força no cilindro.",
+      "fonte": "Telecurso 2000 Profissionalizante, Mecânica: Manutenção (Fundação Roberto Marinho e FIESP).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Um cilindro hidráulico tem êmbolo com área de 50 cm² e recebe óleo à pressão de 100 kgf/cm². Sem considerar perdas, a força produzida é de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "50 kgf."
+        },
+        {
+          "letra": "B",
+          "texto": "150 kgf."
+        },
+        {
+          "letra": "C",
+          "texto": "500 kgf."
+        },
+        {
+          "letra": "D",
+          "texto": "5.000 kgf."
+        },
+        {
+          "letra": "E",
+          "texto": "50.000 kgf."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "Força é pressão vezes área: 100 x 50 = 5.000 kgf. Somar os valores dá 150, o que não tem sentido físico, e os outros resultados vêm de erro na casa decimal.",
+      "aula": {
+        "titulo": "Pressão, força e área",
+        "texto": "**F = P x A**. Com a mesma pressão, **êmbolo maior faz mais força**, porém anda mais devagar. A **velocidade** do cilindro depende da **vazão** da bomba, e a **força** depende da **pressão** e da área.",
+        "exemplos": [
+          "100 kgf/cm² x 50 cm² = 5.000 kgf."
+        ],
+        "macete": "Pressão dá força; vazão dá velocidade."
+      },
+      "dica": "Multiplique os dois valores.",
+      "dicaBolso": "Força = pressão x área.",
+      "fonte": "Telecurso 2000 Profissionalizante, Mecânica: Manutenção (Fundação Roberto Marinho e FIESP).",
+      "dificuldade": 3
+    },
+    {
+      "enunciado": "Para procurar vazamento em uma mangueira hidráulica sob pressão, o mecânico deve:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "passar um pedaço de papelão junto à linha, com luvas e óculos."
+        },
+        {
+          "letra": "B",
+          "texto": "aproximar o rosto da linha, para ouvir melhor o chiado do óleo."
+        },
+        {
+          "letra": "C",
+          "texto": "passar a mão sem luva ao longo da linha, para sentir o óleo."
+        },
+        {
+          "letra": "D",
+          "texto": "acender um isqueiro junto à linha, para iluminar o ponto úmido."
+        },
+        {
+          "letra": "E",
+          "texto": "apertar as conexões com o sistema ligado, até a mancha sumir."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "O jato fino de óleo sob alta pressão pode perfurar a pele e injetar óleo no tecido, o que é urgência médica. O papelão mostra o vazamento sem expor o corpo. Chama perto de óleo e aperto com pressão são perigosos.",
+      "aula": {
+        "titulo": "Vazamento sob pressão",
+        "texto": "Um furo quase invisível lança óleo com força para **atravessar luva e pele**. Use **papelão ou madeira**, com **óculos e luvas**. Para reparar: **baixar os implementos ao solo, desligar o motor e aliviar a pressão** antes de soltar qualquer conexão.",
+        "exemplos": [],
+        "atencao": "Óleo injetado na pele: hospital na hora, mesmo sem dor."
+      },
+      "dica": "Nada do corpo deve ficar no caminho do jato.",
+      "dicaBolso": "Vazamento se procura com papelão.",
+      "fonte": "NR-12 (gov.br/trabalho-e-emprego); Telecurso 2000 Profissionalizante, Mecânica: Manutenção (Fundação Roberto Marinho e FIESP).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Antes de trabalhar embaixo de um veículo levantado com macaco hidráulico, é obrigatório:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "deixar o motor ligado, para que o macaco mantenha a pressão do óleo."
+        },
+        {
+          "letra": "B",
+          "texto": "apoiar o veículo em cavaletes adequados, em piso firme e nivelado."
+        },
+        {
+          "letra": "C",
+          "texto": "confiar no macaco, desde que ele seja novo e de boa marca."
+        },
+        {
+          "letra": "D",
+          "texto": "apoiar o veículo em tijolos empilhados, em piso firme e nivelado."
+        },
+        {
+          "letra": "E",
+          "texto": "pedir a um colega que segure a alavanca do macaco durante o serviço."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O macaco serve para levantar, não para sustentar; ele pode perder pressão e descer. Os cavaletes seguram a carga. Tijolo se parte sem aviso, e uma pessoa não consegue segurar o veículo.",
+      "aula": {
+        "titulo": "Macaco levanta, cavalete sustenta",
+        "texto": "Passos: **piso plano e firme**, **calços nas rodas** que ficam no chão, **freio de estacionamento**, levantar no **ponto indicado** e apoiar em **cavaletes** com **capacidade** suficiente. Antes de entrar embaixo, **balance de leve** para testar a estabilidade.",
+        "exemplos": [],
+        "macete": "Macaco sobe, cavalete segura."
+      },
+      "dica": "O óleo do macaco pode vazar a qualquer momento.",
+      "dicaBolso": "Nunca embaixo só com o macaco.",
+      "fonte": "NR-12 (gov.br/trabalho-e-emprego); Telecurso 2000 Profissionalizante, Mecânica: Manutenção (Fundação Roberto Marinho e FIESP).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "O instrumento usado para apertar parafusos com o valor de aperto determinado pelo fabricante é:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "o paquímetro."
+        },
+        {
+          "letra": "B",
+          "texto": "o multímetro."
+        },
+        {
+          "letra": "C",
+          "texto": "o micrômetro."
+        },
+        {
+          "letra": "D",
+          "texto": "o torquímetro."
+        },
+        {
+          "letra": "E",
+          "texto": "o manômetro."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "O torquímetro mede o torque, isto é, a força de giro aplicada ao parafuso. Paquímetro e micrômetro medem comprimento, manômetro mede pressão e multímetro mede grandezas elétricas.",
+      "aula": {
+        "titulo": "Torquímetro",
+        "texto": "**Torque = força x comprimento da alavanca**, em **N.m** ou **kgf.m**. Usa-se em **rodas, cabeçote, bielas e mancais**. Depois do uso, o torquímetro de estalo volta à **menor regulagem**. Não serve para **soltar** parafusos.",
+        "exemplos": [],
+        "atencao": "Aperto demais também é defeito: estica e quebra o parafuso."
+      },
+      "dica": "O começo do nome indica a grandeza medida.",
+      "dicaBolso": "Aperto certo: torquímetro.",
+      "fonte": "Telecurso 2000 Profissionalizante, Mecânica: Manutenção (Fundação Roberto Marinho e FIESP).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "O paquímetro é usado para medir:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "a tensão e a corrente nos circuitos elétricos do veículo."
+        },
+        {
+          "letra": "B",
+          "texto": "a temperatura da água no radiador e no bloco do motor."
+        },
+        {
+          "letra": "C",
+          "texto": "dimensões externas, internas e profundidade de peças."
+        },
+        {
+          "letra": "D",
+          "texto": "a rotação do motor em marcha lenta e em aceleração."
+        },
+        {
+          "letra": "E",
+          "texto": "a pressão do ar dentro dos pneus e dos reservatórios."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "Com os bicos, as orelhas e a haste, o paquímetro mede por fora, por dentro e em profundidade. Pressão se mede com manômetro, eletricidade com multímetro, rotação com tacômetro e temperatura com termômetro.",
+      "aula": {
+        "titulo": "Paquímetro",
+        "texto": "**Bicos**: medida **externa**. **Orelhas**: medida **interna**. **Haste**: **profundidade**. **Encosto**: ressaltos. A **escala fixa** dá os milímetros, e o **nônio** dá a fração. Resoluções comuns: **0,05 mm** e **0,02 mm**.",
+        "exemplos": []
+      },
+      "dica": "Ele tem bicos, orelhas e uma haste fina.",
+      "dicaBolso": "Paquímetro: fora, dentro e fundo.",
+      "fonte": "Telecurso 2000 Profissionalizante, Mecânica: Metrologia (Fundação Roberto Marinho e FIESP).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Em um paquímetro com nônio de 20 divisões, a escala fixa é graduada em milímetros. A resolução do instrumento é de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "0,01 mm."
+        },
+        {
+          "letra": "B",
+          "texto": "0,02 mm."
+        },
+        {
+          "letra": "C",
+          "texto": "0,05 mm."
+        },
+        {
+          "letra": "D",
+          "texto": "0,10 mm."
+        },
+        {
+          "letra": "E",
+          "texto": "0,20 mm."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "A resolução é a menor divisão da escala fixa dividida pelo número de divisões do nônio: 1 ÷ 20 = 0,05 mm. Com 50 divisões, seria 0,02 mm, e com 10 divisões, 0,10 mm.",
+      "aula": {
+        "titulo": "Resolução do paquímetro",
+        "texto": "**Resolução = menor divisão da escala fixa ÷ número de divisões do nônio**. **10 divisões: 0,1 mm**; **20 divisões: 0,05 mm**; **50 divisões: 0,02 mm**. É a menor diferença que o instrumento consegue mostrar.",
+        "exemplos": [
+          "1 mm ÷ 20 = 0,05 mm."
+        ]
+      },
+      "dica": "Divida 1 mm pelas divisões do nônio.",
+      "dicaBolso": "Nônio de 20: cinco centésimos.",
+      "fonte": "Telecurso 2000 Profissionalizante, Mecânica: Metrologia (Fundação Roberto Marinho e FIESP).",
+      "dificuldade": 3
+    },
+    {
+      "enunciado": "Na leitura de um paquímetro de 0,05 mm, o zero do nônio passou de 24 mm, e o sétimo traço do nônio coincide com um traço da escala fixa. A medida é de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "24,07 mm."
+        },
+        {
+          "letra": "B",
+          "texto": "24,35 mm."
+        },
+        {
+          "letra": "C",
+          "texto": "24,70 mm."
+        },
+        {
+          "letra": "D",
+          "texto": "31,00 mm."
+        },
+        {
+          "letra": "E",
+          "texto": "31,05 mm."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "Lê-se 24 mm na escala fixa e soma-se 7 x 0,05 = 0,35 mm do nônio: 24,35 mm. O erro comum é usar o 7 direto como centésimo ou como décimo, ou somá-lo aos milímetros.",
+      "aula": {
+        "titulo": "Lendo o paquímetro",
+        "texto": "**1)** Milímetros inteiros **à esquerda do zero do nônio**. **2)** Qual traço do nônio **coincide**. **3)** Traço x **resolução**. **4)** **Some**. Olhe de frente, para evitar o erro de paralaxe.",
+        "exemplos": [
+          "24 + (7 x 0,05) = 24,35 mm."
+        ],
+        "atencao": "Nos nônios comuns, os números gravados já indicam décimos: confira se contou traços ou números."
+      },
+      "dica": "Multiplique o traço pela resolução.",
+      "dicaBolso": "Inteiro + traço x resolução.",
+      "fonte": "Telecurso 2000 Profissionalizante, Mecânica: Metrologia (Fundação Roberto Marinho e FIESP).",
+      "dificuldade": 3
+    },
+    {
+      "enunciado": "Para medir o diâmetro de um moente do virabrequim com precisão de centésimo de milímetro, o instrumento mais indicado é:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "a trena de aço."
+        },
+        {
+          "letra": "B",
+          "texto": "o esquadro de precisão."
+        },
+        {
+          "letra": "C",
+          "texto": "a régua graduada."
+        },
+        {
+          "letra": "D",
+          "texto": "o calibrador de folga."
+        },
+        {
+          "letra": "E",
+          "texto": "o micrômetro externo."
+        }
+      ],
+      "gabarito": "E",
+      "explicacao": "O micrômetro externo lê centésimos de milímetro e é o indicado para eixos. Trena e régua só chegam perto do milímetro, o calibrador de folga mede espaços entre peças, e o esquadro confere ângulos.",
+      "aula": {
+        "titulo": "Escolha do instrumento",
+        "texto": "**Micrômetro externo**: diâmetro de eixos, com **0,01 mm**. **Relógio comparador**: empenamento e folga axial. **Súbito**: diâmetro interno do cilindro. **Calibrador de lâminas**: folga de válvulas e de anéis. A medida é feita com a peça **limpa e em temperatura ambiente**.",
+        "exemplos": []
+      },
+      "dica": "Precisão de centésimo pede um instrumento de rosca fina.",
+      "dicaBolso": "Eixo em centésimos: micrômetro.",
+      "fonte": "Telecurso 2000 Profissionalizante, Mecânica: Metrologia (Fundação Roberto Marinho e FIESP).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Para verificar o empenamento de um disco de freio montado, usa-se:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "o relógio comparador com base magnética."
+        },
+        {
+          "letra": "B",
+          "texto": "o manômetro com adaptador de rosca fina."
+        },
+        {
+          "letra": "C",
+          "texto": "o densímetro com bulbo de borracha."
+        },
+        {
+          "letra": "D",
+          "texto": "a caneta de polaridade com garra."
+        },
+        {
+          "letra": "E",
+          "texto": "a chave de torque com soquete longo."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "O relógio comparador mostra a variação da face enquanto o disco gira. Manômetro mede pressão, densímetro mede a solução da bateria, chave de torque controla aperto, e caneta de polaridade identifica positivo e negativo.",
+      "aula": {
+        "titulo": "Relógio comparador",
+        "texto": "Fixa-se a **base magnética** em ponto firme, encosta-se a **ponta apalpadora** na face do disco, **zera-se** e gira-se a roda. A diferença entre a maior e a menor leitura é o **empeno**, que se compara com o **limite do manual**. Serve também para **folga axial** do virabrequim.",
+        "exemplos": []
+      },
+      "dica": "Ele mostra em um ponteiro a diferença enquanto a peça gira.",
+      "dicaBolso": "Empenamento: relógio comparador.",
+      "fonte": "Telecurso 2000 Profissionalizante, Mecânica: Metrologia (Fundação Roberto Marinho e FIESP).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Para soltar uma porca sextavada muito apertada sem danificar os cantos, a ferramenta mais indicada é:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "a chave estrela ou o soquete da medida exata."
+        },
+        {
+          "letra": "B",
+          "texto": "o alicate universal com cabo de borracha."
+        },
+        {
+          "letra": "C",
+          "texto": "o alicate de bico com as pontas finas."
+        },
+        {
+          "letra": "D",
+          "texto": "a talhadeira batida com martelo de bola."
+        },
+        {
+          "letra": "E",
+          "texto": "a chave de boca um número maior que a porca."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "Chave estrela e soquete abraçam todos os lados e distribuem o esforço. Alicate e chave folgada escorregam e arredondam os cantos, além de ferir a mão. Talhadeira é último recurso e inutiliza a porca.",
+      "aula": {
+        "titulo": "Chave certa",
+        "texto": "**Estrela e soquete**: melhor apoio, para **soltar e dar o aperto final**. **Chave de boca (fixa)**: mais rápida, para aproximar. **Combinada**: uma ponta de cada. Puxe a chave **em sua direção**, com apoio firme, e não use **cano** para aumentar o cabo.",
+        "exemplos": []
+      },
+      "dica": "Quanto mais lados da porca apoiados, melhor.",
+      "dicaBolso": "Porca dura: estrela ou soquete.",
+      "fonte": "Telecurso 2000 Profissionalizante, Mecânica: Manutenção (Fundação Roberto Marinho e FIESP).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Manutenção preventiva é aquela feita:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "uma única vez, na entrega da máquina, durante a garantia."
+        },
+        {
+          "letra": "B",
+          "texto": "depois da quebra, para que a máquina volte logo a funcionar."
+        },
+        {
+          "letra": "C",
+          "texto": "só quando o operador reclama de barulho ou de perda de força."
+        },
+        {
+          "letra": "D",
+          "texto": "no fim da vida útil, para decidir se a máquina irá a leilão."
+        },
+        {
+          "letra": "E",
+          "texto": "de forma planejada, em intervalos definidos, para evitar a falha."
+        }
+      ],
+      "gabarito": "E",
+      "explicacao": "A preventiva segue plano por tempo, quilometragem ou horas e troca o item antes que ele falhe. Agir depois da quebra é manutenção corretiva. Esperar o sintoma ou a venda não é prevenir.",
+      "aula": {
+        "titulo": "Tipos de manutenção",
+        "texto": "**Corretiva**: depois da falha. **Preventiva**: por **intervalo programado** (km, horas, tempo). **Preditiva**: pelo **acompanhamento da condição** (análise de óleo, vibração, temperatura), para trocar na hora certa. A corretiva de emergência é a **mais cara**.",
+        "exemplos": [],
+        "macete": "Preventiva olha o calendário; preditiva olha os sinais."
+      },
+      "dica": "Prevenir é agir antes.",
+      "dicaBolso": "Antes da quebra, em data marcada.",
+      "fonte": "ABNT NBR 5462 (Confiabilidade e mantenabilidade); Telecurso 2000 Profissionalizante, Mecânica: Manutenção (Fundação Roberto Marinho e FIESP).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "A análise periódica de amostras do óleo do motor, para descobrir o desgaste interno e programar o reparo, é exemplo de manutenção:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "de ocasião."
+        },
+        {
+          "letra": "B",
+          "texto": "emergencial."
+        },
+        {
+          "letra": "C",
+          "texto": "estética."
+        },
+        {
+          "letra": "D",
+          "texto": "preditiva."
+        },
+        {
+          "letra": "E",
+          "texto": "corretiva."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "A preditiva acompanha sinais da condição da máquina, como metais no óleo, vibração e temperatura, para prever a falha. A corretiva espera a quebra, e trocar em intervalos fixos seria preventiva.",
+      "aula": {
+        "titulo": "Manutenção preditiva",
+        "texto": "O nome vem de **predizer**. Ferramentas: **análise de óleo** (ferro, cobre, silício), **vibração**, **termografia** e **ruído**. Ferro alto sugere desgaste de cilindro ou virabrequim; **silício** indica **poeira** passando pelo filtro de ar.",
+        "exemplos": []
+      },
+      "dica": "A amostra ajuda a prever o futuro da máquina.",
+      "dicaBolso": "Mediu o sinal, previu a falha: preditiva.",
+      "fonte": "ABNT NBR 5462 (Confiabilidade e mantenabilidade); Telecurso 2000 Profissionalizante, Mecânica: Manutenção (Fundação Roberto Marinho e FIESP).",
+      "dificuldade": 3
+    },
+    {
+      "enunciado": "Em máquinas pesadas e tratores, o plano de manutenção é controlado principalmente:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "pelo número de operadores que usaram a máquina."
+        },
+        {
+          "letra": "B",
+          "texto": "pelas horas trabalhadas, lidas no horímetro."
+        },
+        {
+          "letra": "C",
+          "texto": "pela cor da pintura, vista a cada fim de semana."
+        },
+        {
+          "letra": "D",
+          "texto": "pela quantidade de combustível que resta no tanque."
+        },
+        {
+          "letra": "E",
+          "texto": "pela distância percorrida, lida no hodômetro."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "A máquina trabalha muito tempo parada ou em baixa velocidade, então a hora de motor mostra melhor o uso. O hodômetro, que marca quilômetros, é próprio de carros e caminhões.",
+      "aula": {
+        "titulo": "Horímetro",
+        "texto": "O **horímetro** soma as **horas de motor**. Intervalos comuns de plano: **diário (10 h), 50, 250, 500, 1.000 e 2.000 horas**, sempre conforme o manual. O registro vai para a **ficha da máquina**, com data, hora, serviço e peças.",
+        "exemplos": [],
+        "macete": "Carro conta quilômetro; máquina conta hora."
+      },
+      "dica": "Pense em uma escavadeira que trabalha sem sair do lugar.",
+      "dicaBolso": "Máquina: horas no horímetro.",
+      "fonte": "Telecurso 2000 Profissionalizante, Mecânica: Manutenção (Fundação Roberto Marinho e FIESP).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "A inspeção diária antes de ligar a máquina deve incluir:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "desmontagem do motor, troca dos anéis e retífica do virabrequim."
+        },
+        {
+          "letra": "B",
+          "texto": "teste de velocidade máxima, frenagem brusca e curva em alta rotação."
+        },
+        {
+          "letra": "C",
+          "texto": "troca dos filtros, do óleo do motor e do líquido do radiador."
+        },
+        {
+          "letra": "D",
+          "texto": "pintura da cabine, polimento da lataria e troca do banco do operador."
+        },
+        {
+          "letra": "E",
+          "texto": "níveis de óleo e de água, vazamentos, pneus ou esteiras e iluminação."
+        }
+      ],
+      "gabarito": "E",
+      "explicacao": "A inspeção diária é rápida e visual: níveis, vazamentos, rodagem, luzes, freios e itens de segurança. Desmontagem e troca de filtros seguem o plano por horas, e teste brusco não é inspeção.",
+      "aula": {
+        "titulo": "Inspeção diária",
+        "texto": "Roteiro de **volta completa na máquina**: **óleo do motor, água, combustível e óleo hidráulico; vazamentos; pneus ou esteiras; mangueiras; luzes, buzina e alarme de ré; freio e cinto**. Defeito anotado e **comunicado**. Item de segurança com falha: **a máquina não opera**.",
+        "exemplos": []
+      },
+      "dica": "Faça em poucos minutos, só olhando e conferindo.",
+      "dicaBolso": "Antes de ligar, dê a volta na máquina.",
+      "fonte": "NR-12 (gov.br/trabalho-e-emprego); Telecurso 2000 Profissionalizante, Mecânica: Manutenção (Fundação Roberto Marinho e FIESP).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "A graxa é preferida ao óleo na lubrificação de pinos e buchas de uma pá carregadeira porque:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "escorre com facilidade e leva a sujeira para dentro do mancal."
+        },
+        {
+          "letra": "B",
+          "texto": "dispensa a reposição e dura por toda a vida útil da máquina."
+        },
+        {
+          "letra": "C",
+          "texto": "aumenta o atrito entre as peças e segura melhor a caçamba cheia."
+        },
+        {
+          "letra": "D",
+          "texto": "permanece no local e ajuda a impedir a entrada de poeira e água."
+        },
+        {
+          "letra": "E",
+          "texto": "evapora depois do uso e deixa a articulação limpa e bem seca."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "A graxa é um lubrificante consistente, que fica onde é aplicado e faz barreira contra contaminantes. Ela reduz o atrito e precisa ser reposta na frequência do plano, em geral até sair graxa limpa.",
+      "aula": {
+        "titulo": "Lubrificação com graxa",
+        "texto": "**Graxa = óleo + espessante** (sabão de lítio, cálcio etc.) + aditivos. Antes de engraxar, **limpe o pino graxeiro**, para não empurrar terra. Aplique até a **graxa velha sair**. A classificação **NLGI** indica a consistência; a **nº 2** é a mais comum.",
+        "exemplos": [],
+        "atencao": "Misturar graxas de sabões diferentes pode fazer as duas perderem a consistência."
+      },
+      "dica": "Ela é pastosa: o que isso traz de vantagem em local com terra?",
+      "dicaBolso": "Graxa fica no lugar e veda.",
+      "fonte": "Telecurso 2000 Profissionalizante, Mecânica: Manutenção (Fundação Roberto Marinho e FIESP).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "O filtro de ar de uma máquina que trabalha em local com muita poeira deve ser:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "inspecionado com mais frequência e trocado conforme o manual."
+        },
+        {
+          "letra": "B",
+          "texto": "batido contra o pneu até que a poeira mais grossa se solte."
+        },
+        {
+          "letra": "C",
+          "texto": "retirado, para que o motor receba maior quantidade de ar."
+        },
+        {
+          "letra": "D",
+          "texto": "lavado com gasolina e recolocado ainda úmido no lugar."
+        },
+        {
+          "letra": "E",
+          "texto": "mantido sem troca, porque a sujeira melhora a filtragem."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "Em ambiente com poeira, o filtro satura antes e precisa de mais inspeções. Trabalhar sem ele deixa entrar poeira, que desgasta anéis e cilindros. Bater ou lavar com solvente danifica o papel e abre passagem.",
+      "aula": {
+        "titulo": "Filtro de ar",
+        "texto": "A **poeira é abrasiva**: motor que aspira terra se gasta em pouco tempo. Muitas máquinas têm **indicador de restrição**, que avisa a hora de trocar, e **dois elementos**: o **primário** e o **de segurança**. O segundo **não se limpa**: só se troca.",
+        "exemplos": []
+      },
+      "dica": "Mais pó no ar, mais cuidado com a peça.",
+      "dicaBolso": "Muita poeira: revisão mais frequente.",
+      "fonte": "Telecurso 2000 Profissionalizante, Mecânica: Manutenção (Fundação Roberto Marinho e FIESP); VARELLA, C. A. A.; SANTOS, G. S. Noções Básicas de Motores Diesel. Seropédica: UFRRJ, 2010.",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Analise os cuidados com rolamentos.\nI. Na montagem por prensa, a força deve ser aplicada no anel que tem ajuste apertado.\nII. O rolamento novo deve ficar na embalagem até o momento da montagem.\nIII. Ruído e aquecimento em excesso são sinais de falha no rolamento.\nEstá correto o que se afirma em:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "I, apenas."
+        },
+        {
+          "letra": "B",
+          "texto": "III, apenas."
+        },
+        {
+          "letra": "C",
+          "texto": "I e II, apenas."
+        },
+        {
+          "letra": "D",
+          "texto": "II e III, apenas."
+        },
+        {
+          "letra": "E",
+          "texto": "I, II e III."
+        }
+      ],
+      "gabarito": "E",
+      "explicacao": "As três afirmativas estão certas. A força passada pelas esferas marca as pistas, a embalagem protege contra sujeira e umidade, e ruído, calor e folga denunciam falha.",
+      "aula": {
+        "titulo": "Rolamentos",
+        "texto": "**Montagem**: empurre o **anel interno** quando o ajuste apertado é **no eixo**, e o **externo** quando é **no furo**. **Nunca bata direto** no rolamento. Use a **graxa certa e na quantidade certa**: excesso também **aquece**.",
+        "exemplos": [],
+        "macete": "Aperte o anel que está justo."
+      },
+      "dica": "Nenhuma das três frases contraria o cuidado com a peça.",
+      "dicaBolso": "Força no anel justo, limpeza total.",
+      "fonte": "Telecurso 2000 Profissionalizante, Mecânica: Elementos de Máquinas (Fundação Roberto Marinho e FIESP); Telecurso 2000 Profissionalizante, Mecânica: Manutenção (Fundação Roberto Marinho e FIESP).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "A ordem de serviço, usada na oficina de uma frota, serve para:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "substituir a nota fiscal na compra de peças do fornecedor externo."
+        },
+        {
+          "letra": "B",
+          "texto": "informar ao público o consumo de combustível de cada motorista."
+        },
+        {
+          "letra": "C",
+          "texto": "registrar o defeito, o serviço feito, as peças usadas e o tempo gasto."
+        },
+        {
+          "letra": "D",
+          "texto": "dispensar a inspeção final do veículo depois de feito o conserto."
+        },
+        {
+          "letra": "E",
+          "texto": "autorizar o motorista a dirigir sem habilitação dentro do pátio."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "A ordem de serviço é o documento que abre, acompanha e encerra o trabalho e alimenta o histórico do veículo. Ela não substitui nota fiscal, habilitação nem teste final.",
+      "aula": {
+        "titulo": "Ordem de serviço",
+        "texto": "A **OS** traz **veículo, quilometragem ou horas, defeito relatado, diagnóstico, serviço, peças, responsável e datas**. Com o histórico, a equipe vê **defeitos que se repetem**, calcula o **custo por veículo** e planeja a compra de peças.",
+        "exemplos": []
+      },
+      "dica": "É o documento que conta a história do conserto.",
+      "dicaBolso": "Serviço feito, serviço anotado.",
+      "fonte": "Telecurso 2000 Profissionalizante, Mecânica: Manutenção (Fundação Roberto Marinho e FIESP).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Os pneus sem condição de uso, retirados da frota, devem ser:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "jogados em rios ou lagos, para servir de abrigo aos peixes."
+        },
+        {
+          "letra": "B",
+          "texto": "entregues a ponto de coleta para destinação ambiental adequada."
+        },
+        {
+          "letra": "C",
+          "texto": "empilhados ao ar livre, até que haja espaço para o descarte."
+        },
+        {
+          "letra": "D",
+          "texto": "queimados a céu aberto, longe das casas e nos dias sem vento."
+        },
+        {
+          "letra": "E",
+          "texto": "enterrados no pátio, cobertos por uma camada de terra e brita."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "A norma ambiental obriga a destinação adequada dos pneus inservíveis, por sistema de coleta. Queima solta fumaça tóxica, descarte em rio e aterro são proibidos, e pilha ao tempo vira criadouro de mosquito.",
+      "aula": {
+        "titulo": "Pneus inservíveis",
+        "texto": "A **Resolução CONAMA 416/2009** obriga **fabricantes e importadores** a coletar e dar destino aos **pneus inservíveis**, com participação de revendas, consumidores e poder público. Eles viram **asfalto-borracha, piso e combustível de forno de cimento**. Até a coleta, guarde em **local coberto**.",
+        "exemplos": [],
+        "atencao": "Pneu ao relento é criadouro do mosquito da dengue."
+      },
+      "dica": "Pense no mosquito e na fumaça preta.",
+      "dicaBolso": "Pneu velho: coberto e na coleta.",
+      "fonte": "Resolução CONAMA nº 416/2009 (gov.br/mma).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Duas engrenagens trabalham juntas: a motora tem 20 dentes e gira a 900 rpm; a movida tem 60 dentes. A rotação da movida é de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "180 rpm."
+        },
+        {
+          "letra": "B",
+          "texto": "300 rpm."
+        },
+        {
+          "letra": "C",
+          "texto": "450 rpm."
+        },
+        {
+          "letra": "D",
+          "texto": "900 rpm."
+        },
+        {
+          "letra": "E",
+          "texto": "2.700 rpm."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "Dentes e rotação são inversamente proporcionais: 20 x 900 = 60 x n, logo n = 300 rpm. A engrenagem maior gira mais devagar. Quem multiplica por três em vez de dividir chega a 2.700.",
+      "aula": {
+        "titulo": "Relação de transmissão",
+        "texto": "**Z1 x n1 = Z2 x n2**. Engrenagem **pequena movendo a grande**: **reduz a rotação e aumenta o torque**, como na primeira marcha. A **grande movendo a pequena** faz o contrário. Relação do exemplo: 60 ÷ 20 = **3:1**.",
+        "exemplos": [
+          "20 x 900 = 18.000; 18.000 ÷ 60 = 300 rpm."
+        ],
+        "macete": "Mais dentes, menos giro."
+      },
+      "dica": "A engrenagem maior gira mais devagar ou mais depressa?",
+      "dicaBolso": "Dentes x rotação é igual nas duas.",
+      "fonte": "Telecurso 2000 Profissionalizante, Mecânica: Elementos de Máquinas (Fundação Roberto Marinho e FIESP).",
+      "dificuldade": 3
+    },
+    {
+      "enunciado": "Em um trator de esteiras, a esteira esticada em excesso provoca:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "aumento da folga, com saída da esteira durante as manobras."
+        },
+        {
+          "letra": "B",
+          "texto": "redução do consumo de combustível, com ganho de velocidade."
+        },
+        {
+          "letra": "C",
+          "texto": "perda de água do radiador, com superaquecimento do motor."
+        },
+        {
+          "letra": "D",
+          "texto": "desgaste acelerado de pinos, buchas, roletes e rodas-guia."
+        },
+        {
+          "letra": "E",
+          "texto": "queda da pressão do óleo do motor, com risco de fundição."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "A tensão em excesso aumenta o atrito e a carga entre as peças do material rodante e ainda consome potência. A saída da esteira nas manobras é típica da esteira frouxa. Óleo do motor e radiador não dependem dessa tensão.",
+      "aula": {
+        "titulo": "Material rodante",
+        "texto": "O conjunto tem **elos, pinos, buchas, sapatas, roletes, roda-guia e roda motriz**. **Esteira frouxa** salta e pode sair; **esteira apertada** gasta tudo mais cedo. Mede-se a **flecha** (a \"barriga\" da esteira) e ajusta-se pelo **esticador com graxa**, conforme o manual.",
+        "exemplos": [],
+        "atencao": "O cilindro esticador tem graxa sob alta pressão: alivie com a válvula, sem ficar na frente dela."
+      },
+      "dica": "Pense no atrito entre as peças muito apertadas.",
+      "dicaBolso": "Nem frouxa, nem apertada: flecha do manual.",
+      "fonte": "Telecurso 2000 Profissionalizante, Mecânica: Manutenção (Fundação Roberto Marinho e FIESP).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Ao apertar os parafusos de uma roda de automóvel, a sequência correta é:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "em cruz, por etapas, com o aperto final no torque indicado."
+        },
+        {
+          "letra": "B",
+          "texto": "em qualquer ordem, desde que se use um cano na chave."
+        },
+        {
+          "letra": "C",
+          "texto": "em círculo, um ao lado do outro, com o aperto final no chão."
+        },
+        {
+          "letra": "D",
+          "texto": "de uma só vez, o primeiro até o fim, e depois os outros."
+        },
+        {
+          "letra": "E",
+          "texto": "só os dois de cima, e os outros depois de rodar 100 km."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "O aperto em cruz encosta a roda por igual no cubo, e o torque indicado evita folga e parafuso quebrado. Apertar um lado inteiro primeiro deixa a roda torta, e o cano na chave leva a aperto em excesso.",
+      "aula": {
+        "titulo": "Aperto da roda",
+        "texto": "Encoste todos os parafusos **com a mão**, aperte **em cruz por etapas** e termine com o **torquímetro**. Depois de alguns quilômetros, **reaperte**, conforme o manual, principalmente em **caminhões**. A mesma lógica vale para **cabeçote**, com a sequência do fabricante.",
+        "exemplos": [],
+        "macete": "Aperto em cruz, roda em paz."
+      },
+      "dica": "O objetivo é encostar a roda por igual.",
+      "dicaBolso": "Roda se aperta em cruz.",
+      "fonte": "BOSCH, Robert. Manual de Tecnologia Automotiva. São Paulo: Blucher, 2005; Telecurso 2000 Profissionalizante, Mecânica: Manutenção (Fundação Roberto Marinho e FIESP).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Antes de fazer a manutenção de uma máquina, o mecânico desliga a fonte de energia, coloca um cadeado e uma etiqueta no comando. A finalidade desse procedimento é:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "avisar o setor de compras sobre a falta de peças de reposição."
+        },
+        {
+          "letra": "B",
+          "texto": "reduzir o consumo de energia elétrica da oficina no fim do mês."
+        },
+        {
+          "letra": "C",
+          "texto": "impedir que a máquina seja ligada por engano durante o serviço."
+        },
+        {
+          "letra": "D",
+          "texto": "evitar que a garantia da máquina seja perdida após o conserto."
+        },
+        {
+          "letra": "E",
+          "texto": "marcar a máquina que será vendida ou retirada do patrimônio."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "O bloqueio com cadeado e a etiqueta evitam a partida inesperada, que causa esmagamentos e amputações. Compras, garantia, consumo e patrimônio têm controles próprios e nada têm a ver com o cadeado.",
+      "aula": {
+        "titulo": "Bloqueio e etiquetagem",
+        "texto": "Na NR-12, a manutenção se faz com a máquina **parada**, com **isolamento e descarga das energias**, **bloqueio** na posição desligada e **sinalização** com cartão. Vale também para energia **hidráulica, pneumática e de peso suspenso**. Só retira o cadeado **quem o colocou**.",
+        "exemplos": [],
+        "macete": "Desligue, bloqueie, etiquete, teste."
+      },
+      "dica": "Pense no que acontece se outra pessoa apertar o botão.",
+      "dicaBolso": "Cadeado e etiqueta: ninguém liga.",
+      "fonte": "NR-12, capítulo sobre manutenção, inspeção, preparação, ajuste, reparo e limpeza (gov.br/trabalho-e-emprego).",
+      "dificuldade": 2
+    }
+  ]
+}

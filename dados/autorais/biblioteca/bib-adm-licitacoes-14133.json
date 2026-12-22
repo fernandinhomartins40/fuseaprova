@@ -1,0 +1,1674 @@
+{
+ "assunto": "bib-adm-licitacoes-14133",
+ "nome": "Licitações e contratos: Lei 14.133/2021",
+ "cargos": "todos",
+ "status": "rascunho",
+ "origem": "autoral",
+ "questoes": [
+  {
+   "enunciado": "São modalidades de licitação previstas na Lei nº 14.133/2021:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "pregão, concorrência, concurso, leilão e diálogo competitivo."
+    },
+    {
+     "letra": "B",
+     "texto": "concorrência, tomada de preços, concurso e pré-qualificação."
+    },
+    {
+     "letra": "C",
+     "texto": "concorrência, dispensa, inexigibilidade, leilão e concurso."
+    },
+    {
+     "letra": "D",
+     "texto": "pregão, concorrência, convite, leilão e tomada de preços."
+    },
+    {
+     "letra": "E",
+     "texto": "pregão, convite, concurso, leilão e credenciamento."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "O art. 28 lista cinco modalidades. Convite e tomada de preços eram da Lei nº 8.666/1993 e não existem mais. Dispensa e inexigibilidade são formas de contratação direta, e credenciamento e pré-qualificação são procedimentos auxiliares.",
+   "aula": {
+    "titulo": "Modalidades de licitação",
+    "texto": "A escolha da modalidade depende da **natureza do objeto**, e não mais do **valor** estimado. A lei proíbe criar outras modalidades ou combinar as que existem.",
+    "exemplos": [],
+    "atencao": "Procedimento auxiliar não é modalidade."
+   },
+   "dica": "Duas modalidades antigas desapareceram, e uma nova surgiu.",
+   "dicaBolso": "14.133: pregão, concorrência, concurso, leilão e diálogo.",
+   "fonte": "Lei nº 14.133/2021, art. 28 (planalto.gov.br)",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Para comprar papel A4, com padrões de qualidade definidos no edital por especificações usuais de mercado, a modalidade obrigatória é:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "o diálogo competitivo."
+    },
+    {
+     "letra": "B",
+     "texto": "a tomada de preços."
+    },
+    {
+     "letra": "C",
+     "texto": "o concurso."
+    },
+    {
+     "letra": "D",
+     "texto": "o pregão."
+    },
+    {
+     "letra": "E",
+     "texto": "o leilão."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "O pregão é obrigatório para bens e serviços comuns, com julgamento por menor preço ou maior desconto. Concurso escolhe trabalho técnico, científico ou artístico, leilão aliena bens, e diálogo competitivo trata de soluções complexas. Tomada de preços não existe na lei atual.",
+   "aula": {
+    "titulo": "Pregão",
+    "texto": "**Comum** é o que pode ser descrito de forma **objetiva** com termos usuais do mercado. Não importa se o valor é alto ou baixo.",
+    "exemplos": [],
+    "atencao": "O pregão não se aplica a serviços técnicos predominantemente intelectuais."
+   },
+   "dica": "É um produto simples, descrito com facilidade.",
+   "dicaBolso": "Bem ou serviço comum: pregão.",
+   "fonte": "Lei nº 14.133/2021, art. 6º, XLI, e art. 29 (planalto.gov.br)",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "A prefeitura quer vender veículos usados que não servem mais ao serviço. A modalidade indicada é:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "o diálogo competitivo, com julgamento por retorno econômico."
+    },
+    {
+     "letra": "B",
+     "texto": "o leilão, com julgamento pelo maior lance."
+    },
+    {
+     "letra": "C",
+     "texto": "o pregão, com julgamento pelo menor preço."
+    },
+    {
+     "letra": "D",
+     "texto": "o concurso, com julgamento por melhor técnica."
+    },
+    {
+     "letra": "E",
+     "texto": "a concorrência, com julgamento por técnica e preço."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "O leilão serve para alienar imóveis ou móveis inservíveis ou legalmente apreendidos a quem oferecer o maior lance. O pregão serve para comprar ou contratar, e as demais modalidades não têm a finalidade de vender bens.",
+   "aula": {
+    "titulo": "Leilão",
+    "texto": "Antes da venda, os bens são **avaliados**, e o interesse público é justificado. O leilão **não exige registro cadastral prévio** e não tem fase de habilitação.",
+    "exemplos": [],
+    "atencao": "Na lei atual, a venda de imóveis também usa essa modalidade."
+   },
+   "dica": "A administração vai vender, e não comprar.",
+   "dicaBolso": "Vender bem público: leilão, maior lance.",
+   "fonte": "Lei nº 14.133/2021, art. 6º, XL, e art. 31 (planalto.gov.br)",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "O diálogo competitivo é adequado quando a administração:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "quer premiar o melhor projeto artístico apresentado por particulares."
+    },
+    {
+     "letra": "B",
+     "texto": "pretende vender imóveis que recebeu em pagamento de dívidas."
+    },
+    {
+     "letra": "C",
+     "texto": "precisa comprar com urgência bens comuns de uso diário."
+    },
+    {
+     "letra": "D",
+     "texto": "tem um único fornecedor possível para o produto desejado."
+    },
+    {
+     "letra": "E",
+     "texto": "não consegue definir sozinha a solução técnica para sua necessidade."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "O art. 32 restringe a modalidade a situações com inovação, necessidade de adaptar soluções do mercado ou impossibilidade de definir com precisão as especificações. Bens comuns pedem pregão, premiação pede concurso, venda pede leilão e fornecedor único leva à inexigibilidade.",
+   "aula": {
+    "titulo": "Diálogo competitivo",
+    "texto": "A administração **conversa** com licitantes pré-selecionados até achar a solução e, depois, abre a **fase competitiva** com as propostas finais. A condução é feita por **comissão** de pelo menos três servidores.",
+    "exemplos": [],
+    "atencao": "Não é negociação livre: há edital, critérios e registro das reuniões."
+   },
+   "dica": "O nome sugere conversar antes de definir o que será contratado.",
+   "dicaBolso": "Solução ainda desconhecida: diálogo competitivo.",
+   "fonte": "Lei nº 14.133/2021, art. 6º, XLII, e art. 32 (planalto.gov.br)",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Na ordem normal das fases da Lei nº 14.133/2021, a habilitação ocorre:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "depois da homologação do resultado."
+    },
+    {
+     "letra": "B",
+     "texto": "antes da divulgação do edital."
+    },
+    {
+     "letra": "C",
+     "texto": "depois do julgamento das propostas."
+    },
+    {
+     "letra": "D",
+     "texto": "antes da apresentação das propostas."
+    },
+    {
+     "letra": "E",
+     "texto": "durante a fase preparatória."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "A sequência do art. 17 é: preparatória, divulgação do edital, propostas e lances, julgamento, habilitação, recursal e homologação. A habilitação só vem antes das propostas por exceção, com ato motivado e previsão no edital.",
+   "aula": {
+    "titulo": "Fases da licitação",
+    "texto": "Examinar primeiro os **preços** e só depois os **documentos** do vencedor poupa tempo, porque não é preciso conferir os papéis de todos os participantes.",
+    "exemplos": [],
+    "macete": "Prepara, Divulga, Propõe, Julga, Habilita, Recorre, Homologa."
+   },
+   "dica": "De quem faz mais sentido conferir os documentos: de todos ou do primeiro colocado?",
+   "dicaBolso": "Primeiro julga, depois habilita.",
+   "fonte": "Lei nº 14.133/2021, art. 17 (planalto.gov.br)",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Sobre a forma das licitações, a Lei nº 14.133/2021 determina que elas sejam realizadas:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "preferencialmente de forma eletrônica, admitida a presencial se motivada."
+    },
+    {
+     "letra": "B",
+     "texto": "de forma presencial, quando houver mais de três empresas interessadas."
+    },
+    {
+     "letra": "C",
+     "texto": "de forma eletrônica apenas nos órgãos do Poder Executivo federal."
+    },
+    {
+     "letra": "D",
+     "texto": "sempre de forma presencial, para garantir a disputa entre os licitantes."
+    },
+    {
+     "letra": "E",
+     "texto": "sempre de forma eletrônica, sem qualquer exceção prevista na lei."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "O art. 17, §2º, dá preferência à forma eletrônica e admite a presencial com motivação, devendo a sessão ser registrada em ata e gravada em áudio e vídeo. Não é uma regra absoluta nem limitada à União.",
+   "aula": {
+    "titulo": "Forma eletrônica",
+    "texto": "O meio eletrônico amplia a **competição**, porque a empresa participa de qualquer lugar, e deixa **registro** de cada passo.",
+    "exemplos": [],
+    "atencao": "Escolher a forma presencial sem justificar contraria a lei."
+   },
+   "dica": "A palavra usada na lei indica preferência, não obrigação absoluta.",
+   "dicaBolso": "Eletrônica é a regra; presencial só com motivo.",
+   "fonte": "Lei nº 14.133/2021, art. 17, §2º (planalto.gov.br)",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "A mesma servidora elaborou a pesquisa de preços, conduziu o pregão e fiscalizou a entrega do contrato. A situação contraria, de forma mais direta, o princípio da:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "competitividade."
+    },
+    {
+     "letra": "B",
+     "texto": "vinculação ao edital."
+    },
+    {
+     "letra": "C",
+     "texto": "celeridade processual."
+    },
+    {
+     "letra": "D",
+     "texto": "publicidade."
+    },
+    {
+     "letra": "E",
+     "texto": "segregação de funções."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "O art. 5º inclui a segregação de funções, e o art. 7º, §1º, veda a designação do mesmo agente para atuação simultânea em funções mais suscetíveis a riscos. Os demais princípios tratam de regras do edital, rapidez, disputa e divulgação.",
+   "aula": {
+    "titulo": "Segregação de funções",
+    "texto": "Dividir as etapas reduz a chance de **erro oculto** e de **fraude**. Cada pessoa vê o trabalho da anterior com olhos diferentes.",
+    "exemplos": [],
+    "atencao": "A falta de pessoal não apaga o risco, que deve ser tratado com outros controles."
+   },
+   "dica": "Repare quantas etapas sensíveis ficaram com a mesma pessoa.",
+   "dicaBolso": "Funções de risco não se acumulam.",
+   "fonte": "Lei nº 14.133/2021, art. 5º (planalto.gov.br)",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "O documento da fase preparatória que caracteriza a necessidade, examina as soluções possíveis e dá base ao projeto ou termo de referência é:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "a ata de registro de preços."
+    },
+    {
+     "letra": "B",
+     "texto": "o parecer jurídico final."
+    },
+    {
+     "letra": "C",
+     "texto": "o estudo técnico preliminar."
+    },
+    {
+     "letra": "D",
+     "texto": "a nota de empenho global."
+    },
+    {
+     "letra": "E",
+     "texto": "o termo de recebimento definitivo."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "O art. 6º, XX, define o estudo técnico preliminar (ETP) como a primeira etapa do planejamento. A ata de registro de preços surge depois da disputa, o recebimento definitivo ocorre após a entrega, e o parecer jurídico analisa a legalidade do processo.",
+   "aula": {
+    "titulo": "Estudo técnico preliminar",
+    "texto": "Antes de decidir **o que comprar**, é preciso entender **qual é o problema**. Às vezes, alugar, reformar ou reorganizar resolve melhor que comprar.",
+    "exemplos": [],
+    "atencao": "Se algum elemento não obrigatório do estudo faltar, a ausência deve ser justificada."
+   },
+   "dica": "É o primeiro documento, quando ainda se comparam alternativas.",
+   "dicaBolso": "ETP: do problema à melhor solução.",
+   "fonte": "Lei nº 14.133/2021, art. 18, I, e art. 6º, XX (planalto.gov.br)",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Na contratação de bens e serviços, o documento que descreve objeto, quantidades, prazo, forma de execução, gestão do contrato, critérios de medição e de pagamento é:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "o projeto executivo de obra."
+    },
+    {
+     "letra": "B",
+     "texto": "o termo de referência."
+    },
+    {
+     "letra": "C",
+     "texto": "a matriz de riscos."
+    },
+    {
+     "letra": "D",
+     "texto": "o plano plurianual."
+    },
+    {
+     "letra": "E",
+     "texto": "o registro cadastral."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "O art. 6º, XXIII, lista esses elementos como conteúdo do termo de referência. A matriz de riscos divide responsabilidades por eventos, o projeto executivo detalha obras, o registro cadastral reúne fornecedores e o plano plurianual é lei orçamentária.",
+   "aula": {
+    "titulo": "Termo de referência",
+    "texto": "O documento transforma a necessidade em **regras claras** para quem vai fornecer e para quem vai **fiscalizar**. Uma descrição vaga gera propostas ruins e conflitos.",
+    "exemplos": [],
+    "atencao": "Para obras, o documento equivalente é o projeto básico."
+   },
+   "dica": "É o documento central de compras e serviços.",
+   "dicaBolso": "Compra e serviço: termo de referência. Obra: projeto básico.",
+   "fonte": "Lei nº 14.133/2021, art. 6º, XXIII (planalto.gov.br)",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "NÃO é critério de julgamento previsto na Lei nº 14.133/2021:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "maior retorno econômico."
+    },
+    {
+     "letra": "B",
+     "texto": "menor preço."
+    },
+    {
+     "letra": "C",
+     "texto": "técnica e preço."
+    },
+    {
+     "letra": "D",
+     "texto": "melhor localização da sede."
+    },
+    {
+     "letra": "E",
+     "texto": "maior desconto."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "O art. 33 traz menor preço, maior desconto, melhor técnica ou conteúdo artístico, técnica e preço, maior lance (no leilão) e maior retorno econômico. Preferir empresa pela sede é vedado pelo art. 9º, por ferir a competição.",
+   "aula": {
+    "titulo": "Critérios de julgamento",
+    "texto": "O critério precisa estar no **edital** e deve combinar com o objeto. Em serviços intelectuais, por exemplo, só o preço pode levar a uma escolha ruim.",
+    "exemplos": [],
+    "atencao": "Maior lance é exclusivo do leilão."
+   },
+   "dica": "Uma das opções favoreceria empresas da cidade.",
+   "dicaBolso": "São seis critérios, e nenhum olha o endereço.",
+   "fonte": "Lei nº 14.133/2021, art. 33 (planalto.gov.br)",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "O julgamento por maior retorno econômico é usado exclusivamente para celebrar contrato:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "de serviço artístico com premiação ao autor."
+    },
+    {
+     "letra": "B",
+     "texto": "de obra comum, com pagamento por medição mensal."
+    },
+    {
+     "letra": "C",
+     "texto": "de compra de imóvel com localização específica."
+    },
+    {
+     "letra": "D",
+     "texto": "de eficiência, com remuneração ligada à economia obtida."
+    },
+    {
+     "letra": "E",
+     "texto": "de fornecimento contínuo de bens de consumo."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "O art. 39 reserva esse critério ao contrato de eficiência, em que o contratado é pago com um percentual da economia gerada, como na redução da conta de energia. Os demais contratos seguem outros critérios ou formas de contratação.",
+   "aula": {
+    "titulo": "Maior retorno econômico",
+    "texto": "A lógica é dividir o **ganho**: se a economia prometida não vier, a empresa tem **desconto** na remuneração e pode até sofrer sanção.",
+    "exemplos": [],
+    "atencao": "Aqui o retorno é da administração, e não lucro da empresa."
+   },
+   "dica": "A empresa só ganha bem se o órgão gastar menos.",
+   "dicaBolso": "Retorno econômico: contrato de eficiência.",
+   "fonte": "Lei nº 14.133/2021, arts. 33, VI, e 39 (planalto.gov.br)",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Em licitação julgada por menor preço, a Lei nº 14.133/2021 veda:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "o uso isolado do modo de disputa fechado."
+    },
+    {
+     "letra": "B",
+     "texto": "a combinação dos modos aberto e fechado."
+    },
+    {
+     "letra": "C",
+     "texto": "a apresentação de lances intermediários."
+    },
+    {
+     "letra": "D",
+     "texto": "o uso isolado do modo de disputa aberto."
+    },
+    {
+     "letra": "E",
+     "texto": "a disputa por meio eletrônico."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "O art. 56, §1º, proíbe usar só o modo fechado em menor preço ou maior desconto, porque nele não há lances. O modo aberto isolado é vedado quando o julgamento é por técnica e preço (§2º). A combinação dos dois e os lances intermediários são admitidos.",
+   "aula": {
+    "titulo": "Modos de disputa",
+    "texto": "No modo **aberto**, as empresas dão lances públicos e sucessivos. No **fechado**, as propostas ficam em **sigilo** até a hora marcada para a divulgação.",
+    "exemplos": [],
+    "atencao": "As vedações mudam conforme o critério de julgamento."
+   },
+   "dica": "Que modo impede a briga de preços em lances?",
+   "dicaBolso": "Menor preço pede lances, então não pode ser só fechado.",
+   "fonte": "Lei nº 14.133/2021, art. 56 (planalto.gov.br)",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Na aquisição de bens julgada por menor preço, o prazo mínimo para apresentação de propostas e lances, contado da divulgação do edital, é de:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "15 dias úteis."
+    },
+    {
+     "letra": "B",
+     "texto": "35 dias úteis."
+    },
+    {
+     "letra": "C",
+     "texto": "3 dias úteis."
+    },
+    {
+     "letra": "D",
+     "texto": "25 dias úteis."
+    },
+    {
+     "letra": "E",
+     "texto": "8 dias úteis."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "O art. 55, I, \"a\", fixa 8 dias úteis para bens com menor preço ou maior desconto, e 15 dias úteis nas demais hipóteses de bens. Serviços têm prazos próprios, e 35 dias úteis valem, por exemplo, para técnica e preço.",
+   "aula": {
+    "titulo": "Prazo para propostas de bens",
+    "texto": "Quanto mais **complexo** o objeto, mais tempo a empresa precisa para montar a proposta. Se o edital mudar e isso **afetar as propostas**, o prazo recomeça.",
+    "exemplos": [],
+    "atencao": "Os prazos são em dias úteis, e não corridos."
+   },
+   "dica": "É o prazo mais curto da lista legal.",
+   "dicaBolso": "Bens por menor preço: 8 dias úteis.",
+   "fonte": "Lei nº 14.133/2021, art. 55, I, \"a\" (planalto.gov.br)",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Considere os prazos mínimos para apresentação de propostas: (1) serviços comuns e obras comuns de engenharia por menor preço; (2) serviços especiais e obras especiais por menor preço; (3) contratação integrada. Eles são, em dias úteis, de:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "8, 25 e 60."
+    },
+    {
+     "letra": "B",
+     "texto": "8, 15 e 35."
+    },
+    {
+     "letra": "C",
+     "texto": "10, 25 e 60."
+    },
+    {
+     "letra": "D",
+     "texto": "15, 25 e 35."
+    },
+    {
+     "letra": "E",
+     "texto": "10, 15 e 45."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "O art. 55, II, prevê 10 dias úteis para serviços e obras comuns e 25 para os especiais, ambos por menor preço ou maior desconto. Para a contratação integrada são 60 dias úteis, e para a semi-integrada, 35.",
+   "aula": {
+    "titulo": "Prazos em serviços e obras",
+    "texto": "Na contratação **integrada**, a empresa precisa conceber o **projeto**, além de executar a obra. Isso explica a necessidade de um prazo bem maior.",
+    "exemplos": [],
+    "atencao": "O prazo de bens não serve para serviços."
+   },
+   "dica": "Comece pelo último: é o mais longo da lei.",
+   "dicaBolso": "Serviço: 10 comum, 25 especial. Integrada: 60.",
+   "fonte": "Lei nº 14.133/2021, art. 55, II e III (planalto.gov.br)",
+   "dificuldade": 3
+  },
+  {
+   "enunciado": "Quem pode impugnar o edital de licitação e até quando?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Somente empresas cadastradas, até 5 dias úteis antes da abertura."
+    },
+    {
+     "letra": "B",
+     "texto": "Qualquer pessoa, até 3 dias úteis antes da abertura do certame."
+    },
+    {
+     "letra": "C",
+     "texto": "Somente o Ministério Público, até a homologação do resultado."
+    },
+    {
+     "letra": "D",
+     "texto": "Qualquer pessoa, até 1 dia útil depois da abertura do certame."
+    },
+    {
+     "letra": "E",
+     "texto": "Somente licitantes, até 2 dias úteis antes da abertura do certame."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "O art. 164 dá legitimidade a qualquer pessoa, com protocolo até 3 dias úteis antes da data de abertura. A resposta deve sair em sítio oficial em até 3 dias úteis, limitada ao último dia útil anterior à abertura.",
+   "aula": {
+    "titulo": "Impugnação ao edital",
+    "texto": "O pedido serve para apontar **irregularidade** ou pedir **esclarecimento**. Corrigir o edital antes evita anular tudo depois.",
+    "exemplos": [],
+    "atencao": "Impugnar o edital é diferente de recorrer de uma decisão do certame."
+   },
+   "dica": "A lei abriu essa porta até para o cidadão comum.",
+   "dicaBolso": "Impugnar: qualquer pessoa, 3 dias úteis antes.",
+   "fonte": "Lei nº 14.133/2021, art. 164 (planalto.gov.br)",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Contra o julgamento das propostas ou o ato de habilitação, cabe recurso no prazo de:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "15 dias úteis, contados da publicação do edital."
+    },
+    {
+     "letra": "B",
+     "texto": "5 dias corridos, sem necessidade de manifestação prévia."
+    },
+    {
+     "letra": "C",
+     "texto": "3 dias úteis, com intenção de recorrer manifestada imediatamente."
+    },
+    {
+     "letra": "D",
+     "texto": "10 dias úteis, contados da assinatura do contrato."
+    },
+    {
+     "letra": "E",
+     "texto": "2 dias corridos, contados da abertura da sessão."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "O art. 165, I e §1º, prevê 3 dias úteis e exige que a intenção de recorrer seja manifestada de imediato, sob pena de preclusão. A apreciação dos recursos ocorre em fase única. Quinze dias úteis é prazo de defesa em sanções.",
+   "aula": {
+    "titulo": "Recurso",
+    "texto": "A lei concentrou a discussão em **uma só fase recursal**, para evitar que a licitação pare várias vezes. Os outros participantes têm o mesmo prazo para apresentar **contrarrazões**.",
+    "exemplos": [],
+    "atencao": "O silêncio na hora certa faz perder o direito de recorrer."
+   },
+   "dica": "É o mesmo número de dias úteis da impugnação.",
+   "dicaBolso": "Recurso: 3 dias úteis e intenção na hora.",
+   "fonte": "Lei nº 14.133/2021, art. 165 (planalto.gov.br)",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "A habilitação se divide em jurídica, técnica, econômico-financeira e:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "fiscal, social e trabalhista."
+    },
+    {
+     "letra": "B",
+     "texto": "patrimonial, familiar e pessoal."
+    },
+    {
+     "letra": "C",
+     "texto": "artística, cultural e esportiva."
+    },
+    {
+     "letra": "D",
+     "texto": "política, moral e religiosa."
+    },
+    {
+     "letra": "E",
+     "texto": "ambiental, sindical e bancária."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "O art. 62 traz as quatro espécies, entre elas a fiscal, social e trabalhista, que inclui regularidade com as Fazendas, a Seguridade Social, o FGTS e a Justiça do Trabalho. As outras combinações não existem na lei.",
+   "aula": {
+    "titulo": "Habilitação",
+    "texto": "A habilitação verifica se a empresa tem **condições de cumprir** o contrato. As exigências devem ser as **necessárias**, pois o excesso afasta bons concorrentes.",
+    "exemplos": [],
+    "macete": "JTEF: Jurídica, Técnica, Econômico-financeira e Fiscal."
+   },
+   "dica": "Pense nas certidões mais pedidas às empresas.",
+   "dicaBolso": "Habilitação: jurídica, técnica, fiscal e econômica.",
+   "fonte": "Lei nº 14.133/2021, art. 62 (planalto.gov.br)",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "A prefeitura quer contratar, para uma festa, cantora consagrada pela crítica especializada, por meio de seu empresário exclusivo. A contratação se dá por:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "concurso público."
+    },
+    {
+     "letra": "B",
+     "texto": "dispensa por baixo valor."
+    },
+    {
+     "letra": "C",
+     "texto": "pregão eletrônico."
+    },
+    {
+     "letra": "D",
+     "texto": "diálogo competitivo."
+    },
+    {
+     "letra": "E",
+     "texto": "inexigibilidade de licitação."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "O art. 74, II, prevê inexigibilidade para profissional do setor artístico, contratado diretamente ou por empresário exclusivo, desde que consagrado pela crítica ou pela opinião pública. Não há como comparar artistas de forma objetiva, o que afasta o pregão.",
+   "aula": {
+    "titulo": "Inexigibilidade",
+    "texto": "A palavra-chave da inexigibilidade é **inviabilidade de competição**. A lista do art. 74 é de **exemplos**, e o processo precisa justificar a escolha e o preço.",
+    "exemplos": [],
+    "atencao": "Empresário exclusivo só para aquele dia ou local não atende à lei."
+   },
+   "dica": "Existe outra cantora igual para disputar?",
+   "dicaBolso": "Competição inviável: inexigibilidade.",
+   "fonte": "Lei nº 14.133/2021, art. 74 (planalto.gov.br)",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "A diferença entre dispensa e inexigibilidade de licitação está em que, na dispensa:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "o contrato é verbal e não precisa de publicação."
+    },
+    {
+     "letra": "B",
+     "texto": "a competição é possível, mas a lei autoriza não licitar."
+    },
+    {
+     "letra": "C",
+     "texto": "não é preciso justificar o preço nem a escolha."
+    },
+    {
+     "letra": "D",
+     "texto": "a lista de casos da lei é apenas de exemplos."
+    },
+    {
+     "letra": "E",
+     "texto": "a competição é impossível, por haver um só fornecedor."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "Na dispensa, a disputa seria viável, mas a lei permite a contratação direta nos casos que lista de forma taxativa. Na inexigibilidade, a competição é inviável, e a lista é exemplificativa. As duas exigem processo com justificativas e divulgação.",
+   "aula": {
+    "titulo": "Dispensa x inexigibilidade",
+    "texto": "Contratar sem licitar não é contratar sem **processo**. O art. 72 pede, entre outros, estimativa de despesa, razão da escolha e **justificativa de preço**.",
+    "exemplos": [],
+    "macete": "Dispensa: dá, mas pode não fazer. Inexigível: não dá."
+   },
+   "dica": "Pergunte se seria possível fazer a disputa.",
+   "dicaBolso": "Dispensa: lista fechada. Inexigibilidade: lista aberta.",
+   "fonte": "Lei nº 14.133/2021, arts. 74 e 75 (planalto.gov.br)",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Sobre a dispensa em razão do valor na Lei nº 14.133/2021, é correto afirmar que:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "o limite de compras é maior que o de obras, por envolver mais fornecedores."
+    },
+    {
+     "letra": "B",
+     "texto": "o limite é igual para obras, serviços e compras, e nunca sofre atualização."
+    },
+    {
+     "letra": "C",
+     "texto": "o limite considera cada nota fiscal, sem somar gastos do mesmo exercício."
+    },
+    {
+     "letra": "D",
+     "texto": "o limite para obras é maior que o de compras, e os valores são atualizados a cada ano."
+    },
+    {
+     "letra": "E",
+     "texto": "cada prefeitura define livremente os seus limites por decreto municipal."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "O art. 75 fixa um valor para obras, serviços de engenharia e manutenção de veículos e outro, menor, para os demais serviços e compras. O art. 182 manda o Executivo federal atualizar os valores todo 1º de janeiro pelo IPCA-E. A soma no exercício, por objetos da mesma natureza, é obrigatória.",
+   "aula": {
+    "titulo": "Valores da dispensa",
+    "texto": "Dividir uma compra para caber no limite é **fracionamento** irregular. Por isso, é essencial o **planejamento** anual das necessidades.",
+    "exemplos": [],
+    "atencao": "Confira sempre o decreto federal do ano, pois os números do texto original já mudaram."
+   },
+   "dica": "Pense no custo típico de uma obra e no efeito da inflação.",
+   "dicaBolso": "Obra tem teto maior; todo ano há novo valor.",
+   "fonte": "Lei nº 14.133/2021, art. 75, I e II, e art. 182 (planalto.gov.br)",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Depois de um desabamento, a prefeitura contratou por dispensa as obras de contenção urgentes. A parcela de obras contratada por emergência deve poder ser concluída em até:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "2 anos, contados do fim da emergência."
+    },
+    {
+     "letra": "B",
+     "texto": "5 anos, com prorrogação até dez anos."
+    },
+    {
+     "letra": "C",
+     "texto": "180 dias, contados da homologação."
+    },
+    {
+     "letra": "D",
+     "texto": "30 dias, contados da assinatura do contrato."
+    },
+    {
+     "letra": "E",
+     "texto": "1 ano, contado da ocorrência da emergência."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "O art. 75, VIII, limita a contratação ao necessário para atender à situação e a parcelas que possam ser concluídas em até 1 ano da ocorrência, vedada a prorrogação. O prazo de 180 dias era o da Lei nº 8.666/1993.",
+   "aula": {
+    "titulo": "Dispensa por emergência",
+    "texto": "A emergência autoriza a **rapidez**, mas só para o que é **indispensável**. Se ela surgiu por falta de planejamento, a contratação é possível, porém a **responsabilidade** deve ser apurada.",
+    "exemplos": [],
+    "atencao": "A obra definitiva, que pode esperar, deve ser licitada."
+   },
+   "dica": "O prazo antigo, de seis meses, foi ampliado.",
+   "dicaBolso": "Emergência: só o urgente, até 1 ano.",
+   "fonte": "Lei nº 14.133/2021, art. 75, VIII (planalto.gov.br)",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Sobre o agente de contratação, assinale a alternativa correta.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "No pregão, o agente responsável pela condução é chamado de pregoeiro."
+    },
+    {
+     "letra": "B",
+     "texto": "Responde pelos atos da equipe de apoio, mesmo se induzido a erro."
+    },
+    {
+     "letra": "C",
+     "texto": "É escolhido por sorteio entre os fornecedores cadastrados."
+    },
+    {
+     "letra": "D",
+     "texto": "Decide sempre em conjunto com três servidores, em todos os casos."
+    },
+    {
+     "letra": "E",
+     "texto": "Pode ser qualquer pessoa, inclusive empregado de empresa licitante."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "O art. 8º, §5º, usa o nome pregoeiro no pregão. O agente é designado pela autoridade entre servidores efetivos ou empregados dos quadros permanentes, responde individualmente e não responde quando induzido a erro pela equipe. A comissão de três membros é opção para bens ou serviços especiais.",
+   "aula": {
+    "titulo": "Agente de contratação",
+    "texto": "O agente toma decisões, acompanha o andamento e dá **impulso** ao processo até a **homologação**. A equipe de apoio ajuda, sem decidir.",
+    "exemplos": [],
+    "atencao": "Na comissão, os membros respondem solidariamente, salvo posição divergente registrada."
+   },
+   "dica": "Uma das modalidades dá nome próprio a esse agente.",
+   "dicaBolso": "No pregão, agente de contratação é o pregoeiro.",
+   "fonte": "Lei nº 14.133/2021, art. 8º (planalto.gov.br)",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "O sítio eletrônico oficial destinado à divulgação centralizada e obrigatória dos atos exigidos pela Lei nº 14.133/2021 é o:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Portal Único de Emendas Parlamentares."
+    },
+    {
+     "letra": "B",
+     "texto": "Portal Nacional de Contratações Públicas."
+    },
+    {
+     "letra": "C",
+     "texto": "Sistema Integrado de Administração Financeira."
+    },
+    {
+     "letra": "D",
+     "texto": "Cadastro Nacional de Empresas Punidas."
+    },
+    {
+     "letra": "E",
+     "texto": "Diário Oficial do Município sede da licitação."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "O art. 174 cria o PNCP, que reúne planos anuais, editais, atas, contratos e outras informações dos entes. O cadastro de empresas punidas registra sanções, e o sistema financeiro controla a execução da despesa.",
+   "aula": {
+    "titulo": "PNCP",
+    "texto": "A divulgação em um **só lugar** facilita a vida de fornecedores e o **controle social**. Assim, qualquer pessoa pode comparar preços pagos por órgãos diferentes.",
+    "exemplos": [],
+    "atencao": "Para o contrato valer, a divulgação no portal é condição de eficácia."
+   },
+   "dica": "A palavra \"contratações\" aparece no nome.",
+   "dicaBolso": "PNCP: vitrine única das contratações públicas.",
+   "fonte": "Lei nº 14.133/2021, art. 174 (planalto.gov.br)",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Como condição de eficácia, o contrato decorrente de licitação e o de contratação direta devem ser divulgados no PNCP, respectivamente, em até:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "30 e 15 dias úteis da homologação."
+    },
+    {
+     "letra": "B",
+     "texto": "15 e 5 dias corridos da assinatura."
+    },
+    {
+     "letra": "C",
+     "texto": "20 e 10 dias úteis da assinatura."
+    },
+    {
+     "letra": "D",
+     "texto": "5 e 3 dias úteis do empenho."
+    },
+    {
+     "letra": "E",
+     "texto": "10 e 20 dias úteis da assinatura."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "O art. 94 fixa 20 dias úteis para a licitação e 10 dias úteis para a contratação direta, contados da assinatura. Em caso de urgência, o contrato tem eficácia desde a assinatura, mas ainda deve ser publicado no prazo.",
+   "aula": {
+    "titulo": "Eficácia do contrato",
+    "texto": "**Validade** e **eficácia** são diferentes: o contrato pode estar correto e mesmo assim não produzir efeitos enquanto não for **divulgado**.",
+    "exemplos": [],
+    "atencao": "A contratação direta tem prazo menor porque não houve disputa pública."
+   },
+   "dica": "O caso sem disputa pede divulgação mais rápida.",
+   "dicaBolso": "Licitou: 20. Contratou direto: 10 dias úteis.",
+   "fonte": "Lei nº 14.133/2021, art. 94 (planalto.gov.br)",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Um contrato de compra tem valor inicial atualizado de R$ 200.000. Nas mesmas condições contratuais, o contratado é obrigado a aceitar acréscimo de até:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "R$ 30.000."
+    },
+    {
+     "letra": "B",
+     "texto": "R$ 100.000."
+    },
+    {
+     "letra": "C",
+     "texto": "R$ 20.000."
+    },
+    {
+     "letra": "D",
+     "texto": "R$ 50.000."
+    },
+    {
+     "letra": "E",
+     "texto": "R$ 60.000."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "O art. 125 obriga a aceitar acréscimos ou supressões de até 25% do valor inicial atualizado: 25% de 200.000 = 50.000. O limite de 50% (100.000) vale só para acréscimos em reforma de edifício ou de equipamento.",
+   "aula": {
+    "titulo": "Limite de alteração",
+    "texto": "O poder de mudar o contrato sozinho é uma **prerrogativa** da administração. Para proteger o contratado, há um **limite** e a garantia do equilíbrio econômico.",
+    "exemplos": [],
+    "atencao": "O percentual é calculado sobre o valor inicial atualizado."
+   },
+   "dica": "O objeto é compra, e não reforma.",
+   "dicaBolso": "Regra geral: 25%. Reforma, só acréscimo: 50%.",
+   "fonte": "Lei nº 14.133/2021, art. 125 (planalto.gov.br)",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Em contrato de reforma de um prédio público, com valor inicial atualizado de R$ 400.000, a administração pode impor ao contratado, de forma unilateral:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "acréscimo de até R$ 100.000 ou supressão de até R$ 200.000."
+    },
+    {
+     "letra": "B",
+     "texto": "acréscimo ou supressão sem limite, se houver interesse público."
+    },
+    {
+     "letra": "C",
+     "texto": "acréscimo de até R$ 200.000 ou supressão de até R$ 200.000."
+    },
+    {
+     "letra": "D",
+     "texto": "acréscimo de até R$ 200.000 ou supressão de até R$ 100.000."
+    },
+    {
+     "letra": "E",
+     "texto": "acréscimo de até R$ 100.000 ou supressão de até R$ 100.000."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "Na reforma de edifício ou equipamento, o limite de 50% vale apenas para acréscimos: 200.000. A supressão continua em 25%: 100.000. Aplicar 50% às duas é o erro mais comum.",
+   "aula": {
+    "titulo": "Reforma de edifício",
+    "texto": "Reformas trazem **surpresas** quando se abre uma parede ou um telhado. Por isso, a lei dá mais folga para **aumentar** o serviço, mas não para cortar.",
+    "exemplos": [],
+    "atencao": "O objeto do contrato não pode ser transformado em outro (art. 126)."
+   },
+   "dica": "A folga maior existe só para um dos lados.",
+   "dicaBolso": "Reforma: +50% ou −25%.",
+   "fonte": "Lei nº 14.133/2021, art. 125 (planalto.gov.br)",
+   "dificuldade": 3
+  },
+  {
+   "enunciado": "Durante a execução, um fato imprevisível elevou de forma extraordinária o custo do contrato, sem previsão na matriz de riscos. O meio adequado para restabelecer a relação inicial é:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "a revisão para reequilíbrio econômico-financeiro."
+    },
+    {
+     "letra": "B",
+     "texto": "a declaração de inidoneidade da empresa."
+    },
+    {
+     "letra": "C",
+     "texto": "a supressão unilateral do objeto."
+    },
+    {
+     "letra": "D",
+     "texto": "o reajuste anual pelo índice do contrato."
+    },
+    {
+     "letra": "E",
+     "texto": "a aplicação de multa ao contratado."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "O art. 124, II, \"d\", trata do restabelecimento do equilíbrio por força maior, caso fortuito, fato do príncipe ou fatos imprevisíveis ou de consequências incalculáveis. O reajuste cobre a inflação normal, com índice e data definidos. Multa e inidoneidade são sanções.",
+   "aula": {
+    "titulo": "Reequilíbrio econômico-financeiro",
+    "texto": "São três ferramentas: **reajuste**, para a inflação esperada; **repactuação**, para serviços contínuos com mão de obra dedicada; e **revisão**, para o que ninguém podia prever.",
+    "exemplos": [],
+    "macete": "Previsto reajusta; imprevisto revisa."
+   },
+   "dica": "O aumento era esperado ou fugiu de qualquer previsão?",
+   "dicaBolso": "Fato imprevisível: revisão. Inflação: reajuste.",
+   "fonte": "Lei nº 14.133/2021, art. 124, II, \"d\" (planalto.gov.br)",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Um contrato de serviço contínuo de limpeza pode ser firmado por até 5 anos e prorrogado sucessivamente, com previsão no edital e preços vantajosos, respeitada a vigência máxima de:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "15 anos."
+    },
+    {
+     "letra": "B",
+     "texto": "5 anos."
+    },
+    {
+     "letra": "C",
+     "texto": "35 anos."
+    },
+    {
+     "letra": "D",
+     "texto": "6 anos."
+    },
+    {
+     "letra": "E",
+     "texto": "10 anos."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "O art. 107 limita a vigência total a dez anos. Cinco anos é o prazo inicial máximo do art. 106, e 35 anos é o limite de contratos que geram receita ou de eficiência com investimento (art. 110).",
+   "aula": {
+    "titulo": "Duração de serviços contínuos",
+    "texto": "Contratos longos poupam o custo de **licitar todo ano**, mas exigem conferir, a cada prorrogação, se as condições continuam **vantajosas** e se há crédito orçamentário.",
+    "exemplos": [],
+    "atencao": "Prorrogação não é automática em serviço contínuo: precisa de ato e justificativa."
+   },
+   "dica": "O teto é o dobro do prazo inicial máximo.",
+   "dicaBolso": "Contínuo: até 5 no início e 10 no total.",
+   "fonte": "Lei nº 14.133/2021, arts. 106 e 107 (planalto.gov.br)",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Como regra, a garantia exigida do contratado pode ser de até 5% do valor inicial do contrato. Esse percentual pode ser aumentado para até 10% quando houver:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "mais de cinco licitantes habilitados no certame."
+    },
+    {
+     "letra": "B",
+     "texto": "pedido da empresa interessada em receber adiantamento."
+    },
+    {
+     "letra": "C",
+     "texto": "justificativa pela complexidade técnica e pelos riscos envolvidos."
+    },
+    {
+     "letra": "D",
+     "texto": "atraso no pagamento devido pela administração."
+    },
+    {
+     "letra": "E",
+     "texto": "contratação direta em razão do valor."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "O art. 98 permite majorar para até 10%, desde que justificada pela análise da complexidade técnica e dos riscos. Em obras de grande vulto com seguro-garantia e cláusula de retomada, pode chegar a 30% (art. 99). Os demais fatos não autorizam o aumento.",
+   "aula": {
+    "titulo": "Garantia contratual",
+    "texto": "A garantia cobre **prejuízos** por descumprimento. Quem escolhe a espécie é o **contratado**, entre as que a lei oferece.",
+    "exemplos": [],
+    "atencao": "Garantia alta demais encarece a proposta e reduz a disputa."
+   },
+   "dica": "O aumento precisa ter relação com o risco do objeto.",
+   "dicaBolso": "Garantia: 5%, 10% com justificativa.",
+   "fonte": "Lei nº 14.133/2021, art. 98 (planalto.gov.br)",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "O fiscal percebeu falhas na execução de um contrato, e a solução depende de decisão que ultrapassa sua competência. Ele deve:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "pagar a fatura e descontar o valor no ano seguinte."
+    },
+    {
+     "letra": "B",
+     "texto": "informar os superiores em tempo hábil para a adoção das medidas."
+    },
+    {
+     "letra": "C",
+     "texto": "combinar com a empresa uma compensação informal."
+    },
+    {
+     "letra": "D",
+     "texto": "rescindir o contrato por conta própria e chamar outra empresa."
+    },
+    {
+     "letra": "E",
+     "texto": "aguardar o fim do contrato para relatar o problema."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "O art. 117, §2º, manda comunicar a tempo os superiores quando a providência exceder a competência do fiscal. O §1º exige anotar as ocorrências em registro próprio. Rescisão, acordo informal e pagamento indevido não cabem a ele.",
+   "aula": {
+    "titulo": "Fiscal do contrato",
+    "texto": "O fiscal é os **olhos** da administração na execução. Suas **anotações** servem de prova para pagar, corrigir ou punir.",
+    "exemplos": [],
+    "atencao": "A fiscalização não reduz a responsabilidade da empresa pelos danos que causar."
+   },
+   "dica": "Ele não pode decidir, mas também não pode se calar.",
+   "dicaBolso": "Anota sempre; se passar da alçada, comunica.",
+   "fonte": "Lei nº 14.133/2021, art. 117 (planalto.gov.br)",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Em serviço contínuo com dedicação exclusiva de mão de obra, a empresa não pagou seus empregados, e ficou provada falha de fiscalização do órgão. A administração responde pelos encargos:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "previdenciários de forma subsidiária e trabalhistas de forma solidária."
+    },
+    {
+     "letra": "B",
+     "texto": "nenhum, pois a lei proíbe qualquer responsabilização do poder público."
+    },
+    {
+     "letra": "C",
+     "texto": "comerciais e fiscais, com transferência total da dívida da empresa."
+    },
+    {
+     "letra": "D",
+     "texto": "previdenciários e trabalhistas de forma solidária, em qualquer contrato."
+    },
+    {
+     "letra": "E",
+     "texto": "previdenciários de forma solidária e trabalhistas de forma subsidiária."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "O art. 121, §2º, prevê solidariedade nos encargos previdenciários e subsidiariedade nos trabalhistas, só nesse tipo de contrato e se comprovada falha na fiscalização. A regra geral é a responsabilidade exclusiva do contratado, inclusive nas dívidas comerciais e fiscais.",
+   "aula": {
+    "titulo": "Encargos trabalhistas",
+    "texto": "**Solidária** permite cobrar direto do órgão. **Subsidiária** exige cobrar primeiro da empresa. Medidas como a **conta vinculada** ajudam a prevenir o problema.",
+    "exemplos": [],
+    "macete": "Previdência: sem fila. Trabalho: fila."
+   },
+   "dica": "Uma dívida pode ser cobrada direto; a outra espera a empresa falhar.",
+   "dicaBolso": "INSS solidário; salário subsidiário.",
+   "fonte": "Lei nº 14.133/2021, art. 121 (planalto.gov.br)",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "NÃO é sanção administrativa prevista na Lei nº 14.133/2021:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "impedimento de licitar e contratar."
+    },
+    {
+     "letra": "B",
+     "texto": "suspensão dos direitos políticos do sócio."
+    },
+    {
+     "letra": "C",
+     "texto": "multa calculada conforme o contrato."
+    },
+    {
+     "letra": "D",
+     "texto": "declaração de inidoneidade."
+    },
+    {
+     "letra": "E",
+     "texto": "advertência por inexecução parcial."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "O art. 156 prevê advertência, multa, impedimento de licitar e contratar e declaração de inidoneidade. A suspensão de direitos políticos depende de decisão judicial, por exemplo em ação de improbidade.",
+   "aula": {
+    "titulo": "Sanções",
+    "texto": "A escolha da sanção leva em conta a **gravidade** da infração, os danos, agravantes e atenuantes e a existência de **programa de integridade** na empresa.",
+    "exemplos": [],
+    "macete": "AMID: Advertência, Multa, Impedimento, Declaração de inidoneidade."
+   },
+   "dica": "Uma das opções atinge a cidadania, e não a empresa.",
+   "dicaBolso": "Sanções: AMID.",
+   "fonte": "Lei nº 14.133/2021, art. 156 (planalto.gov.br)",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Sobre o alcance e o prazo das sanções mais graves da Lei nº 14.133/2021, é correto afirmar que:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "o impedimento vale no ente que aplicou a sanção, por até 3 anos, e a inidoneidade em todos os entes, de 3 a 6 anos."
+    },
+    {
+     "letra": "B",
+     "texto": "o impedimento vale em todos os entes, por até 6 anos, e a inidoneidade só no órgão que aplicou, por até 2 anos."
+    },
+    {
+     "letra": "C",
+     "texto": "as duas sanções valem em todos os entes da federação, por prazo indeterminado, até que o dano seja reparado."
+    },
+    {
+     "letra": "D",
+     "texto": "a inidoneidade vale só no ente que a aplicou, por até 3 anos, e o impedimento em todos os entes, de 3 a 6 anos."
+    },
+    {
+     "letra": "E",
+     "texto": "as duas sanções valem só no órgão que as aplicou, pelo prazo mínimo de 5 anos, sem possibilidade de reabilitação."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "O §4º limita o impedimento à administração direta e indireta do ente que sancionou, por no máximo 3 anos. O §5º estende a inidoneidade a todos os entes, de 3 a 6 anos. As duas admitem reabilitação, com requisitos.",
+   "aula": {
+    "titulo": "Impedimento e inidoneidade",
+    "texto": "A sanção mais grave alcança mais **território** e dura mais **tempo**. Para as duas, há processo conduzido por **comissão** e defesa em 15 dias úteis.",
+    "exemplos": [],
+    "atencao": "A multa pode ser aplicada junto com qualquer das outras sanções."
+   },
+   "dica": "Qual das duas é mais pesada? Ela deve ir mais longe.",
+   "dicaBolso": "Impedimento: no ente, até 3. Inidôneo: no país, 3 a 6.",
+   "fonte": "Lei nº 14.133/2021, art. 156, §§4º e 5º (planalto.gov.br)",
+   "dificuldade": 3
+  },
+  {
+   "enunciado": "A multa por infração administrativa, calculada na forma do edital ou do contrato, tem como limites mínimo e máximo, sobre o valor do contrato:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "5% e 25%."
+    },
+    {
+     "letra": "B",
+     "texto": "1% e 10%."
+    },
+    {
+     "letra": "C",
+     "texto": "0,1% e 50%."
+    },
+    {
+     "letra": "D",
+     "texto": "0,5% e 30%."
+    },
+    {
+     "letra": "E",
+     "texto": "2% e 20%."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "O art. 156, §3º, fixa mínimo de 0,5% e máximo de 30% do valor do contrato licitado ou celebrado por contratação direta. Os outros percentuais aparecem em temas diferentes, como garantia e alteração contratual.",
+   "aula": {
+    "titulo": "Multa",
+    "texto": "Se a multa e as indenizações superarem o valor a pagar à empresa, a diferença é descontada da **garantia** ou cobrada **judicialmente**.",
+    "exemplos": [],
+    "atencao": "A multa por atraso também precisa estar prevista no edital ou no contrato."
+   },
+   "dica": "O piso é menor que 1%.",
+   "dicaBolso": "Multa: de 0,5% a 30% do contrato.",
+   "fonte": "Lei nº 14.133/2021, art. 156, §3º (planalto.gov.br)",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Em uma obra, o recebimento do objeto ocorre em duas etapas, chamadas de recebimento:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "prévio e presumido."
+    },
+    {
+     "letra": "B",
+     "texto": "simples e cumulativo."
+    },
+    {
+     "letra": "C",
+     "texto": "provisório e definitivo."
+    },
+    {
+     "letra": "D",
+     "texto": "técnico e judicial."
+    },
+    {
+     "letra": "E",
+     "texto": "parcial e unilateral."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "O art. 140 prevê o recebimento provisório, com verificação das exigências técnicas, e o definitivo, por servidor ou comissão, depois de comprovado o atendimento do contrato. As demais expressões não são usadas pela lei.",
+   "aula": {
+    "titulo": "Recebimento do objeto",
+    "texto": "A primeira etapa permite **testar e apontar defeitos**. A segunda confirma que tudo foi cumprido, mas não tira a responsabilidade pela **solidez** da obra.",
+    "exemplos": [],
+    "atencao": "O objeto em desacordo com o contrato pode ser rejeitado no todo ou em parte."
+   },
+   "dica": "Primeiro se recebe para conferir, depois para valer.",
+   "dicaBolso": "Provisório confere; definitivo confirma.",
+   "fonte": "Lei nº 14.133/2021, art. 140 (planalto.gov.br)",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Sobre o sistema de registro de preços, é correto afirmar que:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "o fornecedor pode recusar o preço registrado a qualquer momento."
+    },
+    {
+     "letra": "B",
+     "texto": "a administração deve comprar toda a quantidade registrada."
+    },
+    {
+     "letra": "C",
+     "texto": "a ata não obriga a administração a contratar."
+    },
+    {
+     "letra": "D",
+     "texto": "a ata vale por cinco anos, sem prorrogação."
+    },
+    {
+     "letra": "E",
+     "texto": "só pode ser usado para obras de grande vulto."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "O art. 83 diz que o registro implica compromisso de fornecimento, mas não obriga a administração, que pode até fazer licitação específica com motivação. A ata vale 1 ano e pode ser prorrogada por igual período se o preço for vantajoso (art. 84).",
+   "aula": {
+    "titulo": "Registro de preços",
+    "texto": "O sistema é útil quando a necessidade é **frequente** ou a quantidade é **incerta**. Evita estoques grandes e nova licitação a cada compra.",
+    "exemplos": [],
+    "atencao": "O compromisso pesa para o fornecedor, e não para o órgão."
+   },
+   "dica": "O registro guarda um preço. Ele obriga quem?",
+   "dicaBolso": "Ata de 1 ano: obriga o fornecedor, não o órgão.",
+   "fonte": "Lei nº 14.133/2021, arts. 6º, XLV, e 82 a 84 (planalto.gov.br)",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Uma ata de registro de preços tem 1.000 unidades registradas para o gerenciador e os participantes. Respeitadas as demais condições, um órgão não participante e o conjunto de todas as adesões podem contratar, no máximo, respectivamente:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "500 e 1.000 unidades."
+    },
+    {
+     "letra": "B",
+     "texto": "500 e 2.000 unidades."
+    },
+    {
+     "letra": "C",
+     "texto": "1.000 e 2.000 unidades."
+    },
+    {
+     "letra": "D",
+     "texto": "250 e 500 unidades."
+    },
+    {
+     "letra": "E",
+     "texto": "100 e 5.000 unidades."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "O §4º do art. 86 limita cada órgão aderente a 50% dos quantitativos registrados: 500. O §5º limita o total das adesões ao dobro de cada item registrado: 2.000, qualquer que seja o número de aderentes.",
+   "aula": {
+    "titulo": "Adesão à ata",
+    "texto": "A adesão é conhecida como **carona**. Ela exige justificar a vantagem, comprovar preço compatível com o mercado e ter a concordância do **gerenciador** e do **fornecedor**.",
+    "exemplos": [],
+    "atencao": "Os limites evitam que uma ata pequena vire contrato para o país inteiro."
+   },
+   "dica": "Um limite é por órgão, o outro é pela soma das caronas.",
+   "dicaBolso": "Carona: 50% por órgão e o dobro no total.",
+   "fonte": "Lei nº 14.133/2021, art. 86, §§4º e 5º (planalto.gov.br)",
+   "dificuldade": 3
+  },
+  {
+   "enunciado": "A prefeitura quer que todas as clínicas que cumpram os requisitos possam atender servidores, com preço único, e cada paciente escolherá a clínica. O procedimento auxiliar adequado é:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "a pré-qualificação."
+    },
+    {
+     "letra": "B",
+     "texto": "o leilão reverso."
+    },
+    {
+     "letra": "C",
+     "texto": "o registro cadastral."
+    },
+    {
+     "letra": "D",
+     "texto": "o credenciamento."
+    },
+    {
+     "letra": "E",
+     "texto": "a manifestação de interesse."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "No credenciamento, a administração convoca todos os interessados que atendam às condições, e uma das hipóteses do art. 79 é a seleção a critério de terceiros, como o paciente. A pré-qualificação analisa condições antes de uma licitação, e a manifestação de interesse pede estudos à iniciativa privada.",
+   "aula": {
+    "titulo": "Credenciamento",
+    "texto": "Se **todos** podem ser contratados, não existe disputa. Por isso, a contratação dos credenciados ocorre por **inexigibilidade**.",
+    "exemplos": [],
+    "atencao": "O edital deve ficar aberto para permitir a entrada de novos interessados."
+   },
+   "dica": "Não há um vencedor: quem cumpre as regras entra.",
+   "dicaBolso": "Todos os aptos entram: credenciamento.",
+   "fonte": "Lei nº 14.133/2021, arts. 78 a 80 (planalto.gov.br)",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Na compra de bens, a indicação de marca ou modelo no edital:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "é admitida por exceção, com justificativa formal prevista na lei."
+    },
+    {
+     "letra": "B",
+     "texto": "é proibida em qualquer caso, mesmo para manter a padronização."
+    },
+    {
+     "letra": "C",
+     "texto": "é admitida só quando houver um único licitante."
+    },
+    {
+     "letra": "D",
+     "texto": "é livre, se o fornecedor da marca for do próprio município."
+    },
+    {
+     "letra": "E",
+     "texto": "é obrigatória, para facilitar a comparação dos preços."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "O art. 41, I, admite a indicação em casos como padronização, compatibilidade com o que já existe ou quando a marca servir de referência, sempre com justificativa formal. Não há liberdade nem proibição absoluta, e preferência pela sede do fornecedor é vedada.",
+   "aula": {
+    "titulo": "Indicação de marca",
+    "texto": "Citar marca pode **dirigir** a licitação, mas há situações legítimas, como peças para um equipamento que já existe. O que separa as duas é a **motivação técnica**.",
+    "exemplos": [],
+    "atencao": "Expressões como \"ou similar\" ajudam quando a marca é só referência."
+   },
+   "dica": "Pense em comprar cartucho para uma impressora já instalada.",
+   "dicaBolso": "Marca só com justificativa formal.",
+   "fonte": "Lei nº 14.133/2021, art. 41, I (planalto.gov.br)",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "No pregão, considera-se empatada com a melhor proposta a oferta de microempresa que seja superior em até:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "2%."
+    },
+    {
+     "letra": "B",
+     "texto": "15%."
+    },
+    {
+     "letra": "C",
+     "texto": "10%."
+    },
+    {
+     "letra": "D",
+     "texto": "20%."
+    },
+    {
+     "letra": "E",
+     "texto": "5%."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "O art. 44, §2º, da LC nº 123/2006 fixa 5% no pregão. Nas demais modalidades, o intervalo é de 10%. Nesse caso, a microempresa pode apresentar proposta de preço inferior à da primeira colocada.",
+   "aula": {
+    "titulo": "Empate ficto",
+    "texto": "O benefício tem o nome de **empate ficto**, porque a lei trata como empate o que é apenas uma diferença pequena. Ele só vale quando a melhor oferta **não** é de outra empresa de pequeno porte.",
+    "exemplos": [],
+    "atencao": "O benefício não dá a vitória: dá a chance de cobrir o preço."
+   },
+   "dica": "No pregão, o intervalo é menor que nas outras modalidades.",
+   "dicaBolso": "Empate ficto: 5% no pregão e 10% no resto.",
+   "fonte": "Lei Complementar nº 123/2006, art. 44; Lei nº 14.133/2021, art. 4º (planalto.gov.br)",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Em licitação de obra orçada pela administração em R$ 1.000.000, a lei considera inexequível a proposta inferior a:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "R$ 500.000."
+    },
+    {
+     "letra": "B",
+     "texto": "R$ 850.000."
+    },
+    {
+     "letra": "C",
+     "texto": "R$ 750.000."
+    },
+    {
+     "letra": "D",
+     "texto": "R$ 700.000."
+    },
+    {
+     "letra": "E",
+     "texto": "R$ 900.000."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "O §4º do art. 59 usa 75% do valor orçado para obras e serviços de engenharia: 750.000. O percentual de 85% aparece no §5º, que exige garantia adicional do vencedor com proposta abaixo dessa marca, e não na inexequibilidade.",
+   "aula": {
+    "titulo": "Proposta inexequível",
+    "texto": "Preço baixo demais pode significar **obra abandonada**. A jurisprudência do TCU entende que a presunção é **relativa** e que a empresa deve poder demonstrar que consegue executar.",
+    "exemplos": [],
+    "atencao": "Há dois percentuais próximos, com consequências diferentes."
+   },
+   "dica": "A marca corresponde a três quartos do orçamento.",
+   "dicaBolso": "Obra: abaixo de 75%, inexequível; abaixo de 85%, garantia extra.",
+   "fonte": "Lei nº 14.133/2021, art. 59, §4º (planalto.gov.br)",
+   "dificuldade": 3
+  },
+  {
+   "enunciado": "Em caso de empate real entre duas propostas, o primeiro critério de desempate da Lei nº 14.133/2021 é:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "o sorteio público entre as empresas empatadas."
+    },
+    {
+     "letra": "B",
+     "texto": "a empresa mais antiga no mesmo ramo."
+    },
+    {
+     "letra": "C",
+     "texto": "o programa de integridade da empresa."
+    },
+    {
+     "letra": "D",
+     "texto": "a empresa com maior número de empregados."
+    },
+    {
+     "letra": "E",
+     "texto": "a disputa final, com nova proposta em ato contínuo."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "O art. 60 segue esta ordem: disputa final, avaliação do desempenho contratual prévio, ações de equidade entre homens e mulheres no trabalho e programa de integridade. Este último é critério, mas é o quarto. O sorteio não está entre os quatro critérios do artigo.",
+   "aula": {
+    "titulo": "Desempate",
+    "texto": "A lei preferiu critérios que **melhoram a proposta** ou premiam **boas práticas**. A ordem é obrigatória, e só se passa ao seguinte se o empate continuar.",
+    "exemplos": [],
+    "atencao": "Estar na lista não basta: a questão pergunta a ordem."
+   },
+   "dica": "O mais vantajoso para o órgão é tentar um preço melhor.",
+   "dicaBolso": "Empatou? Primeiro, nova proposta.",
+   "fonte": "Lei nº 14.133/2021, art. 60 (planalto.gov.br)",
+   "dificuldade": 3
+  },
+  {
+   "enunciado": "Na contratação integrada, o contratado é responsável por:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "elaborar os projetos básico e executivo e executar a obra."
+    },
+    {
+     "letra": "B",
+     "texto": "elaborar o edital e o orçamento estimado da obra."
+    },
+    {
+     "letra": "C",
+     "texto": "elaborar apenas o projeto executivo e executar a obra."
+    },
+    {
+     "letra": "D",
+     "texto": "executar a obra, com todos os projetos já prontos."
+    },
+    {
+     "letra": "E",
+     "texto": "elaborar apenas o anteprojeto, sem executar a obra."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "O art. 6º, XXXII, inclui na contratação integrada a elaboração e o desenvolvimento dos projetos básico e executivo, com base no anteprojeto da administração, e a execução. Na semi-integrada, o contratado faz só o projeto executivo.",
+   "aula": {
+    "titulo": "Contratação integrada",
+    "texto": "Com mais liberdade para propor a solução, a empresa também assume mais **riscos**. Por isso, a **matriz de riscos** é obrigatória nesses regimes.",
+    "exemplos": [],
+    "macete": "Integrada: faz os dois projetos. Semi: faz um."
+   },
+   "dica": "O nome indica que tudo está junto nas mãos do contratado.",
+   "dicaBolso": "Integrada: básico + executivo + obra.",
+   "fonte": "Lei nº 14.133/2021, arts. 6º, XXXII e XXXIII, e 46 (planalto.gov.br)",
+   "dificuldade": 3
+  },
+  {
+   "enunciado": "Encerradas as fases de julgamento e habilitação e esgotados os recursos, a autoridade superior constatou ilegalidade insanável no processo. Ela deve:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "adjudicar o objeto à segunda colocada, como compensação."
+    },
+    {
+     "letra": "B",
+     "texto": "anular a licitação, ouvidos antes os interessados."
+    },
+    {
+     "letra": "C",
+     "texto": "transformar a licitação em dispensa por emergência."
+    },
+    {
+     "letra": "D",
+     "texto": "homologar o resultado e corrigir a falha depois do contrato."
+    },
+    {
+     "letra": "E",
+     "texto": "revogar a licitação por conveniência, sem explicar o motivo."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "O art. 71 prevê quatro caminhos: sanear, revogar, anular ou adjudicar e homologar. Ilegalidade insanável leva à anulação, com manifestação prévia dos interessados (§3º). A revogação depende de conveniência por fato superveniente comprovado, e não de ilegalidade.",
+   "aula": {
+    "titulo": "Encerramento da licitação",
+    "texto": "Antes de anular, a autoridade verifica se o defeito é **sanável**. Se for, o processo volta para **correção**, o que evita perder todo o trabalho.",
+    "exemplos": [],
+    "atencao": "Na anulação, a autoridade indica os atos com defeito e apura responsabilidades."
+   },
+   "dica": "O problema é de legalidade e não tem conserto.",
+   "dicaBolso": "Ilegal sem conserto: anular.",
+   "fonte": "Lei nº 14.133/2021, art. 71 (planalto.gov.br)",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Em uma licitação para compra de móveis, NÃO poderá disputar a empresa cujo dono seja:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "morador de cidade distante do órgão contratante."
+    },
+    {
+     "letra": "B",
+     "texto": "microempreendedor enquadrado em lei própria."
+    },
+    {
+     "letra": "C",
+     "texto": "fornecedor atual do mesmo órgão, sem sanções."
+    },
+    {
+     "letra": "D",
+     "texto": "irmão do fiscal do contrato no órgão contratante."
+    },
+    {
+     "letra": "E",
+     "texto": "ex-servidor de outro município, já aposentado."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "O art. 14, IV, impede a participação de quem seja cônjuge, companheiro ou parente até o terceiro grau de dirigente do órgão ou de agente que atue na licitação, na fiscalização ou na gestão do contrato. Residir longe, já ser fornecedor ou ter porte pequeno não impede a disputa.",
+   "aula": {
+    "titulo": "Quem não pode participar",
+    "texto": "As proibições evitam **conflito de interesses** e acesso a informação privilegiada. A vedação do parentesco deve constar **expressamente do edital**.",
+    "exemplos": [],
+    "atencao": "A lei usa o terceiro grau, como na súmula do nepotismo."
+   },
+   "dica": "Em qual caso alguém de dentro do processo tem laço de família com a empresa?",
+   "dicaBolso": "Parente até o 3º grau de quem atua no processo: fora.",
+   "fonte": "Lei nº 14.133/2021, art. 14, IV (planalto.gov.br)",
+   "dificuldade": 2
+  }
+ ]
+}

@@ -1,0 +1,1600 @@
+{
+ "assunto": "bib-adm-redacao-arquivo-atendimento",
+ "nome": "Redação oficial, arquivo, atendimento ao público e ética",
+ "cargos": "todos",
+ "status": "rascunho",
+ "origem": "autoral",
+ "questoes": [
+  {
+   "enunciado": "São atributos da redação oficial, segundo o Manual de Redação da Presidência da República:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "criatividade, opinião e persuasão."
+    },
+    {
+     "letra": "B",
+     "texto": "clareza, concisão e impessoalidade."
+    },
+    {
+     "letra": "C",
+     "texto": "informalidade, humor e brevidade."
+    },
+    {
+     "letra": "D",
+     "texto": "erudição, prolixidade e formalidade."
+    },
+    {
+     "letra": "E",
+     "texto": "subjetividade, emoção e beleza."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "O Manual lista clareza e precisão, objetividade, concisão, coesão e coerência, impessoalidade, formalidade e padronização e uso da norma padrão. Emoção, opinião pessoal e texto longo afastam o documento de sua finalidade, que é comunicar.",
+   "aula": {
+    "titulo": "Atributos da redação oficial",
+    "texto": "O texto oficial fala em nome do **serviço público** e precisa ser entendido por **qualquer cidadão**. Por isso, jargão e palavras rebuscadas atrapalham.",
+    "exemplos": [],
+    "atencao": "Formal não quer dizer difícil."
+   },
+   "dica": "O documento deve ser entendido de imediato e não expressar sentimentos de quem escreve.",
+   "dicaBolso": "Texto oficial: claro, breve e impessoal.",
+   "fonte": "Manual de Redação da Presidência da República, 3ª edição, 2018",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Um servidor escreve a uma autoridade de hierarquia superior à do remetente. O fecho adequado ao ofício é:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Atenciosamente,"
+    },
+    {
+     "letra": "B",
+     "texto": "Saudações,"
+    },
+    {
+     "letra": "C",
+     "texto": "Respeitosamente,"
+    },
+    {
+     "letra": "D",
+     "texto": "Abraços,"
+    },
+    {
+     "letra": "E",
+     "texto": "Cordialmente,"
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "O Manual prevê \"Respeitosamente\" para autoridades de hierarquia superior, inclusive o Presidente da República, e \"Atenciosamente\" para autoridades de mesma hierarquia, inferior ou demais casos. Os outros fechos não fazem parte do padrão.",
+   "aula": {
+    "titulo": "Fechos das comunicações",
+    "texto": "A padronização reduziu os fechos a apenas **dois**. A escolha depende da **posição** do destinatário em relação a quem assina.",
+    "exemplos": [],
+    "atencao": "Comunicações a autoridades estrangeiras seguem tradição própria."
+   },
+   "dica": "O destinatário está acima do remetente.",
+   "dicaBolso": "Acima: Respeitosamente. Igual ou abaixo: Atenciosamente.",
+   "fonte": "Manual de Redação da Presidência da República, 3ª edição, 2018",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Na 3ª edição do Manual de Redação da Presidência, os antigos documentos ofício, aviso e memorando:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "passaram a ter três formatos e três nomes obrigatórios."
+    },
+    {
+     "letra": "B",
+     "texto": "foram extintos, e toda comunicação passou a ser verbal."
+    },
+    {
+     "letra": "C",
+     "texto": "foram substituídos por mensagens de aplicativo de celular."
+    },
+    {
+     "letra": "D",
+     "texto": "continuam distintos, e o memorando é usado só entre ministros."
+    },
+    {
+     "letra": "E",
+     "texto": "foram unificados no padrão ofício, com uma só nomenclatura."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "A 3ª edição adotou o nome ofício para as três hipóteses, com a mesma diagramação. Antes, o memorando era interno e o aviso era usado entre ministros. O documento escrito continua sendo a regra.",
+   "aula": {
+    "titulo": "Padrão ofício",
+    "texto": "A uniformização facilita a **produção** e a **leitura** dos documentos. Muitas prefeituras ainda usam o nome memorando por **norma própria**, o que não muda a regra do Manual.",
+    "exemplos": [],
+    "atencao": "Se a questão citar o Manual federal, siga a edição em vigor."
+   },
+   "dica": "A mudança buscou simplificar ou criar mais modelos?",
+   "dicaBolso": "3ª edição: tudo é ofício.",
+   "fonte": "Manual de Redação da Presidência da República, 3ª edição, 2018",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Assinale a frase escrita de acordo com a norma padrão.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Vossa Senhoria designarás teu substituto."
+    },
+    {
+     "letra": "B",
+     "texto": "Vossa Senhoria designareis vosso substituto."
+    },
+    {
+     "letra": "C",
+     "texto": "Vossa Senhoria designareis seu substituto."
+    },
+    {
+     "letra": "D",
+     "texto": "Vossa Senhoria designará seu substituto."
+    },
+    {
+     "letra": "E",
+     "texto": "Vossa Senhoria designará vosso substituto."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "Embora se refiram à pessoa com quem se fala, os pronomes de tratamento levam o verbo e os possessivos para a terceira pessoa: designará e seu. As formas designareis, designarás, vosso e teu são de segunda pessoa.",
+   "aula": {
+    "titulo": "Concordância com pronomes de tratamento",
+    "texto": "A palavra \"Vossa\" engana e faz pensar em \"vós\". O núcleo da expressão é **Senhoria**, substantivo que equivale a **ele ou ela** na concordância.",
+    "exemplos": [],
+    "atencao": "O adjetivo concorda com o sexo da pessoa: \"Vossa Excelência está cansado\" ou \"cansada\"."
+   },
+   "dica": "Troque o tratamento por \"ele\" e leia de novo.",
+   "dicaBolso": "Vossa Senhoria + verbo e possessivo de 3ª pessoa.",
+   "fonte": "Manual de Redação da Presidência da República, 3ª edição, 2018",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Em uma conversa sobre a ministra, que não está presente, o servidor deve dizer:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "\"Sua Excelência chegará às dez horas.\""
+    },
+    {
+     "letra": "B",
+     "texto": "\"Vossa Excelência chegareis às dez horas.\""
+    },
+    {
+     "letra": "C",
+     "texto": "\"Vossa Senhoria chegará às dez horas.\""
+    },
+    {
+     "letra": "D",
+     "texto": "\"Vossa Excelência chegará às dez horas.\""
+    },
+    {
+     "letra": "E",
+     "texto": "\"Sua Excelência chegareis às dez horas.\""
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "Usa-se \"Sua\" quando se fala da pessoa e \"Vossa\" quando se fala com ela. O verbo vai para a terceira pessoa nos dois casos. Vossa Senhoria, além de se dirigir a quem ouve, não é o tratamento tradicional de ministro.",
+   "aula": {
+    "titulo": "Vossa e Sua Excelência",
+    "texto": "O par **Vossa/Sua** separa a pessoa com quem se fala da pessoa **de quem se fala**. No endereçamento de envelope, usa-se a forma \"A Sua Excelência\".",
+    "exemplos": [],
+    "macete": "Vossa: olho no olho. Sua: pelas costas."
+   },
+   "dica": "A ministra está ouvindo a conversa?",
+   "dicaBolso": "Falar de alguém: Sua Excelência.",
+   "fonte": "Manual de Redação da Presidência da República, 3ª edição, 2018",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Assinale a forma mais adequada de escrever o campo \"Assunto\" em um ofício.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Assunto: URGENTE!!! LER AGORA!!!"
+    },
+    {
+     "letra": "B",
+     "texto": "Assunto: Várias coisas importantes."
+    },
+    {
+     "letra": "C",
+     "texto": "Assunto: Venho por meio deste solicitar o que segue abaixo."
+    },
+    {
+     "letra": "D",
+     "texto": "Assunto: Pedido."
+    },
+    {
+     "letra": "E",
+     "texto": "Assunto: Solicitação de reparo no telhado da escola."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "O assunto deve dar ideia geral do conteúdo, de modo sucinto e claro. \"Pedido\" e \"várias coisas\" nada informam, o apelo com exclamações foge da formalidade, e a fórmula \"venho por meio deste\" é dispensável.",
+   "aula": {
+    "titulo": "Assunto do ofício",
+    "texto": "Quem recebe dezenas de documentos decide pela linha do assunto o que **tratar primeiro** e para onde **encaminhar**. Um bom assunto também facilita a busca no futuro.",
+    "exemplos": [],
+    "atencao": "Expressões como \"venho por meio deste\" não acrescentam informação."
+   },
+   "dica": "Qual opção permite saber do que trata o documento antes de abri-lo?",
+   "dicaBolso": "Assunto: curto e específico.",
+   "fonte": "Manual de Redação da Presidência da República, 3ª edição, 2018",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "A frase \"Vimos, por intermédio do presente, informar a Vossa Senhoria que a reunião foi adiada para o dia 10\" fica mais concisa, sem perder informação, em:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Informo que a reunião foi adiada para o dia 10."
+    },
+    {
+     "letra": "B",
+     "texto": "Vimos informar, por meio deste, o adiamento da referida reunião."
+    },
+    {
+     "letra": "C",
+     "texto": "Tenho a honra de comunicar o adiamento da reunião para o dia 10."
+    },
+    {
+     "letra": "D",
+     "texto": "Informo que houve uma mudança na reunião."
+    },
+    {
+     "letra": "E",
+     "texto": "A reunião que seria feita não será feita no dia que seria."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "A versão correta mantém o essencial: o que houve e a nova data. Duas opções omitem a data, outra é confusa, e \"tenho a honra\" é floreio sem informação.",
+   "aula": {
+    "titulo": "Concisão",
+    "texto": "Ser conciso é usar o **mínimo de palavras** com o **máximo de informação**. Cortar dados importantes não é concisão, é **omissão**.",
+    "exemplos": [],
+    "atencao": "Depois de cortar, confira se quem lê ainda sabe o que, quando e onde."
+   },
+   "dica": "Elimine os enfeites, mas cuide para a nova data continuar no texto.",
+   "dicaBolso": "Corte o enfeite, mantenha o dado.",
+   "fonte": "Manual de Redação da Presidência da República, 3ª edição, 2018",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Sobre o uso do correio eletrônico em comunicações oficiais, é correto:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "escrever tudo em letras maiúsculas para destacar a importância da mensagem."
+    },
+    {
+     "letra": "B",
+     "texto": "deixar o assunto em branco quando o destinatário já conhece o remetente."
+    },
+    {
+     "letra": "C",
+     "texto": "preencher o assunto com clareza e usar linguagem compatível com a comunicação oficial."
+    },
+    {
+     "letra": "D",
+     "texto": "tratar de assuntos oficiais pela conta pessoal, para responder com maior rapidez."
+    },
+    {
+     "letra": "E",
+     "texto": "usar fundos coloridos e figuras para deixar a mensagem mais simpática ao leitor."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "O Manual recomenda assunto claro, linguagem adequada e conta institucional. Fundos e figuras atrapalham, a conta pessoal compromete a segurança e o registro, e o texto todo em maiúsculas dificulta a leitura.",
+   "aula": {
+    "titulo": "Correio eletrônico",
+    "texto": "O e-mail é rápido e flexível, mas continua sendo um **documento** de trabalho. O que se escreve nele pode ser guardado e usado como **prova**.",
+    "exemplos": [],
+    "atencao": "Antes de \"responder a todos\", veja se todos precisam receber a resposta."
+   },
+   "dica": "A rapidez do meio não dispensa o cuidado com a linguagem.",
+   "dicaBolso": "E-mail oficial: conta do órgão, assunto claro e tom adequado.",
+   "fonte": "Manual de Redação da Presidência da República, 3ª edição, 2018",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "O registro escrito e resumido dos fatos, discussões e decisões de uma reunião é feito em:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "requerimento."
+    },
+    {
+     "letra": "B",
+     "texto": "ata."
+    },
+    {
+     "letra": "C",
+     "texto": "procuração."
+    },
+    {
+     "letra": "D",
+     "texto": "edital."
+    },
+    {
+     "letra": "E",
+     "texto": "atestado."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "A ata registra o que ocorreu em reunião ou assembleia. O atestado afirma um fato de que o órgão tem conhecimento, o requerimento faz um pedido, a procuração dá poderes a alguém e o edital divulga condições ou convocação.",
+   "aula": {
+    "titulo": "Outros documentos oficiais",
+    "texto": "A ata costuma ser escrita **sem parágrafos nem espaços em branco**, para impedir acréscimos. Um erro percebido na hora é corrigido com a expressão **\"digo\"**, e depois, com \"em tempo\".",
+    "exemplos": [],
+    "atencao": "Cada tipo de documento tem uma finalidade, e trocar o nome gera confusão."
+   },
+   "dica": "Qual documento conta o que foi decidido por um grupo?",
+   "dicaBolso": "Reunião se registra em ata.",
+   "fonte": "Manual de Redação da Presidência da República, 3ª edição, 2018",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "O documento que reproduz informações constantes de registros ou processos existentes na repartição, com fé pública, é:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "o memorando."
+    },
+    {
+     "letra": "B",
+     "texto": "a circular."
+    },
+    {
+     "letra": "C",
+     "texto": "o relatório."
+    },
+    {
+     "letra": "D",
+     "texto": "a certidão."
+    },
+    {
+     "letra": "E",
+     "texto": "o convite."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "A certidão transcreve ou resume o que está em assentamentos do órgão. O relatório descreve atividades ou fatos apurados, a circular leva a mesma mensagem a vários destinatários, e memorando e convite têm outras funções.",
+   "aula": {
+    "titulo": "Atestado, certidão e declaração",
+    "texto": "**Certidão** se apoia em um registro já existente. **Atestado** confirma um fato ou situação que o agente conhece, mesmo que não esteja em livro.",
+    "exemplos": [],
+    "atencao": "A Constituição garante certidões em repartições públicas para defesa de direitos, sem cobrança de taxa."
+   },
+   "dica": "A informação já está nos arquivos e só será transcrita.",
+   "dicaBolso": "Certidão copia o registro; atestado afirma o fato.",
+   "fonte": "Doutrina de redação administrativa",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Um servidor deseja pedir licença prevista em lei. O documento adequado para fazer o pedido à autoridade é o:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "edital."
+    },
+    {
+     "letra": "B",
+     "texto": "requerimento."
+    },
+    {
+     "letra": "C",
+     "texto": "parecer."
+    },
+    {
+     "letra": "D",
+     "texto": "decreto."
+    },
+    {
+     "letra": "E",
+     "texto": "relatório."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "O requerimento é o instrumento usado para pedir algo à autoridade, com base em um direito. O parecer traz opinião técnica, o relatório descreve atividades, o edital divulga e convoca, e o decreto é ato do chefe do Executivo.",
+   "aula": {
+    "titulo": "Requerimento",
+    "texto": "Um bom pedido identifica **quem pede**, **o que pede** e **por quê**. Data e assinatura completam o documento, e as provas vão anexadas.",
+    "exemplos": [],
+    "atencao": "A recusa do órgão em receber o documento, sem motivo, é proibida."
+   },
+   "dica": "O nome do documento vem do verbo que significa \"pedir\".",
+   "dicaBolso": "Pedir direito: requerimento.",
+   "fonte": "Doutrina de redação administrativa; Lei nº 9.784/1999, art. 6º (planalto.gov.br)",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Os documentos em uso frequente, que ficam perto de quem os produziu, formam o arquivo:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "inativo."
+    },
+    {
+     "letra": "B",
+     "texto": "intermediário."
+    },
+    {
+     "letra": "C",
+     "texto": "histórico."
+    },
+    {
+     "letra": "D",
+     "texto": "corrente."
+    },
+    {
+     "letra": "E",
+     "texto": "permanente."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "Os documentos correntes estão em curso ou são consultados com frequência. Os intermediários aguardam eliminação ou recolhimento e têm pouco uso, e os permanentes são guardados por seu valor histórico, probatório ou informativo.",
+   "aula": {
+    "titulo": "Idades documentais",
+    "texto": "A teoria das **três idades** acompanha a vida do documento conforme o **uso** e o **valor**. A passagem de uma fase para outra é definida por prazos, e não pela aparência do papel.",
+    "exemplos": [],
+    "macete": "CIP: Corrente, Intermediário, Permanente."
+   },
+   "dica": "A frequência do uso dá a resposta.",
+   "dicaBolso": "Uso frequente: arquivo corrente.",
+   "fonte": "Lei nº 8.159/1991, art. 8º (planalto.gov.br)",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "A passagem de documentos do arquivo intermediário para o arquivo permanente chama-se:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "expedição."
+    },
+    {
+     "letra": "B",
+     "texto": "classificação."
+    },
+    {
+     "letra": "C",
+     "texto": "tramitação."
+    },
+    {
+     "letra": "D",
+     "texto": "transferência."
+    },
+    {
+     "letra": "E",
+     "texto": "recolhimento."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "Recolhimento é a entrada no arquivo permanente. Transferência é a passagem do corrente para o intermediário. Tramitação é o caminho do documento entre setores, expedição é a saída, e classificação é a atribuição de código conforme o assunto.",
+   "aula": {
+    "titulo": "Transferência e recolhimento",
+    "texto": "Cada mudança de fase tem **nome próprio** e segue os prazos da **tabela de temporalidade**. Documentos sem valor permanente vão para a eliminação.",
+    "exemplos": [],
+    "macete": "TransfeRe para o inteRmediário; recoLhe para sempre."
+   },
+   "dica": "Para guardar para sempre, o documento é...",
+   "dicaBolso": "Corrente → intermediário: transferência. → permanente: recolhimento.",
+   "fonte": "Lei nº 8.159/1991, art. 8º (planalto.gov.br); doutrina arquivística",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "O valor que o documento tem para a administração que o criou, ligado a fins administrativos, fiscais ou legais, é o valor:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "permanente."
+    },
+    {
+     "letra": "B",
+     "texto": "secundário."
+    },
+    {
+     "letra": "C",
+     "texto": "primário."
+    },
+    {
+     "letra": "D",
+     "texto": "cultural."
+    },
+    {
+     "letra": "E",
+     "texto": "histórico."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "O valor primário se relaciona ao motivo da criação e é temporário. O secundário interessa a outros fins, como pesquisa e prova para o futuro, e justifica a guarda permanente. Histórico e cultural são aspectos do secundário.",
+   "aula": {
+    "titulo": "Valor dos documentos",
+    "texto": "Todo documento nasce com valor **primário**. Só alguns ganham valor **secundário**, e são eles que chegam ao arquivo permanente.",
+    "exemplos": [],
+    "atencao": "Um documento pode perder o uso administrativo e continuar importante para a história."
+   },
+   "dica": "Foi criado para quê? Esse é o primeiro valor.",
+   "dicaBolso": "Primário: administração. Secundário: história e pesquisa.",
+   "fonte": "Doutrina arquivística; Dicionário Brasileiro de Terminologia Arquivística (Arquivo Nacional)",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "O instrumento que define os prazos de guarda e a destinação final de cada conjunto de documentos é:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "a tabela de temporalidade."
+    },
+    {
+     "letra": "B",
+     "texto": "o organograma."
+    },
+    {
+     "letra": "C",
+     "texto": "o livro de ponto."
+    },
+    {
+     "letra": "D",
+     "texto": "a agenda de compromissos."
+    },
+    {
+     "letra": "E",
+     "texto": "o plano de cargos."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "A tabela de temporalidade registra os prazos nas fases corrente e intermediária e indica eliminação ou guarda permanente. Os demais itens tratam de frequência, carreira, estrutura e horários.",
+   "aula": {
+    "titulo": "Tabela de temporalidade",
+    "texto": "A tabela resulta da **avaliação** feita por uma comissão e precisa de **aprovação** da autoridade competente. Ela costuma andar junto com o **plano de classificação**.",
+    "exemplos": [],
+    "atencao": "Sem esse instrumento, jogar documentos fora pode ser crime."
+   },
+   "dica": "O nome lembra \"tempo\".",
+   "dicaBolso": "Quanto tempo guardar? Veja a tabela de temporalidade.",
+   "fonte": "Doutrina arquivística; Conselho Nacional de Arquivos (Conarq)",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Conforme a Lei nº 8.159/1991, os documentos de valor permanente são:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "vendáveis em leilão público."
+    },
+    {
+     "letra": "B",
+     "texto": "de uso exclusivo do órgão produtor."
+    },
+    {
+     "letra": "C",
+     "texto": "inalienáveis e imprescritíveis."
+    },
+    {
+     "letra": "D",
+     "texto": "sigilosos por tempo indeterminado."
+    },
+    {
+     "letra": "E",
+     "texto": "descartáveis depois de digitalizados."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "O art. 10 declara os documentos permanentes inalienáveis e imprescritíveis. Eles não podem ser vendidos nem destruídos, mesmo que digitalizados, e, em regra, podem ser consultados por qualquer pessoa.",
+   "aula": {
+    "titulo": "Eliminação e guarda permanente",
+    "texto": "A eliminação de documentos públicos só ocorre com **autorização da instituição arquivística pública** competente. Destruir documento permanente gera responsabilidade **penal, civil e administrativa**.",
+    "exemplos": [],
+    "atencao": "Digitalizar facilita a consulta, mas não autoriza descartar o original permanente."
+   },
+   "dica": "Pense na proteção dada aos bens públicos que pertencem a todos.",
+   "dicaBolso": "Permanente não se vende e não se elimina.",
+   "fonte": "Lei nº 8.159/1991, arts. 9º e 10 (planalto.gov.br)",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "O princípio segundo o qual os documentos de uma instituição não devem ser misturados aos de outra é o da:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "temporalidade."
+    },
+    {
+     "letra": "B",
+     "texto": "proveniência."
+    },
+    {
+     "letra": "C",
+     "texto": "cumulatividade."
+    },
+    {
+     "letra": "D",
+     "texto": "universalidade."
+    },
+    {
+     "letra": "E",
+     "texto": "territorialidade comercial."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "A proveniência, ou respeito aos fundos, mantém juntos os documentos de uma mesma origem. A cumulatividade diz que o arquivo se forma de modo natural e progressivo. Temporalidade se refere a prazos, e os demais não tratam desse tema.",
+   "aula": {
+    "titulo": "Princípio da proveniência",
+    "texto": "**Fundo** é o conjunto de documentos de uma mesma origem. Misturar fundos apaga o **contexto** e dificulta entender por que o documento foi feito.",
+    "exemplos": [],
+    "atencao": "Organizar só por assunto, juntando origens diferentes, é prática de biblioteca."
+   },
+   "dica": "O nome indica \"de onde veio\".",
+   "dicaBolso": "Cada origem no seu fundo: proveniência.",
+   "fonte": "Doutrina arquivística; Dicionário Brasileiro de Terminologia Arquivística (Arquivo Nacional)",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Uma característica que distingue o arquivo da biblioteca é que, no arquivo, os documentos:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "são produzidos ou recebidos no exercício das atividades da instituição."
+    },
+    {
+     "letra": "B",
+     "texto": "são organizados apenas pela cor e pelo tamanho da encadernação."
+    },
+    {
+     "letra": "C",
+     "texto": "são comprados em livrarias conforme o interesse dos leitores."
+    },
+    {
+     "letra": "D",
+     "texto": "têm finalidade principalmente cultural e de lazer."
+    },
+    {
+     "letra": "E",
+     "texto": "existem em muitos exemplares idênticos espalhados pelo país."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "O arquivo nasce das atividades da entidade, com função de prova e de informação. A biblioteca reúne obras por compra, doação ou permuta, muitas vezes com vários exemplares, para estudo, cultura e lazer.",
+   "aula": {
+    "titulo": "Arquivo e biblioteca",
+    "texto": "Os documentos de arquivo têm relação **orgânica** entre si: cada um faz sentido junto dos outros. Essa característica se chama **organicidade**.",
+    "exemplos": [],
+    "atencao": "Um livro comprado pela prefeitura não vira documento de arquivo só por estar na sala do arquivo."
+   },
+   "dica": "Um conjunto nasce do trabalho diário; o outro é colecionado.",
+   "dicaBolso": "Arquivo acumula pelo trabalho; biblioteca coleciona.",
+   "fonte": "Doutrina arquivística",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "São atividades típicas do setor de protocolo:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "pesquisa histórica, restauração e exposição de peças raras."
+    },
+    {
+     "letra": "B",
+     "texto": "compra, estocagem, venda e entrega de mercadorias."
+    },
+    {
+     "letra": "C",
+     "texto": "seleção, treinamento, promoção e demissão de pessoal."
+    },
+    {
+     "letra": "D",
+     "texto": "empenho, liquidação, pagamento e conciliação bancária."
+    },
+    {
+     "letra": "E",
+     "texto": "recebimento, registro, distribuição e controle da tramitação."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "O protocolo recebe, registra, classifica, distribui, controla a tramitação e expede documentos. Os outros grupos são de almoxarifado, recursos humanos, arquivo permanente ou museu e finanças.",
+   "aula": {
+    "titulo": "Atividades do protocolo",
+    "texto": "O protocolo é a **porta de entrada** dos documentos. O registro cria um **número** que permite saber onde o papel está e quem deve responder.",
+    "exemplos": [],
+    "atencao": "Correspondência particular não deve ser aberta pelo protocolo."
+   },
+   "dica": "Pense no caminho de um documento desde que chega ao órgão.",
+   "dicaBolso": "Protocolo recebe, registra, distribui e acompanha.",
+   "fonte": "Doutrina arquivística; Portaria Interministerial MJSP/MGI nº 11/2019",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Pelas regras de alfabetação, o nome \"Carlos Eduardo Nunes Filho\" deve ser arquivado como:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Filho, Carlos Eduardo Nunes."
+    },
+    {
+     "letra": "B",
+     "texto": "Eduardo Nunes Filho, Carlos."
+    },
+    {
+     "letra": "C",
+     "texto": "Nunes, Carlos Eduardo Filho."
+    },
+    {
+     "letra": "D",
+     "texto": "Nunes Filho, Carlos Eduardo."
+    },
+    {
+     "letra": "E",
+     "texto": "Carlos Eduardo, Nunes Filho."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "Entra primeiro o último sobrenome, e as palavras que indicam parentesco, como Filho, Júnior, Neto e Sobrinho, acompanham o sobrenome: Nunes Filho. Elas não abrem a ordem sozinhas.",
+   "aula": {
+    "titulo": "Método alfabético",
+    "texto": "As regras evitam que duas pessoas arquivem o mesmo nome em **lugares diferentes**. Sobrenomes com **adjetivo** ou com \"Santo\" e \"São\", como Castelo Branco e São Paulo, também não se separam.",
+    "exemplos": [],
+    "atencao": "Títulos como Doutor e Professor vão no fim, entre parênteses."
+   },
+   "dica": "Palavra de parentesco não é sobrenome sozinha.",
+   "dicaBolso": "Filho, Júnior e Neto seguem o sobrenome.",
+   "fonte": "Doutrina arquivística (regras de alfabetação)",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Pelas regras de alfabetação, a ordem correta de arquivamento dos nomes João Barbosa, Ana Castelo Branco, Pedro Álvares e Júlio de Almeida é:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Almeida; Álvares; Branco; Barbosa."
+    },
+    {
+     "letra": "B",
+     "texto": "Ana; João; Júlio; Pedro."
+    },
+    {
+     "letra": "C",
+     "texto": "Almeida; Álvares; Barbosa; Castelo Branco."
+    },
+    {
+     "letra": "D",
+     "texto": "Almeida; Barbosa; Castelo Branco; Álvares."
+    },
+    {
+     "letra": "E",
+     "texto": "Álvares; Almeida; Barbosa; Castelo Branco."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "A partícula \"de\" não é considerada, portanto Júlio de Almeida entra em Almeida. Castelo Branco é sobrenome composto e fica na letra C. Na letra A, \"Alm\" vem antes de \"Álv\", e o acento não altera a ordem.",
+   "aula": {
+    "titulo": "Ordenação de nomes",
+    "texto": "Primeiro se define a **entrada** de cada nome, e só então se coloca em **ordem alfabética**. Artigos e preposições, como \"da\" e \"dos\", ficam de fora da ordenação.",
+    "exemplos": [],
+    "atencao": "A ordem é pelo sobrenome de entrada, e não pelo prenome."
+   },
+   "dica": "Ache o sobrenome de entrada dos quatro e compare letra por letra.",
+   "dicaBolso": "Ignora \"de\", une \"Castelo Branco\".",
+   "fonte": "Doutrina arquivística (regras de alfabetação)",
+   "dificuldade": 3
+  },
+  {
+   "enunciado": "No método dígito-terminal, o documento de número 12.34.56 é procurado começando pelo grupo:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "12, depois 34 e depois 56."
+    },
+    {
+     "letra": "B",
+     "texto": "34, depois 12 e depois 56."
+    },
+    {
+     "letra": "C",
+     "texto": "56, depois 12 e depois 34."
+    },
+    {
+     "letra": "D",
+     "texto": "56, depois 34 e depois 12."
+    },
+    {
+     "letra": "E",
+     "texto": "34, depois 56 e depois 12."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "O número é dividido em grupos de dois dígitos, lidos da direita para a esquerda: 56 indica a gaveta, 34 a guia e 12 a pasta. Ler da esquerda para a direita seria o método numérico simples.",
+   "aula": {
+    "titulo": "Método dígito-terminal",
+    "texto": "O método distribui os novos documentos por **várias gavetas**, o que evita acúmulo em um só lugar e reduz erros em arquivos **grandes**.",
+    "exemplos": [],
+    "macete": "Terminal: comece pelo fim."
+   },
+   "dica": "O nome do método diz por onde começar.",
+   "dicaBolso": "Dígito-terminal: lê da direita para a esquerda.",
+   "fonte": "Doutrina arquivística",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Para conservar documentos em papel, é recomendado:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "deixar as estantes sob a luz direta do sol."
+    },
+    {
+     "letra": "B",
+     "texto": "consertar rasgos com fita adesiva comum."
+    },
+    {
+     "letra": "C",
+     "texto": "guardar as caixas no porão úmido, sem ventilação."
+    },
+    {
+     "letra": "D",
+     "texto": "prender as folhas com clipes metálicos e elásticos."
+    },
+    {
+     "letra": "E",
+     "texto": "manter o local limpo, com temperatura e umidade controladas."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "Ambiente limpo e estável retarda a deterioração. Umidade favorece fungos, metal enferruja, elástico resseca, sol amarela o papel, e a fita adesiva comum mancha e cola as fibras.",
+   "aula": {
+    "titulo": "Conservação de documentos",
+    "texto": "Os inimigos do papel podem ser **físicos** (luz, calor, umidade), **químicos** (poluição, tinta ácida) e **biológicos** (insetos, fungos e até o manuseio humano).",
+    "exemplos": [],
+    "atencao": "Comer e beber perto dos documentos também atrai insetos."
+   },
+   "dica": "Quatro opções trazem agentes que estragam o papel.",
+   "dicaBolso": "Papel gosta de lugar limpo, seco, fresco e estável.",
+   "fonte": "Doutrina arquivística; Conselho Nacional de Arquivos (Conarq)",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Sobre a digitalização de documentos físicos prevista no Decreto nº 10.278/2020, assinale a alternativa correta.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "O original de valor histórico não pode ser descartado após a digitalização."
+    },
+    {
+     "letra": "B",
+     "texto": "O descarte do original é sempre obrigatório depois da conferência."
+    },
+    {
+     "letra": "C",
+     "texto": "A digitalização dispensa cuidados com a integridade do arquivo gerado."
+    },
+    {
+     "letra": "D",
+     "texto": "O documento digitalizado nunca tem o mesmo efeito legal do original."
+    },
+    {
+     "letra": "E",
+     "texto": "Qualquer foto de celular substitui o original para todos os efeitos legais."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "O decreto permite descartar o original após a digitalização que siga os requisitos, ressalvados os de valor histórico. O digitalizado conforme as regras produz os mesmos efeitos legais do original. Padrões técnicos e integridade são exigidos, e o descarte é possível, não obrigatório.",
+   "aula": {
+    "titulo": "Digitalização",
+    "texto": "A norma busca garantir **integridade**, **confiabilidade** e **rastreabilidade**. Documento **nato-digital**, criado já em meio eletrônico, não é tratado como digitalizado.",
+    "exemplos": [],
+    "atencao": "Digitalizar não é só escanear: há padrão de qualidade e dados de identificação."
+   },
+   "dica": "O valor para a história muda o destino do papel?",
+   "dicaBolso": "Digitalizou certo, vale; histórico, guarda o original.",
+   "fonte": "Decreto nº 10.278/2020 (planalto.gov.br)",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Plantas, mapas e perfis pertencem ao gênero documental:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "textual."
+    },
+    {
+     "letra": "B",
+     "texto": "cartográfico."
+    },
+    {
+     "letra": "C",
+     "texto": "sonoro."
+    },
+    {
+     "letra": "D",
+     "texto": "iconográfico."
+    },
+    {
+     "letra": "E",
+     "texto": "filmográfico."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "Documentos em formatos e dimensões variáveis com representações geográficas, arquitetônicas ou de engenharia são cartográficos. Iconográficos são imagens fixas, como fotografias e gravuras. Os demais são textos, registros de som e imagens em movimento.",
+   "aula": {
+    "titulo": "Gênero e espécie documental",
+    "texto": "**Gênero** é a forma como a informação é registrada. **Espécie** é o formato do conteúdo, como ata e ofício. **Tipo** é a espécie somada à função, como \"ata de reunião do conselho\".",
+    "exemplos": [],
+    "atencao": "Uma foto de um mapa antigo continua sendo fotografia."
+   },
+   "dica": "O nome do gênero lembra \"carta\" no sentido de mapa.",
+   "dicaBolso": "Mapa e planta: cartográfico. Foto: iconográfico.",
+   "fonte": "Dicionário Brasileiro de Terminologia Arquivística (Arquivo Nacional)",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Os prazos máximos de restrição de acesso à informação classificada como reservada, secreta e ultrassecreta são, respectivamente:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "15, 25 e 50 anos."
+    },
+    {
+     "letra": "B",
+     "texto": "5, 10 e 20 anos."
+    },
+    {
+     "letra": "C",
+     "texto": "25, 15 e 5 anos."
+    },
+    {
+     "letra": "D",
+     "texto": "5, 15 e 25 anos."
+    },
+    {
+     "letra": "E",
+     "texto": "10, 20 e 30 anos."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "O art. 24, §1º, fixa 25 anos para ultrassecreta, 15 para secreta e 5 para reservada. Ao fim do prazo, a informação se torna pública de modo automático. Só a ultrassecreta pode ser prorrogada, uma vez, pela comissão competente.",
+   "aula": {
+    "titulo": "Prazos de sigilo",
+    "texto": "Na Lei de Acesso à Informação, a **publicidade é a regra** e o sigilo é a exceção. A classificação precisa de **justificativa** e usa o critério menos restritivo possível.",
+    "exemplos": [],
+    "macete": "5, 15, 25: some 10 a cada grau."
+   },
+   "dica": "Quanto maior o risco, maior o prazo.",
+   "dicaBolso": "Reservada 5, secreta 15, ultrassecreta 25.",
+   "fonte": "Lei nº 12.527/2011, art. 24 (planalto.gov.br)",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Uma cidadã pediu informação pela Lei de Acesso. Não sendo possível o acesso imediato, o órgão deve responder em até:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "15 dias úteis, prorrogáveis por mais 15."
+    },
+    {
+     "letra": "B",
+     "texto": "30 dias, prorrogáveis por mais 30 sem justificativa."
+    },
+    {
+     "letra": "C",
+     "texto": "20 dias, prorrogáveis por mais 10 com justificativa."
+    },
+    {
+     "letra": "D",
+     "texto": "60 dias, prorrogáveis por mais 20."
+    },
+    {
+     "letra": "E",
+     "texto": "5 dias, sem possibilidade de prorrogação."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "O art. 11, §§1º e 2º, prevê 20 dias, com prorrogação de 10 mediante justificativa expressa, informada ao requerente. O prazo de 30 dias mais 30 é o da resposta da ouvidoria, na Lei nº 13.460/2017.",
+   "aula": {
+    "titulo": "Prazo de resposta da LAI",
+    "texto": "O pedido deve identificar o **requerente** e a informação desejada, mas não pode exigir os **motivos**. O serviço é gratuito, salvo o custo de reprodução.",
+    "exemplos": [],
+    "atencao": "Se o acesso for negado, cabe recurso em 10 dias."
+   },
+   "dica": "No total, com a prorrogação, chega-se a 30 dias.",
+   "dicaBolso": "LAI: 20 + 10.",
+   "fonte": "Lei nº 12.527/2011, art. 11 (planalto.gov.br)",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Pela Lei nº 10.048/2000, têm direito a atendimento prioritário, entre outros:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "moradores de bairros mais distantes do centro."
+    },
+    {
+     "letra": "B",
+     "texto": "pessoas com deficiência, gestantes e pessoas com 60 anos ou mais."
+    },
+    {
+     "letra": "C",
+     "texto": "contribuintes que pagaram os impostos em dia no ano."
+    },
+    {
+     "letra": "D",
+     "texto": "servidores públicos, vereadores e fornecedores do município."
+    },
+    {
+     "letra": "E",
+     "texto": "pessoas com horário de trabalho comprovado e estudantes."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "O art. 1º inclui também lactantes, pessoas com crianças de colo, obesos, pessoas com transtorno do espectro autista, com mobilidade reduzida e doadores de sangue. Cargo, pagamento de impostos e endereço não dão prioridade.",
+   "aula": {
+    "titulo": "Atendimento prioritário",
+    "texto": "Prioridade não é favor: busca **igualar condições** para quem tem mais dificuldade em esperar. Entre os idosos, quem tem mais de **80 anos** tem preferência especial.",
+    "exemplos": [],
+    "atencao": "Há deficiências que não se veem: evite exigir explicações constrangedoras."
+   },
+   "dica": "Quem sofre mais com a espera em pé em uma fila?",
+   "dicaBolso": "Prioridade é para quem tem condição especial, não cargo.",
+   "fonte": "Lei nº 10.048/2000, art. 1º (planalto.gov.br)",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Um cidadão chega irritado e fala alto com a atendente. A melhor conduta inicial é:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "ouvir com calma, demonstrar que entendeu o problema e buscar a solução."
+    },
+    {
+     "letra": "B",
+     "texto": "mandar a pessoa a outro setor, sem verificar o que ela precisa."
+    },
+    {
+     "letra": "C",
+     "texto": "ignorar a pessoa até que ela peça desculpas a todos."
+    },
+    {
+     "letra": "D",
+     "texto": "responder no mesmo tom, para deixar claro quem manda no setor."
+    },
+    {
+     "letra": "E",
+     "texto": "prometer uma solução, mesmo sabendo que não será possível."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "Escutar e mostrar compreensão reduz a tensão e permite entender o problema. Elevar a voz ou ignorar aumenta o conflito, prometer o impossível cria nova frustração, e encaminhar sem verificar faz a pessoa perder tempo.",
+   "aula": {
+    "titulo": "Cidadão irritado",
+    "texto": "Em geral, a raiva é contra a **situação**, e não contra quem atende. A **empatia** e o tom de voz baixo ajudam, sem que seja preciso aceitar **ofensas**.",
+    "exemplos": [],
+    "atencao": "Em caso de ameaça ou agressão, chame a chefia ou a segurança."
+   },
+   "dica": "O que costuma acalmar alguém que se sente prejudicado?",
+   "dicaBolso": "Primeiro escute, depois resolva.",
+   "fonte": "Doutrina de atendimento ao público",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Ao atender ao telefone em uma repartição, o servidor deve:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "desligar se a ligação for para outro setor."
+    },
+    {
+     "letra": "B",
+     "texto": "deixar tocar muitas vezes, para mostrar que está ocupado."
+    },
+    {
+     "letra": "C",
+     "texto": "conversar com colegas enquanto a pessoa explica o pedido."
+    },
+    {
+     "letra": "D",
+     "texto": "dizer apenas \"alô\" e esperar a pessoa falar."
+    },
+    {
+     "letra": "E",
+     "texto": "identificar o órgão e a si mesmo, com saudação cordial."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "A identificação e a saudação situam quem ligou e transmitem respeito. Deixar esperar, dividir a atenção ou desligar são falhas. Se a ligação for para outro setor, o correto é transferir, com explicação e o número do ramal.",
+   "aula": {
+    "titulo": "Atendimento telefônico",
+    "texto": "No telefone não há expressão do rosto, por isso a **voz**, o ritmo e a **dicção** fazem todo o trabalho. Ter papel ou tela à mão evita pedir que a pessoa **repita**.",
+    "exemplos": [],
+    "atencao": "Antes de deixar alguém na espera, peça licença e diga o motivo."
+   },
+   "dica": "O que você gostaria de ouvir ao ligar para um órgão?",
+   "dicaBolso": "Órgão, nome e saudação.",
+   "fonte": "Doutrina de atendimento ao público",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Durante o atendimento, o barulho de uma obra ao lado impediu o cidadão de entender a orientação. Na teoria da comunicação, o barulho é:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "o código."
+    },
+    {
+     "letra": "B",
+     "texto": "o canal."
+    },
+    {
+     "letra": "C",
+     "texto": "o emissor."
+    },
+    {
+     "letra": "D",
+     "texto": "o ruído."
+    },
+    {
+     "letra": "E",
+     "texto": "o receptor."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "Ruído é qualquer interferência que prejudica a mensagem. O emissor é quem fala, o receptor é quem recebe, o código é o conjunto de sinais, como a língua portuguesa, e o canal é o meio pelo qual a mensagem passa.",
+   "aula": {
+    "titulo": "Elementos da comunicação",
+    "texto": "As interferências nem sempre são sonoras: **linguagem técnica**, letra ilegível e **preconceito** também atrapalham. O **retorno** (feedback) mostra se a mensagem foi entendida.",
+    "exemplos": [],
+    "atencao": "Pedir que a pessoa explique com suas palavras ajuda a confirmar o entendimento."
+   },
+   "dica": "Algo atrapalhou a mensagem no caminho.",
+   "dicaBolso": "O que atrapalha a mensagem é ruído.",
+   "fonte": "Doutrina de comunicação e atendimento",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Pela Lei nº 13.460/2017, o documento em que o órgão informa os serviços que oferece, as formas de acesso e os compromissos de qualidade é:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "o Regimento Interno do Conselho."
+    },
+    {
+     "letra": "B",
+     "texto": "a Carta de Serviços ao Usuário."
+    },
+    {
+     "letra": "C",
+     "texto": "o Código de Defesa do Consumidor."
+    },
+    {
+     "letra": "D",
+     "texto": "o Relatório de Gestão Fiscal."
+    },
+    {
+     "letra": "E",
+     "texto": "o Plano de Contratações Anual."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "O art. 7º trata da Carta de Serviços ao Usuário, que deve indicar requisitos, etapas, prazos e formas de manifestação. Os demais documentos têm objeto diferente: consumo, finanças, compras e funcionamento de colegiado.",
+   "aula": {
+    "titulo": "Usuário do serviço público",
+    "texto": "A lei também prevê a **ouvidoria**, que recebe reclamações, denúncias, sugestões, elogios e solicitações. A resposta final deve sair em até **30 dias**, prorrogáveis uma vez por igual período.",
+    "exemplos": [],
+    "atencao": "A exigência de reconhecer firma não deve ser feita quando não há dúvida de autenticidade."
+   },
+   "dica": "O nome lembra uma mensagem dirigida a quem usa o serviço.",
+   "dicaBolso": "Carta de Serviços: o que, como e em quanto tempo.",
+   "fonte": "Lei nº 13.460/2017, arts. 7º e 16 (planalto.gov.br)",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Uma atendente deixou sobre o balcão, à vista do público, a lista com nome, CPF e doença dos pacientes. Pela Lei Geral de Proteção de Dados:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "a conduta é inadequada, pois dados de saúde são sensíveis e exigem proteção."
+    },
+    {
+     "letra": "B",
+     "texto": "a lei só protege o CPF, e o nome e a doença podem ser divulgados."
+    },
+    {
+     "letra": "C",
+     "texto": "a conduta é correta, se a lista for recolhida no fim do expediente."
+    },
+    {
+     "letra": "D",
+     "texto": "a conduta é correta, pois todo dado em órgão público é de acesso livre."
+    },
+    {
+     "letra": "E",
+     "texto": "a lei não se aplica, pois só alcança empresas que atuam na internet."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "O art. 5º, II, classifica dado de saúde como sensível, e a lei exige segurança e prevenção no tratamento. Ela se aplica também ao poder público. Transparência trata da gestão pública, e não da intimidade dos cidadãos.",
+   "aula": {
+    "titulo": "Dados pessoais no atendimento",
+    "texto": "A coleta deve se limitar ao **necessário** para a **finalidade** informada. No balcão, isso inclui falar baixo, virar a tela e guardar papéis.",
+    "exemplos": [],
+    "atencao": "Transparência e proteção de dados convivem: uma mira o governo, a outra protege a pessoa."
+   },
+   "dica": "Você gostaria que sua doença ficasse exposta no balcão?",
+   "dicaBolso": "Dado de saúde é sensível: guarde longe dos olhos do público.",
+   "fonte": "Lei nº 13.709/2018, arts. 5º e 6º (planalto.gov.br)",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Segundo o Código de Ética do servidor público federal, o servidor, ao decidir, deve considerar principalmente:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "a vontade do chefe, ainda que seja ilegal."
+    },
+    {
+     "letra": "B",
+     "texto": "a rapidez, mesmo com prejuízo ao cidadão."
+    },
+    {
+     "letra": "C",
+     "texto": "a diferença entre o honesto e o desonesto."
+    },
+    {
+     "letra": "D",
+     "texto": "a opinião da maioria dos colegas do setor."
+    },
+    {
+     "letra": "E",
+     "texto": "a vantagem que pode obter para sua família."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "O inciso II do Anexo diz que o servidor não pode desprezar o elemento ético e decide não só entre legal e ilegal, justo e injusto, conveniente e inconveniente, mas principalmente entre o honesto e o desonesto. As demais opções contrariam os deveres do código.",
+   "aula": {
+    "titulo": "Ética no serviço público",
+    "texto": "Cumprir a lei é o mínimo. O Código lembra que a conduta do servidor, dentro e **fora do cargo**, reflete na **confiança** que a população tem no serviço.",
+    "exemplos": [],
+    "atencao": "Uma ordem ilegal deve ser recusada e comunicada."
+   },
+   "dica": "O código vai além da simples legalidade.",
+   "dicaBolso": "Ética: honesto x desonesto.",
+   "fonte": "Decreto nº 1.171/1994, Anexo, Capítulo I (planalto.gov.br)",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "É vedado ao servidor, conforme o Código de Ética aprovado pelo Decreto nº 1.171/1994:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "tratar com cuidado os usuários dos serviços, com clareza e respeito."
+    },
+    {
+     "letra": "B",
+     "texto": "comunicar aos superiores todo ato contrário ao interesse público."
+    },
+    {
+     "letra": "C",
+     "texto": "manter limpo e em ordem o local de trabalho que ocupa."
+    },
+    {
+     "letra": "D",
+     "texto": "ser assíduo e frequente ao serviço, inclusive em épocas de maior demanda."
+    },
+    {
+     "letra": "E",
+     "texto": "pedir ou receber presente de qualquer espécie para cumprir sua função."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "O inciso XV proíbe pleitear, solicitar, provocar, sugerir ou receber ajuda financeira, gratificação, prêmio ou vantagem para cumprir sua missão. As outras opções são deveres do inciso XIV.",
+   "aula": {
+    "titulo": "Vedações ao servidor",
+    "texto": "Aceitar um agrado cria, no mínimo, a **dúvida** sobre a imparcialidade. O serviço já é pago pelos **impostos**, e o cidadão não deve nada a mais por ser bem atendido.",
+    "exemplos": [],
+    "atencao": "O mesmo fato pode ser falta ética, infração disciplinar e crime."
+   },
+   "dica": "Quatro opções descrevem um bom servidor.",
+   "dicaBolso": "Presente por cumprir a função: recuse.",
+   "fonte": "Decreto nº 1.171/1994, Anexo, XV (planalto.gov.br)",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "No Código de Ética do Decreto nº 1.171/1994, a pena aplicável pela Comissão de Ética é a de:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "demissão."
+    },
+    {
+     "letra": "B",
+     "texto": "suspensão."
+    },
+    {
+     "letra": "C",
+     "texto": "multa."
+    },
+    {
+     "letra": "D",
+     "texto": "censura."
+    },
+    {
+     "letra": "E",
+     "texto": "prisão."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "O inciso XXII prevê apenas a censura, com parecer fundamentado e ciência do faltoso. Demissão e suspensão são penalidades disciplinares, aplicadas por processo próprio, e a prisão depende da Justiça criminal.",
+   "aula": {
+    "titulo": "Pena ética",
+    "texto": "A Comissão de Ética tem papel de **orientar e aconselhar**. Se o caso envolver falta disciplinar ou crime, ela encaminha à **autoridade competente**.",
+    "exemplos": [],
+    "atencao": "Estados e municípios podem ter códigos próprios, com outras regras."
+   },
+   "dica": "É uma reprovação moral, sem afastar o servidor.",
+   "dicaBolso": "Comissão de Ética só censura.",
+   "fonte": "Decreto nº 1.171/1994, Anexo, XXII (planalto.gov.br)",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Analise os itens, conforme o Código de Ética do Decreto nº 1.171/1994:\nI. O servidor pode omitir a verdade se ela for contrária aos interesses da administração.\nII. Deixar o cidadão em longas filas por descaso caracteriza atitude contra a ética.\nIII. Toda ausência injustificada do servidor é fator de desmoralização do serviço público.\nEstá correto o que se afirma em:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "I e II, apenas."
+    },
+    {
+     "letra": "B",
+     "texto": "I e III, apenas."
+    },
+    {
+     "letra": "C",
+     "texto": "II, apenas."
+    },
+    {
+     "letra": "D",
+     "texto": "I, II e III."
+    },
+    {
+     "letra": "E",
+     "texto": "II e III, apenas."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "O inciso VIII diz que toda pessoa tem direito à verdade, e o servidor não pode omiti-la ou falseá-la, mesmo contra os interesses da pessoa ou da administração, o que torna o item I errado. Os itens II e III correspondem aos incisos X e XII.",
+   "aula": {
+    "titulo": "Direito à verdade e longas filas",
+    "texto": "O código trata a demora como **dano moral** ao usuário, além de desumanidade. Cortesia e boa vontade são apresentadas como **parte do trabalho**, e não como favor.",
+    "exemplos": [],
+    "atencao": "Guardar sigilo legal é diferente de mentir ou esconder irregularidade."
+   },
+   "dica": "Um dos itens autoriza esconder a verdade.",
+   "dicaBolso": "O cidadão tem direito à verdade.",
+   "fonte": "Decreto nº 1.171/1994, Anexo, VIII e X (planalto.gov.br)",
+   "dificuldade": 3
+  },
+  {
+   "enunciado": "Um servidor do setor de pessoal descobriu que uma colega pediu licença para tratar de problema de saúde. A conduta ética é:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "avisar os cidadãos que procurarem a colega do motivo da licença."
+    },
+    {
+     "letra": "B",
+     "texto": "contar apenas aos colegas mais próximos, em tom de preocupação."
+    },
+    {
+     "letra": "C",
+     "texto": "manter a informação em sigilo e usá-la só para as tarefas do setor."
+    },
+    {
+     "letra": "D",
+     "texto": "comentar com a família dela para oferecer ajuda."
+    },
+    {
+     "letra": "E",
+     "texto": "publicar mensagem de apoio no grupo geral dos servidores."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "A informação foi obtida em razão do cargo e envolve a saúde da colega, por isso só pode ser usada no trabalho. A boa intenção não autoriza a divulgação. Ao público, basta informar que ela está afastada e quem a substitui.",
+   "aula": {
+    "titulo": "Sigilo e discrição",
+    "texto": "**Discrição** é parte da confiança entre colegas e do bom clima no trabalho. Antes de falar, pergunte se a outra pessoa **precisa** da informação para trabalhar.",
+    "exemplos": [],
+    "atencao": "Divulgar dado sigiloso obtido no cargo pode gerar punição."
+   },
+   "dica": "De quem é a informação e para que ela foi confiada ao setor?",
+   "dicaBolso": "Soube pelo cargo, guarda pelo cargo.",
+   "fonte": "Doutrina de administração e relações interpessoais",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Duas servidoras discordam sobre a divisão de tarefas, e o conflito começa a atrasar os atendimentos. A atitude mais adequada é:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "conversar sobre o problema, com foco nas tarefas, e combinar uma solução."
+    },
+    {
+     "letra": "B",
+     "texto": "expor a colega diante do público para pressioná-la."
+    },
+    {
+     "letra": "C",
+     "texto": "evitar o assunto, esperando que o tempo resolva a situação."
+    },
+    {
+     "letra": "D",
+     "texto": "formar grupos de apoio para cada uma das servidoras."
+    },
+    {
+     "letra": "E",
+     "texto": "deixar de cumprir as tarefas até que a outra ceda."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "O diálogo com foco no problema, e não na pessoa, permite um acordo e protege o atendimento. Silenciar, criar grupos, parar o trabalho ou expor a colega aumenta o conflito e prejudica o cidadão.",
+   "aula": {
+    "titulo": "Trabalho em equipe",
+    "texto": "O conflito é **natural** em qualquer equipe e pode até melhorar processos. O que faz diferença é a forma de **administrá-lo**, com escuta, respeito e regras claras.",
+    "exemplos": [],
+    "atencao": "Se a conversa direta não resolver, a chefia deve ser chamada para mediar."
+   },
+   "dica": "Ataque o problema, e não a pessoa.",
+   "dicaBolso": "Conflito se resolve com conversa sobre a tarefa.",
+   "fonte": "Doutrina de relações interpessoais no trabalho",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "O instrumento de pesquisa que dá uma visão geral do arquivo, com informações sobre seus fundos, localização e horário de atendimento, é:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "o repertório."
+    },
+    {
+     "letra": "B",
+     "texto": "o guia."
+    },
+    {
+     "letra": "C",
+     "texto": "o índice."
+    },
+    {
+     "letra": "D",
+     "texto": "o catálogo."
+    },
+    {
+     "letra": "E",
+     "texto": "o inventário."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "O guia é o instrumento mais amplo e apresenta a instituição e o conjunto do acervo. O inventário descreve um fundo ou parte dele, o catálogo descreve peça por peça, o repertório (ou catálogo seletivo) traz documentos escolhidos por um critério, e o índice lista nomes ou assuntos com remissões.",
+   "aula": {
+    "titulo": "Instrumentos de pesquisa",
+    "texto": "Os instrumentos vão do **geral ao detalhado**. Eles são próprios dos arquivos **permanentes**, em que o pesquisador não conhece a organização interna.",
+    "exemplos": [],
+    "atencao": "Catálogo de arquivo não é o mesmo que fichário de biblioteca."
+   },
+   "dica": "É o primeiro instrumento que um visitante procuraria.",
+   "dicaBolso": "Guia: visão geral. Inventário: fundo. Catálogo: peça.",
+   "fonte": "Doutrina arquivística; Dicionário Brasileiro de Terminologia Arquivística (Arquivo Nacional)",
+   "dificuldade": 3
+  },
+  {
+   "enunciado": "O documento dirigido ao Presidente da República por um ministro para propor medida ou submeter projeto de ato normativo é:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "o edital."
+    },
+    {
+     "letra": "B",
+     "texto": "a circular."
+    },
+    {
+     "letra": "C",
+     "texto": "a ata."
+    },
+    {
+     "letra": "D",
+     "texto": "a mensagem."
+    },
+    {
+     "letra": "E",
+     "texto": "a exposição de motivos."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "A exposição de motivos é dirigida ao Presidente ou ao Vice-Presidente, em regra por um ministro, para propor medida, submeter projeto de ato ou informar sobre assunto. A mensagem é a comunicação entre chefes dos Poderes, como o envio de projeto de lei ao Congresso.",
+   "aula": {
+    "titulo": "Exposição de motivos e mensagem",
+    "texto": "Documentos com nomes parecidos se distinguem por **quem envia** e **quem recebe**. Assim, o mesmo projeto pode passar primeiro por um documento e depois por outro.",
+    "exemplos": [],
+    "atencao": "No município, a mensagem costuma ser usada pelo prefeito para enviar projetos à Câmara."
+   },
+   "dica": "O ministro precisa mostrar ao chefe as razões da proposta.",
+   "dicaBolso": "Ministro → Presidente: exposição de motivos. Poder → Poder: mensagem.",
+   "fonte": "Manual de Redação da Presidência da República, 3ª edição, 2018",
+   "dificuldade": 3
+  },
+  {
+   "enunciado": "Assinale a frase adequada a um ofício, quanto à norma padrão e à impessoalidade.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Encaminho, em anexo, os relatórios solicitados por essa Secretaria."
+    },
+    {
+     "letra": "B",
+     "texto": "Estou te mandando os relatórios que você tanto queria."
+    },
+    {
+     "letra": "C",
+     "texto": "Segue anexo os relatórios que essa Secretaria pediu pra gente."
+    },
+    {
+     "letra": "D",
+     "texto": "Com o coração alegre, envio os relatórios solicitados."
+    },
+    {
+     "letra": "E",
+     "texto": "Seguem anexo os relatório solicitado por esta Secretaria."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "A frase correta usa verbo direto, concordância adequada e \"essa\" para o órgão do destinatário. \"Segue anexo os relatórios\" erra a concordância (seguem anexos), \"pra gente\" e \"te\" são informais, e \"coração alegre\" é subjetivo.",
+   "aula": {
+    "titulo": "Revisão de texto oficial",
+    "texto": "**Anexo** é adjetivo e concorda com o nome: relatórios anexos, cópia anexa. A expressão **em anexo** não varia. \"Esta\" indica o órgão de quem escreve, e \"essa\", o de quem recebe.",
+    "exemplos": [],
+    "atencao": "Impessoal não é o mesmo que frio: cortesia continua sendo necessária."
+   },
+   "dica": "Confira concordância, tratamento e tom, nessa ordem.",
+   "dicaBolso": "Seguem anexos os relatórios; em anexo não varia.",
+   "fonte": "Manual de Redação da Presidência da República, 3ª edição, 2018",
+   "dificuldade": 3
+  },
+  {
+   "enunciado": "Sobre o pedido de acesso à informação, analise os itens:\nI. O órgão pode exigir que o cidadão explique os motivos do pedido.\nII. O serviço de busca e fornecimento é gratuito, podendo ser cobrado só o custo da reprodução.\nIII. Negado o acesso, o interessado pode recorrer em dez dias, contados da ciência.\nEstá correto o que se afirma em:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "I e III, apenas."
+    },
+    {
+     "letra": "B",
+     "texto": "I, II e III."
+    },
+    {
+     "letra": "C",
+     "texto": "III, apenas."
+    },
+    {
+     "letra": "D",
+     "texto": "II e III, apenas."
+    },
+    {
+     "letra": "E",
+     "texto": "I e II, apenas."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "O art. 10, §3º, veda exigências sobre os motivos do pedido de informação de interesse público, então o item I está errado. O item II segue o art. 12, e o item III segue o art. 15.",
+   "aula": {
+    "titulo": "Pedido de acesso",
+    "texto": "A lei quer **facilitar** o pedido. A negativa precisa vir com a **razão** e com a orientação sobre o recurso, e quem comprova **pobreza** não paga nem as cópias.",
+    "exemplos": [],
+    "atencao": "A identificação de quem pede é exigida, mas sem barreiras que impeçam o pedido."
+   },
+   "dica": "Um dos itens cria um obstáculo que a lei proíbe.",
+   "dicaBolso": "LAI: sem explicar o porquê, sem pagar a busca.",
+   "fonte": "Lei nº 12.527/2011, arts. 10, 12 e 15 (planalto.gov.br)",
+   "dificuldade": 3
+  }
+ ]
+}

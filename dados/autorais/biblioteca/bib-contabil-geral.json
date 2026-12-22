@@ -1632,6 +1632,43 @@
    "dicaBolso": "Venda a longo prazo: receita pelo valor presente.",
    "fonte": "CPC 12, Ajuste a Valor Presente; Lei nº 6.404/1976, arts. 183 e 184 (planalto.gov.br)",
    "dificuldade": 3
+  },
+  {
+   "enunciado": "Assinale a situação que NÃO gera lançamento contábil no patrimônio, por ser apenas um ato administrativo.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Incêndio que destruiu parte do estoque de mercadorias."
+    },
+    {
+     "letra": "B",
+     "texto": "Pagamento de salário em atraso aos empregados."
+    },
+    {
+     "letra": "C",
+     "texto": "Compra de material de escritório com pagamento a prazo."
+    },
+    {
+     "letra": "D",
+     "texto": "Recebimento de duplicata vencida de um cliente."
+    },
+    {
+     "letra": "E",
+     "texto": "Assinatura de contrato de fornecimento ainda não executado."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "A assinatura, sozinha, não muda bens, direitos nem obrigações registrados. O pagamento, o recebimento, a compra a prazo e a perda por incêndio alteram o patrimônio, mesmo quando o evento não depende da vontade da empresa.",
+   "aula": {
+    "titulo": "Atos e fatos administrativos",
+    "texto": "O **fato contábil** altera o patrimônio, em quantidade ou em composição. O **ato** é uma decisão que pode ter reflexo no futuro e, se for relevante, é acompanhado em contas de **compensação** ou em nota.",
+    "exemplos": [],
+    "atencao": "Um evento involuntário também pode ser fato contábil."
+   },
+   "dica": "Em qual situação nada entrou, nada saiu e nada passou a ser devido?",
+   "dicaBolso": "Ato é decisão; fato muda o patrimônio.",
+   "fonte": "Doutrina contábil; CFC, ITG 2000 (R1)",
+   "dificuldade": 1
   }
  ]
 }

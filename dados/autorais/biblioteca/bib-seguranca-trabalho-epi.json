@@ -1,0 +1,1465 @@
+{
+  "assunto": "bib-seguranca-trabalho-epi",
+  "nome": "Segurança no trabalho: EPI, prevenção de acidentes e incêndio",
+  "cargos": "todos",
+  "status": "rascunho",
+  "origem": "autoral",
+  "questoes": [
+    {
+      "enunciado": "A sigla EPI significa:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Equipe de Proteção Industrial."
+        },
+        {
+          "letra": "B",
+          "texto": "Exame Periódico Individual."
+        },
+        {
+          "letra": "C",
+          "texto": "Estudo de Prevenção Interna."
+        },
+        {
+          "letra": "D",
+          "texto": "Equipamento de Proteção Individual."
+        },
+        {
+          "letra": "E",
+          "texto": "Equipamento de Prevenção de Incêndio."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "EPI é o equipamento usado por uma pessoa para se proteger dos riscos do trabalho, como luva, bota e capacete. As outras expressões não correspondem à sigla usada na NR-6.",
+      "aula": {
+        "titulo": "O que é EPI",
+        "texto": "**EPI** é o dispositivo de uso **individual** que protege contra riscos à segurança e à saúde: **luvas, botas, óculos, capacete, protetor de ouvido, respirador**. A norma que trata dele é a **NR-6**.",
+        "exemplos": [],
+        "macete": "I de Individual: cada um com o seu."
+      },
+      "dica": "A última letra indica que é usado por uma pessoa só.",
+      "dicaBolso": "EPI: proteção de uma pessoa.",
+      "fonte": "NR-6, item 6.3 (gov.br/trabalho-e-emprego).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "É exemplo de equipamento de proteção coletiva (EPC):",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "bota de borracha do gari."
+        },
+        {
+          "letra": "B",
+          "texto": "cone de sinalização em volta do buraco."
+        },
+        {
+          "letra": "C",
+          "texto": "protetor de ouvido do operador de máquina."
+        },
+        {
+          "letra": "D",
+          "texto": "luva nitrílica da servente."
+        },
+        {
+          "letra": "E",
+          "texto": "óculos de segurança do roçador."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O cone protege todos os que passam pelo local, por isso é proteção coletiva. Bota, óculos, luva e protetor de ouvido protegem só quem os usa e são EPI.",
+      "aula": {
+        "titulo": "EPI e EPC",
+        "texto": "**EPC** protege **todo o grupo**: **cones, fitas, guarda-corpo, corrimão, proteção de máquinas, exaustor, placas**. **EPI** protege **uma pessoa**. A proteção coletiva vem **primeiro**; o EPI entra quando ela não basta.",
+        "exemplos": [],
+        "macete": "Coletivo é de todos; individual é só meu."
+      },
+      "dica": "Qual deles protege também quem passa na rua?",
+      "dicaBolso": "EPC protege todos ao redor.",
+      "fonte": "NR-1, item 1.5.5.1 (gov.br/trabalho-e-emprego).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "O EPI adequado ao risco deve ser fornecido ao empregado:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "só quando o empregado pedir por escrito."
+        },
+        {
+          "letra": "B",
+          "texto": "com desconto na folha de pagamento."
+        },
+        {
+          "letra": "C",
+          "texto": "de graça, pela organização."
+        },
+        {
+          "letra": "D",
+          "texto": "pela metade do preço da loja."
+        },
+        {
+          "letra": "E",
+          "texto": "só depois do período de experiência."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "A NR-6 manda a organização fornecer o EPI gratuitamente, em perfeito estado de conservação e funcionamento. Não pode haver desconto, espera pelo fim da experiência nem exigência de pedido.",
+      "aula": {
+        "titulo": "Quem paga o EPI",
+        "texto": "Cabe à organização **comprar o EPI aprovado, entregar de graça, orientar e treinar, exigir o uso, registrar a entrega e trocar na hora** o que estiver danificado ou perdido.",
+        "exemplos": []
+      },
+      "dica": "O trabalhador não tira nada do bolso.",
+      "dicaBolso": "EPI é gratuito para o trabalhador.",
+      "fonte": "NR-6, item 6.5.1, alínea c (gov.br/trabalho-e-emprego).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Quanto ao EPI, é responsabilidade do trabalhador:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "escolher a marca, pagar e trocar a cada seis meses."
+        },
+        {
+          "letra": "B",
+          "texto": "treinar a equipe, fiscalizar e aplicar advertência."
+        },
+        {
+          "letra": "C",
+          "texto": "comprar, registrar e exigir o uso pelos colegas."
+        },
+        {
+          "letra": "D",
+          "texto": "testar, aprovar e emitir o Certificado de Aprovação."
+        },
+        {
+          "letra": "E",
+          "texto": "usar, guardar, conservar e avisar dos danos."
+        }
+      ],
+      "gabarito": "E",
+      "explicacao": "O trabalhador usa o EPI para a finalidade certa, cuida da limpeza, da guarda e da conservação, e comunica dano ou perda. Comprar, registrar, exigir e treinar são deveres da organização, e o certificado é do governo.",
+      "aula": {
+        "titulo": "Deveres do trabalhador",
+        "texto": "Pela NR-6, o trabalhador deve: **usar** o EPI fornecido; usar **só para a finalidade** dele; cuidar da **limpeza, guarda e conservação**; **comunicar** perda, dano ou alteração; **cumprir** as orientações de uso.",
+        "exemplos": [],
+        "macete": "Usar, cuidar e avisar."
+      },
+      "dica": "Pense no que a própria pessoa faz com a sua bota.",
+      "dicaBolso": "Trabalhador usa, cuida e avisa.",
+      "fonte": "NR-6, item 6.6.1 (gov.br/trabalho-e-emprego).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Para ser vendido ou usado no Brasil, o EPI precisa ter:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Certificado de Aprovação (CA)."
+        },
+        {
+          "letra": "B",
+          "texto": "Cadastro de Pessoa Física (CPF)."
+        },
+        {
+          "letra": "C",
+          "texto": "Comunicação de Acidente de Trabalho (CAT)."
+        },
+        {
+          "letra": "D",
+          "texto": "Cartão Nacional de Saúde (CNS)."
+        },
+        {
+          "letra": "E",
+          "texto": "Carteira Nacional de Habilitação (CNH)."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "O CA é expedido pelo órgão federal de segurança e saúde no trabalho e vale para EPI nacional ou importado. Os outros são documentos de pessoas ou o registro de um acidente, sem ligação com a aprovação do equipamento.",
+      "aula": {
+        "titulo": "Certificado de Aprovação",
+        "texto": "O número do **CA** vem **gravado no EPI**. Com ele, qualquer pessoa pode consultar a **validade** e saber contra **quais riscos** o produto protege. EPI sem CA não deve ser usado.",
+        "exemplos": [],
+        "macete": "CA: Certificado de Aprovação, carimbo do EPI."
+      },
+      "dica": "O nome do documento fala em aprovar.",
+      "dicaBolso": "Sem CA, não é EPI válido.",
+      "fonte": "NR-6, item 6.4.1 (gov.br/trabalho-e-emprego).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "A luva de segurança do trabalhador rasgou durante o serviço. A atitude correta é:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "remendar com fita e seguir até o fim do dia."
+        },
+        {
+          "letra": "B",
+          "texto": "usar só a luva da outra mão e continuar."
+        },
+        {
+          "letra": "C",
+          "texto": "pegar emprestada a luva usada do colega."
+        },
+        {
+          "letra": "D",
+          "texto": "parar a tarefa e pedir uma luva nova."
+        },
+        {
+          "letra": "E",
+          "texto": "trabalhar sem a luva até a próxima semana."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "EPI danificado não protege e deve ser trocado na hora pela organização. Fita não devolve a proteção, trabalhar sem luva expõe a mão, e luva de outra pessoa pode estar contaminada ou ser do tamanho errado.",
+      "aula": {
+        "titulo": "EPI danificado",
+        "texto": "Regra: **danificou, comunicou, trocou**. O trabalhador **avisa** e a organização **substitui imediatamente**. Antes de começar, faça uma **inspeção rápida**: furos, rasgos, sola gasta, lente riscada.",
+        "exemplos": []
+      },
+      "dica": "Equipamento furado ainda protege?",
+      "dicaBolso": "Rasgou, troca na hora.",
+      "fonte": "NR-6, itens 6.5.1, alínea g, e 6.6.1, alínea d (gov.br/trabalho-e-emprego).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Para limpar banheiros com produtos de limpeza, o calçado mais indicado é:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "sandália aberta com fivela."
+        },
+        {
+          "letra": "B",
+          "texto": "chinelo de dedo com sola macia."
+        },
+        {
+          "letra": "C",
+          "texto": "tênis de pano com palmilha macia."
+        },
+        {
+          "letra": "D",
+          "texto": "sapato social com solado de couro."
+        },
+        {
+          "letra": "E",
+          "texto": "bota de borracha antiderrapante."
+        }
+      ],
+      "gabarito": "E",
+      "explicacao": "A bota de borracha protege da umidade, dos produtos químicos e do contato com sujeira, e a sola antiderrapante evita queda. Calçado aberto, de pano ou de sola lisa deixa o pé exposto ou escorrega.",
+      "aula": {
+        "titulo": "Pés protegidos",
+        "texto": "**Piso molhado e produto químico**: **bota impermeável antiderrapante**. **Queda de objetos**: calçado com **biqueira**. A calça vai **por fora** da bota quando há risco de o líquido escorrer para dentro.",
+        "exemplos": []
+      },
+      "dica": "O pé precisa ficar seco, coberto e firme.",
+      "dicaBolso": "Lugar molhado: bota de borracha.",
+      "fonte": "NR-6, Anexo I, letra G (gov.br/trabalho-e-emprego).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Na roçagem com roçadeira motorizada, o conjunto de EPI mais adequado é:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "protetor facial, protetor auditivo, luvas, perneira e calçado de segurança."
+        },
+        {
+          "letra": "B",
+          "texto": "máscara cirúrgica, touca, avental de pano, luva de látex e sapatilha."
+        },
+        {
+          "letra": "C",
+          "texto": "boné, óculos escuros comuns, camiseta regata, bermuda e chinelo."
+        },
+        {
+          "letra": "D",
+          "texto": "capacete de moto, jaqueta de couro, luva de lã e sapato social."
+        },
+        {
+          "letra": "E",
+          "texto": "cinto de segurança, colete salva-vidas, luva de látex e tênis."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "A roçadeira lança pedras e faz muito ruído, e a lâmina fica perto das pernas. Por isso se protegem rosto, ouvidos, mãos, pernas e pés. Os outros conjuntos não foram feitos para esses riscos.",
+      "aula": {
+        "titulo": "EPI da roçagem",
+        "texto": "**Rosto e olhos**: protetor facial e óculos. **Ouvidos**: protetor auditivo. **Pernas**: **perneira** contra lançamento e cobra. **Pés**: calçado de segurança. Mantenha **outras pessoas longe** e **desligue o motor** para tirar mato enrolado.",
+        "exemplos": []
+      },
+      "dica": "Pense no barulho e nas pedras que voam.",
+      "dicaBolso": "Roçadeira: rosto, ouvido, perna e pé.",
+      "fonte": "NR-6, Anexo I (gov.br/trabalho-e-emprego).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Quem trabalha muitas horas perto de máquina barulhenta, sem proteção, corre risco principalmente de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "cárie dentária."
+        },
+        {
+          "letra": "B",
+          "texto": "perda da audição."
+        },
+        {
+          "letra": "C",
+          "texto": "queda de cabelo."
+        },
+        {
+          "letra": "D",
+          "texto": "miopia nos olhos."
+        },
+        {
+          "letra": "E",
+          "texto": "perda do olfato."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O ruído alto destrói aos poucos as células do ouvido interno, e a perda não volta. Os outros problemas não são causados pelo barulho.",
+      "aula": {
+        "titulo": "Ruído",
+        "texto": "A perda de audição pelo ruído é **lenta, indolor e sem cura**. Prevenção: **reduzir o barulho na máquina, diminuir o tempo de exposição** e usar **protetor auditivo** (plugue ou concha). Zumbido no fim do dia é **sinal de alerta**.",
+        "exemplos": []
+      },
+      "dica": "Que parte do corpo recebe o som?",
+      "dicaBolso": "Barulho alto tira a audição.",
+      "fonte": "NR-6, Anexo I, letra C (gov.br/trabalho-e-emprego).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "O protetor auditivo do tipo plugue deve ser colocado:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "em apenas um dos ouvidos, para escutar melhor os colegas."
+        },
+        {
+          "letra": "B",
+          "texto": "só quando o ouvido começar a doer ou a zumbir no serviço."
+        },
+        {
+          "letra": "C",
+          "texto": "com as mãos limpas e bem ajustado no canal do ouvido."
+        },
+        {
+          "letra": "D",
+          "texto": "por cima do boné, para não apertar a orelha durante o dia."
+        },
+        {
+          "letra": "E",
+          "texto": "com as mãos sujas de graxa, para entrar com mais facilidade."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "O plugue só funciona quando veda o canal, e mãos sujas levam infecção ao ouvido. Esperar dor, proteger um lado só ou colocar sobre o boné deixa o trabalhador exposto.",
+      "aula": {
+        "titulo": "Usando o plugue",
+        "texto": "**Lave as mãos**, **role o plugue** de espuma entre os dedos, **puxe a orelha** para cima e para trás e **coloque**, segurando até ele expandir. Use **durante toda a exposição**: tirar por alguns minutos já diminui muito a proteção.",
+        "exemplos": []
+      },
+      "dica": "Higiene e vedação são as duas palavras.",
+      "dicaBolso": "Mão limpa, plugue bem encaixado.",
+      "fonte": "NR-6, item 6.7.2 (gov.br/trabalho-e-emprego).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Ao retirar luvas descartáveis sujas, o trabalhador deve:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "passar as luvas no uniforme e jogar no chão, perto do lixo."
+        },
+        {
+          "letra": "B",
+          "texto": "puxar pelo punho, virando do avesso, e lavar as mãos depois."
+        },
+        {
+          "letra": "C",
+          "texto": "puxar pela ponta dos dedos com os dentes e guardar no bolso."
+        },
+        {
+          "letra": "D",
+          "texto": "tirar só uma das luvas e usar a outra para abrir as portas."
+        },
+        {
+          "letra": "E",
+          "texto": "lavar as luvas e guardar para usar de novo no dia seguinte."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "Virar a luva do avesso prende a sujeira dentro dela, e a lavagem remove o que passou para a pele. Luva descartável não se reaproveita, e tocar boca, uniforme ou portas espalha a contaminação.",
+      "aula": {
+        "titulo": "Tirando as luvas",
+        "texto": "1) Pegue a luva pelo **lado de fora do punho** e puxe **do avesso**. 2) Com a mão sem luva, entre **por dentro** da outra e puxe. 3) Descarte no **lixo certo**. 4) **Lave as mãos**. Luva não substitui a lavagem.",
+        "exemplos": []
+      },
+      "dica": "A parte suja deve ficar por dentro.",
+      "dicaBolso": "Do avesso, para o lixo, e lavar as mãos.",
+      "fonte": "Segurança do Paciente em Serviços de Saúde: Limpeza e Desinfecção de Superfícies, Anvisa, 2012 (gov.br/anvisa).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Misturar água sanitária com outros produtos de limpeza, como os ácidos, é perigoso porque:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "gasta o produto mais rápido."
+        },
+        {
+          "letra": "B",
+          "texto": "deixa o pano muito branco."
+        },
+        {
+          "letra": "C",
+          "texto": "pode soltar gases tóxicos."
+        },
+        {
+          "letra": "D",
+          "texto": "aumenta o peso do balde."
+        },
+        {
+          "letra": "E",
+          "texto": "deixa o piso brilhante demais."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "A mistura com ácidos libera gás cloro, e com amoníaco libera outros gases irritantes. Eles atacam olhos e pulmões e podem matar em local fechado. As outras situações não são o perigo da mistura.",
+      "aula": {
+        "titulo": "Nunca misture produtos",
+        "texto": "**Água sanitária + ácido** (limpa-pedras, desincrustante, vinagre): **gás cloro**. **Água sanitária + amoníaco**: **cloraminas**. Use **um produto por vez**, diluído conforme o **rótulo**, com **luvas** e **janela aberta**.",
+        "exemplos": [],
+        "atencao": "Sentiu cheiro forte e ardência: saia do local e procure ar puro."
+      },
+      "dica": "O perigo entra pela respiração.",
+      "dicaBolso": "Produto de limpeza não se mistura.",
+      "fonte": "Segurança do Paciente em Serviços de Saúde: Limpeza e Desinfecção de Superfícies, Anvisa, 2012 (gov.br/anvisa).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Guardar produto de limpeza em garrafa de refrigerante é errado porque:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "o produto perde a cor e fica sem perfume."
+        },
+        {
+          "letra": "B",
+          "texto": "a garrafa não pode mais ser vendida na loja."
+        },
+        {
+          "letra": "C",
+          "texto": "o produto vira água depois de poucos dias."
+        },
+        {
+          "letra": "D",
+          "texto": "alguém pode beber por engano e se intoxicar."
+        },
+        {
+          "letra": "E",
+          "texto": "a garrafa ocupa espaço demais na prateleira."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "A embalagem de bebida engana, principalmente crianças, e causa muitos envenenamentos. O produto deve ficar no frasco original, com rótulo. Cor, espaço e venda da garrafa não são o motivo da proibição.",
+      "aula": {
+        "titulo": "Embalagem original",
+        "texto": "Mantenha o produto no **frasco original**, com **rótulo e tampa**, **longe de alimentos** e **fora do alcance de crianças**. Se for diluir, use frasco próprio e **identifique**: nome do produto, diluição e data.",
+        "exemplos": []
+      },
+      "dica": "Que tipo de líquido as pessoas esperam nessa garrafa?",
+      "dicaBolso": "Veneno em garrafa de bebida causa acidente.",
+      "fonte": "Segurança do Paciente em Serviços de Saúde: Limpeza e Desinfecção de Superfícies, Anvisa, 2012 (gov.br/anvisa).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "O documento que informa os perigos, os cuidados e os primeiros socorros relativos a um produto químico é:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "a lista de presença do treinamento."
+        },
+        {
+          "letra": "B",
+          "texto": "a ordem de serviço da limpeza."
+        },
+        {
+          "letra": "C",
+          "texto": "a folha de ponto do trabalhador."
+        },
+        {
+          "letra": "D",
+          "texto": "a nota fiscal de compra do produto."
+        },
+        {
+          "letra": "E",
+          "texto": "a ficha com dados de segurança do produto."
+        }
+      ],
+      "gabarito": "E",
+      "explicacao": "A ficha com dados de segurança traz a identificação do perigo, o EPI, o modo de guardar e o que fazer em vazamento ou contato. Os outros são papéis administrativos e não explicam os riscos do produto.",
+      "aula": {
+        "titulo": "Ficha com dados de segurança",
+        "texto": "A **NR-26** exige do fabricante ou fornecedor a **ficha com dados de segurança** do produto químico **perigoso**, e os trabalhadores devem ter **acesso** a ela. É conhecida como **FDS** (antes, FISPQ). No atendimento médico, **leve o rótulo ou a ficha**.",
+        "exemplos": []
+      },
+      "dica": "O nome do documento já fala em segurança.",
+      "dicaBolso": "Dúvida sobre o produto: ficha de segurança.",
+      "fonte": "NR-26, capítulo sobre ficha com dados de segurança (gov.br/trabalho-e-emprego).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Na rotulagem preventiva de produto químico perigoso, o pictograma é:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "o símbolo que mostra o tipo de perigo."
+        },
+        {
+          "letra": "B",
+          "texto": "o selo que garante a limpeza do local de trabalho."
+        },
+        {
+          "letra": "C",
+          "texto": "o número que indica o preço de venda do produto."
+        },
+        {
+          "letra": "D",
+          "texto": "o código que informa o peso da embalagem vazia."
+        },
+        {
+          "letra": "E",
+          "texto": "o carimbo que mostra a data de entrega na empresa."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "Os pictogramas são figuras padronizadas, como chama, caveira e corrosão, que avisam do perigo mesmo a quem lê pouco. O rótulo traz ainda palavra de advertência, frases de perigo e de precaução.",
+      "aula": {
+        "titulo": "Símbolos de perigo",
+        "texto": "Figuras com **borda vermelha em losango**: **chama** (inflamável), **caveira** (toxicidade aguda), **corrosão** (queima pele e metal), **ponto de exclamação** (irritante), **árvore e peixe** (meio ambiente). A palavra **Perigo** é mais grave que **Atenção**.",
+        "exemplos": []
+      },
+      "dica": "É um desenho.",
+      "dicaBolso": "Pictograma: desenho que avisa o perigo.",
+      "fonte": "NR-26, item 26.4.2.2 (gov.br/trabalho-e-emprego).",
+      "dificuldade": 3
+    },
+    {
+      "enunciado": "Ao levantar uma caixa pesada do chão, o correto é:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "girar o tronco enquanto levanta a caixa com rapidez."
+        },
+        {
+          "letra": "B",
+          "texto": "dobrar a coluna e manter os joelhos bem esticados."
+        },
+        {
+          "letra": "C",
+          "texto": "dobrar os joelhos e manter a carga perto do corpo."
+        },
+        {
+          "letra": "D",
+          "texto": "puxar a caixa com uma só mão e o corpo inclinado."
+        },
+        {
+          "letra": "E",
+          "texto": "segurar a caixa com os braços esticados para a frente."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "Com os joelhos dobrados, a força é das pernas, e a carga perto do corpo exige menos da coluna. Curvar as costas, girar o tronco e afastar a carga aumentam o risco de lesão.",
+      "aula": {
+        "titulo": "Levantando peso",
+        "texto": "**Pés afastados**, **joelhos dobrados**, **costas retas**, pegada firme, carga **junto ao corpo** e levantar **com as pernas**, devagar. Para virar, **mova os pés**, sem torcer o tronco. Muito pesado: **peça ajuda** ou use carrinho.",
+        "exemplos": [],
+        "macete": "Dobre os joelhos, poupe a coluna."
+      },
+      "dica": "Quem deve fazer força são as pernas.",
+      "dicaBolso": "Joelho dobra, coluna não.",
+      "fonte": "NR-17, item 17.5 (gov.br/trabalho-e-emprego).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Sobre o transporte manual de cargas, a NR-17 determina que:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "a orientação sobre como levantar peso é dispensada."
+        },
+        {
+          "letra": "B",
+          "texto": "a carga deve ser levada sobre a cabeça, em qualquer distância."
+        },
+        {
+          "letra": "C",
+          "texto": "o uso de carrinho é proibido quando há mais de uma pessoa."
+        },
+        {
+          "letra": "D",
+          "texto": "não se pode exigir peso que prejudique a saúde."
+        },
+        {
+          "letra": "E",
+          "texto": "todo trabalhador deve carregar o mesmo peso, sem exceção."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "A norma proíbe exigir ou admitir carga que prejudique a saúde ou a segurança. A carga deve ser menor para mulheres e para menores, nas atividades permitidas. Quem transporta carga precisa receber orientação, e meios mecânicos ajudam.",
+      "aula": {
+        "titulo": "NR-17 e cargas",
+        "texto": "A **NR-17** trata de **ergonomia**: adaptar o trabalho à pessoa. Sobre cargas: peso **compatível com a saúde**, **orientação** sobre o modo de levantar, **carga perto do corpo**, **pausas** e **alternância** de tarefas.",
+        "exemplos": []
+      },
+      "dica": "A norma existe para proteger a saúde.",
+      "dicaBolso": "Nenhuma carga pode pôr a saúde em risco.",
+      "fonte": "NR-17, itens 17.5.1 a 17.5.5 (gov.br/trabalho-e-emprego).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Analise os fatores que favorecem as lesões por esforço repetitivo.\nI. Fazer o mesmo movimento muitas vezes, sem pausa.\nII. Alternar tarefas e fazer pausas durante a jornada.\nIII. Trabalhar em posição forçada por muito tempo.\nEstão corretos os itens:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "I, apenas."
+        },
+        {
+          "letra": "B",
+          "texto": "II, apenas."
+        },
+        {
+          "letra": "C",
+          "texto": "I e III, apenas."
+        },
+        {
+          "letra": "D",
+          "texto": "II e III, apenas."
+        },
+        {
+          "letra": "E",
+          "texto": "I, II e III."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "Repetição sem pausa e postura forçada sobrecarregam músculos e tendões. Alternar tarefas e descansar faz o contrário: ajuda a prevenir a lesão.",
+      "aula": {
+        "titulo": "LER e DORT",
+        "texto": "**LER/DORT** são lesões em **músculos, tendões e nervos**, com **dor, formigamento e perda de força**. Prevenção: **pausas, rodízio de tarefas, ferramenta adequada e ajuste do posto**. Dor que não passa: avise e procure atendimento **cedo**.",
+        "exemplos": []
+      },
+      "dica": "Um dos itens é medida de prevenção.",
+      "dicaBolso": "Repetir sem pausa machuca.",
+      "fonte": "NR-17, item 17.4 (gov.br/trabalho-e-emprego).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Antes de lavar um corredor por onde passam pessoas, deve-se:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "espalhar sabão em todo o piso."
+        },
+        {
+          "letra": "B",
+          "texto": "colocar a placa de piso molhado."
+        },
+        {
+          "letra": "C",
+          "texto": "retirar o corrimão da parede."
+        },
+        {
+          "letra": "D",
+          "texto": "abrir a torneira no máximo."
+        },
+        {
+          "letra": "E",
+          "texto": "apagar as luzes do corredor."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "A placa avisa as pessoas e evita escorregões, um dos acidentes mais comuns na limpeza. O ideal é lavar metade por vez e deixar a outra metade seca para a passagem. As demais ações aumentam o risco.",
+      "aula": {
+        "titulo": "Piso molhado",
+        "texto": "**Sinalize antes** de molhar, lave **uma faixa por vez**, **seque bem** e só retire a placa com o piso **seco**. Recolha **baldes, fios e mangueiras** do caminho.",
+        "exemplos": []
+      },
+      "dica": "O aviso vem antes da água.",
+      "dicaBolso": "Placa primeiro, água depois.",
+      "fonte": "NR-26, item 26.3 (gov.br/trabalho-e-emprego).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Trabalho em altura, segundo a NR-35, é a atividade feita com diferença de nível acima de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "1 metro, com risco de queda."
+        },
+        {
+          "letra": "B",
+          "texto": "2 metros, com risco de queda."
+        },
+        {
+          "letra": "C",
+          "texto": "5 metros, com risco de queda."
+        },
+        {
+          "letra": "D",
+          "texto": "10 metros, com risco de queda."
+        },
+        {
+          "letra": "E",
+          "texto": "50 centímetros, com risco de queda."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "A NR-35 vale para atividade com diferença de nível acima de 2,0 metros do nível inferior, onde haja risco de queda. Os outros números não aparecem nessa definição.",
+      "aula": {
+        "titulo": "Trabalho em altura",
+        "texto": "Acima de **2 m** com risco de queda: só trabalha quem foi **treinado, considerado apto** no exame de saúde e **autorizado** pela organização. A primeira pergunta é: **dá para fazer do chão?** Evitar a altura é a melhor proteção.",
+        "exemplos": [],
+        "macete": "NR-35: passou de 2, proteção primeiro."
+      },
+      "dica": "É um pouco mais que a altura de uma porta comum.",
+      "dicaBolso": "Altura: acima de 2 metros.",
+      "fonte": "NR-35, item 35.2.1 (gov.br/trabalho-e-emprego).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Pela NR-35, o treinamento inicial para trabalho em altura deve ter, no mínimo:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "2 horas, no fim do primeiro mês."
+        },
+        {
+          "letra": "B",
+          "texto": "4 horas, depois do primeiro acidente."
+        },
+        {
+          "letra": "C",
+          "texto": "8 horas, antes do início da atividade."
+        },
+        {
+          "letra": "D",
+          "texto": "20 horas, só para quem usa andaime."
+        },
+        {
+          "letra": "E",
+          "texto": "40 horas, depois de um ano de serviço."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "O treinamento inicial tem no mínimo 8 horas, com teoria e prática, e vem antes de a pessoa começar a trabalhar em altura. O periódico é feito a cada dois anos, também com 8 horas no mínimo.",
+      "aula": {
+        "titulo": "Treinamento da NR-35",
+        "texto": "**Inicial**: no mínimo **8 horas**, **antes** de começar. **Periódico**: **a cada 2 anos**, no mínimo **8 horas**. Conteúdo: **análise de risco, proteção coletiva, EPI, acidentes típicos e emergência**.",
+        "exemplos": [],
+        "macete": "NR-35: 2 metros, 8 horas, 2 anos."
+      },
+      "dica": "Equivale a uma jornada comum de um dia.",
+      "dicaBolso": "Altura: 8 horas antes de subir.",
+      "fonte": "NR-35, itens 35.4.2.1 e 35.4.2.2 (gov.br/trabalho-e-emprego).",
+      "dificuldade": 3
+    },
+    {
+      "enunciado": "Ao planejar um serviço em altura, a primeira medida a ser considerada é:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "escolher o trabalhador que tem menos medo de altura."
+        },
+        {
+          "letra": "B",
+          "texto": "entregar o cinturão de segurança ao trabalhador mais leve."
+        },
+        {
+          "letra": "C",
+          "texto": "estender uma rede de proteção embaixo do local do serviço."
+        },
+        {
+          "letra": "D",
+          "texto": "colocar um colega para segurar o trabalhador pela roupa."
+        },
+        {
+          "letra": "E",
+          "texto": "evitar a altura, se houver outro meio de fazer."
+        }
+      ],
+      "gabarito": "E",
+      "explicacao": "A hierarquia da NR-35 começa por evitar a altura; depois vem eliminar o risco de queda e, por último, diminuir as consequências dela. Cinturão e rede entram quando a altura não pode ser evitada.",
+      "aula": {
+        "titulo": "Ordem das medidas em altura",
+        "texto": "**1º Evitar**: usar cabo extensor ou montar a peça no chão. **2º Eliminar o risco de queda**: guarda-corpo, plataforma. **3º Reduzir as consequências**: cinturão com trava-quedas, rede. Todo trabalho em altura exige **análise de risco** antes.",
+        "exemplos": []
+      },
+      "dica": "E se o serviço puder ser feito do chão?",
+      "dicaBolso": "Primeiro evite, depois proteja.",
+      "fonte": "NR-35, item 35.5.2 (gov.br/trabalho-e-emprego).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "A escada de mão usada para chegar a um piso superior deve:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "passar pelo menos 1 metro acima desse piso."
+        },
+        {
+          "letra": "B",
+          "texto": "terminar 50 centímetros abaixo desse piso."
+        },
+        {
+          "letra": "C",
+          "texto": "ficar solta, para ser retirada com rapidez."
+        },
+        {
+          "letra": "D",
+          "texto": "terminar exatamente na altura desse piso."
+        },
+        {
+          "letra": "E",
+          "texto": "ser usada por duas pessoas ao mesmo tempo."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "O metro a mais dá apoio para as mãos na hora de entrar e sair da escada. Ela também precisa estar fixada ou ter dispositivo contra escorregamento e ser usada por uma pessoa por vez.",
+      "aula": {
+        "titulo": "Escada de mão",
+        "texto": "Regras da NR-18: no máximo **7 m** de extensão, ultrapassar **1 m** o piso superior, degraus **antiderrapantes**, apoio em **piso resistente** e **fixa** ou com sapata que não escorregue. Suba **de frente para a escada**, sem carregar peso nas mãos.",
+        "exemplos": []
+      },
+      "dica": "Onde você vai se segurar ao chegar em cima?",
+      "dicaBolso": "Escada passa 1 metro do piso.",
+      "fonte": "NR-18, itens 18.8.6.7 a 18.8.6.13 (gov.br/trabalho-e-emprego).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Ao subir e descer uma escada portátil, o trabalhador deve manter:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "as duas mãos ocupadas com ferramentas."
+        },
+        {
+          "letra": "B",
+          "texto": "um ponto de apoio na escada."
+        },
+        {
+          "letra": "C",
+          "texto": "as costas viradas para os degraus."
+        },
+        {
+          "letra": "D",
+          "texto": "os dois pés fora dos degraus."
+        },
+        {
+          "letra": "E",
+          "texto": "três pontos de apoio na escada."
+        }
+      ],
+      "gabarito": "E",
+      "explicacao": "Três pontos de apoio são duas mãos e um pé, ou dois pés e uma mão, sempre em contato com a escada. Por isso, as ferramentas vão em cinto ou sacola içada por corda.",
+      "aula": {
+        "titulo": "Três pontos de apoio",
+        "texto": "**Duas mãos + um pé** ou **dois pés + uma mão**, sempre encostados. Corpo **de frente** para os degraus e **no meio** da escada. Não se estique para os lados: **desça e mude a escada** de lugar.",
+        "exemplos": [],
+        "macete": "Três presos, um se move."
+      },
+      "dica": "Conte mãos e pés: só um deles se move por vez.",
+      "dicaBolso": "Na escada, três apoios sempre.",
+      "fonte": "NR-18, item 18.8.6.11 (gov.br/trabalho-e-emprego).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Segundo a NR-18, a vala com mais de 1,25 metro de profundidade deve ter:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "cobertura de lona plástica, para manter a terra sempre úmida."
+        },
+        {
+          "letra": "B",
+          "texto": "apenas uma fita colorida em volta, retirada ao fim do dia."
+        },
+        {
+          "letra": "C",
+          "texto": "apenas um trabalhador dentro, com um balde e uma corda."
+        },
+        {
+          "letra": "D",
+          "texto": "talude ou escoramento de projeto, e escada ou rampa."
+        },
+        {
+          "letra": "E",
+          "texto": "a terra escavada encostada na beira, para servir de barreira."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "Acima de 1,25 m, o desmoronamento pode soterrar a pessoa. A norma exige talude ou escoramento em projeto de profissional habilitado e saída rápida. A borda deve ficar livre de cargas por pelo menos 1 metro.",
+      "aula": {
+        "titulo": "Valas e escavações",
+        "texto": "Mais de **1,25 m**: **projeto, escoramento ou talude, e escada ou rampa** perto do trabalho. **Faixa de 1 m** na borda sem terra nem material. Escoramento é **inspecionado todo dia**. Antes de cavar, verifique **cabos e tubos** enterrados.",
+        "exemplos": [],
+        "atencao": "Terra solta cai sem aviso. Nunca entre em vala funda sem proteção."
+      },
+      "dica": "O maior perigo é a parede de terra cair.",
+      "dicaBolso": "Vala funda: escorar e ter saída.",
+      "fonte": "NR-18, itens 18.7.2.7 e 18.7.2.8 (gov.br/trabalho-e-emprego).",
+      "dificuldade": 3
+    },
+    {
+      "enunciado": "Para limpar ou desentupir uma máquina, o trabalhador autorizado deve primeiro:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "desligar a máquina e bloquear a energia."
+        },
+        {
+          "letra": "B",
+          "texto": "jogar água no motor para esfriar as peças."
+        },
+        {
+          "letra": "C",
+          "texto": "colocar a mão com a máquina em baixa rotação."
+        },
+        {
+          "letra": "D",
+          "texto": "pedir a um colega que segure a correia."
+        },
+        {
+          "letra": "E",
+          "texto": "retirar a proteção com a máquina ligada."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "A NR-12 manda fazer limpeza e manutenção com a máquina parada e com a energia bloqueada, para ninguém ligá-la por engano. Mão perto de peça em movimento causa amputação, e água no motor pode dar choque.",
+      "aula": {
+        "titulo": "Máquina parada",
+        "texto": "Passos: **desligar, cortar a energia, bloquear, sinalizar** e conferir se **parou de vez**. Só trabalhador **capacitado e autorizado** faz o serviço. Ao final, **recolocar as proteções** antes de ligar.",
+        "exemplos": []
+      },
+      "dica": "Nenhuma peça pode estar se mexendo.",
+      "dicaBolso": "Parou, bloqueou, só então mexe.",
+      "fonte": "NR-12, item 12.11.3 (gov.br/trabalho-e-emprego).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "O botão de parada de emergência de uma máquina serve para:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "desligar a máquina todo dia, no lugar do botão comum."
+        },
+        {
+          "letra": "B",
+          "texto": "ligar a máquina no começo de cada turno de serviço."
+        },
+        {
+          "letra": "C",
+          "texto": "liberar a proteção para limpar com a máquina em uso."
+        },
+        {
+          "letra": "D",
+          "texto": "aumentar a velocidade quando há muito trabalho."
+        },
+        {
+          "letra": "E",
+          "texto": "parar rápido a operação em caso de perigo."
+        }
+      ],
+      "gabarito": "E",
+      "explicacao": "O botão existe para parar o movimento perigoso no menor tempo possível. A NR-12 proíbe usá-lo como dispositivo de partida, e ele é medida auxiliar, que não substitui as proteções nem o desligamento normal.",
+      "aula": {
+        "titulo": "Parada de emergência",
+        "texto": "Em geral é um botão **vermelho em forma de cogumelo, com fundo amarelo**. Deve ficar em local de **fácil acesso e desobstruído** e, apertado, **fica travado** até alguém soltar de propósito. Antes de começar, **saiba onde ele está**.",
+        "exemplos": []
+      },
+      "dica": "O nome do botão já diz em que momento se usa.",
+      "dicaBolso": "Emergência: aperte e pare tudo.",
+      "fonte": "NR-12, item 12.6 (gov.br/trabalho-e-emprego).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "O trabalhador que opera máquina com partes que giram não deve usar:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "calçado fechado, com solado firme e seco."
+        },
+        {
+          "letra": "B",
+          "texto": "uniforme justo, com os botões fechados."
+        },
+        {
+          "letra": "C",
+          "texto": "protetor auditivo, quando houver ruído."
+        },
+        {
+          "letra": "D",
+          "texto": "anéis, pulseiras, correntes e roupas soltas."
+        },
+        {
+          "letra": "E",
+          "texto": "óculos de segurança, quando houver poeira."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "Adornos e tecido solto podem ser puxados pelas partes móveis e levar junto a mão ou o braço. Cabelo comprido deve ficar preso. Os outros itens ajudam na segurança.",
+      "aula": {
+        "titulo": "Adornos e máquinas",
+        "texto": "Antes de ligar: tire **anel, relógio, pulseira, colar e cachecol**; prenda o **cabelo**; feche a **manga**. Com peça **giratória**, a **luva** também pode enroscar: siga a orientação de segurança da tarefa.",
+        "exemplos": []
+      },
+      "dica": "O que pode enroscar e puxar a pessoa?",
+      "dicaBolso": "Nada solto perto de máquina.",
+      "fonte": "Telecurso 2000 Profissionalizante, Mecânica: Higiene e Segurança no Trabalho (Fundação Roberto Marinho e FIESP).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Para apagar fogo em equipamento elétrico ligado na tomada, não se deve usar:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "pó do tipo ABC."
+        },
+        {
+          "letra": "B",
+          "texto": "água."
+        },
+        {
+          "letra": "C",
+          "texto": "extintor da classe C."
+        },
+        {
+          "letra": "D",
+          "texto": "pó químico."
+        },
+        {
+          "letra": "E",
+          "texto": "gás carbônico."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "A água conduz eletricidade e pode dar choque em quem tenta apagar o fogo. Pó químico, gás carbônico e extintor indicado para classe C não conduzem corrente e podem ser usados.",
+      "aula": {
+        "titulo": "Fogo em equipamento elétrico",
+        "texto": "**Classe C** é o fogo em **equipamento energizado**. Use extintor de **gás carbônico (CO2)** ou de **pó**. Se puder fazer com segurança, **desligue a energia**. Sem energia, o fogo passa a ser tratado pelo material que queima.",
+        "exemplos": [],
+        "macete": "C de corrente elétrica."
+      },
+      "dica": "Que material conduz a eletricidade até a pessoa?",
+      "dicaBolso": "Elétrico ligado: água, nunca.",
+      "fonte": "ABNT NBR 12693 (Sistemas de proteção por extintores de incêndio).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "O fogo em papel, madeira e tecido é da classe:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A."
+        },
+        {
+          "letra": "B",
+          "texto": "C."
+        },
+        {
+          "letra": "C",
+          "texto": "B."
+        },
+        {
+          "letra": "D",
+          "texto": "D."
+        },
+        {
+          "letra": "E",
+          "texto": "K."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "A classe A reúne os sólidos que queimam e deixam cinza ou brasa. Líquidos inflamáveis são da classe B, equipamentos energizados da C, metais que queimam da D, e óleos de cozinha da K.",
+      "aula": {
+        "titulo": "Classes de incêndio",
+        "texto": "**A**: papel, madeira, pano. **B**: gasolina, álcool, tinta. **C**: equipamento elétrico ligado. **D**: metais, como magnésio. **K**: óleo e gordura de cozinha. O rótulo do extintor mostra **para quais classes** ele serve.",
+        "exemplos": [],
+        "macete": "A deixa cinza; B é líquido; C tem corrente."
+      },
+      "dica": "São materiais sólidos que deixam cinza.",
+      "dicaBolso": "Papel e madeira: classe A.",
+      "fonte": "ABNT NBR 12693 (Sistemas de proteção por extintores de incêndio).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Pegou fogo em uma panela com óleo no fogão da cozinha. A primeira atitude correta é:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "soprar com força, para diminuir o tamanho da chama."
+        },
+        {
+          "letra": "B",
+          "texto": "desligar o gás, se for seguro, e abafar com uma tampa."
+        },
+        {
+          "letra": "C",
+          "texto": "jogar água fria na panela, de uma certa distância."
+        },
+        {
+          "letra": "D",
+          "texto": "levar a panela em chamas até a pia da cozinha."
+        },
+        {
+          "letra": "E",
+          "texto": "colocar mais óleo, para baixar a temperatura."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "Sem oxigênio, o fogo se apaga, e a tampa faz isso. Água no óleo quente vira vapor na hora e espalha fogo pela cozinha. Carregar a panela pode derramar óleo em chamas sobre a pessoa.",
+      "aula": {
+        "titulo": "Fogo no óleo",
+        "texto": "**Classe K**. **Nunca água**. **Desligue o gás**, cubra com **tampa de metal** ou pano **bem úmido e torcido**, do lado de perto para o de longe, e **deixe esfriar**. Não destampe logo: o fogo pode voltar. Se crescer, **saia e chame o 193**.",
+        "exemplos": []
+      },
+      "dica": "Pense em tirar o ar do fogo.",
+      "dicaBolso": "Óleo em chamas: tampa, nunca água.",
+      "fonte": "ABNT NBR 12693 (Sistemas de proteção por extintores de incêndio).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "O telefone do Corpo de Bombeiros é:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "181."
+        },
+        {
+          "letra": "B",
+          "texto": "188."
+        },
+        {
+          "letra": "C",
+          "texto": "190."
+        },
+        {
+          "letra": "D",
+          "texto": "192."
+        },
+        {
+          "letra": "E",
+          "texto": "193."
+        }
+      ],
+      "gabarito": "E",
+      "explicacao": "O 193 atende incêndio, salvamento e resgate. O 190 é da Polícia Militar, o 192 é do SAMU, o 181 é de denúncia anônima em vários estados, e o 188 é do CVV, de apoio emocional.",
+      "aula": {
+        "titulo": "Telefones de emergência",
+        "texto": "**193**: Bombeiros. **192**: SAMU. **190**: Polícia Militar. **199**: Defesa Civil. Ao ligar, diga **o que houve, o endereço com ponto de referência e quantas vítimas**. Só desligue quando o atendente mandar.",
+        "exemplos": [],
+        "macete": "190 polícia, 192 saúde, 193 fogo."
+      },
+      "dica": "Depois do SAMU vem o fogo.",
+      "dicaBolso": "Fogo: 193.",
+      "fonte": "Corpo de Bombeiros Militar, telefones de emergência (gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "De acordo com a NR-23, durante a jornada de trabalho, as saídas de emergência:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "não podem ser fechadas à chave nem presas."
+        },
+        {
+          "letra": "B",
+          "texto": "só podem ser abertas pelo Corpo de Bombeiros."
+        },
+        {
+          "letra": "C",
+          "texto": "podem servir de depósito de material de limpeza."
+        },
+        {
+          "letra": "D",
+          "texto": "devem ficar escondidas, para evitar furtos."
+        },
+        {
+          "letra": "E",
+          "texto": "devem ficar trancadas, com a chave na direção."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "Em um incêndio, segundos fazem diferença, e porta trancada mata. A norma admite trava que abra facilmente por dentro. O caminho até a saída deve ficar sempre livre e sinalizado.",
+      "aula": {
+        "titulo": "Saída de emergência",
+        "texto": "NR-23: saídas em **número suficiente**, vias **desobstruídas** e **sinalizadas**, e nenhuma saída **trancada** durante a jornada. Quem faz a limpeza ajuda muito: **não deixe carrinho, caixa ou móvel** no caminho.",
+        "exemplos": []
+      },
+      "dica": "Em uma fuga, ninguém pode procurar a chave.",
+      "dicaBolso": "Saída livre e destrancada.",
+      "fonte": "NR-23, itens 23.3.4.1, 23.3.5 e 23.3.5.1 (gov.br/trabalho-e-emprego).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Em um incêndio no prédio, o correto é:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "correr e empurrar, para sair antes dos colegas."
+        },
+        {
+          "letra": "B",
+          "texto": "voltar à sala para buscar a bolsa e o celular."
+        },
+        {
+          "letra": "C",
+          "texto": "sair pela escada, com calma, e não usar o elevador."
+        },
+        {
+          "letra": "D",
+          "texto": "ficar no banheiro, com a porta e a janela fechadas."
+        },
+        {
+          "letra": "E",
+          "texto": "usar o elevador, para chegar mais rápido ao térreo."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "O elevador pode parar por falta de energia e se encher de fumaça. Voltar atrás de objetos e correr empurrando causam mortes e quedas. A saída deve ser pela rota sinalizada, até o ponto de encontro.",
+      "aula": {
+        "titulo": "Abandono do prédio",
+        "texto": "**Siga a rota sinalizada**, desça pela **direita da escada**, **sem correr** e **sem voltar**. Com fumaça, vá **abaixado**, onde o ar é melhor. Antes de abrir uma porta, **sinta se está quente**. Vá ao **ponto de encontro**.",
+        "exemplos": []
+      },
+      "dica": "O que acontece com o elevador se a luz acabar?",
+      "dicaBolso": "Fogo: escada, calma e sem volta.",
+      "fonte": "ABNT NBR 14276 (Brigada de incêndio e emergência).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Na sinalização de segurança, uma placa com círculo vermelho e faixa diagonal sobre um desenho indica:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "rota de saída."
+        },
+        {
+          "letra": "B",
+          "texto": "localização do extintor."
+        },
+        {
+          "letra": "C",
+          "texto": "obrigação."
+        },
+        {
+          "letra": "D",
+          "texto": "proibição."
+        },
+        {
+          "letra": "E",
+          "texto": "primeiros socorros."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "Círculo com faixa diagonal vermelha significa que aquela ação é proibida, como não fumar. Obrigação usa fundo azul, rota de saída e primeiros socorros usam verde, e extintor usa placa vermelha sem a faixa diagonal.",
+      "aula": {
+        "titulo": "Cores e formas das placas",
+        "texto": "**Círculo vermelho com faixa**: **proibido**. **Círculo azul**: **obrigatório** (use o EPI). **Triângulo amarelo**: **cuidado**. **Verde**: **saída e socorro**. **Vermelho quadrado**: **equipamento de incêndio**. A cor **não substitui** as outras medidas de prevenção.",
+        "exemplos": []
+      },
+      "dica": "Lembre-se da placa de não fumar.",
+      "dicaBolso": "Faixa vermelha cortando: proibido.",
+      "fonte": "NR-26, item 26.3 (gov.br/trabalho-e-emprego); ABNT NBR 16820 (Sistemas de sinalização de emergência).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Considera-se acidente de trabalho:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "a lesão sofrida em jogo na folga semanal."
+        },
+        {
+          "letra": "B",
+          "texto": "a lesão causada pelo exercício do trabalho."
+        },
+        {
+          "letra": "C",
+          "texto": "a doença própria da idade avançada."
+        },
+        {
+          "letra": "D",
+          "texto": "a doença comum de quem está de férias."
+        },
+        {
+          "letra": "E",
+          "texto": "a briga de trânsito durante um passeio."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "A lei chama de acidente de trabalho o que ocorre pelo exercício do trabalho e causa lesão, morte ou redução da capacidade. Doença degenerativa, problema ligado à idade e fato sem relação com o serviço não entram.",
+      "aula": {
+        "titulo": "O que é acidente de trabalho",
+        "texto": "Também são equiparados: a **doença profissional**, a **doença do trabalho** e o acidente no **percurso** entre a casa e o trabalho. Todo acidente deve ser **comunicado ao chefe na hora**, mesmo que pareça pequeno.",
+        "exemplos": []
+      },
+      "dica": "Procure o caso que tem ligação com o serviço.",
+      "dicaBolso": "Ligado ao serviço: acidente de trabalho.",
+      "fonte": "Lei nº 8.213/1991, arts. 19 a 21 (planalto.gov.br).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "A empresa deve comunicar o acidente de trabalho à Previdência Social até:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "o fim do ano e, em caso de morte, no primeiro dia útil."
+        },
+        {
+          "letra": "B",
+          "texto": "a alta do trabalhador e, em caso de morte, após a perícia."
+        },
+        {
+          "letra": "C",
+          "texto": "o décimo dia útil seguinte e, em caso de morte, em trinta dias."
+        },
+        {
+          "letra": "D",
+          "texto": "o primeiro dia útil seguinte e, em caso de morte, de imediato."
+        },
+        {
+          "letra": "E",
+          "texto": "o fim do mês seguinte e, em caso de morte, em sete dias."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "A lei fixa o primeiro dia útil seguinte ao do acidente, e a comunicação é imediata em caso de morte. Se a empresa não emitir a CAT, podem fazê-lo o próprio acidentado, os dependentes, o sindicato, o médico ou uma autoridade pública.",
+      "aula": {
+        "titulo": "CAT",
+        "texto": "**CAT** é a **Comunicação de Acidente de Trabalho**. Prazo: **1º dia útil seguinte**; **morte: imediato**. Vale mesmo **sem afastamento**. O trabalhador recebe uma **cópia**.",
+        "exemplos": [],
+        "macete": "Acidente hoje, CAT amanhã."
+      },
+      "dica": "O prazo é bem curto.",
+      "dicaBolso": "CAT: no próximo dia útil.",
+      "fonte": "Lei nº 8.213/1991, art. 22 (planalto.gov.br).",
+      "dificuldade": 3
+    },
+    {
+      "enunciado": "Diante de risco grave e imediato para a vida, a NR-1 permite que o trabalhador:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "mande um colega terminar o serviço em seu lugar."
+        },
+        {
+          "letra": "B",
+          "texto": "desligue a proteção da máquina para acabar mais cedo."
+        },
+        {
+          "letra": "C",
+          "texto": "interrompa a atividade e avise logo o superior."
+        },
+        {
+          "letra": "D",
+          "texto": "abandone o emprego sem falar com ninguém."
+        },
+        {
+          "letra": "E",
+          "texto": "continue o serviço e avise o superior no fim do mês."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "O trabalhador pode interromper a tarefa quando, por motivos razoáveis, vê risco grave e iminente, e deve informar o superior de imediato. O empregador não pode exigir a volta antes de corrigir a situação.",
+      "aula": {
+        "titulo": "Direito de parar",
+        "texto": "**Iminente** quer dizer **prestes a acontecer**. Exemplos: **vala desabando, fio caído, vazamento de gás**. O trabalhador **para, avisa** e fica protegido contra punição injusta. O retorno só vem **depois da correção**.",
+        "exemplos": []
+      },
+      "dica": "Primeiro a vida, depois o serviço.",
+      "dicaBolso": "Perigo grave: pare e avise.",
+      "fonte": "NR-1, itens 1.4.3 a 1.4.3.3 (gov.br/trabalho-e-emprego).",
+      "dificuldade": 3
+    },
+    {
+      "enunciado": "Um trabalhador da limpeza furou a mão com uma agulha que estava no saco de lixo. A primeira conduta é:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "passar álcool ou água sanitária e cobrir com uma fita adesiva."
+        },
+        {
+          "letra": "B",
+          "texto": "esperar uma semana para ver se aparece febre ou algum sinal."
+        },
+        {
+          "letra": "C",
+          "texto": "jogar a agulha fora e não contar a ninguém sobre o ocorrido."
+        },
+        {
+          "letra": "D",
+          "texto": "espremer o dedo e continuar o trabalho até o fim do expediente."
+        },
+        {
+          "letra": "E",
+          "texto": "lavar com água e sabão e procurar atendimento de saúde na hora."
+        }
+      ],
+      "gabarito": "E",
+      "explicacao": "A lavagem reduz a sujeira no ferimento, e o atendimento rápido é decisivo, porque a prevenção do HIV precisa começar logo, em até 72 horas. Espremer ou usar produto irritante piora a lesão.",
+      "aula": {
+        "titulo": "Acidente com agulha",
+        "texto": "**Lave com água e sabão, sem espremer**; **avise o chefe**; **vá ao serviço de saúde na hora**. A equipe avalia **HIV, hepatites B e C e tétano**. Prevenção: **não apertar o saco**, não pôr a mão dentro e carregar **longe do corpo**.",
+        "exemplos": [],
+        "atencao": "Cada hora conta: não deixe para o dia seguinte."
+      },
+      "dica": "A limpeza é simples, e a pressa é importante.",
+      "dicaBolso": "Furou: lave, avise e vá à saúde.",
+      "fonte": "Protocolo Clínico e Diretrizes Terapêuticas para Profilaxia Pós-Exposição (gov.br/saude).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Durante a varrição da rua, o uso de colete com faixas refletivas serve para:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "ser visto de longe pelos motoristas."
+        },
+        {
+          "letra": "B",
+          "texto": "evitar que o trabalhador sinta calor."
+        },
+        {
+          "letra": "C",
+          "texto": "diminuir o barulho que chega aos ouvidos."
+        },
+        {
+          "letra": "D",
+          "texto": "substituir os cones que sinalizam a pista."
+        },
+        {
+          "letra": "E",
+          "texto": "proteger a pele do contato com ácidos."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "As faixas refletem a luz dos faróis e destacam a pessoa no trânsito, o que evita atropelamentos. O colete não protege contra produto químico, calor ou ruído e não dispensa a sinalização da via.",
+      "aula": {
+        "titulo": "Trabalho na via pública",
+        "texto": "Quem trabalha perto de veículos usa **vestimenta de alta visibilidade** no **peito e nas costas**. Além do colete: **cones**, trabalhar **de frente para o fluxo** sempre que puder, **calçado fechado** e **proteção contra o sol**.",
+        "exemplos": [],
+        "macete": "Ser visto é estar protegido."
+      },
+      "dica": "O que o farol faz ao bater na faixa?",
+      "dicaBolso": "Colete refletivo: motorista me vê.",
+      "fonte": "NR-18, item 18.13.2 (gov.br/trabalho-e-emprego).",
+      "dificuldade": 1
+    }
+  ]
+}
