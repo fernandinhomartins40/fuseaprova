@@ -13,13 +13,15 @@
 #
 # Layout em $BACKUP_DIR (padrão /srv/fuse/backups no container e
 # /root/fuseaprova/backups no host da VPS, que é o mesmo diretório montado):
-#   diario/fuse_AAAA-MM-DD_HHMMSS.dump   mantém os 14 dias mais recentes
+#   diario/fuse_AAAA-MM-DD_HHMMSS.dump   mantém os 14 dias mais recentes, um por dia
+#                                        (o das 03:30), mais os KEEP_RECENTES últimos
 #   semanal/fuse_AAAA-Wss.dump           1 por semana ISO, mantém 8
 #   ULTIMO_BACKUP                        data e caminho do último sucesso
 #
 #   arquivos/fuse_arquivos_AAAA-MM-DD.tar.gz  uploads e figuras (1 por dia)
-#                                        ($ARQUIVOS_DIR), mantém os KEEP_DAILY mais recentes
-# Variáveis: BACKUP_DIR, KEEP_DAILY (14), KEEP_WEEKLY (8), TZ, DATABASE_URL,
+#                                        ($ARQUIVOS_DIR), mantém os KEEP_ARQUIVOS mais recentes
+# Variáveis: BACKUP_DIR, KEEP_DAILY (14), KEEP_WEEKLY (8), KEEP_RECENTES (2),
+#            KEEP_ARQUIVOS (3), TZ, DATABASE_URL,
 #            COMPOSE_FILE (modo docker), BACKUP_MODO, ARQUIVOS_DIR.
 # Saída: 0 em sucesso; diferente de 0 em qualquer falha (o worker deve logar).
 # =============================================================================
@@ -30,6 +32,8 @@ export TZ="${TZ:-America/Sao_Paulo}"
 BACKUP_DIR="${BACKUP_DIR:-$( [[ -f /.dockerenv ]] && echo /srv/fuse/backups || echo /root/fuseaprova/backups )}"
 KEEP_DAILY="${KEEP_DAILY:-14}"
 KEEP_WEEKLY="${KEEP_WEEKLY:-8}"
+KEEP_RECENTES="${KEEP_RECENTES:-2}"
+KEEP_ARQUIVOS="${KEEP_ARQUIVOS:-3}"
 ARQUIVOS_DIR="${ARQUIVOS_DIR:-$( [[ -f /.dockerenv ]] && echo /srv/fuse/arquivos || echo /root/fuseaprova/arquivos )}"
 SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 COMPOSE_FILE="${COMPOSE_FILE:-$SCRIPT_DIR/../docker-compose.yml}"
@@ -80,6 +84,26 @@ podar_diarios() {
     if [[ "$dia" < "$corte" ]]; then rm -f -- "$f"; log "removido (retenção diária): $nome"; fi
   done
 }
+# Cada deploy grava um dump inteiro: em 15/12 foram 20 no mesmo dia e o disco da VPS
+# chegou a 99% (21/12/2026). Fica um por dia (o das 03:30; sem ele, o último do dia),
+# mais os N mais recentes de todos, que protegem os deploys de agora.
+podar_intradiarios() {
+  local dir="$1" recentes="$2" f nome dia
+  local -A guardar=()
+  local -a todos
+  mapfile -t todos < <(find "$dir" -maxdepth 1 -type f -name 'fuse_*.dump' -printf '%f\n' | sort)
+  (( ${#todos[@]} )) || return 0
+  for nome in "${todos[@]: -recentes}"; do guardar[$nome]=1; done
+  for nome in "${todos[@]}"; do
+    dia="${nome:5:10}"
+    if [[ -e "$dir/fuse_${dia}_033000.dump" ]]; then guardar["fuse_${dia}_033000.dump"]=1
+    else guardar[$(printf '%s\n' "${todos[@]}" | grep -F "fuse_${dia}_" | tail -n 1)]=1; fi
+  done
+  for nome in "${todos[@]}"; do
+    [[ -n "${guardar[$nome]:-}" ]] && continue
+    f="$dir/$nome"; rm -f -- "$f"; log "removido (extra do mesmo dia): $nome"
+  done
+}
 
 # Mantém os N arquivos mais recentes (nomes ordenáveis por data).
 podar_por_quantidade() {
@@ -94,8 +118,9 @@ podar_por_quantidade() {
 }
 
 # ---------------------------------------------------------------------------
-[[ "$KEEP_DAILY" =~ ^[1-9][0-9]*$ && "$KEEP_WEEKLY" =~ ^[1-9][0-9]*$ ]] \
-  || fail "KEEP_DAILY e KEEP_WEEKLY precisam ser inteiros positivos"
+[[ "$KEEP_DAILY" =~ ^[1-9][0-9]*$ && "$KEEP_WEEKLY" =~ ^[1-9][0-9]*$ \
+   && "$KEEP_RECENTES" =~ ^[1-9][0-9]*$ && "$KEEP_ARQUIVOS" =~ ^[1-9][0-9]*$ ]] \
+  || fail "KEEP_DAILY, KEEP_WEEKLY, KEEP_RECENTES e KEEP_ARQUIVOS precisam ser inteiros positivos"
 mkdir -p "$BACKUP_DIR/diario" "$BACKUP_DIR/semanal" \
   || fail "não foi possível criar $BACKUP_DIR (dono deve ser 1000:1000)"
 [[ -w "$BACKUP_DIR/diario" ]] || fail "sem permissão de escrita em $BACKUP_DIR/diario"
@@ -127,11 +152,12 @@ if [[ ! -e "$SEMANAL" ]]; then
 fi
 
 podar_diarios "$BACKUP_DIR/diario" "$KEEP_DAILY"
+podar_intradiarios "$BACKUP_DIR/diario" "$KEEP_RECENTES"
 podar_por_quantidade "$BACKUP_DIR/semanal" "$KEEP_WEEKLY"
 
 # Uploads e figuras das questões (auditoria PIE R5-03): sem eles, o banco restaurado aponta
 # para imagens que não existem.
-# Um por dia (o do deploy e o das 03:30 se sobrescrevem), mantém os KEEP_DAILY dias mais
+# Um por dia (o do deploy e o das 03:30 se sobrescrevem), mantém os KEEP_ARQUIVOS dias mais
 # recentes. S-09 (R5-11): falha aqui = backup com falha (código 3), com o ULTIMO_BACKUP gravado
 # (o dump do banco está salvo e validado) e marcado `arquivos=falhou`. O deploy, que não pode
 # travar por isso, passa BACKUP_ARQUIVOS_FALHA=aviso e recebe só o aviso, como antes.
@@ -152,7 +178,7 @@ if [[ -d "$ARQUIVOS_DIR" ]]; then
     ARQUIVOS_ESTADO=falhou
   fi
   mapfile -t antigos < <(find "$BACKUP_DIR/arquivos" -maxdepth 1 -type f -name 'fuse_arquivos_*.tar.gz' \
-                           | sort -r | tail -n +"$(( KEEP_DAILY + 1 ))")
+                           | sort -r | tail -n +"$(( KEEP_ARQUIVOS + 1 ))")
   for f in "${antigos[@]}"; do rm -f -- "$f"; log "removido (retenção de arquivos): $(basename "$f")"; done
   find "$BACKUP_DIR/arquivos" -maxdepth 1 -type f -name '*.parcial' -delete 2>/dev/null || true
 else
