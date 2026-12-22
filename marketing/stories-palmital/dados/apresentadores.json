@@ -334,6 +334,10 @@
     "Santana do Acaraú",
     "de graça"
    ]
+  },
+  "apresentador": {
+   "video": "C:/Users/fusea/Downloads/Campanhas Concursos/_clipes-ia/santana-do-acarau-ce-2026/apresentador.mp4",
+   "texto": "Vai fazer o concurso da Prefeitura de Santana do Acaraú? Olha isso!"
   }
  },
  "tapes-rs-2026": {
@@ -376,6 +380,30 @@
   "apresentador": {
    "video": "C:/Users/fusea/Downloads/Campanhas Concursos/_clipes-ia/vargem-sc-2026/apresentador.mp4",
    "texto": "Vai fazer o concurso da Prefeitura de Vargem? Olha isso!"
+  }
+ },
+ "brochier-rs-2026": {
+  "grupo-paroquia": {
+   "video": "C:/Users/fusea/Downloads/Campanhas Concursos/_clipes-ia/brochier-rs-2026/conversa.mp4",
+   "texto": "Você viu que tem grupo de graça no WhatsApp pro concurso da Prefeitura de Brochier? Sério? Como funciona? Todo dia chega uma questão, e de noite a resposta comentada. É do Fuse Aprova! Me manda o link!",
+   "destaques": [
+    "Brochier",
+    "de graça"
+   ]
+  },
+  "apresentador": {
+   "video": "C:/Users/fusea/Downloads/Campanhas Concursos/_clipes-ia/brochier-rs-2026/apresentador.mp4",
+   "texto": "Vai fazer o concurso da Prefeitura de Brochier? Olha isso!"
+  }
+ },
+ "chapeco-sc-2026": {
+  "grupo-paroquia": {
+   "video": "C:/Users/fusea/Downloads/Campanhas Concursos/_clipes-ia/chapeco-sc-2026/conversa.mp4",
+   "texto": "Você viu que tem grupo de graça no WhatsApp pro concurso da Prefeitura de Chapecó? Sério? Como funciona? Todo dia chega uma questão, e de noite a resposta comentada. É do Fuse Aprova! Me manda o link!",
+   "destaques": [
+    "Chapecó",
+    "de graça"
+   ]
   }
  }
 }
