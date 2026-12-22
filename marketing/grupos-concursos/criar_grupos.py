@@ -26,8 +26,9 @@ CHAVE = (CASA / 'chave').read_text().strip()
 MCP = 'https://painel.fuseagencia.com.br/campanhas/mcp'
 VITRINE = 'https://www.fuseaprova.com.br/api/publico/concursos'
 SITE = 'https://www.fuseaprova.com.br'
-# WhatsApps do painel que criam grupos; número novo conectado lá entra aqui
-NUMEROS = {'1': '5542988781321', '2': '5542999292274', 'v': '5542988648569'}
+# WhatsApps do painel que criam grupos; número novo entra aqui IGUAL ao que gerenciar_whatsapps mostra
+# (estes são registrados sem o nono dígito; com ele o WhatsApp responde 404 e o número não entra)
+NUMEROS = {'1': '554288781321', '2': '554299292274', 'v': '554288648569'}
 # foto: cada grupo ganha a sua (capa_grupo.py, dono 20/12: 1:1 com o nome da cidade); o logo cortado não serve mais
 LIMITE_DIA = 5  # por número
 FORA = {'palmital-pr-2026'}  # já tem o grupo dele
@@ -121,6 +122,13 @@ commit;
         raise RuntimeError(f'gravar link de {slug}: {r.stdout} {r.stderr}')
 
 
+def promover(grupo: str, criador: str, telefones: list) -> None:
+    """Sem o WhatsApp 1 de administrador nada mais funciona; 404 aqui = o número não entrou no grupo."""
+    r = mcp('membros_grupo', {'whatsapp': criador, 'grupo': grupo, 'acao': 'promover', 'telefones': telefones})
+    if r.count('error: None') != len(telefones):
+        raise RuntimeError(f'nem todos viraram administradores: {r[:900]}')
+
+
 def reveza(fila: list, vagas: dict) -> list:
     """Dá a cada concurso o número com mais vagas (empate: ordem de NUMEROS); para quando acabam."""
     vagas, out = dict(vagas), []
@@ -170,7 +178,8 @@ def main() -> None:
             estado[c['slug']] = g
             ESTADO.write_text(json.dumps(estado, ensure_ascii=False, indent=1), encoding='utf-8')
             time.sleep(8)
-        print('   promover:', mcp('membros_grupo', {'whatsapp': n, 'grupo': g['id'], 'acao': 'promover', 'telefones': outros})[:300])
+        promover(g['id'], n, outros)
+        print('   administradores ok:', len(outros))
         time.sleep(8)
         print('   configurar:', mcp('configurar_grupo', {'grupo': g['id'], 'travar': True, 'fechar': True})[:200])
         time.sleep(4)
