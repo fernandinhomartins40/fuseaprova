@@ -47,7 +47,7 @@ def material(slug: str) -> tuple[pathlib.Path, str]:
 
 
 def sobe(video: pathlib.Path, nome: str) -> str:
-    r = subprocess.run(['curl', '-sS', '-m', '300', '-K', '-', '-F', f'files=@{video.as_posix()};filename={nome};type=video/mp4',
+    r = subprocess.run(['curl', '-sS', '-m', '300', '-K', '-', '-F', f'files=@"{video.as_posix()}";filename="{nome}";type=video/mp4',
                         '--form-string', 'folder=Anúncios por concurso', cg.MCP.replace('/mcp', '/api/media')],
                        input=f'header = "Authorization: Bearer {cg.CHAVE}"\n', capture_output=True, text=True, encoding='utf-8')
     d = json.loads(r.stdout) if r.stdout.startswith('{') else {}
