@@ -17,6 +17,8 @@ const CLAMP = { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' } as const;
 const mola = (f: number, fps: number, em: number, c: { damping?: number; stiffness?: number } = {}) =>
   spring({ frame: f - em, fps, config: { damping: 15, stiffness: 120, ...c } });
 const useQ = () => (useD() as DadosAnuncio).questao as Questao;
+/** Como a amiga fala do órgão no chat: "da prefeitura", "da câmara", "do IMA". */
+const orgaoCurto = (o: string) => (o.startsWith('Câmara') ? 'da câmara' : o.startsWith('Instituto') ? 'do IMA' : o.startsWith('Universidade') ? 'da FURB' : o.startsWith('Defensoria') ? 'da defensoria' : 'da prefeitura');
 const VERDE = '#25D366';
 const VERDE_ESC = '#128C7E';
 const ZAP = '#075E54';
@@ -380,7 +382,7 @@ const meioGrupo = (giro: number): React.FC<{ t: (i: number) => number }> => ({ t
   ]);
   const link: Msg[] = comAltura([
     { em: ja, lado: 'meio', h: 24, c: 'HOJE' },
-    { em: ja, lado: 'e', h: 62, hora: '19:52', c: 'Vou fazer o concurso da prefeitura 🙏' },
+    { em: ja, lado: 'e', h: 62, hora: '19:52', c: `Vou fazer o ${d.tipo === 'processo seletivo' ? 'seletivo' : 'concurso'} ${orgaoCurto(d.orgao)} 🙏` },
     { em: ja, lado: 'd', h: 62, hora: '20:05 ✓✓', c: 'Eu também! Tô estudando todo dia 💪' },
     { em: ja, lado: 'd', h: 44, hora: '20:09 ✓✓', c: `Viu o grupo de ${d.cidade}? 👀` },
     { em: mk.pede, lado: 'e', h: 44, hora: '20:10', c: 'Me manda o link? 🙏' },

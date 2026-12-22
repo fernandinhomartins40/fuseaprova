@@ -12,14 +12,6 @@
     "Sengés",
     "de graça"
    ]
-  },
-  "grupo-paroquia": {
-   "video": "C:/Users/fusea/Downloads/teste-ia-4-paroquia-voz-padrao.mp4",
-   "texto": "Você viu que dá pra estudar pro concurso da Prefeitura de Sengés no grupo do WhatsApp, de graça? Sério? Como assim? É o grupo do Fuse Aprova. Todo dia, {{às 8h|às oito}}, chega uma questão da banca e {{às 20h|às vinte}} vem a resposta comentada. Nossa, que demais! Me manda o link? Mando agora. A prova é dia {{17 de janeiro.|dezessete de janeiro.}} Bora estudar juntas? Bora!",
-   "destaques": [
-    "Sengés",
-    "de graça"
-   ]
   }
  },
  "canelinha-sc-2026": {
@@ -404,6 +396,132 @@
     "Chapecó",
     "de graça"
    ]
+  },
+  "apresentador": {
+   "video": "C:/Users/fusea/Downloads/Campanhas Concursos/_clipes-ia/chapeco-sc-2026/apresentador.mp4",
+   "texto": "Vai fazer o concurso da Prefeitura de Chapecó? Olha isso!"
+  }
+ },
+ "guiratinga-mt-2026": {
+  "grupo-paroquia": {
+   "video": "C:/Users/fusea/Downloads/Campanhas Concursos/_clipes-ia/guiratinga-mt-2026/conversa.mp4",
+   "texto": "Você viu que tem grupo de graça no WhatsApp pro concurso da Prefeitura de Guiratinga? Sério? Como funciona? Todo dia chega uma questão, e de noite a resposta comentada. É do Fuse Aprova! Me manda o link!",
+   "destaques": [
+    "Guiratinga",
+    "de graça"
+   ]
+  },
+  "apresentador": {
+   "video": "C:/Users/fusea/Downloads/Campanhas Concursos/_clipes-ia/guiratinga-mt-2026/apresentador.mp4",
+   "texto": "Vai fazer o concurso da Prefeitura de Guiratinga? Olha isso!"
+  }
+ },
+ "ima-sc-2026": {
+  "grupo-paroquia": {
+   "video": "C:/Users/fusea/Downloads/Campanhas Concursos/_clipes-ia/ima-sc-2026/conversa.mp4",
+   "texto": "Você viu que tem grupo de graça no WhatsApp pro concurso do Instituto do Meio Ambiente de Santa Catarina? Sério? Como funciona? Todo dia chega uma questão, e de noite a resposta comentada. É do Fuse Aprova! Me manda o link!",
+   "destaques": [
+    "Florianópolis",
+    "de graça"
+   ]
+  },
+  "apresentador": {
+   "video": "C:/Users/fusea/Downloads/Campanhas Concursos/_clipes-ia/ima-sc-2026/apresentador.mp4",
+   "texto": "Vai fazer o concurso do Instituto do Meio Ambiente de Santa Catarina? Olha isso!"
+  }
+ },
+ "lajeado-grande-sc-2026": {
+  "grupo-paroquia": {
+   "video": "C:/Users/fusea/Downloads/Campanhas Concursos/_clipes-ia/lajeado-grande-sc-2026/conversa.mp4",
+   "texto": "Você viu que tem grupo de graça no WhatsApp pro concurso da Prefeitura de Lajeado Grande? Sério? Como funciona? Todo dia chega uma questão, e de noite a resposta comentada. É do Fuse Aprova! Me manda o link!",
+   "destaques": [
+    "Lajeado Grande",
+    "de graça"
+   ]
+  },
+  "apresentador": {
+   "video": "C:/Users/fusea/Downloads/Campanhas Concursos/_clipes-ia/lajeado-grande-sc-2026/apresentador.mp4",
+   "texto": "Vai fazer o concurso da Prefeitura de Lajeado Grande? Olha isso!"
+  }
+ },
+ "lucas-do-rio-verde-mt-2026": {
+  "grupo-paroquia": {
+   "video": "C:/Users/fusea/Downloads/Campanhas Concursos/_clipes-ia/lucas-do-rio-verde-mt-2026/conversa.mp4",
+   "texto": "Você viu que tem grupo de graça no WhatsApp pro concurso da Prefeitura de Lucas do Rio Verde? Sério? Como funciona? Todo dia chega uma questão, e de noite a resposta comentada. É do Fuse Aprova! Me manda o link!",
+   "destaques": [
+    "Lucas do Rio Verde",
+    "de graça"
+   ]
+  },
+  "apresentador": {
+   "video": "C:/Users/fusea/Downloads/Campanhas Concursos/_clipes-ia/lucas-do-rio-verde-mt-2026/apresentador.mp4",
+   "texto": "Vai fazer o concurso da Prefeitura de Lucas do Rio Verde? Olha isso!"
+  }
+ },
+ "paranagua-pr-2026": {
+  "grupo-paroquia": {
+   "video": "C:/Users/fusea/Downloads/Campanhas Concursos/_clipes-ia/paranagua-pr-2026/conversa.mp4",
+   "texto": "Você viu que tem grupo de graça no WhatsApp pro concurso da Câmara de Paranaguá? Sério? Como funciona? Todo dia chega uma questão, e de noite a resposta comentada. É do Fuse Aprova! Me manda o link!",
+   "destaques": [
+    "Paranaguá",
+    "de graça"
+   ]
+  },
+  "apresentador": {
+   "video": "C:/Users/fusea/Downloads/Campanhas Concursos/_clipes-ia/paranagua-pr-2026/apresentador.mp4",
+   "texto": "Vai fazer o concurso da Câmara de Paranaguá? Olha isso!"
+  }
+ },
+ "sao-jorge-do-ivai-pr-2026": {
+  "grupo-paroquia": {
+   "video": "C:/Users/fusea/Downloads/Campanhas Concursos/_clipes-ia/sao-jorge-do-ivai-pr-2026/conversa.mp4",
+   "texto": "Você viu que tem grupo de graça no WhatsApp pro concurso da Prefeitura de São Jorge do Ivaí? Sério? Como funciona? Todo dia chega uma questão, e de noite a resposta comentada. É do Fuse Aprova! Me manda o link!",
+   "destaques": [
+    "São Jorge do Ivaí",
+    "de graça"
+   ]
+  }
+ },
+ "vera-cruz-rs-2026": {
+  "grupo-paroquia": {
+   "video": "C:/Users/fusea/Downloads/Campanhas Concursos/_clipes-ia/vera-cruz-rs-2026/conversa.mp4",
+   "texto": "Você viu que tem grupo de graça no WhatsApp pro concurso da Prefeitura de Vera Cruz? Sério? Como funciona? Todo dia chega uma questão, e de noite a resposta comentada. É do Fuse Aprova! Me manda o link!",
+   "destaques": [
+    "Vera Cruz",
+    "de graça"
+   ]
+  },
+  "apresentador": {
+   "video": "C:/Users/fusea/Downloads/Campanhas Concursos/_clipes-ia/vera-cruz-rs-2026/apresentador.mp4",
+   "texto": "Vai fazer o concurso da Prefeitura de Vera Cruz? Olha isso!"
+  }
+ },
+ "santa-luzia-pb-2026": {
+  "grupo-paroquia": {
+   "video": "C:/Users/fusea/Downloads/Campanhas Concursos/_clipes-ia/santa-luzia-pb-2026/conversa.mp4",
+   "texto": "Você viu que tem grupo de graça no WhatsApp pro concurso da Prefeitura de Santa Luzia? Sério? Como funciona? Todo dia chega uma questão, e de noite a resposta comentada. É do Fuse Aprova! Me manda o link!",
+   "destaques": [
+    "Santa Luzia",
+    "de graça"
+   ]
+  },
+  "apresentador": {
+   "video": "C:/Users/fusea/Downloads/Campanhas Concursos/_clipes-ia/santa-luzia-pb-2026/apresentador.mp4",
+   "texto": "Vai fazer o concurso da Prefeitura de Santa Luzia? Olha isso!"
+  }
+ },
+ "santa-luzia-mg-2026": {
+  "grupo-paroquia": {
+   "video": "C:/Users/fusea/Downloads/Campanhas Concursos/_clipes-ia/santa-luzia-mg-2026/conversa.mp4",
+   "texto": "Você viu que tem grupo de graça no WhatsApp pro concurso da Prefeitura de Santa Luzia? Sério? Como funciona? Todo dia chega uma questão, e de noite a resposta comentada. É do Fuse Aprova! Me manda o link!",
+   "destaques": [
+    "Santa Luzia",
+    "de graça"
+   ]
+  },
+  "apresentador": {
+   "video": "C:/Users/fusea/Downloads/Campanhas Concursos/_clipes-ia/santa-luzia-mg-2026/apresentador.mp4",
+   "texto": "Vai fazer o concurso da Prefeitura de Santa Luzia? Olha isso!"
   }
  }
 }

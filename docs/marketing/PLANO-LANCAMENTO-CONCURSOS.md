@@ -86,6 +86,32 @@ O pico é em 29/01, com R$ 313 por dia. Esse é o teto, se **todas** as campanha
 | santa-luzia-mg-2026 | A | 14/03 | 5 + especiais | 26/01 | 28/01 a 13/03 | 07/02 | 04/02 a 07/02 | 08/02 até a prova | R$ 25 | R$ 1.125 |
 | sao-jose-dos-pinhais-pr-2026 | A | 04/04 | 5 + especiais | 16/02 | 18/02 a 03/04 | 28/02 | 25/02 a 28/02 | 01/03 até a prova | R$ 25 | R$ 1.125 |
 | extrema-mg-2026 | A | 18/04 | 5 + especiais | 02/03 | 04/03 a 17/04 | 14/03 | 11/03 a 14/03 | 15/03 até a prova | R$ 25 | R$ 1.125 |
+| sete-barras-sp-2026 | B | 10/01 | 5 | 24/12 | 26/12 a 09/01 | 02/01 | 30/12 a 02/01 | 03/01 até a prova | R$ 6 | a definir |
+| imbuia-sc-2026 | B | 17/01 | 5 | 24/12 | 26/12 a 16/01 | 02/01 | 30/12 a 02/01 | 03/01 até a prova | R$ 6 | a definir |
+| uniao-do-oeste-sc-2026 | B | 17/01 | 5 | 24/12 | 26/12 a 16/01 | 02/01 | 30/12 a 02/01 | 03/01 até a prova | R$ 6 | a definir |
+| camara-pinhao-pr-2026 | B | 17/01 | 5 | 24/12 | 26/12 a 16/01 | 06/01 | 03/01 a 06/01 | 07/01 até a prova | R$ 6 | a definir |
+| irapua-sp-2026 | B | 17/01 | 5 | 24/12 | 26/12 a 16/01 | 02/01 | 30/12 a 02/01 | 03/01 até a prova | R$ 6 | a definir |
+| paicandu-pr-2026 | B | 24/01 | 5 | 24/12 | 26/12 a 23/01 | 04/01 | 01/01 a 04/01 | 05/01 até a prova | R$ 6 | a definir |
+| penapolis-sp-2026 | B | 24/01 | 5 | 24/12 | 26/12 a 23/01 | 04/01 | 01/01 a 04/01 | 05/01 até a prova | R$ 6 | a definir |
+| nova-alianca-do-ivai-pr-2026 | B | 24/01 | 5 | 24/12 | 26/12 a 23/01 | 13/01 | 10/01 a 13/01 | 14/01 até a prova | R$ 6 | a definir |
+| sao-goncalo-rj-2026 | B | 24/01 | 5 | 24/12 | 26/12 a 23/01 | 04/01 | 01/01 a 04/01 | 05/01 até a prova | R$ 6 | a definir |
+| itaguaje-pr-2026 | B | 31/01 | 5 | 30/12 | 01/01 a 30/01 | 11/01 | 08/01 a 11/01 | 12/01 até a prova | R$ 6 | a definir |
+| borborema-sp-2026 | B | 31/01 | 5 | 30/12 | 01/01 a 30/01 | 11/01 | 08/01 a 11/01 | 12/01 até a prova | R$ 6 | a definir |
+| costa-rica-ms-2026 | B | 31/01 | 5 | 30/12 | 01/01 a 30/01 | 20/01 | 17/01 a 20/01 | 21/01 até a prova | R$ 6 | a definir |
+| curitibanos-sc-2026 | B | 31/01 | 5 | 30/12 | 01/01 a 30/01 | 11/01 | 08/01 a 11/01 | 12/01 até a prova | R$ 6 | a definir |
+| divinolandia-sp-2026 | B | 31/01 | 5 | 30/12 | 01/01 a 30/01 | 11/01 | 08/01 a 11/01 | 12/01 até a prova | R$ 6 | a definir |
+| salto-do-lontra-pr-2026 | B | 31/01 | 5 | 30/12 | 01/01 a 30/01 | 20/01 | 17/01 a 20/01 | 21/01 até a prova | R$ 6 | a definir |
+| riqueza-sc-2026 | B | 14/02 | 5 | 13/01 | 15/01 a 13/02 | 25/01 | 22/01 a 25/01 | 26/01 até a prova | R$ 6 | a definir |
+| birigui-sp-2026 | B | 14/02 | 5 | 13/01 | 15/01 a 13/02 | 25/01 | 22/01 a 25/01 | 26/01 até a prova | R$ 6 | a definir |
+| mesopolis-sp-2026 | B | 14/02 | 5 | 13/01 | 15/01 a 13/02 | 25/01 | 22/01 a 25/01 | 26/01 até a prova | R$ 6 | a definir |
+| santa-teresa-es-2026 | B | 14/02 | 5 | 13/01 | 15/01 a 13/02 | 25/01 | 22/01 a 25/01 | 26/01 até a prova | R$ 6 | a definir |
+| defensoria-df-2026 | B | 21/02 | 5 | 20/01 | 22/01 a 20/02 | 01/02 | 29/01 a 01/02 | 02/02 até a prova | R$ 6 | a definir |
+| balneario-camboriu-sc-2026 | B | 28/02 | 5 | 27/01 | 29/01 a 27/02 | 08/02 | 05/02 a 08/02 | 09/02 até a prova | R$ 6 | a definir |
+| camara-cachoeiro-de-itapemirim-es-2026 | B | 28/02 | 5 | 27/01 | 29/01 a 27/02 | 17/02 | 14/02 a 17/02 | 18/02 até a prova | R$ 6 | a definir |
+| sapucaia-do-sul-rs-2026 | B | 28/02 | 5 | 27/01 | 29/01 a 27/02 | 17/02 | 14/02 a 17/02 | 18/02 até a prova | R$ 6 | a definir |
+| piranguinho-mg-2026 | B | 14/03 | 5 | 10/02 | 12/02 a 13/03 | 03/03 | 28/02 a 03/03 | 04/03 até a prova | R$ 6 | a definir |
+| itu-sp-2026 | B | 21/03 | 5 | 17/02 | 19/02 a 20/03 | 01/03 | 26/02 a 01/03 | 02/03 até a prova | R$ 6 | a definir |
+| claudio-mg-2026 | B | 04/04 | 5 | 03/03 | 05/03 a 03/04 | 15/03 | 12/03 a 15/03 | 16/03 até a prova | R$ 6 | a definir |
 | **Total** | | | | | | | | | | **R$ 14.329** |
 
 ## Fila de trabalho

@@ -1494,5 +1494,894 @@
   "fonte": "autoral",
   "questoes_banca": 6069,
   "autoral": true
+ },
+ "sete-barras-sp-2026": {
+  "id": null,
+  "banca": "INDEPAC",
+  "prova": "autoral",
+  "disciplina": "Matemática e Raciocínio Lógico",
+  "enunciado": "Um produto que custava R$ 250,00 teve um desconto de 12%. O novo preço é:",
+  "alternativas": [
+   [
+    "A",
+    "R$ 238,00"
+   ],
+   [
+    "B",
+    "R$ 230,00"
+   ],
+   [
+    "C",
+    "R$ 225,00"
+   ],
+   [
+    "D",
+    "R$ 220,00"
+   ],
+   [
+    "E",
+    "R$ 210,00"
+   ]
+  ],
+  "gabarito": "D",
+  "explicacao": "12% de 250 é 30. Então 250 − 30 = 220.",
+  "explicacao_fonte": "nossa",
+  "fonte": "autoral",
+  "questoes_banca": 584,
+  "autoral": true
+ },
+ "imbuia-sc-2026": {
+  "id": null,
+  "banca": "SC Treinamentos",
+  "prova": "autoral",
+  "disciplina": "Informática",
+  "enunciado": "No Windows, qual combinação de teclas desfaz a última ação realizada?",
+  "alternativas": [
+   [
+    "A",
+    "Ctrl + C"
+   ],
+   [
+    "B",
+    "Ctrl + V"
+   ],
+   [
+    "C",
+    "Ctrl + X"
+   ],
+   [
+    "D",
+    "Ctrl + P"
+   ],
+   [
+    "E",
+    "Ctrl + Z"
+   ]
+  ],
+  "gabarito": "E",
+  "explicacao": "Ctrl + Z desfaz. Ctrl + C copia, Ctrl + V cola, Ctrl + X recorta e Ctrl + P imprime.",
+  "explicacao_fonte": "nossa",
+  "fonte": "autoral",
+  "questoes_banca": 821,
+  "autoral": true
+ },
+ "uniao-do-oeste-sc-2026": {
+  "id": null,
+  "banca": "Fucap",
+  "prova": "autoral",
+  "disciplina": "Língua Portuguesa",
+  "enunciado": "Em “Ele estudou muito, mas não terminou a prova no tempo”, a conjunção “mas” expressa ideia de:",
+  "alternativas": [
+   [
+    "A",
+    "Adição."
+   ],
+   [
+    "B",
+    "Conclusão."
+   ],
+   [
+    "C",
+    "Explicação."
+   ],
+   [
+    "D",
+    "Oposição."
+   ],
+   [
+    "E",
+    "Condição."
+   ]
+  ],
+  "gabarito": "D",
+  "explicacao": "\"Mas\" liga ideias contrárias: estudou muito, porém não terminou.",
+  "explicacao_fonte": "nossa",
+  "fonte": "autoral",
+  "questoes_banca": 333,
+  "autoral": true
+ },
+ "camara-pinhao-pr-2026": {
+  "id": null,
+  "banca": "OMNI",
+  "prova": "autoral",
+  "disciplina": "Língua Portuguesa",
+  "enunciado": "Assinale a alternativa em que o acento indicativo de crase está empregado corretamente.",
+  "alternativas": [
+   [
+    "A",
+    "O servidor começou à trabalhar cedo."
+   ],
+   [
+    "B",
+    "Entregou o documento à ele."
+   ],
+   [
+    "C",
+    "Fomos à prefeitura pela manhã."
+   ],
+   [
+    "D",
+    "O pagamento foi feito à prazo."
+   ],
+   [
+    "E",
+    "Ficaram frente à frente."
+   ]
+  ],
+  "gabarito": "C",
+  "explicacao": "Quem vai, vai a algum lugar, e prefeitura é feminina: a + a = à. Não há crase antes de verbo, de \"ele\", de masculino nem entre palavras repetidas.",
+  "explicacao_fonte": "nossa",
+  "fonte": "autoral",
+  "questoes_banca": 3955,
+  "autoral": true
+ },
+ "irapua-sp-2026": {
+  "id": null,
+  "banca": "INDEPAC",
+  "prova": "autoral",
+  "disciplina": "Matemática e Raciocínio Lógico",
+  "enunciado": "Um servidor organiza 45 processos em 3 horas. Mantendo o mesmo ritmo, quantos processos ele organiza em 8 horas?",
+  "alternativas": [
+   [
+    "A",
+    "100"
+   ],
+   [
+    "B",
+    "110"
+   ],
+   [
+    "C",
+    "115"
+   ],
+   [
+    "D",
+    "120"
+   ],
+   [
+    "E",
+    "135"
+   ]
+  ],
+  "gabarito": "D",
+  "explicacao": "São 45 ÷ 3 = 15 processos por hora. Em 8 horas, 15 × 8 = 120.",
+  "explicacao_fonte": "nossa",
+  "fonte": "autoral",
+  "questoes_banca": 584,
+  "autoral": true
+ },
+ "paicandu-pr-2026": {
+  "id": null,
+  "banca": "Unicampo",
+  "prova": "autoral",
+  "disciplina": "Língua Portuguesa",
+  "enunciado": "Assinale a alternativa em que o termo é um advérbio de tempo.",
+  "alternativas": [
+   [
+    "A",
+    "Bem."
+   ],
+   [
+    "B",
+    "Aqui."
+   ],
+   [
+    "C",
+    "Ontem."
+   ],
+   [
+    "D",
+    "Talvez."
+   ],
+   [
+    "E",
+    "Muito."
+   ]
+  ],
+  "gabarito": "C",
+  "explicacao": "\"Ontem\" indica quando. \"Bem\" é modo, \"aqui\" é lugar, \"talvez\" é dúvida e \"muito\" é intensidade.",
+  "explicacao_fonte": "nossa",
+  "fonte": "autoral",
+  "questoes_banca": 29,
+  "autoral": true
+ },
+ "penapolis-sp-2026": {
+  "id": null,
+  "banca": "GL Consultoria",
+  "prova": "autoral",
+  "disciplina": "Matemática e Raciocínio Lógico",
+  "enunciado": "Em uma repartição trabalham 40 pessoas, das quais 14 são homens. A porcentagem de mulheres é de:",
+  "alternativas": [
+   [
+    "A",
+    "35%"
+   ],
+   [
+    "B",
+    "65%"
+   ],
+   [
+    "C",
+    "60%"
+   ],
+   [
+    "D",
+    "55%"
+   ],
+   [
+    "E",
+    "70%"
+   ]
+  ],
+  "gabarito": "B",
+  "explicacao": "São 40 − 14 = 26 mulheres. Então 26 ÷ 40 = 0,65, ou 65%.",
+  "explicacao_fonte": "nossa",
+  "fonte": "autoral",
+  "questoes_banca": 29,
+  "autoral": true
+ },
+ "nova-alianca-do-ivai-pr-2026": {
+  "banca": "FAFIPA",
+  "questoes_banca": 4587,
+  "id": null,
+  "prova": "Paranaguá-PR 2017",
+  "disciplina": "Língua Portuguesa",
+  "enunciado": "O hiperônimo é:",
+  "alternativas": [
+   [
+    "A",
+    "Um vocábulo com sentido mais genérico em relação a outro."
+   ],
+   [
+    "B",
+    "Um vocábulo com sentido contrário ao de outro."
+   ],
+   [
+    "C",
+    "Um vocábulo com sentido igual ao de outro."
+   ],
+   [
+    "D",
+    "Um vocábulo com sentido menos genérico em relação a outro."
+   ]
+  ],
+  "gabarito": "A",
+  "explicacao": "\"Fruta\" é hiperônimo de \"maçã\": é a palavra mais ampla.",
+  "explicacao_fonte": "nossa",
+  "fonte": "caderno"
+ },
+ "sao-goncalo-rj-2026": {
+  "id": null,
+  "banca": "Selecon",
+  "prova": "autoral",
+  "disciplina": "Informática",
+  "enunciado": "No Microsoft Excel, qual fórmula soma os valores das células A1 até A5?",
+  "alternativas": [
+   [
+    "A",
+    "=SOMA(A1;A5)"
+   ],
+   [
+    "B",
+    "=SOMA(A1:A5)"
+   ],
+   [
+    "C",
+    "=A1+A5"
+   ],
+   [
+    "D",
+    "=TOTAL(A1:A5)"
+   ],
+   [
+    "E",
+    "=SOMAR(A1-A5)"
+   ]
+  ],
+  "gabarito": "B",
+  "explicacao": "Os dois-pontos significam \"até\". O ponto e vírgula significa \"e\", então a letra A somaria só duas células.",
+  "explicacao_fonte": "nossa",
+  "fonte": "autoral",
+  "questoes_banca": 20988,
+  "autoral": true
+ },
+ "itaguaje-pr-2026": {
+  "id": null,
+  "banca": "Unicampo",
+  "prova": "autoral",
+  "disciplina": "Matemática e Raciocínio Lógico",
+  "enunciado": "Qual é o próximo número da sequência 3, 6, 12, 24, ...?",
+  "alternativas": [
+   [
+    "A",
+    "48"
+   ],
+   [
+    "B",
+    "30"
+   ],
+   [
+    "C",
+    "36"
+   ],
+   [
+    "D",
+    "42"
+   ],
+   [
+    "E",
+    "54"
+   ]
+  ],
+  "gabarito": "A",
+  "explicacao": "Cada número é o dobro do anterior: 24 × 2 = 48.",
+  "explicacao_fonte": "nossa",
+  "fonte": "autoral",
+  "questoes_banca": 29,
+  "autoral": true
+ },
+ "borborema-sp-2026": {
+  "id": null,
+  "banca": "ABCP",
+  "prova": "autoral",
+  "disciplina": "Língua Portuguesa",
+  "enunciado": "Assinale a alternativa em que a concordância verbal está de acordo com a norma-padrão.",
+  "alternativas": [
+   [
+    "A",
+    "Fazem dois anos que ele trabalha aqui."
+   ],
+   [
+    "B",
+    "Haviam muitas pessoas na fila."
+   ],
+   [
+    "C",
+    "Houve muitas reclamações ontem."
+   ],
+   [
+    "D",
+    "Existe muitos candidatos inscritos."
+   ],
+   [
+    "E",
+    "Faltou três documentos."
+   ]
+  ],
+  "gabarito": "C",
+  "explicacao": "\"Haver\" com sentido de existir ou ocorrer fica no singular. O certo nas outras é \"faz dois anos\", \"havia muitas pessoas\" e \"existem\".",
+  "explicacao_fonte": "nossa",
+  "fonte": "autoral",
+  "questoes_banca": 815,
+  "autoral": true
+ },
+ "costa-rica-ms-2026": {
+  "id": null,
+  "banca": "Inep Brasil",
+  "prova": "autoral",
+  "disciplina": "Língua Portuguesa",
+  "enunciado": "Assinale a alternativa em que a palavra “mal” ou “mau” está empregada corretamente.",
+  "alternativas": [
+   [
+    "A",
+    "Ele é um mal funcionário."
+   ],
+   [
+    "B",
+    "Ela dormiu mau esta noite."
+   ],
+   [
+    "C",
+    "O mau venceu o bem."
+   ],
+   [
+    "D",
+    "Ele passou mal durante o trabalho."
+   ],
+   [
+    "E",
+    "Foi um mal negócio."
+   ]
+  ],
+  "gabarito": "D",
+  "explicacao": "Mal é o contrário de bem, e mau é o contrário de bom. \"Passou mal\" é o contrário de \"passou bem\".",
+  "explicacao_fonte": "nossa",
+  "fonte": "autoral",
+  "questoes_banca": 298,
+  "autoral": true
+ },
+ "curitibanos-sc-2026": {
+  "banca": "FAFIPA",
+  "questoes_banca": 4587,
+  "id": null,
+  "prova": "Paranaguá-PR 2017",
+  "disciplina": "Língua Portuguesa",
+  "enunciado": "Marque a alternativa que apresenta erro de concordância nominal.",
+  "alternativas": [
+   [
+    "A",
+    "Estas flores lilases são adoráveis."
+   ],
+   [
+    "B",
+    "Ela precisa de bastantes livros."
+   ],
+   [
+    "C",
+    "Nunca alterem as configurações padrões."
+   ],
+   [
+    "D",
+    "Quero comprar dois ternos azul-marinho."
+   ]
+  ],
+  "gabarito": "C",
+  "explicacao": "O certo é \"configurações padrão\": o segundo substantivo não varia.",
+  "explicacao_fonte": "nossa",
+  "fonte": "caderno"
+ },
+ "divinolandia-sp-2026": {
+  "id": null,
+  "banca": "INDEPAC",
+  "prova": "autoral",
+  "disciplina": "Língua Portuguesa",
+  "enunciado": "Na frase “Os alunos dedicados receberam elogios”, o sujeito é:",
+  "alternativas": [
+   [
+    "A",
+    "Receberam."
+   ],
+   [
+    "B",
+    "Elogios."
+   ],
+   [
+    "C",
+    "Dedicados."
+   ],
+   [
+    "D",
+    "Alunos receberam."
+   ],
+   [
+    "E",
+    "Os alunos dedicados."
+   ]
+  ],
+  "gabarito": "E",
+  "explicacao": "Quem recebeu elogios? \"Os alunos dedicados\". O sujeito inclui o artigo e o adjetivo que acompanham o núcleo.",
+  "explicacao_fonte": "nossa",
+  "fonte": "autoral",
+  "questoes_banca": 584,
+  "autoral": true
+ },
+ "salto-do-lontra-pr-2026": {
+  "banca": "FAFIPA",
+  "questoes_banca": 4587,
+  "id": null,
+  "prova": "Paranaguá-PR 2017",
+  "disciplina": "Língua Portuguesa",
+  "enunciado": "Assinale a alternativa em que a ortografia de todas as palavras está CORRETA.",
+  "alternativas": [
+   [
+    "A",
+    "Acelerar / acidulante / assíduo."
+   ],
+   [
+    "B",
+    "Batismo / batisado / balizajem."
+   ],
+   [
+    "C",
+    "Celibatário / coser / comizeração."
+   ],
+   [
+    "D",
+    "Descisão / desenvoltura / discimulado."
+   ]
+  ],
+  "gabarito": "A",
+  "explicacao": "O certo é batizado, balizagem, comiseração, decisão e dissimulado.",
+  "explicacao_fonte": "nossa",
+  "fonte": "caderno"
+ },
+ "riqueza-sc-2026": {
+  "banca": "FAFIPA",
+  "questoes_banca": 4587,
+  "id": null,
+  "prova": "Paranaguá-PR 2017",
+  "disciplina": "Língua Portuguesa",
+  "enunciado": "O hiperônimo é:",
+  "alternativas": [
+   [
+    "A",
+    "Um vocábulo com sentido mais genérico em relação a outro."
+   ],
+   [
+    "B",
+    "Um vocábulo com sentido contrário ao de outro."
+   ],
+   [
+    "C",
+    "Um vocábulo com sentido igual ao de outro."
+   ],
+   [
+    "D",
+    "Um vocábulo com sentido menos genérico em relação a outro."
+   ]
+  ],
+  "gabarito": "A",
+  "explicacao": "\"Fruta\" é hiperônimo de \"maçã\": é a palavra mais ampla.",
+  "explicacao_fonte": "nossa",
+  "fonte": "caderno"
+ },
+ "birigui-sp-2026": {
+  "id": null,
+  "banca": "Access",
+  "prova": "autoral",
+  "disciplina": "Matemática e Raciocínio Lógico",
+  "enunciado": "A soma de três números inteiros consecutivos é 72. O maior deles é:",
+  "alternativas": [
+   [
+    "A",
+    "23"
+   ],
+   [
+    "B",
+    "24"
+   ],
+   [
+    "C",
+    "25"
+   ],
+   [
+    "D",
+    "26"
+   ],
+   [
+    "E",
+    "27"
+   ]
+  ],
+  "gabarito": "C",
+  "explicacao": "O número do meio é 72 ÷ 3 = 24. Os três são 23, 24 e 25.",
+  "explicacao_fonte": "nossa",
+  "fonte": "autoral",
+  "questoes_banca": 7483,
+  "autoral": true
+ },
+ "mesopolis-sp-2026": {
+  "id": null,
+  "banca": "Gama",
+  "prova": "autoral",
+  "disciplina": "Matemática e Raciocínio Lógico",
+  "enunciado": "Se 5 pedreiros constroem um muro em 12 dias, em quantos dias 6 pedreiros, no mesmo ritmo, constroem um muro igual?",
+  "alternativas": [
+   [
+    "A",
+    "8"
+   ],
+   [
+    "B",
+    "9"
+   ],
+   [
+    "C",
+    "10"
+   ],
+   [
+    "D",
+    "11"
+   ],
+   [
+    "E",
+    "14"
+   ]
+  ],
+  "gabarito": "C",
+  "explicacao": "Mais gente, menos dias: 5 × 12 = 60 dias de trabalho, divididos por 6 = 10 dias.",
+  "explicacao_fonte": "nossa",
+  "fonte": "autoral",
+  "questoes_banca": 3072,
+  "autoral": true
+ },
+ "santa-teresa-es-2026": {
+  "id": null,
+  "banca": "Access",
+  "prova": "autoral",
+  "disciplina": "Matemática e Raciocínio Lógico",
+  "enunciado": "Uma sala retangular mede 6 m de comprimento por 4,5 m de largura. A área dessa sala é:",
+  "alternativas": [
+   [
+    "A",
+    "21 m²"
+   ],
+   [
+    "B",
+    "24 m²"
+   ],
+   [
+    "C",
+    "27 m²"
+   ],
+   [
+    "D",
+    "30 m²"
+   ],
+   [
+    "E",
+    "32 m²"
+   ]
+  ],
+  "gabarito": "C",
+  "explicacao": "Área do retângulo é comprimento vezes largura: 6 × 4,5 = 27 m². O perímetro é que seria 21 m.",
+  "explicacao_fonte": "nossa",
+  "fonte": "autoral",
+  "questoes_banca": 7483,
+  "autoral": true
+ },
+ "defensoria-df-2026": {
+  "id": null,
+  "banca": "Access",
+  "prova": "autoral",
+  "disciplina": "Informática",
+  "enunciado": "Ao enviar um e-mail, qual campo permite incluir um destinatário sem que os demais vejam o endereço dele?",
+  "alternativas": [
+   [
+    "A",
+    "Cco"
+   ],
+   [
+    "B",
+    "Cc"
+   ],
+   [
+    "C",
+    "Para"
+   ],
+   [
+    "D",
+    "Assunto"
+   ],
+   [
+    "E",
+    "Anexo"
+   ]
+  ],
+  "gabarito": "A",
+  "explicacao": "Cco é \"com cópia oculta\": quem está ali recebe, mas não aparece para os outros. Em Cc, todos veem.",
+  "explicacao_fonte": "nossa",
+  "fonte": "autoral",
+  "questoes_banca": 7483,
+  "autoral": true
+ },
+ "balneario-camboriu-sc-2026": {
+  "id": "532d99ca-a914-5400-8af2-c9daf7b455dd",
+  "banca": "FURB",
+  "prova": "Maravilha-SC 2026",
+  "disciplina": "Matemática e Raciocínio Lógico",
+  "enunciado": "Um motorista iniciou uma viagem às 7h45 e chegou ao destino às 10h20. O tempo gasto no percurso foi de:",
+  "alternativas": [
+   [
+    "A",
+    "3h e 25min."
+   ],
+   [
+    "B",
+    "2h e 35min."
+   ],
+   [
+    "C",
+    "2h e 45min."
+   ],
+   [
+    "D",
+    "2h e 25min."
+   ],
+   [
+    "E",
+    "3h e 15min."
+   ]
+  ],
+  "gabarito": "B",
+  "explicacao": "De 7h45 a 9h45 são 2h; até 10h20, mais 35min.",
+  "explicacao_fonte": "nossa",
+  "fonte": "pci",
+  "questoes_banca": 53855
+ },
+ "camara-cachoeiro-de-itapemirim-es-2026": {
+  "id": null,
+  "banca": "Access",
+  "prova": "autoral",
+  "disciplina": "Língua Portuguesa",
+  "enunciado": "Assinale a alternativa em que todas as palavras são proparoxítonas.",
+  "alternativas": [
+   [
+    "A",
+    "Médico, público, lâmpada."
+   ],
+   [
+    "B",
+    "Café, sofá, avô."
+   ],
+   [
+    "C",
+    "Fácil, útil, caráter."
+   ],
+   [
+    "D",
+    "Médico, fácil, café."
+   ],
+   [
+    "E",
+    "Página, armário, você."
+   ]
+  ],
+  "gabarito": "A",
+  "explicacao": "MÉ-di-co, PÚ-bli-co e LÂM-pa-da têm a sílaba forte na antepenúltima.",
+  "explicacao_fonte": "nossa",
+  "fonte": "autoral",
+  "questoes_banca": 7483,
+  "autoral": true
+ },
+ "sapucaia-do-sul-rs-2026": {
+  "id": null,
+  "banca": "INQC",
+  "prova": "autoral",
+  "disciplina": "Legislação",
+  "enunciado": "O prazo de validade do concurso público, segundo a Constituição Federal, é de:",
+  "alternativas": [
+   [
+    "A",
+    "Até um ano, sem prorrogação."
+   ],
+   [
+    "B",
+    "Até dois anos, prorrogável uma vez, por igual período."
+   ],
+   [
+    "C",
+    "Até três anos, prorrogável uma vez."
+   ],
+   [
+    "D",
+    "Até quatro anos, sem prorrogação."
+   ],
+   [
+    "E",
+    "Até cinco anos, prorrogável por mais cinco."
+   ]
+  ],
+  "gabarito": "B",
+  "explicacao": "O art. 37, inciso III, fixa até dois anos, com uma única prorrogação por igual período.",
+  "explicacao_fonte": "nossa",
+  "fonte": "autoral",
+  "questoes_banca": 980,
+  "autoral": true
+ },
+ "piranguinho-mg-2026": {
+  "id": null,
+  "banca": "Gama",
+  "prova": "autoral",
+  "disciplina": "Legislação",
+  "enunciado": "Segundo a Constituição Federal, o servidor público nomeado para cargo efetivo em virtude de concurso público adquire estabilidade após:",
+  "alternativas": [
+   [
+    "A",
+    "Três anos de efetivo exercício."
+   ],
+   [
+    "B",
+    "Um ano de efetivo exercício."
+   ],
+   [
+    "C",
+    "Dois anos de efetivo exercício."
+   ],
+   [
+    "D",
+    "Cinco anos de efetivo exercício."
+   ],
+   [
+    "E",
+    "Seis meses de efetivo exercício."
+   ]
+  ],
+  "gabarito": "A",
+  "explicacao": "O art. 41 fixa três anos de efetivo exercício, com avaliação especial de desempenho.",
+  "explicacao_fonte": "nossa",
+  "fonte": "autoral",
+  "questoes_banca": 3072,
+  "autoral": true
+ },
+ "itu-sp-2026": {
+  "id": null,
+  "banca": "IGECS",
+  "prova": "autoral",
+  "disciplina": "Língua Portuguesa",
+  "enunciado": "Assinale a alternativa em que todas as palavras estão escritas corretamente.",
+  "alternativas": [
+   [
+    "A",
+    "Excessão, paralisar, beleza."
+   ],
+   [
+    "B",
+    "Exceção, paralisar, beleza."
+   ],
+   [
+    "C",
+    "Exceção, paralizar, beleza."
+   ],
+   [
+    "D",
+    "Exceção, paralisar, belesa."
+   ],
+   [
+    "E",
+    "Esceção, paralizar, belesa."
+   ]
+  ],
+  "gabarito": "B",
+  "explicacao": "Exceção tem xc e ç. Paralisar vem de paralisia, com S. Beleza leva Z porque vem do adjetivo belo.",
+  "explicacao_fonte": "nossa",
+  "fonte": "autoral",
+  "questoes_banca": 162,
+  "autoral": true
+ },
+ "claudio-mg-2026": {
+  "id": null,
+  "banca": "IBGP",
+  "prova": "autoral",
+  "disciplina": "Matemática e Raciocínio Lógico",
+  "enunciado": "O mínimo múltiplo comum (MMC) entre 8 e 12 é:",
+  "alternativas": [
+   [
+    "A",
+    "4"
+   ],
+   [
+    "B",
+    "16"
+   ],
+   [
+    "C",
+    "24"
+   ],
+   [
+    "D",
+    "48"
+   ],
+   [
+    "E",
+    "96"
+   ]
+  ],
+  "gabarito": "C",
+  "explicacao": "Múltiplos de 12: 12, 24... O 24 é o primeiro que também divide por 8.",
+  "explicacao_fonte": "nossa",
+  "fonte": "autoral",
+  "questoes_banca": 3804,
+  "autoral": true
  }
 }

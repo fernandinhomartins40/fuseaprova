@@ -110,7 +110,7 @@ const Aviso: React.FC<{ claro?: boolean }> = ({ claro }) => {
   const d = useD();
   return (
     <div style={{ position: 'absolute', left: 60, right: 60, bottom: 40, textAlign: 'center', fontFamily: fonte.corpo, fontWeight: 700, fontSize: 21, color: claro ? 'rgba(0,69,76,0.62)' : 'rgba(255,255,255,0.72)' }}>
-      Curso preparatório independente. O Fuse Aprova não tem vínculo com a {d.orgao.startsWith('Instituto') ? 'o ' : ''}{d.orgao} nem com a banca {d.banca}.
+      Curso preparatório independente. O Fuse Aprova não tem vínculo com {d.orgao.startsWith('Instituto') ? 'o' : 'a'} {d.orgao} nem com a banca {d.banca}.
     </div>
   );
 };

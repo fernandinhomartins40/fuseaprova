@@ -9,7 +9,6 @@
   "uf": "SC",
   "estado": "Santa Catarina",
   "banca": "FURB",
-  "edital": "Concurso Público, Edital n.º 001/2026",
   "vagas": 27,
   "cargos": 18,
   "niveis": [
@@ -81,7 +80,6 @@
   "uf": "PB",
   "estado": "Paraíba",
   "banca": "EDUCA",
-  "edital": "Concurso Público de Provas e Títulos, Edital Normativo nº 01/2026",
   "vagas": 117,
   "cargos": 23,
   "niveis": [
@@ -157,21 +155,42 @@
   "uf": "SC",
   "estado": "Santa Catarina",
   "banca": "AMEOSC",
-  "edital": null,
-  "vagas": 3,
-  "cargos": 8,
+  "vagas": 2,
+  "cargos": 6,
   "niveis": [
    "Ensino fundamental",
    "Ensino médio",
    "Ensino técnico",
    "Ensino superior"
   ],
-  "destaques": [],
+  "destaques": [
+   {
+    "nome": "Enfermeiro",
+    "salario": 5937.6,
+    "texto_salario": "R$ 5.937,60",
+    "escolaridade": "Ensino superior",
+    "vagas": 0
+   },
+   {
+    "nome": "Operador de Equipamentos Rodoviários",
+    "salario": 2656.59,
+    "texto_salario": "R$ 2.656,59",
+    "escolaridade": "Ensino fundamental",
+    "vagas": 0
+   },
+   {
+    "nome": "Profissional de Apoio",
+    "salario": 2350.0,
+    "texto_salario": "R$ 2.350,00 (referência de 40 horas)",
+    "escolaridade": "Ensino médio",
+    "vagas": 2
+   }
+  ],
   "inscricoes": {
-   "inicio": null,
-   "fim": null
+   "inicio": "2026-12-02",
+   "fim": "2027-01-04"
   },
-  "fala_inscricoes": false,
+  "fala_inscricoes": true,
   "prova": "2027-01-17",
   "link": "https://www.fuseaprova.com.br/concursos/belmonte-sc-2026",
   "preco": {
@@ -196,12 +215,8 @@
   ],
   "verba_dia": 6,
   "pronuncia": {},
-  "conferir": true,
-  "avisos": [
-   "sem edital estruturado na produção nem em dados/editais: cargos e vagas vêm da tabela cargos; salários e inscrições a conferir no PDF",
-   "só 0 cargo(s) com salário: o vídeo 2 mostra só esses",
-   "fim das inscrições não confirmado"
-  ]
+  "conferir": false,
+  "avisos": []
  },
  {
   "slug": "braco-do-trombudo-sc-2026",
@@ -213,7 +228,6 @@
   "uf": "SC",
   "estado": "Santa Catarina",
   "banca": "Actio",
-  "edital": "Concurso Público nº 01/2026, Edital nº 01/2026",
   "vagas": 1,
   "cargos": 16,
   "niveis": [
@@ -289,7 +303,6 @@
   "uf": "SC",
   "estado": "Santa Catarina",
   "banca": "FAFIPA",
-  "edital": "Processo Seletivo Simplificado, Edital de Abertura n.º 01.002/2026",
   "vagas": 0,
   "cargos": 5,
   "niveis": [
@@ -362,7 +375,6 @@
   "uf": "SP",
   "estado": "São Paulo",
   "banca": "GL Consultoria",
-  "edital": "Concurso Público, Edital nº 001/2026",
   "vagas": 53,
   "cargos": 53,
   "niveis": [
@@ -436,7 +448,6 @@
   "uf": "SC",
   "estado": "Santa Catarina",
   "banca": "FURB",
-  "edital": "Processos Seletivos, Editais nº 002/2026/FMEDUCA e 003/2026/FMEDUCA",
   "vagas": 0,
   "cargos": 29,
   "niveis": [
@@ -514,7 +525,6 @@
   "uf": "PR",
   "estado": "Paraná",
   "banca": "UniFil",
-  "edital": "Concurso Público 001/2026, Edital de Abertura, Publicação nº 001/2026",
   "vagas": 13,
   "cargos": 1,
   "niveis": [
@@ -573,7 +583,6 @@
   "uf": "SC",
   "estado": "Santa Catarina",
   "banca": "AMEOSC",
-  "edital": "Processo Seletivo, Edital nº 002/2026",
   "vagas": 0,
   "cargos": 28,
   "niveis": [
@@ -651,7 +660,6 @@
   "uf": "PR",
   "estado": "Paraná",
   "banca": "FAFIPA",
-  "edital": "Concurso Público, Edital de Abertura n.º 01.002/2026, e Concurso para Emprego Público, Edital n.º 01.004/2026",
   "vagas": 17,
   "cargos": 19,
   "niveis": [
@@ -727,7 +735,6 @@
   "uf": "RS",
   "estado": "Rio Grande do Sul",
   "banca": "Objetiva",
-  "edital": "Concurso Público nº 02/2026, Edital nº 01/2026 (Tesoureiro)",
   "vagas": 1,
   "cargos": 1,
   "niveis": [
@@ -786,7 +793,6 @@
   "uf": "SC",
   "estado": "Santa Catarina",
   "banca": "Legalle",
-  "edital": "Concurso Público 01/2026",
   "vagas": 28,
   "cargos": 18,
   "niveis": [
@@ -861,7 +867,6 @@
   "uf": "RS",
   "estado": "Rio Grande do Sul",
   "banca": "Legalle",
-  "edital": "Concurso Público 01/2026",
   "vagas": 10,
   "cargos": 14,
   "niveis": [
@@ -934,7 +939,6 @@
   "uf": "MT",
   "estado": "Mato Grosso",
   "banca": "Selecon",
-  "edital": "Concurso Público, Editais nº 01/2026 (Educação) e nº 02/2026 (Médico ESF)",
   "vagas": 393,
   "cargos": 9,
   "niveis": [
@@ -1009,7 +1013,6 @@
   "uf": "SC",
   "estado": "Santa Catarina",
   "banca": "FAFIPA",
-  "edital": "Concurso Público, Edital de Abertura n.º 01.01/2026",
   "vagas": 3,
   "cargos": 3,
   "niveis": [
@@ -1081,7 +1084,6 @@
   "uf": "PR",
   "estado": "Paraná",
   "banca": "Consulpam",
-  "edital": "Concurso Público, Edital nº 001/2026",
   "vagas": 17,
   "cargos": 6,
   "niveis": [
@@ -1153,7 +1155,6 @@
   "uf": "SC",
   "estado": "Santa Catarina",
   "banca": "FURB",
-  "edital": "Processos Seletivos Públicos Simplificados, Editais PSPS TA nº 007/2026 e 008/2026",
   "vagas": 0,
   "cargos": 3,
   "niveis": [
@@ -1226,7 +1227,6 @@
   "uf": "SC",
   "estado": "Santa Catarina",
   "banca": "FURB",
-  "edital": "Concurso Público, Edital n.º 001/2026",
   "vagas": 5,
   "cargos": 6,
   "niveis": [
@@ -1297,8 +1297,7 @@
   "cidade": "Pareci Novo",
   "uf": "RS",
   "estado": "Rio Grande do Sul",
-  "banca": "Instituto Objetiva",
-  "edital": "Concurso Público nº 01/2026, Edital nº 01/2026",
+  "banca": "Objetiva",
   "vagas": 45,
   "cargos": 20,
   "niveis": [
@@ -1374,7 +1373,6 @@
   "uf": "RS",
   "estado": "Rio Grande do Sul",
   "banca": "Objetiva",
-  "edital": "Processo Seletivo Público nº 01/2026, Edital nº 01/2026",
   "vagas": 0,
   "cargos": 2,
   "niveis": [
@@ -1440,8 +1438,7 @@
   "cidade": "Piraquara",
   "uf": "PR",
   "estado": "Paraná",
-  "banca": "Instituto Univida",
-  "edital": "Concurso Público, Edital nº 126/2026",
+  "banca": "Univida",
   "vagas": 50,
   "cargos": 1,
   "niveis": [
@@ -1503,7 +1500,6 @@
   "uf": "SC",
   "estado": "Santa Catarina",
   "banca": "AMEOSC",
-  "edital": "Processo Seletivo, Edital nº 002/2026",
   "vagas": 0,
   "cargos": 3,
   "niveis": [
@@ -1578,7 +1574,6 @@
   "uf": "RS",
   "estado": "Rio Grande do Sul",
   "banca": "Consesp",
-  "edital": "Concurso Público nº 001/2026",
   "vagas": 25,
   "cargos": 46,
   "niveis": [
@@ -1655,7 +1650,6 @@
   "uf": "CE",
   "estado": "Ceará",
   "banca": "Objetiva",
-  "edital": "Concurso e Processo Seletivo Público nº 01/2026, Edital nº 01/2026",
   "vagas": 158,
   "cargos": 59,
   "niveis": [
@@ -1732,7 +1726,6 @@
   "uf": "RS",
   "estado": "Rio Grande do Sul",
   "banca": "Legalle",
-  "edital": "Concurso Público 01/2026",
   "vagas": 17,
   "cargos": 22,
   "niveis": [
@@ -1809,7 +1802,6 @@
   "uf": "SC",
   "estado": "Santa Catarina",
   "banca": "Univali",
-  "edital": "Concurso Público, Editais nº 03/2026 (estatutários) e nº 04/2026 (empregos públicos, CLT)",
   "vagas": 97,
   "cargos": 60,
   "niveis": [
@@ -1886,19 +1878,40 @@
   "uf": "SC",
   "estado": "Santa Catarina",
   "banca": "FEPESE",
-  "edital": null,
-  "vagas": 51,
-  "cargos": 33,
+  "vagas": 70,
+  "cargos": 42,
   "niveis": [
    "Ensino fundamental",
    "Ensino médio",
    "Ensino técnico",
    "Ensino superior"
   ],
-  "destaques": [],
+  "destaques": [
+   {
+    "nome": "Médico",
+    "salario": 24027.75,
+    "texto_salario": "R$ 24.027,75",
+    "escolaridade": "Ensino superior",
+    "vagas": 1
+   },
+   {
+    "nome": "Técnico de Enfermagem",
+    "salario": 3858.05,
+    "texto_salario": "R$ 3.858,05",
+    "escolaridade": "Ensino técnico",
+    "vagas": 1
+   },
+   {
+    "nome": "Operador de Máquinas",
+    "salario": 2837.9,
+    "texto_salario": "R$ 2.837,90",
+    "escolaridade": "Ensino fundamental",
+    "vagas": 6
+   }
+  ],
   "inscricoes": {
-   "inicio": null,
-   "fim": null
+   "inicio": "2026-11-27",
+   "fim": "2026-12-28"
   },
   "fala_inscricoes": false,
   "prova": "2027-01-31",
@@ -1928,12 +1941,8 @@
   ],
   "verba_dia": 10,
   "pronuncia": {},
-  "conferir": true,
-  "avisos": [
-   "sem edital estruturado na produção nem em dados/editais: cargos e vagas vêm da tabela cargos; salários e inscrições a conferir no PDF",
-   "só 0 cargo(s) com salário: o vídeo 2 mostra só esses",
-   "fim das inscrições não confirmado"
-  ]
+  "conferir": false,
+  "avisos": []
  },
  {
   "slug": "brochier-rs-2026",
@@ -1945,7 +1954,6 @@
   "uf": "RS",
   "estado": "Rio Grande do Sul",
   "banca": "Legalle Concursos",
-  "edital": "Concurso Público 01/2026",
   "vagas": 14,
   "cargos": 8,
   "niveis": [
@@ -2019,7 +2027,6 @@
   "uf": "SC",
   "estado": "Santa Catarina",
   "banca": "Objetiva",
-  "edital": "Concurso Público nº 003/2026, Edital nº 001/2026",
   "vagas": 91,
   "cargos": 41,
   "niveis": [
@@ -2098,7 +2105,6 @@
   "uf": "MT",
   "estado": "Mato Grosso",
   "banca": "Selecon",
-  "edital": "Concursos Públicos, Editais nº 001/2026 (Educação) e 002/2026 (Demais Secretarias)",
   "vagas": 45,
   "cargos": 45,
   "niveis": [
@@ -2177,7 +2183,6 @@
   "uf": "SC",
   "estado": "Santa Catarina",
   "banca": "FURB",
-  "edital": "Concurso Público, Edital n.º 001/2026",
   "vagas": 18,
   "cargos": 19,
   "niveis": [
@@ -2252,7 +2257,6 @@
   "uf": "SC",
   "estado": "Santa Catarina",
   "banca": "FAFIPA",
-  "edital": "Concurso Público, Edital de Abertura n.º 01.001/2026",
   "vagas": 17,
   "cargos": 16,
   "niveis": [
@@ -2325,7 +2329,6 @@
   "uf": "MT",
   "estado": "Mato Grosso",
   "banca": "Selecon",
-  "edital": "Concurso Público — Edital nº 01/2026",
   "vagas": 0,
   "cargos": 21,
   "niveis": [
@@ -2405,7 +2408,6 @@
   "uf": "PR",
   "estado": "Paraná",
   "banca": "FAFIPA",
-  "edital": "Concurso Público n.º 001/2026, Edital de Abertura n.º 01.001/2026",
   "vagas": 20,
   "cargos": 16,
   "niveis": [
@@ -2480,7 +2482,6 @@
   "uf": "SC",
   "estado": "Santa Catarina",
   "banca": "FAFIPA",
-  "edital": "Processos Seletivos Simplificados, Editais n.º 01.02/2026 (Saúde) e 01.01/2026 (Magistério)",
   "vagas": 0,
   "cargos": 8,
   "niveis": [
@@ -2554,7 +2555,6 @@
   "uf": "PR",
   "estado": "Paraná",
   "banca": "FAFIPA",
-  "edital": "Concurso Público n.º 001/2026, Edital de Abertura n.º 01.001/2026",
   "vagas": 2,
   "cargos": 9,
   "niveis": [
@@ -2628,8 +2628,7 @@
   "cidade": "Vera Cruz",
   "uf": "RS",
   "estado": "Rio Grande do Sul",
-  "banca": "Instituto Legalle",
-  "edital": "Concurso Público 01/2026, Edital nº 417/2026 – Abertura e Inscrições",
+  "banca": "Legalle",
   "vagas": 30,
   "cargos": 20,
   "niveis": [
@@ -2705,7 +2704,6 @@
   "uf": "PB",
   "estado": "Paraíba",
   "banca": "Objetiva",
-  "edital": "Concurso Público nº 001/2026, Edital nº 001/2026",
   "vagas": 42,
   "cargos": 29,
   "niveis": [
@@ -2782,7 +2780,6 @@
   "uf": "SC",
   "estado": "Santa Catarina",
   "banca": "FURB",
-  "edital": "Concurso Público, Edital nº 011/2026",
   "vagas": 77,
   "cargos": 27,
   "niveis": [
@@ -2859,7 +2856,6 @@
   "uf": "MG",
   "estado": "Minas Gerais",
   "banca": "IBGP",
-  "edital": "Concurso Público, Edital nº 01/2026",
   "vagas": 79,
   "cargos": 34,
   "niveis": [
@@ -2938,7 +2934,6 @@
   "uf": "PB",
   "estado": "Paraíba",
   "banca": "EDUCA-PB",
-  "edital": "Concurso Público de Provas e Títulos, Edital Normativo nº 01/2026",
   "vagas": 168,
   "cargos": 32,
   "niveis": [
@@ -3018,7 +3013,6 @@
   "uf": "BA",
   "estado": "Bahia",
   "banca": "Consulplan",
-  "edital": "Concurso Público, Edital nº 01, de 2 de dezembro de 2026",
   "vagas": 3,
   "cargos": 3,
   "niveis": [
@@ -3090,7 +3084,6 @@
   "uf": "RS",
   "estado": "Rio Grande do Sul",
   "banca": "Objetiva",
-  "edital": "Concurso Público nº 01/2026, Edital nº 01/2026",
   "vagas": 24,
   "cargos": 19,
   "niveis": [
@@ -3167,7 +3160,6 @@
   "uf": "PR",
   "estado": "Paraná",
   "banca": "FAFIPA",
-  "edital": "Concurso Público, Edital de Abertura n.º 01.003/2026 (retificado)",
   "vagas": 30,
   "cargos": 6,
   "niveis": [
@@ -3245,7 +3237,6 @@
   "uf": "MG",
   "estado": "Minas Gerais",
   "banca": "COTEC/FADENOR",
-  "edital": "Concurso Público, Edital 01/2026 (conforme a 2ª retificação)",
   "vagas": 454,
   "cargos": 72,
   "niveis": [
@@ -3321,8 +3312,7 @@
   "cidade": "São José dos Pinhais",
   "uf": "PR",
   "estado": "Paraná",
-  "banca": "Instituto AOCP",
-  "edital": "Concurso Público, Edital de Abertura nº 545/2026",
+  "banca": "AOCP",
   "vagas": 83,
   "cargos": 34,
   "niveis": [
@@ -3399,7 +3389,6 @@
   "uf": "MG",
   "estado": "Minas Gerais",
   "banca": "Consulplan",
-  "edital": "Concurso Público, Edital nº 1, de 8 de dezembro de 2026",
   "vagas": 474,
   "cargos": 65,
   "niveis": [
@@ -3462,6 +3451,1887 @@
    "2027-03-14"
   ],
   "verba_dia": 25,
+  "pronuncia": {},
+  "conferir": false,
+  "avisos": []
+ },
+ {
+  "slug": "sete-barras-sp-2026",
+  "tipo": "concurso",
+  "orgao": "Prefeitura de Sete Barras",
+  "alvo": "concurso da Prefeitura de Sete Barras",
+  "selo": "Concurso da Prefeitura de Sete Barras-SP",
+  "cidade": "Sete Barras",
+  "uf": "SP",
+  "estado": "São Paulo",
+  "banca": "INDEPAC",
+  "vagas": 46,
+  "cargos": 14,
+  "niveis": [
+   "Ensino médio",
+   "Ensino superior"
+  ],
+  "destaques": [
+   {
+    "nome": "Advogado",
+    "salario": 6449.63,
+    "texto_salario": "R$ 6.449,63",
+    "escolaridade": "Ensino superior",
+    "vagas": 1
+   },
+   {
+    "nome": "Contador",
+    "salario": 5571.57,
+    "texto_salario": "R$ 5.571,57",
+    "escolaridade": "Ensino superior",
+    "vagas": 1
+   },
+   {
+    "nome": "Monitor de Apoio Escolar",
+    "salario": 1621.0,
+    "texto_salario": "R$ 1.621,00",
+    "escolaridade": "Ensino médio",
+    "vagas": 6
+   }
+  ],
+  "inscricoes": {
+   "inicio": "2026-11-27",
+   "fim": "2026-12-20"
+  },
+  "fala_inscricoes": false,
+  "prova": "2027-01-10",
+  "link": "https://www.fuseaprova.com.br/concursos/sete-barras-sp-2026",
+  "preco": {
+   "lancamento": 197,
+   "cheio": 297,
+   "parcelas": 6
+  },
+  "nivel": "B",
+  "prova_plano": "2027-01-10",
+  "videos": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "anuncios": [
+   "2026-12-26",
+   "2027-01-09"
+  ],
+  "r197_ate": "2027-01-02",
+  "cupom_grupo": [
+   "2026-12-30",
+   "2027-01-02"
+  ],
+  "verba_dia": 6,
+  "pronuncia": {},
+  "conferir": true,
+  "avisos": [
+   "data da prova é provável no edital: \"Provas escritas (objetiva e prático-profissional)\""
+  ]
+ },
+ {
+  "slug": "imbuia-sc-2026",
+  "tipo": "concurso",
+  "orgao": "Prefeitura de Imbuia",
+  "alvo": "concurso da Prefeitura de Imbuia",
+  "selo": "Concurso da Prefeitura de Imbuia-SC",
+  "cidade": "Imbuia",
+  "uf": "SC",
+  "estado": "Santa Catarina",
+  "banca": "SC Treinamentos",
+  "vagas": 11,
+  "cargos": 18,
+  "niveis": [
+   "Ensino fundamental",
+   "Ensino médio",
+   "Ensino técnico",
+   "Ensino superior"
+  ],
+  "destaques": [
+   {
+    "nome": "Odontólogo",
+    "salario": 7362.28,
+    "texto_salario": "R$ 7.362,28",
+    "escolaridade": "Ensino superior",
+    "vagas": 1
+   },
+   {
+    "nome": "Pedreiro",
+    "salario": 3600.0,
+    "texto_salario": "R$ 3.600,00",
+    "escolaridade": "Ensino fundamental",
+    "vagas": 1
+   },
+   {
+    "nome": "Técnico Administrativo",
+    "salario": 2953.12,
+    "texto_salario": "R$ 2.953,12",
+    "escolaridade": "Ensino médio",
+    "vagas": 1
+   }
+  ],
+  "inscricoes": {
+   "inicio": "2026-12-04",
+   "fim": "2027-01-04"
+  },
+  "fala_inscricoes": true,
+  "prova": "2027-01-17",
+  "link": "https://www.fuseaprova.com.br/concursos/imbuia-sc-2026",
+  "preco": {
+   "lancamento": 197,
+   "cheio": 297,
+   "parcelas": 6
+  },
+  "nivel": "B",
+  "prova_plano": "2027-01-17",
+  "videos": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "anuncios": [
+   "2026-12-26",
+   "2027-01-16"
+  ],
+  "r197_ate": "2027-01-02",
+  "cupom_grupo": [
+   "2026-12-30",
+   "2027-01-02"
+  ],
+  "verba_dia": 6,
+  "pronuncia": {},
+  "conferir": false,
+  "avisos": []
+ },
+ {
+  "slug": "uniao-do-oeste-sc-2026",
+  "tipo": "concurso",
+  "orgao": "Prefeitura de União do Oeste",
+  "alvo": "concurso da Prefeitura de União do Oeste",
+  "selo": "Concurso da Prefeitura de União do Oeste-SC",
+  "cidade": "União do Oeste",
+  "uf": "SC",
+  "estado": "Santa Catarina",
+  "banca": "Fucap",
+  "vagas": 10,
+  "cargos": 14,
+  "niveis": [
+   "Ensino fundamental",
+   "Ensino médio",
+   "Ensino técnico",
+   "Ensino superior"
+  ],
+  "destaques": [
+   {
+    "nome": "Professor de Educação Especial",
+    "salario": 5516.11,
+    "texto_salario": "R$ 5.516,11",
+    "escolaridade": "Ensino superior",
+    "vagas": 1
+   },
+   {
+    "nome": "Operador de Trator de Esteira",
+    "salario": 4526.76,
+    "texto_salario": "R$ 4.526,76",
+    "escolaridade": "Ensino fundamental",
+    "vagas": 1
+   },
+   {
+    "nome": "Agente Comunitário de Saúde",
+    "salario": 3436.67,
+    "texto_salario": "R$ 3.436,67",
+    "escolaridade": "Ensino médio",
+    "vagas": 1
+   }
+  ],
+  "inscricoes": {
+   "inicio": "2026-12-08",
+   "fim": "2027-01-07"
+  },
+  "fala_inscricoes": true,
+  "prova": "2027-01-17",
+  "link": "https://www.fuseaprova.com.br/concursos/uniao-do-oeste-sc-2026",
+  "preco": {
+   "lancamento": 197,
+   "cheio": 297,
+   "parcelas": 6
+  },
+  "nivel": "B",
+  "prova_plano": "2027-01-17",
+  "videos": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "anuncios": [
+   "2026-12-26",
+   "2027-01-16"
+  ],
+  "r197_ate": "2027-01-02",
+  "cupom_grupo": [
+   "2026-12-30",
+   "2027-01-02"
+  ],
+  "verba_dia": 6,
+  "pronuncia": {},
+  "conferir": false,
+  "avisos": []
+ },
+ {
+  "slug": "camara-pinhao-pr-2026",
+  "tipo": "concurso",
+  "orgao": "Câmara de Pinhão",
+  "alvo": "concurso da Câmara de Pinhão",
+  "selo": "Concurso da Câmara de Pinhão-PR",
+  "cidade": "Pinhão",
+  "uf": "PR",
+  "estado": "Paraná",
+  "banca": "OMNI",
+  "vagas": 6,
+  "cargos": 8,
+  "niveis": [
+   "Ensino fundamental",
+   "Ensino médio",
+   "Ensino superior"
+  ],
+  "destaques": [
+   {
+    "nome": "Agente Legislativo de Comunicação",
+    "salario": 5045.28,
+    "texto_salario": "R$ 5.045,28",
+    "escolaridade": "Ensino superior",
+    "vagas": 1
+   },
+   {
+    "nome": "Agente de Contratação",
+    "salario": 3703.0,
+    "texto_salario": "R$ 3.703,00",
+    "escolaridade": "Ensino médio",
+    "vagas": 1
+   },
+   {
+    "nome": "Auxiliar Administrativo",
+    "salario": 3177.45,
+    "texto_salario": "R$ 3.177,45",
+    "escolaridade": "Ensino fundamental",
+    "vagas": 1
+   }
+  ],
+  "inscricoes": {
+   "inicio": "2026-11-27",
+   "fim": "2026-12-28"
+  },
+  "fala_inscricoes": true,
+  "prova": "2027-01-17",
+  "link": "https://www.fuseaprova.com.br/concursos/camara-pinhao-pr-2026",
+  "preco": {
+   "lancamento": 197,
+   "cheio": 297,
+   "parcelas": 6
+  },
+  "nivel": "B",
+  "prova_plano": "2027-01-17",
+  "videos": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "anuncios": [
+   "2026-12-26",
+   "2027-01-16"
+  ],
+  "r197_ate": "2027-01-06",
+  "cupom_grupo": [
+   "2027-01-03",
+   "2027-01-06"
+  ],
+  "verba_dia": 6,
+  "pronuncia": {},
+  "conferir": false,
+  "avisos": []
+ },
+ {
+  "slug": "irapua-sp-2026",
+  "tipo": "processo seletivo",
+  "orgao": "Prefeitura de Irapuã",
+  "alvo": "processo seletivo da Prefeitura de Irapuã",
+  "selo": "Processo seletivo da Prefeitura de Irapuã-SP",
+  "cidade": "Irapuã",
+  "uf": "SP",
+  "estado": "São Paulo",
+  "banca": "INDEPAC",
+  "vagas": 2,
+  "cargos": 9,
+  "niveis": [
+   "Ensino fundamental",
+   "Ensino médio",
+   "Ensino superior"
+  ],
+  "destaques": [
+   {
+    "nome": "Técnico de Referência do CRAS",
+    "salario": 2299.0,
+    "texto_salario": "R$ 2.299,00",
+    "escolaridade": "Ensino superior",
+    "vagas": 0
+   },
+   {
+    "nome": "Educador(a) Social/visitador - Serviço no Domicílio / CRAS",
+    "salario": 1621.0,
+    "texto_salario": "R$ 1.621,00",
+    "escolaridade": "Ensino médio",
+    "vagas": 2
+   },
+   {
+    "nome": "Monitor de Transporte Escolar",
+    "salario": 1621.0,
+    "texto_salario": "R$ 1.621,00",
+    "escolaridade": "Ensino fundamental",
+    "vagas": 0
+   }
+  ],
+  "inscricoes": {
+   "inicio": "2026-12-14",
+   "fim": "2027-01-03"
+  },
+  "fala_inscricoes": true,
+  "prova": "2027-01-17",
+  "link": "https://www.fuseaprova.com.br/concursos/irapua-sp-2026",
+  "preco": {
+   "lancamento": 197,
+   "cheio": 297,
+   "parcelas": 6
+  },
+  "nivel": "B",
+  "prova_plano": "2027-01-17",
+  "videos": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "anuncios": [
+   "2026-12-26",
+   "2027-01-16"
+  ],
+  "r197_ate": "2027-01-02",
+  "cupom_grupo": [
+   "2026-12-30",
+   "2027-01-02"
+  ],
+  "verba_dia": 6,
+  "pronuncia": {},
+  "conferir": true,
+  "avisos": [
+   "data da prova é provável no edital: \"Prova objetiva\""
+  ]
+ },
+ {
+  "slug": "paicandu-pr-2026",
+  "tipo": "concurso",
+  "orgao": "Prefeitura de Paiçandu",
+  "alvo": "concurso da Prefeitura de Paiçandu",
+  "selo": "Concurso da Prefeitura de Paiçandu-PR",
+  "cidade": "Paiçandu",
+  "uf": "PR",
+  "estado": "Paraná",
+  "banca": "Unicampo",
+  "vagas": 37,
+  "cargos": 37,
+  "niveis": [
+   "Ensino fundamental",
+   "Ensino médio",
+   "Ensino técnico",
+   "Ensino superior"
+  ],
+  "destaques": [
+   {
+    "nome": "Advogado",
+    "salario": 7643.58,
+    "texto_salario": "R$ 7.643,58",
+    "escolaridade": "Ensino superior",
+    "vagas": 1
+   },
+   {
+    "nome": "Professor de Educação Infantil – 40 Horas",
+    "salario": 3842.56,
+    "texto_salario": "R$ 3.842,56",
+    "escolaridade": "Ensino médio",
+    "vagas": 1
+   },
+   {
+    "nome": "Auxiliar Administrativo",
+    "salario": 2259.11,
+    "texto_salario": "R$ 2.259,11",
+    "escolaridade": "Ensino fundamental",
+    "vagas": 1
+   }
+  ],
+  "inscricoes": {
+   "inicio": "2026-12-23",
+   "fim": "2027-01-08"
+  },
+  "fala_inscricoes": true,
+  "prova": "2027-01-24",
+  "link": "https://www.fuseaprova.com.br/concursos/paicandu-pr-2026",
+  "preco": {
+   "lancamento": 197,
+   "cheio": 297,
+   "parcelas": 6
+  },
+  "nivel": "B",
+  "prova_plano": "2027-01-24",
+  "videos": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "anuncios": [
+   "2026-12-26",
+   "2027-01-23"
+  ],
+  "r197_ate": "2027-01-04",
+  "cupom_grupo": [
+   "2027-01-01",
+   "2027-01-04"
+  ],
+  "verba_dia": 6,
+  "pronuncia": {},
+  "conferir": false,
+  "avisos": []
+ },
+ {
+  "slug": "penapolis-sp-2026",
+  "tipo": "concurso",
+  "orgao": "Prefeitura de Penápolis",
+  "alvo": "concurso da Prefeitura de Penápolis",
+  "selo": "Concurso da Prefeitura de Penápolis-SP",
+  "cidade": "Penápolis",
+  "uf": "SP",
+  "estado": "São Paulo",
+  "banca": "GL Consultoria",
+  "vagas": 36,
+  "cargos": 27,
+  "niveis": [
+   "Ensino fundamental",
+   "Ensino médio",
+   "Ensino técnico",
+   "Ensino superior"
+  ],
+  "destaques": [
+   {
+    "nome": "Assistente Social",
+    "salario": 3955.18,
+    "texto_salario": "R$ 3.955,18",
+    "escolaridade": "Ensino superior",
+    "vagas": 1
+   },
+   {
+    "nome": "Técnico em Informática",
+    "salario": 2790.99,
+    "texto_salario": "R$ 2.790,99",
+    "escolaridade": "Ensino técnico",
+    "vagas": 1
+   },
+   {
+    "nome": "Encanador",
+    "salario": 2045.2,
+    "texto_salario": "R$ 2.045,20",
+    "escolaridade": "Ensino fundamental",
+    "vagas": 1
+   }
+  ],
+  "inscricoes": {
+   "inicio": "2026-12-17",
+   "fim": "2027-01-13"
+  },
+  "fala_inscricoes": true,
+  "prova": "2027-01-24",
+  "link": "https://www.fuseaprova.com.br/concursos/penapolis-sp-2026",
+  "preco": {
+   "lancamento": 197,
+   "cheio": 297,
+   "parcelas": 6
+  },
+  "nivel": "B",
+  "prova_plano": "2027-01-24",
+  "videos": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "anuncios": [
+   "2026-12-26",
+   "2027-01-23"
+  ],
+  "r197_ate": "2027-01-04",
+  "cupom_grupo": [
+   "2027-01-01",
+   "2027-01-04"
+  ],
+  "verba_dia": 6,
+  "pronuncia": {},
+  "conferir": false,
+  "avisos": []
+ },
+ {
+  "slug": "nova-alianca-do-ivai-pr-2026",
+  "tipo": "concurso",
+  "orgao": "Prefeitura de Nova Aliança do Ivaí",
+  "alvo": "concurso da Prefeitura de Nova Aliança do Ivaí",
+  "selo": "Concurso da Prefeitura de Nova Aliança do Ivaí-PR",
+  "cidade": "Nova Aliança do Ivaí",
+  "uf": "PR",
+  "estado": "Paraná",
+  "banca": "FAFIPA",
+  "vagas": 0,
+  "cargos": 1,
+  "niveis": [
+   "Ensino médio"
+  ],
+  "destaques": [
+   {
+    "nome": "Agente de Combate às Endemias",
+    "salario": 3242.0,
+    "texto_salario": "R$ 3.242,00",
+    "escolaridade": "Ensino médio",
+    "vagas": 0
+   }
+  ],
+  "inscricoes": {
+   "inicio": "2026-11-23",
+   "fim": "2026-12-22"
+  },
+  "fala_inscricoes": false,
+  "prova": "2027-01-24",
+  "link": "https://www.fuseaprova.com.br/concursos/nova-alianca-do-ivai-pr-2026",
+  "preco": {
+   "lancamento": 197,
+   "cheio": 297,
+   "parcelas": 6
+  },
+  "nivel": "B",
+  "prova_plano": "2027-01-24",
+  "videos": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "anuncios": [
+   "2026-12-26",
+   "2027-01-23"
+  ],
+  "r197_ate": "2027-01-13",
+  "cupom_grupo": [
+   "2027-01-10",
+   "2027-01-13"
+  ],
+  "verba_dia": 6,
+  "pronuncia": {},
+  "conferir": true,
+  "avisos": [
+   "nenhuma vaga imediata no edital (só cadastro reserva): o vídeo fala em cargos, não em vagas",
+   "só 1 cargo(s) com salário: o vídeo 2 mostra só esses"
+  ]
+ },
+ {
+  "slug": "sao-goncalo-rj-2026",
+  "tipo": "concurso",
+  "orgao": "Prefeitura de São Gonçalo",
+  "alvo": "concurso da Prefeitura de São Gonçalo",
+  "selo": "Concurso da Prefeitura de São Gonçalo-RJ",
+  "cidade": "São Gonçalo",
+  "uf": "RJ",
+  "estado": "Rio de Janeiro",
+  "banca": "Selecon",
+  "vagas": 100,
+  "cargos": 1,
+  "niveis": [
+   "Ensino médio"
+  ],
+  "destaques": [
+   {
+    "nome": "Guarda Municipal Nível II",
+    "salario": 3172.96,
+    "texto_salario": "R$ 3.172,96 (R$ 1.586,48 durante o Curso de Formação)",
+    "escolaridade": "Ensino médio",
+    "vagas": 100
+   }
+  ],
+  "inscricoes": {
+   "inicio": "2026-09-28",
+   "fim": "2026-12-15"
+  },
+  "fala_inscricoes": false,
+  "prova": "2027-01-24",
+  "link": "https://www.fuseaprova.com.br/concursos/sao-goncalo-rj-2026",
+  "preco": {
+   "lancamento": 197,
+   "cheio": 297,
+   "parcelas": 6
+  },
+  "nivel": "B",
+  "prova_plano": "2027-01-24",
+  "videos": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "anuncios": [
+   "2026-12-26",
+   "2027-01-23"
+  ],
+  "r197_ate": "2027-01-04",
+  "cupom_grupo": [
+   "2027-01-01",
+   "2027-01-04"
+  ],
+  "verba_dia": 6,
+  "pronuncia": {},
+  "conferir": true,
+  "avisos": [
+   "só 1 cargo(s) com salário: o vídeo 2 mostra só esses"
+  ]
+ },
+ {
+  "slug": "itaguaje-pr-2026",
+  "tipo": "concurso",
+  "orgao": "Prefeitura de Itaguajé",
+  "alvo": "concurso da Prefeitura de Itaguajé",
+  "selo": "Concurso da Prefeitura de Itaguajé-PR",
+  "cidade": "Itaguajé",
+  "uf": "PR",
+  "estado": "Paraná",
+  "banca": "Unicampo",
+  "vagas": 10,
+  "cargos": 10,
+  "niveis": [
+   "Ensino fundamental",
+   "Ensino médio",
+   "Ensino superior"
+  ],
+  "destaques": [
+   {
+    "nome": "Psicólogo 40 horas",
+    "salario": 5656.41,
+    "texto_salario": "R$ 5.656,41",
+    "escolaridade": "Ensino superior",
+    "vagas": 1
+   },
+   {
+    "nome": "Agente Oficial Administrativo",
+    "salario": 3900.4,
+    "texto_salario": "R$ 3.900,40",
+    "escolaridade": "Ensino médio",
+    "vagas": 1
+   },
+   {
+    "nome": "Agente Operador de Máquinas Pesadas",
+    "salario": 2025.89,
+    "texto_salario": "R$ 2.025,89",
+    "escolaridade": "Ensino fundamental",
+    "vagas": 1
+   }
+  ],
+  "inscricoes": {
+   "inicio": "2026-12-18",
+   "fim": "2027-01-14"
+  },
+  "fala_inscricoes": true,
+  "prova": "2027-01-31",
+  "link": "https://www.fuseaprova.com.br/concursos/itaguaje-pr-2026",
+  "preco": {
+   "lancamento": 197,
+   "cheio": 297,
+   "parcelas": 6
+  },
+  "nivel": "B",
+  "prova_plano": "2027-01-31",
+  "videos": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "anuncios": [
+   "2027-01-01",
+   "2027-01-30"
+  ],
+  "r197_ate": "2027-01-11",
+  "cupom_grupo": [
+   "2027-01-08",
+   "2027-01-11"
+  ],
+  "verba_dia": 6,
+  "pronuncia": {},
+  "conferir": false,
+  "avisos": []
+ },
+ {
+  "slug": "borborema-sp-2026",
+  "tipo": "concurso",
+  "orgao": "Prefeitura de Borborema",
+  "alvo": "concurso da Prefeitura de Borborema",
+  "selo": "Concurso da Prefeitura de Borborema-SP",
+  "cidade": "Borborema",
+  "uf": "SP",
+  "estado": "São Paulo",
+  "banca": "ABCP",
+  "vagas": 29,
+  "cargos": 50,
+  "niveis": [
+   "Ensino fundamental",
+   "Ensino médio",
+   "Ensino técnico",
+   "Ensino superior"
+  ],
+  "destaques": [
+   {
+    "nome": "Médico II",
+    "salario": 11117.76,
+    "texto_salario": "R$ 11.117,76",
+    "escolaridade": "Ensino superior",
+    "vagas": 1
+   },
+   {
+    "nome": "Almoxarife",
+    "salario": 4124.15,
+    "texto_salario": "R$ 4.124,15",
+    "escolaridade": "Ensino médio",
+    "vagas": 1
+   },
+   {
+    "nome": "Borracheiro",
+    "salario": 2505.47,
+    "texto_salario": "R$ 2.505,47 + R$ 650,00 (vale alimentação)",
+    "escolaridade": "Ensino fundamental",
+    "vagas": 1
+   }
+  ],
+  "inscricoes": {
+   "inicio": "2026-12-15",
+   "fim": "2027-01-18"
+  },
+  "fala_inscricoes": true,
+  "prova": "2027-01-31",
+  "link": "https://www.fuseaprova.com.br/concursos/borborema-sp-2026",
+  "preco": {
+   "lancamento": 197,
+   "cheio": 297,
+   "parcelas": 6
+  },
+  "nivel": "B",
+  "prova_plano": "2027-01-31",
+  "videos": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "anuncios": [
+   "2027-01-01",
+   "2027-01-30"
+  ],
+  "r197_ate": "2027-01-11",
+  "cupom_grupo": [
+   "2027-01-08",
+   "2027-01-11"
+  ],
+  "verba_dia": 6,
+  "pronuncia": {},
+  "conferir": false,
+  "avisos": []
+ },
+ {
+  "slug": "costa-rica-ms-2026",
+  "tipo": "concurso",
+  "orgao": "Prefeitura de Costa Rica",
+  "alvo": "concurso da Prefeitura de Costa Rica",
+  "selo": "Concurso da Prefeitura de Costa Rica-MS",
+  "cidade": "Costa Rica",
+  "uf": "MS",
+  "estado": "Mato Grosso do Sul",
+  "banca": "Inep Brasil",
+  "vagas": 20,
+  "cargos": 1,
+  "niveis": [
+   "Ensino médio"
+  ],
+  "destaques": [
+   {
+    "nome": "Guarda Civil Municipal",
+    "salario": 1700.0,
+    "texto_salario": "R$ 1.700,00",
+    "escolaridade": "Ensino médio",
+    "vagas": 20
+   }
+  ],
+  "inscricoes": {
+   "inicio": "2026-12-14",
+   "fim": "2027-01-10"
+  },
+  "fala_inscricoes": true,
+  "prova": "2027-01-31",
+  "link": "https://www.fuseaprova.com.br/concursos/costa-rica-ms-2026",
+  "preco": {
+   "lancamento": 197,
+   "cheio": 297,
+   "parcelas": 6
+  },
+  "nivel": "B",
+  "prova_plano": "2027-01-31",
+  "videos": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "anuncios": [
+   "2027-01-01",
+   "2027-01-30"
+  ],
+  "r197_ate": "2027-01-20",
+  "cupom_grupo": [
+   "2027-01-17",
+   "2027-01-20"
+  ],
+  "verba_dia": 6,
+  "pronuncia": {},
+  "conferir": true,
+  "avisos": [
+   "só 1 cargo(s) com salário: o vídeo 2 mostra só esses"
+  ]
+ },
+ {
+  "slug": "curitibanos-sc-2026",
+  "tipo": "concurso",
+  "orgao": "Prefeitura de Curitibanos",
+  "alvo": "concurso da Prefeitura de Curitibanos",
+  "selo": "Concurso da Prefeitura de Curitibanos-SC",
+  "cidade": "Curitibanos",
+  "uf": "SC",
+  "estado": "Santa Catarina",
+  "banca": "FAFIPA",
+  "vagas": 14,
+  "cargos": 14,
+  "niveis": [
+   "Ensino fundamental",
+   "Ensino médio",
+   "Ensino superior"
+  ],
+  "destaques": [
+   {
+    "nome": "Médico Psiquiatra 20h",
+    "salario": 13096.78,
+    "texto_salario": "R$ 13.096,78",
+    "escolaridade": "Ensino superior",
+    "vagas": 1
+   },
+   {
+    "nome": "Operador de Máquinas Pesadas",
+    "salario": 3248.26,
+    "texto_salario": "R$ 3.248,26",
+    "escolaridade": "Ensino fundamental",
+    "vagas": 1
+   },
+   {
+    "nome": "Agente Comunitário de Saúde – UBS São Luiz",
+    "salario": 3242.0,
+    "texto_salario": "R$ 3.242,00",
+    "escolaridade": "Ensino médio",
+    "vagas": 1
+   }
+  ],
+  "inscricoes": {
+   "inicio": "2026-11-16",
+   "fim": "2026-12-16"
+  },
+  "fala_inscricoes": false,
+  "prova": "2027-01-31",
+  "link": "https://www.fuseaprova.com.br/concursos/curitibanos-sc-2026",
+  "preco": {
+   "lancamento": 197,
+   "cheio": 297,
+   "parcelas": 6
+  },
+  "nivel": "B",
+  "prova_plano": "2027-01-31",
+  "videos": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "anuncios": [
+   "2027-01-01",
+   "2027-01-30"
+  ],
+  "r197_ate": "2027-01-11",
+  "cupom_grupo": [
+   "2027-01-08",
+   "2027-01-11"
+  ],
+  "verba_dia": 6,
+  "pronuncia": {},
+  "conferir": false,
+  "avisos": []
+ },
+ {
+  "slug": "divinolandia-sp-2026",
+  "tipo": "concurso",
+  "orgao": "Prefeitura de Divinolândia",
+  "alvo": "concurso da Prefeitura de Divinolândia",
+  "selo": "Concurso da Prefeitura de Divinolândia-SP",
+  "cidade": "Divinolândia",
+  "uf": "SP",
+  "estado": "São Paulo",
+  "banca": "INDEPAC",
+  "vagas": 46,
+  "cargos": 13,
+  "niveis": [
+   "Ensino médio",
+   "Ensino superior"
+  ],
+  "destaques": [
+   {
+    "nome": "Professor de Educação Básica - PEB I",
+    "salario": 4603.74,
+    "texto_salario": "R$ 4.603,74",
+    "escolaridade": "Ensino superior",
+    "vagas": 25
+   },
+   {
+    "nome": "Contador",
+    "salario": 4409.1,
+    "texto_salario": "R$ 4.409,10",
+    "escolaridade": "Ensino superior",
+    "vagas": 1
+   },
+   {
+    "nome": "Auxiliar de Desenvolvimento Infantil (ADI)",
+    "salario": 1968.94,
+    "texto_salario": "R$ 1.968,94",
+    "escolaridade": "Ensino médio",
+    "vagas": 10
+   }
+  ],
+  "inscricoes": {
+   "inicio": "2026-12-11",
+   "fim": "2027-01-07"
+  },
+  "fala_inscricoes": true,
+  "prova": "2027-01-31",
+  "link": "https://www.fuseaprova.com.br/concursos/divinolandia-sp-2026",
+  "preco": {
+   "lancamento": 197,
+   "cheio": 297,
+   "parcelas": 6
+  },
+  "nivel": "B",
+  "prova_plano": "2027-01-31",
+  "videos": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "anuncios": [
+   "2027-01-01",
+   "2027-01-30"
+  ],
+  "r197_ate": "2027-01-11",
+  "cupom_grupo": [
+   "2027-01-08",
+   "2027-01-11"
+  ],
+  "verba_dia": 6,
+  "pronuncia": {},
+  "conferir": true,
+  "avisos": [
+   "data da prova é provável no edital: \"Provas objetiva e dissertativa\""
+  ]
+ },
+ {
+  "slug": "salto-do-lontra-pr-2026",
+  "tipo": "concurso",
+  "orgao": "Prefeitura de Salto do Lontra",
+  "alvo": "concurso da Prefeitura de Salto do Lontra",
+  "selo": "Concurso da Prefeitura de Salto do Lontra-PR",
+  "cidade": "Salto do Lontra",
+  "uf": "PR",
+  "estado": "Paraná",
+  "banca": "FAFIPA",
+  "vagas": 3,
+  "cargos": 3,
+  "niveis": [
+   "Ensino superior"
+  ],
+  "destaques": [
+   {
+    "nome": "Médico Clínico Geral",
+    "salario": 20845.24,
+    "texto_salario": "R$ 20.845,24",
+    "escolaridade": "Ensino superior",
+    "vagas": 1
+   },
+   {
+    "nome": "Médico Ginecologista/Obstetra",
+    "salario": 14623.83,
+    "texto_salario": "R$ 14.623,83",
+    "escolaridade": "Ensino superior",
+    "vagas": 1
+   },
+   {
+    "nome": "Médico Plantonista",
+    "salario": 14623.83,
+    "texto_salario": "R$ 14.623,83",
+    "escolaridade": "Ensino superior",
+    "vagas": 1
+   }
+  ],
+  "inscricoes": {
+   "inicio": "2026-12-03",
+   "fim": "2026-12-28"
+  },
+  "fala_inscricoes": false,
+  "prova": "2027-01-31",
+  "link": "https://www.fuseaprova.com.br/concursos/salto-do-lontra-pr-2026",
+  "preco": {
+   "lancamento": 197,
+   "cheio": 297,
+   "parcelas": 6
+  },
+  "nivel": "B",
+  "prova_plano": "2027-01-31",
+  "videos": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "anuncios": [
+   "2027-01-01",
+   "2027-01-30"
+  ],
+  "r197_ate": "2027-01-20",
+  "cupom_grupo": [
+   "2027-01-17",
+   "2027-01-20"
+  ],
+  "verba_dia": 6,
+  "pronuncia": {},
+  "conferir": false,
+  "avisos": []
+ },
+ {
+  "slug": "riqueza-sc-2026",
+  "tipo": "concurso",
+  "orgao": "Prefeitura de Riqueza",
+  "alvo": "concurso da Prefeitura de Riqueza",
+  "selo": "Concurso da Prefeitura de Riqueza-SC",
+  "cidade": "Riqueza",
+  "uf": "SC",
+  "estado": "Santa Catarina",
+  "banca": "FAFIPA",
+  "vagas": 6,
+  "cargos": 6,
+  "niveis": [
+   "Ensino fundamental",
+   "Ensino médio",
+   "Ensino técnico",
+   "Ensino superior"
+  ],
+  "destaques": [
+   {
+    "nome": "Psicopedagogo",
+    "salario": 5286.92,
+    "texto_salario": "R$ 5.286,92",
+    "escolaridade": "Ensino superior",
+    "vagas": 1
+   },
+   {
+    "nome": "Técnico em Saúde Bucal",
+    "salario": 3020.62,
+    "texto_salario": "R$ 3.020,62",
+    "escolaridade": "Ensino técnico",
+    "vagas": 1
+   },
+   {
+    "nome": "Auxiliar de Serviços Gerais",
+    "salario": 2058.64,
+    "texto_salario": "R$ 2.058,64",
+    "escolaridade": "Ensino fundamental",
+    "vagas": 2
+   }
+  ],
+  "inscricoes": {
+   "inicio": "2026-12-14",
+   "fim": "2027-01-14"
+  },
+  "fala_inscricoes": false,
+  "prova": "2027-02-14",
+  "link": "https://www.fuseaprova.com.br/concursos/riqueza-sc-2026",
+  "preco": {
+   "lancamento": 197,
+   "cheio": 297,
+   "parcelas": 6
+  },
+  "nivel": "B",
+  "prova_plano": "2027-02-14",
+  "videos": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "anuncios": [
+   "2027-01-15",
+   "2027-02-13"
+  ],
+  "r197_ate": "2027-01-25",
+  "cupom_grupo": [
+   "2027-01-22",
+   "2027-01-25"
+  ],
+  "verba_dia": 6,
+  "pronuncia": {},
+  "conferir": true,
+  "avisos": [
+   "data da prova é provável no edital: \"Aplicação da prova objetiva\""
+  ]
+ },
+ {
+  "slug": "birigui-sp-2026",
+  "tipo": "concurso",
+  "orgao": "Prefeitura de Birigui",
+  "alvo": "concurso da Prefeitura de Birigui",
+  "selo": "Concurso da Prefeitura de Birigui-SP",
+  "cidade": "Birigui",
+  "uf": "SP",
+  "estado": "São Paulo",
+  "banca": "Access",
+  "vagas": 171,
+  "cargos": 80,
+  "niveis": [
+   "Ensino fundamental",
+   "Ensino médio",
+   "Ensino técnico",
+   "Ensino superior"
+  ],
+  "destaques": [
+   {
+    "nome": "Enfermeiro ESF",
+    "salario": 6486.36,
+    "texto_salario": "R$ 6.486,36",
+    "escolaridade": "Ensino superior",
+    "vagas": 11
+   },
+   {
+    "nome": "Técnico em Enfermagem ESF",
+    "salario": 4430.24,
+    "texto_salario": "R$ 4.430,24",
+    "escolaridade": "Ensino técnico",
+    "vagas": 11
+   },
+   {
+    "nome": "Operador de Máquinas",
+    "salario": 3025.91,
+    "texto_salario": "R$ 3.025,91",
+    "escolaridade": "Ensino fundamental",
+    "vagas": 3
+   }
+  ],
+  "inscricoes": {
+   "inicio": "2026-10-22",
+   "fim": "2027-01-07"
+  },
+  "fala_inscricoes": false,
+  "prova": "2027-02-14",
+  "link": "https://www.fuseaprova.com.br/concursos/birigui-sp-2026",
+  "preco": {
+   "lancamento": 197,
+   "cheio": 297,
+   "parcelas": 6
+  },
+  "nivel": "B",
+  "prova_plano": "2027-02-14",
+  "videos": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "anuncios": [
+   "2027-01-15",
+   "2027-02-13"
+  ],
+  "r197_ate": "2027-01-25",
+  "cupom_grupo": [
+   "2027-01-22",
+   "2027-01-25"
+  ],
+  "verba_dia": 6,
+  "pronuncia": {},
+  "conferir": false,
+  "avisos": []
+ },
+ {
+  "slug": "mesopolis-sp-2026",
+  "tipo": "concurso",
+  "orgao": "Prefeitura de Mesópolis",
+  "alvo": "concurso da Prefeitura de Mesópolis",
+  "selo": "Concurso da Prefeitura de Mesópolis-SP",
+  "cidade": "Mesópolis",
+  "uf": "SP",
+  "estado": "São Paulo",
+  "banca": "Gama",
+  "vagas": 52,
+  "cargos": 26,
+  "niveis": [
+   "Ensino fundamental",
+   "Ensino médio",
+   "Ensino técnico",
+   "Ensino superior"
+  ],
+  "destaques": [
+   {
+    "nome": "Médico Pediatra",
+    "salario": 5167.48,
+    "texto_salario": "R$ 5.167,48",
+    "escolaridade": "Ensino superior",
+    "vagas": 1
+   },
+   {
+    "nome": "Agente de Combate às Endemias",
+    "salario": 3242.0,
+    "texto_salario": "R$ 3.242,00",
+    "escolaridade": "Ensino fundamental",
+    "vagas": 1
+   },
+   {
+    "nome": "Eletricista",
+    "salario": 2407.74,
+    "texto_salario": "R$ 2.407,74",
+    "escolaridade": "Ensino médio",
+    "vagas": 1
+   }
+  ],
+  "inscricoes": {
+   "inicio": "2026-12-02",
+   "fim": "2027-01-08"
+  },
+  "fala_inscricoes": false,
+  "prova": "2027-02-14",
+  "link": "https://www.fuseaprova.com.br/concursos/mesopolis-sp-2026",
+  "preco": {
+   "lancamento": 197,
+   "cheio": 297,
+   "parcelas": 6
+  },
+  "nivel": "B",
+  "prova_plano": "2027-02-14",
+  "videos": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "anuncios": [
+   "2027-01-15",
+   "2027-02-13"
+  ],
+  "r197_ate": "2027-01-25",
+  "cupom_grupo": [
+   "2027-01-22",
+   "2027-01-25"
+  ],
+  "verba_dia": 6,
+  "pronuncia": {},
+  "conferir": false,
+  "avisos": []
+ },
+ {
+  "slug": "santa-teresa-es-2026",
+  "tipo": "concurso",
+  "orgao": "Prefeitura de Santa Teresa",
+  "alvo": "concurso da Prefeitura de Santa Teresa",
+  "selo": "Concurso da Prefeitura de Santa Teresa-ES",
+  "cidade": "Santa Teresa",
+  "uf": "ES",
+  "estado": "Espírito Santo",
+  "banca": "Access",
+  "vagas": 356,
+  "cargos": 57,
+  "niveis": [
+   "Ensino fundamental",
+   "Ensino médio",
+   "Ensino técnico",
+   "Ensino superior"
+  ],
+  "destaques": [
+   {
+    "nome": "Controlador Geral Interno",
+    "salario": 7280.0,
+    "texto_salario": "R$ 7.280,00",
+    "escolaridade": "Ensino superior",
+    "vagas": 1
+   },
+   {
+    "nome": "Técnico de Enfermagem",
+    "salario": 2306.66,
+    "texto_salario": "R$ 2.306,66",
+    "escolaridade": "Ensino técnico",
+    "vagas": 10
+   },
+   {
+    "nome": "Auxiliar de Mecânico",
+    "salario": 1646.0,
+    "texto_salario": "R$ 1.646,00",
+    "escolaridade": "Ensino fundamental",
+    "vagas": 2
+   }
+  ],
+  "inscricoes": {
+   "inicio": "2026-12-09",
+   "fim": "2027-01-14"
+  },
+  "fala_inscricoes": false,
+  "prova": "2027-02-14",
+  "link": "https://www.fuseaprova.com.br/concursos/santa-teresa-es-2026",
+  "preco": {
+   "lancamento": 197,
+   "cheio": 297,
+   "parcelas": 6
+  },
+  "nivel": "B",
+  "prova_plano": "2027-02-14",
+  "videos": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "anuncios": [
+   "2027-01-15",
+   "2027-02-13"
+  ],
+  "r197_ate": "2027-01-25",
+  "cupom_grupo": [
+   "2027-01-22",
+   "2027-01-25"
+  ],
+  "verba_dia": 6,
+  "pronuncia": {},
+  "conferir": false,
+  "avisos": []
+ },
+ {
+  "slug": "defensoria-df-2026",
+  "tipo": "concurso",
+  "orgao": "Defensoria Pública do DF",
+  "alvo": "concurso da Defensoria Pública do DF",
+  "selo": "Concurso da Defensoria Pública do DF",
+  "cidade": "Brasília",
+  "uf": "DF",
+  "estado": "Distrito Federal",
+  "banca": "Access",
+  "vagas": 7,
+  "cargos": 5,
+  "niveis": [
+   "Ensino superior"
+  ],
+  "destaques": [
+   {
+    "nome": "Analista de Apoio à Assistência Judiciária – Direito e Legislação",
+    "salario": 11514.95,
+    "texto_salario": "R$ 11.514,95",
+    "escolaridade": "Ensino superior",
+    "vagas": 3
+   },
+   {
+    "nome": "Analista de Apoio à Assistência Judiciária – Contabilidade",
+    "salario": 11514.95,
+    "texto_salario": "R$ 11.514,95",
+    "escolaridade": "Ensino superior",
+    "vagas": 1
+   },
+   {
+    "nome": "Analista de Apoio à Assistência Judiciária – Informática: Banco de Dados",
+    "salario": 11514.95,
+    "texto_salario": "R$ 11.514,95",
+    "escolaridade": "Ensino superior",
+    "vagas": 1
+   }
+  ],
+  "inscricoes": {
+   "inicio": "2026-12-03",
+   "fim": "2027-01-07"
+  },
+  "fala_inscricoes": false,
+  "prova": "2027-02-21",
+  "link": "https://www.fuseaprova.com.br/concursos/defensoria-df-2026",
+  "preco": {
+   "lancamento": 197,
+   "cheio": 297,
+   "parcelas": 6
+  },
+  "nivel": "B",
+  "prova_plano": "2027-02-21",
+  "videos": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "anuncios": [
+   "2027-01-22",
+   "2027-02-20"
+  ],
+  "r197_ate": "2027-02-01",
+  "cupom_grupo": [
+   "2027-01-29",
+   "2027-02-01"
+  ],
+  "verba_dia": 6,
+  "pronuncia": {},
+  "conferir": false,
+  "avisos": []
+ },
+ {
+  "slug": "balneario-camboriu-sc-2026",
+  "tipo": "concurso",
+  "orgao": "Prefeitura de Balneário Camboriú",
+  "alvo": "concurso da Prefeitura de Balneário Camboriú",
+  "selo": "Concurso da Prefeitura de Balneário Camboriú-SC",
+  "cidade": "Balneário Camboriú",
+  "uf": "SC",
+  "estado": "Santa Catarina",
+  "banca": "FURB",
+  "vagas": 90,
+  "cargos": 1,
+  "niveis": [
+   "Ensino médio"
+  ],
+  "destaques": [
+   {
+    "nome": "Guarda Municipal",
+    "salario": 3768.23,
+    "texto_salario": "R$ 3.768,23",
+    "escolaridade": "Ensino médio",
+    "vagas": 90
+   }
+  ],
+  "inscricoes": {
+   "inicio": "2027-01-05",
+   "fim": "2027-02-03"
+  },
+  "fala_inscricoes": true,
+  "prova": "2027-02-28",
+  "link": "https://www.fuseaprova.com.br/concursos/balneario-camboriu-sc-2026",
+  "preco": {
+   "lancamento": 197,
+   "cheio": 297,
+   "parcelas": 6
+  },
+  "nivel": "B",
+  "prova_plano": "2027-02-28",
+  "videos": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "anuncios": [
+   "2027-01-29",
+   "2027-02-27"
+  ],
+  "r197_ate": "2027-02-08",
+  "cupom_grupo": [
+   "2027-02-05",
+   "2027-02-08"
+  ],
+  "verba_dia": 6,
+  "pronuncia": {},
+  "conferir": true,
+  "avisos": [
+   "só 1 cargo(s) com salário: o vídeo 2 mostra só esses"
+  ]
+ },
+ {
+  "slug": "camara-cachoeiro-de-itapemirim-es-2026",
+  "tipo": "concurso",
+  "orgao": "Câmara de Cachoeiro de Itapemirim",
+  "alvo": "concurso da Câmara de Cachoeiro de Itapemirim",
+  "selo": "Concurso da Câmara de Cachoeiro de Itapemirim-ES",
+  "cidade": "Cachoeiro de Itapemirim",
+  "uf": "ES",
+  "estado": "Espírito Santo",
+  "banca": "Access",
+  "vagas": 15,
+  "cargos": 8,
+  "niveis": [
+   "Ensino superior"
+  ],
+  "destaques": [
+   {
+    "nome": "Procurador Legislativo",
+    "salario": 7046.62,
+    "texto_salario": "R$ 7.046,62",
+    "escolaridade": "Ensino superior",
+    "vagas": 1
+   },
+   {
+    "nome": "Auditor Interno Público",
+    "salario": 3675.0,
+    "texto_salario": "R$ 3.675,00",
+    "escolaridade": "Ensino superior",
+    "vagas": 1
+   },
+   {
+    "nome": "Analista Legislativo – Especialista Contabilidade",
+    "salario": 3675.0,
+    "texto_salario": "R$ 3.675,00",
+    "escolaridade": "Ensino superior",
+    "vagas": 2
+   }
+  ],
+  "inscricoes": {
+   "inicio": "2026-11-10",
+   "fim": "2026-12-17"
+  },
+  "fala_inscricoes": false,
+  "prova": "2027-02-28",
+  "link": "https://www.fuseaprova.com.br/concursos/camara-cachoeiro-de-itapemirim-es-2026",
+  "preco": {
+   "lancamento": 197,
+   "cheio": 297,
+   "parcelas": 6
+  },
+  "nivel": "B",
+  "prova_plano": "2027-02-28",
+  "videos": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "anuncios": [
+   "2027-01-29",
+   "2027-02-27"
+  ],
+  "r197_ate": "2027-02-17",
+  "cupom_grupo": [
+   "2027-02-14",
+   "2027-02-17"
+  ],
+  "verba_dia": 6,
+  "pronuncia": {},
+  "conferir": false,
+  "avisos": []
+ },
+ {
+  "slug": "sapucaia-do-sul-rs-2026",
+  "tipo": "concurso",
+  "orgao": "Prefeitura de Sapucaia do Sul",
+  "alvo": "concurso da Prefeitura de Sapucaia do Sul",
+  "selo": "Concurso da Prefeitura de Sapucaia do Sul-RS",
+  "cidade": "Sapucaia do Sul",
+  "uf": "RS",
+  "estado": "Rio Grande do Sul",
+  "banca": "INQC",
+  "vagas": 15,
+  "cargos": 1,
+  "niveis": [
+   "Ensino médio"
+  ],
+  "destaques": [
+   {
+    "nome": "Guarda Municipal",
+    "salario": 2830.59,
+    "texto_salario": "R$ 2.830,59",
+    "escolaridade": "Ensino médio",
+    "vagas": 15
+   }
+  ],
+  "inscricoes": {
+   "inicio": "2026-12-16",
+   "fim": "2027-01-17"
+  },
+  "fala_inscricoes": false,
+  "prova": "2027-02-28",
+  "link": "https://www.fuseaprova.com.br/concursos/sapucaia-do-sul-rs-2026",
+  "preco": {
+   "lancamento": 197,
+   "cheio": 297,
+   "parcelas": 6
+  },
+  "nivel": "B",
+  "prova_plano": "2027-02-28",
+  "videos": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "anuncios": [
+   "2027-01-29",
+   "2027-02-27"
+  ],
+  "r197_ate": "2027-02-17",
+  "cupom_grupo": [
+   "2027-02-14",
+   "2027-02-17"
+  ],
+  "verba_dia": 6,
+  "pronuncia": {},
+  "conferir": true,
+  "avisos": [
+   "só 1 cargo(s) com salário: o vídeo 2 mostra só esses",
+   "data da prova é provável no edital: \"Prova objetiva, às 9h\""
+  ]
+ },
+ {
+  "slug": "piranguinho-mg-2026",
+  "tipo": "processo seletivo",
+  "orgao": "Prefeitura de Piranguinho",
+  "alvo": "processo seletivo da Prefeitura de Piranguinho",
+  "selo": "Processo seletivo da Prefeitura de Piranguinho-MG",
+  "cidade": "Piranguinho",
+  "uf": "MG",
+  "estado": "Minas Gerais",
+  "banca": "Gama",
+  "vagas": 1,
+  "cargos": 1,
+  "niveis": [
+   "Ensino médio"
+  ],
+  "destaques": [
+   {
+    "nome": "Agente Epidemiológico",
+    "salario": 3242.0,
+    "texto_salario": "R$ 3.242,00",
+    "escolaridade": "Ensino médio",
+    "vagas": 1
+   }
+  ],
+  "inscricoes": {
+   "inicio": "2027-01-18",
+   "fim": "2027-02-19"
+  },
+  "fala_inscricoes": true,
+  "prova": "2027-03-14",
+  "link": "https://www.fuseaprova.com.br/concursos/piranguinho-mg-2026",
+  "preco": {
+   "lancamento": 197,
+   "cheio": 297,
+   "parcelas": 6
+  },
+  "nivel": "B",
+  "prova_plano": "2027-03-14",
+  "videos": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "anuncios": [
+   "2027-02-12",
+   "2027-03-13"
+  ],
+  "r197_ate": "2027-03-03",
+  "cupom_grupo": [
+   "2027-02-28",
+   "2027-03-03"
+  ],
+  "verba_dia": 6,
+  "pronuncia": {},
+  "conferir": true,
+  "avisos": [
+   "só 1 cargo(s) com salário: o vídeo 2 mostra só esses"
+  ]
+ },
+ {
+  "slug": "itu-sp-2026",
+  "tipo": "concurso",
+  "orgao": "Prefeitura de Itu",
+  "alvo": "concurso da Prefeitura de Itu",
+  "selo": "Concurso da Prefeitura de Itu-SP",
+  "cidade": "Itu",
+  "uf": "SP",
+  "estado": "São Paulo",
+  "banca": "IGECS",
+  "vagas": 103,
+  "cargos": 95,
+  "niveis": [
+   "Ensino fundamental",
+   "Ensino médio",
+   "Ensino técnico",
+   "Ensino superior"
+  ],
+  "destaques": [
+   {
+    "nome": "Médico Clínico Geral - Estratégia de Saúde da Família",
+    "salario": 18847.36,
+    "texto_salario": "R$ 18.847,36",
+    "escolaridade": "Ensino superior",
+    "vagas": 1
+   },
+   {
+    "nome": "Agente Técnico de Pessoal",
+    "salario": 4120.18,
+    "texto_salario": "R$ 4.120,18",
+    "escolaridade": "Ensino médio",
+    "vagas": 1
+   },
+   {
+    "nome": "Operador de Equipamento Pesado",
+    "salario": 2738.08,
+    "texto_salario": "R$ 2.738,08",
+    "escolaridade": "Ensino fundamental",
+    "vagas": 1
+   }
+  ],
+  "inscricoes": {
+   "inicio": "2026-11-27",
+   "fim": "2027-02-15"
+  },
+  "fala_inscricoes": false,
+  "prova": "2027-03-21",
+  "link": "https://www.fuseaprova.com.br/concursos/itu-sp-2026",
+  "preco": {
+   "lancamento": 197,
+   "cheio": 297,
+   "parcelas": 6
+  },
+  "nivel": "B",
+  "prova_plano": "2027-03-21",
+  "videos": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "anuncios": [
+   "2027-02-19",
+   "2027-03-20"
+  ],
+  "r197_ate": "2027-03-01",
+  "cupom_grupo": [
+   "2027-02-26",
+   "2027-03-01"
+  ],
+  "verba_dia": 6,
+  "pronuncia": {},
+  "conferir": true,
+  "avisos": [
+   "data da prova é provável no edital: \"Prova objetiva (domingo)\""
+  ]
+ },
+ {
+  "slug": "claudio-mg-2026",
+  "tipo": "concurso",
+  "orgao": "Prefeitura de Cláudio",
+  "alvo": "concurso da Prefeitura de Cláudio",
+  "selo": "Concurso da Prefeitura de Cláudio-MG",
+  "cidade": "Cláudio",
+  "uf": "MG",
+  "estado": "Minas Gerais",
+  "banca": "IBGP",
+  "vagas": 99,
+  "cargos": 46,
+  "niveis": [
+   "Ensino fundamental",
+   "Ensino médio",
+   "Ensino técnico",
+   "Ensino superior"
+  ],
+  "destaques": [
+   {
+    "nome": "Médico de ESF",
+    "salario": 20743.06,
+    "texto_salario": "R$ 20.743,06",
+    "escolaridade": "Ensino superior",
+    "vagas": 6
+   },
+   {
+    "nome": "Projetista",
+    "salario": 3771.02,
+    "texto_salario": "R$ 3.771,02",
+    "escolaridade": "Ensino técnico",
+    "vagas": 1
+   },
+   {
+    "nome": "Motorista",
+    "salario": 2235.99,
+    "texto_salario": "R$ 2.235,99",
+    "escolaridade": "Ensino fundamental",
+    "vagas": 10
+   }
+  ],
+  "inscricoes": {
+   "inicio": "2027-02-01",
+   "fim": "2027-03-02"
+  },
+  "fala_inscricoes": false,
+  "prova": "2027-04-04",
+  "link": "https://www.fuseaprova.com.br/concursos/claudio-mg-2026",
+  "preco": {
+   "lancamento": 197,
+   "cheio": 297,
+   "parcelas": 6
+  },
+  "nivel": "B",
+  "prova_plano": "2027-04-04",
+  "videos": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "anuncios": [
+   "2027-03-05",
+   "2027-04-03"
+  ],
+  "r197_ate": "2027-03-15",
+  "cupom_grupo": [
+   "2027-03-12",
+   "2027-03-15"
+  ],
+  "verba_dia": 6,
   "pronuncia": {},
   "conferir": false,
   "avisos": []

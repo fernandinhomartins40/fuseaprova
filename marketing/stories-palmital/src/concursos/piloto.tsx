@@ -279,7 +279,7 @@ const Vagas1: React.FC<PropsCena> = (p) => {
   const s = interpolate(f, [troca, troca + 10], [0, 1], { ...CLAMP, easing: (t) => t * t });
   const nVagas = vagasDoCargo(d, e);
   const curto = nVagas && d.cargos > 1 ? `Total do ${ps(d) ? 'processo' : 'concurso'}` : d.cargo_curto ?? e?.nome ?? '';
-  const titulo = `${ps(d) ? 'Processo seletivo' : 'Concurso'} da / *${d.orgao}*`;
+  const titulo = `${ps(d) ? 'Processo seletivo' : 'Concurso'} ${d.orgao.startsWith('Instituto') ? 'do' : 'da'} / *${d.orgao}*`;
   return (
     <FundoMarca a={AMB.agua}>
       {s < 1 ? (

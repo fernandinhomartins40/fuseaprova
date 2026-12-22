@@ -96,7 +96,9 @@ QUESTOES = RAIZ / 'dados' / 'questoes-anuncio.json'
 BANCA_FALADA = {'FAFIPA': 'Fafípa', 'FURB': 'Fúrbi', 'AMEOSC': 'Ameósqui', 'Legalle': 'Legále', 'Selecon': 'Selecón', 'EDUCA': 'Edúca',
                 'Actio': 'Áctio', 'GL Consultoria': 'gê éle Consultoria', 'UniFil': 'Unifíl', 'Consesp': 'Consésp', 'Univali': 'Univáli',
                 'Fepese': 'Fepése', 'IBGP': 'i bê gê pê', 'Cotec-Fadenor': 'Cotéc Fadenôr', 'AOCP': 'a ó cê pê', 'Consulpam': 'Consulpã',
-                'Consulplan': 'Consulplã', 'Objetiva': 'Objetiva', 'Univida': 'Univida'}
+                'Consulplan': 'Consulplã', 'Objetiva': 'Objetiva', 'Univida': 'Univida',
+                'INDEPAC': 'Indepáqui', 'OMNI': 'Ômni', 'ABCP': 'a bê cê pê', 'INQC': 'i ene quê cê', 'IGECS': 'Igéquis',
+                'Fucap': 'Fucápi', 'Inep Brasil': 'Inépi Brasil', 'SC Treinamentos': 'esse cê Treinamentos', 'FEPESE': 'Fepése'}
 
 
 def questao(d: dict) -> dict:
@@ -124,7 +126,7 @@ def nivel_falado(n: str) -> str:
 
 
 # nome curto do cargo na fala e na tela do 1-salário
-CARGO_CURTO = {'senges-pr-2026': 'Guarda Civil'}
+CARGO_CURTO = {'senges-pr-2026': 'Guarda Civil', 'sao-goncalo-rj-2026': 'Guarda Municipal', 'costa-rica-ms-2026': 'Guarda Civil'}
 
 
 def clipes(d: dict, tipo: str) -> dict[str, list[tuple[str, str, str | None]]]:
@@ -185,7 +187,7 @@ def clipes(d: dict, tipo: str) -> dict[str, list[tuple[str, str, str | None]]]:
         # dono 20/12: mesma técnica do 1-salário (dado mais forte primeiro, cada frase puxa a próxima); sem "faltam N dias"
         treina = f"com {{{{mais de {mil} mil|mais de {molde.por_extenso(mil)} mil}}}} questões dela" if mil else 'com as questões dela'
         dia1 = f"{{{{{int(d['prova'][8:])} de {molde.dia(d['prova']).split(' de ')[-1]}|{molde.dia(d['prova']).capitalize()}}}}}"
-        return {'gancho': [meu(f'p3-data2{sf}', f"{dia1}. É o dia da prova do {tipo_c} da Prefeitura de {d['cidade']}.")],
+        return {'gancho': [meu(f"p3-data2{sf}{'' if d['orgao'].startswith('Prefeitura') else '-org'}", f"{dia1}. É o dia da prova do {d['alvo']}.")],
                 'tempo': [comum('p3-tempo', 'Até lá, não dá tempo de estudar tudo. Dá tempo de estudar o que cai.')],
                 'banca': [comum(f'p3-banca-{chave(b)}', f"E quem decide o que cai é a {bf}, a banca da prova.")],
                 'app': [comum(f'p3-app-{chave(b)}-{mil}', f"No Fuse Aprova você treina {treina}, em lições curtas, e faz simulados no estilo da banca.")],
@@ -206,7 +208,7 @@ def clipes(d: dict, tipo: str) -> dict[str, list[tuple[str, str, str | None]]]:
     if tipo == 'apresentador':
         # roteiro aprovado pelo dono em 19/12, palavra por palavra: apresentador → salário → vaga → app → oferta → fecho
         ap = clipe_ia(d, tipo)
-        cc = ap.get('cargo_curto', cargo)  # "Guarda Civil"
+        cc = ap.get('cargo_curto', CARGO_CURTO.get(s, cargo))  # "Guarda Civil"
         v = e['valor']
         sal = f"{{{{R$ {int(v):,}|{molde.por_extenso(int(v)).capitalize()} reais}}}}".replace(',', '.')
         nivel = nivel_falado(e['nivel'])

@@ -12,6 +12,7 @@ import pathlib
 import re
 import subprocess
 import sys
+import urllib.request
 
 RAIZ = pathlib.Path(__file__).resolve().parent.parent
 REPO = RAIZ.parent.parent
@@ -22,13 +23,14 @@ SQL = ("select json_agg(json_build_object('slug',slug,'nome',nome,'municipio',mu
        "g.escolaridade,'vagas',g.vagas) order by g.ordem) from cargos g where g.concurso_id=c.id and g.ativo))) "
        "from concursos c where venda='vendendo'")
 ESTADOS = {'SC': 'Santa Catarina', 'PR': 'Paraná', 'RS': 'Rio Grande do Sul', 'SP': 'São Paulo', 'MG': 'Minas Gerais',
-           'MT': 'Mato Grosso', 'PB': 'Paraíba', 'CE': 'Ceará', 'BA': 'Bahia'}
+           'MT': 'Mato Grosso', 'MS': 'Mato Grosso do Sul', 'ES': 'Espírito Santo', 'RJ': 'Rio de Janeiro', 'DF': 'Distrito Federal', 'PB': 'Paraíba', 'CE': 'Ceará', 'BA': 'Bahia'}
 ESCOLA = {'fundamental': 'Ensino fundamental', 'medio': 'Ensino médio', 'tecnico': 'Ensino técnico', 'superior': 'Ensino superior'}
 OBJETIVA = re.compile(r'^(aplicação d[aeo]s? )?provas? (objetiva|teórico|escrita)')
 # órgão que não segue "Prefeitura/Câmara de <cidade>"
 ORGAOS = {
     'ima-sc-2026': dict(orgao='Instituto do Meio Ambiente de Santa Catarina', prep='do', curto='IMA-SC'),
     'furb-sc-2026': dict(orgao='Universidade Regional de Blumenau', prep='da', curto='FURB, em Blumenau'),
+    'defensoria-df-2026': dict(orgao='Defensoria Pública do DF', prep='da', curto='Defensoria Pública do DF'),
 }
 
 
@@ -95,6 +97,9 @@ def montar(c: dict, p: dict) -> dict:
     local = REPO / 'dados' / 'editais' / c['slug'] / 'edital.json'
     if not e and local.exists():
         e = json.loads(local.read_text(encoding='utf-8'))
+    if not e:  # editais que só existem no pacote do app (Vargem, Belmonte): a página pública mostra o mesmo edital
+        with urllib.request.urlopen(f"https://www.fuseaprova.com.br/api/publico/concursos/{c['slug']}", timeout=30) as r:
+            e = json.load(r).get('edital') or {}
     if not e:
         avisos.append('sem edital estruturado na produção nem em dados/editais: cargos e vagas vêm da tabela cargos; salários e inscrições a conferir no PDF')
     tipo = 'processo seletivo' if (c['slug'].endswith('-ps') or str(e.get('numero', '')).lower().startswith('processo') or c['nome'].startswith('Processo')) else 'concurso'
@@ -113,6 +118,11 @@ def montar(c: dict, p: dict) -> dict:
         cargos = [dict(nome=g['nome'], nivel=g.get('nivel'), vagas=vagas(g.get('vagas')), salario=reais(g.get('salario')), texto_salario=g.get('salario')) for g in e['cargos']]
     else:
         cargos = [dict(nome=g['nome'], nivel=g.get('escolaridade'), vagas=vagas(g.get('vagas')), salario=None, texto_salario=None) for g in (c['cargos'] or [])]
+    if tipo == 'concurso':  # edital conjunto (Belmonte): os cargos do processo seletivo não são do concurso
+        cargos = [g for g in cargos if '(Processo Seletivo)' not in g['nome']]
+    for g in cargos:  # nome que o corte no parêntese deixaria só "Técnico" (Irapuã)
+        if g['nome'].startswith('Técnico(a) de Referência'):
+            g['nome'] = 'Técnico de Referência do CRAS'
     nomes = {g['nome'] for g in cargos}
     total_vagas = sum(g['vagas'] for g in cargos)
     if total_vagas == 0:
@@ -139,7 +149,7 @@ def montar(c: dict, p: dict) -> dict:
     fala_inscricoes = bool(insc.get('fim')) and insc['fim'] >= p['anuncios'][0]
     return dict(
         slug=c['slug'], tipo=tipo, orgao=orgao, alvo=alvo, selo=selo, cidade=cidade, uf=uf, estado=ESTADOS.get(uf, uf),
-        banca=e.get('banca') or c['banca'], edital=e.get('numero'),
+        banca=(e.get('banca') or c['banca']).removeprefix('Instituto '),  # os roteiros dizem "a <banca>" edital=e.get('numero'),
         vagas=total_vagas, cargos=len(nomes),
         niveis=[ESCOLA[n] for n in ESCOLA if any(g['nivel'] == n for g in cargos)],
         destaques=[dict(nome=d['nome'], salario=d['salario'], texto_salario=d['texto_salario'], escolaridade=ESCOLA.get(d['nivel'] or '', d['nivel']), vagas=d['vagas']) for d in dest],
