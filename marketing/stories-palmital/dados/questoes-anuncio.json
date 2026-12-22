@@ -31,66 +31,64 @@
   "url": "https://www.paranagua.pr.gov.br/imgbank2/file/concursos/PSS-04-2017/PROVAS.zip"
  },
  "pinhais-pr-2026": {
-  "id": "88a354c9-3148-5db3-a7d8-75e3e005c69a",
   "banca": "FAFIPA",
-  "prova": "Marialva-PR 2017",
+  "questoes_banca": 4587,
+  "id": null,
+  "prova": "Paranaguá-PR 2017",
   "disciplina": "Língua Portuguesa",
-  "enunciado": "Assinale a alternativa em que todas as palavras seguem o mesmo padrão de acentuação:",
+  "enunciado": "O hiperônimo é:",
   "alternativas": [
    [
     "A",
-    "Pêssego, lânguido, fósforo."
+    "Um vocábulo com sentido mais genérico em relação a outro."
    ],
    [
     "B",
-    "Epístola, paletó, ínterim."
+    "Um vocábulo com sentido contrário ao de outro."
    ],
    [
     "C",
-    "Sintático, fórum, díspar."
+    "Um vocábulo com sentido igual ao de outro."
    ],
    [
     "D",
-    "Judô, médio, médico."
+    "Um vocábulo com sentido menos genérico em relação a outro."
    ]
   ],
   "gabarito": "A",
-  "explicacao": "As três são proparoxítonas: todas levam acento.",
-  "explicacao_fonte": "nossa (resumo do gabarito oficial)",
-  "questoes_banca": 4587
+  "explicacao": "\"Fruta\" é hiperônimo de \"maçã\": é a palavra mais ampla.",
+  "explicacao_fonte": "nossa",
+  "fonte": "caderno"
  },
  "camara-aguas-frias-sc-2026": {
-  "id": "c15ce055-092a-5ce7-b39d-9e6081586883",
   "banca": "FAFIPA",
-  "prova": "Arapongas-PR 2019",
-  "disciplina": "Conhecimentos Gerais",
-  "enunciado": "Assinale a alternativa que contém a problemática abordada pela campanha Janeiro Branco:",
+  "questoes_banca": 4587,
+  "id": null,
+  "prova": "Paranaguá-PR 2017",
+  "disciplina": "Língua Portuguesa",
+  "enunciado": "Marque a alternativa que apresenta erro de concordância nominal.",
   "alternativas": [
    [
     "A",
-    "Cultura da Paz."
+    "Estas flores lilases são adoráveis."
    ],
    [
     "B",
-    "Câncer de Mama."
+    "Ela precisa de bastantes livros."
    ],
    [
     "C",
-    "Câncer de Próstata."
+    "Nunca alterem as configurações padrões."
    ],
    [
     "D",
-    "Acidentes de Trânsito."
-   ],
-   [
-    "E",
-    "Saúde Mental."
+    "Quero comprar dois ternos azul-marinho."
    ]
   ],
-  "gabarito": "E",
-  "explicacao": "Janeiro Branco é a campanha da saúde mental.",
-  "explicacao_fonte": "nossa (resumo do gabarito oficial)",
-  "questoes_banca": 4587
+  "gabarito": "C",
+  "explicacao": "O certo é \"configurações padrão\": o segundo substantivo não varia.",
+  "explicacao_fonte": "nossa",
+  "fonte": "caderno"
  },
  "lajeado-grande-sc-2026": {
   "id": "25ad936f-a499-5d2e-9492-5d331ac95a28",
@@ -318,70 +316,72 @@
   "questoes_banca": 53855
  },
  "furb-sc-2026": {
-  "id": "c4739e7e-1cfa-514b-868e-609e9a904ad6",
   "banca": "FURB",
-  "prova": "Camboriú-SC 2022",
+  "questoes_banca": 53855,
+  "id": "5f0b310a-23dd-54e9-a22c-76741d5e74a0",
+  "prova": "Timbó-SC 2026",
   "disciplina": "Conhecimentos Específicos",
-  "enunciado": "Qual é o objeto da contabilidade?",
+  "enunciado": "Pilhas e alguns equipamentos eletrônicos devem receber uma destinação adequada. Esses materiais fazem parte da:",
   "alternativas": [
    [
     "A",
-    "O patrimônio."
+    "Logística reversa."
    ],
    [
     "B",
-    "Pessoa jurídica e pessoa física."
+    "Compostagem."
    ],
    [
     "C",
-    "O balanço."
+    "Coleta de alimentos."
    ],
    [
     "D",
-    "A entidade."
+    "Coleta de poda."
    ],
    [
     "E",
-    "As partidas dobradas."
+    "Limpeza de ruas."
    ]
   ],
   "gabarito": "A",
-  "explicacao": "O objeto da contabilidade é o patrimônio.",
-  "explicacao_fonte": "nossa (resumo do gabarito oficial)",
-  "questoes_banca": 53855
+  "explicacao": "Na logística reversa, o fabricante e o comércio recebem o produto de volta.",
+  "explicacao_fonte": "nossa",
+  "fonte": "pci"
  },
  "major-gercino-sc-2026": {
-  "id": "4729fc29-39af-5f44-a4a4-384df5255de4",
   "banca": "FURB",
-  "prova": "Guabiruba-SC 2024",
-  "disciplina": "Matemática e Raciocínio Lógico",
-  "enunciado": "Bruno comprou um equipamento no valor de 786 reais. Ele pagou 50% desse valor à vista. Pode-se afirmar que o valor que ele pagou à vista foi de:",
+  "questoes_banca": 53855,
+  "id": "cf289f6d-127a-57e4-8559-930e9526a5ce",
+  "prova": "Camboriú-SC 2025",
+  "disciplina": "Conhecimentos Específicos",
+  "enunciado": "Ao fatiar um bolo, José encontrou um fio de cabelo. O fio de cabelo é um tipo de contaminante:",
   "alternativas": [
    [
     "A",
-    "420 reais."
+    "Físico."
    ],
    [
     "B",
-    "343 reais."
+    "Químico."
    ],
    [
     "C",
-    "443 reais."
+    "Corporal."
    ],
    [
     "D",
-    "350 reais."
+    "Natural."
    ],
    [
     "E",
-    "393 reais."
+    "Biológico."
    ]
   ],
-  "gabarito": "E",
-  "explicacao": "Metade de 786 é 393.",
-  "explicacao_fonte": "nossa (resumo do gabarito oficial)",
-  "questoes_banca": 53855
+  "gabarito": "A",
+  "explicacao": "Cabelo, pedra e caco de vidro são contaminantes físicos.",
+  "explicacao_fonte": "nossa",
+  "fonte": "pci"
  },
  "ima-sc-2026": {
   "id": "28c28af9-3b77-55e9-8756-de10dd138150",
@@ -450,33 +450,35 @@
   "questoes_banca": 53855
  },
  "tio-hugo-rs-2026": {
-  "id": "1fb3a8c5-59e8-5b81-afa9-279dde50e5d0",
+  "id": null,
   "banca": "Objetiva",
-  "prova": "Chapecó-SC 2019",
-  "disciplina": "Língua Portuguesa",
-  "enunciado": "Quanto à grafia, assinalar a alternativa CORRETA:",
+  "prova": "autoral",
+  "disciplina": "Matemática e Raciocínio Lógico",
+  "enunciado": "Um produto que custava R$ 250,00 teve um desconto de 12%. O novo preço é:",
   "alternativas": [
    [
     "A",
-    "Compreenção."
+    "R$ 238,00"
    ],
    [
     "B",
-    "Conceção."
+    "R$ 230,00"
    ],
    [
     "C",
-    "Contenção."
+    "R$ 225,00"
    ],
    [
     "D",
-    "Pretenção."
+    "R$ 220,00"
    ]
   ],
-  "gabarito": "C",
-  "explicacao": "Certo: compreensão, concessão e pretensão.",
-  "explicacao_fonte": "nossa (resumo do gabarito oficial)",
-  "questoes_banca": 37074
+  "gabarito": "D",
+  "explicacao": "12% de 250 é 30. Então 250 − 30 = 220.",
+  "explicacao_fonte": "nossa",
+  "fonte": "autoral",
+  "questoes_banca": 37074,
+  "autoral": true
  },
  "pareci-novo-rs-2026-ps": {
   "id": "4a0a1733-f542-50ca-9515-6df9e018fde4",
@@ -624,33 +626,35 @@
   "questoes_banca": 37074
  },
  "pareci-novo-rs-2026": {
-  "id": "0ebca8c9-4017-5418-93e6-8ac177109493",
+  "id": null,
   "banca": "Objetiva",
-  "prova": "Arroio do Tigre-RS 2022",
+  "prova": "autoral",
   "disciplina": "Língua Portuguesa",
-  "enunciado": "Em relação à divisão silábica, assinalar a alternativa CORRETA:",
+  "enunciado": "Na frase “Os alunos dedicados receberam elogios”, o sujeito é:",
   "alternativas": [
    [
     "A",
-    "Equi-va-ler."
+    "Receberam."
    ],
    [
     "B",
-    "Pa-ssa-do."
+    "Elogios."
    ],
    [
     "C",
-    "Úni-co."
+    "Dedicados."
    ],
    [
     "D",
-    "Der-ru-ban-do."
+    "Os alunos dedicados."
    ]
   ],
   "gabarito": "D",
-  "explicacao": "Na divisão silábica, o rr se separa: der-ru.",
-  "explicacao_fonte": "nossa (resumo do gabarito oficial)",
-  "questoes_banca": 37074
+  "explicacao": "Quem recebeu elogios? \"Os alunos dedicados\": o sujeito inclui artigo e adjetivo.",
+  "explicacao_fonte": "nossa",
+  "fonte": "autoral",
+  "questoes_banca": 37074,
+  "autoral": true
  },
  "belmonte-sc-2026": {
   "id": "0a1baca9-653a-5ec4-84d0-c154b506c79a",
@@ -683,62 +687,64 @@
   "questoes_banca": 57178
  },
  "anchieta-sc-2026": {
-  "id": "5bdea31a-13c4-55a9-b4cd-ab636f65ea96",
   "banca": "AMEOSC",
-  "prova": "Princesa-SC 2019",
+  "questoes_banca": 57178,
+  "id": "4de9c1f7-a242-5dc1-a021-58ce2bd96a22",
+  "prova": "Descanso-SC 2026",
   "disciplina": "Língua Portuguesa",
-  "enunciado": "Assinale a alternativa que apresenta o plural incorreto de substantivo:",
+  "enunciado": "Na palavra \"filha\", as letras \"lh\" formam um dígrafo: duas letras que representam um único fonema. Assinale a alternativa em que a palavra também apresenta um dígrafo consonantal.",
   "alternativas": [
    [
     "A",
-    "Estudante – Estudantes."
+    "Sangue."
    ],
    [
     "B",
-    "Mão – Mãos."
+    "Mãe."
    ],
    [
     "C",
-    "Mãe – Mães."
+    "Fome."
    ],
    [
     "D",
-    "Órgão – Órgões."
+    "Voz."
    ]
   ],
-  "gabarito": "D",
-  "explicacao": "O plural de órgão é órgãos.",
-  "explicacao_fonte": "nossa (resumo do gabarito oficial)",
-  "questoes_banca": 57178
+  "gabarito": "A",
+  "explicacao": "Em \"sangue\", o \"gu\" representa um único som: é dígrafo.",
+  "explicacao_fonte": "nossa",
+  "fonte": "pci"
  },
  "princesa-sc-2026": {
-  "id": "19e41061-8bd8-5dae-a923-fda508995b96",
   "banca": "AMEOSC",
-  "prova": "Iporã do Oeste-SC 2023",
-  "disciplina": "Língua Portuguesa",
-  "enunciado": "Na frase \"Eu te enviei uma mensagem\", o termo \"uma mensagem\" exerce qual função sintática?",
+  "questoes_banca": 57178,
+  "id": "fb76bee7-59df-558a-a5e7-683ae651a7a0",
+  "prova": "Descanso-SC 2026",
+  "disciplina": "Conhecimentos Específicos",
+  "enunciado": "Foram prescritos 500 mL de soro fisiológico a 0,9% para infusão em 4 horas, em equipo de macrogotas, o que corresponde a um gotejamento de ____ gotas por minuto.",
   "alternativas": [
    [
     "A",
-    "Objeto indireto."
+    "166,7"
    ],
    [
     "B",
-    "Adjunto adverbial."
+    "13,9"
    ],
    [
     "C",
-    "Adjunto adnominal."
+    "125"
    ],
    [
     "D",
-    "Objeto direto."
+    "41,7"
    ]
   ],
   "gabarito": "D",
-  "explicacao": "Quem envia, envia algo: objeto direto.",
-  "explicacao_fonte": "nossa (resumo do gabarito oficial)",
-  "questoes_banca": 57178
+  "explicacao": "500 ÷ (4 × 3) = 41,7 gotas por minuto.",
+  "explicacao_fonte": "nossa",
+  "fonte": "pci"
  },
  "braco-do-trombudo-sc-2026": {
   "id": null,
@@ -838,33 +844,35 @@
   "questoes_banca": 2451
  },
  "camara-quatro-barras-pr-2026": {
-  "id": "2a2d437a-651d-5b13-b925-541ccb851781",
+  "id": null,
   "banca": "Consulpam",
-  "prova": "Resende-RJ 2019",
-  "disciplina": "Matemática e Raciocínio Lógico",
-  "enunciado": "Ricardo participou de uma maratona de forró. Ficou dançando durante 2.160 minutos. Por quantas horas Ricardo dançou:",
+  "prova": "autoral",
+  "disciplina": "Legislação",
+  "enunciado": "O prazo de validade do concurso público, segundo a Constituição Federal, é de:",
   "alternativas": [
    [
     "A",
-    "12 horas."
+    "Até um ano, sem prorrogação."
    ],
    [
     "B",
-    "24 horas."
+    "Até dois anos, prorrogável uma vez, por igual período."
    ],
    [
     "C",
-    "48 horas."
+    "Até três anos, prorrogável uma vez."
    ],
    [
     "D",
-    "36 horas."
+    "Até quatro anos, sem prorrogação."
    ]
   ],
-  "gabarito": "D",
-  "explicacao": "2.160 ÷ 60 = 36 horas.",
-  "explicacao_fonte": "nossa (resumo do gabarito oficial)",
-  "questoes_banca": 11511
+  "gabarito": "B",
+  "explicacao": "O art. 37, inciso III, fixa até dois anos, com uma única prorrogação por igual período.",
+  "explicacao_fonte": "nossa",
+  "fonte": "autoral",
+  "questoes_banca": 11511,
+  "autoral": true
  },
  "simoes-filho-ba-2026": {
   "id": "53a24f78-051a-51d4-b58f-8459e5ff616e",
@@ -1149,95 +1157,101 @@
   "questoes_banca": 13198
  },
  "piraquara-pr-2026": {
-  "id": "fa4bd1d2-a13f-5fb8-93d6-dc5b5640572c",
+  "id": null,
   "banca": "Univida",
-  "prova": "Jandaia do Sul-PR 2024",
-  "disciplina": "Língua Portuguesa",
-  "enunciado": "É uma palavra acentuada de forma correta:",
-  "alternativas": [
-   [
-    "A",
-    "Açucár."
-   ],
-   [
-    "B",
-    "Espiríto."
-   ],
-   [
-    "C",
-    "Cigárro."
-   ],
-   [
-    "D",
-    "Espetáculo."
-   ]
-  ],
-  "gabarito": "D",
-  "explicacao": "Espetáculo é proparoxítona: leva acento.",
-  "explicacao_fonte": "nossa (resumo do gabarito oficial)",
-  "questoes_banca": 5530
- },
- "correia-pinto-sc-2026": {
-  "id": "6695f815-27b9-5605-9017-adc9962e3e42",
-  "banca": "Legalle",
-  "prova": "São Pedro do Sul-RS 2023",
+  "prova": "autoral",
   "disciplina": "Matemática e Raciocínio Lógico",
-  "enunciado": "Um cubo tem uma aresta de 2 cm. Qual é o volume do cubo?",
+  "enunciado": "Uma sala retangular mede 6 m de comprimento por 4,5 m de largura. A área dessa sala é:",
   "alternativas": [
    [
     "A",
-    "4 cm3."
+    "21 m²"
    ],
    [
     "B",
-    "6 cm3."
+    "24 m²"
    ],
    [
     "C",
-    "8 cm3."
+    "27 m²"
    ],
    [
     "D",
-    "16 cm3."
+    "30 m²"
    ]
   ],
   "gabarito": "C",
-  "explicacao": "2 × 2 × 2 = 8 cm³.",
-  "explicacao_fonte": "nossa (resumo do gabarito oficial)",
-  "questoes_banca": 13198
+  "explicacao": "Área do retângulo: 6 × 4,5 = 27 m².",
+  "explicacao_fonte": "nossa",
+  "fonte": "autoral",
+  "questoes_banca": 5530,
+  "autoral": true
  },
- "vila-flores-rs-2026": {
-  "id": "c021eab9-1fe6-523a-93b2-ce15a35692ac",
+ "correia-pinto-sc-2026": {
+  "id": null,
   "banca": "Legalle",
-  "prova": "-RS 2022",
-  "disciplina": "Matemática e Raciocínio Lógico",
-  "enunciado": "Ao trocar uma cédula de R$ 200,00 por moedas de R$ 0,25, quantas moedas serão recebidas?",
+  "prova": "autoral",
+  "disciplina": "Língua Portuguesa",
+  "enunciado": "Em “Ele estudou muito, mas não terminou a prova no tempo”, a conjunção “mas” expressa ideia de:",
   "alternativas": [
    [
     "A",
-    "50."
+    "Adição."
    ],
    [
     "B",
-    "100."
+    "Conclusão."
    ],
    [
     "C",
-    "200."
+    "Explicação."
    ],
    [
     "D",
-    "400."
+    "Oposição."
+   ]
+  ],
+  "gabarito": "D",
+  "explicacao": "\"Mas\" liga ideias contrárias: estudou muito, porém não terminou.",
+  "explicacao_fonte": "nossa",
+  "fonte": "autoral",
+  "questoes_banca": 13198,
+  "autoral": true
+ },
+ "vila-flores-rs-2026": {
+  "id": null,
+  "banca": "Legalle",
+  "prova": "autoral",
+  "disciplina": "Matemática e Raciocínio Lógico",
+  "enunciado": "Em uma repartição trabalham 40 pessoas, das quais 14 são homens. A porcentagem de mulheres é de:",
+  "alternativas": [
+   [
+    "A",
+    "35%"
+   ],
+   [
+    "B",
+    "65%"
+   ],
+   [
+    "C",
+    "60%"
+   ],
+   [
+    "D",
+    "55%"
    ],
    [
     "E",
-    "800."
+    "70%"
    ]
   ],
-  "gabarito": "E",
-  "explicacao": "R$ 1 = 4 moedas: 200 × 4 = 800.",
-  "explicacao_fonte": "nossa (resumo do gabarito oficial)",
-  "questoes_banca": 13198
+  "gabarito": "B",
+  "explicacao": "São 40 − 14 = 26 mulheres. Então 26 ÷ 40 = 0,65, ou 65%.",
+  "explicacao_fonte": "nossa",
+  "fonte": "autoral",
+  "questoes_banca": 13198,
+  "autoral": true
  },
  "tapes-rs-2026": {
   "id": "efe5bfcc-cf15-538f-a527-244f4d447687",
@@ -1302,33 +1316,35 @@
   "questoes_banca": 13198
  },
  "barra-do-garcas-mt-2026": {
-  "id": "b8fd8788-bb71-5487-9074-0098dee36722",
+  "id": null,
   "banca": "Selecon",
-  "prova": "-MT 2023",
-  "disciplina": "Matemática e Raciocínio Lógico",
-  "enunciado": "Um funcionário público foi informado de que poderá se aposentar daqui a 79 meses. Esse tempo corresponde a:",
+  "prova": "autoral",
+  "disciplina": "Conhecimentos Gerais",
+  "enunciado": "Quais são os três Poderes da União previstos na Constituição Federal de 1988?",
   "alternativas": [
    [
     "A",
-    "7 anos e 8 meses"
+    "Federal, Estadual e Municipal."
    ],
    [
     "B",
-    "7 anos e 6 meses"
+    "Legislativo, Executivo e Judiciário."
    ],
    [
     "C",
-    "6 anos e 7 meses"
+    "Executivo, Judiciário e Ministério Público."
    ],
    [
     "D",
-    "6 anos e 8 meses"
+    "Legislativo, Executivo e Tribunal de Contas."
    ]
   ],
-  "gabarito": "C",
-  "explicacao": "72 meses = 6 anos; sobram 7 meses.",
-  "explicacao_fonte": "nossa (resumo do gabarito oficial)",
-  "questoes_banca": 20988
+  "gabarito": "B",
+  "explicacao": "O art. 2º da Constituição lista o Legislativo, o Executivo e o Judiciário.",
+  "explicacao_fonte": "nossa",
+  "fonte": "autoral",
+  "questoes_banca": 20988,
+  "autoral": true
  },
  "guiratinga-mt-2026": {
   "id": "b799c67f-44b3-590b-9410-84b8754440ed",
