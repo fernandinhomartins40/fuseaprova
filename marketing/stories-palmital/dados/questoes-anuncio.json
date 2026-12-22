@@ -91,161 +91,154 @@
   "fonte": "caderno"
  },
  "lajeado-grande-sc-2026": {
-  "id": "25ad936f-a499-5d2e-9492-5d331ac95a28",
   "banca": "FAFIPA",
-  "prova": "Guairaçá-PR 2021",
-  "disciplina": "Matemática e Raciocínio Lógico",
-  "enunciado": "João tem 3 dezenas de bolas de gude e seu irmão tem o triplo. Quantas bolas de gude tem o irmão de João?",
+  "questoes_banca": 4587,
+  "id": null,
+  "prova": "Paranaguá-PR 2017",
+  "disciplina": "Língua Portuguesa",
+  "enunciado": "Assinale a alternativa em que a ortografia de todas as palavras está CORRETA.",
   "alternativas": [
    [
     "A",
-    "O irmão de João tem 200 bolas de gude."
+    "Acelerar / acidulante / assíduo."
    ],
    [
     "B",
-    "O irmão de João tem 150 bolas de gude."
+    "Batismo / batisado / balizajem."
    ],
    [
     "C",
-    "O irmão de João tem 90 bolas de gude."
+    "Celibatário / coser / comizeração."
    ],
    [
     "D",
-    "O irmão de João tem 120 bolas de gude."
+    "Descisão / desenvoltura / discimulado."
+   ]
+  ],
+  "gabarito": "A",
+  "explicacao": "O certo é batizado, balizagem, comiseração, decisão e dissimulado.",
+  "explicacao_fonte": "nossa",
+  "fonte": "caderno"
+ },
+ "paranagua-pr-2026": {
+  "banca": "FAFIPA",
+  "questoes_banca": 4587,
+  "id": null,
+  "prova": "Paranaguá-PR 2017",
+  "disciplina": "Língua Portuguesa",
+  "enunciado": "Assinale a alternativa em que a expressão NÃO tem sentido conotativo.",
+  "alternativas": [
+   [
+    "A",
+    "Gente desmiolada não cuida de suas finanças e fica devendo para Deus e para todo mundo."
+   ],
+   [
+    "B",
+    "Mesmo em tempos difíceis, devemos ficar atentos e agarrar as oportunidades que aparecem."
+   ],
+   [
+    "C",
+    "Exercícios físicos fazem bem à saúde se praticados com moderação."
+   ],
+   [
+    "D",
+    "A preguiça é a mãe de todos os vícios."
    ]
   ],
   "gabarito": "C",
-  "explicacao": "3 dezenas = 30 bolas; o triplo é 90.",
-  "explicacao_fonte": "nossa (resumo do gabarito oficial)",
-  "questoes_banca": 4587
- },
- "paranagua-pr-2026": {
-  "id": "c462cc7d-eb9d-59e3-a8e1-c4197f6f50b6",
-  "banca": "FAFIPA",
-  "prova": "Campo Mourão-PR 2022",
-  "disciplina": "Língua Portuguesa",
-  "enunciado": "Indique a alternativa em que os verbos RELATAR e REACENDER estão conjugados no modo INDICATIVO:",
-  "alternativas": [
-   [
-    "A",
-    "RELATÁSSEMOS; REANCENDERMOS."
-   ],
-   [
-    "B",
-    "RELATÁVAMOS; REACENDERÍAMOS."
-   ],
-   [
-    "C",
-    "RELATAMOS; REACENDÊSSEMOS."
-   ],
-   [
-    "D",
-    "RELATARMOS; REACENDESSEM."
-   ]
-  ],
-  "gabarito": "B",
-  "explicacao": "Relatávamos e reacenderíamos são do indicativo.",
-  "explicacao_fonte": "nossa (resumo do gabarito oficial)",
-  "questoes_banca": 4587
+  "explicacao": "A letra C diz as coisas ao pé da letra: sentido denotativo.",
+  "explicacao_fonte": "nossa",
+  "fonte": "caderno"
  },
  "riqueza-sc-2026-ps": {
-  "id": "d3d325c7-b2e8-5f9a-8ee0-62aebd6cb279",
   "banca": "FAFIPA",
-  "prova": "Quitandinha-PR 2022",
-  "disciplina": "Matemática e Raciocínio Lógico",
-  "enunciado": "Com 18 operários concluiu-se uma obra em 06 dias. Para terminar a mesma obra em 04 dias, são necessários quantos operários?",
+  "questoes_banca": 4587,
+  "id": null,
+  "prova": "Paranaguá-PR 2017",
+  "disciplina": "Língua Portuguesa",
+  "enunciado": "Marque a alternativa em que o termo entre parênteses é antônimo da palavra destacada.",
   "alternativas": [
    [
     "A",
-    "23."
+    "Todos trabalharam com DILIGÊNCIA. (rapidez)"
    ],
    [
     "B",
-    "25."
+    "Ela aceitou TACITAMENTE os termos do contrato. (confiantemente)"
    ],
    [
     "C",
-    "16."
+    "Marcos sempre foi um homem ORGULHOSO. (feliz)"
    ],
    [
     "D",
-    "27."
-   ],
-   [
-    "E",
-    "12."
+    "O rosto GLABRO de Paulo revelava a sua imaturidade. (barbado)"
    ]
   ],
   "gabarito": "D",
-  "explicacao": "18 × 6 = 108; 108 ÷ 4 = 27 operários.",
-  "explicacao_fonte": "nossa (resumo do gabarito oficial)",
-  "questoes_banca": 4587
+  "explicacao": "Glabro é sem pelos, sem barba: o oposto de barbado.",
+  "explicacao_fonte": "nossa",
+  "fonte": "caderno"
  },
  "sao-jorge-do-ivai-pr-2026": {
-  "id": "7400563d-c16c-560e-9152-ed1228c0fed7",
   "banca": "FAFIPA",
-  "prova": "Cianorte-PR 2023",
-  "disciplina": "Matemática e Raciocínio Lógico",
-  "enunciado": "Um vestibular para preencher 600 vagas recebeu 5.400 inscrições. Sabendo desta informação, quantos alunos há para cada vaga?",
+  "questoes_banca": 4587,
+  "id": null,
+  "prova": "Paranaguá-PR 2017",
+  "disciplina": "Saúde Pública",
+  "enunciado": "A máscara com filtro específico de proteção das vias respiratórias contra patologias transmitidas por aerossóis, indicada para uso no atendimento de pacientes com tuberculose, é:",
   "alternativas": [
    [
     "A",
-    "Há 7 alunos para 1 vaga no vestibular."
+    "Máscara dupla."
    ],
    [
     "B",
-    "Há 9 alunos para 1 vaga no vestibular."
+    "Máscara N95."
    ],
    [
     "C",
-    "Há 6 alunos para 1 vaga no vestibular."
+    "Máscara cirúrgica."
    ],
    [
     "D",
-    "Há 8 alunos para 1 vaga no vestibular."
-   ],
-   [
-    "E",
-    "Há 5 alunos para 1 vaga no vestibular."
+    "Máscara tripla."
    ]
   ],
   "gabarito": "B",
-  "explicacao": "5.400 ÷ 600 = 9 candidatos por vaga.",
-  "explicacao_fonte": "nossa (resumo do gabarito oficial)",
-  "questoes_banca": 4587
+  "explicacao": "A N95 filtra partículas muito pequenas que ficam no ar.",
+  "explicacao_fonte": "nossa",
+  "fonte": "caderno"
  },
  "pinhais-pr-2026-edital-003": {
-  "id": "881853fd-053d-5662-96b6-615ada67077e",
   "banca": "FAFIPA",
-  "prova": "Campo Largo-PR 2021",
-  "disciplina": "Conhecimentos Gerais",
-  "enunciado": "Assinale a alternativa que NÃO apresenta o nome de uma personalidade famosa paranaense:",
+  "questoes_banca": 4587,
+  "id": null,
+  "prova": "Paranaguá-PR 2017",
+  "disciplina": "Saúde Pública",
+  "enunciado": "Assinale a alternativa que corresponde aos tipos de hepatite cujo principal meio de transmissão é pelo contato com sangue contaminado.",
   "alternativas": [
    [
     "A",
-    "Ary Fontoura."
+    "A, B e C."
    ],
    [
     "B",
-    "Grazi Massafera."
+    "A, D e E."
    ],
    [
     "C",
-    "Luís Mello."
+    "B, C e D."
    ],
    [
     "D",
-    "Maria Fernanda Cândido."
-   ],
-   [
-    "E",
-    "Letícia Sabatella."
+    "B, C e E."
    ]
   ],
-  "gabarito": "E",
-  "explicacao": "Letícia Sabatella nasceu em Belo Horizonte (MG).",
-  "explicacao_fonte": "nossa (resumo do gabarito oficial)",
-  "questoes_banca": 4587
+  "gabarito": "C",
+  "explicacao": "As hepatites B, C e D passam pelo sangue; A e E, por água e alimentos.",
+  "explicacao_fonte": "nossa",
+  "fonte": "caderno"
  },
  "canelinha-sc-2026": {
   "id": "5acc0283-d1bd-55e5-b2b4-e66887d28114",
@@ -384,70 +377,72 @@
   "fonte": "pci"
  },
  "ima-sc-2026": {
-  "id": "28c28af9-3b77-55e9-8756-de10dd138150",
   "banca": "FURB",
-  "prova": "Schroeder-SC 2023",
-  "disciplina": "Conhecimentos Específicos",
-  "enunciado": "Qual a doença bucal mais presente no mundo?",
+  "questoes_banca": 53855,
+  "id": "8d89e925-19d9-5587-9be0-85ac00f45e24",
+  "prova": "Blumenau-SC 2026",
+  "disciplina": "Matemática e Raciocínio Lógico",
+  "enunciado": "Um triângulo retângulo possui hipotenusa medindo 25 cm e perímetro igual a 60 cm. Pode-se afirmar que a área desse triângulo é, em cm², de:",
   "alternativas": [
    [
     "A",
-    "Sapinhos."
+    "200"
    ],
    [
     "B",
-    "Cárie."
+    "150"
    ],
    [
     "C",
-    "Periodontite."
+    "100"
    ],
    [
     "D",
-    "Herpes."
+    "120"
    ],
    [
     "E",
-    "Periapicopatias."
+    "180"
    ]
   ],
   "gabarito": "B",
-  "explicacao": "A cárie é a doença bucal mais comum do mundo.",
-  "explicacao_fonte": "nossa (resumo do gabarito oficial)",
-  "questoes_banca": 53855
+  "explicacao": "Catetos de 15 e 20 cm: área = 15 × 20 ÷ 2 = 150 cm².",
+  "explicacao_fonte": "nossa",
+  "fonte": "pci"
  },
  "itapema-sc-2026": {
-  "id": "76332c8e-f37e-5fee-b759-3fe5436359b0",
   "banca": "FURB",
-  "prova": "-SC 2021",
+  "questoes_banca": 53855,
+  "id": "c80f8e0c-2393-5856-87b9-11b4ab9d3fae",
+  "prova": "Camboriú-SC 2025",
   "disciplina": "Conhecimentos Específicos",
-  "enunciado": "Fazem parte do pacote Office 365:",
+  "enunciado": "A técnica de preparo que conservará mais nutrientes do alimento é:",
   "alternativas": [
    [
     "A",
-    "Word, Dropbox."
+    "Cozinhar no vapor."
    ],
    [
     "B",
-    "Excel, Evernote."
+    "Ensopar na panela."
    ],
    [
     "C",
-    "PowerPoint, Outlook."
+    "Cozinhar no micro-ondas."
    ],
    [
     "D",
-    "Notepad, Excel."
+    "Assar no forno."
    ],
    [
     "E",
-    "Evernote, Word."
+    "Fritar na fritadeira."
    ]
   ],
-  "gabarito": "C",
-  "explicacao": "PowerPoint e Outlook são do pacote Office.",
-  "explicacao_fonte": "nossa (resumo do gabarito oficial)",
-  "questoes_banca": 53855
+  "gabarito": "A",
+  "explicacao": "No vapor, vitaminas e minerais não se perdem na água nem no óleo.",
+  "explicacao_fonte": "nossa",
+  "fonte": "pci"
  },
  "tio-hugo-rs-2026": {
   "id": null,
@@ -481,149 +476,159 @@
   "autoral": true
  },
  "pareci-novo-rs-2026-ps": {
-  "id": "4a0a1733-f542-50ca-9515-6df9e018fde4",
+  "id": null,
   "banca": "Objetiva",
-  "prova": "São Cristóvão do Sul-SC 2019",
-  "disciplina": "Língua Portuguesa",
-  "enunciado": "Assinalar a alternativa em que há sujeito composto:",
+  "prova": "autoral",
+  "disciplina": "Matemática e Raciocínio Lógico",
+  "enunciado": "Um servidor organiza 45 processos em 3 horas. Mantendo o mesmo ritmo, quantos processos ele organiza em 8 horas?",
   "alternativas": [
    [
     "A",
-    "Nós precisamos entender."
+    "100"
    ],
    [
     "B",
-    "Anunciaram as chuvas."
+    "110"
    ],
    [
     "C",
-    "Todos devem vir."
+    "115"
    ],
    [
     "D",
-    "E assim chegamos eu e ele a tempo."
+    "120"
    ]
   ],
   "gabarito": "D",
-  "explicacao": "Dois núcleos: “eu e ele” chegamos.",
-  "explicacao_fonte": "nossa (resumo do gabarito oficial)",
-  "questoes_banca": 37074
+  "explicacao": "São 45 ÷ 3 = 15 processos por hora. Em 8 horas, 15 × 8 = 120.",
+  "explicacao_fonte": "nossa",
+  "fonte": "autoral",
+  "questoes_banca": 37074,
+  "autoral": true
  },
  "santana-do-acarau-ce-2026": {
-  "id": "d02a2336-d3c8-59ef-bb42-cf66b97185fb",
+  "id": null,
   "banca": "Objetiva",
-  "prova": "Nova Bréscia-RS 2023",
+  "prova": "autoral",
   "disciplina": "Língua Portuguesa",
-  "enunciado": "Em relação à pontuação, assinalar a alternativa CORRETA:",
+  "enunciado": "Assinale a alternativa em que o acento indicativo de crase está empregado corretamente.",
   "alternativas": [
    [
     "A",
-    "Moço, pode repetir?"
+    "O servidor começou à trabalhar cedo."
    ],
    [
     "B",
-    "Se precisar aviso você;"
+    "Entregou o documento à ele."
    ],
    [
     "C",
-    "Poderias me, emprestar este lápis"
+    "Fomos à prefeitura pela manhã."
    ],
    [
     "D",
-    "Esta, blusa está barata."
-   ]
-  ],
-  "gabarito": "A",
-  "explicacao": "A vírgula separa o vocativo: “Moço,”.",
-  "explicacao_fonte": "nossa (resumo do gabarito oficial)",
-  "questoes_banca": 37074
- },
- "chapeco-sc-2026": {
-  "id": "28ffa79a-af2f-5a3e-9aa2-71a68744bdf0",
-  "banca": "Objetiva",
-  "prova": "Doutor Ricardo-RS 2023",
-  "disciplina": "Língua Portuguesa",
-  "enunciado": "Em relação ao emprego dos porquês, assinalar a alternativa INCORRETA:",
-  "alternativas": [
-   [
-    "A",
-    "Não sabemos o porque disso."
-   ],
-   [
-    "B",
-    "Gosto de beterraba porque é rosinha."
-   ],
-   [
-    "C",
-    "Por que você não fala com seu amigo?"
-   ],
-   [
-    "D",
-    "Nunca saberemos por que ele é assim."
-   ]
-  ],
-  "gabarito": "A",
-  "explicacao": "Substantivo leva acento: “o porquê disso”.",
-  "explicacao_fonte": "nossa (resumo do gabarito oficial)",
-  "questoes_banca": 37074
- },
- "gurjao-pb-2026": {
-  "id": "fa743ad1-fdab-5475-9e93-5376e8024f14",
-  "banca": "Objetiva",
-  "prova": "Turuçu-RS 2024",
-  "disciplina": "Língua Portuguesa",
-  "enunciado": "Assinalar a alternativa cuja palavra foi CORRETAMENTE grafada com “ss”.",
-  "alternativas": [
-   [
-    "A",
-    "Embassado."
-   ],
-   [
-    "B",
-    "Cansasso."
-   ],
-   [
-    "C",
-    "Sossegar."
-   ],
-   [
-    "D",
-    "Presso."
+    "O pagamento foi feito à prazo."
    ]
   ],
   "gabarito": "C",
-  "explicacao": "As outras: embaçado, cansaço e preço.",
-  "explicacao_fonte": "nossa (resumo do gabarito oficial)",
-  "questoes_banca": 37074
+  "explicacao": "Quem vai, vai a algum lugar, e prefeitura é feminina: a + a = à.",
+  "explicacao_fonte": "nossa",
+  "fonte": "autoral",
+  "questoes_banca": 37074,
+  "autoral": true
  },
- "vitoria-das-missoes-rs-2026": {
-  "id": "1227f606-06a8-5c82-af19-4f6628f65470",
+ "chapeco-sc-2026": {
+  "id": null,
   "banca": "Objetiva",
-  "prova": "Nova Ramada-RS 2024",
-  "disciplina": "Matemática e Raciocínio Lógico",
-  "enunciado": "Quantos anagramas a palavra BANANAS tem?",
+  "prova": "autoral",
+  "disciplina": "Informática",
+  "enunciado": "No Windows, qual combinação de teclas desfaz a última ação realizada?",
   "alternativas": [
    [
     "A",
-    "420"
+    "Ctrl + C"
    ],
    [
     "B",
-    "210"
+    "Ctrl + V"
    ],
    [
     "C",
-    "1680"
+    "Ctrl + X"
    ],
    [
     "D",
-    "840"
+    "Ctrl + Z"
    ]
   ],
-  "gabarito": "A",
-  "explicacao": "A 3 vezes, N 2 vezes: 7! ÷ (3! × 2!) = 420.",
-  "explicacao_fonte": "nossa (resumo do gabarito oficial)",
-  "questoes_banca": 37074
+  "gabarito": "D",
+  "explicacao": "Ctrl + Z desfaz. Ctrl + C copia, Ctrl + V cola, Ctrl + X recorta e Ctrl + P imprime.",
+  "explicacao_fonte": "nossa",
+  "fonte": "autoral",
+  "questoes_banca": 37074,
+  "autoral": true
+ },
+ "gurjao-pb-2026": {
+  "id": null,
+  "banca": "Objetiva",
+  "prova": "autoral",
+  "disciplina": "Língua Portuguesa",
+  "enunciado": "Assinale a alternativa em que a concordância verbal está de acordo com a norma-padrão.",
+  "alternativas": [
+   [
+    "A",
+    "Fazem dois anos que ele trabalha aqui."
+   ],
+   [
+    "B",
+    "Haviam muitas pessoas na fila."
+   ],
+   [
+    "C",
+    "Houve muitas reclamações ontem."
+   ],
+   [
+    "D",
+    "Existe muitos candidatos inscritos."
+   ]
+  ],
+  "gabarito": "C",
+  "explicacao": "\"Haver\" no sentido de existir fica no singular: \"havia muitas pessoas\".",
+  "explicacao_fonte": "nossa",
+  "fonte": "autoral",
+  "questoes_banca": 37074,
+  "autoral": true
+ },
+ "vitoria-das-missoes-rs-2026": {
+  "id": null,
+  "banca": "Objetiva",
+  "prova": "autoral",
+  "disciplina": "Matemática e Raciocínio Lógico",
+  "enunciado": "A soma de três números inteiros consecutivos é 72. O maior deles é:",
+  "alternativas": [
+   [
+    "A",
+    "23"
+   ],
+   [
+    "B",
+    "24"
+   ],
+   [
+    "C",
+    "25"
+   ],
+   [
+    "D",
+    "26"
+   ]
+  ],
+  "gabarito": "C",
+  "explicacao": "O número do meio é 72 ÷ 3 = 24. Os três são 23, 24 e 25.",
+  "explicacao_fonte": "nossa",
+  "fonte": "autoral",
+  "questoes_banca": 37074,
+  "autoral": true
  },
  "pareci-novo-rs-2026": {
   "id": null,
@@ -782,66 +787,70 @@
   "autoral": true
  },
  "santa-luzia-mg-2026": {
-  "id": "0a2bc3ad-a4e9-5608-a133-70bb7dd6e382",
+  "id": null,
   "banca": "Cotec-Fadenor",
-  "prova": "Jequitinhonha-MG 2023",
-  "disciplina": "Matemática e Raciocínio Lógico",
-  "enunciado": "O valor de venda de 250 parafusos é R$ 125,00. Quanto um comprador pagará se comprar 1.000 parafusos?",
+  "prova": "autoral",
+  "disciplina": "Legislação",
+  "enunciado": "Segundo a Constituição Federal, o servidor público nomeado para cargo efetivo em virtude de concurso público adquire estabilidade após:",
   "alternativas": [
    [
     "A",
-    "R$ 500,00."
+    "Três anos de efetivo exercício."
    ],
    [
     "B",
-    "R$ 450,00."
+    "Um ano de efetivo exercício."
    ],
    [
     "C",
-    "R$ 400,00."
+    "Dois anos de efetivo exercício."
    ],
    [
     "D",
-    "R$ 300,00."
+    "Cinco anos de efetivo exercício."
    ],
    [
     "E",
-    "R$ 250,00."
+    "Seis meses de efetivo exercício."
    ]
   ],
   "gabarito": "A",
-  "explicacao": "1.000 = 4 × 250: 4 × R$ 125 = R$ 500.",
-  "explicacao_fonte": "nossa (resumo do gabarito oficial)",
-  "questoes_banca": 7673
+  "explicacao": "O art. 41 fixa três anos de efetivo exercício, com avaliação especial de desempenho.",
+  "explicacao_fonte": "nossa",
+  "fonte": "autoral",
+  "questoes_banca": 7673,
+  "autoral": true
  },
  "santana-da-boa-vista-rs-2026": {
-  "id": "f1f0e202-34b8-5a8a-8057-7e7f8621d755",
+  "id": null,
   "banca": "Consesp",
-  "prova": "Castelo-ES 2018",
-  "disciplina": "Matemática e Raciocínio Lógico",
-  "enunciado": "O dobro do meu peso mais 10 kg é igual a 70 kg. Quanto peso?",
+  "prova": "autoral",
+  "disciplina": "Informática",
+  "enunciado": "No Microsoft Excel, qual fórmula soma os valores das células A1 até A5?",
   "alternativas": [
    [
     "A",
-    "25 kg"
+    "=SOMA(A1;A5)"
    ],
    [
     "B",
-    "30 kg"
+    "=SOMA(A1:A5)"
    ],
    [
     "C",
-    "40 kg"
+    "=A1+A5"
    ],
    [
     "D",
-    "45 kg"
+    "=TOTAL(A1:A5)"
    ]
   ],
   "gabarito": "B",
-  "explicacao": "2x + 10 = 70, então x = 30 kg.",
-  "explicacao_fonte": "nossa (resumo do gabarito oficial)",
-  "questoes_banca": 2451
+  "explicacao": "Os dois-pontos significam \"até\". O ponto e vírgula significa \"e\", então a letra A somaria só duas células.",
+  "explicacao_fonte": "nossa",
+  "fonte": "autoral",
+  "questoes_banca": 2451,
+  "autoral": true
  },
  "camara-quatro-barras-pr-2026": {
   "id": null,
@@ -875,62 +884,66 @@
   "autoral": true
  },
  "simoes-filho-ba-2026": {
-  "id": "53a24f78-051a-51d4-b58f-8459e5ff616e",
+  "id": null,
   "banca": "Consulplan",
-  "prova": "Barbacena-MG 2022",
-  "disciplina": "Matemática e Raciocínio Lógico",
-  "enunciado": "Das operações relacionadas, assinale a que apresenta o resultado INCORRETO.",
+  "prova": "autoral",
+  "disciplina": "Língua Portuguesa",
+  "enunciado": "Assinale a alternativa em que todas as palavras são proparoxítonas.",
   "alternativas": [
    [
     "A",
-    "11 x 11 = 111"
+    "Médico, público, lâmpada."
    ],
    [
     "B",
-    "12 x 12 = 144"
+    "Café, sofá, avô."
    ],
    [
     "C",
-    "13 x 13 = 169"
+    "Fácil, útil, caráter."
    ],
    [
     "D",
-    "14 x 14 = 196"
+    "Médico, fácil, café."
    ]
   ],
   "gabarito": "A",
-  "explicacao": "11 × 11 = 121, e não 111.",
-  "explicacao_fonte": "nossa (resumo do gabarito oficial)",
-  "questoes_banca": 25362
+  "explicacao": "MÉ-di-co, PÚ-bli-co e LÂM-pa-da têm a sílaba forte na antepenúltima.",
+  "explicacao_fonte": "nossa",
+  "fonte": "autoral",
+  "questoes_banca": 25362,
+  "autoral": true
  },
  "extrema-mg-2026": {
-  "id": "2e65dc31-e7ac-5350-bb32-148b647635bb",
+  "id": null,
   "banca": "Consulplan",
-  "prova": "Pitangueiras-SP 2019",
-  "disciplina": "Matemática e Raciocínio Lógico",
-  "enunciado": "João é caminhoneiro e está transportando uma carga com 30,5 toneladas de milho. Quanto equivale essa medida em quilograma?",
+  "prova": "autoral",
+  "disciplina": "Língua Portuguesa",
+  "enunciado": "Assinale a alternativa em que o termo é um advérbio de tempo.",
   "alternativas": [
    [
     "A",
-    "305 kg"
+    "Bem."
    ],
    [
     "B",
-    "3.050 kg"
+    "Aqui."
    ],
    [
     "C",
-    "30.500 kg"
+    "Ontem."
    ],
    [
     "D",
-    "305.000 kg"
+    "Talvez."
    ]
   ],
   "gabarito": "C",
-  "explicacao": "1 t = 1.000 kg: 30,5 × 1.000 = 30.500 kg.",
-  "explicacao_fonte": "nossa (resumo do gabarito oficial)",
-  "questoes_banca": 25362
+  "explicacao": "\"Ontem\" indica quando. \"Bem\" é modo, \"aqui\" é lugar, \"talvez\" é dúvida e \"muito\" é intensidade.",
+  "explicacao_fonte": "nossa",
+  "fonte": "autoral",
+  "questoes_banca": 25362,
+  "autoral": true
  },
  "baia-da-traicao-pb-2026": {
   "id": null,
@@ -968,37 +981,38 @@
   "url": "https://educapb.com.br/wp-content/uploads/2022/07/Motorista-D.docxOKOK.pdf"
  },
  "santa-luzia-pb-2026": {
-  "id": "266a23df-7721-5c0b-9f0e-f80592cd084d",
   "banca": "EDUCA",
-  "prova": "Pilões-PB 2023",
-  "disciplina": "Matemática e Raciocínio Lógico",
-  "enunciado": "O número de anagramas da palavra CONCURSO é igual a:",
+  "questoes_banca": 6651,
+  "id": null,
+  "prova": "Santa Teresinha-PB 2022",
+  "disciplina": "Conhecimentos Gerais",
+  "enunciado": "É um bioma brasileiro cujo nome tem origem tupi-guarani e significa \"floresta branca\", por causa dos troncos brancos da vegetação sem folhas durante a seca. Esse bioma é a:",
   "alternativas": [
    [
     "A",
-    "40320"
+    "Aposematismo."
    ],
    [
     "B",
-    "10080"
+    "Caatinga."
    ],
    [
     "C",
-    "20160"
+    "Canabismo."
    ],
    [
     "D",
-    "30240"
+    "Cerrado."
    ],
    [
     "E",
-    "5040"
+    "Mata Atlântica."
    ]
   ],
   "gabarito": "B",
-  "explicacao": "C e O se repetem: 8! ÷ (2! × 2!) = 10.080.",
-  "explicacao_fonte": "nossa (resumo do gabarito oficial)",
-  "questoes_banca": 6651
+  "explicacao": "Caatinga vem do tupi e quer dizer \"mata branca\".",
+  "explicacao_fonte": "nossa",
+  "fonte": "caderno"
  },
  "vargem-sc-2026": {
   "id": "caaa6af1-d20f-53be-ac0d-732766c01cbc",
@@ -1066,95 +1080,101 @@
   "autoral": true
  },
  "lagoa-santa-mg-2026": {
-  "id": "2456473f-b372-5830-99e2-61fc221ed4e4",
+  "id": null,
   "banca": "IBGP",
-  "prova": "Santana do Paraiso-MG 2019",
-  "disciplina": "Matemática e Raciocínio Lógico",
-  "enunciado": "O máximo divisor comum entre os números 1.800 e 360 equivale a:",
+  "prova": "autoral",
+  "disciplina": "Informática",
+  "enunciado": "Ao enviar um e-mail, qual campo permite incluir um destinatário sem que os demais vejam o endereço dele?",
   "alternativas": [
    [
     "A",
-    "5."
+    "Cco"
    ],
    [
     "B",
-    "180."
+    "Cc"
    ],
    [
     "C",
-    "360."
+    "Para"
    ],
    [
     "D",
-    "720."
-   ]
-  ],
-  "gabarito": "C",
-  "explicacao": "360 divide 1.800 (5 × 360): o MDC é 360.",
-  "explicacao_fonte": "nossa (resumo do gabarito oficial)",
-  "questoes_banca": 3804
- },
- "sao-jose-dos-pinhais-pr-2026": {
-  "id": "dfed3f32-74e4-5686-93eb-724fa1375a38",
-  "banca": "AOCP",
-  "prova": "João Pessoa-PB 2021",
-  "disciplina": "Conhecimentos Específicos",
-  "enunciado": "Qual é o osso mais longo do corpo humano?",
-  "alternativas": [
-   [
-    "A",
-    "Úmero."
-   ],
-   [
-    "B",
-    "Rádio."
-   ],
-   [
-    "C",
-    "Fíbula."
-   ],
-   [
-    "D",
-    "Tíbia."
-   ],
-   [
-    "E",
-    "Fêmur."
-   ]
-  ],
-  "gabarito": "E",
-  "explicacao": "O fêmur, na coxa, é o osso mais longo.",
-  "explicacao_fonte": "nossa (resumo do gabarito oficial)",
-  "questoes_banca": 9629
- },
- "vera-cruz-rs-2026": {
-  "id": "594b9d6f-b5f5-5667-bb54-ede4b89d92bb",
-  "banca": "Legalle",
-  "prova": "Itacurubi-RS 2023",
-  "disciplina": "Matemática e Raciocínio Lógico",
-  "enunciado": "Em um triângulo retângulo, se os catetos medem 5 cm e 12 cm, qual é a medida da hipotenusa?",
-  "alternativas": [
-   [
-    "A",
-    "13 cm."
-   ],
-   [
-    "B",
-    "17 cm."
-   ],
-   [
-    "C",
-    "25 cm."
-   ],
-   [
-    "D",
-    "30 cm."
+    "Assunto"
    ]
   ],
   "gabarito": "A",
-  "explicacao": "5² + 12² = 169, e a raiz de 169 é 13.",
-  "explicacao_fonte": "nossa (resumo do gabarito oficial)",
-  "questoes_banca": 13198
+  "explicacao": "Cco é \"com cópia oculta\": quem está ali recebe, mas não aparece para os outros. Em Cc, todos veem.",
+  "explicacao_fonte": "nossa",
+  "fonte": "autoral",
+  "questoes_banca": 3804,
+  "autoral": true
+ },
+ "sao-jose-dos-pinhais-pr-2026": {
+  "id": null,
+  "banca": "AOCP",
+  "prova": "autoral",
+  "disciplina": "Conhecimentos Gerais",
+  "enunciado": "A Lei Maria da Penha (Lei nº 11.340/2006) foi criada para:",
+  "alternativas": [
+   [
+    "A",
+    "Regular o trabalho doméstico."
+   ],
+   [
+    "B",
+    "Proteger os direitos do consumidor."
+   ],
+   [
+    "C",
+    "Garantir a aposentadoria das mulheres."
+   ],
+   [
+    "D",
+    "Regular a adoção de crianças."
+   ],
+   [
+    "E",
+    "Coibir a violência doméstica e familiar contra a mulher."
+   ]
+  ],
+  "gabarito": "E",
+  "explicacao": "A lei cria mecanismos para coibir e prevenir a violência doméstica contra a mulher.",
+  "explicacao_fonte": "nossa",
+  "fonte": "autoral",
+  "questoes_banca": 9629,
+  "autoral": true
+ },
+ "vera-cruz-rs-2026": {
+  "id": null,
+  "banca": "Legalle",
+  "prova": "autoral",
+  "disciplina": "Matemática e Raciocínio Lógico",
+  "enunciado": "Se 5 pedreiros constroem um muro em 12 dias, em quantos dias 6 pedreiros, no mesmo ritmo, constroem um muro igual?",
+  "alternativas": [
+   [
+    "A",
+    "8"
+   ],
+   [
+    "B",
+    "9"
+   ],
+   [
+    "C",
+    "10"
+   ],
+   [
+    "D",
+    "11"
+   ]
+  ],
+  "gabarito": "C",
+  "explicacao": "Mais gente, menos dias: 5 × 12 = 60 dias de trabalho, divididos por 6 = 10 dias.",
+  "explicacao_fonte": "nossa",
+  "fonte": "autoral",
+  "questoes_banca": 13198,
+  "autoral": true
  },
  "piraquara-pr-2026": {
   "id": null,
@@ -1254,66 +1274,70 @@
   "autoral": true
  },
  "tapes-rs-2026": {
-  "id": "efe5bfcc-cf15-538f-a527-244f4d447687",
+  "id": null,
   "banca": "Legalle",
-  "prova": "Cachoeirinha-RS 2021",
+  "prova": "autoral",
   "disciplina": "Língua Portuguesa",
-  "enunciado": "Quanto à grafia dos vocábulos, assinale a alternativa cuja palavra está escrita de forma INCORRETA",
+  "enunciado": "Assinale a alternativa em que a palavra “mal” ou “mau” está empregada corretamente.",
   "alternativas": [
    [
     "A",
-    "Estribilho."
+    "Ele é um mal funcionário."
    ],
    [
     "B",
-    "Regeição."
+    "Ela dormiu mau esta noite."
    ],
    [
     "C",
-    "Acessório."
+    "O mau venceu o bem."
    ],
    [
     "D",
-    "Troféus."
+    "Ele passou mal durante o trabalho."
    ],
    [
     "E",
-    "Birra."
+    "Foi um mal negócio."
    ]
   ],
-  "gabarito": "B",
-  "explicacao": "O certo é rejeição, com j.",
-  "explicacao_fonte": "nossa (resumo do gabarito oficial)",
-  "questoes_banca": 13198
+  "gabarito": "D",
+  "explicacao": "Mal é o contrário de bem, e mau é o contrário de bom. \"Passou mal\" é o contrário de \"passou bem\".",
+  "explicacao_fonte": "nossa",
+  "fonte": "autoral",
+  "questoes_banca": 13198,
+  "autoral": true
  },
  "brochier-rs-2026": {
-  "id": "247af0ad-bf75-5f13-a8f9-d6e6cb8b2c33",
+  "id": null,
   "banca": "Legalle",
-  "prova": "São Pedro do Sul-RS 2023",
+  "prova": "autoral",
   "disciplina": "Matemática e Raciocínio Lógico",
-  "enunciado": "Se um dado de 6 lados for jogado, qual a probabilidade de cair o número 3 na primeira jogada?",
+  "enunciado": "Qual é o próximo número da sequência 3, 6, 12, 24, ...?",
   "alternativas": [
    [
     "A",
-    "3 em 6."
+    "48"
    ],
    [
     "B",
-    "2 em 6."
+    "30"
    ],
    [
     "C",
-    "1 em 6."
+    "36"
    ],
    [
     "D",
-    "5 em 6."
+    "42"
    ]
   ],
-  "gabarito": "C",
-  "explicacao": "Uma face favorável em seis: 1 em 6.",
-  "explicacao_fonte": "nossa (resumo do gabarito oficial)",
-  "questoes_banca": 13198
+  "gabarito": "A",
+  "explicacao": "Cada número é o dobro do anterior: 24 × 2 = 48.",
+  "explicacao_fonte": "nossa",
+  "fonte": "autoral",
+  "questoes_banca": 13198,
+  "autoral": true
  },
  "barra-do-garcas-mt-2026": {
   "id": null,
@@ -1347,62 +1371,66 @@
   "autoral": true
  },
  "guiratinga-mt-2026": {
-  "id": "b799c67f-44b3-590b-9410-84b8754440ed",
+  "id": null,
   "banca": "Selecon",
-  "prova": "Lucas do Rio Verde-MT 2021",
+  "prova": "autoral",
   "disciplina": "Matemática e Raciocínio Lógico",
-  "enunciado": "Ana é 15 anos mais velha do que Cláudia. Daqui a 8 anos, a diferença entre as idades de Ana e Cláudia, em anos, será igual a:",
+  "enunciado": "O mínimo múltiplo comum (MMC) entre 8 e 12 é:",
   "alternativas": [
    [
     "A",
-    "23"
+    "4"
    ],
    [
     "B",
-    "15"
+    "16"
    ],
    [
     "C",
-    "8"
+    "24"
    ],
    [
     "D",
-    "7"
-   ]
-  ],
-  "gabarito": "B",
-  "explicacao": "A diferença de idade não muda: 15 anos.",
-  "explicacao_fonte": "nossa (resumo do gabarito oficial)",
-  "questoes_banca": 20988
- },
- "lucas-do-rio-verde-mt-2026": {
-  "id": "9e818d2e-5c53-560e-9e72-6889af308ddd",
-  "banca": "Selecon",
-  "prova": "Porto dos Gaúchos-MT 2026",
-  "disciplina": "Conhecimentos Gerais",
-  "enunciado": "Um processo que consiste no combate às pragas por meio de seus inimigos naturais, predadores ou parasitas é intitulado:",
-  "alternativas": [
-   [
-    "A",
-    "dedetização"
-   ],
-   [
-    "B",
-    "fertilização"
-   ],
-   [
-    "C",
-    "controle biológico"
-   ],
-   [
-    "D",
-    "queima controlada"
+    "48"
    ]
   ],
   "gabarito": "C",
-  "explicacao": "Inimigo natural contra praga: controle biológico.",
-  "explicacao_fonte": "nossa (resumo do gabarito oficial)",
-  "questoes_banca": 20988
+  "explicacao": "Múltiplos de 12: 12, 24... O 24 é o primeiro que também divide por 8.",
+  "explicacao_fonte": "nossa",
+  "fonte": "autoral",
+  "questoes_banca": 20988,
+  "autoral": true
+ },
+ "lucas-do-rio-verde-mt-2026": {
+  "id": null,
+  "banca": "Selecon",
+  "prova": "autoral",
+  "disciplina": "Língua Portuguesa",
+  "enunciado": "Assinale a alternativa em que todas as palavras estão escritas corretamente.",
+  "alternativas": [
+   [
+    "A",
+    "Excessão, paralisar, beleza."
+   ],
+   [
+    "B",
+    "Exceção, paralisar, beleza."
+   ],
+   [
+    "C",
+    "Exceção, paralizar, beleza."
+   ],
+   [
+    "D",
+    "Exceção, paralisar, belesa."
+   ]
+  ],
+  "gabarito": "B",
+  "explicacao": "Exceção tem xc e ç. Paralisar vem de paralisia, com S. Beleza leva Z porque vem do adjetivo belo.",
+  "explicacao_fonte": "nossa",
+  "fonte": "autoral",
+  "questoes_banca": 20988,
+  "autoral": true
  },
  "senges-pr-2026": {
   "id": null,
@@ -1436,32 +1464,34 @@
   "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/146587/instituto-unifil-2026-prefeitura-de-centenario-do-sul-pr-professor-prova.pdf"
  },
  "tijucas-sc-2026": {
-  "id": "75e4d00f-0a10-5abb-a3cb-a06e2481fbf9",
+  "id": null,
   "banca": "Univali",
-  "prova": "Itajaí-SC 2021",
-  "disciplina": "Matemática e Raciocínio Lógico",
-  "enunciado": "Um retângulo de área 30 m² tem um lado exatamente 1 metro maior que o outro. Neste caso o perímetro deste retângulo será:",
+  "prova": "autoral",
+  "disciplina": "Conhecimentos Gerais",
+  "enunciado": "A capital do estado que tem o Paraná ao sul e o Rio de Janeiro a leste é:",
   "alternativas": [
    [
     "A",
-    "22 m"
+    "Belo Horizonte."
    ],
    [
     "B",
-    "20 m"
+    "Curitiba."
    ],
    [
     "C",
-    "15 m"
+    "Florianópolis."
    ],
    [
     "D",
-    "12 m"
+    "São Paulo."
    ]
   ],
-  "gabarito": "A",
-  "explicacao": "Lados de 5 e 6 m: 2 × (5 + 6) = 22 m.",
-  "explicacao_fonte": "nossa (resumo do gabarito oficial)",
-  "questoes_banca": 6069
+  "gabarito": "D",
+  "explicacao": "O estado é São Paulo, com o Paraná ao sul e o Rio de Janeiro a leste. A capital tem o mesmo nome.",
+  "explicacao_fonte": "nossa",
+  "fonte": "autoral",
+  "questoes_banca": 6069,
+  "autoral": true
  }
 }
