@@ -13,7 +13,7 @@ import { criarVideo } from '../Video';
 import { ANO, Bokeh, CHAMPANHE, Explosao, MarDeBolas, Ouro, Peca3D, Placar, Poeira, Raios, Tag3D, TituloAno } from '../mundos/fimdeano';
 import { chicote, continua, glitch, luzQuente } from '../mundos/kit';
 import { PILOTO } from './piloto';
-import { GRUPO_IA } from './grupoIA';
+import { fimDoDialogo, GRUPO_IA } from './grupoIA';
 import { Assinatura, BarraMarca, Camera, JA, reais, useE, type DadosAnuncio } from './anuncio12';
 import { BotaoSite, FundoMarca } from '../mundos/marca';
 import { Aviso, cabe, DadosCtx, dm, fraseOferta, Legenda, q, useD, type Legendas } from './molde';
@@ -177,7 +177,17 @@ export const ANUNCIOS: Record<string, Tipo> = {
 };
 
 // Formato do piloto de Sengés (27/12): logo do Fuse Aprova no topo o vídeo todo e a assinatura de ~2 s no fim ('marca').
-export const linhaAnuncio = (p: PropsAnuncio): Linha => montarLinha(p.narracao, ANUNCIOS[p.tipo].ordem, {}, p.tipo === 'mega', ANUNCIOS[p.tipo].sobra);
+export const linhaAnuncio = (p: PropsAnuncio): Linha => {
+  const { ordem, sobra } = ANUNCIOS[p.tipo];
+  const monta = (s: Record<string, number>) => montarLinha(p.narracao, ordem, {}, p.tipo === 'mega', s);
+  const linha = monta(sobra);
+  const pal = p.tipo.startsWith('grupo-') ? (p.dados.apresentador as { palavras?: [string, number][] } | undefined)?.palavras : undefined;
+  const fim = pal ? fimDoDialogo(pal) : null;
+  if (fim === null) return linha;
+  // diálogo curto acaba no "link": a cena segura até o convite chegar e ser tocado, e só então troca
+  const falta = linha.cenas[0].falas[0].ini + fim - linha.cenas[1].inicio;
+  return falta > 0 ? monta({ ...sobra, gancho: (sobra.gancho ?? 0) + falta }) : linha;
+};
 
 export const VideoAnuncio: React.FC<PropsAnuncio> = (p) => {
   const V = React.useMemo(() => {

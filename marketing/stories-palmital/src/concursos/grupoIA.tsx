@@ -206,7 +206,58 @@ const FechoParoquia: React.FC<PropsCena> = ({ falas }) => {
 // última mensagem; nunca fica parado esperando a fala. Índices = palavras do diálogo (legendas.json): 21 "É o grupo…",
 // 27 "Todo dia", 30 "chega", 33 "da", 36 "às 20h", 39 "resposta", 41 "Nossa", 44 "Me manda", 48 "Mando", 50 "A prova".
 const ANTES = 6;
+// Os índices acima só valem para o diálogo longo (Sengés). No curto (15 s, desde 21/12) cada entrada segue a palavra falada:
+// índice que não existe cai no tempo zero e o convite piscava no começo do vídeo (dono, 21/12).
+const CONVITE = 12;  // quadros entre a palavra "link" e a chegada do convite
+const TOQUE = 30;  // do convite chegar até o dedo tocar
+const LEITURA = 24;  // do toque até a cena trocar
+const limpa = (s: string) => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]/g, '');
+type Marcos = { entra: number; bomDia: number; enquete: number; marquei: number; resposta: number; acertei: number; sai: number; entra2: number; pede: number; convite: number; toque: number; sai2: number; prova: number; graca: number; some: number };
+
+/** Quadro de cada entrada, a partir das palavras do diálogo. `t(i)`: quadro em que a palavra i é falada. */
+export const marcosGrupo = (palavras: string[], t: (i: number) => number): Marcos => {
+  const ws = palavras.map(limpa);
+  const w = (i: number) => t(i) - ANTES;  // aparece um pouco antes da palavra, nunca depois
+  if (ws.includes('mando')) {
+    return { entra: w(21), bomDia: w(27), enquete: w(30), marquei: w(33), resposta: w(36), acertei: w(39), sai: w(39) + 26, entra2: w(44) - 4, pede: w(44), convite: w(48), toque: t(49) + 4, sai2: t(50) - 4, prova: w(52), graca: w(55), some: Infinity };
+  }
+  const ache = (palavra: string, desde: number) => {
+    const i = ws.indexOf(palavra, desde);
+    if (i < 0) throw new Error(`diálogo do grupo sem a palavra "${palavra}": ${palavras.join(' ')}`);
+    return i;
+  };
+  const todo = ache('todo', 0);
+  const questao = ache('questao', todo);
+  const noite = ache('noite', questao);
+  const comentada = ache('comentada', noite);
+  const fuse = ache('fuse', comentada);
+  const me = ache('me', fuse);
+  const convite = t(ache('link', me)) + CONVITE;
+  return {
+    entra: w(todo) - 4, bomDia: w(todo + 1), enquete: w(questao), marquei: w(noite - 2), resposta: w(noite), acertei: w(comentada), sai: w(fuse - 2) - 2,
+    entra2: w(me) - 4, pede: w(me) + 4, convite, toque: convite + TOQUE, sai2: Infinity,
+    prova: w(fuse - 2) + 2, graca: w(fuse + 1), some: w(me) - 4,
+  };
+};
+/** Quadro (contado do início da fala) até onde a cena do diálogo curto precisa ir para o convite ser lido e tocado. */
+export const fimDoDialogo = (pal: [string, number][]): number | null => {
+  const ws = pal.map((p) => p[0]);
+  if (ws.map(limpa).includes('mando')) return null;
+  return marcosGrupo(ws, (i) => Math.round(pal[i][1] * 30)).toque + LEITURA;
+};
 type Msg = { em: number; lado: 'e' | 'd' | 'meio'; h: number; quem?: string; hora?: string; c: React.ReactNode };
+
+/** Altura do balão pelo texto (letra de 16,5 px, 220 px úteis, umas 26 letras por linha): com altura fixa, a mensagem de
+ *  duas linhas ficava por baixo da seguinte. */
+const altura = (texto: string, quem = false) => {
+  let linhas = 1;
+  let n = 0;
+  for (const w of texto.split(' ')) {
+    if (n && n + 1 + w.length > 26) { linhas++; n = w.length; } else n += (n ? 1 : 0) + w.length;
+  }
+  return 28 + (quem ? 18 : 0) + Math.ceil(linhas * 21.2);
+};
+const comAltura = (ms: Msg[]): Msg[] => ms.map((m) => (m.lado !== 'meio' && typeof m.c === 'string' ? { ...m, h: altura(m.c, !!m.quem) } : m));
 
 /** O celular realista entra rápido de baixo (mola firme, giro e rastro), fica no ar e sai caindo com desfoque. */
 const CelularZap: React.FC<{ de: number; ate: number; tela: React.ReactNode; giro: number }> = ({ de, ate, tela, giro }) => {
@@ -214,7 +265,7 @@ const CelularZap: React.FC<{ de: number; ate: number; tela: React.ReactNode; gir
   const { fps } = useVideoConfig();
   if (f < de - 1 || f > ate + 10) return null;
   const m = mola(f, fps, de, { damping: 15, stiffness: 210 });
-  const s = interpolate(f, [ate, ate + 9], [0, 1], { ...CLAMP, easing: Easing.bezier(0.5, 0, 0.75, 0) });
+  const s = ate === Infinity ? 0 : interpolate(f, [ate, ate + 9], [0, 1], { ...CLAMP, easing: Easing.bezier(0.5, 0, 0.75, 0) });
   const fundo = Math.min(1, m * 1.6) * (1 - s);
   const rastro = Math.abs(1 - m) * 22 + s * 18;
   return (
@@ -224,7 +275,7 @@ const CelularZap: React.FC<{ de: number; ate: number; tela: React.ReactNode; gir
         <Celular modelo="cel-frente" x={540} y={800} largura={660} em={-999} giro={giro} sombra="rgba(0,0,0,0.6)" telas={[{ em: -999, conteudo: tela }]} />
       </AbsoluteFill>
       <Efeito nome="whoosh" em={de - 3} volume={0.32} />
-      <Efeito nome="whoosh" em={ate - 1} volume={0.22} />
+      {ate < Infinity && <Efeito nome="whoosh" em={ate - 1} volume={0.22} />}
     </AbsoluteFill>
   );
 };
@@ -287,8 +338,9 @@ const Convite: React.FC<{ toque: number }> = ({ toque }) => {
       <div style={{ display: 'flex', gap: 8, alignItems: 'center', padding: 7, borderRadius: 8, background: 'rgba(0,0,0,0.05)' }}>
         <IconeZap t={46} />
         <div>
-          <div style={{ fontSize: 14.5, fontWeight: 800 }}>Fuse Aprova · {d.cidade}</div>
-          <div style={{ fontSize: 11.5, color: '#667781' }}>Convite para grupo do WhatsApp</div>
+          <div style={{ fontSize: 14.5, fontWeight: 800, whiteSpace: 'nowrap' }}>Fuse Aprova</div>
+          <div style={{ fontSize: d.cidade.length > 16 ? 11.5 : 14, fontWeight: 800, whiteSpace: 'nowrap' }}>{d.cidade}</div>
+          <div style={{ fontSize: 11.5, color: '#667781', whiteSpace: 'nowrap' }}>Convite para grupo</div>
         </div>
       </div>
       <div style={{ position: 'relative', marginTop: 7, padding: '7px 0', borderRadius: 8, background: VERDE, color: '#fff', fontSize: 15, fontWeight: 800, textAlign: 'center', transform: `scale(${pulso})` }}>
@@ -304,9 +356,10 @@ const Avatar: React.FC<{ letra?: string }> = ({ letra }) => (letra ? <div style=
 const meioGrupo = (giro: number): React.FC<{ t: (i: number) => number }> => ({ t }) => {
   const d = useD();
   const qq = useQ();
-  const w = (i: number) => t(i) - ANTES;  // aparece um pouco antes da palavra, nunca depois
+  const f = useCurrentFrame();
+  const mk = marcosGrupo(((d as DadosAnuncio).apresentador as unknown as { palavras: [string, number][] }).palavras.map((p) => p[0]), t);
   const ja = -999;  // já está na tela quando o celular entra
-  const grupo: Msg[] = [
+  const grupo: Msg[] = comAltura([
     { em: ja, lado: 'meio', h: 24, c: 'ONTEM' },
     { em: ja, lado: 'e', h: 62, quem: 'Fuse Aprova', hora: '08:00', c: qq.autoral ? '☀️ Questão do dia' : `☀️ Questão do dia da ${qq.banca}` },
     { em: ja, lado: 'd', h: 44, hora: '08:20 ✓✓', c: 'Marquei a B 🤞' },
@@ -314,31 +367,35 @@ const meioGrupo = (giro: number): React.FC<{ t: (i: number) => number }> => ({ t
     { em: ja, lado: 'd', h: 44, hora: '20:02 ✓✓', c: 'Errei essa 😅' },
     { em: ja, lado: 'meio', h: 24, c: 'HOJE' },
     { em: ja, lado: 'e', h: 62, quem: 'Fuse Aprova', hora: '07:58', c: `📚 Bom dia, grupo de ${d.cidade}!` },
-    { em: w(27), lado: 'e', h: 62, quem: 'Fuse Aprova', hora: '08:00', c: qq.autoral ? '☀️ Bom dia! Questão do dia' : `☀️ Bom dia! Questão do dia da ${qq.banca}` },
-    { em: w(30), lado: 'e', h: 150, quem: 'Enquete', hora: '08:00', c: (
+    { em: mk.bomDia, lado: 'e', h: 62, quem: 'Fuse Aprova', hora: '08:00', c: qq.autoral ? '☀️ Bom dia! Questão do dia' : `☀️ Bom dia! Questão do dia da ${qq.banca}` },
+    { em: mk.enquete, lado: 'e', h: qq.enunciado.length > 24 ? 158 : 137, quem: 'Enquete', hora: '08:00', c: (
       <>
         <div style={{ fontWeight: 700, display: '-webkit-box', WebkitLineClamp: 2, WebkitBoxOrient: 'vertical', overflow: 'hidden' }}>{qq.enunciado}</div>
         {qq.alternativas.slice(0, 3).map(([l, x]) => <div key={l} style={{ fontSize: 14.5, marginTop: 3, whiteSpace: 'nowrap', overflow: 'hidden', textOverflow: 'ellipsis', maxWidth: 210 }}>◯ {l}) {x}</div>)}
       </>
     ) },
-    { em: w(33), lado: 'd', h: 44, hora: '08:12 ✓✓', c: 'Marquei! 🙋‍♀️' },
-    { em: w(36), lado: 'e', h: 62, quem: 'Fuse Aprova', hora: '20:00', c: 'Resposta comentada ✅' },
-    { em: w(39), lado: 'd', h: 44, hora: '20:03 ✓✓', c: 'Acertei! 🎉' },
-  ];
-  const link: Msg[] = [
+    { em: mk.marquei, lado: 'd', h: 44, hora: '08:12 ✓✓', c: 'Marquei! 🙋‍♀️' },
+    { em: mk.resposta, lado: 'e', h: 62, quem: 'Fuse Aprova', hora: '20:00', c: 'Resposta comentada ✅' },
+    { em: mk.acertei, lado: 'd', h: 44, hora: '20:03 ✓✓', c: 'Acertei! 🎉' },
+  ]);
+  const link: Msg[] = comAltura([
     { em: ja, lado: 'meio', h: 24, c: 'HOJE' },
     { em: ja, lado: 'e', h: 62, hora: '19:52', c: 'Vou fazer o concurso da prefeitura 🙏' },
     { em: ja, lado: 'd', h: 62, hora: '20:05 ✓✓', c: 'Eu também! Tô estudando todo dia 💪' },
     { em: ja, lado: 'd', h: 44, hora: '20:09 ✓✓', c: `Viu o grupo de ${d.cidade}? 👀` },
-    { em: w(44), lado: 'e', h: 44, hora: '20:10', c: 'Me manda o link? 🙏' },
-    { em: w(48), lado: 'd', h: 112, hora: '20:10 ✓✓', c: <Convite toque={t(49) + 4} /> },
-  ];
+    { em: mk.pede, lado: 'e', h: 44, hora: '20:10', c: 'Me manda o link? 🙏' },
+    { em: mk.convite, lado: 'd', h: 146, hora: '20:10 ✓✓', c: <Convite toque={mk.toque} /> },
+  ]);
   return (
     <>
-      <CelularZap de={w(21)} ate={w(39) + 26} giro={giro} tela={<TelaZap titulo="Fuse Aprova" sub={`grupo de ${d.cidade} · de graça`} foto={<Avatar />} msgs={grupo} />} />
-      <CelularZap de={w(44) - 4} ate={t(50) - 4} giro={-giro} tela={<TelaZap titulo="Amiga" sub="online" foto={<Avatar letra="A" />} msgs={link} />} />
-      <Etiqueta icone="icone_calendario" texto={`Prova ${d.prova.slice(8, 10)}/${d.prova.slice(5, 7)}`} em={w(52)} x={40} y={200} largura={400} letra={40} de="esquerda" />
-      <Etiqueta icone="icone_acerto" texto="Grupo de graça" em={w(55)} x={640} y={200} largura={400} letra={40} />
+      <CelularZap de={mk.entra} ate={mk.sai} giro={giro} tela={<TelaZap titulo="Fuse Aprova" sub={`grupo de ${d.cidade} · de graça`} foto={<Avatar />} msgs={grupo} />} />
+      <CelularZap de={mk.entra2} ate={mk.sai2} giro={-giro} tela={<TelaZap titulo="Amiga" sub="online" foto={<Avatar letra="A" />} msgs={link} />} />
+      {f < mk.some && (
+        <>
+          <Etiqueta icone="icone_calendario" texto={`Prova ${d.prova.slice(8, 10)}/${d.prova.slice(5, 7)}`} em={mk.prova} x={40} y={200} largura={400} letra={40} de="esquerda" />
+          <Etiqueta icone="icone_acerto" texto="Grupo de graça" em={mk.graca} x={640} y={200} largura={400} letra={40} />
+        </>
+      )}
     </>
   );
 };
