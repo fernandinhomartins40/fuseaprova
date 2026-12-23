@@ -8,3 +8,5 @@ __pycache__/
 # Capturas do app para os vídeos de resposta do grupo (127 MB): refazer com e2e/_cap.cjs + scripts/respdia.py dados.
 public/img/respdia/
 public/video/apresentador/
+# Voz e trilha da Apostila Certa: refazer com scripts/apostila_voz.py e apostila_trilha.py.
+public-apostila/audio/

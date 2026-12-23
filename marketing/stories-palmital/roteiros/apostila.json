@@ -1,0 +1,38 @@
+{
+  "voz": "4J31DrhygVjvFsoj7BsM",
+  "nomeVoz": "Eduardo sulista",
+  "modelo": "eleven_v4",
+  "semente": 97,
+  "sementes": {},
+  "ajustes": { "stability": 0.45, "similarity_boost": 0.8, "use_speaker_boost": true, "speed": 1.08 },
+  "pronuncia": { "R$ 97": "Noventa e sete reais", "Pix": "Pix" },
+  "videos": {
+    "a1": {
+      "preco": "Noventa e sete reais, uma vez só.",
+      "produto": "É o preço da Apostila Certa, a apostila online pra você passar no concurso da Prefeitura de Palmital.",
+      "cargo": "Você escolhe o seu cargo, e ela abre só as matérias que o edital pede.",
+      "aula": "Cada matéria começa com uma aula curta. Logo depois vem a questão, com a resposta explicada na hora.",
+      "acesso": "Estude no celular ou no computador, sem mensalidade e sem baixar nada.",
+      "oferta": "São noventa e sete reais à vista no Pix, ou em até três vezes sem juros no cartão.",
+      "fecho": "Apostila Certa. Toca no botão e começa hoje."
+    },
+    "a2": {
+      "muro": "São quarenta e nove cargos no concurso da Prefeitura de Palmital. E cada um tem a sua própria lista de matérias.",
+      "pilha": "Numa apostila genérica vem tudo misturado, até o que não cai pra você.",
+      "escolhe": "Na Apostila Certa, você escolhe o seu cargo, e ficam só as matérias do seu edital.",
+      "aula": "Aula curta, questão e a resposta explicada na hora.",
+      "data": "A prova é dia vinte e um de fevereiro. Dá tempo de estudar o que cai.",
+      "oferta": "São noventa e sete reais à vista no Pix, ou em até três vezes sem juros no cartão.",
+      "fecho": "É a apostila online pra você passar no concurso de Palmital. Toca no botão e começa hoje."
+    },
+    "a3": {
+      "pergunta": "Falta dois dias, ou faltam dois dias?",
+      "resposta": "Faltam. São dois dias que faltam. Sujeito no plural, verbo no plural.",
+      "produto": "Pronto: você acabou de ter uma aula da Apostila Certa.",
+      "ciclo": "É assim em todas as matérias do seu cargo: ela ensina, pergunta, e explica a resposta na hora.",
+      "revisa": "Errou? Fica marcado, pra você voltar e revisar antes da prova da Prefeitura de Palmital.",
+      "oferta": "São noventa e sete reais à vista no Pix, ou em até três vezes sem juros no cartão.",
+      "fecho": "Apostila Certa, pra você passar no concurso de Palmital. Toca no botão e começa hoje."
+    }
+  }
+}
