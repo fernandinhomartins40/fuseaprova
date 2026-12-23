@@ -913,3 +913,7 @@ Decisão do dono: um cargo com 200 ou mais questões da profissão, nenhuma de o
 ## D88: Palmital fica em R$ 197 até a prova (20/12/2026, decisão do dono)
 
 O dono decidiu manter Palmital em R$ 197 até a prova (21/02/2027), sem subir para R$ 297 e sem baixar. A divulgação não fala mais em "depois vai para R$ 297" no caso de Palmital. No sistema não muda nada: Palmital não tem preço próprio e segue o preço global (`PRICE_CENTS=19700`), sem promoção com data. Os outros concursos seguem a escada da D85 (R$ 197 até a data do calendário, depois R$ 297).
+
+## D89: apostila online no cartão em até 3x sem juros (23/12/2026, decisão do dono)
+
+A Apostila Certa (R$ 97) aceita, além do Pix, o cartão em 1 a 3 parcelas sem juros, como dizem os anúncios de Palmital. `POST /apostila/cartao` cria o parcelamento no Asaas e devolve a página dele, onde o aluno digita o cartão; o webhook libera como no Pix. O que for pago primeiro cancela a outra cobrança. A taxa do Asaas fica com o dono. Vale só para a apostila: os pacotes de simulados seguem no Pix.

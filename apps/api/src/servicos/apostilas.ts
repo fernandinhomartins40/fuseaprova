@@ -5,7 +5,7 @@
  * 2ª marca: a apostila online (`produto = 'apostila_online'`) usa o mesmo Pix, com o preço da
  * configuração `preco_apostila_online` (editável no superadmin; padrão R$ 97).
  */
-import { and, count, desc, eq, gte } from 'drizzle-orm';
+import { and, count, desc, eq, gte, isNotNull, isNull } from 'drizzle-orm';
 import { schema } from '@fuse/db';
 import { centavosParaReais, diaSP, MS_DIA, MS_HORA, ocultarCpf, somarDias } from '@fuse/shared';
 import {
@@ -23,10 +23,11 @@ import {
   type ProdutoExtraApostila,
   type ApostilasPixResposta,
   type ApostilasStatusResposta,
+  type CartaoResposta,
 } from '@fuse/shared/api';
 import type { Deps, Usuario } from '../contexto.js';
 import { ErroHttp, falha } from '../http/erros.js';
-import { lerDataAsaas } from '../integracoes/asaas.js';
+import { lerDataAsaas, removerCobrancaAsaas } from '../integracoes/asaas.js';
 import { confirmarPagamento, umPorAluno, type Pedido } from './pagamento.js';
 import { iso, isoOuNull, type Db } from '../util.js';
 
@@ -75,6 +76,21 @@ export async function comprouApostilas(db: Db, usuarioId: string, produto: Produ
   return p !== undefined;
 }
 
+/** O cliente do aluno no Asaas; cria na primeira compra. Na 2ª marca, sem os avisos do Asaas. */
+async function clienteAsaas({ db, asaas }: Deps, u: Usuario, produto: ProdutoApostila): Promise<string> {
+  if (u.asaasCustomerId) return u.asaasCustomerId;
+  const c = await asaas.criarCliente({
+    name: u.nome,
+    cpfCnpj: u.cpf!,
+    email: u.email,
+    mobilePhone: u.celular!,
+    externalReference: referenciaExterna(u.id),
+    ...(produto !== 'apostilas' ? { notificationDisabled: true } : {}),
+  });
+  await db.update(usuarios).set({ asaasCustomerId: c.id }).where(eq(usuarios.id, u.id));
+  return c.id;
+}
+
 /**
  * POST /apostilas/pix: reaproveita o Pix pendente não expirado das apostilas; senão cria no Asaas.
  * Mesma fila por aluno do Pix do concurso (dois cliques não geram duas cobranças).
@@ -98,7 +114,7 @@ export async function gerarPixApostilas(
     const [pendente] = await db
       .select()
       .from(pedidos)
-      .where(and(eq(pedidos.usuarioId, u.id), eq(pedidos.produto, produto), eq(pedidos.status, 'pendente')))
+      .where(and(eq(pedidos.usuarioId, u.id), eq(pedidos.produto, produto), eq(pedidos.status, 'pendente'), isNull(pedidos.parcelas)))
       .orderBy(desc(pedidos.criadoEm))
       .limit(1);
     if (
@@ -130,19 +146,7 @@ export async function gerarPixApostilas(
 
     const ref = referenciaExterna(u.id);
     try {
-      let customerId = u.asaasCustomerId;
-      if (!customerId) {
-        const c = await asaas.criarCliente({
-          name: u.nome,
-          cpfCnpj: u.cpf,
-          email: u.email,
-          mobilePhone: u.celular,
-          externalReference: ref,
-          ...(produto !== 'apostilas' ? { notificationDisabled: true } : {}),
-        });
-        customerId = c.id;
-        await db.update(usuarios).set({ asaasCustomerId: customerId }).where(eq(usuarios.id, u.id));
-      }
+      const customerId = await clienteAsaas(deps, u, produto);
       const cobranca = await asaas.criarCobranca({
         customer: customerId,
         billingType: 'PIX',
@@ -183,6 +187,93 @@ export async function gerarPixApostilas(
     }
   });
   if (!resultado) throw falha('pix_indisponivel');
+  return resultado;
+}
+
+const TEXTO_CARTAO_ERRO = 'Não foi possível abrir o pagamento no cartão agora. Tente de novo em alguns minutos ou pague com Pix.';
+
+/**
+ * POST /apostila/cartao (D89): a apostila online no cartão em até 3x sem juros, na página do Asaas.
+ * O Pix pendente segue aberto; o que for pago primeiro cancela o outro (confirmarPagamento).
+ */
+export async function gerarCartaoApostila(deps: Deps, usuario: Usuario, agora: Date, parcelas: number): Promise<CartaoResposta> {
+  const { db, asaas } = deps;
+  const produto = 'apostila_online' as const;
+  const preco = await precoDoProduto(db, produto);
+  const resultado = await umPorAluno(usuario.id, async () => {
+    const [u] = await db.select().from(usuarios).where(eq(usuarios.id, usuario.id));
+    if (!u) throw falha('nao_autenticado');
+    if (await comprouApostilas(db, u.id, produto)) throw falha('conflito', 'Sua apostila já está liberada.');
+    const [pendente] = await db
+      .select()
+      .from(pedidos)
+      .where(and(eq(pedidos.usuarioId, u.id), eq(pedidos.produto, produto), eq(pedidos.status, 'pendente'), isNotNull(pedidos.parcelas)))
+      .orderBy(desc(pedidos.criadoEm))
+      .limit(1);
+    if (
+      pendente?.cartaoUrl &&
+      pendente.parcelas === parcelas &&
+      pendente.valorCentavos === preco &&
+      (!pendente.pixExpiraEm || pendente.pixExpiraEm > agora)
+    ) {
+      return { pedidoId: pendente.id, valorCentavos: preco, parcelas, url: pendente.cartaoUrl };
+    }
+    if (pendente) {
+      // Só um pedido AINDA pendente vira vencido: se o webhook pagou no meio, ele continua pago.
+      const substituido = await db
+        .update(pedidos)
+        .set({ status: 'vencido' })
+        .where(and(eq(pedidos.id, pendente.id), eq(pedidos.status, 'pendente')))
+        .returning({ id: pedidos.id });
+      if (substituido.length !== 1) throw falha('conflito', 'Este pagamento acabou de ser confirmado. Atualize a página.');
+      if (pendente.asaasPaymentId) {
+        await removerCobrancaAsaas(asaas, pendente.asaasPaymentId, pendente.parcelas).catch((e: Error) => {
+          deps.log.warn({ pedidoId: pendente.id, erro: e.message }, 'cartão da apostila substituído não foi removido no asaas');
+        });
+        // Pago enquanto saía do Asaas (o webhook chegou no meio): não gera outra cobrança.
+        const [agoraPedido] = await db.select({ status: pedidos.status }).from(pedidos).where(eq(pedidos.id, pendente.id));
+        if (agoraPedido?.status === 'pago') throw falha('conflito', 'Este pagamento acabou de ser confirmado. Atualize a página.');
+      }
+    }
+    if (!u.cpf || !u.celular) throw falha('pix_indisponivel', TEXTO_CARTAO_ERRO);
+    try {
+      const customerId = await clienteAsaas(deps, u, produto);
+      const dueDate = somarDias(diaSP(agora), 1);
+      const total = centavosParaReais(preco);
+      const cobranca = await asaas.criarCobranca({
+        customer: customerId,
+        billingType: 'CREDIT_CARD',
+        ...(parcelas > 1 ? { installmentCount: parcelas, totalValue: total } : { value: total }),
+        dueDate,
+        description: descricaoCobrancaApostilaOnline(),
+        externalReference: referenciaExterna(u.id),
+      });
+      if (!cobranca.invoiceUrl) throw new Error('Asaas não devolveu o invoiceUrl.');
+      const [p] = await db
+        .insert(pedidos)
+        .values({
+          usuarioId: u.id,
+          concursoId: null,
+          produto,
+          asaasCustomerId: customerId,
+          asaasPaymentId: cobranca.id,
+          valorCentavos: preco,
+          status: 'pendente',
+          parcelas,
+          cartaoUrl: cobranca.invoiceUrl,
+          pixExpiraEm: lerDataAsaas(dueDate),
+          criadoEm: agora,
+        })
+        .returning();
+      deps.log.info({ pedidoId: p!.id, usuarioId: u.id, parcelas }, 'cartão da apostila gerado');
+      return { pedidoId: p!.id, valorCentavos: preco, parcelas, url: cobranca.invoiceUrl };
+    } catch (e) {
+      if (e instanceof ErroHttp) throw e;
+      deps.log.error({ usuarioId: u.id, erro: (e as Error).message }, 'falha ao gerar cartão da apostila');
+      return null;
+    }
+  });
+  if (!resultado) throw falha('pix_indisponivel', TEXTO_CARTAO_ERRO);
   return resultado;
 }
 

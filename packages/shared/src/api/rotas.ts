@@ -434,6 +434,15 @@ export const ROTAS = {
     resposta: apo.ApostilasPixResposta,
     limite: { max: 10, janelaMs: HORA, por: 'usuario' },
   }),
+  apostilaCartao: rota({
+    metodo: 'POST',
+    caminho: '/apostila/cartao',
+    guarda: 'apostila_login',
+    descricao: 'D89: apostila online no cartão em até 3x sem juros (página do Asaas).',
+    corpo: apon.ApostilaCartaoEntrada,
+    resposta: pag.CartaoResposta,
+    limite: { max: 10, janelaMs: HORA, por: 'usuario' },
+  }),
   apostilaStatus: rota({
     metodo: 'GET',
     caminho: '/apostila/status',

@@ -43,9 +43,21 @@ describe('acesso e pagamento', () => {
   it('sem pagamento, a lista de matérias leva ao Pix', async () => {
     entrar();
     montar('/materias');
-    expect(await screen.findByRole('heading', { name: 'Pagamento por Pix' })).toBeInTheDocument();
+    expect(await screen.findByRole('heading', { name: 'Pagamento' })).toBeInTheDocument();
     expect(await screen.findByAltText(/QR code do Pix/)).toBeInTheDocument();
     expect(screen.getByLabelText('Pix copia e cola')).toHaveDisplayValue(/br\.gov\.bcb\.pix/);
+  });
+
+  it('o cartão abre a página do Asaas nas parcelas escolhidas', async () => {
+    entrar();
+    const aba = { location: { href: '' }, close: vi.fn() };
+    const abrir = vi.spyOn(window, 'open').mockReturnValue(aba as unknown as Window);
+    montar('/pagamento');
+    const parcelas = await screen.findByLabelText('Parcelas');
+    expect(parcelas).toHaveDisplayValue(/3x de R\$\s32,34 sem juros/);
+    await userEvent.click(screen.getByRole('button', { name: 'Pagar no cartão' }));
+    await waitFor(() => expect(aba.location.href).toBe('https://www.asaas.com/i/mock'));
+    abrir.mockRestore();
   });
 
   it('sem login, a lista leva à tela de entrar', async () => {
@@ -166,7 +178,7 @@ describe('senha e conta', () => {
     await userEvent.type(await screen.findByLabelText('Nova senha'), 'nova-senha-456');
     await userEvent.type(screen.getByLabelText('Confirmar senha'), 'nova-senha-456');
     await userEvent.click(screen.getByRole('button', { name: 'Salvar e entrar' }));
-    expect(await screen.findByRole('heading', { name: 'Pagamento por Pix' })).toBeInTheDocument();
+    expect(await screen.findByRole('heading', { name: 'Pagamento' })).toBeInTheDocument();
   });
 
   it('minha conta: troca a senha e confere a atual', async () => {

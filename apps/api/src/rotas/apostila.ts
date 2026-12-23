@@ -17,7 +17,7 @@ import { limparCookieSessao } from '../http/cookies.js';
 import { ehViolacaoUnica, falha } from '../http/erros.js';
 import type { Registrador } from '../http/registrar.js';
 import { emailApostilaBoasVindas, emailApostilaRecuperacao } from '../integracoes/emailApostila.js';
-import { comprouApostilas, gerarPixApostilas, statusApostilas } from '../servicos/apostilas.js';
+import { comprouApostilas, gerarCartaoApostila, gerarPixApostilas, statusApostilas } from '../servicos/apostilas.js';
 import {
   apostilaMe,
   cargosDaApostila,
@@ -194,6 +194,8 @@ export function rotasApostilaOnline(r: Registrador): void {
   r.rota('apostilaCargos', async ({ deps }) => ({ cargos: await cargosDaApostila(deps.db) }));
 
   r.rota('apostilaPix', async ({ usuario, deps, agora }) => gerarPixApostilas(deps, usuario, agora, 'apostila_online'));
+
+  r.rota('apostilaCartao', async ({ usuario, corpo, deps, agora }) => gerarCartaoApostila(deps, usuario, agora, corpo.parcelas));
 
   r.rota('apostilaStatus', async ({ usuario, deps, agora }) => statusApostilas(deps, usuario, agora, 'apostila_online'));
 

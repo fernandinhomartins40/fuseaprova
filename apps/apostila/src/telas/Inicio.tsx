@@ -20,7 +20,7 @@ const DUVIDAS = [
   },
   {
     p: 'Como eu pago?',
-    r: 'No Pix, uma vez só. O acesso é liberado sozinho assim que o banco confirma, em geral em poucos segundos.',
+    r: 'No Pix à vista ou no cartão em até 3x sem juros. O acesso é liberado sozinho assim que o pagamento é confirmado; no Pix, em geral em poucos segundos.',
   },
   { p: 'Tem mensalidade?', r: 'Não. Você paga uma vez e estuda até a prova.' },
   {
@@ -33,7 +33,7 @@ const DUVIDAS = [
   },
   {
     p: 'E se eu não gostar?',
-    r: 'Você tem 7 dias depois da compra para desistir (Código de Defesa do Consumidor). É só pedir pelo contato no rodapé e devolvemos o valor no Pix.',
+    r: 'Você tem 7 dias depois da compra para desistir (Código de Defesa do Consumidor). É só pedir pelo contato no rodapé e devolvemos o valor pelo mesmo meio de pagamento.',
   },
 ];
 
@@ -88,7 +88,7 @@ export function Inicio() {
                 {chamada}
               </Link>
               <p className="h-preco">
-                <strong>{preco}</strong> no Pix, uma vez só
+                <strong>{preco}</strong> no Pix ou em até 3x sem juros
               </p>
             </div>
           </div>
@@ -109,7 +109,7 @@ export function Inicio() {
       <section className="faixa-fatos" aria-label="Como funciona a compra">
         <ul>
           <li>
-            <b>Acesso na hora</b> liberado sozinho quando o Pix cai
+            <b>Acesso na hora</b> liberado sozinho quando o pagamento cai
           </li>
           <li>
             <b>Sem mensalidade</b> você paga uma vez
@@ -199,7 +199,7 @@ export function Inicio() {
             <h2 id="lp-valor">Apostila completa do seu cargo</h2>
             <p className="oferta-valor">
               <strong>{preco}</strong>
-              <span>pagamento único no Pix</span>
+              <span>à vista no Pix ou em até 3x sem juros no cartão</span>
             </p>
             <ul className="oferta-lista">
               {TEM.map((t) => (
@@ -215,7 +215,7 @@ export function Inicio() {
             <h3>7 dias para desistir</h3>
             <p>
               Entrou e não era o que esperava? Peça o reembolso em até 7 dias depois da compra e o
-              valor volta inteiro no Pix.
+              valor volta inteiro.
             </p>
           </div>
         </div>

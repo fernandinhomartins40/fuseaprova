@@ -107,11 +107,11 @@ export function emailApostilaBoasVindas(c: Config, d: { nome: string; email: str
     `Boas-vindas, ${nome}!`,
     `${p('Sua conta na Apostila Certa foi criada. Falta só o pagamento para liberar todas as matérias: cada assunto traz uma aula curta e uma questão comentada.')}
 ${botao(link, 'LIBERAR MINHA APOSTILA')}
-${nota('O pagamento é por Pix e a liberação é automática, em poucos segundos.')}
+${nota('Pague no Pix ou no cartão em até 3x sem juros. A liberação é automática.')}
 ${nota('Se não foi você que criou esta conta, ignore este e-mail.')}`,
-    'Sua conta foi criada. Falta só o Pix para liberar a apostila.',
+    'Sua conta foi criada. Falta só o pagamento para liberar a apostila.',
   );
-  const texto = `Olá, ${nome}! Sua conta na Apostila Certa foi criada. Para liberar a apostila, pague pelo Pix em: ${link}
+  const texto = `Olá, ${nome}! Sua conta na Apostila Certa foi criada. Para liberar a apostila, pague no Pix ou no cartão em até 3x sem juros em: ${link}
 Se não foi você, ignore este e-mail.`;
   return msg(c, d.email, 'Sua conta na Apostila Certa foi criada', html, texto);
 }
@@ -135,20 +135,21 @@ Se não foi você, ignore este e-mail.`;
 
 export function emailApostilaLiberada(
   c: Config,
-  d: { nome: string; email: string; valorCentavos: number; pagoEm: Date; cobrancaId: string },
+  d: { nome: string; email: string; valorCentavos: number; pagoEm: Date; cobrancaId: string; parcelas?: number | null },
 ): MensagemEmail {
   const nome = primeiroNome(d.nome);
   const valor = formatarReais(d.valorCentavos);
+  const meio = !d.parcelas ? 'Pix, pagamento único' : d.parcelas > 1 ? `cartão em ${d.parcelas}x sem juros` : 'cartão à vista';
   const data = `${formatarDataBR(diaSP(d.pagoEm))} às ${horaMinutoSP(d.pagoEm)}`;
   const link = `${c.apostila.url}/materias`;
   const html = layout(
     c.apostila.url,
     `Pronto, ${nome}! Sua apostila está liberada.`,
-    `${p('Seu pagamento via Pix foi confirmado. Todas as matérias já estão abertas: entre com o seu e-mail e a sua senha e comece pela que quiser.')}
+    `${p('Seu pagamento foi confirmado. Todas as matérias já estão abertas: entre com o seu e-mail e a sua senha e comece pela que quiser.')}
 ${botao(link, 'COMEÇAR A ESTUDAR')}
 ${recibo([
   ['Produto', 'Apostila Certa (acesso online)'],
-  ['Valor', `${valor} · Pix, pagamento único`],
+  ['Valor', `${valor} · ${meio}`],
   ['Data', data],
   ['Cobrança', d.cobrancaId],
 ])}
@@ -157,8 +158,8 @@ ${nota(esc(ARREPENDIMENTO))}`,
     'Pagamento confirmado. Sua apostila já está liberada.',
     'mascote-estudando',
   );
-  const texto = `Olá, ${nome}! Seu pagamento via Pix foi confirmado e a Apostila Certa está liberada.
-Recibo: Apostila Certa (acesso online) · ${valor} · ${data} · cobrança ${d.cobrancaId}.
+  const texto = `Olá, ${nome}! Seu pagamento foi confirmado e a Apostila Certa está liberada.
+Recibo: Apostila Certa (acesso online) · ${valor} · ${meio} · ${data} · cobrança ${d.cobrancaId}.
 Comece em: ${link}
 ${ARREPENDIMENTO}`;
   return msg(c, d.email, 'Pagamento confirmado: sua Apostila Certa está liberada', html, texto);
@@ -166,15 +167,16 @@ ${ARREPENDIMENTO}`;
 
 export function emailApostilaReembolso(
   c: Config,
-  d: { nome: string; email: string; valorCentavos: number; cobrancaId: string; produtoNome?: string },
+  d: { nome: string; email: string; valorCentavos: number; cobrancaId: string; produtoNome?: string; parcelas?: number | null },
 ): MensagemEmail {
   const nome = primeiroNome(d.nome);
   const valor = formatarReais(d.valorCentavos);
+  const volta = d.parcelas ? 'o valor volta na fatura do seu cartão' : 'o valor volta pelo Pix para a conta de origem';
   const encerrado = d.produtoNome ? `Com o estorno, ${d.produtoNome} saiu da sua conta.` : 'Com o estorno, o acesso à apostila foi encerrado.';
   const html = layout(
     c.apostila.url,
     'Reembolso confirmado',
-    `${p(`Olá, ${esc(nome)}. O reembolso de <b>${esc(valor)}</b> foi confirmado e o valor volta pelo Pix para a conta de origem.`)}
+    `${p(`Olá, ${esc(nome)}. O reembolso de <b>${esc(valor)}</b> foi confirmado e ${volta}.`)}
 ${recibo([
   ['Valor devolvido', valor],
   ['Cobrança', d.cobrancaId],

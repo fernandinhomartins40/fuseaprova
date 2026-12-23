@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { useMutation, useQuery } from '@tanstack/react-query';
-import type { ApostilasPixResposta } from '@fuse/shared/api';
+import { PARCELAS_APOSTILA_MAX, type ApostilasPixResposta } from '@fuse/shared/api';
 import { chamar, mensagemDeErro } from '../api/cliente';
 import { formatarPreco } from '../app/sessao';
 
@@ -57,6 +57,61 @@ export function QrPix(p: {
   );
 }
 
+/** D89: cartão em até 3x sem juros. O cartão é digitado na página do Asaas, que abre em outra aba. */
+function Cartao({ valorCentavos }: { valorCentavos: number }) {
+  const [parcelas, setParcelas] = useState(PARCELAS_APOSTILA_MAX);
+  const cartao = useMutation({
+    mutationFn: () => chamar('apostilaCartao', { corpo: { parcelas } }),
+  });
+  const pagar = () => {
+    // A aba abre já no toque: aberta depois da resposta, o navegador do celular a bloqueia.
+    const aba = window.open('', '_blank');
+    cartao.mutate(undefined, {
+      onSuccess: (r) => {
+        if (aba) {
+          aba.opener = null;
+          aba.location.href = r.url;
+        } else window.location.assign(r.url);
+      },
+      onError: () => aba?.close(),
+    });
+  };
+  return (
+    <section className="pagar-cartao" aria-labelledby="pagar-cartao">
+      <h2 id="pagar-cartao">Prefere o cartão?</h2>
+      <p>Em até {PARCELAS_APOSTILA_MAX}x sem juros. Você digita o cartão na página segura do Asaas.</p>
+      <div className="campo">
+        <label htmlFor="parcelas">Parcelas</label>
+        <select id="parcelas" value={parcelas} onChange={(e) => setParcelas(Number(e.target.value))}>
+          {Array.from({ length: PARCELAS_APOSTILA_MAX }, (_, i) => i + 1).map((n) => (
+            <option key={n} value={n}>
+              {n === 1
+                ? `${formatarPreco(valorCentavos)} à vista`
+                : `${n}x de ${formatarPreco(Math.ceil(valorCentavos / n))} sem juros`}
+            </option>
+          ))}
+        </select>
+      </div>
+      <button className="botao secundario bloco" type="button" disabled={cartao.isPending} onClick={pagar}>
+        {cartao.isPending ? 'Abrindo…' : 'Pagar no cartão'}
+      </button>
+      {cartao.isError && (
+        <p role="alert" className="erro">
+          {mensagemDeErro(cartao.error)}
+        </p>
+      )}
+      {cartao.data && (
+        <p role="status">
+          Pagou na outra aba? Esta página atualiza sozinha.{' '}
+          <a href={cartao.data.url} target="_blank" rel="noreferrer">
+            Abrir a página do cartão de novo
+          </a>
+        </p>
+      )}
+    </section>
+  );
+}
+
 export function Pagamento() {
   const ir = useNavigate();
   const pix = useMutation({ mutationFn: () => chamar('apostilaPix') });
@@ -76,7 +131,8 @@ export function Pagamento() {
 
   return (
     <section className="painel">
-      <h1>Pagamento por Pix</h1>
+      <h1>Pagamento</h1>
+      <h2>Pague no Pix</h2>
       {pix.isError && (
         <p role="alert" className="erro">
           {mensagemDeErro(pix.error)}
@@ -91,6 +147,7 @@ export function Pagamento() {
           aoGerarOutro={() => gerar()}
         />
       )}
+      {status.data && <Cartao valorCentavos={status.data.valorCentavos} />}
     </section>
   );
 }

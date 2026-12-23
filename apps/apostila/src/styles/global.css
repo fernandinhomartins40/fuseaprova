@@ -1118,3 +1118,10 @@ input.campo-ok {
 .alternativas-lidas .errada {
   background: var(--erro-fundo);
 }
+
+/* D89: cartão em até 3x, abaixo do Pix */
+.pagar-cartao {
+  margin-top: 1.75rem;
+  padding-top: 1.25rem;
+  border-top: 2px solid var(--borda);
+}

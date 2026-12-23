@@ -106,6 +106,41 @@ describe('apostila online: pagamento (402 e webhook)', () => {
     await t.db.delete(schema.configuracoes).where(eq(schema.configuracoes.chave, CHAVE_PRECO_APOSTILA_ONLINE));
   });
 
+  it('D89: cartão em até 3x sem juros; pago, libera a apostila e cancela o Pix aberto', async () => {
+    const a = await cadastrarApostila();
+    const pix = (await t.chamar('apostilaPix', { cookie: a.cookie })).json();
+    const r = await t.chamar('apostilaCartao', { cookie: a.cookie, corpo: { parcelas: 3 } });
+    expect(r.statusCode, r.body).toBe(200);
+    expect(r.json()).toMatchObject({ valorCentavos: 9700, parcelas: 3 });
+    const pedido = async (id: string) => (await t.db.select().from(schema.pedidos).where(eq(schema.pedidos.id, id)))[0]!;
+    const c = await pedido(r.json().pedidoId);
+    expect(c).toMatchObject({ produto: 'apostila_online', concursoId: null, parcelas: 3, status: 'pendente' });
+    expect(t.asaas.cobrancas.get(c.asaasPaymentId!)!.dados).toMatchObject({
+      billingType: 'CREDIT_CARD',
+      installmentCount: 3,
+      totalValue: 97,
+      description: descricaoCobrancaApostilaOnline(),
+    });
+    // O Pix continua o mesmo; o cartão com as mesmas parcelas é reaproveitado e com outras é trocado.
+    expect((await t.chamar('apostilaPix', { cookie: a.cookie })).json().pedidoId).toBe(pix.pedidoId);
+    expect((await t.chamar('apostilaCartao', { cookie: a.cookie, corpo: { parcelas: 3 } })).json().pedidoId).toBe(c.id);
+    const c2 = await pedido((await t.chamar('apostilaCartao', { cookie: a.cookie, corpo: { parcelas: 2 } })).json().pedidoId);
+    expect(c2.id).not.toBe(c.id);
+    expect((await pedido(c.id)).status).toBe('vencido');
+    expect((await t.chamar('apostilaCartao', { cookie: a.cookie, corpo: { parcelas: 4 } })).statusCode).toBe(400);
+    // O Asaas informa o valor de UMA parcela.
+    const w = await t.chamar('webhookAsaas', {
+      headers: { 'asaas-access-token': t.config.asaas.webhookToken },
+      corpo: { id: `evt_apostila_cartao_${c2.id}`, event: 'PAYMENT_CONFIRMED', payment: { id: c2.asaasPaymentId!, value: 48.5, netValue: 46, billingType: 'CREDIT_CARD' } },
+    });
+    expect(w.statusCode).toBe(200);
+    await t.app.deps.aguardarTarefas();
+    expect((await t.chamar('apostilaStatus', { cookie: a.cookie })).json().comprado).toBe(true);
+    expect((await t.chamar('apostilaMaterias', { cookie: a.cookie })).statusCode).toBe(200);
+    expect((await pedido(pix.pedidoId)).status).toBe('vencido');
+    expect((await t.chamar('apostilaCartao', { cookie: a.cookie, corpo: { parcelas: 3 } })).statusCode).toBe(409);
+  });
+
   it('o Pix do Fuse Aprova não libera a apostila', async () => {
     const f = await t.alunoPago();
     const a = await cadastrarApostila({ email: f.email });

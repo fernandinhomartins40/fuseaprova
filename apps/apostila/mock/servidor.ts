@@ -193,6 +193,14 @@ export function simular(metodo: string, caminhoCompleto: string, corpo: unknown)
       status: 'pendente',
     });
   }
+  if (k === 'POST /apostila/cartao') {
+    return ok('apostilaCartao', {
+      pedidoId: id(52),
+      valorCentavos: 9700,
+      parcelas: (corpo as { parcelas: number }).parcelas,
+      url: 'https://www.asaas.com/i/mock',
+    });
+  }
   if (k === 'GET /apostila/status') {
     return ok('apostilaStatus', {
       comprado: estado.comprado,

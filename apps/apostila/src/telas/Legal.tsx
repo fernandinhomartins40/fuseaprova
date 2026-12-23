@@ -29,7 +29,8 @@ export function Termos() {
       <h2>O que você compra</h2>
       <p>
         Acesso pessoal, pelo navegador, aos resumos e questões das matérias do edital do cargo
-        escolhido, com pagamento único no Pix. Não há mensalidade nem renovação automática.
+        escolhido, com pagamento único, no Pix ou no cartão
+        em até 3x sem juros. Não há mensalidade nem renovação automática.
       </p>
       <h2>Uso da conta</h2>
       <p>
@@ -64,7 +65,7 @@ export function Privacidade() {
       </p>
       <h2>O que guardamos</h2>
       <p>
-        Nome, e-mail, CPF (exigido para emitir o Pix), a senha cifrada, o cargo escolhido, os
+        Nome, e-mail, CPF (exigido para emitir a cobrança), a senha cifrada, o cargo escolhido, os
         pagamentos e as suas marcações de acerto e erro.
       </p>
       <h2>Para quê</h2>
@@ -74,7 +75,7 @@ export function Privacidade() {
         terceiros.
       </p>
       <h2>Com quem compartilhamos</h2>
-      <p>Só com o processador do Pix, para gerar e confirmar a cobrança.</p>
+      <p>Só com o processador de pagamentos (Asaas), para gerar e confirmar a cobrança. Os dados do cartão são digitados na página dele e não passam por nós.</p>
       <h2>Seus direitos</h2>
       <p>
         Você pode pedir a cópia, a correção ou a exclusão dos seus dados. A exclusão apaga a conta e

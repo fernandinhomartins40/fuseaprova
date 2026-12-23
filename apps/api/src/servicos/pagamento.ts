@@ -451,6 +451,7 @@ export function enviarEmailConfirmacao(deps: Deps, pedido: Pedido, usuario: Usua
   if (pedido.produto === 'apostila_online') {
     deps.enviarEmail(
       emailApostilaLiberada(deps.config, {
+        parcelas: pedido.parcelas,
         nome: usuario.nome,
         email: usuario.email,
         valorCentavos: pedido.valorCentavos,
@@ -630,6 +631,7 @@ export async function estornarPagamento(deps: Deps, paymentId: string, agora: Da
         email: us.email,
         valorCentavos: pe.valorCentavos,
         cobrancaId: paymentId,
+        parcelas: pe.parcelas,
         ...(ehExtraApostila(pe.produto) ? { produtoNome: CATALOGO_EXTRAS_APOSTILA[pe.produto].nome } : {}),
       }),
     );

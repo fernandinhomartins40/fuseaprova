@@ -18,6 +18,13 @@ export function descricaoCobrancaApostilaOnline(): string {
   return 'Apostila online: resumos e questões comentadas para concurso';
 }
 
+/** D89: a apostila no cartão, em até 3x sem juros (a taxa do Asaas fica com o dono). */
+export const PARCELAS_APOSTILA_MAX = 3;
+
+/** POST /apostila/cartao: o cartão é digitado na página do Asaas; o webhook libera como no Pix. */
+export const ApostilaCartaoEntrada = z.object({ parcelas: z.number().int().min(1).max(PARCELAS_APOSTILA_MAX) });
+export type ApostilaCartaoEntrada = z.input<typeof ApostilaCartaoEntrada>;
+
 export const ApostilaCargo = z.object({ id: Uuid, nome: z.string(), area: ZAreaCargo });
 export type ApostilaCargo = z.infer<typeof ApostilaCargo>;
 
