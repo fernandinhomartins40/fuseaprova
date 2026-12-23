@@ -28,9 +28,12 @@ VITRINE = 'https://www.fuseaprova.com.br/api/publico/concursos'
 SITE = 'https://www.fuseaprova.com.br'
 # WhatsApps do painel que criam grupos; número novo entra aqui IGUAL ao que gerenciar_whatsapps mostra
 # (estes são registrados sem o nono dígito; com ele o WhatsApp responde 404 e o número não entra)
-NUMEROS = {'1': '554288781321', '2': '554299292274', 'v': '554288648569'}
+NUMEROS = {'1': '554288781321', 'v': '554288648569'}
+# 23/12/2026: o WhatsApp 2 foi bloqueado depois de criar 7 grupos em 33 h. O 1 é o número que o dono não pode perder:
+# é administrador, mas não cria grupo nem envia nada (trava no painel). Criar grupo está pausado até o dono liberar.
+CRIA, PAUSADO = 'v', True
 # foto: cada grupo ganha a sua (capa_grupo.py, dono 20/12: 1:1 com o nome da cidade); o logo cortado não serve mais
-LIMITE_DIA = 5  # por número
+LIMITE_DIA = 1  # por número
 FORA = {'palmital-pr-2026'}  # já tem o grupo dele
 SP = dt.timezone(dt.timedelta(hours=-3))  # São Paulo, sem horário de verão desde 2019
 
@@ -144,7 +147,7 @@ def reveza(fila: list, vagas: dict) -> list:
 def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument('--max', type=int, default=LIMITE_DIA)
-    ap.add_argument('--numeros', default=','.join(NUMEROS))
+    ap.add_argument('--numeros', default=CRIA)
     ap.add_argument('--so', default='')
     ap.add_argument('--simular', action='store_true')
     a = ap.parse_args()
@@ -153,6 +156,10 @@ def main() -> None:
     limite = (dt.datetime.now(SP) - dt.timedelta(hours=24)).isoformat(timespec='seconds')
     # janela de 24 h, não dia do calendário; os primeiros grupos, sem criado_por, são do WhatsApp 1
     feitos = {n: sum(1 for g in estado.values() if g.get('criado_por', '1') == n and g.get('criado_em', '') > limite) for n in NUMEROS}
+    if '1' in a.numeros.split(','):
+        raise SystemExit('o WhatsApp 1 é protegido e não cria grupo')
+    if PAUSADO and not a.simular:
+        raise SystemExit('criação de grupos pausada (bloqueio do WhatsApp 2 em 23/12); só o dono libera')
     vagas = {n: min(a.max, LIMITE_DIA - feitos[n]) for n in a.numeros.split(',')}
     vit = json.loads(urllib.request.urlopen(f'{VITRINE}?t={time.time():.0f}', timeout=60).read().decode('utf-8'))['concursos']
     fila = sorted((c for c in vit if c['venda'] == 'vendendo' and c['slug'] not in FORA and c['dataProva']
