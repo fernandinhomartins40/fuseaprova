@@ -615,5 +615,76 @@
    "video": "C:/Users/fusea/Downloads/Campanhas Concursos/_clipes-ia/sao-goncalo-rj-2026/apresentador.mp4",
    "texto": "Vai fazer o concurso da Prefeitura de São Gonçalo? Olha isso!"
   }
+ },
+ "divinolandia-sp-2026": {
+  "grupo-paroquia": {
+   "video": "C:/Users/fusea/Downloads/Campanhas Concursos/_clipes-ia/divinolandia-sp-2026/conversa.mp4",
+   "texto": "Você viu que tem grupo de graça no WhatsApp pro concurso da Prefeitura de Divinolândia? Sério? Como funciona? Todo dia chega uma questão, e de noite a resposta comentada. É do Fuse Aprova! Me manda o link!",
+   "destaques": [
+    "Divinolândia",
+    "de graça"
+   ],
+   "cobreTela": true
+  }
+ },
+ "penapolis-sp-2026": {
+  "grupo-paroquia": {
+   "video": "C:/Users/fusea/Downloads/Campanhas Concursos/_clipes-ia/penapolis-sp-2026/conversa.mp4",
+   "texto": "Você viu que tem grupo de graça no WhatsApp pro concurso da Prefeitura de Penápolis? Sério? Como funciona? Todo dia chega uma questão, e de noite a resposta comentada. É do Fuse Aprova! Me manda o link!",
+   "destaques": [
+    "Penápolis",
+    "de graça"
+   ]
+  }
+ },
+ "paicandu-pr-2026": {
+  "grupo-paroquia": {
+   "video": "C:/Users/fusea/Downloads/Campanhas Concursos/_clipes-ia/paicandu-pr-2026/conversa.mp4",
+   "texto": "Você viu que tem grupo de graça no WhatsApp pro concurso da Prefeitura de Paiçandu? Sério? Como funciona? Todo dia chega uma questão, e de noite a resposta comentada. É do Fuse Aprova! Me manda o link!",
+   "destaques": [
+    "Paiçandu",
+    "de graça"
+   ]
+  }
+ },
+ "borborema-sp-2026": {
+  "grupo-paroquia": {
+   "video": "C:/Users/fusea/Downloads/Campanhas Concursos/_clipes-ia/borborema-sp-2026/conversa.mp4",
+   "texto": "Você viu que tem grupo de graça no WhatsApp pro concurso da Prefeitura de Borborema? Sério? Como funciona? Todo dia chega uma questão, e de noite a resposta comentada. É do Fuse Aprova! Me manda o link!",
+   "destaques": [
+    "Borborema",
+    "de graça"
+   ]
+  }
+ },
+ "costa-rica-ms-2026": {
+  "grupo-paroquia": {
+   "video": "C:/Users/fusea/Downloads/Campanhas Concursos/_clipes-ia/costa-rica-ms-2026/conversa.mp4",
+   "texto": "Você viu que tem grupo de graça no WhatsApp pro concurso da Prefeitura de Costa Rica? Sério? Como funciona? Todo dia chega uma questão, e de noite a resposta comentada. É do Fuse Aprova! Me manda o link!",
+   "destaques": [
+    "Costa Rica",
+    "de graça"
+   ]
+  }
+ },
+ "curitibanos-sc-2026": {
+  "grupo-paroquia": {
+   "video": "C:/Users/fusea/Downloads/Campanhas Concursos/_clipes-ia/curitibanos-sc-2026/conversa.mp4",
+   "texto": "Você viu que tem grupo de graça no WhatsApp pro concurso da Prefeitura de Curitibanos? Sério? Como funciona? Todo dia chega uma questão, e de noite a resposta comentada. É do Fuse Aprova! Me manda o link!",
+   "destaques": [
+    "Curitibanos",
+    "de graça"
+   ]
+  }
+ },
+ "itaguaje-pr-2026": {
+  "grupo-paroquia": {
+   "video": "C:/Users/fusea/Downloads/Campanhas Concursos/_clipes-ia/itaguaje-pr-2026/conversa.mp4",
+   "texto": "Você viu que tem grupo de graça no WhatsApp pro concurso da Prefeitura de Itaguajé? Sério? Como funciona? Todo dia chega uma questão, e de noite a resposta comentada. É do Fuse Aprova! Me manda o link!",
+   "destaques": [
+    "Itaguajé",
+    "de graça"
+   ]
+  }
  }
 }

@@ -360,6 +360,8 @@ const meioGrupo = (giro: number): React.FC<{ t: (i: number) => number }> => ({ t
   const qq = useQ();
   const f = useCurrentFrame();
   const mk = marcosGrupo(((d as DadosAnuncio).apresentador as unknown as { palavras: [string, number][] }).palavras.map((p) => p[0]), t);
+  // clipe em que a IA mostrou a tela do celular com letra inventada: o nosso celular fica na frente até a conversa trocar
+  const cobre = !!((d as DadosAnuncio).apresentador as unknown as { cobreTela?: boolean }).cobreTela;
   const ja = -999;  // já está na tela quando o celular entra
   const grupo: Msg[] = comAltura([
     { em: ja, lado: 'meio', h: 24, c: 'ONTEM' },
@@ -390,9 +392,9 @@ const meioGrupo = (giro: number): React.FC<{ t: (i: number) => number }> => ({ t
   ]);
   return (
     <>
-      <CelularZap de={mk.entra} ate={mk.sai} giro={giro} tela={<TelaZap titulo="Fuse Aprova" sub={`grupo de ${d.cidade} · de graça`} foto={<Avatar />} msgs={grupo} />} />
+      <CelularZap de={mk.entra} ate={cobre ? mk.entra2 : mk.sai} giro={giro} tela={<TelaZap titulo="Fuse Aprova" sub={`grupo de ${d.cidade} · de graça`} foto={<Avatar />} msgs={grupo} />} />
       <CelularZap de={mk.entra2} ate={mk.sai2} giro={-giro} tela={<TelaZap titulo="Amiga" sub="online" foto={<Avatar letra="A" />} msgs={link} />} />
-      {f < mk.some && (
+      {!cobre && f < mk.some && (
         <>
           <Etiqueta icone="icone_calendario" texto={`Prova ${d.prova.slice(8, 10)}/${d.prova.slice(5, 7)}`} em={mk.prova} x={40} y={200} largura={400} letra={40} de="esquerda" />
           <Etiqueta icone="icone_acerto" texto="Grupo de graça" em={mk.graca} x={640} y={200} largura={400} letra={40} />

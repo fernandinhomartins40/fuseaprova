@@ -3,7 +3,7 @@
 Os 8 vídeos do piloto de Sengés-PR foram aprovados pelo dono. Eles são a **REGRA** para todo concurso: os que já estão abertos e os que abrirem depois.
 Nenhum vídeo novo sai fora deste padrão sem o ok do dono.
 
-- Originais aprovados: `C:\Users\fusea\Downloads\Campanhas Concursos\PILOTO Sengés\` (há uma cópia deste documento lá, em `LEIA-ME-PADRAO.md`).
+- Originais aprovados: `C:\Users\fusea\Downloads\Campanhas Concursos\9 - ARQUIVO (não usar)\PILOTO Sengés\` (há uma cópia deste documento lá, em `LEIA-ME-PADRAO.md`).
 - Código: `marketing/stories-palmital`. O roteiro está em `scripts/anuncio.py`, as cenas em `src/concursos/piloto.tsx` e `src/concursos/grupoIA.tsx`, e a Mega em `src/mundos/fimdeano.tsx`.
 - Dados do concurso: `dados/concursos-campanha.json`, `dados/questoes-anuncio.json` e `dados/apresentadores.json`.
 
@@ -133,7 +133,7 @@ python scripts/anuncio.py pastas                 # LEGENDAS.txt de cada concurso
 
 ## 7. Entrega e conferência
 
-- Pasta: `Downloads\Campanhas Concursos\Onda N\<Cidade-UF> (<órgão>)\`, com os mp4 numerados, `LEGENDAS.txt` e os mosaicos.
+- Pasta: `Downloads\Campanhas Concursos\2 - Vídeos por cidade\<mês da prova>\<dia-mês Cidade-UF (órgão)>\`, com os mp4 numerados, `LEGENDAS.txt` e os mosaicos.
 - Antes de mostrar ao dono, conferir:
   - a cidade aparece certa em todas as falas;
   - preço, data da promoção e 6x estão certos;

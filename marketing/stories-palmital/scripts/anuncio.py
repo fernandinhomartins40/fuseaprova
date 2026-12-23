@@ -2,9 +2,9 @@
 
     python scripts/anuncio.py <slug|todos> <tipo> [roteiro|voz|previa|render|tudo]
     python scripts/anuncio.py base-mega          # voz das 3 falas da Mega que são iguais em todos os concursos
-    python scripts/anuncio.py pastas             # LEGENDAS.txt de cada concurso e o LEIA-ME.txt da raiz
+    python scripts/anuncio.py pastas             # LEGENDAS.txt de cada concurso (situação geral: scripts/organiza.py)
 
-tipos: mega (5-mega.mp4). A entrega vai para ~/Downloads/Campanhas Concursos/Onda N/<Cidade-UF> (<órgão>)/.
+tipos: mega (5-mega.mp4). A entrega vai para ~/Downloads/Campanhas Concursos/2 - Vídeos por cidade/.
 Voz do Paulo mais rápida e com mais energia; regra de copy só na tela da oferta; nada de "grátis" para o curso.
 """
 import datetime
@@ -41,10 +41,15 @@ def curto(d: dict) -> str:
     return f"{nome}, PS" if d['tipo'] == 'processo seletivo' else nome
 
 
+MESES = 'janeiro fevereiro março abril maio junho julho agosto setembro outubro novembro dezembro'.split()
+
+
 def pasta(d: dict) -> pathlib.Path:
     if os.environ.get('PILOTO'):  # ex.: PILOTO="PILOTO Sengés" entrega numa pasta à parte
         return ENTREGA / os.environ['PILOTO']
-    return ENTREGA / f'Onda {onda(d)}' / f"{d['cidade']}-{d['uf']} ({curto(d)})"
+    # por mês e dia da prova, para o dono achar (23/12): "2 - Vídeos por cidade/01 - Prova em janeiro/10-01 Canelinha-SC (Prefeitura)"
+    _, m, dia = d['prova'].split('-')
+    return ENTREGA / '2 - Vídeos por cidade' / f'{m} - Prova em {MESES[int(m) - 1]}' / f"{dia}-{m} {d['cidade']}-{d['uf']} ({curto(d)})"
 
 
 def link(d: dict) -> str:
@@ -270,7 +275,7 @@ def apresentador(d: dict, tipo: str = 'apresentador') -> dict:
         leg = {arq: [[w, round(ini[pos[k]], 3)] for w, k in tela]}
         (src / 'legendas.json').write_text(json.dumps(leg, ensure_ascii=False, indent=1), encoding='utf-8')
     leg = json.loads((src / 'legendas.json').read_text(encoding='utf-8'))[arq]
-    return {'video': rel, 'texto': ' '.join(w for w, _ in leg), 'palavras': leg, 'destaques': a.get('destaques', [d['cidade']])}
+    return {'video': rel, 'texto': ' '.join(w for w, _ in leg), 'palavras': leg, 'destaques': a.get('destaques', [d['cidade']]), 'cobreTela': a.get('cobreTela', False)}
 
 
 def tem_clipe(cid: str) -> bool:
@@ -493,25 +498,11 @@ def legendas_txt(d: dict) -> None:
     (pasta(d) / 'LEGENDAS.txt').write_text('\n'.join(linhas), encoding='utf-8')
 
 
-def leia_me(dados: list[dict]) -> None:
-    nomes = {1: 'provas até 17/01', 2: 'provas de 18 a 31/01', 3: 'provas de 01 a 21/02', 4: 'provas depois de 21/02'}
-    linhas = ['CAMPANHAS DOS CONCURSOS · anúncios de 12 s', '',
-              'Cada pasta: 1-salario, 2-questao, 3-prazo, 4-oferta, 5-mega (só até 31/12), 6-grupo-paroquia (duas mulheres na frente da paróquia falando do grupo), 7-apresentador e LEGENDAS.txt.',
-              'Link dos anúncios: https://www.fuseaprova.com.br/cadastro?concurso=<slug> (já escrito em cada LEGENDAS.txt).', '']
-    for n in range(1, 5):
-        linhas.append(f'ONDA {n} ({nomes[n]})')
-        for d in sorted((x for x in dados if onda(x) == n), key=lambda x: (x['prova'], x['slug'])):
-            linhas.append(f"  {dm(d['prova'])}  {pasta(d).name}  · anúncios a partir de {dm(d['anuncios'][0])}")
-        linhas.append('')
-    ENTREGA.mkdir(parents=True, exist_ok=True)
-    (ENTREGA / 'LEIA-ME.txt').write_text('\n'.join(linhas), encoding='utf-8')
-
-
 def andamento(dados: list[dict]) -> None:
     """out/concursos/ANDAMENTO.md: o que já está pronto em cada pasta de entrega (para retomar se a sessão cair)."""
     nomes = ['1-salario', '2-questao', '3-prazo', '4-oferta', '5-mega', '6-grupo-paroquia', '7-apresentador']
     linhas = ['# Andamento dos anúncios dos concursos (plano de 19/12)', '',
-              f'Atualizado em {datetime.datetime.now():%d/%m %H:%M}. Entrega em ~/Downloads/Campanhas Concursos/Onda N/.', '',
+              f'Atualizado em {datetime.datetime.now():%d/%m %H:%M}. Entrega em ~/Downloads/Campanhas Concursos/2 - Vídeos por cidade/.', '',
               '| Onda | Prova | Concurso | ' + ' | '.join(nomes) + ' |', '|' + '---|' * (3 + len(nomes))]
     feitos = 0
     for d in ordem(dados):
@@ -545,7 +536,6 @@ if __name__ == '__main__':
     if sys.argv[1] == 'pastas':
         for d in dados:
             legendas_txt(d)
-        leia_me(dados)
         sys.exit()
     alvos = ordem(dados) if sys.argv[1] == 'todos' else [next(x for x in dados if x['slug'] == sys.argv[1])]
     tipo = sys.argv[2]

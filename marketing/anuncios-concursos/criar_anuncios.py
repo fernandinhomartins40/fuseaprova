@@ -36,7 +36,7 @@ def chave_cidade(c: dict) -> str:
 
 
 def material(slug: str, grupo: bool = False) -> tuple[pathlib.Path, str]:
-    leg = next((p for p in VIDEOS.glob('Onda */*/LEGENDAS.txt') if re.search(rf'concurso={slug}\s', p.read_text(encoding='utf-8'))), None)
+    leg = next((p for p in VIDEOS.glob('2 - */*/*/LEGENDAS.txt') if re.search(rf'concurso={slug}\s', p.read_text(encoding='utf-8'))), None)
     if not leg:
         raise SystemExit(f'{slug}: sem pasta de vídeos')
     blocos = dict(re.findall(r'===== (\S+\.mp4) =====\n(.*?)(?=\n===== |\Z)', leg.read_text(encoding='utf-8'), re.S))

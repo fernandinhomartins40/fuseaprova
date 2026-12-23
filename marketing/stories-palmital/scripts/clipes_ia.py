@@ -1,6 +1,6 @@
 """Os 2 clipes de IA de uma cidade (molde de 20/12, docs/marketing/MOLDE-VIDEOS-CONCURSO.md), da foto da igreja ao apresentadores.json.
 
-    python scripts/clipes_ia.py <slug> <igreja.jpg> "<descrição da igreja em inglês>" <pronúncia> [--so ap|conversa] [--voz-ap ID] [--em-pe] [--lugar "<outro ponto, em pt>"]
+    python scripts/clipes_ia.py <slug> <igreja.jpg> "<descrição da igreja em inglês>" <pronúncia> [--so ap|conversa] [--voz-ap ID] [--em-pe] [--quadro: só a foto, para conferir antes de pagar o Wan] [--lugar "<outro ponto, em pt>"]
 
   ex.: python scripts/clipes_ia.py canelinha-sc-2026 igreja.jpg "modern church with a tall square bell tower and a blue mosaic facade" ca-ne-LI-nha
 
@@ -10,6 +10,7 @@ ElevenLabs com as vozes padrão (REGRA do dono: a voz do Wan nunca vai ao ar) �
   - apresentador (7): 5 s, Eduardo no Sul, Thiago no Sudeste, Davi no resto; ~US$ 0,15
 Arquivos de trabalho em ~/Downloads/Campanhas Concursos/_clipes-ia/<slug>/ (fora do repositório). Olhe os quadros antes de publicar.
 """
+import difflib
 import json
 import pathlib
 import shutil
@@ -95,18 +96,37 @@ def troca_conferida(bruto: pathlib.Path, final: pathlib.Path, voz1: str, voz2: s
     """Troca a voz e ouve o resultado: a troca embola palavras ("me manda o link" virou "que nódo limpe", dono em 21/12).
 
     Compara com a transcrição do clipe bruto, que o Wan fala certo. `livres` = palavras que o transcritor escreve de vários jeitos
-    (nome da cidade e Fuse Aprova). Tenta 10 sementes e para com erro se nenhuma sair igual."""
+    (nome da cidade e Fuse Aprova). Tenta 4 sementes por pessoa e para com erro."""
     norm = lambda xs: [x for x in (molde.sem_acento(w['text']).lower().strip('.,!?…') for w in xs)  # noqa: E731
-                       if x and x not in livres and not x.startswith('fuz') and not x.startswith('fus')]
-    alvo = norm(ws)
-    for semente in range(1, 11):
-        subprocess.run([sys.executable, str(RAIZ / 'scripts' / 'troca_voz.py'), str(bruto), str(final), voz1, voz2, json.dumps(tr), str(semente)], check=True)
+                       if x and not any(difflib.SequenceMatcher(None, x, y).ratio() >= (1 if len(y) < 5 else 0.7) for y in livres) and not x.startswith('fuz') and not x.startswith('fus')]
+    da2 = lambda w: any(a <= (w['start'] + w['end']) / 2 <= b for a, b in tr)  # noqa: E731
+    parte = lambda xs, dois: norm([w for w in xs if da2(w) == dois])  # noqa: E731
+    um = []  # trechos falados da pessoa 1, para não pagar pelo silêncio
+    for w in (w for w in ws if not da2(w)):
+        a, b = max(0, w['start'] - 0.25), w['end'] + 0.3
+        if um and a - um[-1][1] < 0.4 and not any(um[-1][1] - 0.3 <= t[0] <= a + 0.25 for t in tr):
+            um[-1][1] = b
+        else:
+            um.append([a, b])
+    for t in um:  # sem invadir a fala da pessoa 2, que sairia em dobro
+        for a, b in tr:
+            if t[0] < a < t[1]:
+                t[1] = a
+            if t[0] < b < t[1]:
+                t[0] = b
+    s1 = s2 = 1
+    for _ in range(8):
+        subprocess.run([sys.executable, str(RAIZ / 'scripts' / 'troca_voz.py'), str(bruto), str(final), voz1, voz2, json.dumps(tr), f'{s1},{s2}', json.dumps(um)], check=True)
         wf = palavras(final)
-        saiu = norm(wf)
-        if saiu == alvo and link_limpo(final, wf):
+        ruim1 = parte(wf, False) != parte(ws, False)
+        ruim2 = bool(tr) and (parte(wf, True) != parte(ws, True) or not link_limpo(final, wf))
+        if not ruim1 and not ruim2:
             return
-        print(f'semente {semente}: saiu diferente:', ' '.join(saiu))
-    raise SystemExit(f'troca de voz não saiu limpa em 10 tentativas: {final}')
+        print(f'sementes {s1},{s2}: saiu diferente{" pessoa 1" * ruim1}{" pessoa 2" * ruim2}:', ' '.join(norm(wf)))
+        s1, s2 = s1 + ruim1, s2 + ruim2  # só repete quem saiu errado
+        if max(s1, s2) > 4:
+            break
+    raise SystemExit(f'troca de voz não saiu limpa: {final}')
 
 
 def registra(slug: str, tipo: str, dado: dict) -> None:
@@ -147,14 +167,16 @@ def main() -> None:
               'começando a falar com a amiga. Mulher 2 à direita: cabelo liso, camiseta branca lisa, olhando para ela com curiosidade. '
               'Enquadramento de celular na mão (selfie de terceiro, plano médio, rostos nítidos no terço superior-médio).\n'
               f'{sem}\nSalve o PNG nesta pasta como quadro.png.', 'quadro.png')
+        if '--quadro' in a:
+            return print('quadro pronto', slug)
         p = (f'Realistic vertical video continuing from the first frame: two Brazilian women friends '
              f'{pose[1]} in front of the {desc}, keep the place, background and the two women exactly as in the first frame. Natural handheld phone '
              'camera, late afternoon light, subtle natural movement. They speak Brazilian Portuguese with natural lip sync, quick lively turns.\n'
              f'Woman on the left, holding a phone, excited: "Você viu que tem grupo de graça no WhatsApp pro {d["alvo"].replace(cid, falada)}?"\n'
              'Woman on the right, surprised: "Sério? Como funciona?"\n'
-             'Woman on the left, showing her phone screen: "Todo dia chega uma questão, e de noite a resposta comentada. É do Fúzi Apróva!"\n'
+             'Woman on the left, glancing down at her phone and gesturing: "Todo dia chega uma questão, e de noite a resposta comentada. É do Fúzi Apróva!"\n'
              'Woman on the right, smiling: "Me manda o link!"\n'
-             f'The name {falada} is pronounced {pron}, stress on {tonica}. No text on screen, no subtitles, no logos.')
+             f'The name {falada} is pronounced {pron}, stress on {tonica}. The phone screen always faces her and is never visible to the camera, no close-up of the phone. No text on screen, no subtitles, no logos.')
         bruto = pasta / 'conversa-wan.mp4'
         wan(bruto, 15, pasta / 'quadro.png', p)
         ws = palavras(bruto)
