@@ -12,6 +12,14 @@
     "Sengés",
     "de graça"
    ]
+  },
+  "grupo-paroquia": {
+   "video": "C:/Users/fusea/Downloads/Campanhas Concursos/_clipes-ia/senges-pr-2026/conversa.mp4",
+   "texto": "Você viu que tem grupo de graça no WhatsApp pro concurso da Prefeitura de Sengés? Sério? Como funciona? Todo dia chega uma questão, e de noite a resposta comentada. É do Fuse Aprova! Me manda o link!",
+   "destaques": [
+    "Sengés",
+    "de graça"
+   ]
   }
  },
  "canelinha-sc-2026": {
@@ -96,7 +104,7 @@
  },
  "lajeado-grande-sc-2026-ps": {
   "grupo-paroquia": {
-   "video": "C:/Users/fusea/Downloads/Campanhas Concursos/_clipes-ia/lajeado-grande-sc-2026-ps/conversa.mp4",
+   "video": "C:/Users/fusea/Downloads/Campanhas Concursos/_clipes-ia/lajeado-grande-sc-2026-ps/conversa-emenda.mp4",
    "texto": "Você viu que tem grupo de graça no WhatsApp pro processo seletivo da Prefeitura de Lajeado Grande? Sério? Como funciona? Todo dia chega uma questão da banca, e de noite a resposta comentada. É do Fuse Aprova! Me manda o link!",
    "destaques": [
     "Lajeado Grande",
@@ -522,6 +530,58 @@
   "apresentador": {
    "video": "C:/Users/fusea/Downloads/Campanhas Concursos/_clipes-ia/santa-luzia-mg-2026/apresentador.mp4",
    "texto": "Vai fazer o concurso da Prefeitura de Santa Luzia? Olha isso!"
+  }
+ },
+ "gurjao-pb-2026": {
+  "grupo-paroquia": {
+   "video": "C:/Users/fusea/Downloads/Campanhas Concursos/_clipes-ia/gurjao-pb-2026/conversa.mp4",
+   "texto": "Você viu que tem grupo de graça no WhatsApp pro concurso da Prefeitura de Gurjão? Sério? Como funciona? Todo dia chega uma questão, e de noite a resposta comentada. É do Fuse Aprova! Me manda o link!",
+   "destaques": [
+    "Gurjão",
+    "de graça"
+   ]
+  },
+  "apresentador": {
+   "video": "C:/Users/fusea/Downloads/Campanhas Concursos/_clipes-ia/gurjao-pb-2026/apresentador.mp4",
+   "texto": "Vai fazer o concurso da Prefeitura de Gurjão? Olha isso!"
+  }
+ },
+ "sete-barras-sp-2026": {
+  "grupo-paroquia": {
+   "video": "C:/Users/fusea/Downloads/Campanhas Concursos/_clipes-ia/sete-barras-sp-2026/conversa.mp4",
+   "texto": "Você viu que tem grupo de graça no WhatsApp pro concurso da Prefeitura de Sete Barras? Sério? Como funciona? Todo dia chega uma questão, e de noite a resposta comentada. É do Fuse Aprova! Me manda o link!",
+   "destaques": [
+    "Sete Barras",
+    "de graça"
+   ]
+  },
+  "apresentador": {
+   "video": "C:/Users/fusea/Downloads/Campanhas Concursos/_clipes-ia/sete-barras-sp-2026/apresentador.mp4",
+   "texto": "Vai fazer o concurso da Prefeitura de Sete Barras? Olha isso!"
+  }
+ },
+ "imbuia-sc-2026": {
+  "grupo-paroquia": {
+   "video": "C:/Users/fusea/Downloads/Campanhas Concursos/_clipes-ia/imbuia-sc-2026/conversa.mp4",
+   "texto": "Você viu que tem grupo de graça no WhatsApp pro concurso da Prefeitura de Imbuia? Sério? Como funciona? Todo dia chega uma questão, e de noite a resposta comentada. É do Fuse Aprova! Me manda o link!",
+   "destaques": [
+    "Imbuia",
+    "de graça"
+   ]
+  },
+  "apresentador": {
+   "video": "C:/Users/fusea/Downloads/Campanhas Concursos/_clipes-ia/imbuia-sc-2026/apresentador.mp4",
+   "texto": "Vai fazer o concurso da Prefeitura de Imbuia? Olha isso!"
+  }
+ },
+ "uniao-do-oeste-sc-2026": {
+  "grupo-paroquia": {
+   "video": "C:/Users/fusea/Downloads/Campanhas Concursos/_clipes-ia/uniao-do-oeste-sc-2026/conversa.mp4",
+   "texto": "Você viu que tem grupo de graça no WhatsApp pro concurso da Prefeitura de União do Oeste? Sério? Como funciona? Todo dia chega uma questão, e de noite a resposta comentada. É do Fuse Aprova! Me manda o link!",
+   "destaques": [
+    "União do Oeste",
+    "de graça"
+   ]
   }
  }
 }
