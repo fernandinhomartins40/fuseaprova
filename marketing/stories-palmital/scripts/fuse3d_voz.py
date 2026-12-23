@@ -31,7 +31,7 @@ def aparar(mp3, wav):
     return len(a) / t
 
 
-rot = json.loads((RAIZ / 'roteiros/fuse3d.json').read_text(encoding='utf-8'))
+rot = json.loads((RAIZ / 'roteiros' / (os.environ.get('ROTEIRO', 'fuse3d') + '.json')).read_text(encoding='utf-8'))
 o = rot['nomeOrigem']; yo, ao, bo = trecho(RAIZ / 'public' / o['wav'], o['texto'], 'Apróva'); NOME = yo[ao:bo]
 args = sys.argv[1:]
 so = args[args.index('--so') + 1:] if '--so' in args else []
@@ -54,5 +54,5 @@ for v in (args[:args.index('--so')] if so else args):
         saida.append({'nome': nome, 'arquivo': f'audio/{v}/{nome}.wav', 'segundos': round(seg, 3), 'texto': texto,
                       'palavras': palavras(falado, alinhar_wav(wav, falado))})
         print(v, nome, f'{seg:.2f}s')
-    (RAIZ / f'src/fuse3d/{v}.json').write_text(json.dumps(saida, ensure_ascii=False, indent=1), encoding='utf-8')
+    (RAIZ / 'src' / os.environ.get('ROTEIRO', 'fuse3d') / f'{v}.json').write_text(json.dumps(saida, ensure_ascii=False, indent=1), encoding='utf-8')
     print(v, 'fala:', round(sum(x['segundos'] for x in saida), 1))
