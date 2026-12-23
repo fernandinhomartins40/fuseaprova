@@ -1,0 +1,37 @@
+{
+  "voz": "Qrdut83w0Cr152Yb4Xn3",
+  "nomeVoz": "Paulo",
+  "modelo": "eleven_v4",
+  "semente": 1414,
+  "sementes": {},
+  "ajustes": { "stability": 0.5, "similarity_boost": 0.8, "style": 0.35, "use_speaker_boost": true, "speed": 1.07 },
+  "nomeOrigem": { "wav": "audio/nome-paulo.wav", "texto": "o aplicativo do Fúzi Apróva." },
+  "pronuncia": { "Fuse": "Fúzi", "Aprova": "Apróva", "FAU": "Fáu" },
+  "videos": {
+    "f1": {
+      "prazo": "Domingo, dia vinte e sete, acabam as inscrições do concurso da Prefeitura de Palmital.",
+      "vagas": "São cento e onze vagas, em quarenta e nove cargos. E a prova é em fevereiro, dia vinte e um.",
+      "cargo": "Escolheu o cargo? No Fuse Aprova, a trilha de estudo já vem montada pra ele.",
+      "licao": "São lições de cinco questões, com a resposta na hora. Cabe no intervalo do trabalho.",
+      "oferta": "É o curso preparatório pra você passar no concurso da Prefeitura de Palmital. Cento e noventa e sete reais no Pix, ou em até seis vezes sem juros no cartão.",
+      "fecho": "No Fuse Aprova, você começa hoje. É só tocar no botão."
+    },
+    "f2": {
+      "pergunta": "Esta questão já caiu numa prova da FAU. Qual destas palavras é oxítona?",
+      "resposta": "É Paraná. A força da palavra está na última sílaba.",
+      "banca": "E é a FAU que vai fazer a prova da Prefeitura de Palmital.",
+      "numero": "No Fuse Aprova tem mais de catorze mil questões da FAU, todas com explicação.",
+      "revisa": "Errou? A questão volta em outro dia, até você acertar.",
+      "oferta": "É o curso preparatório pra você passar no concurso de Palmital. Cento e noventa e sete reais no Pix, ou em até seis vezes sem juros no cartão.",
+      "fecho": "No Fuse Aprova, você começa hoje. É só tocar no botão."
+    },
+    "f3": {
+      "cinco": "Cinco questões. No Fuse Aprova, uma lição é só isso.",
+      "caminho": "Terminou uma, abre a próxima: português, matemática, conhecimentos gerais e as matérias do seu cargo.",
+      "aula": "Não lembra do assunto? Tem uma explicação rápida ali mesmo, antes de você responder.",
+      "chegada": "E no fim da trilha está a prova da Prefeitura de Palmital, dia vinte e um de fevereiro.",
+      "oferta": "É o curso preparatório pra você passar no concurso de Palmital. Cento e noventa e sete reais no Pix, ou em até seis vezes sem juros no cartão.",
+      "fecho": "No Fuse Aprova, você começa hoje. É só tocar no botão."
+    }
+  }
+}

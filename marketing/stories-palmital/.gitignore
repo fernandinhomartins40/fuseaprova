@@ -10,3 +10,5 @@ public/img/respdia/
 public/video/apresentador/
 # Voz e trilha da Apostila Certa: refazer com scripts/apostila_voz.py e apostila_trilha.py.
 public-apostila/audio/
+# Voz e trilha dos vídeos 3D do Fuse Aprova: refazer com scripts/fuse3d_voz.py e fuse3d_trilha.py.
+public-fuse3d/audio/
