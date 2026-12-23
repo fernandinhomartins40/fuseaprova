@@ -256,6 +256,10 @@ def apresentador(d: dict, tipo: str = 'apresentador') -> dict:
     cid = f"concursos/{d['slug']}/c-{tipo}"
     wav = RAIZ / 'public' / 'audio' / cid / 'voz-fala-1.wav'
     falado, tela = separa(a['texto'])
+    novo = pathlib.Path(a['video']).stat().st_mtime  # clipe corrigido depois: as cópias velhas não servem (Costa Rica, 23/12)
+    for x in (mp4, wav, wav.with_suffix('.alinha.json'), RAIZ / 'src' / cid / 'legendas.json'):
+        if x.exists() and x.stat().st_mtime < novo:
+            x.unlink()
     if not mp4.exists():
         mp4.parent.mkdir(parents=True, exist_ok=True)
         sh(f'ffmpeg -loglevel error -y -i "{a["video"]}" -vf "scale=1080:1920:flags=lanczos,unsharp=5:5:0.7:5:5:0" -an -c:v libx264 -crf 16 -pix_fmt yuv420p {mp4.relative_to(RAIZ).as_posix()}')
@@ -393,6 +397,12 @@ def render(d: dict, tipo: str, previa: bool) -> pathlib.Path:
     molde.BUNDLE = BUNDLE12  # a Mega também (o bundle-molde foi apagado depois do lote da Mega)
     if not BUNDLE12.exists():
         bundle12()
+    if tipo in CLIPE_IA:
+        rel = apresentador(d, tipo)['video']
+        dst = molde.BUNDLE / 'public' / rel
+        dst.parent.mkdir(parents=True, exist_ok=True)
+        dst.unlink(missing_ok=True)
+        os.link(RAIZ / 'public' / rel, dst)
     if tipo == 'mega':
         liga(vid(d, tipo))
         liga('concursos/_mega/base')
@@ -400,12 +410,6 @@ def render(d: dict, tipo: str, previa: bool) -> pathlib.Path:
         for c in clipes(d, tipo).values():
             for cid, _, _ in c:
                 liga(cid)
-    if tipo in CLIPE_IA:
-        rel = apresentador(d, tipo)['video']
-        dst = molde.BUNDLE / 'public' / rel
-        dst.parent.mkdir(parents=True, exist_ok=True)
-        dst.unlink(missing_ok=True)
-        os.link(RAIZ / 'public' / rel, dst)
     trilha = molde.BUNDLE / 'public' / 'audio' / 'concursos' / '_trilha' / 'mega.wav'
     if tipo == 'mega' and not trilha.exists():
         os.link(RAIZ / 'public' / 'audio' / 'concursos' / '_trilha' / 'mega.wav', trilha)
