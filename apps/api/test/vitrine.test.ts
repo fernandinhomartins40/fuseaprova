@@ -9,6 +9,7 @@ import { afterAll, beforeAll, describe, expect, it } from 'vitest';
 import { schema } from '@fuse/db';
 import { EDITAL_PUBLICO_PALMITAL } from '@fuse/shared/palmital2026';
 import { criarAmbienteTeste, type AmbienteTeste } from '../src/teste/index.js';
+import { tituloDoConcurso } from '../src/servicos/vitrine.js';
 
 let t: AmbienteTeste;
 let palmitalId: string;
@@ -52,6 +53,26 @@ afterAll(() => t?.fechar());
 const vitrine = async () =>
   (await t.chamar('publicoConcursos')).json().concursos as { slug: string; venda: string }[];
 
+describe('título do concurso', () => {
+  const de = (orgao: string, nome: string) =>
+    tituloDoConcurso({ orgao, nome, municipio: 'Exemplo', uf: 'SC' });
+  it('prefeitura e câmara pelo município; os outros órgãos pelo nome do concurso', () => {
+    expect(de('Prefeitura Municipal de Exemplo', 'x')).toBe(
+      'Concurso da Prefeitura de Exemplo – SC',
+    );
+    expect(de('Câmara Municipal de Exemplo', 'x')).toBe('Concurso da Câmara de Exemplo – SC');
+    expect(
+      de('Defensoria Pública do Distrito Federal', 'Concurso da Defensoria Pública do DF 2026/27'),
+    ).toBe('Concurso da Defensoria Pública do DF');
+    expect(
+      de(
+        'Consórcio Intermunicipal (CIM)',
+        'Processo Seletivo do Consórcio CIM (Itajaí-SC) 2026/27',
+      ),
+    ).toBe('Processo Seletivo do Consórcio CIM (Itajaí-SC)');
+  });
+});
+
 describe('vitrine pública (D77)', () => {
   it('sem login, com cache curto: Palmital à venda e o outro em preparação', async () => {
     const r = await t.chamar('publicoConcursos');
@@ -82,7 +103,13 @@ describe('vitrine pública (D77)', () => {
     for (const [i, nome] of nomes.entries()) {
       await t.db
         .insert(schema.cargos)
-        .values({ concursoId: palmitalId, nome, area: 'saude_superior', generico: false, ativo: i === 0 })
+        .values({
+          concursoId: palmitalId,
+          nome,
+          area: 'saude_superior',
+          generico: false,
+          ativo: i === 0,
+        })
         .onConflictDoUpdate({
           target: [schema.cargos.concursoId, schema.cargos.nome],
           set: { ativo: i === 0, generico: false },
@@ -91,7 +118,9 @@ describe('vitrine pública (D77)', () => {
     const p = await pagina();
     const aberto = (n: string) => p.preparatorio.find((x: { nome: string }) => x.nome === n).aberto;
     expect([aberto(nomes[0]!), aberto(nomes[1]!)]).toEqual([true, false]);
-    expect(p.cargosAbertos).toBe(p.preparatorio.filter((x: { aberto: boolean }) => x.aberto).length);
+    expect(p.cargosAbertos).toBe(
+      p.preparatorio.filter((x: { aberto: boolean }) => x.aberto).length,
+    );
     expect(p.cargos).toBe(EDITAL_PUBLICO_PALMITAL.cargos.length);
 
     const agora = t.relogio.agora();

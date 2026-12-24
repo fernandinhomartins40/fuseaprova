@@ -1,5 +1,5 @@
 import { formatarReais } from '@fuse/shared';
-import { AVISO_INDEPENDENTE, type ConcursoVitrine } from '@fuse/shared/api';
+import { AVISO_INDEPENDENTE, creditoDoBrasao, type ConcursoVitrine } from '@fuse/shared/api';
 import type { NIVEIS_EDITAL } from '@fuse/shared/editais';
 import s from './Concursos.module.css';
 
@@ -22,7 +22,9 @@ export function linkDaCompra(c: { id: string; slug: string }, logado: boolean): 
 }
 
 /** Só os cargos com o preparatório aberto; sem venda, os do edital. */
-export function textoCargos(c: Pick<ConcursoVitrine, 'venda' | 'cargos' | 'cargosAbertos'>): string {
+export function textoCargos(
+  c: Pick<ConcursoVitrine, 'venda' | 'cargos' | 'cargosAbertos'>,
+): string {
   const n = c.venda === 'vendendo' ? c.cargosAbertos : c.cargos;
   const nome = n === 1 ? 'cargo' : 'cargos';
   if (c.venda !== 'vendendo') return `${n} ${nome} no edital`;
@@ -30,7 +32,9 @@ export function textoCargos(c: Pick<ConcursoVitrine, 'venda' | 'cargos' | 'cargo
 }
 
 /** "R$ 197" e, na promoção, "até 21/12" (D85). */
-export function textoPreco(c: Pick<ConcursoVitrine, 'precoCentavos' | 'precoDeCentavos' | 'promoAte'>): {
+export function textoPreco(
+  c: Pick<ConcursoVitrine, 'precoCentavos' | 'precoDeCentavos' | 'promoAte'>,
+): {
   preco: string;
   de: string | null;
   ate: string | null;
@@ -51,6 +55,7 @@ export function CabecalhoConcurso({
   c: Pick<ConcursoVitrine, 'titulo' | 'brasaoUrl' | 'banca'>;
   como?: 'h1' | 'h2';
 }) {
+  const credito = creditoDoBrasao(c.brasaoUrl);
   return (
     <div>
       <div className={s.topo}>
@@ -60,6 +65,19 @@ export function CabecalhoConcurso({
         <Titulo className={Titulo === 'h1' ? s.titulo : s.subtitulo}>{c.titulo}</Titulo>
       </div>
       <p className={s.aviso}>{AVISO_INDEPENDENTE}</p>
+      {credito ? (
+        <p className={s.aviso}>
+          Brasão:{' '}
+          <a href={credito.fonteUrl} target="_blank" rel="noreferrer">
+            {credito.autor}
+          </a>
+          ,{' '}
+          <a href={credito.licencaUrl} target="_blank" rel="noreferrer">
+            {credito.licenca}
+          </a>
+          , convertido.
+        </p>
+      ) : null}
     </div>
   );
 }

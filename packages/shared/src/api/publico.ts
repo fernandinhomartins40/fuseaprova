@@ -11,6 +11,59 @@ import { Dia, Uuid } from './comum.js';
 export const AVISO_INDEPENDENTE =
   'Curso preparatório independente, sem vínculo com a prefeitura ou com a banca.';
 
+/** Crédito que as licenças CC BY-SA exigem; os outros brasões são de domínio público ou de uso livre. */
+export interface CreditoBrasao {
+  local: string;
+  autor: string;
+  licenca: string;
+  licencaUrl: string;
+  fonteUrl: string;
+}
+
+const ccBySa = (
+  local: string,
+  autor: string,
+  arquivo: string,
+  versao: '3.0' | '4.0' = '4.0',
+): CreditoBrasao => ({
+  local,
+  autor,
+  licenca: `CC BY-SA ${versao}`,
+  licencaUrl: `https://creativecommons.org/licenses/by-sa/${versao}/deed.pt-br`,
+  fonteUrl: `https://commons.wikimedia.org/wiki/File:${encodeURIComponent(arquivo)}`,
+});
+
+/** Por nome do arquivo em `dados/brasoes/` (fontes no LEIA-ME de lá). */
+export const CREDITOS_BRASAO: Readonly<Record<string, CreditoBrasao>> = {
+  'blumenau-sc.png': ccBySa('Blumenau-SC', 'Josedar', 'Coat_of_arms_of_Blumenau.svg'),
+  'nova-alianca-do-ivai-pr.png': ccBySa(
+    'Nova Aliança do Ivaí-PR',
+    'HugoHenriqueCAP',
+    'Brasão_Nova_Aliança_do_Ivaí.png',
+  ),
+  'palmital-pr.png': ccBySa(
+    'Palmital-PR',
+    'Degaveio',
+    'Municipio-palmital-brasao-simb-brsspr0802817800.jpg',
+  ),
+  'paraiso-sp.png': ccBySa('Paraíso-SP', 'Emerson Silva', 'Paraíso.PNG', '3.0'),
+  'quatro-barras-pr.png': ccBySa(
+    'Quatro Barras-PR',
+    'Renato dos Santos',
+    'Brasao_Quatro_Barras_PR.jpg',
+  ),
+  'salto-do-lontra-pr.png': ccBySa(
+    'Salto do Lontra-PR',
+    'HugoHenriqueCAP',
+    'Brasão_de_Salto_do_Lontra.jpg',
+  ),
+  'senges-pr.png': ccBySa('Sengés-PR', 'Secretaria - Sengés', 'Brasao.senges.jpg'),
+  'simoes-filho-ba.png': ccBySa('Simões Filho-BA', 'God´s Men', 'Brasão_de_Simões_Filho.png'),
+};
+
+export const creditoDoBrasao = (url: string | null): CreditoBrasao | null =>
+  CREDITOS_BRASAO[url?.split('/').pop() ?? ''] ?? null;
+
 export const ZVendaConcurso = z.enum(VENDAS_CONCURSO);
 
 export const ConcursoVitrine = z.object({

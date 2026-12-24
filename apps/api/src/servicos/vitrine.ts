@@ -35,12 +35,19 @@ type Concurso = typeof concursos.$inferSelect;
 /** Nome do arquivo do brasão em ARQUIVOS_DIR/brasoes (o mesmo filtro da rota que o serve). */
 export const RE_BRASAO = /^[a-z0-9][a-z0-9-]{0,80}\.(png|webp|jpg|svg)$/;
 
+const RE_OUTRO_ORGAO = /^(funda[cç][aã]o|universidade|instituto|defensoria|cons[oó]rcio)\b/i;
+
 export const urlDoBrasao = (brasao: string | null): string | null =>
   brasao && RE_BRASAO.test(brasao) ? `/api/publico/brasoes/${brasao}` : null;
 
-/** "Concurso da Prefeitura de Itapema – SC" (a regra das campanhas: nunca "curso da Prefeitura"). */
-export function tituloDoConcurso(c: Pick<Concurso, 'orgao' | 'municipio' | 'uf'>): string {
+/**
+ * "Concurso da Prefeitura de Itapema – SC" (a regra das campanhas: nunca "curso da Prefeitura").
+ * Universidade, consórcio e órgão do estado usam o nome do concurso, sem o ano ("Concurso da
+ * Defensoria Pública do DF").
+ */
+export function tituloDoConcurso(c: Pick<Concurso, 'orgao' | 'nome' | 'municipio' | 'uf'>): string {
   const camara = /c[aâ]mara/i.test(c.orgao);
+  if (!camara && RE_OUTRO_ORGAO.test(c.orgao)) return c.nome.replace(/\s+20\d\d(\/\d+)?$/, '');
   return `Concurso da ${camara ? 'Câmara' : 'Prefeitura'} de ${c.municipio} – ${c.uf}`;
 }
 
@@ -129,7 +136,10 @@ async function naVitrine(db: Db, agora: Date) {
 export async function vitrine(db: Db, config: Config, agora: Date): Promise<ConcursoVitrine[]> {
   const { valores } = await lerPrecos(db, config);
   const lista = await naVitrine(db, agora);
-  const doApp = await cargosPorConcurso(db, lista.map(({ c }) => c.id));
+  const doApp = await cargosPorConcurso(
+    db,
+    lista.map(({ c }) => c.id),
+  );
   return lista
     .map(({ c, e }) => itemDaVitrine(c, e, doApp.get(c.id) ?? [], valores, agora))
     .sort(

@@ -1,7 +1,7 @@
 import { Link } from 'react-router-dom';
 import { AVISO_EDITAL, EMPRESA, formatarReais, RODAPE_LEGAL } from '@fuse/shared';
 import { useConfigPublica } from '../api/consultas';
-import { VERSAO_TERMOS_ATUAL } from '@fuse/shared/api';
+import { CREDITOS_BRASAO, VERSAO_TERMOS_ATUAL } from '@fuse/shared/api';
 import { CabecalhoVoltar, Pagina } from '../ui';
 import { EH_APP } from '../nativo/plataforma';
 import { CONTATO_SUPORTE, EMAIL_PRIVACIDADE } from './suporte';
@@ -51,9 +51,9 @@ export function Termos() {
 
         <h2>2. O que é o serviço</h2>
         <p>
-          O Fuse Aprova é um <strong>app de estudo para concursos</strong>, com trilhas
-          de lições, questões comentadas, revisão espaçada, simulados, liga semanal e estudo
-          offline. Ele funciona no navegador (site e PWA) e no app para Android e iPhone.{' '}
+          O Fuse Aprova é um <strong>app de estudo para concursos</strong>, com trilhas de lições,
+          questões comentadas, revisão espaçada, simulados, liga semanal e estudo offline. Ele
+          funciona no navegador (site e PWA) e no app para Android e iPhone.{' '}
           <strong>Cada concurso é um acesso separado</strong>, pessoal e intransferível.
         </p>
 
@@ -100,9 +100,9 @@ export function Termos() {
                 </>
               ) : null}
               <strong>Vale o valor mostrado na tela de pagamento no momento da compra</strong>, já
-              com o cupom de desconto, se houver. O pagamento é à vista e só por Pix, processado pelo
-              Asaas (instituição de pagamento). O acesso é liberado automaticamente quando o Asaas
-              confirma o pagamento. Não há mensalidade nem renovação automática.
+              com o cupom de desconto, se houver. O pagamento é à vista e só por Pix, processado
+              pelo Asaas (instituição de pagamento). O acesso é liberado automaticamente quando o
+              Asaas confirma o pagamento. Não há mensalidade nem renovação automática.
             </p>
             <p>
               <strong>Sem teste grátis:</strong> o acesso ao conteúdo começa com a confirmação do
@@ -130,11 +130,11 @@ export function Termos() {
         <h2>7. Direito de arrependimento e reembolso</h2>
         <p>
           Por ser uma compra pela internet, você pode desistir em até <strong>7 dias</strong>{' '}
-          corridos depois do pagamento, sem dar motivo, e receber o{' '}
-          <strong>valor integral</strong> de volta (CDC, art. 49). Peça pelo atendimento (
-          {CONTATO_SUPORTE.texto}). A devolução é feita pelo mesmo meio (Pix), em regra em até 7
-          dias, e encerra o acesso ao concurso reembolsado. Depois desse prazo, o reembolso é
-          analisado caso a caso, sem prejuízo dos seus direitos em caso de falha do serviço.
+          corridos depois do pagamento, sem dar motivo, e receber o <strong>valor integral</strong>{' '}
+          de volta (CDC, art. 49). Peça pelo atendimento ({CONTATO_SUPORTE.texto}). A devolução é
+          feita pelo mesmo meio (Pix), em regra em até 7 dias, e encerra o acesso ao concurso
+          reembolsado. Depois desse prazo, o reembolso é analisado caso a caso, sem prejuízo dos
+          seus direitos em caso de falha do serviço.
         </p>
 
         <h2>8. Licença de uso e conteúdo</h2>
@@ -147,8 +147,8 @@ export function Termos() {
         </p>
         <p>
           O app usa <strong>questões de provas anteriores, que são públicas</strong>, e questões
-          autorais marcadas como “Questão autoral Fuse”. O titular de qualquer conteúdo pode pedir a <strong>remoção</strong> pelo
-          atendimento, e ela é feita rapidamente.
+          autorais marcadas como “Questão autoral Fuse”. O titular de qualquer conteúdo pode pedir a{' '}
+          <strong>remoção</strong> pelo atendimento, e ela é feita rapidamente.
         </p>
 
         <h2>9. O que não é permitido</h2>
@@ -178,6 +178,17 @@ export function Termos() {
           <strong>{RODAPE_LEGAL}</strong> O produto não é afiliado, patrocinado nem endossado por
           nenhum órgão público nem pelas bancas organizadoras dos concursos.
         </p>
+        <p>
+          Os brasões dos municípios vêm do Wikimedia Commons. A maioria é de domínio público ou de
+          uso livre. Os que pedem crédito, convertidos para PNG, mantêm a licença de origem:
+        </p>
+        <ul>
+          {Object.values(CREDITOS_BRASAO).map((b) => (
+            <li key={b.local}>
+              {b.local}: <a href={b.fonteUrl}>{b.autor}</a>, <a href={b.licencaUrl}>{b.licenca}</a>
+            </li>
+          ))}
+        </ul>
 
         <h2>12. Funcionamento do serviço</h2>
         <p>
@@ -190,18 +201,18 @@ export function Termos() {
 
         <h2>13. Mudanças nestes termos</h2>
         <p>
-          Podemos atualizar estes termos para acompanhar o produto ou a lei. Mudanças relevantes
-          são avisadas pelo e-mail cadastrado e no app com pelo menos 15 dias de antecedência, e
-          nunca alteram o preço nem o prazo de uma compra já paga. Se não concordar, você pode
-          excluir a conta; dentro dos 7 dias do pagamento, vale o direito de arrependimento.
+          Podemos atualizar estes termos para acompanhar o produto ou a lei. Mudanças relevantes são
+          avisadas pelo e-mail cadastrado e no app com pelo menos 15 dias de antecedência, e nunca
+          alteram o preço nem o prazo de uma compra já paga. Se não concordar, você pode excluir a
+          conta; dentro dos 7 dias do pagamento, vale o direito de arrependimento.
         </p>
 
         <h2>14. Atendimento, lei e foro</h2>
         <p>
-          Atendimento: {CONTATO_SUPORTE.texto}. Respondemos em até 5 dias úteis (Decreto
-          7.962/2013, art. 4º). Estes termos seguem a lei brasileira. Como consumidor, você pode
-          propor ação no foro do seu domicílio (CDC, art. 101, I); nas demais situações, fica eleito
-          o foro de {EMPRESA.foro}.
+          Atendimento: {CONTATO_SUPORTE.texto}. Respondemos em até 5 dias úteis (Decreto 7.962/2013,
+          art. 4º). Estes termos seguem a lei brasileira. Como consumidor, você pode propor ação no
+          foro do seu domicílio (CDC, art. 101, I); nas demais situações, fica eleito o foro de{' '}
+          {EMPRESA.foro}.
         </p>
       </article>
     </Pagina>
@@ -275,8 +286,8 @@ export function Privacidade() {
           </li>
         </ul>
         <p>
-          <strong>Não tratamos dados pessoais sensíveis</strong> (saúde, religião, biometria etc.)
-          e não usamos ferramentas de análise, publicidade, rastreamento ou redes de anúncios de
+          <strong>Não tratamos dados pessoais sensíveis</strong> (saúde, religião, biometria etc.) e
+          não usamos ferramentas de análise, publicidade, rastreamento ou redes de anúncios de
           terceiros.
         </p>
         <h3>Lembretes e notificações</h3>
@@ -292,25 +303,25 @@ export function Privacidade() {
             usa Firebase nem identificador de publicidade.
           </li>
           <li>
-            <strong>No site:</strong> o lembrete chega pelo serviço de notificação do navegador
-            (Web Push), com a inscrição técnica citada acima.
+            <strong>No site:</strong> o lembrete chega pelo serviço de notificação do navegador (Web
+            Push), com a inscrição técnica citada acima.
           </li>
           <li>
             <strong>Conteúdo:</strong> o texto e a tela que a notificação abre são calculados no
             nosso servidor a partir do seu progresso no estudo (revisões pendentes, temas com mais
-            erros, ofensiva, meta do dia e data da prova). No máximo um lembrete por dia, no
-            horário que você escolher, e às vezes um aviso à noite se a ofensiva estiver em risco.
-            Nada disso é usado para publicidade ou rastreamento.
+            erros, ofensiva, meta do dia e data da prova). No máximo um lembrete por dia, no horário
+            que você escolher, e às vezes um aviso à noite se a ofensiva estiver em risco. Nada
+            disso é usado para publicidade ou rastreamento.
           </li>
           <li>
-            <strong>Agenda:</strong> o botão &quot;Adicionar à minha agenda&quot; só gera um
-            arquivo com o seu horário de estudo e a data da prova. O app não lê nem altera a sua
-            agenda e não pede permissão de calendário.
+            <strong>Agenda:</strong> o botão &quot;Adicionar à minha agenda&quot; só gera um arquivo
+            com o seu horário de estudo e a data da prova. O app não lê nem altera a sua agenda e
+            não pede permissão de calendário.
           </li>
           <li>
             <strong>Como desligar:</strong> em Configurações → Lembrete e notificações (o app
-            cancela na hora os lembretes agendados), ou nas permissões de notificação do aparelho
-            ou do navegador.
+            cancela na hora os lembretes agendados), ou nas permissões de notificação do aparelho ou
+            do navegador.
           </li>
         </ul>
 
@@ -340,8 +351,8 @@ export function Privacidade() {
           </li>
           <li>
             <strong>Lembretes de estudo e comunicações por e-mail ou notificação:</strong>{' '}
-            consentimento (art. 7º, I), que você pode retirar a qualquer momento em Configurações
-            ou nas permissões do aparelho.
+            consentimento (art. 7º, I), que você pode retirar a qualquer momento em Configurações ou
+            nas permissões do aparelho.
           </li>
           <li>
             <strong>Defesa em processos e reclamações:</strong> exercício regular de direitos (art.
@@ -349,8 +360,8 @@ export function Privacidade() {
           </li>
         </ul>
         <p>
-          Estatísticas do conteúdo (por exemplo, quantos acertam uma questão) usam dados
-          agregados ou anonimizados, que não identificam você.
+          Estatísticas do conteúdo (por exemplo, quantos acertam uma questão) usam dados agregados
+          ou anonimizados, que não identificam você.
         </p>
 
         <h2>5. Com quem compartilhamos</h2>
@@ -374,9 +385,9 @@ export function Privacidade() {
           </li>
         </ul>
         <p>
-          Também compartilhamos quando a lei ou uma ordem judicial exigir. Na liga, os outros
-          alunos veem só o seu primeiro nome com a inicial do sobrenome, ou o apelido que você
-          escolher. <strong>Não vendemos nem alugamos dados pessoais.</strong>
+          Também compartilhamos quando a lei ou uma ordem judicial exigir. Na liga, os outros alunos
+          veem só o seu primeiro nome com a inicial do sobrenome, ou o apelido que você escolher.{' '}
+          <strong>Não vendemos nem alugamos dados pessoais.</strong>
         </p>
 
         <h2>6. Transferência internacional</h2>
@@ -444,8 +455,8 @@ export function Privacidade() {
 
         <h2>10. Cookies e armazenamento no aparelho</h2>
         <p>
-          Usamos <strong>só um cookie essencial</strong>: o da sessão, para manter você
-          conectado. Também usamos o armazenamento local do navegador ou do app para preferências e para o
+          Usamos <strong>só um cookie essencial</strong>: o da sessão, para manter você conectado.
+          Também usamos o armazenamento local do navegador ou do app para preferências e para o
           estudo offline. Não usamos cookies de publicidade nem de rastreamento. As fontes e os
           ícones vêm do nosso próprio servidor.
         </p>
@@ -531,8 +542,8 @@ export function ExclusaoDeConta() {
             exigido pela legislação fiscal, por obrigação legal.
           </li>
           <li>
-            <strong>Registros de acesso</strong> (data, hora, IP e porta) por 6 meses, por
-            obrigação do Marco Civil da Internet (art. 15), e depois apagados automaticamente.
+            <strong>Registros de acesso</strong> (data, hora, IP e porta) por 6 meses, por obrigação
+            do Marco Civil da Internet (art. 15), e depois apagados automaticamente.
           </li>
           <li>
             <strong>Histórico de respostas e simulados</strong>, sem nome, e-mail nem qualquer dado
