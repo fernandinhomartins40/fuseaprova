@@ -1,0 +1,1101 @@
+{
+  "assunto": "aut-cascavel-saude-publica",
+  "nome": "Ética, bioética, humanização e segurança do paciente",
+  "cargos": [
+    1,
+    5,
+    8,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    27
+  ],
+  "status": "rascunho",
+  "origem": "autoral",
+  "questoes": [
+    {
+      "enunciado": "Os quatro princípios da bioética, no modelo de Beauchamp e Childress, são:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "autonomia, beneficência, não maleficência e justiça."
+        },
+        {
+          "letra": "B",
+          "texto": "autonomia, hierarquia, benevolência e legalidade."
+        },
+        {
+          "letra": "C",
+          "texto": "universalidade, equidade, integralidade e justiça."
+        },
+        {
+          "letra": "D",
+          "texto": "sigilo, beneficência, publicidade e igualdade."
+        },
+        {
+          "letra": "E",
+          "texto": "liberdade, não maleficência, eficiência e hierarquia."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "O modelo principialista reúne autonomia, beneficência, não maleficência e justiça. Universalidade, equidade e integralidade são princípios do SUS.",
+      "aula": {
+        "titulo": "Princípios da bioética",
+        "texto": "**Autonomia:** respeitar a escolha. **Beneficência:** fazer o bem. **Não maleficência:** não causar dano. **Justiça:** distribuir com equidade.",
+        "exemplos": []
+      },
+      "dica": "Não confunda com os princípios do SUS.",
+      "dicaBolso": "Autonomia, bem, não ao mal e justiça.",
+      "fonte": "Beauchamp e Childress, Princípios de Ética Biomédica",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Um paciente adulto, lúcido e bem informado recusa um tratamento sem risco iminente de morte. A equipe respeita a decisão. O princípio bioético aplicado é:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "a beneficência."
+        },
+        {
+          "letra": "B",
+          "texto": "a justiça."
+        },
+        {
+          "letra": "C",
+          "texto": "a autonomia."
+        },
+        {
+          "letra": "D",
+          "texto": "a hierarquia."
+        },
+        {
+          "letra": "E",
+          "texto": "a integralidade."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "Respeitar a decisão livre e esclarecida da pessoa capaz é aplicar a autonomia. A Lei nº 8.080/1990 também garante a preservação da autonomia das pessoas (art. 7º, III).",
+      "aula": {
+        "titulo": "Autonomia do paciente",
+        "texto": "A decisão precisa ser **livre** e **esclarecida**: a equipe explica riscos, benefícios e alternativas em **linguagem clara**, e a pessoa escolhe.",
+        "exemplos": []
+      },
+      "dica": "Quem decide sobre o próprio corpo?",
+      "dicaBolso": "Informou, a pessoa decide.",
+      "fonte": "Beauchamp e Childress, Princípios de Ética Biomédica; Lei nº 8.080/1990, art. 7º, III (planalto.gov.br)",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Conferir a dose de um medicamento para evitar dano ao paciente atende, de modo mais direto, ao princípio da:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "justiça."
+        },
+        {
+          "letra": "B",
+          "texto": "autonomia."
+        },
+        {
+          "letra": "C",
+          "texto": "publicidade."
+        },
+        {
+          "letra": "D",
+          "texto": "universalidade."
+        },
+        {
+          "letra": "E",
+          "texto": "não maleficência."
+        }
+      ],
+      "gabarito": "E",
+      "explicacao": "A não maleficência é o dever de não causar dano, inclusive por descuido evitável. Ela se liga às práticas de segurança do paciente.",
+      "aula": {
+        "titulo": "Primeiro, não causar dano",
+        "texto": "**Não maleficência** é **evitar o dano**. **Beneficência** é **promover o bem**. Checar dose, alergia e identificação é evitar dano.",
+        "exemplos": []
+      },
+      "dica": "A palavra-chave do enunciado é \"dano\".",
+      "dicaBolso": "Não maleficência: não causar dano.",
+      "fonte": "Beauchamp e Childress, Princípios de Ética Biomédica",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Definir, com critérios clínicos e iguais para todos, quem receberá primeiro um recurso escasso é aplicação do princípio bioético da:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "autonomia."
+        },
+        {
+          "letra": "B",
+          "texto": "justiça."
+        },
+        {
+          "letra": "C",
+          "texto": "não maleficência."
+        },
+        {
+          "letra": "D",
+          "texto": "confidencialidade."
+        },
+        {
+          "letra": "E",
+          "texto": "veracidade."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O princípio da justiça trata da distribuição equitativa de benefícios, riscos e recursos, sem privilégios nem discriminação.",
+      "aula": {
+        "titulo": "Justiça na saúde",
+        "texto": "Recurso é limitado, então o critério deve ser **necessidade e gravidade**, nunca amizade, renda ou influência. É a base ética da **classificação de risco**.",
+        "exemplos": []
+      },
+      "dica": "Trata da divisão de recursos.",
+      "dicaBolso": "Justiça: critério igual para todos.",
+      "fonte": "Beauchamp e Childress, Princípios de Ética Biomédica",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Revelar, sem justa causa, segredo de que se tem ciência em razão da profissão, podendo causar dano a outra pessoa, é:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "conduta permitida após a alta do paciente."
+        },
+        {
+          "letra": "B",
+          "texto": "apenas falta de educação, sem efeito legal."
+        },
+        {
+          "letra": "C",
+          "texto": "conduta permitida entre colegas de outros setores."
+        },
+        {
+          "letra": "D",
+          "texto": "crime de violação do segredo profissional."
+        },
+        {
+          "letra": "E",
+          "texto": "crime somente se houver pagamento pela informação."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "O art. 154 do Código Penal pune a revelação sem justa causa, com detenção de três meses a um ano ou multa. O dever de sigilo continua depois da alta e até depois da morte do paciente.",
+      "aula": {
+        "titulo": "Sigilo profissional",
+        "texto": "O sigilo cobre o que se **viu, ouviu ou leu** no atendimento. A informação circula **só entre quem cuida** do caso e na medida do necessário.",
+        "exemplos": []
+      },
+      "dica": "A lei penal trata do tema.",
+      "dicaBolso": "Soube no trabalho, fica no trabalho.",
+      "fonte": "Código Penal, art. 154 (planalto.gov.br)",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "A quebra do sigilo profissional em saúde é admitida em situação de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "notificação compulsória prevista em lei."
+        },
+        {
+          "letra": "B",
+          "texto": "pedido de um vizinho preocupado com o paciente."
+        },
+        {
+          "letra": "C",
+          "texto": "curiosidade de colega que não atende o caso."
+        },
+        {
+          "letra": "D",
+          "texto": "solicitação de um jornalista por telefone."
+        },
+        {
+          "letra": "E",
+          "texto": "comentário em rede social sem citar o nome."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "A notificação compulsória é dever legal, e por isso há justa causa. A informação vai só à autoridade sanitária, que também deve manter o sigilo. Mesmo sem o nome, uma publicação pode identificar o paciente.",
+      "aula": {
+        "titulo": "Quando o sigilo cede",
+        "texto": "Há justa causa em: **dever legal** (notificação compulsória, suspeita de violência), **autorização do paciente** e situações previstas nos códigos de ética. Revela-se **o mínimo necessário**.",
+        "exemplos": []
+      },
+      "dica": "Procure a única hipótese que vem da lei.",
+      "dicaBolso": "Sigilo cede para a lei, não para a curiosidade.",
+      "fonte": "Lei nº 6.259/1975, arts. 7º e 10 (planalto.gov.br)",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Um profissional fotografa um paciente no leito e publica a imagem em rede social, sem autorização. A conduta:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "é correta, desde que a publicação elogie o serviço de saúde."
+        },
+        {
+          "letra": "B",
+          "texto": "é correta, desde que a foto seja apagada no mesmo dia."
+        },
+        {
+          "letra": "C",
+          "texto": "viola a intimidade e o sigilo, mesmo que o rosto não apareça."
+        },
+        {
+          "letra": "D",
+          "texto": "só seria irregular se o paciente fosse menor de idade."
+        },
+        {
+          "letra": "E",
+          "texto": "só seria irregular se houvesse venda da imagem a terceiros."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "A Constituição protege a intimidade e a imagem (art. 5º, X), e a LGPD trata os dados de saúde como sensíveis. Tatuagem, leito, data e local podem identificar a pessoa mesmo sem o rosto.",
+      "aula": {
+        "titulo": "Imagem do paciente",
+        "texto": "Foto de paciente exige **finalidade** legítima e **autorização**. Dado de saúde é **dado pessoal sensível**. Nada de atendimento vai para a rede social pessoal.",
+        "exemplos": []
+      },
+      "dica": "Nem sempre é preciso o rosto para reconhecer alguém.",
+      "dicaBolso": "Paciente não é conteúdo.",
+      "fonte": "Constituição Federal, art. 5º, X, e Lei nº 13.709/2018, art. 5º, II (planalto.gov.br)",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Nas pesquisas que envolvem seres humanos, o documento que registra a concordância livre e informada do participante é o:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Termo de Ajustamento de Conduta."
+        },
+        {
+          "letra": "B",
+          "texto": "Alvará de Licença Sanitária."
+        },
+        {
+          "letra": "C",
+          "texto": "Atestado de Saúde Ocupacional."
+        },
+        {
+          "letra": "D",
+          "texto": "Boletim de Produção Ambulatorial."
+        },
+        {
+          "letra": "E",
+          "texto": "Termo de Consentimento Livre e Esclarecido."
+        }
+      ],
+      "gabarito": "E",
+      "explicacao": "A Resolução CNS nº 466/2012 prevê o Termo de Consentimento Livre e Esclarecido, em linguagem acessível. O participante pode desistir a qualquer momento, sem prejuízo.",
+      "aula": {
+        "titulo": "Consentimento na pesquisa",
+        "texto": "O **TCLE** explica objetivos, riscos e benefícios em **linguagem clara**. A participação é **voluntária**, e a pessoa pode **desistir quando quiser**. O projeto passa por um **Comitê de Ética em Pesquisa**.",
+        "exemplos": []
+      },
+      "dica": "O nome traz as palavras \"livre\" e \"esclarecido\".",
+      "dicaBolso": "TCLE: livre, esclarecido e pode desistir.",
+      "fonte": "Resolução CNS nº 466/2012, item IV",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "A Política Nacional de Humanização entende humanizar, no SUS, como:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "substituir os protocolos clínicos pela opinião de cada paciente."
+        },
+        {
+          "letra": "B",
+          "texto": "valorizar usuários, trabalhadores e gestores na produção de saúde."
+        },
+        {
+          "letra": "C",
+          "texto": "transferir o cuidado dos usuários para o trabalho voluntário."
+        },
+        {
+          "letra": "D",
+          "texto": "melhorar somente a decoração e a pintura das unidades de saúde."
+        },
+        {
+          "letra": "E",
+          "texto": "atender primeiro os usuários que elogiam a equipe do serviço."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "A política valoriza os diferentes sujeitos do processo de saúde: usuários, trabalhadores e gestores. A ambiência ajuda, mas humanizar não se resume a ela.",
+      "aula": {
+        "titulo": "HumanizaSUS",
+        "texto": "Criada em **2003**. Valoriza **usuários, trabalhadores e gestores**, com **autonomia**, **corresponsabilidade** e **vínculo**. Princípios: **transversalidade**, **atenção e gestão inseparáveis** e **protagonismo** dos sujeitos.",
+        "exemplos": []
+      },
+      "dica": "Inclui também quem trabalha no serviço.",
+      "dicaBolso": "Humanizar: usuário, trabalhador e gestor.",
+      "fonte": "Política Nacional de Humanização (HumanizaSUS), Ministério da Saúde",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "O acolhimento, como diretriz da Política Nacional de Humanização, consiste em:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "fazer uma triagem administrativa para reduzir o número de usuários."
+        },
+        {
+          "letra": "B",
+          "texto": "receber o usuário apenas no balcão, sem relação com o cuidado."
+        },
+        {
+          "letra": "C",
+          "texto": "encaminhar todos os usuários para o hospital mais próximo."
+        },
+        {
+          "letra": "D",
+          "texto": "escutar e reconhecer a necessidade do usuário em todo o atendimento."
+        },
+        {
+          "letra": "E",
+          "texto": "atender somente quem chegou nos primeiros minutos do expediente."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "O acolhimento é postura de escuta qualificada e responsabilização pelo usuário. Não é um espaço nem uma etapa: acontece do início ao fim do cuidado e é tarefa de toda a equipe.",
+      "aula": {
+        "titulo": "Acolhimento",
+        "texto": "É **escuta qualificada** com **resposta**: ouvir, avaliar a necessidade e dar um encaminhamento **responsável**. Não tem hora, local nem profissional exclusivo.",
+        "exemplos": []
+      },
+      "dica": "Não é só a recepção.",
+      "dicaBolso": "Acolher é escutar e se responsabilizar.",
+      "fonte": "Política Nacional de Humanização (HumanizaSUS), Ministério da Saúde",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "O acolhimento com classificação de risco organiza o atendimento conforme:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "a gravidade e o potencial de agravamento do caso."
+        },
+        {
+          "letra": "B",
+          "texto": "a ordem de chegada de cada usuário ao serviço."
+        },
+        {
+          "letra": "C",
+          "texto": "a distância entre a residência e a unidade."
+        },
+        {
+          "letra": "D",
+          "texto": "a renda declarada pela família do usuário."
+        },
+        {
+          "letra": "E",
+          "texto": "a indicação feita por um servidor do local."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "A classificação de risco troca a ordem de chegada pela avaliação da gravidade, do sofrimento e da vulnerabilidade, com protocolo. Ela não serve para dispensar o usuário sem atendimento.",
+      "aula": {
+        "titulo": "Classificação de risco",
+        "texto": "Quem está em maior **risco** é atendido **primeiro**. Quem espera deve ser **informado** e **reavaliado**, porque o quadro pode mudar.",
+        "exemplos": []
+      },
+      "dica": "Quem não pode esperar?",
+      "dicaBolso": "Risco vale mais que ordem de chegada.",
+      "fonte": "Política Nacional de Humanização (HumanizaSUS), Ministério da Saúde",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "A clínica ampliada, proposta pela Política Nacional de Humanização, busca:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "aumentar o número de consultas, com redução do tempo de cada uma."
+        },
+        {
+          "letra": "B",
+          "texto": "concentrar todas as decisões do tratamento em um único profissional."
+        },
+        {
+          "letra": "C",
+          "texto": "considerar a pessoa e seu contexto de vida, além da doença."
+        },
+        {
+          "letra": "D",
+          "texto": "ampliar a área física dos consultórios da unidade de saúde."
+        },
+        {
+          "letra": "E",
+          "texto": "tratar somente a doença, sem avaliar as condições sociais."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "A clínica ampliada integra saberes, considera a singularidade da pessoa e compartilha decisões entre equipe, usuário e família.",
+      "aula": {
+        "titulo": "Clínica ampliada",
+        "texto": "Olha o **sujeito**, e não só o **diagnóstico**: trabalho, família, renda e desejos. Uma ferramenta é o **projeto terapêutico singular**, feito em equipe com o usuário.",
+        "exemplos": []
+      },
+      "dica": "A ampliação é do olhar, e não do prédio.",
+      "dicaBolso": "Mais que a doença: a pessoa.",
+      "fonte": "Política Nacional de Humanização (HumanizaSUS), Ministério da Saúde",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "A pessoa internada em serviço de saúde tem direito a acompanhante. No caso da mulher, a Lei nº 14.737/2023 assegura o acompanhante:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "somente durante o parto, em hospital da rede pública."
+        },
+        {
+          "letra": "B",
+          "texto": "somente em cirurgias realizadas com anestesia geral."
+        },
+        {
+          "letra": "C",
+          "texto": "apenas quando houver pagamento de taxa ao hospital."
+        },
+        {
+          "letra": "D",
+          "texto": "apenas quando a paciente tiver menos de dezoito anos."
+        },
+        {
+          "letra": "E",
+          "texto": "em consultas, exames e procedimentos, públicos ou privados."
+        }
+      ],
+      "gabarito": "E",
+      "explicacao": "A Lei nº 14.737/2023 alterou a Lei nº 8.080/1990 (art. 19-J) para garantir à mulher acompanhante maior de idade em consultas, exames e procedimentos, em unidades públicas ou privadas, sem necessidade de aviso prévio.",
+      "aula": {
+        "titulo": "Direito a acompanhante",
+        "texto": "A mulher escolhe **acompanhante maior de idade** em **qualquer atendimento**, público ou privado. Em centro cirúrgico ou UTI com restrição, o acompanhante é **profissional de saúde**.",
+        "exemplos": []
+      },
+      "dica": "O direito foi ampliado em 2023.",
+      "dicaBolso": "Mulher: acompanhante sempre.",
+      "fonte": "Lei nº 8.080/1990, art. 19-J, com redação da Lei nº 14.737/2023 (planalto.gov.br)",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "A educação em saúde baseada no diálogo tem como característica:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "a transmissão de ordens da equipe para a população."
+        },
+        {
+          "letra": "B",
+          "texto": "a troca entre o saber técnico e o saber popular."
+        },
+        {
+          "letra": "C",
+          "texto": "o uso exclusivo de termos técnicos nas atividades."
+        },
+        {
+          "letra": "D",
+          "texto": "a culpabilização do usuário pelo seu adoecimento."
+        },
+        {
+          "letra": "E",
+          "texto": "a distribuição de folhetos, sem conversa com o grupo."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O modelo dialógico parte da realidade das pessoas e valoriza o saber popular, com construção conjunta. A transmissão de ordens corresponde ao modelo tradicional, ou bancário.",
+      "aula": {
+        "titulo": "Educação dialógica",
+        "texto": "**Modelo tradicional:** o profissional fala e o usuário escuta. **Modelo dialógico:** os dois **trocam saberes** e a pessoa ganha **autonomia** para cuidar de si.",
+        "exemplos": []
+      },
+      "dica": "Diálogo tem dois lados.",
+      "dicaBolso": "Educar é trocar, não mandar.",
+      "fonte": "Portaria GM/MS nº 2.761/2013 (Política Nacional de Educação Popular em Saúde)",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Antes de planejar uma ação educativa sobre hipertensão em um bairro, a equipe deve começar por:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "imprimir o material usado em outro Município."
+        },
+        {
+          "letra": "B",
+          "texto": "definir a punição para quem faltar aos encontros."
+        },
+        {
+          "letra": "C",
+          "texto": "escolher o palestrante com o maior número de títulos."
+        },
+        {
+          "letra": "D",
+          "texto": "conhecer as necessidades e a realidade daquele grupo."
+        },
+        {
+          "letra": "E",
+          "texto": "marcar a data da prova que avaliará os moradores."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "O planejamento começa pelo diagnóstico: quem são as pessoas, o que já sabem, como vivem e do que precisam. Só depois vêm objetivos, método, recursos e avaliação.",
+      "aula": {
+        "titulo": "Planejar a ação educativa",
+        "texto": "Etapas: **diagnóstico**, **objetivos**, **conteúdo e método**, **execução** e **avaliação**. Linguagem, horário e local devem caber na vida do grupo.",
+        "exemplos": []
+      },
+      "dica": "Qual é o primeiro passo de todo planejamento?",
+      "dicaBolso": "Primeiro conhecer, depois ensinar.",
+      "fonte": "Portaria GM/MS nº 2.761/2013 (Política Nacional de Educação Popular em Saúde)",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "A Educação Permanente em Saúde é diferente dos cursos isolados de atualização porque:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "parte dos problemas do trabalho e ocorre no cotidiano do serviço."
+        },
+        {
+          "letra": "B",
+          "texto": "é oferecida apenas a médicos, fora do horário de trabalho."
+        },
+        {
+          "letra": "C",
+          "texto": "tem como objetivo principal a emissão de certificados."
+        },
+        {
+          "letra": "D",
+          "texto": "dispensa a participação da equipe na escolha dos temas."
+        },
+        {
+          "letra": "E",
+          "texto": "trata de temas distantes da realidade da unidade de saúde."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "A Política Nacional de Educação Permanente em Saúde define a aprendizagem no trabalho, em que aprender e ensinar se incorporam ao cotidiano e transformam as práticas.",
+      "aula": {
+        "titulo": "Educação permanente",
+        "texto": "**Permanente:** nasce dos **problemas do serviço**, envolve **toda a equipe** e muda a prática. **Continuada:** atualização por categoria, em cursos pontuais.",
+        "exemplos": []
+      },
+      "dica": "O aprendizado nasce do próprio trabalho.",
+      "dicaBolso": "Permanente: aprende no trabalho, para o trabalho.",
+      "fonte": "Portaria GM/MS nº 1.996/2007 (Política Nacional de Educação Permanente em Saúde)",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "O Programa Nacional de Segurança do Paciente foi instituído pela:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Lei nº 8.080, de 1990."
+        },
+        {
+          "letra": "B",
+          "texto": "Lei nº 8.142, de 1990."
+        },
+        {
+          "letra": "C",
+          "texto": "Portaria GM/MS nº 529, de 2013."
+        },
+        {
+          "letra": "D",
+          "texto": "Portaria GM/MS nº 2.436, de 2017."
+        },
+        {
+          "letra": "E",
+          "texto": "Resolução CNS nº 466, de 2012."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "A Portaria nº 529/2013 criou o programa. A Lei nº 8.080 organiza o SUS, a Lei nº 8.142 trata da participação social, a Portaria nº 2.436 traz a Atenção Básica e a Resolução nº 466 trata da pesquisa com seres humanos.",
+      "aula": {
+        "titulo": "Programa Nacional de Segurança do Paciente",
+        "texto": "O programa, de **2013**, busca **qualificar o cuidado** em todos os estabelecimentos de saúde, públicos e privados. A **RDC nº 36/2013** da Anvisa trouxe as regras para os serviços.",
+        "exemplos": []
+      },
+      "dica": "É do mesmo ano da RDC nº 36 da Anvisa.",
+      "dicaBolso": "Segurança do paciente: Portaria 529/2013.",
+      "fonte": "Portaria GM/MS nº 529/2013 (Programa Nacional de Segurança do Paciente), art. 1º",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Segundo a Portaria nº 529/2013, incidente que resulta em dano ao paciente é chamado de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "risco assistencial."
+        },
+        {
+          "letra": "B",
+          "texto": "quase erro."
+        },
+        {
+          "letra": "C",
+          "texto": "cultura de segurança."
+        },
+        {
+          "letra": "D",
+          "texto": "queixa técnica."
+        },
+        {
+          "letra": "E",
+          "texto": "evento adverso."
+        }
+      ],
+      "gabarito": "E",
+      "explicacao": "O art. 4º define evento adverso como o incidente que resulta em dano ao paciente. Incidente é o evento que poderia ter resultado, ou resultou, em dano desnecessário.",
+      "aula": {
+        "titulo": "Incidente e evento adverso",
+        "texto": "**Incidente:** poderia causar ou causou dano. **Evento adverso:** **causou dano**. **Quase erro:** foi percebido **antes** de atingir o paciente.",
+        "exemplos": []
+      },
+      "dica": "O dano aconteceu.",
+      "dicaBolso": "Teve dano: evento adverso.",
+      "fonte": "Portaria GM/MS nº 529/2013 (Programa Nacional de Segurança do Paciente), art. 4º",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Faz parte das seis metas internacionais de segurança do paciente:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "reduzir o salário dos profissionais."
+        },
+        {
+          "letra": "B",
+          "texto": "identificar corretamente o paciente."
+        },
+        {
+          "letra": "C",
+          "texto": "aumentar o tempo de internação."
+        },
+        {
+          "letra": "D",
+          "texto": "eliminar as visitas dos familiares."
+        },
+        {
+          "letra": "E",
+          "texto": "ampliar o uso de antibióticos."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "As metas são: identificação correta, comunicação efetiva, segurança dos medicamentos, cirurgia segura, higiene das mãos e redução de quedas e lesões por pressão.",
+      "aula": {
+        "titulo": "As seis metas",
+        "texto": "**1** identificar; **2** comunicar; **3** medicamento seguro; **4** cirurgia segura; **5** higienizar as mãos; **6** evitar **quedas e lesões por pressão**.",
+        "exemplos": []
+      },
+      "dica": "É a primeira coisa a fazer antes de qualquer cuidado.",
+      "dicaBolso": "Identifica, comunica, medica, opera, lava, previne.",
+      "fonte": "Protocolos básicos de segurança do paciente, Portarias GM/MS nº 1.377/2013 e nº 2.095/2013",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Para identificar corretamente um paciente internado, o protocolo do Ministério da Saúde recomenda usar:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "somente o número do quarto e a posição do leito na enfermaria."
+        },
+        {
+          "letra": "B",
+          "texto": "somente o primeiro nome, dito em voz alta pelo profissional."
+        },
+        {
+          "letra": "C",
+          "texto": "somente o diagnóstico escrito em uma folha acima do leito."
+        },
+        {
+          "letra": "D",
+          "texto": "pelo menos dois identificadores, como nome completo e data de nascimento."
+        },
+        {
+          "letra": "E",
+          "texto": "a cor da roupa e a descrição física feita por outro paciente."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "O protocolo recomenda ao menos dois identificadores em pulseira. Quarto e leito não servem, porque o paciente pode ser transferido. A conferência é feita antes de cada cuidado.",
+      "aula": {
+        "titulo": "Identificação do paciente",
+        "texto": "Use **dois identificadores** (nome completo, nome da mãe, data de nascimento, prontuário) e **pergunte** ao paciente: \"qual é o seu nome completo?\". **Nunca** use quarto ou leito.",
+        "exemplos": []
+      },
+      "dica": "O leito muda, o nome não.",
+      "dicaBolso": "Dois identificadores, nunca o leito.",
+      "fonte": "Protocolo de Identificação do Paciente, Portaria GM/MS nº 2.095/2013",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Um dos cinco momentos para a higiene das mãos, segundo a Organização Mundial da Saúde, é:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "antes de tocar o paciente."
+        },
+        {
+          "letra": "B",
+          "texto": "somente no fim do plantão."
+        },
+        {
+          "letra": "C",
+          "texto": "somente ao retirar o jaleco."
+        },
+        {
+          "letra": "D",
+          "texto": "uma vez a cada duas horas."
+        },
+        {
+          "letra": "E",
+          "texto": "depois de preencher a ficha de ponto."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "Os cinco momentos são: antes de tocar o paciente, antes de procedimento limpo ou asséptico, após risco de exposição a fluidos, após tocar o paciente e após tocar superfícies próximas a ele.",
+      "aula": {
+        "titulo": "Cinco momentos",
+        "texto": "**Antes:** de tocar o paciente e de procedimento asséptico. **Depois:** de risco com fluidos, de tocar o paciente e de tocar **superfícies próximas**. Luva **não substitui** a higiene das mãos.",
+        "exemplos": []
+      },
+      "dica": "São dois \"antes\" e três \"depois\".",
+      "dicaBolso": "2 antes, 3 depois.",
+      "fonte": "Protocolo para a Prática de Higiene das Mãos, Portaria GM/MS nº 1.377/2013",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Ao receber por telefone o resultado crítico de um exame, a prática que favorece a comunicação efetiva é:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "memorizar e avisar a equipe na troca de plantão."
+        },
+        {
+          "letra": "B",
+          "texto": "pedir a um familiar que transmita o resultado."
+        },
+        {
+          "letra": "C",
+          "texto": "anotar, ler de volta e confirmar com quem informou."
+        },
+        {
+          "letra": "D",
+          "texto": "desligar e esperar a chegada do laudo impresso."
+        },
+        {
+          "letra": "E",
+          "texto": "anotar sem identificar o paciente, para guardar sigilo."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "A técnica de registrar, reler e confirmar evita erros de escuta. O registro deve ter a identificação do paciente, a data, a hora e o nome de quem informou e de quem recebeu.",
+      "aula": {
+        "titulo": "Comunicação segura",
+        "texto": "Em ordem ou resultado verbal: **anote**, **leia de volta** e **confirme**. Na passagem de plantão, use roteiro padronizado e evite abreviaturas duvidosas.",
+        "exemplos": []
+      },
+      "dica": "É preciso fechar o ciclo da mensagem.",
+      "dicaBolso": "Anota, relê, confirma.",
+      "fonte": "Metas internacionais de segurança do paciente (OMS); Portaria GM/MS nº 529/2013 (Programa Nacional de Segurança do Paciente), art. 7º",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "O Núcleo de Segurança do Paciente, segundo a RDC Anvisa nº 36/2013, é responsável por:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "julgar e punir os profissionais que cometerem erros."
+        },
+        {
+          "letra": "B",
+          "texto": "contratar os fornecedores de alimentação do serviço."
+        },
+        {
+          "letra": "C",
+          "texto": "definir o valor dos salários da equipe de enfermagem."
+        },
+        {
+          "letra": "D",
+          "texto": "autorizar as internações pagas por planos de saúde."
+        },
+        {
+          "letra": "E",
+          "texto": "elaborar e acompanhar o Plano de Segurança do Paciente."
+        }
+      ],
+      "gabarito": "E",
+      "explicacao": "Entre as competências do núcleo está elaborar, implantar, divulgar e manter atualizado o Plano de Segurança do Paciente. Seu papel é promover a gestão de risco, e não punir.",
+      "aula": {
+        "titulo": "Núcleo de Segurança do Paciente",
+        "texto": "O **NSP** elabora o **Plano de Segurança do Paciente**, implanta protocolos, analisa incidentes e **notifica** os eventos adversos ao Sistema Nacional de Vigilância Sanitária.",
+        "exemplos": []
+      },
+      "dica": "O nome do plano é parecido com o do núcleo.",
+      "dicaBolso": "NSP cuida do PSP.",
+      "fonte": "RDC Anvisa nº 36/2013, art. 7º",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Em uma cultura de segurança, a notificação de erros serve principalmente para:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "identificar um culpado e demiti-lo de imediato."
+        },
+        {
+          "letra": "B",
+          "texto": "aprender com as falhas e melhorar os processos."
+        },
+        {
+          "letra": "C",
+          "texto": "esconder o problema dos usuários e das famílias."
+        },
+        {
+          "letra": "D",
+          "texto": "comparar a produtividade entre os profissionais."
+        },
+        {
+          "letra": "E",
+          "texto": "reduzir o número de registros feitos no prontuário."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "A cultura de segurança substitui a culpa pela aprendizagem e incentiva a relatar e resolver problemas. Isso não elimina a responsabilidade em caso de conduta intencional ou negligente.",
+      "aula": {
+        "titulo": "Cultura de segurança",
+        "texto": "O erro costuma ter **causas no sistema**: rótulos parecidos, cansaço, falhas de comunicação. **Notificar** permite corrigir a causa. Culpar faz as pessoas **esconderem** o erro.",
+        "exemplos": []
+      },
+      "dica": "Troque a pergunta \"quem?\" por \"por quê?\".",
+      "dicaBolso": "Notificar para aprender.",
+      "fonte": "Portaria GM/MS nº 529/2013 (Programa Nacional de Segurança do Paciente), art. 4º",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "No modelo de Donabedian, a qualidade em saúde é avaliada em três dimensões:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "entrada, consumo e descarte."
+        },
+        {
+          "letra": "B",
+          "texto": "custo, lucro e demanda."
+        },
+        {
+          "letra": "C",
+          "texto": "planejamento, compra e venda."
+        },
+        {
+          "letra": "D",
+          "texto": "estrutura, processo e resultado."
+        },
+        {
+          "letra": "E",
+          "texto": "pessoal, material e imóvel."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "Estrutura são os recursos disponíveis; processo é o que se faz no cuidado; resultado é o efeito na saúde das pessoas.",
+      "aula": {
+        "titulo": "Tríade de Donabedian",
+        "texto": "**Estrutura:** o que se **tem** (pessoal, equipamentos). **Processo:** o que se **faz** (protocolos, consultas). **Resultado:** o que se **alcança** (cura, satisfação, mortalidade).",
+        "exemplos": []
+      },
+      "dica": "Tem, faz e alcança.",
+      "dicaBolso": "Estrutura, processo, resultado.",
+      "fonte": "Avedis Donabedian, modelo de avaliação da qualidade em saúde",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "A taxa de infecção hospitalar de uma unidade é, no modelo de Donabedian, um indicador de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "resultado."
+        },
+        {
+          "letra": "B",
+          "texto": "estrutura."
+        },
+        {
+          "letra": "C",
+          "texto": "investimento."
+        },
+        {
+          "letra": "D",
+          "texto": "processo."
+        },
+        {
+          "letra": "E",
+          "texto": "demanda."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "A infecção é um efeito do cuidado sobre o paciente, e por isso mede resultado. O número de pias por leito mede estrutura, e a adesão à higiene das mãos mede processo.",
+      "aula": {
+        "titulo": "Escolher o indicador",
+        "texto": "Pergunte: é algo que **existe** (estrutura), algo que se **faz** (processo) ou algo que **aconteceu com o paciente** (resultado)?",
+        "exemplos": []
+      },
+      "dica": "É o efeito final sobre as pessoas.",
+      "dicaBolso": "Aconteceu com o paciente: resultado.",
+      "fonte": "Avedis Donabedian, modelo de avaliação da qualidade em saúde",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "O ciclo PDCA, usado na melhoria da qualidade, tem as etapas de planejar, executar:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "vender e lucrar."
+        },
+        {
+          "letra": "B",
+          "texto": "punir e arquivar."
+        },
+        {
+          "letra": "C",
+          "texto": "verificar e agir."
+        },
+        {
+          "letra": "D",
+          "texto": "contratar e demitir."
+        },
+        {
+          "letra": "E",
+          "texto": "terceirizar e fiscalizar."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "PDCA vem de Plan, Do, Check e Act: planejar, executar, verificar e agir. O ciclo recomeça para manter a melhoria contínua.",
+      "aula": {
+        "titulo": "Ciclo PDCA",
+        "texto": "**P** planejar a mudança; **D** executar; **C** verificar os resultados; **A** agir, padronizando o que deu certo ou corrigindo. Depois, **recomeça**.",
+        "exemplos": []
+      },
+      "dica": "Check significa conferir.",
+      "dicaBolso": "Planeja, faz, confere, ajusta.",
+      "fonte": "Ciclo PDCA (Shewhart e Deming), ferramenta de gestão da qualidade",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Oferecer mais visitas domiciliares às famílias em maior vulnerabilidade atende ao princípio da:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "centralização."
+        },
+        {
+          "letra": "B",
+          "texto": "uniformidade."
+        },
+        {
+          "letra": "C",
+          "texto": "hierarquização."
+        },
+        {
+          "letra": "D",
+          "texto": "gratuidade."
+        },
+        {
+          "letra": "E",
+          "texto": "equidade."
+        }
+      ],
+      "gabarito": "E",
+      "explicacao": "Equidade é tratar de modo diferente quem tem necessidades diferentes, para reduzir desigualdades. Oferecer o mesmo a todos, sem olhar a necessidade, seria uniformidade.",
+      "aula": {
+        "titulo": "Equidade no SUS",
+        "texto": "**Universalidade:** para todos. **Integralidade:** cuidado completo, da promoção à reabilitação. **Equidade:** **mais** para quem **precisa mais**.",
+        "exemplos": []
+      },
+      "dica": "Quem precisa mais recebe mais.",
+      "dicaBolso": "Equidade: a cada um conforme a necessidade.",
+      "fonte": "Lei nº 8.080/1990, art. 7º (planalto.gov.br)",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Para a Lei nº 8.080/1990, a saúde é direito fundamental do ser humano, e o dever do Estado:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "exclui a responsabilidade das pessoas e das empresas pela saúde."
+        },
+        {
+          "letra": "B",
+          "texto": "não exclui o das pessoas, da família, das empresas e da sociedade."
+        },
+        {
+          "letra": "C",
+          "texto": "limita-se a atender os trabalhadores com carteira assinada."
+        },
+        {
+          "letra": "D",
+          "texto": "limita-se a financiar os hospitais privados contratados."
+        },
+        {
+          "letra": "E",
+          "texto": "só existe quando a pessoa não tem plano privado de saúde."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 2º, § 2º, afirma que o dever do Estado não exclui o das pessoas, da família, das empresas e da sociedade. O acesso ao SUS é universal, com ou sem plano de saúde.",
+      "aula": {
+        "titulo": "Dever de cuidar da saúde",
+        "texto": "O **Estado** garante o direito com **políticas** e **acesso universal e igualitário**. **Pessoas, família, empresas e sociedade** também têm deveres.",
+        "exemplos": []
+      },
+      "dica": "O dever é dividido.",
+      "dicaBolso": "O Estado deve, e todos colaboram.",
+      "fonte": "Lei nº 8.080/1990, art. 2º (planalto.gov.br)",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "São fatores determinantes e condicionantes da saúde, entre outros, segundo a Lei nº 8.080/1990:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "somente a herança genética e a idade de cada pessoa."
+        },
+        {
+          "letra": "B",
+          "texto": "somente o número de hospitais e de leitos do Município."
+        },
+        {
+          "letra": "C",
+          "texto": "a quantidade de farmácias e de laboratórios particulares."
+        },
+        {
+          "letra": "D",
+          "texto": "a alimentação, a moradia, o saneamento básico e o trabalho."
+        },
+        {
+          "letra": "E",
+          "texto": "apenas os hábitos individuais, sem relação com a renda."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "O art. 3º cita alimentação, moradia, saneamento básico, meio ambiente, trabalho, renda, educação, atividade física, transporte, lazer e acesso a bens e serviços essenciais.",
+      "aula": {
+        "titulo": "Determinantes da saúde",
+        "texto": "Saúde depende de **como se vive**: comida, casa, água tratada, trabalho, renda, escola, transporte e lazer. Por isso a ação é **intersetorial**.",
+        "exemplos": []
+      },
+      "dica": "Vai além do hospital.",
+      "dicaBolso": "Saúde também é casa, comida e trabalho.",
+      "fonte": "Lei nº 8.080/1990, art. 3º (planalto.gov.br)",
+      "dificuldade": 1
+    }
+  ]
+}

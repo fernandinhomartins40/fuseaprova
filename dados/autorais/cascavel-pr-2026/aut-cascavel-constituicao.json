@@ -1,0 +1,1306 @@
+{
+  "assunto": "aut-cascavel-constituicao",
+  "nome": "Constituição Federal: artigos do edital",
+  "cargos": "todos",
+  "status": "rascunho",
+  "origem": "autoral",
+  "questoes": [
+    {
+      "enunciado": "É fundamento da República Federativa do Brasil, nos termos do art. 1º da Constituição Federal:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "a dignidade da pessoa humana."
+        },
+        {
+          "letra": "B",
+          "texto": "a garantia do desenvolvimento nacional."
+        },
+        {
+          "letra": "C",
+          "texto": "a erradicação da pobreza."
+        },
+        {
+          "letra": "D",
+          "texto": "a defesa da paz."
+        },
+        {
+          "letra": "E",
+          "texto": "a cooperação entre os povos."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "O art. 1º, III, traz a dignidade da pessoa humana. Desenvolvimento nacional e erradicação da pobreza são objetivos (art. 3º). Defesa da paz e cooperação são princípios das relações internacionais (art. 4º).",
+      "aula": {
+        "titulo": "Fundamentos da República",
+        "texto": "São **cinco**: **soberania, cidadania, dignidade da pessoa humana, valores sociais do trabalho e da livre iniciativa** e **pluralismo político**.",
+        "exemplos": []
+      },
+      "dica": "Fundamento é base, e não meta a alcançar.",
+      "dicaBolso": "SoCiDiVaPlu.",
+      "fonte": "Constituição Federal de 1988, art. 1º, III (planalto.gov.br)",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Assinale o objetivo fundamental da República previsto no art. 3º da Constituição Federal.",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Assegurar o pluralismo político."
+        },
+        {
+          "letra": "B",
+          "texto": "Garantir a independência nacional."
+        },
+        {
+          "letra": "C",
+          "texto": "Reduzir as desigualdades sociais e regionais."
+        },
+        {
+          "letra": "D",
+          "texto": "Conceder asilo político."
+        },
+        {
+          "letra": "E",
+          "texto": "Preservar a soberania do Estado."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "O art. 3º, III, fala em erradicar a pobreza e a marginalização e reduzir as desigualdades sociais e regionais. Pluralismo e soberania são fundamentos. Independência nacional e asilo político estão no art. 4º.",
+      "aula": {
+        "titulo": "Objetivos fundamentais",
+        "texto": "Os objetivos começam com **verbo de ação**: **construir** sociedade livre, justa e solidária; **garantir** o desenvolvimento; **erradicar** a pobreza; **promover** o bem de todos.",
+        "exemplos": []
+      },
+      "dica": "Procure uma meta social.",
+      "dicaBolso": "Objetivo é verbo: construir, garantir, erradicar, promover.",
+      "fonte": "Constituição Federal de 1988, art. 3º (planalto.gov.br)",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "A República Federativa do Brasil rege-se, nas suas relações internacionais, pelo princípio:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "do pluralismo político."
+        },
+        {
+          "letra": "B",
+          "texto": "da livre iniciativa."
+        },
+        {
+          "letra": "C",
+          "texto": "da cidadania."
+        },
+        {
+          "letra": "D",
+          "texto": "da redução das desigualdades."
+        },
+        {
+          "letra": "E",
+          "texto": "da autodeterminação dos povos."
+        }
+      ],
+      "gabarito": "E",
+      "explicacao": "O art. 4º, III, lista a autodeterminação dos povos. Pluralismo, livre iniciativa e cidadania são fundamentos (art. 1º), e a redução das desigualdades é objetivo (art. 3º).",
+      "aula": {
+        "titulo": "Princípios internacionais",
+        "texto": "O **art. 4º** olha para fora do país: **independência nacional**, **direitos humanos**, **autodeterminação**, **não intervenção**, **igualdade entre Estados**, **defesa da paz**, **repúdio ao terrorismo e ao racismo** e **asilo político**.",
+        "exemplos": []
+      },
+      "dica": "Pense na relação entre países.",
+      "dicaBolso": "Art. 4º: o Brasil com os outros países.",
+      "fonte": "Constituição Federal de 1988, art. 4º, III (planalto.gov.br)",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "São Poderes da União, independentes e harmônicos entre si:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "o Legislativo, o Executivo e o Ministério Público."
+        },
+        {
+          "letra": "B",
+          "texto": "o Legislativo, o Executivo e o Judiciário."
+        },
+        {
+          "letra": "C",
+          "texto": "o Executivo, o Judiciário e o Tribunal de Contas."
+        },
+        {
+          "letra": "D",
+          "texto": "o Judiciário, o Legislativo e a Defensoria Pública."
+        },
+        {
+          "letra": "E",
+          "texto": "o Executivo, o Legislativo e as Forças Armadas."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 2º cita Legislativo, Executivo e Judiciário. Ministério Público, Defensoria e Tribunal de Contas são instituições autônomas ou auxiliares, e não Poderes.",
+      "aula": {
+        "titulo": "Separação dos Poderes",
+        "texto": "Na **União** e nos **Estados** são **três Poderes**. No **Município** são **dois**: Legislativo e Executivo, porque o Judiciário não é municipal.",
+        "exemplos": []
+      },
+      "dica": "São os três clássicos.",
+      "dicaBolso": "União: 3 Poderes. Município: 2.",
+      "fonte": "Constituição Federal de 1988, art. 2º (planalto.gov.br)",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Sobre a inviolabilidade da casa, a Constituição permite entrar sem o consentimento do morador, por determinação judicial, somente:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "durante a noite."
+        },
+        {
+          "letra": "B",
+          "texto": "nos dias úteis."
+        },
+        {
+          "letra": "C",
+          "texto": "em qualquer horário."
+        },
+        {
+          "letra": "D",
+          "texto": "durante o dia."
+        },
+        {
+          "letra": "E",
+          "texto": "com a presença de um vizinho."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "O art. 5º, XI, só autoriza o cumprimento da ordem judicial durante o dia. Flagrante delito, desastre e prestação de socorro permitem a entrada a qualquer hora.",
+      "aula": {
+        "titulo": "Casa é asilo inviolável",
+        "texto": "**A qualquer hora:** flagrante delito, desastre ou socorro. **Só de dia:** ordem **judicial**. Nenhuma autoridade administrativa pode autorizar a entrada.",
+        "exemplos": []
+      },
+      "dica": "O juiz não manda entrar de madrugada.",
+      "dicaBolso": "Ordem judicial: de dia.",
+      "fonte": "Constituição Federal de 1988, art. 5º, XI (planalto.gov.br)",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "A Constituição Federal assegura a livre manifestação do pensamento, sendo:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "vedado o anonimato."
+        },
+        {
+          "letra": "B",
+          "texto": "exigida licença prévia."
+        },
+        {
+          "letra": "C",
+          "texto": "permitido o anonimato."
+        },
+        {
+          "letra": "D",
+          "texto": "proibida a crítica a autoridades."
+        },
+        {
+          "letra": "E",
+          "texto": "exigido registro em cartório."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "O art. 5º, IV, garante a livre manifestação do pensamento e veda o anonimato. Quem se sente ofendido tem direito de resposta e indenização (inciso V).",
+      "aula": {
+        "titulo": "Liberdade de expressão",
+        "texto": "Falar é **livre**, mas com **identificação**: é isso que permite o **direito de resposta** e a **indenização** por dano material, moral ou à imagem. Censura e licença prévia são proibidas.",
+        "exemplos": []
+      },
+      "dica": "Quem fala precisa aparecer.",
+      "dicaBolso": "Fala livre, com nome.",
+      "fonte": "Constituição Federal de 1988, art. 5º, IV e V (planalto.gov.br)",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Moradores de um bairro querem fazer uma reunião pacífica, sem armas, em uma praça pública. A Constituição exige:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "autorização da Prefeitura."
+        },
+        {
+          "letra": "B",
+          "texto": "autorização da polícia militar."
+        },
+        {
+          "letra": "C",
+          "texto": "aviso prévio à autoridade competente."
+        },
+        {
+          "letra": "D",
+          "texto": "pagamento de taxa municipal."
+        },
+        {
+          "letra": "E",
+          "texto": "aprovação da Câmara Municipal."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "O art. 5º, XVI, dispensa autorização e exige apenas aviso prévio, para que não se frustre outra reunião marcada para o mesmo local.",
+      "aula": {
+        "titulo": "Direito de reunião",
+        "texto": "Condições: **pacífica, sem armas**, em **local aberto ao público**, com **aviso prévio** e sem atrapalhar outra reunião já marcada. **Não precisa de autorização**.",
+        "exemplos": []
+      },
+      "dica": "Avisar não é pedir.",
+      "dicaBolso": "Reunião: avisa, não pede.",
+      "fonte": "Constituição Federal de 1988, art. 5º, XVI (planalto.gov.br)",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "O remédio constitucional adequado para quem sofre ameaça à liberdade de locomoção por ilegalidade é:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "o habeas data."
+        },
+        {
+          "letra": "B",
+          "texto": "o mandado de injunção."
+        },
+        {
+          "letra": "C",
+          "texto": "a ação popular."
+        },
+        {
+          "letra": "D",
+          "texto": "o mandado de segurança."
+        },
+        {
+          "letra": "E",
+          "texto": "o habeas corpus."
+        }
+      ],
+      "gabarito": "E",
+      "explicacao": "O art. 5º, LXVIII, prevê o habeas corpus para quem sofre ou se acha ameaçado de sofrer violência ou coação na liberdade de locomoção, por ilegalidade ou abuso de poder.",
+      "aula": {
+        "titulo": "Remédios constitucionais",
+        "texto": "**Habeas corpus:** ir e vir. **Habeas data:** dados da própria pessoa. **Mandado de segurança:** direito líquido e certo. **Mandado de injunção:** falta de norma. **Ação popular:** patrimônio público.",
+        "exemplos": []
+      },
+      "dica": "Pense no direito de ir e vir.",
+      "dicaBolso": "Corpo livre: habeas corpus.",
+      "fonte": "Constituição Federal de 1988, art. 5º, LXVIII (planalto.gov.br)",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Um cidadão quer conhecer informações sobre ele mesmo que constam do banco de dados de um órgão público, e o pedido foi negado. Ele pode usar:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "o habeas corpus."
+        },
+        {
+          "letra": "B",
+          "texto": "o habeas data."
+        },
+        {
+          "letra": "C",
+          "texto": "a ação popular."
+        },
+        {
+          "letra": "D",
+          "texto": "o mandado de injunção."
+        },
+        {
+          "letra": "E",
+          "texto": "a ação civil pública."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 5º, LXXII, prevê o habeas data para conhecer ou retificar informações da própria pessoa em registros de entidades governamentais ou de caráter público.",
+      "aula": {
+        "titulo": "Habeas data",
+        "texto": "Serve para **conhecer** ou **corrigir** dados **da própria pessoa** em banco público ou de caráter público. É **gratuito** e exige que o pedido administrativo tenha sido **recusado**.",
+        "exemplos": []
+      },
+      "dica": "A palavra \"data\" quer dizer dados.",
+      "dicaBolso": "Meus dados: habeas data.",
+      "fonte": "Constituição Federal de 1988, art. 5º, LXXII (planalto.gov.br)",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "A ação popular, prevista na Constituição Federal, pode ser proposta por:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "qualquer estrangeiro."
+        },
+        {
+          "letra": "B",
+          "texto": "qualquer pessoa jurídica."
+        },
+        {
+          "letra": "C",
+          "texto": "somente partidos políticos."
+        },
+        {
+          "letra": "D",
+          "texto": "qualquer cidadão."
+        },
+        {
+          "letra": "E",
+          "texto": "somente o Ministério Público."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "O art. 5º, LXXIII, dá legitimidade a qualquer cidadão, isto é, a quem está no gozo dos direitos políticos. Pessoa jurídica não pode propor (Súmula 365 do STF).",
+      "aula": {
+        "titulo": "Ação popular",
+        "texto": "O **cidadão** (eleitor) pode pedir a anulação de ato lesivo ao **patrimônio público**, à **moralidade**, ao **meio ambiente** e ao **patrimônio histórico**. Sem má-fé, não paga custas.",
+        "exemplos": []
+      },
+      "dica": "É preciso ter título de eleitor.",
+      "dicaBolso": "Ação popular: quem vota propõe.",
+      "fonte": "Constituição Federal de 1988, art. 5º, LXXIII (planalto.gov.br)",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Nos termos da Constituição, a prática do racismo constitui crime:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "inafiançável e imprescritível."
+        },
+        {
+          "letra": "B",
+          "texto": "afiançável e imprescritível."
+        },
+        {
+          "letra": "C",
+          "texto": "inafiançável e prescritível em vinte anos."
+        },
+        {
+          "letra": "D",
+          "texto": "afiançável e prescritível em dez anos."
+        },
+        {
+          "letra": "E",
+          "texto": "sujeito à pena de morte."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "O art. 5º, XLII, define o racismo como crime inafiançável e imprescritível, sujeito à pena de reclusão. Tortura, tráfico, terrorismo e crimes hediondos são inafiançáveis, mas prescrevem.",
+      "aula": {
+        "titulo": "Racismo na Constituição",
+        "texto": "**Racismo** e **ação de grupos armados** contra a ordem constitucional: **inafiançáveis e imprescritíveis**. **Tortura, tráfico, terrorismo e hediondos:** inafiançáveis e sem graça ou anistia.",
+        "exemplos": []
+      },
+      "dica": "Não cabe fiança nem passa com o tempo.",
+      "dicaBolso": "Racismo: sem fiança e sem prazo.",
+      "fonte": "Constituição Federal de 1988, art. 5º, XLII (planalto.gov.br)",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "São direitos sociais, conforme o art. 6º da Constituição Federal:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "a propriedade, a herança e o sigilo bancário."
+        },
+        {
+          "letra": "B",
+          "texto": "a vida, a liberdade e a livre iniciativa."
+        },
+        {
+          "letra": "C",
+          "texto": "a educação, a saúde, a moradia e o transporte."
+        },
+        {
+          "letra": "D",
+          "texto": "a nacionalidade, o voto e a filiação partidária."
+        },
+        {
+          "letra": "E",
+          "texto": "a soberania, a cidadania e o pluralismo."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "O art. 6º cita educação, saúde, alimentação, trabalho, moradia, transporte, lazer, segurança, previdência social, proteção à maternidade e à infância e assistência aos desamparados.",
+      "aula": {
+        "titulo": "Direitos sociais",
+        "texto": "Direitos sociais pedem **ação do Estado**: **educação, saúde, alimentação, trabalho, moradia, transporte, lazer, segurança, previdência, maternidade, infância e assistência**.",
+        "exemplos": []
+      },
+      "dica": "São os que dependem de serviço público.",
+      "dicaBolso": "Direito social: o Estado precisa fazer.",
+      "fonte": "Constituição Federal de 1988, art. 6º (planalto.gov.br)",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "É direito dos trabalhadores urbanos e rurais, segundo o art. 7º da Constituição Federal:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "férias anuais de quarenta e cinco dias, sem acréscimo."
+        },
+        {
+          "letra": "B",
+          "texto": "jornada diária de trabalho de até dez horas."
+        },
+        {
+          "letra": "C",
+          "texto": "aviso prévio de, no mínimo, sessenta dias."
+        },
+        {
+          "letra": "D",
+          "texto": "hora extra com acréscimo mínimo de vinte por cento."
+        },
+        {
+          "letra": "E",
+          "texto": "férias anuais remuneradas com, pelo menos, um terço a mais."
+        }
+      ],
+      "gabarito": "E",
+      "explicacao": "O art. 7º, XVII, garante férias com pelo menos um terço a mais. O inciso XVI fixa a hora extra em, no mínimo, 50% a mais, e o XXI, o aviso prévio de no mínimo trinta dias.",
+      "aula": {
+        "titulo": "Direitos dos trabalhadores",
+        "texto": "Números do art. 7º: jornada de **8 horas** e **44 semanais**, hora extra de no mínimo **50%**, férias com **1/3**, licença à gestante de **120 dias** e aviso prévio de no mínimo **30 dias**.",
+        "exemplos": []
+      },
+      "dica": "O terço de férias está na Constituição.",
+      "dicaBolso": "Férias + 1/3.",
+      "fonte": "Constituição Federal de 1988, art. 7º, XVII (planalto.gov.br)",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "A Constituição proíbe trabalho noturno, perigoso ou insalubre a menores de dezoito anos e qualquer trabalho a menores de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "quatorze anos, salvo como aprendiz a partir de doze."
+        },
+        {
+          "letra": "B",
+          "texto": "dezesseis anos, salvo como aprendiz a partir de quatorze."
+        },
+        {
+          "letra": "C",
+          "texto": "dezoito anos, sem nenhuma exceção."
+        },
+        {
+          "letra": "D",
+          "texto": "quinze anos, salvo com autorização dos pais."
+        },
+        {
+          "letra": "E",
+          "texto": "dezesseis anos, sem nenhuma exceção."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 7º, XXXIII, proíbe qualquer trabalho a menores de dezesseis anos, salvo na condição de aprendiz, a partir dos quatorze.",
+      "aula": {
+        "titulo": "Trabalho do adolescente",
+        "texto": "**Menos de 14:** não trabalha. **14 e 15:** só como **aprendiz**. **16 e 17:** pode, menos trabalho **noturno, perigoso ou insalubre**. **18:** sem restrição de idade.",
+        "exemplos": []
+      },
+      "dica": "São três idades: 14, 16 e 18.",
+      "dicaBolso": "14 aprende, 16 trabalha, 18 tudo.",
+      "fonte": "Constituição Federal de 1988, art. 7º, XXXIII (planalto.gov.br)",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "São brasileiros natos, de acordo com a Constituição Federal:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "os nascidos no Brasil, ainda que de pais estrangeiros a serviço de seu país."
+        },
+        {
+          "letra": "B",
+          "texto": "os estrangeiros que residem no Brasil há mais de quinze anos ininterruptos."
+        },
+        {
+          "letra": "C",
+          "texto": "os originários de países de língua portuguesa com um ano de residência."
+        },
+        {
+          "letra": "D",
+          "texto": "os nascidos no Brasil, ainda que de pais estrangeiros que não estejam a serviço de seu país."
+        },
+        {
+          "letra": "E",
+          "texto": "os estrangeiros casados com brasileiros há mais de cinco anos seguidos."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "O art. 12, I, \"a\", considera natos os nascidos no Brasil, mesmo de pais estrangeiros, desde que estes não estejam a serviço de seu país. Residência prolongada e língua portuguesa levam à naturalização.",
+      "aula": {
+        "titulo": "Brasileiro nato",
+        "texto": "**Nato:** nasceu no **Brasil** (salvo filho de estrangeiro a serviço do país dele) ou no exterior, de pai ou mãe brasileiros, nas condições da Constituição. **Naturalizado:** adquiriu depois.",
+        "exemplos": []
+      },
+      "dica": "Nasceu aqui, em regra é nato.",
+      "dicaBolso": "Solo brasileiro, brasileiro nato.",
+      "fonte": "Constituição Federal de 1988, art. 12, I, \"a\" (planalto.gov.br)",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "É privativo de brasileiro nato o cargo de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Ministro do Supremo Tribunal Federal."
+        },
+        {
+          "letra": "B",
+          "texto": "Prefeito Municipal."
+        },
+        {
+          "letra": "C",
+          "texto": "Governador de Estado."
+        },
+        {
+          "letra": "D",
+          "texto": "Deputado Estadual."
+        },
+        {
+          "letra": "E",
+          "texto": "Ministro da Saúde."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "O art. 12, § 3º, inclui os Ministros do STF na lista. Entre os Ministros de Estado, só o da Defesa precisa ser nato. Prefeito, governador e deputado estadual podem ser naturalizados.",
+      "aula": {
+        "titulo": "Cargos de brasileiro nato",
+        "texto": "Só natos: **Presidente e Vice**, **Presidentes da Câmara e do Senado**, **Ministro do STF**, **carreira diplomática**, **oficial das Forças Armadas** e **Ministro da Defesa**.",
+        "exemplos": []
+      },
+      "dica": "Está na linha de sucessão do Presidente da República.",
+      "dicaBolso": "MP3.COM.",
+      "fonte": "Constituição Federal de 1988, art. 12, § 3º (planalto.gov.br)",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Conforme a Constituição, o alistamento eleitoral e o voto são facultativos para:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "os maiores de sessenta anos."
+        },
+        {
+          "letra": "B",
+          "texto": "os maiores de dezoito anos."
+        },
+        {
+          "letra": "C",
+          "texto": "os maiores de setenta anos."
+        },
+        {
+          "letra": "D",
+          "texto": "os servidores públicos."
+        },
+        {
+          "letra": "E",
+          "texto": "os residentes na zona rural."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "O art. 14, § 1º, II, torna o voto facultativo para os analfabetos, os maiores de setenta anos e os maiores de dezesseis e menores de dezoito anos.",
+      "aula": {
+        "titulo": "Voto obrigatório e facultativo",
+        "texto": "**Obrigatório:** de 18 a 70 anos. **Facultativo:** analfabetos, mais de **70** e entre **16 e 18**. **Não podem se alistar:** estrangeiros e conscritos.",
+        "exemplos": []
+      },
+      "dica": "A idade é maior que a do Estatuto da Pessoa Idosa.",
+      "dicaBolso": "Facultativo: 16, 17, analfabeto e 70+.",
+      "fonte": "Constituição Federal de 1988, art. 14, § 1º (planalto.gov.br)",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "A idade mínima exigida pela Constituição para o cargo de Vereador é de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "16 anos."
+        },
+        {
+          "letra": "B",
+          "texto": "21 anos."
+        },
+        {
+          "letra": "C",
+          "texto": "30 anos."
+        },
+        {
+          "letra": "D",
+          "texto": "35 anos."
+        },
+        {
+          "letra": "E",
+          "texto": "18 anos."
+        }
+      ],
+      "gabarito": "E",
+      "explicacao": "O art. 14, § 3º, VI, exige 18 anos para Vereador, 21 para Prefeito e Deputado, 30 para Governador e 35 para Presidente e Senador.",
+      "aula": {
+        "titulo": "Idade para ser eleito",
+        "texto": "**35:** Presidente, Vice e Senador. **30:** Governador e Vice. **21:** Deputados, Prefeito e Vice. **18:** Vereador.",
+        "exemplos": []
+      },
+      "dica": "É a menor idade da lista.",
+      "dicaBolso": "35, 30, 21, 18.",
+      "fonte": "Constituição Federal de 1988, art. 14, § 3º, VI (planalto.gov.br)",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "A criação de um município depende de lei estadual, de estudos de viabilidade e de consulta prévia às populações envolvidas, por meio de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "referendo."
+        },
+        {
+          "letra": "B",
+          "texto": "plebiscito."
+        },
+        {
+          "letra": "C",
+          "texto": "iniciativa popular."
+        },
+        {
+          "letra": "D",
+          "texto": "audiência pública."
+        },
+        {
+          "letra": "E",
+          "texto": "sufrágio indireto."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 18, § 4º, exige plebiscito, que é a consulta feita antes da decisão. O referendo é feito depois, para confirmar ou rejeitar.",
+      "aula": {
+        "titulo": "Plebiscito e referendo",
+        "texto": "**Plebiscito:** o povo decide **antes**. **Referendo:** o povo confirma **depois**. Para criar município, a consulta é **prévia** e ouve **todas** as populações envolvidas.",
+        "exemplos": []
+      },
+      "dica": "A palavra \"prévia\" entrega a resposta.",
+      "dicaBolso": "Plebiscito antes, referendo depois.",
+      "fonte": "Constituição Federal de 1988, art. 18, § 4º (planalto.gov.br)",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "É vedado à União, aos Estados, ao Distrito Federal e aos Municípios, segundo o art. 19 da Constituição:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "cooperar com entidades religiosas no interesse público."
+        },
+        {
+          "letra": "B",
+          "texto": "aceitar documentos públicos de outro Estado."
+        },
+        {
+          "letra": "C",
+          "texto": "instituir impostos previstos na Constituição."
+        },
+        {
+          "letra": "D",
+          "texto": "criar distinções entre brasileiros."
+        },
+        {
+          "letra": "E",
+          "texto": "organizar os seus próprios serviços."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "O art. 19, III, proíbe criar distinções entre brasileiros ou preferências entre si. A colaboração de interesse público com igrejas é uma exceção permitida no inciso I.",
+      "aula": {
+        "titulo": "Vedações do art. 19",
+        "texto": "Três proibições: ligar-se a **cultos** (salvo colaboração de interesse público), **recusar fé** a documentos públicos e criar **distinções entre brasileiros**.",
+        "exemplos": []
+      },
+      "dica": "Todo brasileiro vale o mesmo em qualquer Estado.",
+      "dicaBolso": "Culto, fé e distinção: vedados.",
+      "fonte": "Constituição Federal de 1988, art. 19 (planalto.gov.br)",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "A lei orgânica do Município é votada em dois turnos, com intervalo mínimo de dez dias, e aprovada por:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "dois terços dos membros da Câmara Municipal."
+        },
+        {
+          "letra": "B",
+          "texto": "maioria simples dos membros da Câmara Municipal."
+        },
+        {
+          "letra": "C",
+          "texto": "três quintos dos membros da Assembleia Legislativa."
+        },
+        {
+          "letra": "D",
+          "texto": "maioria absoluta dos membros da Câmara Municipal."
+        },
+        {
+          "letra": "E",
+          "texto": "dois terços dos eleitores do Município."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "O art. 29 da Constituição exige dois turnos, com intervalo mínimo de dez dias, e dois terços dos membros da Câmara, que a promulgará.",
+      "aula": {
+        "titulo": "Lei orgânica municipal",
+        "texto": "Guarde **2 turnos, 10 dias e 2/3**. Quem **promulga** é a própria **Câmara**: não há sanção do Prefeito.",
+        "exemplos": []
+      },
+      "dica": "É quórum maior que o da emenda à Constituição.",
+      "dicaBolso": "2 turnos, 10 dias, 2/3.",
+      "fonte": "Constituição Federal de 1988, art. 29 (planalto.gov.br)",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Compete aos Municípios, nos termos do art. 30 da Constituição Federal:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "legislar sobre direito penal e processual."
+        },
+        {
+          "letra": "B",
+          "texto": "manter relações com Estados estrangeiros."
+        },
+        {
+          "letra": "C",
+          "texto": "legislar sobre assuntos de interesse local."
+        },
+        {
+          "letra": "D",
+          "texto": "organizar o Poder Judiciário local."
+        },
+        {
+          "letra": "E",
+          "texto": "emitir moeda e administrar o câmbio."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "O art. 30, I, dá ao Município a competência para legislar sobre assuntos de interesse local. Direito penal, relações exteriores e moeda são da União.",
+      "aula": {
+        "titulo": "Competências municipais",
+        "texto": "O Município **legisla sobre interesse local**, **suplementa** leis federais e estaduais, cobra seus **tributos**, presta **serviços locais** (transporte coletivo), cuida da **educação infantil e fundamental** e do **solo urbano**.",
+        "exemplos": []
+      },
+      "dica": "O que é da cidade fica com a cidade.",
+      "dicaBolso": "Interesse local: Município.",
+      "fonte": "Constituição Federal de 1988, art. 30, I (planalto.gov.br)",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "O parecer prévio do Tribunal de Contas sobre as contas do Prefeito só deixará de prevalecer por decisão de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "maioria simples dos membros da Câmara Municipal."
+        },
+        {
+          "letra": "B",
+          "texto": "um terço dos membros da Câmara Municipal."
+        },
+        {
+          "letra": "C",
+          "texto": "maioria absoluta da Assembleia Legislativa."
+        },
+        {
+          "letra": "D",
+          "texto": "decisão do próprio Prefeito Municipal."
+        },
+        {
+          "letra": "E",
+          "texto": "dois terços dos membros da Câmara Municipal."
+        }
+      ],
+      "gabarito": "E",
+      "explicacao": "É o que diz o art. 31, § 2º, da Constituição. O controle externo do Município é da Câmara, com o auxílio do Tribunal de Contas.",
+      "aula": {
+        "titulo": "Fiscalização do Município",
+        "texto": "**Controle externo:** Câmara, com auxílio do **Tribunal de Contas**. **Controle interno:** Executivo. O parecer prévio cai só com **2/3**. As contas ficam **60 dias** à disposição do contribuinte.",
+        "exemplos": []
+      },
+      "dica": "É preciso uma maioria bem ampla.",
+      "dicaBolso": "Parecer cai com 2/3.",
+      "fonte": "Constituição Federal de 1988, art. 31, § 2º (planalto.gov.br)",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Os princípios expressos da administração pública, no caput do art. 37 da Constituição, são:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "legalidade, igualdade, moralidade, proporcionalidade e eficácia."
+        },
+        {
+          "letra": "B",
+          "texto": "legalidade, impessoalidade, moralidade, publicidade e eficiência."
+        },
+        {
+          "letra": "C",
+          "texto": "liberdade, impessoalidade, motivação, publicidade e economia."
+        },
+        {
+          "letra": "D",
+          "texto": "legalidade, imparcialidade, razoabilidade, transparência e eficiência."
+        },
+        {
+          "letra": "E",
+          "texto": "legitimidade, impessoalidade, moralidade, segurança e efetividade."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O caput do art. 37 lista legalidade, impessoalidade, moralidade, publicidade e eficiência. Razoabilidade, proporcionalidade e motivação são reconhecidas em leis ou de forma implícita.",
+      "aula": {
+        "titulo": "LIMPE",
+        "texto": "**L**egalidade, **I**mpessoalidade, **M**oralidade, **P**ublicidade e **E**ficiência. A **eficiência** foi incluída pela Emenda nº 19/1998.",
+        "exemplos": []
+      },
+      "dica": "As iniciais formam uma palavra ligada à limpeza.",
+      "dicaBolso": "LIMPE.",
+      "fonte": "Constituição Federal de 1988, art. 37, caput (planalto.gov.br)",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Um concurso público tem validade de até:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "um ano, prorrogável duas vezes, por igual período."
+        },
+        {
+          "letra": "B",
+          "texto": "dois anos, sem possibilidade de prorrogação."
+        },
+        {
+          "letra": "C",
+          "texto": "quatro anos, prorrogável uma vez, por dois anos."
+        },
+        {
+          "letra": "D",
+          "texto": "dois anos, prorrogável uma vez, por igual período."
+        },
+        {
+          "letra": "E",
+          "texto": "cinco anos, sem possibilidade de prorrogação."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "O art. 37, III, fixa a validade em até dois anos, prorrogável uma vez, por igual período. Se o edital fixar um ano, a prorrogação será de mais um.",
+      "aula": {
+        "titulo": "Validade do concurso",
+        "texto": "**Até 2 anos**, com **uma** prorrogação **igual** ao prazo inicial. Exemplo: edital de 1 ano pode chegar a 2; edital de 2 anos pode chegar a 4.",
+        "exemplos": []
+      },
+      "dica": "No máximo, chega a quatro anos ao todo.",
+      "dicaBolso": "Até 2 + até 2.",
+      "fonte": "Constituição Federal de 1988, art. 37, III (planalto.gov.br)",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "As funções de confiança, segundo o art. 37, V, da Constituição Federal, são exercidas:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "exclusivamente por servidores ocupantes de cargo efetivo."
+        },
+        {
+          "letra": "B",
+          "texto": "exclusivamente por pessoas sem vínculo com o serviço público."
+        },
+        {
+          "letra": "C",
+          "texto": "por qualquer pessoa de livre escolha da autoridade."
+        },
+        {
+          "letra": "D",
+          "texto": "somente por servidores aposentados do mesmo órgão."
+        },
+        {
+          "letra": "E",
+          "texto": "somente por candidatos aprovados em novo concurso."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "O art. 37, V, reserva as funções de confiança a ocupantes de cargo efetivo. Os cargos em comissão podem ter pessoas de fora, respeitado o percentual mínimo de servidores de carreira. Os dois só servem para direção, chefia e assessoramento.",
+      "aula": {
+        "titulo": "Função de confiança e cargo em comissão",
+        "texto": "**Função de confiança:** só **servidor efetivo**. **Cargo em comissão:** livre nomeação, com percentual mínimo de efetivos. Ambos só para **direção, chefia e assessoramento**.",
+        "exemplos": []
+      },
+      "dica": "A função se soma a um cargo que já existe.",
+      "dicaBolso": "Função é do efetivo.",
+      "fonte": "Constituição Federal de 1988, art. 37, V (planalto.gov.br)",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "É permitida a acumulação remunerada de cargos públicos, havendo compatibilidade de horários, no caso de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "dois cargos administrativos de nível médio em órgãos diferentes."
+        },
+        {
+          "letra": "B",
+          "texto": "três cargos de professor em redes de ensino diferentes do Estado."
+        },
+        {
+          "letra": "C",
+          "texto": "dois cargos privativos de profissionais de saúde com profissão regulamentada."
+        },
+        {
+          "letra": "D",
+          "texto": "um cargo de fiscal e um cargo de motorista no mesmo Município."
+        },
+        {
+          "letra": "E",
+          "texto": "dois cargos de engenheiro com profissão regulamentada em lei."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "O art. 37, XVI, \"c\", permite dois cargos ou empregos privativos de profissionais de saúde, com profissões regulamentadas. Engenheiro tem profissão regulamentada, mas não é da saúde.",
+      "aula": {
+        "titulo": "Acumulação na Constituição",
+        "texto": "Com **horário compatível**: **dois de professor**, **um de professor com outro** e **dois da saúde** com profissão regulamentada. Respeita-se sempre o **teto** remuneratório.",
+        "exemplos": []
+      },
+      "dica": "Enfermeiros costumam ter dois plantões.",
+      "dicaBolso": "Saúde + saúde pode.",
+      "fonte": "Constituição Federal de 1988, art. 37, XVI, \"c\" (planalto.gov.br)",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "As pessoas jurídicas de direito público respondem pelos danos que seus agentes, nessa qualidade, causarem a terceiros:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "somente se a vítima provar o dolo ou a culpa do agente público."
+        },
+        {
+          "letra": "B",
+          "texto": "somente se o agente público for condenado antes na esfera penal."
+        },
+        {
+          "letra": "C",
+          "texto": "independentemente de culpa, sem direito de regresso contra o agente."
+        },
+        {
+          "letra": "D",
+          "texto": "apenas quando o agente público não tiver bens para pagar a dívida."
+        },
+        {
+          "letra": "E",
+          "texto": "independentemente de culpa, com direito de regresso contra o agente culpado."
+        }
+      ],
+      "gabarito": "E",
+      "explicacao": "O art. 37, § 6º, adota a responsabilidade objetiva do Estado. Depois de indenizar, o poder público pode cobrar do agente, se ele agiu com dolo ou culpa.",
+      "aula": {
+        "titulo": "Responsabilidade civil do Estado",
+        "texto": "**Estado:** responde **sem prova de culpa** (objetiva). **Agente:** responde em **regresso**, só com **dolo ou culpa** (subjetiva). Vale também para concessionárias de serviço público.",
+        "exemplos": []
+      },
+      "dica": "A vítima não precisa provar culpa.",
+      "dicaBolso": "Estado: objetiva. Agente: subjetiva.",
+      "fonte": "Constituição Federal de 1988, art. 37, § 6º (planalto.gov.br)",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "O servidor nomeado para cargo efetivo em virtude de concurso público adquire estabilidade após:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "um ano de efetivo exercício."
+        },
+        {
+          "letra": "B",
+          "texto": "três anos de efetivo exercício."
+        },
+        {
+          "letra": "C",
+          "texto": "dois anos de efetivo exercício."
+        },
+        {
+          "letra": "D",
+          "texto": "cinco anos de efetivo exercício."
+        },
+        {
+          "letra": "E",
+          "texto": "dez anos de efetivo exercício."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 41 da Constituição, com a Emenda nº 19/1998, exige três anos de efetivo exercício e avaliação especial de desempenho. Leis municipais antigas, como o Estatuto de Cascavel, ainda trazem o prazo anterior, de dois anos.",
+      "aula": {
+        "titulo": "Estabilidade",
+        "texto": "**3 anos** de efetivo exercício + **avaliação especial** por comissão. Antes da Emenda nº 19/1998 eram 2 anos, e por isso textos antigos ainda citam esse número.",
+        "exemplos": [],
+        "atencao": "Se o enunciado citar a Constituição, responda três anos."
+      },
+      "dica": "O prazo foi aumentado em 1998.",
+      "dicaBolso": "Estabilidade: 3 anos e avaliação.",
+      "fonte": "Constituição Federal de 1988, art. 41 (planalto.gov.br)",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "O servidor público estável só perderá o cargo, entre outras hipóteses:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "por decisão da chefia imediata, comunicada por escrito ao servidor."
+        },
+        {
+          "letra": "B",
+          "texto": "por mudança de governo, no início de cada novo mandato."
+        },
+        {
+          "letra": "C",
+          "texto": "por extinção do cargo, com exoneração imediata e sem direitos."
+        },
+        {
+          "letra": "D",
+          "texto": "mediante processo administrativo em que lhe seja assegurada ampla defesa."
+        },
+        {
+          "letra": "E",
+          "texto": "por ausência ao serviço durante cinco dias no mesmo mês."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "O art. 41, § 1º, prevê sentença judicial transitada em julgado, processo administrativo com ampla defesa e avaliação periódica de desempenho. Com a extinção do cargo, o estável fica em disponibilidade (§ 3º).",
+      "aula": {
+        "titulo": "Perda do cargo do estável",
+        "texto": "Hipóteses: **sentença transitada em julgado**, **processo administrativo** com ampla defesa, **avaliação periódica** de desempenho e **excesso de despesa com pessoal** (art. 169).",
+        "exemplos": []
+      },
+      "dica": "Ninguém perde o cargo sem se defender.",
+      "dicaBolso": "Sentença, processo, avaliação ou excesso de gasto.",
+      "fonte": "Constituição Federal de 1988, art. 41, § 1º (planalto.gov.br)",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "O Poder Legislativo da União é exercido pelo Congresso Nacional, que se compõe:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "da Câmara dos Deputados e do Senado Federal."
+        },
+        {
+          "letra": "B",
+          "texto": "do Senado Federal e do Supremo Tribunal Federal."
+        },
+        {
+          "letra": "C",
+          "texto": "da Câmara dos Deputados e das Assembleias Legislativas."
+        },
+        {
+          "letra": "D",
+          "texto": "do Senado Federal e do Tribunal de Contas da União."
+        },
+        {
+          "letra": "E",
+          "texto": "da Câmara dos Deputados e da Presidência da República."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "O art. 44 define o Congresso como a união da Câmara dos Deputados e do Senado Federal. A legislatura dura quatro anos.",
+      "aula": {
+        "titulo": "Congresso Nacional",
+        "texto": "**Câmara:** representa o **povo**, sistema proporcional, mandato de **4 anos**. **Senado:** representa os **Estados e o DF**, sistema majoritário, **3 por Estado**, mandato de **8 anos**.",
+        "exemplos": []
+      },
+      "dica": "São duas Casas.",
+      "dicaBolso": "Câmara (povo) + Senado (Estados).",
+      "fonte": "Constituição Federal de 1988, art. 44 (planalto.gov.br)",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Cada Estado e o Distrito Federal elegem, para o Senado Federal:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "dois senadores, com mandato de quatro anos."
+        },
+        {
+          "letra": "B",
+          "texto": "três senadores, com mandato de quatro anos."
+        },
+        {
+          "letra": "C",
+          "texto": "três senadores, com mandato de oito anos."
+        },
+        {
+          "letra": "D",
+          "texto": "dois senadores, com mandato de oito anos."
+        },
+        {
+          "letra": "E",
+          "texto": "oito senadores, com mandato de seis anos."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "O art. 46, §§ 1º e 2º, fixa três senadores por Estado e pelo Distrito Federal, com mandato de oito anos. A renovação é de quatro em quatro anos, por um e dois terços.",
+      "aula": {
+        "titulo": "Senado Federal",
+        "texto": "**3 senadores** por unidade, **8 anos** de mandato, cada um com **dois suplentes**. A cada 4 anos renovam-se **1/3 ou 2/3** das vagas.",
+        "exemplos": []
+      },
+      "dica": "O mandato é o dobro do mandato dos deputados.",
+      "dicaBolso": "3 senadores, 8 anos.",
+      "fonte": "Constituição Federal de 1988, art. 46 (planalto.gov.br)",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "A Constituição Federal poderá ser emendada mediante proposta:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "de qualquer deputado federal ou senador da República."
+        },
+        {
+          "letra": "B",
+          "texto": "de metade dos Prefeitos das capitais dos Estados."
+        },
+        {
+          "letra": "C",
+          "texto": "de dois terços dos Ministros do Supremo Tribunal Federal."
+        },
+        {
+          "letra": "D",
+          "texto": "de um por cento do eleitorado nacional, em abaixo-assinado."
+        },
+        {
+          "letra": "E",
+          "texto": "de um terço, no mínimo, dos membros da Câmara ou do Senado."
+        }
+      ],
+      "gabarito": "E",
+      "explicacao": "O art. 60 prevê três autores: um terço da Câmara ou do Senado, o Presidente da República e mais da metade das Assembleias Legislativas. Não há iniciativa popular para emenda no texto constitucional.",
+      "aula": {
+        "titulo": "Proposta de emenda",
+        "texto": "Podem propor: **1/3** da Câmara ou do Senado, **Presidente da República** e **mais da metade das Assembleias**. Aprova-se em **dois turnos** em cada Casa, por **3/5**.",
+        "exemplos": []
+      },
+      "dica": "É a mesma fração que cria uma CPI.",
+      "dicaBolso": "Propõe 1/3, aprova 3/5.",
+      "fonte": "Constituição Federal de 1988, art. 60 (planalto.gov.br)",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "NÃO pode ser objeto de proposta de emenda tendente a aboli-la:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "a forma de escolha dos ministros de Estado."
+        },
+        {
+          "letra": "B",
+          "texto": "a forma federativa de Estado."
+        },
+        {
+          "letra": "C",
+          "texto": "a duração do mandato de senador."
+        },
+        {
+          "letra": "D",
+          "texto": "a quantidade de deputados por Estado."
+        },
+        {
+          "letra": "E",
+          "texto": "a data de abertura da sessão legislativa."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 60, § 4º, protege a forma federativa de Estado, o voto direto, secreto, universal e periódico, a separação dos Poderes e os direitos e garantias individuais.",
+      "aula": {
+        "titulo": "Cláusulas pétreas",
+        "texto": "São **quatro**: **forma federativa**, **voto** direto, secreto, universal e periódico, **separação dos Poderes** e **direitos e garantias individuais**. O voto **obrigatório** não está na lista.",
+        "exemplos": []
+      },
+      "dica": "É a união indissolúvel de Estados e Municípios.",
+      "dicaBolso": "FoVo SeDi.",
+      "fonte": "Constituição Federal de 1988, art. 60, § 4º (planalto.gov.br)",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "A fiscalização contábil, financeira e orçamentária da União é exercida pelo Congresso Nacional, mediante controle externo, com o auxílio:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "da Controladoria-Geral da União."
+        },
+        {
+          "letra": "B",
+          "texto": "do Ministério Público Federal."
+        },
+        {
+          "letra": "C",
+          "texto": "do Supremo Tribunal Federal."
+        },
+        {
+          "letra": "D",
+          "texto": "do Tribunal de Contas da União."
+        },
+        {
+          "letra": "E",
+          "texto": "da Advocacia-Geral da União."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "Os arts. 70 e 71 atribuem o controle externo ao Congresso, com o auxílio do Tribunal de Contas da União. A Controladoria-Geral integra o controle interno do Executivo.",
+      "aula": {
+        "titulo": "Controle externo da União",
+        "texto": "**Titular:** Congresso. **Auxílio:** **TCU**, com **nove ministros**. O TCU **aprecia** as contas do Presidente (parecer em 60 dias) e **julga** as dos demais responsáveis.",
+        "exemplos": []
+      },
+      "dica": "É o tribunal que não faz parte do Judiciário.",
+      "dicaBolso": "Congresso controla, TCU auxilia.",
+      "fonte": "Constituição Federal de 1988, arts. 70 e 71 (planalto.gov.br)",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Deve prestar contas, nos termos do art. 70 da Constituição, qualquer pessoa:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "física ou jurídica, pública ou privada, que administre dinheiro público."
+        },
+        {
+          "letra": "B",
+          "texto": "jurídica pública, sendo dispensadas as pessoas privadas e físicas."
+        },
+        {
+          "letra": "C",
+          "texto": "física que ocupe cargo eletivo, sendo dispensados os demais agentes."
+        },
+        {
+          "letra": "D",
+          "texto": "jurídica privada, desde que tenha contrato acima do valor da licitação."
+        },
+        {
+          "letra": "E",
+          "texto": "física ou jurídica, apenas quando houver suspeita de desvio de recursos."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "O art. 70, parágrafo único, alcança qualquer pessoa física ou jurídica, pública ou privada, que utilize, arrecade, guarde, gerencie ou administre dinheiros, bens e valores públicos.",
+      "aula": {
+        "titulo": "Dever de prestar contas",
+        "texto": "Quem **usa, arrecada, guarda, gerencia ou administra** dinheiro público presta contas. Não importa se é servidor, empresa ou entidade: o dever **acompanha o recurso**.",
+        "exemplos": []
+      },
+      "dica": "O dever segue o dinheiro.",
+      "dicaBolso": "Mexeu com dinheiro público, presta contas.",
+      "fonte": "Constituição Federal de 1988, art. 70, parágrafo único (planalto.gov.br)",
+      "dificuldade": 1
+    }
+  ]
+}

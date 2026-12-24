@@ -1,0 +1,1258 @@
+{
+  "assunto": "aut-cascavel-leis-federais",
+  "nome": "Acesso à informação, LINDB, LGPD, prioridade e ECA",
+  "cargos": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    23,
+    25,
+    26,
+    27,
+    28
+  ],
+  "status": "rascunho",
+  "origem": "autoral",
+  "questoes": [
+    {
+      "enunciado": "A Lei de Acesso à Informação adota como diretriz:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "a publicidade como preceito geral e o sigilo como exceção."
+        },
+        {
+          "letra": "B",
+          "texto": "o sigilo como preceito geral e a publicidade como exceção."
+        },
+        {
+          "letra": "C",
+          "texto": "a divulgação só mediante pagamento de taxa pelo interessado."
+        },
+        {
+          "letra": "D",
+          "texto": "a divulgação apenas das informações pedidas por jornalistas."
+        },
+        {
+          "letra": "E",
+          "texto": "o sigilo de todos os gastos com contratos e licitações."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "O art. 3º, I, traz a publicidade como preceito geral e o sigilo como exceção. A divulgação de informações de interesse público não depende de pedido.",
+      "aula": {
+        "titulo": "Publicidade é a regra",
+        "texto": "Na **LAI**, o órgão divulga por conta própria (**transparência ativa**) e responde a quem pede (**transparência passiva**). O **sigilo** precisa de motivo previsto em lei.",
+        "exemplos": []
+      },
+      "dica": "Pense em qual é a regra e qual é a exceção.",
+      "dicaBolso": "Publicar é regra, sigilo é exceção.",
+      "fonte": "Lei nº 12.527/2011, art. 3º, I (planalto.gov.br)",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Ao pedir uma informação de interesse público a um órgão municipal, o cidadão:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "precisa se identificar e explicar o motivo do pedido."
+        },
+        {
+          "letra": "B",
+          "texto": "precisa contratar um advogado para assinar o pedido."
+        },
+        {
+          "letra": "C",
+          "texto": "precisa se identificar, mas não precisa explicar o motivo."
+        },
+        {
+          "letra": "D",
+          "texto": "precisa comprovar que mora no Município há um ano."
+        },
+        {
+          "letra": "E",
+          "texto": "precisa pagar uma taxa para que o pedido seja analisado."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "O art. 10 exige a identificação do requerente e a especificação da informação. O § 3º proíbe exigir os motivos do pedido de informação de interesse público.",
+      "aula": {
+        "titulo": "Como pedir informação",
+        "texto": "O pedido tem **identificação** de quem pede e **descrição** do que se quer. É **vedado** exigir o **motivo**. A busca é **gratuita**; só se cobra o custo da reprodução.",
+        "exemplos": []
+      },
+      "dica": "Diga quem é e o que quer. Só isso.",
+      "dicaBolso": "Quem e o quê, nunca o porquê.",
+      "fonte": "Lei nº 12.527/2011, art. 10 (planalto.gov.br)",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Quando não for possível dar acesso imediato à informação, o órgão deve responder em prazo não superior a:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "10 dias, prorrogável por mais 5, com justificativa."
+        },
+        {
+          "letra": "B",
+          "texto": "15 dias, prorrogável por mais 15, com justificativa."
+        },
+        {
+          "letra": "C",
+          "texto": "30 dias, prorrogável por mais 30, com justificativa."
+        },
+        {
+          "letra": "D",
+          "texto": "60 dias, sem possibilidade de prorrogação do prazo."
+        },
+        {
+          "letra": "E",
+          "texto": "20 dias, prorrogável por mais 10, com justificativa."
+        }
+      ],
+      "gabarito": "E",
+      "explicacao": "O art. 11, §§ 1º e 2º, fixa o prazo de 20 dias, prorrogável por mais 10, mediante justificativa expressa, com ciência ao requerente.",
+      "aula": {
+        "titulo": "Prazo da resposta",
+        "texto": "Se a informação está disponível, o acesso é **imediato**. Se não, **20 dias + 10**, com **justificativa** e aviso ao cidadão.",
+        "exemplos": []
+      },
+      "dica": "A soma dos dois prazos dá um mês.",
+      "dicaBolso": "LAI: 20 + 10.",
+      "fonte": "Lei nº 12.527/2011, art. 11, §§ 1º e 2º (planalto.gov.br)",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Negado o acesso à informação, o interessado pode apresentar recurso no prazo de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "5 dias, a contar da data do pedido."
+        },
+        {
+          "letra": "B",
+          "texto": "10 dias, a contar da ciência da decisão."
+        },
+        {
+          "letra": "C",
+          "texto": "15 dias, a contar da ciência da decisão."
+        },
+        {
+          "letra": "D",
+          "texto": "30 dias, a contar da data do pedido."
+        },
+        {
+          "letra": "E",
+          "texto": "48 horas, a contar da ciência da decisão."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 15 dá 10 dias, contados da ciência. O recurso vai à autoridade hierarquicamente superior, que deve se manifestar em 5 dias.",
+      "aula": {
+        "titulo": "Recurso na LAI",
+        "texto": "O cidadão tem **10 dias** para recorrer. A **autoridade superior** tem **5 dias** para decidir. Quem teve o pedido negado tem direito ao **inteiro teor** da decisão.",
+        "exemplos": []
+      },
+      "dica": "O cidadão tem o dobro do prazo da autoridade.",
+      "dicaBolso": "Recorre em 10, decide em 5.",
+      "fonte": "Lei nº 12.527/2011, art. 15 (planalto.gov.br)",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Os prazos máximos de restrição de acesso à informação classificada como ultrassecreta, secreta e reservada são, respectivamente:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "30, 20 e 10 anos."
+        },
+        {
+          "letra": "B",
+          "texto": "25, 10 e 2 anos."
+        },
+        {
+          "letra": "C",
+          "texto": "50, 25 e 15 anos."
+        },
+        {
+          "letra": "D",
+          "texto": "25, 15 e 5 anos."
+        },
+        {
+          "letra": "E",
+          "texto": "15, 10 e 5 anos."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "O art. 24, § 1º, fixa 25 anos para a ultrassecreta, 15 para a secreta e 5 para a reservada, contados da data da produção.",
+      "aula": {
+        "titulo": "Graus de sigilo",
+        "texto": "**Ultrassecreta:** 25 anos. **Secreta:** 15. **Reservada:** 5. O prazo conta da **produção** da informação. Terminado o prazo, o acesso é **automático**.",
+        "exemplos": []
+      },
+      "dica": "O mais grave tem um quarto de século.",
+      "dicaBolso": "25, 15, 5.",
+      "fonte": "Lei nº 12.527/2011, art. 24, § 1º (planalto.gov.br)",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "As informações pessoais relativas à intimidade, vida privada, honra e imagem têm acesso restrito pelo prazo máximo de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "100 anos, a contar da sua produção."
+        },
+        {
+          "letra": "B",
+          "texto": "5 anos, a contar da sua produção."
+        },
+        {
+          "letra": "C",
+          "texto": "25 anos, a contar da sua produção."
+        },
+        {
+          "letra": "D",
+          "texto": "50 anos, a contar da morte do titular."
+        },
+        {
+          "letra": "E",
+          "texto": "15 anos, a contar da sua publicação."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "O art. 31, § 1º, I, fixa o prazo máximo de 100 anos, a contar da produção, independentemente de classificação de sigilo. O acesso por terceiros depende de previsão legal ou consentimento.",
+      "aula": {
+        "titulo": "Informação pessoal",
+        "texto": "Dados de **intimidade, vida privada, honra e imagem** ficam restritos por até **100 anos**, **sem precisar de classificação**. O **titular** sempre pode ver os seus.",
+        "exemplos": []
+      },
+      "dica": "É o maior prazo da lei.",
+      "dicaBolso": "Pessoal: 100 anos.",
+      "fonte": "Lei nº 12.527/2011, art. 31, § 1º, I (planalto.gov.br)",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Estão obrigados a divulgar informações em sítio oficial na internet, com a dispensa prevista na LAI para os Municípios:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "com até 50.000 habitantes."
+        },
+        {
+          "letra": "B",
+          "texto": "com até 100.000 habitantes."
+        },
+        {
+          "letra": "C",
+          "texto": "com até 10.000 habitantes."
+        },
+        {
+          "letra": "D",
+          "texto": "com até 200.000 habitantes."
+        },
+        {
+          "letra": "E",
+          "texto": "com até 20.000 habitantes."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "O art. 8º, § 4º, dispensa da divulgação obrigatória na internet os Municípios de até 10.000 habitantes. Eles continuam obrigados a divulgar em tempo real a execução orçamentária e financeira.",
+      "aula": {
+        "titulo": "Transparência ativa",
+        "texto": "O **site oficial** é obrigatório. Municípios com até **10 mil habitantes** têm dispensa dessa lista, mas mantêm a divulgação da **execução orçamentária** da Lei de Responsabilidade Fiscal.",
+        "exemplos": []
+      },
+      "dica": "A dispensa é só para cidades bem pequenas.",
+      "dicaBolso": "Até 10 mil: site dispensado, orçamento não.",
+      "fonte": "Lei nº 12.527/2011, art. 8º, §§ 2º e 4º (planalto.gov.br)",
+      "dificuldade": 3
+    },
+    {
+      "enunciado": "Um documento contém uma parte sigilosa e outra pública. Conforme a LAI, o cidadão tem direito:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "a nenhum acesso, pois o sigilo de uma parte alcança todo o documento."
+        },
+        {
+          "letra": "B",
+          "texto": "ao acesso integral, pois o sigilo parcial não é admitido pela lei."
+        },
+        {
+          "letra": "C",
+          "texto": "ao acesso à parte não sigilosa, somente com autorização de um juiz."
+        },
+        {
+          "letra": "D",
+          "texto": "a uma declaração de que o documento existe, sem ver o conteúdo."
+        },
+        {
+          "letra": "E",
+          "texto": "ao acesso à parte não sigilosa, com ocultação da parte sob sigilo."
+        }
+      ],
+      "gabarito": "E",
+      "explicacao": "O art. 7º, § 2º, assegura o acesso à parte não sigilosa por meio de certidão, extrato ou cópia com ocultação da parte sob sigilo.",
+      "aula": {
+        "titulo": "Sigilo parcial",
+        "texto": "O sigilo cobre **só o que precisa**. O órgão entrega o restante por **certidão**, **extrato** ou **cópia com tarja**.",
+        "exemplos": []
+      },
+      "dica": "Lembre-se dos documentos com tarja preta.",
+      "dicaBolso": "Tarja no sigiloso, resto liberado.",
+      "fonte": "Lei nº 12.527/2011, art. 7º, § 2º (planalto.gov.br)",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Têm direito a atendimento prioritário, nos termos da Lei nº 10.048/2000:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "os servidores públicos em horário de serviço."
+        },
+        {
+          "letra": "B",
+          "texto": "as pessoas com transtorno do espectro autista."
+        },
+        {
+          "letra": "C",
+          "texto": "as pessoas com idade a partir de 50 anos."
+        },
+        {
+          "letra": "D",
+          "texto": "os contribuintes em dia com os impostos."
+        },
+        {
+          "letra": "E",
+          "texto": "os estudantes de escolas públicas."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 1º, com a Lei nº 14.626/2023, cita pessoas com deficiência, com transtorno do espectro autista, com 60 anos ou mais, gestantes, lactantes, com criança de colo, obesos, com mobilidade reduzida e doadores de sangue.",
+      "aula": {
+        "titulo": "Quem tem prioridade",
+        "texto": "**Pessoa com deficiência**, **autismo**, **60 anos ou mais**, **gestante**, **lactante**, **criança de colo**, **obeso**, **mobilidade reduzida** e **doador de sangue**.",
+        "exemplos": []
+      },
+      "dica": "O grupo entrou na lei em 2023.",
+      "dicaBolso": "Autismo e doador de sangue: novos na lista.",
+      "fonte": "Lei nº 10.048/2000, art. 1º, com redação da Lei nº 14.626/2023 (planalto.gov.br)",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Para ter o atendimento prioritário da Lei nº 10.048/2000, o doador de sangue deve apresentar comprovante de doação com validade de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "30 dias."
+        },
+        {
+          "letra": "B",
+          "texto": "60 dias."
+        },
+        {
+          "letra": "C",
+          "texto": "180 dias."
+        },
+        {
+          "letra": "D",
+          "texto": "120 dias."
+        },
+        {
+          "letra": "E",
+          "texto": "365 dias."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "A Lei nº 14.626/2023 incluiu a regra: o doador tem prioridade após os demais beneficiados, mediante comprovante de doação com validade de 120 dias.",
+      "aula": {
+        "titulo": "Doador de sangue",
+        "texto": "O **doador** é atendido **depois** dos outros prioritários e mostra comprovante com validade de **120 dias**.",
+        "exemplos": []
+      },
+      "dica": "São cerca de quatro meses.",
+      "dicaBolso": "Doou: 120 dias de prioridade.",
+      "fonte": "Lei nº 10.048/2000, art. 1º, com redação da Lei nº 14.626/2023 (planalto.gov.br)",
+      "dificuldade": 3
+    },
+    {
+      "enunciado": "Os acompanhantes das pessoas com direito a atendimento prioritário serão atendidos:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "junto com o titular da prioridade."
+        },
+        {
+          "letra": "B",
+          "texto": "somente depois de todos os demais."
+        },
+        {
+          "letra": "C",
+          "texto": "em outro dia, com hora marcada."
+        },
+        {
+          "letra": "D",
+          "texto": "apenas se forem parentes do titular."
+        },
+        {
+          "letra": "E",
+          "texto": "somente se tiverem mais de 60 anos."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "O art. 1º prevê que os acompanhantes ou atendentes pessoais sejam atendidos junta e acessoriamente aos titulares da prioridade.",
+      "aula": {
+        "titulo": "Acompanhante",
+        "texto": "O **acompanhante** ou **atendente pessoal** entra **junto** com o titular. A lei não exige parentesco.",
+        "exemplos": []
+      },
+      "dica": "Separar os dois tiraria o sentido da prioridade.",
+      "dicaBolso": "Titular e acompanhante, juntos.",
+      "fonte": "Lei nº 10.048/2000, art. 1º (planalto.gov.br)",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Uma repartição tem um único guichê e não possui atendimento exclusivo. Segundo a Lei nº 10.048/2000, a pessoa com prioridade deve ser atendida:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "com a interrupção imediata do atendimento em curso."
+        },
+        {
+          "letra": "B",
+          "texto": "no início do expediente do dia útil seguinte ao pedido."
+        },
+        {
+          "letra": "C",
+          "texto": "logo após a conclusão do atendimento em andamento."
+        },
+        {
+          "letra": "D",
+          "texto": "depois de metade das pessoas que já estão na fila."
+        },
+        {
+          "letra": "E",
+          "texto": "na ordem de chegada, como qualquer outra pessoa."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "O art. 2º, § 2º, determina que, sem postos específicos, a prioridade seja atendida imediatamente após a conclusão do atendimento em andamento, antes de quaisquer outras pessoas.",
+      "aula": {
+        "titulo": "Sem guichê exclusivo",
+        "texto": "Não é preciso guichê próprio para cumprir a lei. O próximo da vez é a **pessoa com prioridade**, assim que terminar **o atendimento em curso**.",
+        "exemplos": []
+      },
+      "dica": "Ninguém é retirado do balcão.",
+      "dicaBolso": "Terminou um, entra o prioritário.",
+      "fonte": "Lei nº 10.048/2000, art. 2º (planalto.gov.br)",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Nas esferas administrativa, controladora e judicial, segundo a LINDB, não se decidirá com base em valores jurídicos abstratos sem que sejam consideradas:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "as opiniões da imprensa sobre o caso."
+        },
+        {
+          "letra": "B",
+          "texto": "as preferências políticas do gestor."
+        },
+        {
+          "letra": "C",
+          "texto": "as decisões tomadas em outros países."
+        },
+        {
+          "letra": "D",
+          "texto": "as dificuldades pessoais do julgador."
+        },
+        {
+          "letra": "E",
+          "texto": "as consequências práticas da decisão."
+        }
+      ],
+      "gabarito": "E",
+      "explicacao": "É o texto do art. 20 da LINDB. A motivação deve mostrar a necessidade e a adequação da medida, inclusive diante das alternativas possíveis.",
+      "aula": {
+        "titulo": "Decidir olhando o efeito",
+        "texto": "Não basta citar \"interesse público\". Quem decide precisa avaliar o **efeito prático** e explicar por que a medida é **necessária e adequada**.",
+        "exemplos": []
+      },
+      "dica": "O que acontece depois da decisão?",
+      "dicaBolso": "Art. 20: pense na consequência.",
+      "fonte": "Decreto-Lei nº 4.657/1942 (LINDB), art. 20, incluído pela Lei nº 13.655/2018 (planalto.gov.br)",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "A decisão que decretar a invalidação de um contrato administrativo deverá, conforme o art. 21 da LINDB:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "ser publicada sem motivação, para proteger os envolvidos no contrato."
+        },
+        {
+          "letra": "B",
+          "texto": "indicar de modo expresso suas consequências jurídicas e administrativas."
+        },
+        {
+          "letra": "C",
+          "texto": "produzir efeitos somente depois de cinco anos da sua publicação."
+        },
+        {
+          "letra": "D",
+          "texto": "ser confirmada por votação aberta dos servidores do órgão."
+        },
+        {
+          "letra": "E",
+          "texto": "aplicar automaticamente multa ao gestor que assinou o contrato."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 21 exige a indicação expressa das consequências jurídicas e administrativas e, quando for o caso, das condições para uma regularização proporcional, sem perdas anormais aos atingidos.",
+      "aula": {
+        "titulo": "Invalidar com cuidado",
+        "texto": "Ao **invalidar** ato, contrato, ajuste, processo ou norma, a decisão diz **o que acontece depois** e evita **ônus anormais ou excessivos**.",
+        "exemplos": []
+      },
+      "dica": "Anular também tem custo, e ele deve ser dito.",
+      "dicaBolso": "Art. 21: anulou, explique o depois.",
+      "fonte": "Decreto-Lei nº 4.657/1942 (LINDB), art. 21, incluído pela Lei nº 13.655/2018 (planalto.gov.br)",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Na interpretação de normas sobre gestão pública, o art. 22 da LINDB manda considerar:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "apenas o texto literal da norma, em qualquer situação."
+        },
+        {
+          "letra": "B",
+          "texto": "a filiação partidária do gestor na data do fato."
+        },
+        {
+          "letra": "C",
+          "texto": "a quantidade de votos obtidos pelo gestor na eleição."
+        },
+        {
+          "letra": "D",
+          "texto": "os obstáculos e as dificuldades reais do gestor."
+        },
+        {
+          "letra": "E",
+          "texto": "somente a opinião do órgão de controle interno."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "O art. 22 manda considerar os obstáculos e as dificuldades reais do gestor e as exigências das políticas públicas a seu cargo, sem prejuízo dos direitos dos administrados.",
+      "aula": {
+        "titulo": "A realidade do gestor",
+        "texto": "O julgador olha o **caso real**: falta de pessoal, de verba, urgência. Na sanção, pesam a **gravidade**, os **danos**, as **agravantes e atenuantes** e os **antecedentes**.",
+        "exemplos": []
+      },
+      "dica": "É colocar-se no lugar de quem decidiu.",
+      "dicaBolso": "Art. 22: dificuldade real conta.",
+      "fonte": "Decreto-Lei nº 4.657/1942 (LINDB), art. 22, incluído pela Lei nº 13.655/2018 (planalto.gov.br)",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Decisão que estabelece interpretação nova sobre norma de conteúdo indeterminado, impondo novo dever, deve prever, quando indispensável:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "regime de transição."
+        },
+        {
+          "letra": "B",
+          "texto": "cobrança retroativa."
+        },
+        {
+          "letra": "C",
+          "texto": "sigilo por cinco anos."
+        },
+        {
+          "letra": "D",
+          "texto": "consulta ao Senado."
+        },
+        {
+          "letra": "E",
+          "texto": "extinção da norma."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "O art. 23 da LINDB exige regime de transição quando indispensável para que o novo dever seja cumprido de modo proporcional, equânime e eficiente.",
+      "aula": {
+        "titulo": "Regime de transição",
+        "texto": "Mudou o entendimento e surgiu um **novo dever**? É preciso dar um **tempo de adaptação**, sem prejuízo aos **interesses gerais**.",
+        "exemplos": []
+      },
+      "dica": "Ninguém se adapta de um dia para o outro.",
+      "dicaBolso": "Art. 23: regra nova, tempo para se ajustar.",
+      "fonte": "Decreto-Lei nº 4.657/1942 (LINDB), art. 23, incluído pela Lei nº 13.655/2018 (planalto.gov.br)",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "A revisão da validade de ato administrativo já completado levará em conta, segundo o art. 24 da LINDB:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "as orientações gerais vigentes na data da revisão."
+        },
+        {
+          "letra": "B",
+          "texto": "a orientação mais severa entre a antiga e a atual."
+        },
+        {
+          "letra": "C",
+          "texto": "as orientações gerais da época em que ele foi praticado."
+        },
+        {
+          "letra": "D",
+          "texto": "somente a opinião pessoal do servidor que fará a revisão."
+        },
+        {
+          "letra": "E",
+          "texto": "as orientações que ainda estejam em discussão no órgão."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "O art. 24 veda que, com base em mudança posterior de orientação geral, se declarem inválidas situações plenamente constituídas.",
+      "aula": {
+        "titulo": "Orientação da época",
+        "texto": "O ato é julgado pela **orientação do seu tempo**: atos públicos gerais, jurisprudência majoritária e prática reiterada conhecida. Mudança posterior **não volta para trás**.",
+        "exemplos": []
+      },
+      "dica": "Não se julga o passado com a régua de hoje.",
+      "dicaBolso": "Art. 24: vale a régua da época.",
+      "fonte": "Decreto-Lei nº 4.657/1942 (LINDB), art. 24, incluído pela Lei nº 13.655/2018 (planalto.gov.br)",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "O agente público responde pessoalmente por suas decisões ou opiniões técnicas, de acordo com o art. 28 da LINDB, em caso de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "qualquer erro, mesmo leve."
+        },
+        {
+          "letra": "B",
+          "texto": "mudança de governo."
+        },
+        {
+          "letra": "C",
+          "texto": "divergência entre colegas."
+        },
+        {
+          "letra": "D",
+          "texto": "crítica da população."
+        },
+        {
+          "letra": "E",
+          "texto": "dolo ou erro grosseiro."
+        }
+      ],
+      "gabarito": "E",
+      "explicacao": "O art. 28 limita a responsabilidade pessoal do agente aos casos de dolo ou erro grosseiro.",
+      "aula": {
+        "titulo": "Responsabilidade do agente",
+        "texto": "**Dolo** é a intenção. **Erro grosseiro** é a falha grave, que ninguém cuidadoso cometeria. O erro leve e a **opinião técnica razoável** ficam protegidos.",
+        "exemplos": []
+      },
+      "dica": "O deslize comum não basta.",
+      "dicaBolso": "Art. 28: dolo ou erro grosseiro.",
+      "fonte": "Decreto-Lei nº 4.657/1942 (LINDB), art. 28, incluído pela Lei nº 13.655/2018 (planalto.gov.br)",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Para aumentar a segurança jurídica na aplicação das normas, as autoridades públicas devem atuar, conforme o art. 30 da LINDB, inclusive por meio de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "portarias sigilosas, circulares verbais e avisos informais."
+        },
+        {
+          "letra": "B",
+          "texto": "regulamentos, súmulas administrativas e respostas a consultas."
+        },
+        {
+          "letra": "C",
+          "texto": "leis complementares, emendas e medidas provisórias."
+        },
+        {
+          "letra": "D",
+          "texto": "sentenças, acórdãos e mandados de segurança."
+        },
+        {
+          "letra": "E",
+          "texto": "decretos legislativos, moções e requerimentos."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 30 cita regulamentos, súmulas administrativas e respostas a consultas, que têm caráter vinculante para o órgão ou entidade a que se destinam, até ulterior revisão.",
+      "aula": {
+        "titulo": "Segurança jurídica",
+        "texto": "O órgão que publica seu entendimento **fica preso a ele** até a revisão. Isso evita respostas diferentes para casos iguais.",
+        "exemplos": []
+      },
+      "dica": "São instrumentos da própria administração.",
+      "dicaBolso": "Art. 30: regulamento, súmula e consulta.",
+      "fonte": "Decreto-Lei nº 4.657/1942 (LINDB), art. 30, incluído pela Lei nº 13.655/2018 (planalto.gov.br)",
+      "dificuldade": 3
+    },
+    {
+      "enunciado": "O tratamento de dados pessoais pelas pessoas jurídicas de direito público deve ser realizado, segundo o art. 23 da LGPD:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "para qualquer finalidade, desde que o banco de dados pertença ao Município."
+        },
+        {
+          "letra": "B",
+          "texto": "somente com o consentimento por escrito do titular, em todas as situações."
+        },
+        {
+          "letra": "C",
+          "texto": "para fins comerciais, quando houver previsão no orçamento do órgão."
+        },
+        {
+          "letra": "D",
+          "texto": "para o atendimento de sua finalidade pública, na persecução do interesse público."
+        },
+        {
+          "letra": "E",
+          "texto": "somente depois da autorização de um juiz, em cada caso concreto."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "O art. 23 liga o tratamento à finalidade pública, ao interesse público e à execução das competências legais. O consentimento não é a única base legal para o poder público.",
+      "aula": {
+        "titulo": "Poder público e dados",
+        "texto": "O órgão trata dados para **cumprir suas atribuições**. Deve informar com clareza a **previsão legal, a finalidade, os procedimentos e as práticas**, de preferência no **site**.",
+        "exemplos": []
+      },
+      "dica": "A finalidade é o que autoriza.",
+      "dicaBolso": "Finalidade pública, interesse público.",
+      "fonte": "Lei nº 13.709/2018 (LGPD), art. 23 (planalto.gov.br)",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Ao realizar operações de tratamento de dados pessoais, o órgão público deve indicar:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "um encarregado."
+        },
+        {
+          "letra": "B",
+          "texto": "um fiador."
+        },
+        {
+          "letra": "C",
+          "texto": "um perito judicial."
+        },
+        {
+          "letra": "D",
+          "texto": "um corretor."
+        },
+        {
+          "letra": "E",
+          "texto": "um leiloeiro."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "O art. 23, III, exige a indicação de um encarregado, que faz a ponte entre o órgão, os titulares e a Autoridade Nacional de Proteção de Dados.",
+      "aula": {
+        "titulo": "Encarregado de dados",
+        "texto": "O **encarregado** recebe reclamações dos **titulares**, fala com a **ANPD** e orienta os servidores sobre a proteção de dados.",
+        "exemplos": []
+      },
+      "dica": "É o canal de contato com o cidadão.",
+      "dicaBolso": "Encarregado: a ponte dos dados.",
+      "fonte": "Lei nº 13.709/2018 (LGPD), art. 23, III (planalto.gov.br)",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Os dados mantidos pelo poder público deverão, conforme o art. 25 da LGPD, estar em formato:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "impresso e arquivado em um único local do órgão."
+        },
+        {
+          "letra": "B",
+          "texto": "fechado e acessível apenas à empresa contratada."
+        },
+        {
+          "letra": "C",
+          "texto": "interoperável e estruturado para o uso compartilhado."
+        },
+        {
+          "letra": "D",
+          "texto": "sigiloso e com acesso vedado aos demais órgãos."
+        },
+        {
+          "letra": "E",
+          "texto": "livre e sem nenhum padrão entre os sistemas."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "O art. 25 exige formato interoperável e estruturado para o uso compartilhado, com vistas à execução de políticas públicas, à prestação de serviços e ao acesso à informação.",
+      "aula": {
+        "titulo": "Dados que conversam",
+        "texto": "**Interoperável** quer dizer que sistemas diferentes **conseguem trocar dados**. Isso ajuda políticas públicas e evita pedir o mesmo documento várias vezes.",
+        "exemplos": []
+      },
+      "dica": "Sistemas que se entendem.",
+      "dicaBolso": "Interoperável: conversa com outros sistemas.",
+      "fonte": "Lei nº 13.709/2018 (LGPD), art. 25 (planalto.gov.br)",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Em regra, é vedado ao poder público, segundo o art. 26 da LGPD:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "usar dados pessoais na execução de políticas públicas."
+        },
+        {
+          "letra": "B",
+          "texto": "compartilhar dados com outros órgãos para fins públicos."
+        },
+        {
+          "letra": "C",
+          "texto": "publicar no site as finalidades do tratamento de dados."
+        },
+        {
+          "letra": "D",
+          "texto": "responder ao titular sobre os dados que mantém dele."
+        },
+        {
+          "letra": "E",
+          "texto": "transferir a entidades privadas dados pessoais de suas bases."
+        }
+      ],
+      "gabarito": "E",
+      "explicacao": "O art. 26, § 1º, proíbe a transferência a entidades privadas, com exceções, como a execução descentralizada de atividade pública, dados acessíveis publicamente e a prevenção de fraudes.",
+      "aula": {
+        "titulo": "Repasse a empresas",
+        "texto": "A regra é **não repassar** a entidades privadas. As **exceções** estão na lei: atividade pública descentralizada, dados já públicos, previsão legal ou contrato e prevenção a fraudes.",
+        "exemplos": []
+      },
+      "dica": "O dado do cidadão não é mercadoria.",
+      "dicaBolso": "Para empresa: só nas exceções.",
+      "fonte": "Lei nº 13.709/2018 (LGPD), art. 26, § 1º (planalto.gov.br)",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Uma empresa pública que atua em regime de concorrência terá, em relação aos dados pessoais, na forma do art. 24 da LGPD:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "o mesmo tratamento dado às autarquias e fundações públicas."
+        },
+        {
+          "letra": "B",
+          "texto": "o mesmo tratamento dado às pessoas jurídicas de direito privado."
+        },
+        {
+          "letra": "C",
+          "texto": "dispensa total do cumprimento das regras de proteção."
+        },
+        {
+          "letra": "D",
+          "texto": "regras próprias, fixadas pela diretoria da empresa."
+        },
+        {
+          "letra": "E",
+          "texto": "o mesmo tratamento dado aos órgãos de segurança pública."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 24 aplica às empresas públicas e sociedades de economia mista em concorrência as regras das empresas privadas. Quando executam políticas públicas, seguem as regras do poder público.",
+      "aula": {
+        "titulo": "Estatal na LGPD",
+        "texto": "**Em concorrência:** regra das **empresas privadas**. **Executando política pública:** regra do **poder público**.",
+        "exemplos": []
+      },
+      "dica": "Quem compete no mercado segue a regra do mercado.",
+      "dicaBolso": "Concorre: privado. Política pública: público.",
+      "fonte": "Lei nº 13.709/2018 (LGPD), art. 24 (planalto.gov.br)",
+      "dificuldade": 3
+    },
+    {
+      "enunciado": "Quando houver infração à LGPD em decorrência do tratamento de dados por órgãos públicos, a autoridade nacional poderá:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "decretar a prisão do servidor responsável pelo banco de dados."
+        },
+        {
+          "letra": "B",
+          "texto": "extinguir o órgão público que causou a violação dos dados."
+        },
+        {
+          "letra": "C",
+          "texto": "determinar a cassação do mandato do Prefeito Municipal."
+        },
+        {
+          "letra": "D",
+          "texto": "enviar informe com medidas cabíveis para fazer cessar a violação."
+        },
+        {
+          "letra": "E",
+          "texto": "suspender os direitos políticos dos servidores envolvidos."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "É a previsão do art. 31. O art. 32 permite ainda que a autoridade solicite relatórios de impacto e sugira a adoção de padrões e boas práticas.",
+      "aula": {
+        "titulo": "Papel da ANPD",
+        "texto": "Diante da infração, a **ANPD** envia **informe** com as medidas para **cessar a violação**. Também pode pedir **relatório de impacto** e sugerir **boas práticas**.",
+        "exemplos": []
+      },
+      "dica": "As outras medidas pertencem a outras autoridades.",
+      "dicaBolso": "ANPD informa e manda corrigir.",
+      "fonte": "Lei nº 13.709/2018 (LGPD), arts. 31 e 32 (planalto.gov.br)",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Para os efeitos do Estatuto da Criança e do Adolescente, considera-se criança a pessoa:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "até doze anos de idade incompletos."
+        },
+        {
+          "letra": "B",
+          "texto": "até dez anos de idade completos."
+        },
+        {
+          "letra": "C",
+          "texto": "até quatorze anos de idade incompletos."
+        },
+        {
+          "letra": "D",
+          "texto": "até dezesseis anos de idade incompletos."
+        },
+        {
+          "letra": "E",
+          "texto": "até doze anos de idade completos."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "O art. 2º define criança como a pessoa até doze anos incompletos e adolescente como aquela entre doze e dezoito anos. No dia em que faz doze anos, já é adolescente.",
+      "aula": {
+        "titulo": "Criança e adolescente",
+        "texto": "**Criança:** até **12 incompletos**. **Adolescente:** de **12 a 18**. Em casos **expressos em lei**, o Estatuto se aplica até os **21 anos**.",
+        "exemplos": []
+      },
+      "dica": "Cuidado com \"completos\" e \"incompletos\".",
+      "dicaBolso": "Fez 12, é adolescente.",
+      "fonte": "Lei nº 8.069/1990 (ECA), art. 2º (planalto.gov.br)",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "A garantia de prioridade absoluta prevista no ECA compreende:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "a preferência na nomeação dos pais para cargos públicos."
+        },
+        {
+          "letra": "B",
+          "texto": "a isenção de todos os impostos para as famílias com filhos."
+        },
+        {
+          "letra": "C",
+          "texto": "a preferência na formulação e na execução das políticas sociais públicas."
+        },
+        {
+          "letra": "D",
+          "texto": "a dispensa de matrícula escolar quando a família quiser."
+        },
+        {
+          "letra": "E",
+          "texto": "a preferência na compra de imóveis pertencentes ao Município."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "O art. 4º, parágrafo único, inclui a primazia de proteção e socorro, a precedência no atendimento, a preferência nas políticas sociais e a destinação privilegiada de recursos.",
+      "aula": {
+        "titulo": "Prioridade absoluta",
+        "texto": "São **quatro garantias**: **proteção e socorro** primeiro, **atendimento** primeiro, **políticas públicas** primeiro e **recursos** com destinação privilegiada.",
+        "exemplos": []
+      },
+      "dica": "Trata de serviços e políticas para a criança.",
+      "dicaBolso": "Socorro, atendimento, política e dinheiro primeiro.",
+      "fonte": "Lei nº 8.069/1990 (ECA), art. 4º, parágrafo único (planalto.gov.br)",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "São responsáveis por assegurar, com absoluta prioridade, os direitos da criança e do adolescente:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "somente a família e os parentes mais próximos da criança."
+        },
+        {
+          "letra": "B",
+          "texto": "somente o poder público, por meio do Conselho Tutelar."
+        },
+        {
+          "letra": "C",
+          "texto": "a escola e a família, com exclusão das demais pessoas."
+        },
+        {
+          "letra": "D",
+          "texto": "o Poder Judiciário e a polícia, quando forem acionados."
+        },
+        {
+          "letra": "E",
+          "texto": "a família, a comunidade, a sociedade em geral e o poder público."
+        }
+      ],
+      "gabarito": "E",
+      "explicacao": "O art. 4º divide o dever entre família, comunidade, sociedade em geral e poder público. Nenhum deles pode deixar a tarefa só para os outros.",
+      "aula": {
+        "titulo": "Dever de todos",
+        "texto": "O dever é **compartilhado**: **família, comunidade, sociedade e poder público**. Prevenir ameaça ou violação de direitos também é dever de **todos**.",
+        "exemplos": []
+      },
+      "dica": "A resposta é a mais ampla.",
+      "dicaBolso": "Cuidar da criança é dever de todos.",
+      "fonte": "Lei nº 8.069/1990 (ECA), art. 4º (planalto.gov.br)",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Casos de suspeita ou confirmação de maus-tratos contra criança ou adolescente serão obrigatoriamente comunicados:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "à Câmara Municipal da respectiva localidade."
+        },
+        {
+          "letra": "B",
+          "texto": "ao Conselho Tutelar da respectiva localidade."
+        },
+        {
+          "letra": "C",
+          "texto": "à Junta Comercial do respectivo Estado."
+        },
+        {
+          "letra": "D",
+          "texto": "ao sindicato da categoria do servidor."
+        },
+        {
+          "letra": "E",
+          "texto": "à família extensa, e a mais ninguém."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 13 obriga a comunicação ao Conselho Tutelar, sem prejuízo de outras providências legais. Basta a suspeita: não é preciso ter certeza.",
+      "aula": {
+        "titulo": "Maus-tratos",
+        "texto": "A **suspeita já obriga** a comunicar o **Conselho Tutelar**. O profissional de saúde ou de educação que deixa de comunicar comete infração (art. 245).",
+        "exemplos": []
+      },
+      "dica": "É o órgão que zela pelos direitos da criança.",
+      "dicaBolso": "Suspeitou, comunique ao Conselho Tutelar.",
+      "fonte": "Lei nº 8.069/1990 (ECA), art. 13 (planalto.gov.br)",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "O direito à liberdade, no Estatuto da Criança e do Adolescente, compreende:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "dirigir veículos a partir dos quatorze anos."
+        },
+        {
+          "letra": "B",
+          "texto": "deixar a escola a partir dos doze anos."
+        },
+        {
+          "letra": "C",
+          "texto": "viajar sozinho para o exterior em qualquer idade."
+        },
+        {
+          "letra": "D",
+          "texto": "brincar, praticar esportes e divertir-se."
+        },
+        {
+          "letra": "E",
+          "texto": "trabalhar em qualquer atividade a partir dos doze anos."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "O art. 16 inclui ir e vir, opinião e expressão, crença, brincar, praticar esportes e divertir-se, participar da vida familiar e comunitária e buscar refúgio, auxílio e orientação.",
+      "aula": {
+        "titulo": "Direito à liberdade",
+        "texto": "**Ir e vir**, **opinar**, **ter crença**, **brincar**, **participar** da vida familiar, comunitária e política, na forma da lei, e **buscar refúgio e auxílio**.",
+        "exemplos": []
+      },
+      "dica": "Brincar é um direito escrito na lei.",
+      "dicaBolso": "Brincar é direito.",
+      "fonte": "Lei nº 8.069/1990 (ECA), art. 16 (planalto.gov.br)",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "A permanência da criança ou do adolescente em programa de acolhimento institucional não se prolongará por mais de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "18 meses, salvo comprovada necessidade fundamentada pelo juiz."
+        },
+        {
+          "letra": "B",
+          "texto": "6 meses, salvo pedido escrito da direção da entidade."
+        },
+        {
+          "letra": "C",
+          "texto": "12 meses, sem nenhuma possibilidade de prorrogação."
+        },
+        {
+          "letra": "D",
+          "texto": "24 meses, salvo comprovada necessidade fundamentada pelo juiz."
+        },
+        {
+          "letra": "E",
+          "texto": "36 meses, salvo decisão em contrário do Conselho Tutelar."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "O art. 19, § 2º, com a Lei nº 13.509/2017, fixa o máximo de 18 meses. A situação de quem está acolhido é reavaliada, no máximo, a cada 3 meses (§ 1º).",
+      "aula": {
+        "titulo": "Acolhimento institucional",
+        "texto": "Limite de **18 meses**, com reavaliação a cada **3 meses**. A **família natural** tem preferência. Falta de dinheiro, sozinha, não justifica tirar a criança dos pais (art. 23).",
+        "exemplos": []
+      },
+      "dica": "O prazo antigo, de dois anos, foi reduzido em 2017.",
+      "dicaBolso": "Acolhe até 18 meses, reavalia a cada 3.",
+      "fonte": "Lei nº 8.069/1990 (ECA), art. 19, §§ 1º e 2º (planalto.gov.br)",
+      "dificuldade": 3
+    },
+    {
+      "enunciado": "A falta de recursos materiais da família, conforme o ECA:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "é motivo suficiente para a perda imediata do poder familiar."
+        },
+        {
+          "letra": "B",
+          "texto": "obriga a entrega da criança para adoção no prazo de um ano."
+        },
+        {
+          "letra": "C",
+          "texto": "não é motivo suficiente para a perda ou suspensão do poder familiar."
+        },
+        {
+          "letra": "D",
+          "texto": "impede a matrícula da criança na rede pública de ensino."
+        },
+        {
+          "letra": "E",
+          "texto": "autoriza o Conselho Tutelar a decretar a perda do poder familiar."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "É o que diz o art. 23. Nesse caso, a família é incluída em serviços e programas oficiais de proteção e apoio. A perda do poder familiar depende de decisão judicial (art. 24).",
+      "aula": {
+        "titulo": "Pobreza não tira os filhos",
+        "texto": "Família pobre recebe **apoio**, e não punição. A **perda ou suspensão** do poder familiar só ocorre por **decisão do juiz**, com contraditório.",
+        "exemplos": []
+      },
+      "dica": "A lei protege o vínculo da família.",
+      "dicaBolso": "Pobreza pede apoio, não separação.",
+      "fonte": "Lei nº 8.069/1990 (ECA), arts. 23 e 24 (planalto.gov.br)",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Compete aos dirigentes de estabelecimentos de ensino fundamental comunicar ao Conselho Tutelar os casos de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "atraso isolado do aluno na entrada da primeira aula, ainda que justificado."
+        },
+        {
+          "letra": "B",
+          "texto": "uma falta justificada por atestado médico, no dia em que ela acontecer."
+        },
+        {
+          "letra": "C",
+          "texto": "nota abaixo da média em uma única avaliação do primeiro bimestre."
+        },
+        {
+          "letra": "D",
+          "texto": "transferência do aluno para outra escola a pedido da própria família."
+        },
+        {
+          "letra": "E",
+          "texto": "reiteração de faltas injustificadas e evasão escolar, esgotados os recursos escolares."
+        }
+      ],
+      "gabarito": "E",
+      "explicacao": "O art. 56 traz três casos: maus-tratos envolvendo alunos; reiteração de faltas injustificadas e evasão escolar, esgotados os recursos escolares; e elevados níveis de repetência.",
+      "aula": {
+        "titulo": "Escola e Conselho Tutelar",
+        "texto": "A direção comunica: **maus-tratos**; **faltas repetidas e evasão**, depois de tentar resolver; e **repetência elevada**.",
+        "exemplos": []
+      },
+      "dica": "A palavra \"reiteração\" indica repetição.",
+      "dicaBolso": "Maus-tratos, evasão e repetência.",
+      "fonte": "Lei nº 8.069/1990 (ECA), art. 56 (planalto.gov.br)",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "É dever do Estado assegurar à criança, na forma do art. 54 do ECA, atendimento em creche e pré-escola:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "de zero a três anos de idade."
+        },
+        {
+          "letra": "B",
+          "texto": "de zero a cinco anos de idade."
+        },
+        {
+          "letra": "C",
+          "texto": "de dois a sete anos de idade."
+        },
+        {
+          "letra": "D",
+          "texto": "de quatro a oito anos de idade."
+        },
+        {
+          "letra": "E",
+          "texto": "de um a seis anos de idade."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 54, IV, com a Lei nº 13.306/2016, fixa a faixa de zero a cinco anos. O ensino fundamental começa aos seis.",
+      "aula": {
+        "titulo": "Creche e pré-escola",
+        "texto": "**Creche:** 0 a 3 anos. **Pré-escola:** 4 e 5. Juntas, formam a **educação infantil**, de **0 a 5**.",
+        "exemplos": []
+      },
+      "dica": "Com seis anos, a criança já vai para o fundamental.",
+      "dicaBolso": "Educação infantil: 0 a 5.",
+      "fonte": "Lei nº 8.069/1990 (ECA), art. 54, IV (planalto.gov.br)",
+      "dificuldade": 1
+    }
+  ]
+}

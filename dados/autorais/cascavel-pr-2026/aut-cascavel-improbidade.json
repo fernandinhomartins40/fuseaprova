@@ -1,0 +1,657 @@
+{
+  "assunto": "aut-cascavel-improbidade",
+  "nome": "Improbidade administrativa (Lei 8.429/1992)",
+  "cargos": "todos",
+  "status": "rascunho",
+  "origem": "autoral",
+  "questoes": [
+    {
+      "enunciado": "Após a Lei nº 14.230/2021, a configuração do ato de improbidade administrativa exige:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "conduta dolosa."
+        },
+        {
+          "letra": "B",
+          "texto": "conduta culposa."
+        },
+        {
+          "letra": "C",
+          "texto": "dano ao erário em todos os casos."
+        },
+        {
+          "letra": "D",
+          "texto": "condenação penal anterior."
+        },
+        {
+          "letra": "E",
+          "texto": "denúncia por escrito do prejudicado."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "O art. 1º, § 1º, considera improbidade as condutas dolosas dos arts. 9º, 10 e 11. A modalidade culposa, antes aceita no art. 10, foi retirada.",
+      "aula": {
+        "titulo": "Só há improbidade com dolo",
+        "texto": "**Dolo** é a vontade livre e consciente de alcançar o resultado ilícito. **Erro, descuido ou imperícia** podem gerar outra responsabilidade, mas não improbidade.",
+        "exemplos": []
+      },
+      "dica": "Errar sem querer não basta.",
+      "dicaBolso": "Sem dolo, sem improbidade.",
+      "fonte": "Lei nº 8.429/1992, art. 1º, §§ 1º e 2º, com redação da Lei nº 14.230/2021 (planalto.gov.br)",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Um servidor recebeu dinheiro de uma empresa para acelerar um alvará. A conduta é ato de improbidade que:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "causa apenas lesão ao erário."
+        },
+        {
+          "letra": "B",
+          "texto": "atenta apenas contra princípios."
+        },
+        {
+          "letra": "C",
+          "texto": "importa enriquecimento ilícito."
+        },
+        {
+          "letra": "D",
+          "texto": "constitui só infração de trânsito."
+        },
+        {
+          "letra": "E",
+          "texto": "é permitida se o alvará for legal."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "O art. 9º trata do enriquecimento ilícito: auferir, por ato doloso, vantagem patrimonial indevida em razão do cargo. Receber dinheiro de quem tem interesse no ato é o exemplo do inciso I.",
+      "aula": {
+        "titulo": "Enriquecimento ilícito",
+        "texto": "O **art. 9º** é o grupo em que **o agente ganha**: propina, uso de bens públicos em proveito próprio e patrimônio incompatível com a renda sem origem lícita demonstrada.",
+        "exemplos": []
+      },
+      "dica": "Quem ficou mais rico?",
+      "dicaBolso": "9: o agente ganha.",
+      "fonte": "Lei nº 8.429/1992, art. 9º, com redação da Lei nº 14.230/2021 (planalto.gov.br)",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Frustrar, por ato doloso, a licitude de licitação, com perda patrimonial efetiva para o Município, é ato de improbidade que:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "importa enriquecimento ilícito."
+        },
+        {
+          "letra": "B",
+          "texto": "só atenta contra os princípios."
+        },
+        {
+          "letra": "C",
+          "texto": "gera apenas advertência verbal."
+        },
+        {
+          "letra": "D",
+          "texto": "depende de lucro do servidor."
+        },
+        {
+          "letra": "E",
+          "texto": "causa lesão ao erário."
+        }
+      ],
+      "gabarito": "E",
+      "explicacao": "O art. 10, VIII, põe a conduta entre os atos que causam lesão ao erário, com perda patrimonial efetiva. O agente não precisa ter ficado com o dinheiro.",
+      "aula": {
+        "titulo": "Lesão ao erário",
+        "texto": "O **art. 10** é o grupo em que **o cofre público perde**. O ganho pode ser de **terceiro**. A lei exige **perda patrimonial efetiva** e **dolo**.",
+        "exemplos": []
+      },
+      "dica": "Quem saiu perdendo foi o cofre público.",
+      "dicaBolso": "10: o erário perde.",
+      "fonte": "Lei nº 8.429/1992, art. 10, VIII, com redação da Lei nº 14.230/2021 (planalto.gov.br)",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Revelar fato de que se tem ciência em razão das atribuições e que deva permanecer em segredo, com benefício por informação privilegiada, é ato de improbidade que:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "causa lesão ao erário em qualquer situação."
+        },
+        {
+          "letra": "B",
+          "texto": "atenta contra os princípios da administração pública."
+        },
+        {
+          "letra": "C",
+          "texto": "importa enriquecimento ilícito em qualquer situação."
+        },
+        {
+          "letra": "D",
+          "texto": "só existe quando há prejuízo acima de um salário mínimo."
+        },
+        {
+          "letra": "E",
+          "texto": "deixou de ser punido pela Lei nº 14.230/2021."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 11, III, mantém a conduta entre os atos contra os princípios. Desde 2021, a lista do art. 11 é taxativa: só vale o que está nos incisos.",
+      "aula": {
+        "titulo": "Atos contra os princípios",
+        "texto": "O **art. 11** pune quem fere **honestidade, imparcialidade e legalidade** nas condutas **listadas**: quebra de sigilo, negar publicidade, frustrar concurso, deixar de prestar contas para esconder irregularidade, **nepotismo** e promoção pessoal.",
+        "exemplos": []
+      },
+      "dica": "Não é preciso dano nem ganho.",
+      "dicaBolso": "11: fere princípio; a lista é fechada.",
+      "fonte": "Lei nº 8.429/1992, art. 11, III, com redação da Lei nº 14.230/2021 (planalto.gov.br)",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Nomear cônjuge para cargo em comissão no mesmo órgão, em situação de nepotismo, é conduta que a Lei de Improbidade:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "prevê expressamente como lesão ao erário."
+        },
+        {
+          "letra": "B",
+          "texto": "permite, se o cônjuge tiver curso superior."
+        },
+        {
+          "letra": "C",
+          "texto": "não menciona, por ser tema só de súmula do STF."
+        },
+        {
+          "letra": "D",
+          "texto": "prevê expressamente entre os atos contra os princípios."
+        },
+        {
+          "letra": "E",
+          "texto": "permite, se o cargo for de baixo vencimento."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "O art. 11, XI, incluído em 2021, prevê a nomeação de cônjuge, companheiro ou parente até o terceiro grau, inclusive por designações recíprocas. A nomeação política depende da prova de dolo com finalidade ilícita (§ 5º).",
+      "aula": {
+        "titulo": "Nepotismo e improbidade",
+        "texto": "O nepotismo está na **Súmula Vinculante 13** e no **art. 11, XI**. Alcança cônjuge, companheiro e parentes **até o 3º grau**, inclusive o **nepotismo cruzado**.",
+        "exemplos": []
+      },
+      "dica": "A lei de 2021 trouxe a súmula para dentro do texto.",
+      "dicaBolso": "Parente até 3º grau: não.",
+      "fonte": "Lei nº 8.429/1992, art. 11, XI, com redação da Lei nº 14.230/2021 (planalto.gov.br)",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "No ato que importa enriquecimento ilícito, a suspensão dos direitos políticos pode ser de até:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "14 anos."
+        },
+        {
+          "letra": "B",
+          "texto": "4 anos."
+        },
+        {
+          "letra": "C",
+          "texto": "8 anos."
+        },
+        {
+          "letra": "D",
+          "texto": "12 anos."
+        },
+        {
+          "letra": "E",
+          "texto": "20 anos."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "O art. 12, I, prevê suspensão dos direitos políticos e proibição de contratar por até 14 anos, além de perda dos bens, perda da função e multa. No art. 10, o limite é de 12 anos.",
+      "aula": {
+        "titulo": "Sanções por grupo",
+        "texto": "**Art. 9º:** até **14** anos. **Art. 10:** até **12** anos. **Art. 11:** sem suspensão dos direitos políticos; só multa e proibição de contratar por até **4** anos.",
+        "exemplos": []
+      },
+      "dica": "É o maior prazo da lei.",
+      "dicaBolso": "14, 12 e 4.",
+      "fonte": "Lei nº 8.429/1992, art. 12, I, com redação da Lei nº 14.230/2021 (planalto.gov.br)",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Para o ato de improbidade que atenta contra os princípios (art. 11), a lei prevê hoje:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "perda da função pública e suspensão dos direitos políticos por até oito anos."
+        },
+        {
+          "letra": "B",
+          "texto": "prisão e perda dos bens, com suspensão dos direitos políticos."
+        },
+        {
+          "letra": "C",
+          "texto": "multa e proibição de contratar com o poder público por até quatro anos."
+        },
+        {
+          "letra": "D",
+          "texto": "perda da função pública e proibição de contratar por até doze anos."
+        },
+        {
+          "letra": "E",
+          "texto": "advertência e suspensão do serviço por até sessenta dias."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "O art. 12, III, prevê multa de até 24 vezes a remuneração e proibição de contratar por até 4 anos. A perda da função e a suspensão dos direitos políticos ficaram para os arts. 9º e 10.",
+      "aula": {
+        "titulo": "Sanção do art. 11",
+        "texto": "O **art. 11** tem a sanção mais leve: **multa** de até **24 vezes** a remuneração e **proibição de contratar** por até **4 anos**. Não há perda da função nem suspensão de direitos políticos.",
+        "exemplos": []
+      },
+      "dica": "É o grupo com a punição mais leve.",
+      "dicaBolso": "Princípio: multa e 4 anos.",
+      "fonte": "Lei nº 8.429/1992, art. 12, III, com redação da Lei nº 14.230/2021 (planalto.gov.br)",
+      "dificuldade": 3
+    },
+    {
+      "enunciado": "A ação para aplicar as sanções da Lei de Improbidade prescreve em:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "3 anos, contados do fim do mandato do agente."
+        },
+        {
+          "letra": "B",
+          "texto": "5 anos, contados da data da denúncia."
+        },
+        {
+          "letra": "C",
+          "texto": "10 anos, contados da posse do agente público."
+        },
+        {
+          "letra": "D",
+          "texto": "20 anos, contados da condenação penal."
+        },
+        {
+          "letra": "E",
+          "texto": "8 anos, contados do fato ou do fim da permanência."
+        }
+      ],
+      "gabarito": "E",
+      "explicacao": "O art. 23 fixa o prazo em 8 anos, contados da ocorrência do fato ou, nas infrações permanentes, do dia em que cessou a permanência.",
+      "aula": {
+        "titulo": "Prescrição na improbidade",
+        "texto": "Prazo único de **8 anos**, a partir do **fato** ou do **fim da infração permanente**. Já o **ressarcimento** por ato **doloso** de improbidade é imprescritível, segundo o STF (Tema 897).",
+        "exemplos": []
+      },
+      "dica": "Antes eram cinco anos após o mandato.",
+      "dicaBolso": "Improbidade: 8 anos do fato.",
+      "fonte": "Lei nº 8.429/1992, art. 23, com redação da Lei nº 14.230/2021 (planalto.gov.br)",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Considera-se agente público, para a Lei de Improbidade Administrativa:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "somente o servidor efetivo e estável, aprovado em concurso público."
+        },
+        {
+          "letra": "B",
+          "texto": "quem exerce função pública, ainda que de forma transitória ou sem remuneração."
+        },
+        {
+          "letra": "C",
+          "texto": "somente o ocupante de cargo eletivo, durante o período do mandato."
+        },
+        {
+          "letra": "D",
+          "texto": "quem exerce função pública remunerada, por prazo superior a um ano."
+        },
+        {
+          "letra": "E",
+          "texto": "somente o servidor da administração direta, com vínculo estatutário."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 2º inclui agente político, servidor e todo aquele que exerce, ainda que transitoriamente ou sem remuneração, mandato, cargo, emprego ou função nas entidades da lei.",
+      "aula": {
+        "titulo": "Quem é agente público",
+        "texto": "O conceito é **amplo**: eleito, nomeado, designado ou contratado, **com ou sem remuneração**, **por tempo curto ou longo**. Estagiários e mesários entram na ideia.",
+        "exemplos": []
+      },
+      "dica": "A lei quis alcançar todo mundo que exerce função.",
+      "dicaBolso": "Exerceu função pública, é agente.",
+      "fonte": "Lei nº 8.429/1992, art. 2º, com redação da Lei nº 14.230/2021 (planalto.gov.br)",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "O particular que não é agente público responde por improbidade quando:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "é parente de servidor, mesmo sem participar do ato."
+        },
+        {
+          "letra": "B",
+          "texto": "contrata com o Município por meio de licitação regular."
+        },
+        {
+          "letra": "C",
+          "texto": "recebe por engano um pagamento e o devolve logo depois."
+        },
+        {
+          "letra": "D",
+          "texto": "induz ou concorre dolosamente para a prática do ato."
+        },
+        {
+          "letra": "E",
+          "texto": "critica em público a conduta de um agente do Município."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "O art. 3º alcança quem, mesmo não sendo agente público, induza ou concorra dolosamente para o ato de improbidade. O parentesco, sozinho, não gera responsabilidade.",
+      "aula": {
+        "titulo": "Responsabilidade do particular",
+        "texto": "O **particular** responde se **induzir** ou **concorrer** com **dolo**. Sócios só respondem se houver **participação e benefícios diretos**, nos limites da sua participação.",
+        "exemplos": []
+      },
+      "dica": "É preciso ajudar de propósito.",
+      "dicaBolso": "Induziu ou concorreu com dolo: responde.",
+      "fonte": "Lei nº 8.429/1992, art. 3º, com redação da Lei nº 14.230/2021 (planalto.gov.br)",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Quando um agente público condenado por lesão ao erário morre, o sucessor fica sujeito:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "à obrigação de reparar o dano, até o limite da herança."
+        },
+        {
+          "letra": "B",
+          "texto": "à suspensão dos direitos políticos pelo tempo restante."
+        },
+        {
+          "letra": "C",
+          "texto": "à obrigação de reparar o dano, com todos os seus bens."
+        },
+        {
+          "letra": "D",
+          "texto": "à perda da função pública que ele próprio exerce."
+        },
+        {
+          "letra": "E",
+          "texto": "a nenhuma obrigação, pois a dívida se extingue."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "O art. 8º limita a responsabilidade do sucessor à reparação do dano, até o valor da herança ou do patrimônio transferido. As sanções pessoais não passam para ele.",
+      "aula": {
+        "titulo": "Sucessores",
+        "texto": "A **pena** não passa da pessoa do condenado, mas a **reparação do dano** alcança a **herança**, até o seu limite. O patrimônio próprio do herdeiro fica fora.",
+        "exemplos": []
+      },
+      "dica": "Paga com o que recebeu, e não com o que já era seu.",
+      "dicaBolso": "Herdeiro: até a herança.",
+      "fonte": "Lei nº 8.429/1992, art. 8º, com redação da Lei nº 14.230/2021 (planalto.gov.br)",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "A sanção de perda da função pública, na Lei de Improbidade, só se efetiva:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "com o recebimento da petição inicial pelo juiz."
+        },
+        {
+          "letra": "B",
+          "texto": "com a abertura do inquérito civil pelo promotor."
+        },
+        {
+          "letra": "C",
+          "texto": "com o trânsito em julgado da sentença condenatória."
+        },
+        {
+          "letra": "D",
+          "texto": "com a decisão da chefia imediata do servidor."
+        },
+        {
+          "letra": "E",
+          "texto": "com a publicação da denúncia na imprensa."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "O art. 12, § 9º, diz que as sanções só podem ser executadas após o trânsito em julgado, e o art. 20 repete a regra para a perda da função e a suspensão dos direitos políticos.",
+      "aula": {
+        "titulo": "Quando a sanção vale",
+        "texto": "As sanções esperam o **trânsito em julgado**, quando não cabe mais recurso. Antes disso, o juiz pode **afastar** o agente por até **90 dias**, prorrogáveis uma vez, **sem prejuízo da remuneração**.",
+        "exemplos": []
+      },
+      "dica": "É preciso esperar a decisão final.",
+      "dicaBolso": "Perda da função: só no fim.",
+      "fonte": "Lei nº 8.429/1992, art. 12, § 9º, e art. 20, com redação da Lei nº 14.230/2021 (planalto.gov.br)",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Sobre a declaração de bens do agente público, a Lei de Improbidade determina que ela:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "é facultativa e só vale para os ocupantes de cargo eletivo."
+        },
+        {
+          "letra": "B",
+          "texto": "é condição para a posse e não precisa mais ser atualizada."
+        },
+        {
+          "letra": "C",
+          "texto": "é exigida apenas no momento da aposentadoria do servidor."
+        },
+        {
+          "letra": "D",
+          "texto": "é exigida apenas dos servidores que lidam com dinheiro."
+        },
+        {
+          "letra": "E",
+          "texto": "é condição para a posse e o exercício e deve ser atualizada todo ano."
+        }
+      ],
+      "gabarito": "E",
+      "explicacao": "O art. 13 condiciona a posse e o exercício à apresentação da declaração de imposto de renda e proventos entregue à Receita Federal, atualizada anualmente e na saída do cargo.",
+      "aula": {
+        "titulo": "Declaração de bens",
+        "texto": "Entrega-se **na posse**, **todo ano** e **na saída**. Quem se **recusa** ou presta declaração **falsa** é punido com **demissão**.",
+        "exemplos": []
+      },
+      "dica": "Acompanha toda a vida funcional.",
+      "dicaBolso": "Bens: ao entrar, todo ano e ao sair.",
+      "fonte": "Lei nº 8.429/1992, art. 13, com redação da Lei nº 14.230/2021 (planalto.gov.br)",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Quem se recusa a apresentar a declaração de bens no prazo determinado fica sujeito, na Lei de Improbidade, à pena de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "advertência, aplicada pela chefia."
+        },
+        {
+          "letra": "B",
+          "texto": "demissão, sem prejuízo de outras sanções."
+        },
+        {
+          "letra": "C",
+          "texto": "multa de um salário mínimo."
+        },
+        {
+          "letra": "D",
+          "texto": "suspensão de até quinze dias."
+        },
+        {
+          "letra": "E",
+          "texto": "perda de um período de férias."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 13, § 3º, prevê a demissão do agente que se recusar a prestar a declaração no prazo ou prestá-la falsa.",
+      "aula": {
+        "titulo": "Recusa da declaração",
+        "texto": "A declaração permite comparar o **patrimônio** com a **renda**. Por isso a **recusa** e a **falsidade** têm pena grave: **demissão**.",
+        "exemplos": []
+      },
+      "dica": "A lei trata a recusa como falta gravíssima.",
+      "dicaBolso": "Recusou a declaração: demissão.",
+      "fonte": "Lei nº 8.429/1992, art. 13, § 3º, com redação da Lei nº 14.230/2021 (planalto.gov.br)",
+      "dificuldade": 3
+    },
+    {
+      "enunciado": "Qualquer pessoa pode pedir a apuração de ato de improbidade por meio de representação dirigida à:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Assembleia Legislativa, em sessão pública."
+        },
+        {
+          "letra": "B",
+          "texto": "imprensa oficial do Município."
+        },
+        {
+          "letra": "C",
+          "texto": "Receita Federal do Brasil."
+        },
+        {
+          "letra": "D",
+          "texto": "autoridade administrativa competente."
+        },
+        {
+          "letra": "E",
+          "texto": "Junta Comercial do Estado."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "O art. 14 permite a qualquer pessoa representar à autoridade administrativa competente. A representação é escrita ou reduzida a termo e assinada, com a qualificação do autor e as informações sobre o fato. Também é possível representar ao Ministério Público.",
+      "aula": {
+        "titulo": "Representação",
+        "texto": "**Qualquer pessoa** pode representar, com **identificação**, informações sobre o **fato**, a **autoria** e as **provas** que conhecer. Também pode procurar o **Ministério Público**.",
+        "exemplos": []
+      },
+      "dica": "É a autoridade que pode abrir a investigação no órgão.",
+      "dicaBolso": "Qualquer pessoa pode representar.",
+      "fonte": "Lei nº 8.429/1992, art. 14, com redação da Lei nº 14.230/2021 (planalto.gov.br)",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Representar por improbidade contra agente que o autor da denúncia sabe ser inocente é:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "crime, com pena de detenção e multa."
+        },
+        {
+          "letra": "B",
+          "texto": "direito do cidadão, sem consequências."
+        },
+        {
+          "letra": "C",
+          "texto": "ato de improbidade que causa lesão ao erário."
+        },
+        {
+          "letra": "D",
+          "texto": "infração punida só com pedido de desculpas."
+        },
+        {
+          "letra": "E",
+          "texto": "conduta permitida, se houver interesse político."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "O art. 19 define como crime a representação por improbidade contra quem o autor sabe inocente, com detenção de seis a dez meses e multa, além de indenização por danos.",
+      "aula": {
+        "titulo": "Denúncia falsa",
+        "texto": "Denunciar de boa-fé é um direito. **Denunciar sabendo da inocência** é **crime**: detenção de **6 a 10 meses** e multa, mais a **indenização** ao denunciado.",
+        "exemplos": []
+      },
+      "dica": "A palavra-chave é \"sabe\".",
+      "dicaBolso": "Denúncia falsa é crime.",
+      "fonte": "Lei nº 8.429/1992, art. 19, com redação da Lei nº 14.230/2021 (planalto.gov.br)",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "A aplicação das sanções da Lei de Improbidade independe:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "da existência de dolo na conduta do agente público."
+        },
+        {
+          "letra": "B",
+          "texto": "do direito de defesa do agente durante o processo."
+        },
+        {
+          "letra": "C",
+          "texto": "da aprovação ou rejeição das contas pelo Tribunal de Contas."
+        },
+        {
+          "letra": "D",
+          "texto": "da comprovação de que o fato realmente aconteceu."
+        },
+        {
+          "letra": "E",
+          "texto": "da propositura de ação perante o Poder Judiciário."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "O art. 21, II, diz que a sanção independe da aprovação ou rejeição das contas pelo controle interno ou pelo Tribunal de Contas. Dolo, defesa, prova e ação judicial são indispensáveis.",
+      "aula": {
+        "titulo": "Independência das instâncias",
+        "texto": "Conta **aprovada** não impede a ação, e conta **rejeitada** não garante a condenação. As provas do Tribunal de Contas, porém, **são consideradas** pelo juiz.",
+        "exemplos": []
+      },
+      "dica": "Quatro itens são garantias do processo; um é decisão de outro órgão.",
+      "dicaBolso": "Conta aprovada não livra da ação.",
+      "fonte": "Lei nº 8.429/1992, art. 21, II, com redação da Lei nº 14.230/2021 (planalto.gov.br)",
+      "dificuldade": 3
+    },
+    {
+      "enunciado": "As sanções por improbidade administrativa são aplicadas:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "pelo Prefeito, em processo disciplinar."
+        },
+        {
+          "letra": "B",
+          "texto": "pelo Tribunal de Contas, em parecer prévio."
+        },
+        {
+          "letra": "C",
+          "texto": "pela Câmara Municipal, em votação aberta."
+        },
+        {
+          "letra": "D",
+          "texto": "pelo delegado de polícia, em inquérito."
+        },
+        {
+          "letra": "E",
+          "texto": "pelo Poder Judiciário, em ação própria."
+        }
+      ],
+      "gabarito": "E",
+      "explicacao": "O art. 17 prevê ação judicial, com o procedimento comum do Código de Processo Civil. O processo administrativo pode levar à demissão, mas não aplica as sanções dessa lei. A ação não é penal.",
+      "aula": {
+        "titulo": "Ação de improbidade",
+        "texto": "A improbidade é julgada pelo **juiz**, em ação de natureza **civil e sancionatória**. Podem propor o **Ministério Público** e a **pessoa jurídica interessada** (decisão do STF nas ADIs 7042 e 7043).",
+        "exemplos": []
+      },
+      "dica": "Quem suspende direitos políticos nesse caso?",
+      "dicaBolso": "Improbidade: só o juiz condena.",
+      "fonte": "Lei nº 8.429/1992, art. 17, com redação da Lei nº 14.230/2021 (planalto.gov.br)",
+      "dificuldade": 2
+    }
+  ]
+}

@@ -1,0 +1,1522 @@
+{
+  "assunto": "aut-cascavel-estatuto",
+  "nome": "Estatuto dos Servidores de Cascavel (Lei 2.215/1991)",
+  "cargos": "todos",
+  "status": "rascunho",
+  "origem": "autoral",
+  "questoes": [
+    {
+      "enunciado": "O regime jurídico dos servidores públicos do Município de Cascavel, segundo a Lei nº 2.215/1991, é de natureza:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "estatutária."
+        },
+        {
+          "letra": "B",
+          "texto": "celetista."
+        },
+        {
+          "letra": "C",
+          "texto": "contratual privada."
+        },
+        {
+          "letra": "D",
+          "texto": "temporária."
+        },
+        {
+          "letra": "E",
+          "texto": "cooperativada."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "O art. 2º define o regime como estatutário, para a administração direta e indireta e para a Câmara Municipal. O servidor é regido por lei própria, e não pela CLT.",
+      "aula": {
+        "titulo": "Regime estatutário",
+        "texto": "No regime **estatutário**, direitos e deveres vêm da **lei** (o Estatuto). No **celetista**, vêm do contrato e da CLT. Em Cascavel, a regra é única: administração **direta, indireta e Câmara**.",
+        "exemplos": []
+      },
+      "dica": "O nome vem de \"Estatuto\".",
+      "dicaBolso": "Servidor de Cascavel: regime estatutário.",
+      "fonte": "Lei Municipal de Cascavel nº 2.215/1991 (Estatuto dos Servidores), art. 2º",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Para o Estatuto dos Servidores de Cascavel, cargo é:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "o conjunto de servidores que ocupam a mesma função na Prefeitura."
+        },
+        {
+          "letra": "B",
+          "texto": "a letra que indica o valor progressivo de cada classe."
+        },
+        {
+          "letra": "C",
+          "texto": "o conjunto de deveres, atribuições e responsabilidades cometidas a uma pessoa."
+        },
+        {
+          "letra": "D",
+          "texto": "o número que indica a posição na escala de vencimentos."
+        },
+        {
+          "letra": "E",
+          "texto": "a gratificação paga ao servidor que exerce chefia."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "O art. 4º, § 2º, define cargo como o conjunto de deveres, atribuições e responsabilidades cometidas a uma pessoa. O número é a classe, e a letra é o nível.",
+      "aula": {
+        "titulo": "Definições do Estatuto",
+        "texto": "**Servidor:** pessoa legalmente investida em cargo. **Cargo:** deveres, atribuições e responsabilidades. **Quadro:** conjunto de cargos. **Classe:** número. **Nível:** letra. **Padrão:** classe + nível.",
+        "exemplos": []
+      },
+      "dica": "Pense no que a pessoa tem de fazer.",
+      "dicaBolso": "Cargo: deveres, atribuições e responsabilidades.",
+      "fonte": "Lei Municipal de Cascavel nº 2.215/1991 (Estatuto dos Servidores), art. 4º, § 2º",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "No Estatuto dos Servidores de Cascavel, o conjunto de classe e nível indicativo do vencimento do servidor recebe o nome de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "quadro."
+        },
+        {
+          "letra": "B",
+          "texto": "referência."
+        },
+        {
+          "letra": "C",
+          "texto": "carreira."
+        },
+        {
+          "letra": "D",
+          "texto": "lotação."
+        },
+        {
+          "letra": "E",
+          "texto": "padrão."
+        }
+      ],
+      "gabarito": "E",
+      "explicacao": "O art. 4º, § 6º, chama de padrão o conjunto de classe e nível. Quadro é o conjunto de cargos da estrutura administrativa.",
+      "aula": {
+        "titulo": "Classe, nível e padrão",
+        "texto": "**Classe** é o **número** na escala de vencimento, **nível** é a **letra** com o valor progressivo e **padrão** é a soma dos dois.",
+        "exemplos": []
+      },
+      "dica": "Número mais letra.",
+      "dicaBolso": "Classe (número) + nível (letra) = padrão.",
+      "fonte": "Lei Municipal de Cascavel nº 2.215/1991 (Estatuto dos Servidores), art. 4º, §§ 4º a 6º",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "O cargo público municipal, conforme o Estatuto de Cascavel, é criado por:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "decreto, com denominação própria e vencimento variável."
+        },
+        {
+          "letra": "B",
+          "texto": "lei, com denominação própria, número de vagas e vencimentos certos."
+        },
+        {
+          "letra": "C",
+          "texto": "portaria, com número de vagas definido pela chefia."
+        },
+        {
+          "letra": "D",
+          "texto": "edital de concurso, com vencimentos certos e prazo de validade."
+        },
+        {
+          "letra": "E",
+          "texto": "resolução, com denominação própria e sem número de vagas."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 5º exige lei para criar o cargo, com denominação própria, número de vagas e vencimentos certos. A portaria serve para prover o cargo, e não para criá-lo.",
+      "aula": {
+        "titulo": "Criação de cargos",
+        "texto": "**Lei cria** o cargo; **portaria provê** o cargo (art. 14). A lei precisa trazer **nome, vagas e vencimento**.",
+        "exemplos": []
+      },
+      "dica": "Só o Legislativo aprova gasto permanente como esse.",
+      "dicaBolso": "Lei cria, portaria nomeia.",
+      "fonte": "Lei Municipal de Cascavel nº 2.215/1991 (Estatuto dos Servidores), art. 5º",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Conforme o Estatuto dos Servidores de Cascavel, o provimento dos cargos públicos é feito mediante:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "lei complementar."
+        },
+        {
+          "letra": "B",
+          "texto": "contrato."
+        },
+        {
+          "letra": "C",
+          "texto": "edital."
+        },
+        {
+          "letra": "D",
+          "texto": "portaria."
+        },
+        {
+          "letra": "E",
+          "texto": "ordem de serviço."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "O art. 14 determina o provimento por portaria, com o cargo vago, o caráter da investidura, o fundamento legal e o vencimento, entre outras indicações.",
+      "aula": {
+        "titulo": "Provimento por portaria",
+        "texto": "A **portaria** de provimento indica o **cargo vago**, o **caráter** (efetivo ou comissão), o **fundamento legal** com o vencimento e, se for o caso, a **acumulação** permitida.",
+        "exemplos": []
+      },
+      "dica": "É o ato individual usado para nomear.",
+      "dicaBolso": "Nomeou? Tem portaria.",
+      "fonte": "Lei Municipal de Cascavel nº 2.215/1991 (Estatuto dos Servidores), art. 14",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "NÃO é forma de provimento de cargo público prevista no Estatuto dos Servidores de Cascavel:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "exoneração."
+        },
+        {
+          "letra": "B",
+          "texto": "nomeação."
+        },
+        {
+          "letra": "C",
+          "texto": "promoção."
+        },
+        {
+          "letra": "D",
+          "texto": "reintegração."
+        },
+        {
+          "letra": "E",
+          "texto": "aproveitamento."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "O art. 13 lista nomeação, promoção, reintegração, reversão e aproveitamento. A exoneração faz o contrário: deixa o cargo vago (art. 79).",
+      "aula": {
+        "titulo": "Formas de provimento",
+        "texto": "São **cinco**: **nomeação, promoção, reintegração, reversão e aproveitamento**. Já exoneração, demissão, aposentadoria e falecimento geram **vacância**.",
+        "exemplos": []
+      },
+      "dica": "Uma delas esvazia o cargo.",
+      "dicaBolso": "Provimento ocupa; vacância desocupa.",
+      "fonte": "Lei Municipal de Cascavel nº 2.215/1991 (Estatuto dos Servidores), art. 13",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Um servidor de Cascavel foi demitido, e a Justiça anulou a demissão. O retorno dele ao serviço, com ressarcimento dos prejuízos, chama-se:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "reversão."
+        },
+        {
+          "letra": "B",
+          "texto": "readaptação."
+        },
+        {
+          "letra": "C",
+          "texto": "reintegração."
+        },
+        {
+          "letra": "D",
+          "texto": "aproveitamento."
+        },
+        {
+          "letra": "E",
+          "texto": "transferência."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "O art. 24 define reintegração como o reingresso com ressarcimento dos prejuízos do afastamento, sempre por decisão administrativa ou judicial. Reversão é a volta do aposentado.",
+      "aula": {
+        "titulo": "Reintegração",
+        "texto": "A **reintegração** corrige um afastamento **ilegal** e devolve tudo o que o servidor perdeu. É feita no **cargo anterior** ou, se ele foi extinto, em cargo de vencimento **equivalente**.",
+        "exemplos": []
+      },
+      "dica": "Volta quem saiu de forma injusta.",
+      "dicaBolso": "Reintegra o demitido; reverte o aposentado.",
+      "fonte": "Lei Municipal de Cascavel nº 2.215/1991 (Estatuto dos Servidores), art. 24",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "A reversão, no Estatuto dos Servidores de Cascavel, é o reingresso no serviço público municipal do:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "servidor em disponibilidade, quando surge nova vaga."
+        },
+        {
+          "letra": "B",
+          "texto": "demitido, quando a Justiça anula a demissão."
+        },
+        {
+          "letra": "C",
+          "texto": "exonerado a pedido, quando se arrepende da decisão."
+        },
+        {
+          "letra": "D",
+          "texto": "licenciado sem vencimentos, quando termina a licença."
+        },
+        {
+          "letra": "E",
+          "texto": "aposentado, quando não subsistem os motivos da aposentadoria."
+        }
+      ],
+      "gabarito": "E",
+      "explicacao": "O art. 28 define reversão como o reingresso do aposentado, depois de verificado que não subsistem os motivos da aposentadoria. O servidor em disponibilidade volta pelo aproveitamento.",
+      "aula": {
+        "titulo": "Reversão",
+        "texto": "Depende de **exame médico** e de **cargo vago**, a pedido ou de ofício. O aposentado com **mais de 65 anos** não pode reverter (art. 29, parágrafo único).",
+        "exemplos": []
+      },
+      "dica": "Quem estava em casa por motivo de saúde pode voltar.",
+      "dicaBolso": "Reversão: aposentado volta.",
+      "fonte": "Lei Municipal de Cascavel nº 2.215/1991 (Estatuto dos Servidores), art. 28",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "O retorno ao exercício de cargo público do servidor que estava em disponibilidade é chamado de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "reversão."
+        },
+        {
+          "letra": "B",
+          "texto": "aproveitamento."
+        },
+        {
+          "letra": "C",
+          "texto": "reintegração."
+        },
+        {
+          "letra": "D",
+          "texto": "substituição."
+        },
+        {
+          "letra": "E",
+          "texto": "promoção."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 34 define aproveitamento como o retorno do servidor em disponibilidade. Ele é obrigatório quando surge vaga e depende de inspeção médica.",
+      "aula": {
+        "titulo": "Disponibilidade e aproveitamento",
+        "texto": "Cargo extinto ou desnecessário: o estável fica em **disponibilidade**, com vencimento **proporcional ao tempo de serviço**. Surgiu vaga equivalente: ocorre o **aproveitamento**.",
+        "exemplos": []
+      },
+      "dica": "O servidor estava parado e vai ser útil de novo.",
+      "dicaBolso": "Disponível volta por aproveitamento.",
+      "fonte": "Lei Municipal de Cascavel nº 2.215/1991 (Estatuto dos Servidores), art. 34",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Se houver mais de um servidor em disponibilidade concorrendo à mesma vaga, o art. 39 do Estatuto de Cascavel dá preferência ao que tiver:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "menor idade."
+        },
+        {
+          "letra": "B",
+          "texto": "maior número de cursos."
+        },
+        {
+          "letra": "C",
+          "texto": "maior vencimento anterior."
+        },
+        {
+          "letra": "D",
+          "texto": "mais tempo de disponibilidade."
+        },
+        {
+          "letra": "E",
+          "texto": "melhor nota no concurso."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "O art. 39 dá preferência a quem tem mais tempo de disponibilidade. Em caso de igualdade, vem o maior tempo de serviço público municipal e, por último, o mais idoso.",
+      "aula": {
+        "titulo": "Ordem no aproveitamento",
+        "texto": "Pelo art. 39: **1º** mais tempo de **disponibilidade**; **2º** mais tempo de **serviço público no Município**; **3º** o mais **idoso**.",
+        "exemplos": []
+      },
+      "dica": "Quem espera há mais tempo passa na frente.",
+      "dicaBolso": "Mais tempo esperando, primeiro da fila.",
+      "fonte": "Lei Municipal de Cascavel nº 2.215/1991 (Estatuto dos Servidores), art. 39",
+      "dificuldade": 3
+    },
+    {
+      "enunciado": "A substituição de servidor, segundo o Estatuto de Cascavel, não pode ter período superior a:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "180 dias."
+        },
+        {
+          "letra": "B",
+          "texto": "30 dias."
+        },
+        {
+          "letra": "C",
+          "texto": "60 dias."
+        },
+        {
+          "letra": "D",
+          "texto": "90 dias."
+        },
+        {
+          "letra": "E",
+          "texto": "365 dias."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "O art. 41 veda a substituição por período superior a 180 dias e inferior a 30 dias. O substituto recebe a diferença entre os vencimentos, e não há redução se o cargo substituído pagar menos.",
+      "aula": {
+        "titulo": "Substituição",
+        "texto": "Prazo: **mínimo de 30** e **máximo de 180 dias**. Quem substitui em cargo de vencimento maior recebe a **diferença**; se for menor, **não perde nada**.",
+        "exemplos": []
+      },
+      "dica": "O limite é de cerca de seis meses.",
+      "dicaBolso": "Substituir: de 30 a 180 dias.",
+      "fonte": "Lei Municipal de Cascavel nº 2.215/1991 (Estatuto dos Servidores), art. 41",
+      "dificuldade": 3
+    },
+    {
+      "enunciado": "O candidato aprovado em concurso de Cascavel deve tomar posse no prazo de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "5 dias, prorrogáveis por mais 5, por decisão do Prefeito."
+        },
+        {
+          "letra": "B",
+          "texto": "10 dias, sem possibilidade de prorrogação."
+        },
+        {
+          "letra": "C",
+          "texto": "15 dias, prorrogáveis por mais 15, a pedido escrito e justificado."
+        },
+        {
+          "letra": "D",
+          "texto": "30 dias, prorrogáveis por mais 30, a pedido do candidato."
+        },
+        {
+          "letra": "E",
+          "texto": "60 dias, sem possibilidade de prorrogação."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "O art. 68 dá 15 dias da convocação e admite prorrogação por mais 15, por solicitação escrita do interessado e ato fundamentado da autoridade.",
+      "aula": {
+        "titulo": "Prazo da posse",
+        "texto": "Posse em **15 dias** da convocação, **mais 15** se houver pedido escrito e ato fundamentado. Quem não atende perde a vez, e o próximo classificado é chamado.",
+        "exemplos": []
+      },
+      "dica": "Quinze mais quinze.",
+      "dicaBolso": "Posse: 15 + 15 dias.",
+      "fonte": "Lei Municipal de Cascavel nº 2.215/1991 (Estatuto dos Servidores), art. 68",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "NÃO haverá posse, segundo o Estatuto dos Servidores de Cascavel, no caso de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "nomeação em caráter efetivo."
+        },
+        {
+          "letra": "B",
+          "texto": "nomeação para cargo em comissão."
+        },
+        {
+          "letra": "C",
+          "texto": "aprovação em novo concurso municipal."
+        },
+        {
+          "letra": "D",
+          "texto": "nomeação de Secretário Municipal."
+        },
+        {
+          "letra": "E",
+          "texto": "reintegração."
+        }
+      ],
+      "gabarito": "E",
+      "explicacao": "O art. 65 dispensa a posse na transferência temporária, na substituição e na reintegração. Nesses casos o servidor já havia sido investido no cargo.",
+      "aula": {
+        "titulo": "Quando não há posse",
+        "texto": "Não há posse em **transferência temporária**, **substituição** e **reintegração**: a investidura já tinha acontecido. O exercício do reintegrado começa na data da reintegração.",
+        "exemplos": []
+      },
+      "dica": "Quem já tinha tomado posse não repete o ato.",
+      "dicaBolso": "TSR sem posse: transferência, substituição, reintegração.",
+      "fonte": "Lei Municipal de Cascavel nº 2.215/1991 (Estatuto dos Servidores), art. 65",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "São competentes para dar posse aos Secretários Municipais de Cascavel:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "o Presidente da Câmara."
+        },
+        {
+          "letra": "B",
+          "texto": "o Prefeito Municipal."
+        },
+        {
+          "letra": "C",
+          "texto": "o Juiz de Direito da Comarca."
+        },
+        {
+          "letra": "D",
+          "texto": "o Controlador-Geral do Município."
+        },
+        {
+          "letra": "E",
+          "texto": "o Diretor de Recursos Humanos."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 67, I, atribui ao Prefeito a posse dos Secretários, Assessores e Diretores. Os Secretários dão posse aos seus subordinados, e o Presidente da Câmara, aos servidores do Legislativo.",
+      "aula": {
+        "titulo": "Quem dá posse",
+        "texto": "**Prefeito:** secretários, assessores e diretores. **Secretários:** chefes e demais servidores subordinados. **Presidente da Câmara:** servidores do Legislativo.",
+        "exemplos": []
+      },
+      "dica": "Quem nomeia o primeiro escalão?",
+      "dicaBolso": "Cada chefe dá posse aos seus.",
+      "fonte": "Lei Municipal de Cascavel nº 2.215/1991 (Estatuto dos Servidores), art. 67",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "A vacância do cargo público em Cascavel NÃO decorre de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "exoneração."
+        },
+        {
+          "letra": "B",
+          "texto": "demissão."
+        },
+        {
+          "letra": "C",
+          "texto": "aposentadoria."
+        },
+        {
+          "letra": "D",
+          "texto": "férias."
+        },
+        {
+          "letra": "E",
+          "texto": "falecimento."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "O art. 79 lista exoneração, demissão, promoção, aposentadoria, posse em outro cargo e falecimento. Nas férias o servidor continua titular do cargo.",
+      "aula": {
+        "titulo": "Vacância",
+        "texto": "O cargo fica vago por **exoneração, demissão, promoção, aposentadoria, posse em outro cargo** e **falecimento**. A **demissão** é pena; a **exoneração**, não.",
+        "exemplos": []
+      },
+      "dica": "Em uma dessas situações, o servidor volta em um mês.",
+      "dicaBolso": "Vago é o cargo sem titular.",
+      "fonte": "Lei Municipal de Cascavel nº 2.215/1991 (Estatuto dos Servidores), art. 79",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "A diferença entre exoneração e demissão, no Estatuto dos Servidores de Cascavel, está em que a demissão:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "é penalidade e exige processo disciplinar."
+        },
+        {
+          "letra": "B",
+          "texto": "é sempre a pedido do próprio servidor."
+        },
+        {
+          "letra": "C",
+          "texto": "só atinge o ocupante de cargo em comissão."
+        },
+        {
+          "letra": "D",
+          "texto": "pode ser aplicada sem defesa do servidor."
+        },
+        {
+          "letra": "E",
+          "texto": "ocorre quando o servidor se aposenta."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "O art. 80 diz que a demissão será aplicada como penalidade, precedida de processo disciplinar. A exoneração ocorre a pedido ou de ofício, sem caráter de punição.",
+      "aula": {
+        "titulo": "Demissão e exoneração",
+        "texto": "**Demissão** pune e exige **processo com defesa**. **Exoneração** não pune: vem a **pedido** ou de **ofício** (comissão, reprovação no estágio, falta de exercício no prazo).",
+        "exemplos": []
+      },
+      "dica": "Uma pune, a outra apenas desliga.",
+      "dicaBolso": "Demitir é punir.",
+      "fonte": "Lei Municipal de Cascavel nº 2.215/1991 (Estatuto dos Servidores), arts. 79 e 80",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Após 12 meses de efetivo exercício, o servidor de Cascavel que não teve faltas injustificadas terá direito a férias de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "20 dias consecutivos, com um terço a mais."
+        },
+        {
+          "letra": "B",
+          "texto": "30 dias úteis, sem nenhum acréscimo."
+        },
+        {
+          "letra": "C",
+          "texto": "30 dias consecutivos, com um terço a mais."
+        },
+        {
+          "letra": "D",
+          "texto": "45 dias consecutivos, com metade a mais."
+        },
+        {
+          "letra": "E",
+          "texto": "15 dias consecutivos, com o dobro do valor."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "Os arts. 102 e 103 garantem 30 dias consecutivos por ano, com um terço a mais, depois de 12 meses de exercício.",
+      "aula": {
+        "titulo": "Férias",
+        "texto": "Direito após **12 meses**: **30 dias** com **1/3** a mais. O pagamento sai até **2 dias antes**. O gozo deve ocorrer em até **1 ano** depois da aquisição.",
+        "exemplos": []
+      },
+      "dica": "É o mesmo terço da Constituição.",
+      "dicaBolso": "12 meses, 30 dias, 1/3.",
+      "fonte": "Lei Municipal de Cascavel nº 2.215/1991 (Estatuto dos Servidores), arts. 102 e 103",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Uma servidora de Cascavel teve 12 faltas não justificadas no período aquisitivo. Suas férias serão de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "30 dias."
+        },
+        {
+          "letra": "B",
+          "texto": "24 dias."
+        },
+        {
+          "letra": "C",
+          "texto": "15 dias."
+        },
+        {
+          "letra": "D",
+          "texto": "10 dias."
+        },
+        {
+          "letra": "E",
+          "texto": "20 dias."
+        }
+      ],
+      "gabarito": "E",
+      "explicacao": "Pelo art. 103, § 1º, mais de 9 e menos de 15 faltas injustificadas reduzem as férias para 20 dias. Com mais de 15 faltas, são 15 dias.",
+      "aula": {
+        "titulo": "Faltas e férias",
+        "texto": "**Até 9 faltas:** 30 dias. **De 10 a 14:** 20 dias. **Mais de 15:** 15 dias. Só contam as faltas **não justificadas**.",
+        "exemplos": []
+      },
+      "dica": "Doze está entre nove e quinze.",
+      "dicaBolso": "10 a 14 faltas: 20 dias.",
+      "fonte": "Lei Municipal de Cascavel nº 2.215/1991 (Estatuto dos Servidores), art. 103, § 1º",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "A licença para tratar de interesses particulares, no Estatuto de Cascavel, é concedida ao servidor estável:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "com vencimentos, pelo prazo máximo de um ano."
+        },
+        {
+          "letra": "B",
+          "texto": "sem vencimentos, pelo prazo máximo de dois anos."
+        },
+        {
+          "letra": "C",
+          "texto": "sem vencimentos, pelo prazo máximo de cinco anos."
+        },
+        {
+          "letra": "D",
+          "texto": "com metade dos vencimentos, por até dois anos."
+        },
+        {
+          "letra": "E",
+          "texto": "sem vencimentos, por tempo indeterminado."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 129 permite a licença ao servidor estável, sem vencimentos, por até dois anos. O servidor aguarda a decisão em exercício, e o pedido pode ser negado no interesse do serviço.",
+      "aula": {
+        "titulo": "Licença para interesses particulares",
+        "texto": "**Só estável**, **sem vencimentos**, até **2 anos**. O servidor **espera trabalhando** a resposta, pode **desistir** a qualquer tempo e pode ter a licença **cassada** no interesse do serviço.",
+        "exemplos": []
+      },
+      "dica": "O assunto é do servidor, então o Município não paga.",
+      "dicaBolso": "Interesse particular: 2 anos, sem salário.",
+      "fonte": "Lei Municipal de Cascavel nº 2.215/1991 (Estatuto dos Servidores), art. 129",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "O servidor de Cascavel adquire direito à licença-prêmio de 90 dias depois de exercício ininterrupto, no Município, durante:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "2 anos."
+        },
+        {
+          "letra": "B",
+          "texto": "3 anos."
+        },
+        {
+          "letra": "C",
+          "texto": "10 anos."
+        },
+        {
+          "letra": "D",
+          "texto": "5 anos."
+        },
+        {
+          "letra": "E",
+          "texto": "15 anos."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "O art. 135 exige cinco anos ininterruptos de exercício exclusivamente no Município. Vinte dias ou mais de faltas ou qualquer penalidade no período fazem perder o direito.",
+      "aula": {
+        "titulo": "Licença-prêmio",
+        "texto": "**5 anos** de exercício dão **90 dias**. Perde quem **faltar 20 dias ou mais** ou sofrer **penalidade** no período. Pode ser dividida em 2 ou 3 partes, de no mínimo 30 dias.",
+        "exemplos": []
+      },
+      "dica": "É o tempo de um quinquênio.",
+      "dicaBolso": "Cinco anos, noventa dias.",
+      "fonte": "Lei Municipal de Cascavel nº 2.215/1991 (Estatuto dos Servidores), art. 135",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "A licença-maternidade da servidora gestante, conforme o art. 126-A do Estatuto de Cascavel, dá direito ao salário-maternidade por:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "180 dias consecutivos."
+        },
+        {
+          "letra": "B",
+          "texto": "90 dias consecutivos."
+        },
+        {
+          "letra": "C",
+          "texto": "120 dias consecutivos."
+        },
+        {
+          "letra": "D",
+          "texto": "150 dias consecutivos."
+        },
+        {
+          "letra": "E",
+          "texto": "240 dias consecutivos."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "O art. 126-A prevê 180 dias consecutivos, a partir da 37ª semana de gestação ou do nascimento. No parto prematuro, conta-se da alta hospitalar do recém-nascido.",
+      "aula": {
+        "titulo": "Salário-maternidade",
+        "texto": "São **180 dias**, a partir da **37ª semana** ou do **nascimento**. No **parto prematuro**, conta da **alta** do bebê. Quem adota ou obtém guarda judicial para adoção também recebe **180 dias** (art. 126-B).",
+        "exemplos": []
+      },
+      "dica": "São seis meses.",
+      "dicaBolso": "Gestante e adotante: 180 dias.",
+      "fonte": "Lei Municipal de Cascavel nº 2.215/1991 (Estatuto dos Servidores), arts. 126-A e 126-B",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "A licença por motivo de doença em pessoa da família, em Cascavel, é concedida com remuneração integral por até:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "30 dias e, depois, com 50%, até o máximo de seis meses."
+        },
+        {
+          "letra": "B",
+          "texto": "60 dias e, depois, sem remuneração, até um ano."
+        },
+        {
+          "letra": "C",
+          "texto": "15 dias e, depois, com 50%, até o máximo de três meses."
+        },
+        {
+          "letra": "D",
+          "texto": "90 dias e, depois, com um terço, até dois anos."
+        },
+        {
+          "letra": "E",
+          "texto": "10 dias e, depois, sem remuneração, até três meses."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "O art. 124, § 2º, garante remuneração integral até 15 dias e 50% depois disso, no máximo por três meses. É preciso provar que a assistência do servidor é indispensável.",
+      "aula": {
+        "titulo": "Doença em pessoa da família",
+        "texto": "Vale para **cônjuge, ascendentes e descendentes**. **15 dias integrais**, depois **50%**, até **3 meses**. A doença é provada por **inspeção médica**.",
+        "exemplos": []
+      },
+      "dica": "Meio mês com tudo; depois, a metade.",
+      "dicaBolso": "15 dias inteiros, depois metade, até 3 meses.",
+      "fonte": "Lei Municipal de Cascavel nº 2.215/1991 (Estatuto dos Servidores), art. 124, § 2º",
+      "dificuldade": 3
+    },
+    {
+      "enunciado": "Um servidor de Cascavel foi eleito Prefeito. De acordo com o Estatuto, ele:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "acumulará o cargo e o mandato, com as duas remunerações."
+        },
+        {
+          "letra": "B",
+          "texto": "será exonerado do cargo no dia da posse."
+        },
+        {
+          "letra": "C",
+          "texto": "continuará no cargo, se houver horário compatível."
+        },
+        {
+          "letra": "D",
+          "texto": "será afastado do cargo, sem direito de escolha."
+        },
+        {
+          "letra": "E",
+          "texto": "será afastado do cargo e poderá optar pela remuneração."
+        }
+      ],
+      "gabarito": "E",
+      "explicacao": "O art. 139, II, manda afastar o servidor investido no mandato de Prefeito e permite a opção pela remuneração. O mandato federal, estadual ou distrital também afasta, mas sem vencimentos.",
+      "aula": {
+        "titulo": "Servidor eleito",
+        "texto": "**Mandato federal ou estadual:** afasta, sem vencimentos. **Prefeito:** afasta e **escolhe a remuneração**. **Vice-Prefeito:** só se afasta quando substitui o Prefeito.",
+        "exemplos": []
+      },
+      "dica": "Ele não pode mandar e ser subordinado ao mesmo tempo.",
+      "dicaBolso": "Prefeito: afasta e escolhe o salário.",
+      "fonte": "Lei Municipal de Cascavel nº 2.215/1991 (Estatuto dos Servidores), art. 139, II",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "No Estatuto dos Servidores de Cascavel, vencimento é:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "a soma do salário com todas as vantagens pessoais."
+        },
+        {
+          "letra": "B",
+          "texto": "a retribuição pelo exercício do cargo, no valor fixado em lei."
+        },
+        {
+          "letra": "C",
+          "texto": "a indenização pelas despesas com viagem a serviço."
+        },
+        {
+          "letra": "D",
+          "texto": "o valor pago pelas horas extras trabalhadas no mês."
+        },
+        {
+          "letra": "E",
+          "texto": "o adicional pago a cada cinco anos de serviço."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 153 define vencimento como a retribuição pelo exercício do cargo no valor fixado em lei. A soma com as vantagens pessoais é a remuneração (art. 154).",
+      "aula": {
+        "titulo": "Vencimento e remuneração",
+        "texto": "**Vencimento** é o valor **básico** do cargo. **Remuneração** é o vencimento **mais as vantagens**. A lei proíbe a exigência de **serviço gratuito**.",
+        "exemplos": []
+      },
+      "dica": "É só a base, sem os acréscimos.",
+      "dicaBolso": "Remuneração = vencimento + vantagens.",
+      "fonte": "Lei Municipal de Cascavel nº 2.215/1991 (Estatuto dos Servidores), arts. 153 e 154",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "O servidor de Cascavel que viaja a serviço, por determinação da Administração, tem direito, além do transporte, a:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "gratificação de função, incorporada ao vencimento."
+        },
+        {
+          "letra": "B",
+          "texto": "adicional de periculosidade, de trinta por cento."
+        },
+        {
+          "letra": "C",
+          "texto": "auxílio para diferença de caixa, durante a viagem."
+        },
+        {
+          "letra": "D",
+          "texto": "diária, como indenização de alimentação e pousada."
+        },
+        {
+          "letra": "E",
+          "texto": "hora extra, por todo o tempo fora do Município."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "O art. 161 concede a diária para indenizar alimentação e pousada. Ela não é devida se o deslocamento for exigência permanente do cargo.",
+      "aula": {
+        "titulo": "Diárias",
+        "texto": "A **diária** é **indenização**: cobre **alimentação e pousada** fora do Município. Não se paga quando viajar faz parte **permanente** do cargo ou quando já houve gratificação pelo deslocamento.",
+        "exemplos": []
+      },
+      "dica": "Paga a comida e a dormida fora da cidade.",
+      "dicaBolso": "Viajou a serviço: transporte e diária.",
+      "fonte": "Lei Municipal de Cascavel nº 2.215/1991 (Estatuto dos Servidores), art. 161",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "O servidor de Cascavel chega ao serviço 40 minutos após o horário marcado. Pelo Estatuto, ele perde:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "um terço da remuneração do dia."
+        },
+        {
+          "letra": "B",
+          "texto": "toda a remuneração do dia."
+        },
+        {
+          "letra": "C",
+          "texto": "metade da remuneração do dia."
+        },
+        {
+          "letra": "D",
+          "texto": "dois terços da remuneração do dia."
+        },
+        {
+          "letra": "E",
+          "texto": "um décimo da remuneração do mês."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "O art. 156, II, prevê a perda de um terço da remuneração diária quando o servidor chega dentro da hora seguinte à marcada ou sai até uma hora antes do fim. A falta tira a remuneração do dia inteiro.",
+      "aula": {
+        "titulo": "Descontos por atraso e falta",
+        "texto": "**Atraso de até 1 hora** ou **saída até 1 hora antes:** perde **1/3 do dia**. **Falta:** perde o **dia todo**, salvo os casos previstos em lei.",
+        "exemplos": []
+      },
+      "dica": "O atraso ficou dentro da primeira hora.",
+      "dicaBolso": "Atrasou até 1 hora: menos 1/3 do dia.",
+      "fonte": "Lei Municipal de Cascavel nº 2.215/1991 (Estatuto dos Servidores), art. 156, II",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Os servidores de Cascavel que registrarem a frequência um do outro ficam sujeitos à pena de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "advertência verbal, pela chefia imediata."
+        },
+        {
+          "letra": "B",
+          "texto": "multa, descontada na folha seguinte."
+        },
+        {
+          "letra": "C",
+          "texto": "demissão, por inquérito administrativo."
+        },
+        {
+          "letra": "D",
+          "texto": "repreensão, anotada no prontuário."
+        },
+        {
+          "letra": "E",
+          "texto": "suspensão de até dez dias, sem processo."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "O art. 159, § 4º, sujeita à demissão, por inquérito administrativo, os servidores que registram a frequência um do outro. O ponto é pessoal.",
+      "aula": {
+        "titulo": "Registro de ponto",
+        "texto": "O **ponto** prova a entrada e a saída. Bater o ponto por um colega é falta gravíssima: cabe **demissão**. Chefe que **dispensa o ponto** ou **abona falta** fora da lei também responde.",
+        "exemplos": []
+      },
+      "dica": "É a pena mais grave para quem está na ativa.",
+      "dicaBolso": "Ponto é pessoal: fraude dá demissão.",
+      "fonte": "Lei Municipal de Cascavel nº 2.215/1991 (Estatuto dos Servidores), art. 159, § 4º",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "O horário noturno, para o servidor de Cascavel, é o trabalho realizado entre:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "20 horas e 6 horas, com hora de 60 minutos."
+        },
+        {
+          "letra": "B",
+          "texto": "21 horas e 5 horas, com hora de 52 minutos e 30 segundos."
+        },
+        {
+          "letra": "C",
+          "texto": "22 horas e 6 horas, com hora de 50 minutos."
+        },
+        {
+          "letra": "D",
+          "texto": "18 horas e 6 horas, com hora de 60 minutos."
+        },
+        {
+          "letra": "E",
+          "texto": "22 horas e 5 horas, com hora de 52 minutos e 30 segundos."
+        }
+      ],
+      "gabarito": "E",
+      "explicacao": "O art. 174 fixa o horário entre 22 horas e 5 horas, com a hora reduzida de 52 minutos e 30 segundos. O acréscimo é de 20% sobre a hora diurna.",
+      "aula": {
+        "titulo": "Trabalho noturno",
+        "texto": "**22h às 5h**, hora de **52min30s** e acréscimo de **20%**, ressalvado o revezamento semanal ou quinzenal. São os mesmos números da CLT para o trabalho urbano.",
+        "exemplos": []
+      },
+      "dica": "São os mesmos números da CLT urbana.",
+      "dicaBolso": "Noite: 22h às 5h, mais 20%.",
+      "fonte": "Lei Municipal de Cascavel nº 2.215/1991 (Estatuto dos Servidores), art. 174",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Pelo Estatuto de Cascavel, a hora extra trabalhada em um domingo é paga com adicional de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "20%."
+        },
+        {
+          "letra": "B",
+          "texto": "100%."
+        },
+        {
+          "letra": "C",
+          "texto": "30%."
+        },
+        {
+          "letra": "D",
+          "texto": "50%."
+        },
+        {
+          "letra": "E",
+          "texto": "75%."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 175, parágrafo único, fixa 100% para domingos e feriados. Nos outros dias, o acréscimo é de 50%, com o limite de duas horas extras diárias.",
+      "aula": {
+        "titulo": "Horas extras",
+        "texto": "**Dia comum:** mais **50%**, no máximo **2 horas por dia**. **Domingo e feriado:** mais **100%**. Também existe **banco de horas**, com autorização prévia.",
+        "exemplos": []
+      },
+      "dica": "No dia de descanso, vale o dobro.",
+      "dicaBolso": "Dia comum 50%; domingo 100%.",
+      "fonte": "Lei Municipal de Cascavel nº 2.215/1991 (Estatuto dos Servidores), art. 175",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "O adicional de insalubridade em grau médio, no Estatuto dos Servidores de Cascavel, é de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "10%."
+        },
+        {
+          "letra": "B",
+          "texto": "15%."
+        },
+        {
+          "letra": "C",
+          "texto": "20%."
+        },
+        {
+          "letra": "D",
+          "texto": "30%."
+        },
+        {
+          "letra": "E",
+          "texto": "40%."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "O art. 176 fixa 40% no grau máximo, 30% no médio e 20% no mínimo, sobre o menor vencimento básico pago pelo Município. Os percentuais são diferentes dos da CLT (40%, 20% e 10%).",
+      "aula": {
+        "titulo": "Insalubridade em Cascavel",
+        "texto": "Em Cascavel: **máximo 40%, médio 30%, mínimo 20%**, sobre o **menor vencimento básico** do Município, com laudo de médico e engenheiro do trabalho. Na CLT, são 40%, 20% e 10%.",
+        "exemplos": [],
+        "atencao": "Não use os percentuais da CLT."
+      },
+      "dica": "A escada desce de dez em dez, a partir de quarenta.",
+      "dicaBolso": "Insalubre: 40, 30, 20.",
+      "fonte": "Lei Municipal de Cascavel nº 2.215/1991 (Estatuto dos Servidores), art. 176",
+      "dificuldade": 3
+    },
+    {
+      "enunciado": "O servidor de Cascavel que trabalha em contato permanente com inflamáveis ou eletricidade, em condições de risco, tem direito ao adicional de periculosidade de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "30% sobre o vencimento."
+        },
+        {
+          "letra": "B",
+          "texto": "20% sobre o vencimento."
+        },
+        {
+          "letra": "C",
+          "texto": "40% sobre o menor vencimento."
+        },
+        {
+          "letra": "D",
+          "texto": "50% sobre a remuneração."
+        },
+        {
+          "letra": "E",
+          "texto": "10% sobre o salário mínimo."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "O art. 177 assegura 30% sobre o vencimento. A insalubridade é que varia por grau e incide sobre o menor vencimento básico.",
+      "aula": {
+        "titulo": "Periculosidade",
+        "texto": "**Periculosidade:** risco de vida (inflamáveis, explosivos, eletricidade), **30% sobre o vencimento**. **Insalubridade:** dano à saúde aos poucos, por graus.",
+        "exemplos": []
+      },
+      "dica": "É um percentual único, sem graus.",
+      "dicaBolso": "Perigoso: 30% do vencimento.",
+      "fonte": "Lei Municipal de Cascavel nº 2.215/1991 (Estatuto dos Servidores), art. 177",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "É dever do servidor de Cascavel, segundo o art. 197 do Estatuto:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "cumprir toda ordem superior, mesmo a ilegal."
+        },
+        {
+          "letra": "B",
+          "texto": "atender o público conforme suas preferências pessoais."
+        },
+        {
+          "letra": "C",
+          "texto": "representar, por escrito, contra ordens manifestamente ilegais."
+        },
+        {
+          "letra": "D",
+          "texto": "recusar a convocação para o trabalho extraordinário."
+        },
+        {
+          "letra": "E",
+          "texto": "guardar para si as irregularidades que conhecer."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "O art. 197, IV, manda obedecer às ordens superiores e representar imediatamente, por escrito, contra as manifestamente ilegais. O inciso XI manda levar aos superiores as irregularidades conhecidas.",
+      "aula": {
+        "titulo": "Deveres do servidor",
+        "texto": "Deveres mais cobrados: **comparecer**, trabalhar com **zelo e presteza**, tratar com **urbanidade**, **obedecer** (menos à ordem **manifestamente ilegal**), **guardar sigilo** e **comunicar irregularidades**.",
+        "exemplos": []
+      },
+      "dica": "A obediência tem um limite.",
+      "dicaBolso": "Ordem ilegal: representa por escrito.",
+      "fonte": "Lei Municipal de Cascavel nº 2.215/1991 (Estatuto dos Servidores), art. 197, IV",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Constitui proibição ao servidor de Cascavel, conforme o art. 198 do Estatuto:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "sugerir providências para melhorar o serviço."
+        },
+        {
+          "letra": "B",
+          "texto": "apresentar relatórios das suas atividades."
+        },
+        {
+          "letra": "C",
+          "texto": "expedir certidões para a defesa de direitos."
+        },
+        {
+          "letra": "D",
+          "texto": "cooperar com os companheiros de trabalho."
+        },
+        {
+          "letra": "E",
+          "texto": "empregar material do serviço público em atividades particulares."
+        }
+      ],
+      "gabarito": "E",
+      "explicacao": "O art. 198, VIII, proíbe usar material público em atividades particulares. As outras condutas são deveres do art. 197.",
+      "aula": {
+        "titulo": "Proibições ao servidor",
+        "texto": "É proibido **retirar documento ou objeto** sem autorização, **receber propina ou presente** pela função, **valer-se do cargo**, usar **material público** para si e promover **manifestação de apreço ou desapreço** na repartição.",
+        "exemplos": []
+      },
+      "dica": "Quatro condutas são deveres; só uma tira algo do serviço.",
+      "dicaBolso": "O que é do serviço fica no serviço.",
+      "fonte": "Lei Municipal de Cascavel nº 2.215/1991 (Estatuto dos Servidores), art. 198, VIII",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Uma professora de Cascavel quer ocupar outro cargo público de professora na mesma cidade. Pelo Estatuto, a acumulação é:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "proibida em qualquer hipótese."
+        },
+        {
+          "letra": "B",
+          "texto": "permitida, se houver compatibilidade de horários."
+        },
+        {
+          "letra": "C",
+          "texto": "permitida, mesmo com horários coincidentes."
+        },
+        {
+          "letra": "D",
+          "texto": "permitida só após a aposentadoria no primeiro cargo."
+        },
+        {
+          "letra": "E",
+          "texto": "permitida só com autorização da Câmara Municipal."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 200, I, permite acumular dois cargos de professor quando há compatibilidade de horários. A mesma condição vale para os outros casos permitidos.",
+      "aula": {
+        "titulo": "Acumulação de cargos",
+        "texto": "Com **horários compatíveis**, pode: **dois de professor**, **um de professor com outro** e **dois da saúde**. A proibição alcança autarquias, fundações e empresas públicas.",
+        "exemplos": []
+      },
+      "dica": "A condição é o relógio.",
+      "dicaBolso": "Pode acumular se os horários deixam.",
+      "fonte": "Lei Municipal de Cascavel nº 2.215/1991 (Estatuto dos Servidores), art. 200, I",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "O servidor de Cascavel pode atuar como Microempreendedor Individual (MEI), desde que, entre outras condições:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "forneça produtos somente para a própria Prefeitura."
+        },
+        {
+          "letra": "B",
+          "texto": "peça exoneração do cargo efetivo antes da abertura."
+        },
+        {
+          "letra": "C",
+          "texto": "tenha mais de dez anos de serviço público municipal."
+        },
+        {
+          "letra": "D",
+          "texto": "haja compatibilidade de horário e não exista conflito de interesses."
+        },
+        {
+          "letra": "E",
+          "texto": "transfira a administração da empresa para um parente."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "O art. 199, § 1º, permite o MEI quando são respeitadas as vedações da lei de licitações, não há conflito de interesses e existe compatibilidade de horário.",
+      "aula": {
+        "titulo": "Servidor e MEI",
+        "texto": "Regra: servidor **não pode gerenciar** empresa, só ser sócio ou acionista. Exceção: **MEI**, sem **conflito de interesses**, com **horário compatível** e respeitando a **lei de licitações**.",
+        "exemplos": []
+      },
+      "dica": "O horário e o interesse não podem colidir.",
+      "dicaBolso": "MEI pode, sem conflito e fora do horário.",
+      "fonte": "Lei Municipal de Cascavel nº 2.215/1991 (Estatuto dos Servidores), art. 199, § 1º",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "São penas disciplinares do Estatuto de Cascavel, em ordem crescente de gravidade:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "advertência, repreensão, multa e suspensão."
+        },
+        {
+          "letra": "B",
+          "texto": "repreensão, advertência, suspensão e multa."
+        },
+        {
+          "letra": "C",
+          "texto": "multa, advertência, suspensão e repreensão."
+        },
+        {
+          "letra": "D",
+          "texto": "advertência, suspensão, repreensão e demissão."
+        },
+        {
+          "letra": "E",
+          "texto": "suspensão, multa, repreensão e advertência."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "O art. 208 segue esta ordem: advertência, repreensão, multa, suspensão disciplinar, destituição de cargo, demissão e cassação de aposentadoria e de disponibilidade.",
+      "aula": {
+        "titulo": "Penas disciplinares",
+        "texto": "São **sete**: **advertência, repreensão, multa, suspensão, destituição, demissão** e **cassação** de aposentadoria ou disponibilidade. A advertência não vai para o prontuário; as demais, sim.",
+        "exemplos": []
+      },
+      "dica": "Começa no aviso e vai pesando.",
+      "dicaBolso": "Adverte, repreende, multa, suspende, destitui, demite, cassa.",
+      "fonte": "Lei Municipal de Cascavel nº 2.215/1991 (Estatuto dos Servidores), art. 208",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "A pena de suspensão aplicada ao servidor de Cascavel não pode exceder:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "15 dias."
+        },
+        {
+          "letra": "B",
+          "texto": "30 dias."
+        },
+        {
+          "letra": "C",
+          "texto": "60 dias."
+        },
+        {
+          "letra": "D",
+          "texto": "90 dias."
+        },
+        {
+          "letra": "E",
+          "texto": "120 dias."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "O art. 212 limita a suspensão a 60 dias. Durante o cumprimento, o servidor perde metade do vencimento do período.",
+      "aula": {
+        "titulo": "Suspensão",
+        "texto": "Limite de **60 dias**, com perda de **50% do vencimento**. Quem se recusa sem justa causa a fazer **exame médico** determinado pode ser suspenso por até **10 dias**.",
+        "exemplos": []
+      },
+      "dica": "São dois meses.",
+      "dicaBolso": "Suspensão: até 60 dias, metade do vencimento.",
+      "fonte": "Lei Municipal de Cascavel nº 2.215/1991 (Estatuto dos Servidores), art. 212",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Considera-se abandono de cargo, no Estatuto dos Servidores de Cascavel, a ausência sem justa causa por mais de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "10 dias consecutivos."
+        },
+        {
+          "letra": "B",
+          "texto": "15 dias consecutivos."
+        },
+        {
+          "letra": "C",
+          "texto": "30 dias alternados em dois anos."
+        },
+        {
+          "letra": "D",
+          "texto": "60 dias consecutivos."
+        },
+        {
+          "letra": "E",
+          "texto": "30 dias consecutivos."
+        }
+      ],
+      "gabarito": "E",
+      "explicacao": "O art. 214, § 1º, define abandono como a ausência por mais de 30 dias consecutivos. Mais de 30 dias de falta em 12 meses, sem justa causa, é falta de assiduidade (§ 2º).",
+      "aula": {
+        "titulo": "Abandono e falta de assiduidade",
+        "texto": "**Abandono:** mais de **30 dias seguidos**. **Falta de assiduidade:** mais de **30 dias em 12 meses**, somados. Nos dois casos, cabe **demissão**, após processo.",
+        "exemplos": []
+      },
+      "dica": "A palavra importante é \"consecutivos\".",
+      "dicaBolso": "30 seguidos: abandono. 30 no ano: inassiduidade.",
+      "fonte": "Lei Municipal de Cascavel nº 2.215/1991 (Estatuto dos Servidores), art. 214, § 1º",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Conforme o Estatuto de Cascavel, a falta sujeita à pena de demissão prescreve, na esfera administrativa, em:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "1 ano, contado da data da infração."
+        },
+        {
+          "letra": "B",
+          "texto": "4 anos, contados da data da infração."
+        },
+        {
+          "letra": "C",
+          "texto": "2 anos, contados da data da infração."
+        },
+        {
+          "letra": "D",
+          "texto": "5 anos, contados da data do processo."
+        },
+        {
+          "letra": "E",
+          "texto": "10 anos, contados da data da denúncia."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 217, II, fixa 4 anos para a falta sujeita à demissão. Para repreensão, multa e suspensão, são 2 anos. Se a falta também for crime, vale o prazo da lei penal.",
+      "aula": {
+        "titulo": "Prescrição disciplinar",
+        "texto": "**2 anos:** repreensão, multa e suspensão. **4 anos:** demissão. **Falta que é crime:** prescreve junto com o crime. A contagem começa na **data da infração**.",
+        "exemplos": []
+      },
+      "dica": "É o dobro do prazo das faltas menores.",
+      "dicaBolso": "Leve 2, grave 4.",
+      "fonte": "Lei Municipal de Cascavel nº 2.215/1991 (Estatuto dos Servidores), art. 217, II",
+      "dificuldade": 3
+    },
+    {
+      "enunciado": "O prazo para concluir o processo administrativo disciplinar em Cascavel é de até:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "15 dias, prorrogável por mais 15."
+        },
+        {
+          "letra": "B",
+          "texto": "30 dias, sem prorrogação."
+        },
+        {
+          "letra": "C",
+          "texto": "90 dias, sem prorrogação."
+        },
+        {
+          "letra": "D",
+          "texto": "60 dias, prorrogável por igual período."
+        },
+        {
+          "letra": "E",
+          "texto": "120 dias, prorrogável por mais 60."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "O art. 227, na redação atual, prevê até 60 dias, prorrogáveis por igual período com autorização da autoridade que instaurou o processo. Os 15 dias mais 15 são da sindicância.",
+      "aula": {
+        "titulo": "Prazos do processo",
+        "texto": "**Sindicância:** 15 + 15 dias. **Processo administrativo disciplinar:** 60 + 60 dias. A comissão tem **três ou mais** servidores, todos efetivos.",
+        "exemplos": []
+      },
+      "dica": "O prazo menor é o da sindicância.",
+      "dicaBolso": "Sindicância 15+15; processo 60+60.",
+      "fonte": "Lei Municipal de Cascavel nº 2.215/1991 (Estatuto dos Servidores), art. 227",
+      "dificuldade": 3
+    },
+    {
+      "enunciado": "A revisão do processo administrativo, no Estatuto de Cascavel, pode ser requerida:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "a qualquer tempo, com fatos que possam justificar a inocência."
+        },
+        {
+          "letra": "B",
+          "texto": "até 30 dias após a pena, com qualquer alegação."
+        },
+        {
+          "letra": "C",
+          "texto": "até 5 anos após a pena, por simples injustiça."
+        },
+        {
+          "letra": "D",
+          "texto": "somente enquanto o servidor estiver na ativa."
+        },
+        {
+          "letra": "E",
+          "texto": "a qualquer tempo, com base na alegação de injustiça."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "O art. 239 permite a revisão a qualquer tempo, quando houver fatos ou circunstâncias capazes de justificar a inocência. A simples alegação de injustiça não basta (art. 240, parágrafo único).",
+      "aula": {
+        "titulo": "Revisão do processo",
+        "texto": "A revisão **não tem prazo**, mas pede **fato novo ou circunstância** que aponte a inocência. Se o punido morreu, um **dependente** pode pedir. Procedente, a pena perde o efeito.",
+        "exemplos": []
+      },
+      "dica": "Não basta dizer que foi injusto.",
+      "dicaBolso": "Revisão: sem prazo, com prova.",
+      "fonte": "Lei Municipal de Cascavel nº 2.215/1991 (Estatuto dos Servidores), arts. 239 e 240",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Salvo disposição em contrário, os prazos do Estatuto dos Servidores de Cascavel são contados em:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "dias úteis, com exclusão do dia inicial."
+        },
+        {
+          "letra": "B",
+          "texto": "dias corridos, com inclusão do dia inicial."
+        },
+        {
+          "letra": "C",
+          "texto": "dias corridos, com exclusão do dia inicial."
+        },
+        {
+          "letra": "D",
+          "texto": "dias úteis, com inclusão do dia inicial."
+        },
+        {
+          "letra": "E",
+          "texto": "horas, a partir da ciência do servidor."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "O art. 245 manda contar em dias corridos, sem o dia inicial. Se o último dia cair em fim de semana, feriado ou ponto facultativo, o vencimento passa para o próximo dia útil.",
+      "aula": {
+        "titulo": "Contagem de prazos",
+        "texto": "**Dias corridos**, **sem o dia inicial**. Terminou no sábado, domingo, feriado ou ponto facultativo? Vai para o **primeiro dia útil**.",
+        "exemplos": []
+      },
+      "dica": "Exclui o começo e conta tudo.",
+      "dicaBolso": "Corridos, sem o primeiro dia.",
+      "fonte": "Lei Municipal de Cascavel nº 2.215/1991 (Estatuto dos Servidores), art. 245",
+      "dificuldade": 2
+    }
+  ]
+}

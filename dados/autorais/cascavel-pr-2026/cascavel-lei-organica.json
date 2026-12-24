@@ -1,0 +1,1809 @@
+{
+  "assunto": "cascavel-lei-organica",
+  "nome": "Lei Orgânica de Cascavel",
+  "cargos": "todos",
+  "status": "rascunho",
+  "origem": "autoral",
+  "questoes": [
+    {
+      "enunciado": "Segundo a Lei Orgânica, são símbolos do Município de Cascavel:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "o Brasão, a Bandeira e o Hino."
+        },
+        {
+          "letra": "B",
+          "texto": "o Brasão, o Selo e o Hino."
+        },
+        {
+          "letra": "C",
+          "texto": "a Bandeira, o Hino e o Lema."
+        },
+        {
+          "letra": "D",
+          "texto": "o Brasão, a Bandeira e as Cores."
+        },
+        {
+          "letra": "E",
+          "texto": "a Bandeira, as Armas e o Selo."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "O art. 5º, parágrafo único, cita três símbolos: Brasão, Bandeira e Hino, representativos da cultura e da história do Município. Armas e selo são símbolos nacionais, da Constituição Federal.",
+      "aula": {
+        "titulo": "Símbolos do Município",
+        "texto": "Cascavel tem **três símbolos**: **Brasão, Bandeira e Hino**. A Constituição Federal, para a República, lista outros quatro: bandeira, hino, armas e selo nacionais.",
+        "exemplos": []
+      },
+      "dica": "São só três, e um deles se canta.",
+      "dicaBolso": "Cascavel: Brasão, Bandeira e Hino.",
+      "fonte": "Lei Orgânica de Cascavel, art. 5º, parágrafo único (camaracascavel.pr.gov.br)",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "A Lei Orgânica define o Município de Cascavel como pessoa jurídica de direito:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "público externo, com soberania sobre o seu território."
+        },
+        {
+          "letra": "B",
+          "texto": "privado, com autonomia administrativa e financeira."
+        },
+        {
+          "letra": "C",
+          "texto": "público interno, com autonomia política, administrativa e financeira."
+        },
+        {
+          "letra": "D",
+          "texto": "público interno, subordinada ao Estado do Paraná."
+        },
+        {
+          "letra": "E",
+          "texto": "privado, criada por lei estadual específica."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "O art. 3º diz que o Município é pessoa jurídica de direito público interno, no pleno gozo de sua autonomia política, administrativa e financeira. Soberania é da República, e o Município não é subordinado ao Estado.",
+      "aula": {
+        "titulo": "O Município como ente autônomo",
+        "texto": "O Município tem **autonomia**, e não soberania. São três faces: **política** (elege seus governantes e faz suas leis), **administrativa** (organiza seus serviços) e **financeira** (arrecada e aplica seus recursos).",
+        "exemplos": []
+      },
+      "dica": "Autonomia é diferente de soberania.",
+      "dicaBolso": "Autonomia: política, administrativa e financeira.",
+      "fonte": "Lei Orgânica de Cascavel, art. 3º (camaracascavel.pr.gov.br)",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "É objetivo fundamental do Município, conforme a Lei Orgânica de Cascavel:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "dar prioridade ao desenvolvimento da sede sobre os distritos."
+        },
+        {
+          "letra": "B",
+          "texto": "manter relações de igualdade com os Estados estrangeiros."
+        },
+        {
+          "letra": "C",
+          "texto": "assegurar a soberania municipal diante do Estado do Paraná."
+        },
+        {
+          "letra": "D",
+          "texto": "promover o crescimento econômico antes do bem-estar social."
+        },
+        {
+          "letra": "E",
+          "texto": "garantir o desenvolvimento harmônico em todo o território, sem privilégios."
+        }
+      ],
+      "gabarito": "E",
+      "explicacao": "O art. 6º traz dois objetivos: constituir uma sociedade livre, justa e solidária e garantir o desenvolvimento harmônico em todo o território, sem privilégios de distritos, bairros e vilas.",
+      "aula": {
+        "titulo": "Objetivos do Município",
+        "texto": "A Lei Orgânica repete o ideal de **sociedade livre, justa e solidária** e acrescenta um objetivo local: **desenvolvimento harmônico**, sem privilégio de **distritos, bairros e vilas**.",
+        "exemplos": []
+      },
+      "dica": "Pense em equilíbrio entre bairros, vilas e distritos.",
+      "dicaBolso": "Desenvolver tudo por igual, sem privilégios.",
+      "fonte": "Lei Orgânica de Cascavel, art. 6º (camaracascavel.pr.gov.br)",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Pela Lei Orgânica, a consulta popular poderá ser realizada quando houver proposição da maioria absoluta da Câmara ou de, pelo menos:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "1% do eleitorado inscrito no Município, no bairro ou no distrito."
+        },
+        {
+          "letra": "B",
+          "texto": "5% do eleitorado inscrito no Município, no bairro ou no distrito."
+        },
+        {
+          "letra": "C",
+          "texto": "10% do eleitorado inscrito no Município, no bairro ou no distrito."
+        },
+        {
+          "letra": "D",
+          "texto": "20% do eleitorado inscrito no Município, no bairro ou no distrito."
+        },
+        {
+          "letra": "E",
+          "texto": "50% do eleitorado inscrito no Município, no bairro ou no distrito."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "A Lei Orgânica exige proposição da maioria absoluta dos vereadores ou de pelo menos 5% do eleitorado do Município, do bairro ou do distrito. Os 50% aparecem em outra regra: a presença mínima na votação para a proposta ser aprovada.",
+      "aula": {
+        "titulo": "Consulta popular",
+        "texto": "Quem pode pedir: **maioria absoluta da Câmara** ou **5% do eleitorado**. Para valer, precisam votar pelo menos **50%** dos eleitores envolvidos, e vence a maioria. São no máximo **duas consultas por ano**.",
+        "exemplos": []
+      },
+      "dica": "É o mesmo percentual da iniciativa popular de lei.",
+      "dicaBolso": "5% pedem, 50% comparecem.",
+      "fonte": "Lei Orgânica de Cascavel, art. 2º, § 2º (camaracascavel.pr.gov.br)",
+      "dificuldade": 3
+    },
+    {
+      "enunciado": "Sobre a consulta popular prevista na Lei Orgânica de Cascavel, é correto afirmar que serão realizadas, por ano, no máximo:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "uma consulta."
+        },
+        {
+          "letra": "B",
+          "texto": "três consultas."
+        },
+        {
+          "letra": "C",
+          "texto": "quatro consultas."
+        },
+        {
+          "letra": "D",
+          "texto": "duas consultas."
+        },
+        {
+          "letra": "E",
+          "texto": "doze consultas."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "A Lei Orgânica limita a duas consultas por ano. Também proíbe a consulta nos quatro meses que antecedem as eleições de qualquer nível e nos quatro meses que sucedem a posse do eleito.",
+      "aula": {
+        "titulo": "Limites da consulta popular",
+        "texto": "Três números para guardar: **duas** consultas por ano, **quatro meses** antes das eleições sem consulta e **quatro meses** depois da posse sem consulta. A cédula traz as palavras **sim** e **não**.",
+        "exemplos": []
+      },
+      "dica": "Mais de uma, menos de três.",
+      "dicaBolso": "Duas por ano; nada perto de eleição.",
+      "fonte": "Lei Orgânica de Cascavel, art. 2º, § 2º (camaracascavel.pr.gov.br)",
+      "dificuldade": 3
+    },
+    {
+      "enunciado": "Entre as competências privativas do Município de Cascavel está:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "dispor sobre os serviços funerários e de cemitérios."
+        },
+        {
+          "letra": "B",
+          "texto": "legislar sobre direito civil e do trabalho."
+        },
+        {
+          "letra": "C",
+          "texto": "emitir moeda e fiscalizar o câmbio."
+        },
+        {
+          "letra": "D",
+          "texto": "organizar e manter a polícia militar."
+        },
+        {
+          "letra": "E",
+          "texto": "explorar os serviços de telecomunicações."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "O art. 19, XXVIII, atribui ao Município dispor sobre serviços funerários e de cemitérios, assunto de interesse local. Direito civil, trabalho, moeda e telecomunicações são da União, e a polícia militar é do Estado.",
+      "aula": {
+        "titulo": "Competência privativa do Município",
+        "texto": "O fio condutor é o **interesse local**: táxi, estacionamento, limpeza das vias, cemitérios, feiras, alvarás e horário do comércio são exemplos do **art. 19**.",
+        "exemplos": []
+      },
+      "dica": "Qual desses serviços acontece só dentro da cidade?",
+      "dicaBolso": "Interesse local: competência do Município.",
+      "fonte": "Lei Orgânica de Cascavel, art. 19, XXVIII (camaracascavel.pr.gov.br)",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Conforme a Lei Orgânica, é competência do Município em comum com o Estado e a União:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "instituir e arrecadar os tributos municipais."
+        },
+        {
+          "letra": "B",
+          "texto": "criar e suprimir distritos administrativos."
+        },
+        {
+          "letra": "C",
+          "texto": "proteger o meio ambiente e combater a poluição."
+        },
+        {
+          "letra": "D",
+          "texto": "elaborar o Plano Diretor do Município."
+        },
+        {
+          "letra": "E",
+          "texto": "regulamentar o uso de taxímetro."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "O art. 20, VI, põe a proteção do meio ambiente e o combate à poluição entre as competências comuns. Tributos, distritos, Plano Diretor e taxímetro estão no art. 19, como competência privativa.",
+      "aula": {
+        "titulo": "Competência comum",
+        "texto": "Na **competência comum**, os três entes cuidam do mesmo assunto: saúde, meio ambiente, patrimônio histórico, cultura, educação e combate à pobreza. Os verbos são **zelar, cuidar, proteger, promover e combater**.",
+        "exemplos": []
+      },
+      "dica": "Procure o tema que é dever de todos os entes.",
+      "dicaBolso": "Zelar, cuidar, proteger: competência comum.",
+      "fonte": "Lei Orgânica de Cascavel, art. 20, VI (camaracascavel.pr.gov.br)",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "O Município de Cascavel pode delegar ao Estado ou à União serviços de competência comum de sua responsabilidade, desde que por meio de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "decreto do Prefeito, sem consulta à Câmara."
+        },
+        {
+          "letra": "B",
+          "texto": "portaria do Secretário da área responsável."
+        },
+        {
+          "letra": "C",
+          "texto": "contrato e com prévia aprovação do Tribunal de Contas."
+        },
+        {
+          "letra": "D",
+          "texto": "plebiscito convocado pelo Prefeito Municipal."
+        },
+        {
+          "letra": "E",
+          "texto": "convênio e com prévia aprovação da Câmara Municipal."
+        }
+      ],
+      "gabarito": "E",
+      "explicacao": "O art. 21 permite a delegação por convênio, mediante prévia aprovação da Câmara Municipal. O Tribunal de Contas não autoriza convênios antes de serem firmados.",
+      "aula": {
+        "titulo": "Delegação por convênio",
+        "texto": "A cooperação entre entes usa o **convênio**. Na Lei Orgânica de Cascavel, a delegação dos serviços comuns pede ainda o **aval prévio da Câmara**.",
+        "exemplos": []
+      },
+      "dica": "Um instrumento de cooperação mais o aval dos vereadores.",
+      "dicaBolso": "Convênio + Câmara.",
+      "fonte": "Lei Orgânica de Cascavel, art. 21 (camaracascavel.pr.gov.br)",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "É vedado ao Município de Cascavel, segundo a Lei Orgânica:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "criar taxas pelo exercício do poder de polícia."
+        },
+        {
+          "letra": "B",
+          "texto": "recusar fé aos documentos públicos."
+        },
+        {
+          "letra": "C",
+          "texto": "celebrar convênios com o Estado e com a União."
+        },
+        {
+          "letra": "D",
+          "texto": "associar-se com outros municípios do Estado."
+        },
+        {
+          "letra": "E",
+          "texto": "cobrar contribuição de melhoria por obras."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 24, II, proíbe o Município de recusar fé aos documentos públicos. As outras condutas são permitidas pela própria Lei Orgânica, nas condições que ela fixa.",
+      "aula": {
+        "titulo": "Vedações ao Município",
+        "texto": "O **art. 24** repete proibições da Constituição: subvencionar **cultos**, recusar **fé a documentos públicos**, criar **distinções entre brasileiros** e fazer **promoção pessoal** com publicidade oficial.",
+        "exemplos": []
+      },
+      "dica": "Uma certidão pública deve ser aceita.",
+      "dicaBolso": "Documento público tem fé.",
+      "fonte": "Lei Orgânica de Cascavel, art. 24, II (camaracascavel.pr.gov.br)",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Uma campanha da Prefeitura de Cascavel traz o nome e a foto do secretário responsável pela obra. Pela Lei Orgânica, essa publicidade é:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "permitida, desde que a obra já esteja concluída."
+        },
+        {
+          "letra": "B",
+          "texto": "permitida, se o secretário pagar a sua parte."
+        },
+        {
+          "letra": "C",
+          "texto": "vedada apenas nos três meses antes da eleição."
+        },
+        {
+          "letra": "D",
+          "texto": "vedada, porque caracteriza promoção pessoal."
+        },
+        {
+          "letra": "E",
+          "texto": "permitida, se autorizada pela Câmara Municipal."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "O art. 24, V, proíbe publicidade de atos, programas e obras com nomes, símbolos ou imagens que caracterizem promoção pessoal de autoridades ou servidores. A proibição vale o ano todo.",
+      "aula": {
+        "titulo": "Publicidade sem promoção pessoal",
+        "texto": "A propaganda oficial **informa e orienta**. Nome, foto ou símbolo que promova o gestor é proibido, em qualquer época. É aplicação do princípio da **impessoalidade**.",
+        "exemplos": []
+      },
+      "dica": "A obra é do Município, e não de quem ocupa o cargo.",
+      "dicaBolso": "Propaganda oficial não promove pessoa.",
+      "fonte": "Lei Orgânica de Cascavel, art. 24, V (camaracascavel.pr.gov.br)",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "A criação de distritos em Cascavel exige que o território tenha população superior a:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "1.500 habitantes."
+        },
+        {
+          "letra": "B",
+          "texto": "500 habitantes."
+        },
+        {
+          "letra": "C",
+          "texto": "1.000 habitantes."
+        },
+        {
+          "letra": "D",
+          "texto": "3.000 habitantes."
+        },
+        {
+          "letra": "E",
+          "texto": "5.000 habitantes."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "O art. 12, I, exige população superior a um mil e quinhentos habitantes. Os outros requisitos são a consulta prévia por plebiscito e a preservação da continuidade e da unidade histórico-cultural do ambiente.",
+      "aula": {
+        "titulo": "Criação de distritos",
+        "texto": "São três requisitos: **mais de 1.500 habitantes**, **plebiscito** com a população do território e **preservação da unidade histórico-cultural**.",
+        "exemplos": []
+      },
+      "dica": "Fica entre mil e dois mil.",
+      "dicaBolso": "Distrito: 1.500 pessoas e plebiscito.",
+      "fonte": "Lei Orgânica de Cascavel, art. 12, I (camaracascavel.pr.gov.br)",
+      "dificuldade": 3
+    },
+    {
+      "enunciado": "Na fixação das divisas dos distritos de Cascavel, a Lei Orgânica dá preferência:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "às linhas retas, em qualquer situação."
+        },
+        {
+          "letra": "B",
+          "texto": "aos limites das propriedades rurais."
+        },
+        {
+          "letra": "C",
+          "texto": "aos limites naturais, facilmente identificáveis."
+        },
+        {
+          "letra": "D",
+          "texto": "às rodovias estaduais e federais."
+        },
+        {
+          "letra": "E",
+          "texto": "aos limites definidos pelo Estado."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "O art. 13, I, dá preferência aos limites naturais facilmente identificáveis. As linhas retas só entram quando não houver limite natural. É proibido interromper a continuidade territorial.",
+      "aula": {
+        "titulo": "Divisas distritais",
+        "texto": "A ordem é: **1º limite natural** (rio, por exemplo); **2º linha reta** entre pontos fáceis de identificar. A continuidade do território **não pode ser interrompida**.",
+        "exemplos": []
+      },
+      "dica": "Rios e morros vêm antes da régua.",
+      "dicaBolso": "Primeiro a natureza, depois a régua.",
+      "fonte": "Lei Orgânica de Cascavel, art. 13 (camaracascavel.pr.gov.br)",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "A Câmara Municipal de Cascavel é composta por vereadores eleitos pelo sistema:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "majoritário simples."
+        },
+        {
+          "letra": "B",
+          "texto": "majoritário em dois turnos."
+        },
+        {
+          "letra": "C",
+          "texto": "distrital misto."
+        },
+        {
+          "letra": "D",
+          "texto": "indireto, pelos partidos."
+        },
+        {
+          "letra": "E",
+          "texto": "proporcional."
+        }
+      ],
+      "gabarito": "E",
+      "explicacao": "O art. 26 prevê eleição pelo sistema proporcional, em pleito direto e simultâneo em todo o país. O sistema majoritário é usado para prefeito, governador, senador e presidente.",
+      "aula": {
+        "titulo": "Eleição dos vereadores",
+        "texto": "Vereadores e deputados são eleitos pelo **sistema proporcional**. Prefeito, governador, presidente e senador, pelo **majoritário**. O número de vereadores é fixado por **lei complementar** de iniciativa da Mesa.",
+        "exemplos": []
+      },
+      "dica": "É o mesmo sistema da eleição dos deputados.",
+      "dicaBolso": "Vereador: proporcional. Prefeito: majoritário.",
+      "fonte": "Lei Orgânica de Cascavel, art. 26 (camaracascavel.pr.gov.br)",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "O número de vereadores de Cascavel, para cada legislatura, é fixado por:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "decreto legislativo, de iniciativa do Presidente."
+        },
+        {
+          "letra": "B",
+          "texto": "lei complementar, de iniciativa da Mesa Diretora."
+        },
+        {
+          "letra": "C",
+          "texto": "lei ordinária, de iniciativa do Prefeito."
+        },
+        {
+          "letra": "D",
+          "texto": "resolução da Justiça Eleitoral do Paraná."
+        },
+        {
+          "letra": "E",
+          "texto": "emenda popular subscrita por eleitores."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 26, § 1º, exige lei complementar, de iniciativa da Mesa Diretora, aprovada antes do fim do prazo das convenções partidárias e dentro dos limites do art. 29, IV, da Constituição Federal.",
+      "aula": {
+        "titulo": "Número de vereadores",
+        "texto": "A Constituição Federal fixa o **máximo** conforme a população. Dentro dele, Cascavel define o número por **lei complementar**, proposta pela **Mesa Diretora**.",
+        "exemplos": []
+      },
+      "dica": "É uma lei que nasce dentro da própria Câmara.",
+      "dicaBolso": "Número de vereadores: lei complementar da Mesa.",
+      "fonte": "Lei Orgânica de Cascavel, art. 26, § 1º (camaracascavel.pr.gov.br)",
+      "dificuldade": 3
+    },
+    {
+      "enunciado": "Salvo disposição em contrário, as deliberações da Câmara Municipal de Cascavel são tomadas por:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "maioria absoluta de votos, presentes dois terços dos membros."
+        },
+        {
+          "letra": "B",
+          "texto": "dois terços dos votos, com qualquer número de presentes."
+        },
+        {
+          "letra": "C",
+          "texto": "maioria de votos, com qualquer número de presentes."
+        },
+        {
+          "letra": "D",
+          "texto": "maioria de votos, presente a maioria absoluta de seus membros."
+        },
+        {
+          "letra": "E",
+          "texto": "unanimidade de votos, presente a maioria dos membros."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "O art. 27 adota a regra geral: maioria de votos (maioria simples), com a presença da maioria absoluta dos vereadores. Quóruns maiores são exceção e precisam estar previstos.",
+      "aula": {
+        "titulo": "Quórum das deliberações",
+        "texto": "Para **abrir a votação**: maioria absoluta presente. Para **aprovar**: maioria dos votos. Exemplo com 21 vereadores: precisam estar presentes 11; com 11 presentes, 6 votos aprovam.",
+        "exemplos": []
+      },
+      "dica": "Separe o quórum de presença do quórum de aprovação.",
+      "dicaBolso": "Metade mais um para abrir; maioria dos votos para aprovar.",
+      "fonte": "Lei Orgânica de Cascavel, art. 27 (camaracascavel.pr.gov.br)",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Em qual situação o Presidente da Câmara de Cascavel tem direito a voto?",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Quando houver empate na votação."
+        },
+        {
+          "letra": "B",
+          "texto": "Em toda votação de projeto de lei."
+        },
+        {
+          "letra": "C",
+          "texto": "Somente na votação do orçamento anual."
+        },
+        {
+          "letra": "D",
+          "texto": "Quando o Prefeito solicitar urgência."
+        },
+        {
+          "letra": "E",
+          "texto": "Em nenhuma situação, por ser imparcial."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "Pelo art. 27, § 3º, o Presidente vota na eleição da Mesa, nas contas do Prefeito, na cassação de Prefeito, Vice e Vereadores e quando houver empate.",
+      "aula": {
+        "titulo": "Voto do Presidente da Câmara",
+        "texto": "O Presidente vota em **quatro casos**: **eleição da Mesa**, **contas do Prefeito**, **cassação** e **empate**. Nas demais votações, ele conduz os trabalhos.",
+        "exemplos": []
+      },
+      "dica": "Pense no voto que decide.",
+      "dicaBolso": "Mesa, contas, cassação e empate.",
+      "fonte": "Lei Orgânica de Cascavel, art. 27, § 3º (camaracascavel.pr.gov.br)",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "É competência exclusiva da Câmara Municipal de Cascavel:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "sancionar e promulgar as leis."
+        },
+        {
+          "letra": "B",
+          "texto": "nomear os Secretários Municipais."
+        },
+        {
+          "letra": "C",
+          "texto": "elaborar o seu Regimento Interno."
+        },
+        {
+          "letra": "D",
+          "texto": "decretar estado de calamidade pública."
+        },
+        {
+          "letra": "E",
+          "texto": "administrar os bens e as rendas municipais."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "O art. 29, II, dá à Câmara competência exclusiva para elaborar o seu Regimento Interno. Sancionar leis, nomear secretários, decretar calamidade e administrar bens são atribuições do Prefeito (art. 58).",
+      "aula": {
+        "titulo": "Competência exclusiva da Câmara",
+        "texto": "O que é **interno da Câmara** ou **controle do Executivo** fica com ela, sem sanção: eleger a **Mesa**, fazer o **Regimento**, dar **posse**, **julgar contas** e **sustar atos** que passem do poder regulamentar.",
+        "exemplos": []
+      },
+      "dica": "É a norma que organiza a própria casa.",
+      "dicaBolso": "Regimento Interno é da Câmara.",
+      "fonte": "Lei Orgânica de Cascavel, art. 29, II (camaracascavel.pr.gov.br)",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "O parecer prévio do Tribunal de Contas sobre as contas do Prefeito de Cascavel só deixa de prevalecer por decisão de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "maioria simples dos vereadores."
+        },
+        {
+          "letra": "B",
+          "texto": "maioria absoluta dos vereadores."
+        },
+        {
+          "letra": "C",
+          "texto": "três quintos dos vereadores."
+        },
+        {
+          "letra": "D",
+          "texto": "um terço dos vereadores."
+        },
+        {
+          "letra": "E",
+          "texto": "dois terços dos vereadores."
+        }
+      ],
+      "gabarito": "E",
+      "explicacao": "O art. 29, VII, só permite rejeitar o parecer prévio pela maioria qualificada de dois terços dos vereadores. É a mesma regra do art. 31, § 2º, da Constituição Federal.",
+      "aula": {
+        "titulo": "Contas do Prefeito",
+        "texto": "O Tribunal de Contas dá **parecer prévio**, e a Câmara **julga**. Para contrariar o parecer são precisos **2/3** dos vereadores.",
+        "exemplos": []
+      },
+      "dica": "É o mesmo quórum da cassação do mandato.",
+      "dicaBolso": "Derrubar parecer: 2/3.",
+      "fonte": "Lei Orgânica de Cascavel, art. 29, VII, e art. 30, I (camaracascavel.pr.gov.br)",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Depende do voto favorável de dois terços dos membros da Câmara de Cascavel:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "a aprovação do código de obras."
+        },
+        {
+          "letra": "B",
+          "texto": "a aprovação e a alteração do Plano Diretor."
+        },
+        {
+          "letra": "C",
+          "texto": "a criação de cargos na Câmara."
+        },
+        {
+          "letra": "D",
+          "texto": "a aprovação do código tributário."
+        },
+        {
+          "letra": "E",
+          "texto": "a alienação de bens imóveis."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 30, I, \"e\", exige dois terços para o Plano Diretor. Código de obras, código tributário, criação de cargos na Câmara e alienação de imóveis estão no inciso II, com maioria absoluta.",
+      "aula": {
+        "titulo": "Quóruns especiais",
+        "texto": "**2/3:** rejeitar parecer do TCE, mudar nome ou sede, cassar mandato, **Plano Diretor** e Regimento Interno. **Maioria absoluta:** códigos, estatuto dos servidores, zoneamento, concessões e venda de imóveis.",
+        "exemplos": []
+      },
+      "dica": "É a principal lei do planejamento urbano.",
+      "dicaBolso": "Plano Diretor pede 2/3; códigos, maioria absoluta.",
+      "fonte": "Lei Orgânica de Cascavel, art. 30 (camaracascavel.pr.gov.br)",
+      "dificuldade": 3
+    },
+    {
+      "enunciado": "A aprovação do Estatuto dos Servidores Municipais de Cascavel depende do voto favorável de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "maioria simples dos vereadores presentes."
+        },
+        {
+          "letra": "B",
+          "texto": "dois terços dos membros da Câmara."
+        },
+        {
+          "letra": "C",
+          "texto": "três quintos dos membros da Câmara."
+        },
+        {
+          "letra": "D",
+          "texto": "maioria absoluta dos membros da Câmara."
+        },
+        {
+          "letra": "E",
+          "texto": "todos os membros da Câmara."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "O art. 30, II, \"i\", inclui o estatuto dos servidores municipais entre as matérias que dependem da maioria absoluta dos membros da Câmara.",
+      "aula": {
+        "titulo": "Maioria absoluta",
+        "texto": "**Maioria absoluta** é mais da metade de **todos** os membros, e não só dos presentes. Vale para estatuto dos servidores, código tributário, código de obras e normas de zoneamento.",
+        "exemplos": []
+      },
+      "dica": "Conta sobre todos os membros, mas não chega a 2/3.",
+      "dicaBolso": "Estatuto dos servidores: maioria absoluta.",
+      "fonte": "Lei Orgânica de Cascavel, art. 30, II, \"i\" (camaracascavel.pr.gov.br)",
+      "dificuldade": 3
+    },
+    {
+      "enunciado": "Um Secretário Municipal de Cascavel recebeu pedido escrito de informações da Câmara. O prazo para atender é de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "quinze dias úteis."
+        },
+        {
+          "letra": "B",
+          "texto": "cinco dias úteis."
+        },
+        {
+          "letra": "C",
+          "texto": "dez dias corridos."
+        },
+        {
+          "letra": "D",
+          "texto": "trinta dias corridos."
+        },
+        {
+          "letra": "E",
+          "texto": "sessenta dias úteis."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "O art. 31, parágrafo único, fixa quinze dias úteis. A recusa, o não atendimento no prazo e a informação falsa importam crime de responsabilidade.",
+      "aula": {
+        "titulo": "Pedido de informações",
+        "texto": "A Câmara fiscaliza também pedindo informações. Secretário tem **15 dias úteis** para responder; recusar, atrasar ou mentir é **crime de responsabilidade**. O Prefeito tem o mesmo prazo (art. 58, XIV).",
+        "exemplos": []
+      },
+      "dica": "São cerca de três semanas de calendário.",
+      "dicaBolso": "Câmara perguntou: 15 dias úteis.",
+      "fonte": "Lei Orgânica de Cascavel, art. 31, parágrafo único (camaracascavel.pr.gov.br)",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Pela Lei Orgânica, os vereadores de Cascavel são invioláveis por suas opiniões, palavras e votos:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "em todo o território nacional, em qualquer assunto."
+        },
+        {
+          "letra": "B",
+          "texto": "somente dentro do plenário da Câmara Municipal."
+        },
+        {
+          "letra": "C",
+          "texto": "no exercício do mandato e na circunscrição do Município."
+        },
+        {
+          "letra": "D",
+          "texto": "no Estado do Paraná, durante todo o mandato."
+        },
+        {
+          "letra": "E",
+          "texto": "mesmo depois do mandato, em qualquer lugar."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "O art. 32 garante a inviolabilidade no exercício do mandato e na circunscrição do Município. São dois limites: ligação com o mandato e território municipal.",
+      "aula": {
+        "titulo": "Inviolabilidade do vereador",
+        "texto": "A imunidade do vereador é **material** (opiniões, palavras e votos) e tem dois limites: **exercício do mandato** e **circunscrição do Município**. Fora do plenário, mas dentro da cidade e em razão do mandato, também vale.",
+        "exemplos": []
+      },
+      "dica": "A proteção acompanha o mandato e para na divisa.",
+      "dicaBolso": "No mandato e no Município.",
+      "fonte": "Lei Orgânica de Cascavel, art. 32 (camaracascavel.pr.gov.br)",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Perderá o mandato o vereador de Cascavel que, em cada sessão legislativa, deixar de comparecer, sem licença, a:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "um décimo das sessões ordinárias."
+        },
+        {
+          "letra": "B",
+          "texto": "um quinto das sessões ordinárias."
+        },
+        {
+          "letra": "C",
+          "texto": "metade das sessões ordinárias."
+        },
+        {
+          "letra": "D",
+          "texto": "dois terços das sessões ordinárias."
+        },
+        {
+          "letra": "E",
+          "texto": "um terço das sessões ordinárias."
+        }
+      ],
+      "gabarito": "E",
+      "explicacao": "O art. 34, IV, prevê a perda do mandato por falta à terça parte das sessões ordinárias, salvo licença ou missão autorizada, ou a cinco sessões extraordinárias convocadas.",
+      "aula": {
+        "titulo": "Perda do mandato por faltas",
+        "texto": "Dois limites de faltas: **1/3 das sessões ordinárias** ou **cinco extraordinárias** para as quais foi convocado. Licença e missão autorizada não contam.",
+        "exemplos": []
+      },
+      "dica": "A Constituição usa a mesma fração para os deputados.",
+      "dicaBolso": "Faltou a 1/3, perde o mandato.",
+      "fonte": "Lei Orgânica de Cascavel, art. 34, IV (camaracascavel.pr.gov.br)",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "A Câmara Municipal de Cascavel reúne-se em sessão legislativa, independentemente de convocação, nos períodos de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "1º de janeiro a 30 de junho e 1º de agosto a 31 de dezembro."
+        },
+        {
+          "letra": "B",
+          "texto": "2 de fevereiro a 17 de julho e 1º de agosto a 22 de dezembro."
+        },
+        {
+          "letra": "C",
+          "texto": "15 de fevereiro a 30 de junho e 1º de agosto a 15 de dezembro."
+        },
+        {
+          "letra": "D",
+          "texto": "1º de março a 17 de julho e 15 de agosto a 22 de dezembro."
+        },
+        {
+          "letra": "E",
+          "texto": "2 de fevereiro a 30 de julho e 15 de agosto a 15 de dezembro."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 36 fixa as mesmas datas do Congresso Nacional: de 2 de fevereiro a 17 de julho e de 1º de agosto a 22 de dezembro. A sessão não é interrompida sem a aprovação da LDO.",
+      "aula": {
+        "titulo": "Sessão legislativa",
+        "texto": "Datas: **2/2 a 17/7** e **1º/8 a 22/12**. São iguais às do **Congresso Nacional** (CF, art. 57). Sem a **LDO** aprovada, não há recesso no meio do ano.",
+        "exemplos": []
+      },
+      "dica": "São as mesmas datas do Congresso Nacional.",
+      "dicaBolso": "2/2 a 17/7; 1º/8 a 22/12.",
+      "fonte": "Lei Orgânica de Cascavel, art. 36 (camaracascavel.pr.gov.br)",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "No primeiro ano da legislatura, a Câmara de Cascavel reúne-se em sessão solene de instalação no dia:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "1º de fevereiro, sob a presidência do vereador mais idoso."
+        },
+        {
+          "letra": "B",
+          "texto": "1º de janeiro, sob a presidência do Prefeito eleito."
+        },
+        {
+          "letra": "C",
+          "texto": "2 de fevereiro, sob a presidência do vereador mais votado."
+        },
+        {
+          "letra": "D",
+          "texto": "1º de janeiro, sob a presidência do vereador mais votado."
+        },
+        {
+          "letra": "E",
+          "texto": "15 de janeiro, sob a presidência do Juiz Eleitoral."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "O art. 37 marca a sessão para 1º de janeiro, independentemente de número, sob a presidência do vereador mais votado, para dar posse aos membros e eleger a Mesa Diretora.",
+      "aula": {
+        "titulo": "Instalação da legislatura",
+        "texto": "Em **1º de janeiro**, o **vereador mais votado** preside a sessão de posse e a eleição da **Mesa Diretora**. Quem não tomar posse tem até **dez dias**, salvo doença comprovada.",
+        "exemplos": []
+      },
+      "dica": "O voto popular escolhe quem preside esse dia.",
+      "dicaBolso": "1º de janeiro, com o mais votado na presidência.",
+      "fonte": "Lei Orgânica de Cascavel, art. 37 (camaracascavel.pr.gov.br)",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "A Comissão Parlamentar de Inquérito da Câmara de Cascavel é criada por requerimento de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "um terço dos vereadores, para fato determinado e prazo certo."
+        },
+        {
+          "letra": "B",
+          "texto": "um quinto dos vereadores, para qualquer fato e sem prazo."
+        },
+        {
+          "letra": "C",
+          "texto": "metade dos vereadores, para fato determinado e sem prazo."
+        },
+        {
+          "letra": "D",
+          "texto": "dois terços dos vereadores, para qualquer fato e prazo certo."
+        },
+        {
+          "letra": "E",
+          "texto": "qualquer vereador, para fato determinado e prazo certo."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "O art. 41 pede requerimento de um terço dos vereadores, para apurar fato determinado e por prazo certo. As conclusões vão, se for o caso, ao Ministério Público.",
+      "aula": {
+        "titulo": "CPI municipal",
+        "texto": "Três requisitos: **1/3 dos vereadores**, **fato determinado** e **prazo certo**. A CPI investiga, mas não pune: encaminha as conclusões ao **Ministério Público**.",
+        "exemplos": []
+      },
+      "dica": "A minoria também pode pedir investigação.",
+      "dicaBolso": "CPI: 1/3, fato e prazo.",
+      "fonte": "Lei Orgânica de Cascavel, art. 41 (camaracascavel.pr.gov.br)",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "NÃO faz parte do processo legislativo previsto na Lei Orgânica de Cascavel a elaboração de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "emendas à Lei Orgânica."
+        },
+        {
+          "letra": "B",
+          "texto": "leis complementares."
+        },
+        {
+          "letra": "C",
+          "texto": "medidas provisórias."
+        },
+        {
+          "letra": "D",
+          "texto": "decretos legislativos."
+        },
+        {
+          "letra": "E",
+          "texto": "resoluções."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "O art. 42 lista emendas à Lei Orgânica, leis complementares, leis ordinárias, decretos legislativos e resoluções. A medida provisória não aparece na lista.",
+      "aula": {
+        "titulo": "Espécies normativas em Cascavel",
+        "texto": "São **cinco** espécies: **emendas à Lei Orgânica, leis complementares, leis ordinárias, decretos legislativos e resoluções**. O Prefeito de Cascavel não tem medida provisória na Lei Orgânica.",
+        "exemplos": []
+      },
+      "dica": "Uma delas é típica do Presidente da República.",
+      "dicaBolso": "Em Cascavel não há medida provisória.",
+      "fonte": "Lei Orgânica de Cascavel, art. 42 (camaracascavel.pr.gov.br)",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "A proposta de emenda à Lei Orgânica de Cascavel é aprovada quando obtém:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "três quintos dos votos, em dois turnos, com intervalo mínimo de cinco dias."
+        },
+        {
+          "letra": "B",
+          "texto": "maioria absoluta dos votos, em turno único, sem intervalo."
+        },
+        {
+          "letra": "C",
+          "texto": "dois terços dos votos, em turno único, sem intervalo."
+        },
+        {
+          "letra": "D",
+          "texto": "maioria simples dos votos, em dois turnos, com intervalo de dez dias."
+        },
+        {
+          "letra": "E",
+          "texto": "dois terços dos votos, em dois turnos, com intervalo mínimo de dez dias."
+        }
+      ],
+      "gabarito": "E",
+      "explicacao": "O art. 43, § 1º, exige dois turnos, com intervalo mínimo de dez dias, e dois terços dos votos dos membros da Câmara em ambos. A emenda é promulgada pela Mesa Diretora, sem sanção do Prefeito.",
+      "aula": {
+        "titulo": "Emenda à Lei Orgânica",
+        "texto": "Guarde **2, 10 e 2/3**: dois turnos, dez dias de intervalo e dois terços dos membros. Quem promulga é a **Mesa da Câmara**. Três quintos é o quórum da emenda à Constituição Federal.",
+        "exemplos": []
+      },
+      "dica": "A regra vem do art. 29 da Constituição Federal.",
+      "dicaBolso": "Dois turnos, dez dias, dois terços.",
+      "fonte": "Lei Orgânica de Cascavel, art. 43, § 1º (camaracascavel.pr.gov.br)",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "A iniciativa popular de projeto de lei em Cascavel exige a manifestação de, pelo menos:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "um por cento do eleitorado."
+        },
+        {
+          "letra": "B",
+          "texto": "cinco por cento do eleitorado."
+        },
+        {
+          "letra": "C",
+          "texto": "três por cento do eleitorado."
+        },
+        {
+          "letra": "D",
+          "texto": "dez por cento do eleitorado."
+        },
+        {
+          "letra": "E",
+          "texto": "quinze por cento do eleitorado."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 44, § 1º, exige abaixo-assinado de pelo menos cinco por cento do eleitorado, com nome, assinatura, título de eleitor e endereço. Um por cento é a regra do projeto de iniciativa popular federal.",
+      "aula": {
+        "titulo": "Iniciativa popular",
+        "texto": "No Município, são **5% do eleitorado**. No âmbito federal, **1% do eleitorado nacional**, distribuído em pelo menos cinco Estados. O interesse precisa ser **específico do Município**.",
+        "exemplos": []
+      },
+      "dica": "Não confunda com o 1% federal.",
+      "dicaBolso": "Lei municipal do povo: 5%.",
+      "fonte": "Lei Orgânica de Cascavel, art. 44, § 1º (camaracascavel.pr.gov.br)",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "São de iniciativa privativa do Prefeito de Cascavel as leis que disponham sobre:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "a concessão de título de cidadão honorário."
+        },
+        {
+          "letra": "B",
+          "texto": "a denominação de ruas e logradouros."
+        },
+        {
+          "letra": "C",
+          "texto": "a organização dos serviços da Câmara."
+        },
+        {
+          "letra": "D",
+          "texto": "a criação de cargos na administração direta e autárquica."
+        },
+        {
+          "letra": "E",
+          "texto": "a fixação do número de vereadores."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "O art. 44, § 2º, I, reserva ao Prefeito as leis que criam cargos, funções ou empregos no Executivo. Título honorário e serviços da Câmara são matérias da própria Câmara.",
+      "aula": {
+        "titulo": "Iniciativa privativa do Prefeito",
+        "texto": "O Prefeito tem a iniciativa das leis sobre **cargos**, **remuneração e regime dos servidores** do Executivo e **organização das secretarias**. Um vereador não pode propor essas leis.",
+        "exemplos": []
+      },
+      "dica": "Quem administra o pessoal propõe a lei do pessoal.",
+      "dicaBolso": "Cargo e servidor do Executivo: só o Prefeito propõe.",
+      "fonte": "Lei Orgânica de Cascavel, art. 44, § 2º (camaracascavel.pr.gov.br)",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "O Prefeito de Cascavel recebeu um projeto aprovado e o considerou contrário ao interesse público. O prazo para vetar é de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "quinze dias úteis."
+        },
+        {
+          "letra": "B",
+          "texto": "cinco dias úteis."
+        },
+        {
+          "letra": "C",
+          "texto": "dez dias corridos."
+        },
+        {
+          "letra": "D",
+          "texto": "trinta dias corridos."
+        },
+        {
+          "letra": "E",
+          "texto": "quarenta e oito horas."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "O art. 46, § 1º, dá quinze dias úteis, contados do recebimento. Os motivos do veto são comunicados ao Presidente da Câmara em quarenta e oito horas. O silêncio importa em sanção.",
+      "aula": {
+        "titulo": "Sanção e veto",
+        "texto": "O Prefeito tem **15 dias úteis** para vetar e **48 horas** para comunicar os motivos. Calou, **sancionou**. O veto pode ser total ou parcial, e é **irretratável**.",
+        "exemplos": []
+      },
+      "dica": "É o mesmo prazo do Presidente da República.",
+      "dicaBolso": "Veto: 15 dias úteis. Silêncio: sanção.",
+      "fonte": "Lei Orgânica de Cascavel, art. 46 (camaracascavel.pr.gov.br)",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Em Cascavel, o veto do Prefeito a projeto de lei só pode ser rejeitado pelo voto de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "dois terços dos vereadores, no prazo de quinze dias."
+        },
+        {
+          "letra": "B",
+          "texto": "maioria simples dos vereadores, no prazo de trinta dias."
+        },
+        {
+          "letra": "C",
+          "texto": "maioria absoluta dos vereadores, no prazo de trinta dias."
+        },
+        {
+          "letra": "D",
+          "texto": "três quintos dos vereadores, no prazo de dez dias."
+        },
+        {
+          "letra": "E",
+          "texto": "maioria absoluta dos vereadores, no prazo de noventa dias."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "O art. 46, § 4º, manda apreciar o veto em trinta dias do recebimento e só permite a rejeição pela maioria absoluta dos vereadores.",
+      "aula": {
+        "titulo": "Rejeição do veto",
+        "texto": "A Câmara tem **30 dias** para analisar o veto. Para derrubar: **maioria absoluta**. Se o prazo passar, o veto entra na **ordem do dia** e trava as outras matérias.",
+        "exemplos": []
+      },
+      "dica": "Mais da metade de todos os membros, em um mês.",
+      "dicaBolso": "Derrubar veto: maioria absoluta em 30 dias.",
+      "fonte": "Lei Orgânica de Cascavel, art. 46, § 4º (camaracascavel.pr.gov.br)",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "O veto parcial do Prefeito de Cascavel NÃO pode atingir apenas:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "o texto integral de um artigo."
+        },
+        {
+          "letra": "B",
+          "texto": "o texto integral de um parágrafo."
+        },
+        {
+          "letra": "C",
+          "texto": "o texto integral de um inciso."
+        },
+        {
+          "letra": "D",
+          "texto": "o texto integral de uma alínea."
+        },
+        {
+          "letra": "E",
+          "texto": "uma palavra de um inciso."
+        }
+      ],
+      "gabarito": "E",
+      "explicacao": "O art. 46, § 2º, só admite veto parcial de texto integral de artigo, parágrafo, inciso ou alínea. Vetar uma palavra poderia inverter o sentido da lei.",
+      "aula": {
+        "titulo": "Veto parcial",
+        "texto": "O veto parcial alcança **artigo, parágrafo, inciso ou alínea inteiros**. Não existe veto de **palavra ou expressão**: retirar um \"não\", por exemplo, mudaria toda a regra.",
+        "exemplos": []
+      },
+      "dica": "Riscar um \"não\" mudaria toda a lei.",
+      "dicaBolso": "Veto parcial: dispositivo inteiro.",
+      "fonte": "Lei Orgânica de Cascavel, art. 46, § 2º (camaracascavel.pr.gov.br)",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "O controle externo do Município de Cascavel é exercido:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "pelo Tribunal de Contas do Estado, com o auxílio da Câmara Municipal."
+        },
+        {
+          "letra": "B",
+          "texto": "pela Câmara Municipal, com o auxílio do Tribunal de Contas do Estado."
+        },
+        {
+          "letra": "C",
+          "texto": "pela Controladoria-Geral do Município, com o auxílio do Prefeito."
+        },
+        {
+          "letra": "D",
+          "texto": "pelo Ministério Público, com o auxílio da Câmara Municipal."
+        },
+        {
+          "letra": "E",
+          "texto": "pela Câmara Municipal, com o auxílio do Tribunal de Contas da União."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "Os arts. 49 e 50 atribuem o controle externo à Câmara Municipal, com o auxílio do Tribunal de Contas do Estado. O controle interno é de cada Poder.",
+      "aula": {
+        "titulo": "Controle externo",
+        "texto": "**Titular:** Câmara Municipal. **Auxílio:** Tribunal de Contas do **Estado**. As contas ficam **60 dias** por ano à disposição do contribuinte.",
+        "exemplos": []
+      },
+      "dica": "O titular é o Legislativo; o Tribunal auxilia.",
+      "dicaBolso": "Câmara controla, TCE auxilia.",
+      "fonte": "Lei Orgânica de Cascavel, arts. 49 e 50 (camaracascavel.pr.gov.br)",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "As contas do Município de Cascavel ficam à disposição de qualquer contribuinte, para exame, anualmente, durante:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "quinze dias."
+        },
+        {
+          "letra": "B",
+          "texto": "trinta dias."
+        },
+        {
+          "letra": "C",
+          "texto": "noventa dias."
+        },
+        {
+          "letra": "D",
+          "texto": "sessenta dias."
+        },
+        {
+          "letra": "E",
+          "texto": "cento e vinte dias."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "O art. 50, § 1º, prevê sessenta dias por ano, após o parecer prévio. O contribuinte pode questionar a legitimidade das contas por petição escrita e assinada.",
+      "aula": {
+        "titulo": "Contas à disposição do povo",
+        "texto": "Qualquer contribuinte pode examinar as contas por **60 dias** ao ano e **questionar** a legitimidade por escrito à Câmara, que analisa em até **20 dias**.",
+        "exemplos": []
+      },
+      "dica": "São dois meses.",
+      "dicaBolso": "Contas abertas: 60 dias por ano.",
+      "fonte": "Lei Orgânica de Cascavel, art. 50, § 1º (camaracascavel.pr.gov.br)",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "O Prefeito de Cascavel viajará para outro Estado e ficará vinte dias fora. Pela Lei Orgânica, ele:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "precisa de licença da Câmara Municipal."
+        },
+        {
+          "letra": "B",
+          "texto": "pode viajar sem comunicar a Câmara."
+        },
+        {
+          "letra": "C",
+          "texto": "precisa de autorização do Governador."
+        },
+        {
+          "letra": "D",
+          "texto": "deve renunciar ao cargo antes da viagem."
+        },
+        {
+          "letra": "E",
+          "texto": "precisa de licença da Justiça Eleitoral."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "O art. 55 proíbe o Prefeito de se ausentar do Município ou se afastar do cargo por mais de quinze dias sem licença da Câmara, sob pena de perda do mandato. Vinte dias ultrapassam esse limite.",
+      "aula": {
+        "titulo": "Ausência do Prefeito",
+        "texto": "Até **15 dias**: não precisa de licença. **Mais de 15 dias**: licença da **Câmara**, sob pena de **perda do mandato**. O Vice-Prefeito substitui.",
+        "exemplos": []
+      },
+      "dica": "Compare vinte com o limite da lei.",
+      "dicaBolso": "Mais de 15 dias fora: licença da Câmara.",
+      "fonte": "Lei Orgânica de Cascavel, art. 55 (camaracascavel.pr.gov.br)",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Na falta do Prefeito e do Vice-Prefeito de Cascavel, assume a chefia do Executivo:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "o Secretário de Finanças."
+        },
+        {
+          "letra": "B",
+          "texto": "o vereador mais votado."
+        },
+        {
+          "letra": "C",
+          "texto": "o Presidente da Câmara Municipal."
+        },
+        {
+          "letra": "D",
+          "texto": "o Juiz de Direito da Comarca."
+        },
+        {
+          "letra": "E",
+          "texto": "o Procurador-Geral do Município."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "O art. 53, § 4º, define a ordem: Vice-Prefeito, Presidente da Câmara e, impedido este, o Secretário da Administração responde pelo expediente.",
+      "aula": {
+        "titulo": "Substituição do Prefeito",
+        "texto": "A fila é: **Vice-Prefeito**, **Presidente da Câmara** e, por último, o **Secretário da Administração**, que responde pelo expediente.",
+        "exemplos": []
+      },
+      "dica": "Depois do Vice, quem chefia o outro Poder.",
+      "dicaBolso": "Vice, Presidente da Câmara, Secretário da Administração.",
+      "fonte": "Lei Orgânica de Cascavel, art. 53, § 4º (camaracascavel.pr.gov.br)",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Compete privativamente ao Prefeito de Cascavel:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "julgar as contas da Mesa Diretora."
+        },
+        {
+          "letra": "B",
+          "texto": "conceder licença aos vereadores."
+        },
+        {
+          "letra": "C",
+          "texto": "autorizar referendo e convocar plebiscito."
+        },
+        {
+          "letra": "D",
+          "texto": "elaborar o Regimento Interno da Câmara."
+        },
+        {
+          "letra": "E",
+          "texto": "nomear e exonerar os Secretários Municipais."
+        }
+      ],
+      "gabarito": "E",
+      "explicacao": "O art. 58, II, atribui ao Prefeito nomear e exonerar os Secretários. As outras atribuições são da Câmara Municipal, no art. 29.",
+      "aula": {
+        "titulo": "Atribuições do Prefeito",
+        "texto": "O Prefeito **representa** o Município, **nomeia** secretários, **sanciona e veta** leis, **expede** decretos, **propõe** o orçamento e **decreta** calamidade. Julgar e autorizar é papel da Câmara.",
+        "exemplos": []
+      },
+      "dica": "Quem escolhe os auxiliares diretos do Executivo?",
+      "dicaBolso": "Secretário: o Prefeito nomeia e exonera.",
+      "fonte": "Lei Orgânica de Cascavel, art. 58, II (camaracascavel.pr.gov.br)",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Para ser Secretário Municipal em Cascavel, a Lei Orgânica exige que o brasileiro:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "seja maior de vinte e um anos e tenha curso superior."
+        },
+        {
+          "letra": "B",
+          "texto": "seja maior de dezoito anos e esteja no exercício dos direitos políticos."
+        },
+        {
+          "letra": "C",
+          "texto": "seja maior de trinta e cinco anos e tenha reputação ilibada."
+        },
+        {
+          "letra": "D",
+          "texto": "seja maior de dezoito anos e servidor efetivo do Município."
+        },
+        {
+          "letra": "E",
+          "texto": "seja maior de vinte e um anos e vereador em exercício."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 61 exige ser brasileiro, maior de dezoito anos e estar no exercício dos direitos políticos. Curso superior e vínculo efetivo não são requisitos da Lei Orgânica.",
+      "aula": {
+        "titulo": "Secretários Municipais",
+        "texto": "Requisitos: **brasileiro**, **mais de 18 anos** e **direitos políticos** em dia. Até março, o secretário envia à Câmara o **plano de trabalho** e o relatório do ano anterior.",
+        "exemplos": []
+      },
+      "dica": "A idade é a da maioridade civil.",
+      "dicaBolso": "Secretário: 18 anos e direitos políticos.",
+      "fonte": "Lei Orgânica de Cascavel, art. 61 (camaracascavel.pr.gov.br)",
+      "dificuldade": 3
+    },
+    {
+      "enunciado": "Segundo a Lei Orgânica de Cascavel, é tributo de competência municipal:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "o imposto sobre produtos industrializados."
+        },
+        {
+          "letra": "B",
+          "texto": "o imposto sobre a circulação de mercadorias."
+        },
+        {
+          "letra": "C",
+          "texto": "o imposto sobre a propriedade de veículos."
+        },
+        {
+          "letra": "D",
+          "texto": "a contribuição de melhoria decorrente de obras públicas."
+        },
+        {
+          "letra": "E",
+          "texto": "o imposto sobre a renda de pessoas físicas."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "O art. 63, VII, inclui a contribuição de melhoria entre os tributos municipais. IPI e imposto de renda são da União; ICMS e IPVA, do Estado.",
+      "aula": {
+        "titulo": "Tributos municipais",
+        "texto": "São do Município: **IPTU**, **ITBI**, **ISS**, **taxas** (poder de polícia e serviços) e **contribuição de melhoria**. As taxas não podem ter base de cálculo própria de impostos.",
+        "exemplos": []
+      },
+      "dica": "Quando a obra valoriza o imóvel, o Município pode cobrar.",
+      "dicaBolso": "IPTU, ITBI, ISS, taxas e melhoria.",
+      "fonte": "Lei Orgânica de Cascavel, art. 63 (camaracascavel.pr.gov.br)",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "A abertura de novos loteamentos urbanos em Cascavel depende da implantação prévia, pelo proprietário, de infraestrutura básica que inclui:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "rede coletora de esgoto e galeria de águas pluviais."
+        },
+        {
+          "letra": "B",
+          "texto": "posto de saúde e escola de ensino fundamental."
+        },
+        {
+          "letra": "C",
+          "texto": "linha de transporte coletivo e terminal."
+        },
+        {
+          "letra": "D",
+          "texto": "praça com equipamentos de esporte e lazer."
+        },
+        {
+          "letra": "E",
+          "texto": "rede de gás encanado e fibra óptica."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "O art. 78, parágrafo único, lista rede de água, rede de esgoto, galeria de águas pluviais, energia elétrica, abertura de ruas, meio-fio e plantio de árvores.",
+      "aula": {
+        "titulo": "Infraestrutura de loteamentos",
+        "texto": "Antes de aprovar o loteamento: **água, esgoto, águas pluviais, energia, ruas, meio-fio** e pelo menos **uma árvore** na divisa de cada terreno.",
+        "exemplos": []
+      },
+      "dica": "São as redes que ficam embaixo da rua.",
+      "dicaBolso": "Água, esgoto, chuva, luz, rua, meio-fio e árvore.",
+      "fonte": "Lei Orgânica de Cascavel, art. 78, parágrafo único (camaracascavel.pr.gov.br)",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "O instrumento básico da política de desenvolvimento e de expansão urbana de Cascavel, segundo a Lei Orgânica, é:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "o Código de Posturas, aprovado por decreto."
+        },
+        {
+          "letra": "B",
+          "texto": "o Plano Plurianual, aprovado pelo Prefeito."
+        },
+        {
+          "letra": "C",
+          "texto": "o Plano Diretor, aprovado pela Câmara Municipal."
+        },
+        {
+          "letra": "D",
+          "texto": "o Código de Obras, aprovado pelo Estado."
+        },
+        {
+          "letra": "E",
+          "texto": "o Estatuto da Cidade, aprovado pela Câmara."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "O art. 79 define o Plano Diretor como instrumento básico, aprovado pela Câmara e obrigatório para Cascavel. O Estatuto da Cidade é lei federal, aprovada pelo Congresso.",
+      "aula": {
+        "titulo": "Plano Diretor",
+        "texto": "O **Plano Diretor** diz como a cidade cresce e quando a propriedade cumpre a **função social**. É **obrigatório** em Cascavel e depende de **2/3** da Câmara.",
+        "exemplos": []
+      },
+      "dica": "É a mesma resposta do art. 182 da Constituição Federal.",
+      "dicaBolso": "Cidade cresce pelo Plano Diretor.",
+      "fonte": "Lei Orgânica de Cascavel, art. 79 (camaracascavel.pr.gov.br)",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "A Lei Orgânica institui como áreas de preservação os mananciais dos rios:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Iguaçu, Ivaí, Tibagi, Piquiri, Paranapanema e Paraná."
+        },
+        {
+          "letra": "B",
+          "texto": "Cascavel, Iguaçu, Melissa, Ivaí, Tibagi e Belém."
+        },
+        {
+          "letra": "C",
+          "texto": "Piquiri, Saltinho, Barigui, das Antas, Ivaí e Verde."
+        },
+        {
+          "letra": "D",
+          "texto": "Peroba, Tibagi, Andrade, Paraná, Atuba e Iguaçu."
+        },
+        {
+          "letra": "E",
+          "texto": "Cascavel, Peroba, Saltinho, Melissa, das Antas e Andrade."
+        }
+      ],
+      "gabarito": "E",
+      "explicacao": "O art. 89 cita os mananciais dos rios Cascavel, Peroba, Saltinho, Melissa, das Antas, Andrade e seus afluentes. As outras listas misturam grandes rios do Paraná que não estão no artigo.",
+      "aula": {
+        "titulo": "Mananciais protegidos",
+        "texto": "Seis rios locais: **Cascavel, Peroba, Saltinho, Melissa, das Antas e Andrade**, com os afluentes. A lei protege a água que **abastece a cidade**.",
+        "exemplos": []
+      },
+      "dica": "São rios locais, e não os grandes rios do Estado.",
+      "dicaBolso": "Os rios são os da cidade.",
+      "fonte": "Lei Orgânica de Cascavel, art. 89 (camaracascavel.pr.gov.br)",
+      "dificuldade": 3
+    },
+    {
+      "enunciado": "Sobre a saúde na Lei Orgânica de Cascavel, é correto afirmar que as ações de saúde são de natureza:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "privada, executadas preferencialmente por convênios."
+        },
+        {
+          "letra": "B",
+          "texto": "pública, executadas preferencialmente por serviços oficiais."
+        },
+        {
+          "letra": "C",
+          "texto": "pública, executadas somente por empresas contratadas."
+        },
+        {
+          "letra": "D",
+          "texto": "privada, fiscalizadas apenas pelo Estado do Paraná."
+        },
+        {
+          "letra": "E",
+          "texto": "pública, executadas somente pelo Governo Federal."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 93 diz que as ações de saúde têm natureza pública e são executadas preferencialmente por serviços oficiais e, supletivamente, por terceiros.",
+      "aula": {
+        "titulo": "Saúde na Lei Orgânica",
+        "texto": "A saúde é **direito de todos e dever do Poder Público**. A execução é **preferencialmente oficial**, com terceiros de forma **suplementar** e preferência das entidades **filantrópicas e sem fins lucrativos**.",
+        "exemplos": []
+      },
+      "dica": "O serviço próprio vem antes do contratado.",
+      "dicaBolso": "Saúde: oficial primeiro, terceiro depois.",
+      "fonte": "Lei Orgânica de Cascavel, arts. 92 e 93 (camaracascavel.pr.gov.br)",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Conforme a Lei Orgânica, o ensino religioso nas escolas públicas municipais de Cascavel é:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "de matrícula obrigatória, nos horários normais das escolas."
+        },
+        {
+          "letra": "B",
+          "texto": "proibido em qualquer horário nas escolas públicas."
+        },
+        {
+          "letra": "C",
+          "texto": "de matrícula facultativa, somente aos sábados."
+        },
+        {
+          "letra": "D",
+          "texto": "de matrícula facultativa, nos horários normais das escolas."
+        },
+        {
+          "letra": "E",
+          "texto": "de matrícula obrigatória, fora do horário de aula."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "O art. 99, XI, prevê o ensino religioso de matrícula facultativa, como disciplina dos horários normais das escolas públicas municipais. É a mesma regra da Constituição Federal (art. 210, § 1º).",
+      "aula": {
+        "titulo": "Ensino religioso",
+        "texto": "A escola **oferece** a disciplina no **horário normal**; a **matrícula é facultativa**, isto é, a família escolhe.",
+        "exemplos": []
+      },
+      "dica": "A escola oferece, e a família decide.",
+      "dicaBolso": "Oferta normal, matrícula facultativa.",
+      "fonte": "Lei Orgânica de Cascavel, art. 99, XI (camaracascavel.pr.gov.br)",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "A Lei Orgânica de Cascavel garante a gratuidade no transporte coletivo urbano aos maiores de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "sessenta e cinco anos."
+        },
+        {
+          "letra": "B",
+          "texto": "cinquenta e cinco anos."
+        },
+        {
+          "letra": "C",
+          "texto": "sessenta anos."
+        },
+        {
+          "letra": "D",
+          "texto": "setenta anos."
+        },
+        {
+          "letra": "E",
+          "texto": "oitenta anos."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "O art. 131 garante a gratuidade aos maiores de sessenta e cinco anos e às pessoas com deficiência que comprovem carência de recursos. Lei de iniciativa do Executivo pode ampliar o benefício.",
+      "aula": {
+        "titulo": "Transporte gratuito",
+        "texto": "A gratuidade vale para **maiores de 65 anos** (também na CF, art. 230, § 2º) e para **pessoas com deficiência carentes**. A idade de **60 anos** define a pessoa idosa, mas não é a do passe garantido.",
+        "exemplos": []
+      },
+      "dica": "É a idade da Constituição, e não a do Estatuto da Pessoa Idosa.",
+      "dicaBolso": "Ônibus grátis: 65 anos.",
+      "fonte": "Lei Orgânica de Cascavel, art. 131 (camaracascavel.pr.gov.br)",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Sobre a publicação das leis e dos atos municipais, a Lei Orgânica de Cascavel estabelece que:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "todo ato produz efeito na data da assinatura."
+        },
+        {
+          "letra": "B",
+          "texto": "os atos normativos podem ser publicados em resumo."
+        },
+        {
+          "letra": "C",
+          "texto": "nenhum ato produzirá efeito antes de sua publicação."
+        },
+        {
+          "letra": "D",
+          "texto": "a publicação é dispensada para os decretos."
+        },
+        {
+          "letra": "E",
+          "texto": "os atos só têm efeito trinta dias após a publicação."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "O art. 148, § 1º, diz que nenhum ato produzirá efeito antes da publicação. Só os atos não normativos podem ser publicados em resumo.",
+      "aula": {
+        "titulo": "Publicação dos atos",
+        "texto": "Sem **publicação**, o ato **não produz efeito**. O resumo só é aceito para **atos não normativos**. É o princípio da **publicidade** na prática.",
+        "exemplos": []
+      },
+      "dica": "Ninguém é obrigado a cumprir o que não foi divulgado.",
+      "dicaBolso": "Sem publicar, não vale.",
+      "fonte": "Lei Orgânica de Cascavel, art. 148 (camaracascavel.pr.gov.br)",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "A Prefeitura e a Câmara de Cascavel são obrigadas a fornecer certidões de atos, contratos e decisões a qualquer interessado, no prazo máximo de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "cinco dias."
+        },
+        {
+          "letra": "B",
+          "texto": "dez dias."
+        },
+        {
+          "letra": "C",
+          "texto": "trinta dias."
+        },
+        {
+          "letra": "D",
+          "texto": "sessenta dias."
+        },
+        {
+          "letra": "E",
+          "texto": "quinze dias."
+        }
+      ],
+      "gabarito": "E",
+      "explicacao": "O art. 151 fixa o prazo máximo de quinze dias, sob pena de responsabilidade da autoridade ou do servidor que negar ou retardar a expedição.",
+      "aula": {
+        "titulo": "Certidões",
+        "texto": "Certidão tem prazo de **15 dias**, para qualquer interessado, com fim de direito determinado. Quem **nega ou atrasa** responde por isso.",
+        "exemplos": []
+      },
+      "dica": "Meio mês.",
+      "dicaBolso": "Certidão em até 15 dias.",
+      "fonte": "Lei Orgânica de Cascavel, art. 151 (camaracascavel.pr.gov.br)",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "A alienação de bens do Município de Cascavel subordina-se à existência de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "autorização do Governador e leilão eletrônico."
+        },
+        {
+          "letra": "B",
+          "texto": "interesse público justificado e avaliação prévia."
+        },
+        {
+          "letra": "C",
+          "texto": "interesse particular e avaliação posterior."
+        },
+        {
+          "letra": "D",
+          "texto": "parecer do Ministério Público e sorteio."
+        },
+        {
+          "letra": "E",
+          "texto": "consulta popular e autorização da União."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 165 exige interesse público devidamente justificado e avaliação prévia, além da disputa entre interessados, salvo as exceções. Imóveis também dependem de autorização legislativa.",
+      "aula": {
+        "titulo": "Alienação de bens municipais",
+        "texto": "Dois pontos de partida: **interesse público justificado** e **avaliação prévia**. Parques, praças, jardins e logradouros **não podem** ser vendidos nem doados (art. 168).",
+        "exemplos": []
+      },
+      "dica": "Antes de vender é preciso saber o valor e o motivo.",
+      "dicaBolso": "Vender bem público: motivo e avaliação.",
+      "fonte": "Lei Orgânica de Cascavel, art. 165 (camaracascavel.pr.gov.br)",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Pela Lei Orgânica de Cascavel, a permissão de uso de bem público é feita:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "em caráter definitivo, por contrato aprovado em plebiscito."
+        },
+        {
+          "letra": "B",
+          "texto": "a título precário, por lei de iniciativa dos vereadores."
+        },
+        {
+          "letra": "C",
+          "texto": "por prazo de noventa dias, por portaria do Secretário."
+        },
+        {
+          "letra": "D",
+          "texto": "a título precário, por ato unilateral do Prefeito, por decreto."
+        },
+        {
+          "letra": "E",
+          "texto": "em caráter definitivo, por escritura registrada em cartório."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "O art. 169, § 3º, define a permissão como ato unilateral e precário do Prefeito, por decreto. O prazo máximo de noventa dias é da autorização de uso, para usos transitórios.",
+      "aula": {
+        "titulo": "Concessão, permissão e autorização de uso",
+        "texto": "**Concessão:** lei e contrato. **Permissão:** ato **unilateral e precário** do Prefeito, por **decreto**. **Autorização:** uso transitório, até **90 dias**.",
+        "exemplos": []
+      },
+      "dica": "Precário quer dizer que pode ser revogado.",
+      "dicaBolso": "Concessão contrata, permissão decreta, autorização é por 90 dias.",
+      "fonte": "Lei Orgânica de Cascavel, art. 169 (camaracascavel.pr.gov.br)",
+      "dificuldade": 3
+    }
+  ]
+}
