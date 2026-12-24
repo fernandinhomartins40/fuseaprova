@@ -1,0 +1,12 @@
+{
+  "voz": "th5FCJmMnbjdtjRCPt3A", "nomeVoz": "Thiago", "modelo": "eleven_v4", "semente": 2412,
+  "ajustes": { "stability": 0.35, "similarity_boost": 0.8, "style": 0.6, "use_speaker_boost": true, "speed": 1.05 },
+  "falas": {
+    "abre": "[excited] Olha o trenzinho! O Trenzinho de Natal tá na praça, e é hoje!",
+    "gratis": "[cheerful] Passeio gratuito pra criançada, com muita luz e muita alegria!",
+    "horas": "Tem passeio das onze à uma da tarde, e das três da tarde até as dez da noite.",
+    "praca": "É na Praça Central de Palmital, hoje, dia vinte e quatro de dezembro.",
+    "fecho": "[excited] Chama a criançada e vem passear! Feliz Natal, Palmital!",
+    "assina": "[warm] Realização: Secretaria de Cultura e Prefeitura Municipal de Palmital, Paraná."
+  }
+}
