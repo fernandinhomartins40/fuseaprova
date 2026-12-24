@@ -35,7 +35,7 @@
  *     O relatório também lista, por cargo, as questões de lei municipal de outra cidade que saem (D52).
  *
  * D77:
- *   pnpm --filter @fuse/api cli concurso:auditar --concurso <slug>
+ *   pnpm --filter @fuse/api cli concurso:auditar --concurso <slug> [--todos]   (--todos: também os cargos fechados)
  *   pnpm --filter @fuse/api cli concurso:liberar --concurso <slug> [--confirmar]   (D79: provas da Quest da banca)
  *     Por cargo: questões da profissão (200+), de outra profissão (zero), temas do edital com 5+
  *     questões (70%+), simulado montando e banca do concurso. Não grava; sai com erro se um cargo falhar.
@@ -243,14 +243,12 @@ async function superadminResetar2fa(args: string[]): Promise<void> {
       .where(eq(usuarios.id, u.id));
     await conexao.db.delete(codigosRecuperacao).where(eq(codigosRecuperacao.usuarioId, u.id));
     await conexao.db.delete(sessoes).where(eq(sessoes.usuarioId, u.id));
-    await conexao.db
-      .insert(auditoria)
-      .values({
-        adminId: u.id,
-        acao: '2fa.resetar',
-        alvo: `usuario:${u.id}`,
-        motivo: 'CLI superadmin:resetar-2fa',
-      });
+    await conexao.db.insert(auditoria).values({
+      adminId: u.id,
+      acao: '2fa.resetar',
+      alvo: `usuario:${u.id}`,
+      motivo: 'CLI superadmin:resetar-2fa',
+    });
     console.info(`2FA de ${email} apagado. Configure de novo no próximo login.`);
   } finally {
     await conexao.fechar();
@@ -504,12 +502,15 @@ async function concursoLiberar(args: string[]): Promise<void> {
 }
 
 async function concursoAuditar(args: string[]): Promise<void> {
-  const { values } = parseArgs({ args, options: { concurso: { type: 'string' } } });
+  const { values } = parseArgs({
+    args,
+    options: { concurso: { type: 'string' }, todos: { type: 'boolean' } },
+  });
   if (!values.concurso) throw new Error('Informe --concurso <slug>.');
   const conexao = conectar(process.env.DATABASE_URL, { max: 1 });
   try {
     if (conexao.tipo === 'pglite') await migrar(conexao);
-    const r = await auditarConcurso(conexao.db, values.concurso);
+    const r = await auditarConcurso(conexao.db, values.concurso, { todos: values.todos });
     console.info(descreverAuditoria(r));
     if (r.linhas.length === 0 || r.linhas.some((l) => !l.passou)) process.exitCode = 1;
   } finally {
@@ -524,14 +525,20 @@ async function concursoPrecos(args: string[]): Promise<void> {
     options: { motivo: { type: 'string' }, confirmar: { type: 'boolean' } },
   });
   const arquivo = positionals[0];
-  if (!arquivo || !existsSync(arquivo)) throw new Error('Informe o arquivo JSON com a lista de preços.');
+  if (!arquivo || !existsSync(arquivo))
+    throw new Error('Informe o arquivo JSON com a lista de preços.');
   const itens: unknown = JSON.parse(readFileSync(arquivo, 'utf8'));
   if (!Array.isArray(itens)) throw new Error('O arquivo precisa ser uma lista.');
   const gravar = values.confirmar === true;
   const conexao = conectar(process.env.DATABASE_URL, { max: 1 });
   try {
-    const linhas = await aplicarPrecosConcursos(conexao.db, itens, { motivo: values.motivo ?? '', gravar, agora: new Date() });
-    for (const l of linhas) console.info(`${l.situacao.padEnd(9)} ${l.slug}${l.motivo ? ` (${l.motivo})` : ''}`);
+    const linhas = await aplicarPrecosConcursos(conexao.db, itens, {
+      motivo: values.motivo ?? '',
+      gravar,
+      agora: new Date(),
+    });
+    for (const l of linhas)
+      console.info(`${l.situacao.padEnd(9)} ${l.slug}${l.motivo ? ` (${l.motivo})` : ''}`);
     if (!gravar) console.info('SIMULAÇÃO: nada foi gravado. Para gravar: --confirmar');
     if (linhas.some((l) => l.situacao === 'pulado')) process.exitCode = 1;
   } finally {

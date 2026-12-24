@@ -44,6 +44,8 @@ export interface LinhaAuditoria {
 export async function auditarConcurso(
   db: Db,
   slug: string,
+  /** Audita também os cargos fechados, para saber quais já podem abrir a venda (D90). */
+  { todos = false }: { todos?: boolean } = {},
 ): Promise<{ concurso: string; linhas: LinhaAuditoria[] }> {
   const [concurso] = await db.select().from(concursos).where(eq(concursos.slug, slug));
   if (!concurso) throw new Error(`Concurso ${slug} não existe.`);
@@ -51,7 +53,7 @@ export async function auditarConcurso(
   const pacote = pacoteDoConcurso(slug);
   const bancas = new Set(chavesBancasDoConcurso(pacote, concurso.banca));
   const lista = (await db.select().from(cargos).where(eq(cargos.concursoId, concurso.id)))
-    .filter((c) => c.ativo && (!edital || !c.generico))
+    .filter((c) => (todos || c.ativo) && (!edital || !c.generico))
     .sort((a, b) => a.nome.localeCompare(b.nome, 'pt-BR'));
 
   const linhas: LinhaAuditoria[] = [];
@@ -70,9 +72,7 @@ export async function auditarConcurso(
     const noSimuladoFora = especificos.filter((c) => doSimulado.has(c.id) && !plano.doFoco(c));
     // D86: prova sem específicos (ensino fundamental com prova prática): a trilha não mostra a área.
     const semEspecificos = plano.dist.especificos === 0;
-    const outras = new Set(
-      semEspecificos ? [] : [...naTrilha, ...noSimuladoFora].map((c) => c.id),
-    );
+    const outras = new Set(semEspecificos ? [] : [...naTrilha, ...noSimuladoFora].map((c) => c.id));
     const comunsDaProva = plano.cands.filter(
       (c) => c.slug !== 'especificos' && plano.dist[c.slug as SlugDisciplina] > 0,
     ).length;
@@ -115,7 +115,8 @@ export async function auditarConcurso(
     // D81: sem a lista de temas, não há o que medir: vira aviso e não trava a venda.
     if (semEspecificos) {
       // Sem específicos não há tema a medir.
-    } else if (temas.length === 0) avisos.push('o pacote do edital não lista os temas do específico');
+    } else if (temas.length === 0)
+      avisos.push('o pacote do edital não lista os temas do específico');
     else if (cobertos / temas.length < MIN_TEMAS_COBERTOS)
       motivos.push(
         `${cobertos} de ${temas.length} temas do edital com ${MIN_QUESTOES_TEMA_AUDITORIA}+ questões (mínimo 70%)`,
