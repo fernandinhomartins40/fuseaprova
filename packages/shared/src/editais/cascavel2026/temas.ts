@@ -229,6 +229,8 @@ export const TEMAS_DO_EDITAL_CASCAVEL: PacoteEdital['temasDoEdital'] = {
     ],
     especificos: [
       'cascavel-lei-organica',
+      'bib-engenharia-obras-projetos',
+      'bib-adm-licitacoes-14133',
       'ambiental-legislacao',
       'acessibilidade-nbr-9050',
       'prevencao-e-combate-a-incendio',
@@ -408,6 +410,8 @@ export const TEMAS_DO_EDITAL_CASCAVEL: PacoteEdital['temasDoEdital'] = {
     ],
     especificos: [
       'cascavel-lei-organica',
+      'bib-engenharia-obras-projetos',
+      'bib-adm-licitacoes-14133',
       'construcao-civil',
       'saneamento-basico',
       'codigo-de-obras-e-posturas-municipal',

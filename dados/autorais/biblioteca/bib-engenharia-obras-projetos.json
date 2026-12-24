@@ -1,0 +1,1989 @@
+{
+  "assunto": "bib-engenharia-obras-projetos",
+  "nome": "Obras e projetos: acessibilidade, orçamento, estruturas e urbanismo",
+  "cargos": "todos",
+  "status": "rascunho",
+  "origem": "autoral",
+  "questoes": [
+    {
+      "enunciado": "Segundo a NBR 9050, o módulo de referência, projeção no piso ocupada por uma pessoa em cadeira de rodas, mede:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "0,80 m por 1,20 m."
+        },
+        {
+          "letra": "B",
+          "texto": "0,60 m por 1,00 m."
+        },
+        {
+          "letra": "C",
+          "texto": "0,90 m por 1,50 m."
+        },
+        {
+          "letra": "D",
+          "texto": "1,00 m por 1,00 m."
+        },
+        {
+          "letra": "E",
+          "texto": "1,20 m por 1,50 m."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "O módulo de referência é a projeção de 0,80 m por 1,20 m. Ele serve de base para áreas de aproximação, transferência e espaços reservados.",
+      "aula": {
+        "titulo": "Módulo de referência",
+        "texto": "**M.R. = 0,80 × 1,20 m**. Aparece em **transferência** no sanitário, **aproximação** a balcões e **espaço reservado** em auditórios.",
+        "exemplos": []
+      },
+      "dica": "A cadeira é mais comprida que larga.",
+      "dicaBolso": "M.R.: 80 por 120.",
+      "fonte": "ABNT NBR 9050 (acessibilidade a edificações, mobiliário, espaços e equipamentos urbanos)",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Para a rotação de 360 graus de uma cadeira de rodas sem deslocamento, a NBR 9050 prevê área livre de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "círculo com 1,00 m de diâmetro."
+        },
+        {
+          "letra": "B",
+          "texto": "círculo com 1,20 m de diâmetro."
+        },
+        {
+          "letra": "C",
+          "texto": "círculo com 1,50 m de diâmetro."
+        },
+        {
+          "letra": "D",
+          "texto": "quadrado com 0,90 m de lado."
+        },
+        {
+          "letra": "E",
+          "texto": "retângulo de 0,80 m por 1,20 m."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "A rotação de 90 graus pede 1,20 m × 1,20 m; a de 180 graus, 1,50 m × 1,20 m; a de 360 graus, círculo de 1,50 m de diâmetro.",
+      "aula": {
+        "titulo": "Área de manobra",
+        "texto": "**90°:** 1,20 × 1,20 m. **180°:** 1,50 × 1,20 m. **360°:** diâmetro de **1,50 m**. O sanitário acessível precisa do giro completo.",
+        "exemplos": []
+      },
+      "dica": "É o maior dos três valores de manobra.",
+      "dicaBolso": "Giro completo: 1,50 m.",
+      "fonte": "ABNT NBR 9050 (acessibilidade a edificações, mobiliário, espaços e equipamentos urbanos)",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Nas edificações, as portas em rota acessível devem ter vão livre mínimo de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "0,60 m."
+        },
+        {
+          "letra": "B",
+          "texto": "0,70 m."
+        },
+        {
+          "letra": "C",
+          "texto": "1,00 m."
+        },
+        {
+          "letra": "D",
+          "texto": "1,20 m."
+        },
+        {
+          "letra": "E",
+          "texto": "0,80 m."
+        }
+      ],
+      "gabarito": "E",
+      "explicacao": "O vão livre mínimo é de 0,80 m de largura e 2,10 m de altura. Em porta de duas folhas, ao menos uma deve atender a esse vão.",
+      "aula": {
+        "titulo": "Vão de porta",
+        "texto": "**Vão livre** é medido com a porta **aberta**, descontados folha e batente. Por isso, folha de 80 cm **não** garante 80 cm livres; usa-se em geral folha de **90 cm**.",
+        "exemplos": []
+      },
+      "dica": "É igual à largura do módulo de referência.",
+      "dicaBolso": "Porta acessível: 80 cm livres.",
+      "fonte": "ABNT NBR 9050 (acessibilidade a edificações, mobiliário, espaços e equipamentos urbanos)",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Em regra, a inclinação máxima admitida pela NBR 9050 para rampa em edificação nova é de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "5,00%."
+        },
+        {
+          "letra": "B",
+          "texto": "8,33%."
+        },
+        {
+          "letra": "C",
+          "texto": "10,00%."
+        },
+        {
+          "letra": "D",
+          "texto": "12,50%."
+        },
+        {
+          "letra": "E",
+          "texto": "15,00%."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "8,33% corresponde à proporção 1:12. Inclinações entre 6,25% e 8,33% vencem desnível máximo de 0,80 m por segmento. Valores maiores, até 12,5%, só em reformas sem outra solução.",
+      "aula": {
+        "titulo": "Inclinação de rampa",
+        "texto": "**i = h × 100 ÷ c.** Até **5%** é piso inclinado. Até **8,33%** (1:12) é o limite comum. Patamar mínimo de **1,20 m**.",
+        "exemplos": []
+      },
+      "dica": "Equivale a 1 para 12.",
+      "dicaBolso": "Rampa: 1 para 12.",
+      "fonte": "ABNT NBR 9050 (acessibilidade a edificações, mobiliário, espaços e equipamentos urbanos)",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Uma rampa deve vencer desnível de 0,60 m com inclinação de 8%. O comprimento horizontal, sem os patamares, será de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "4,80 m."
+        },
+        {
+          "letra": "B",
+          "texto": "6,00 m."
+        },
+        {
+          "letra": "C",
+          "texto": "7,20 m."
+        },
+        {
+          "letra": "D",
+          "texto": "7,50 m."
+        },
+        {
+          "letra": "E",
+          "texto": "8,00 m."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "c = h × 100 ÷ i = 0,60 × 100 ÷ 8 = 7,50 m.",
+      "aula": {
+        "titulo": "Comprimento da rampa",
+        "texto": "Isole o comprimento: **c = h × 100 ÷ i**. Desnível em metros, inclinação em **%**. Depois some os **patamares**.",
+        "exemplos": []
+      },
+      "dica": "Divida o desnível pela inclinação em decimal.",
+      "dicaBolso": "c = 100h ÷ i.",
+      "fonte": "ABNT NBR 9050 (acessibilidade a edificações, mobiliário, espaços e equipamentos urbanos)",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Os corrimãos de escadas e rampas, segundo a NBR 9050, devem ser instalados em duas alturas, a contar do piso:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "0,70 m e 0,92 m."
+        },
+        {
+          "letra": "B",
+          "texto": "0,50 m e 0,80 m."
+        },
+        {
+          "letra": "C",
+          "texto": "0,80 m e 1,10 m."
+        },
+        {
+          "letra": "D",
+          "texto": "0,90 m e 1,30 m."
+        },
+        {
+          "letra": "E",
+          "texto": "1,00 m e 1,20 m."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "Os corrimãos ficam a 0,92 m e 0,70 m, nos dois lados, contínuos, e avançam ao menos 0,30 m nas extremidades. O guarda-corpo é outra peça.",
+      "aula": {
+        "titulo": "Corrimão",
+        "texto": "**Duas alturas:** 0,92 e 0,70 m, **dos dois lados**, seção de **30 a 45 mm**, afastado **40 mm** da parede e prolongado **30 cm**.",
+        "exemplos": []
+      },
+      "dica": "Uma altura para adultos e outra mais baixa.",
+      "dicaBolso": "Corrimão: 70 e 92.",
+      "fonte": "ABNT NBR 9050 (acessibilidade a edificações, mobiliário, espaços e equipamentos urbanos)",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "O piso tátil de alerta tem a função de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "indicar somente o caminho reto a seguir."
+        },
+        {
+          "letra": "B",
+          "texto": "reduzir o ruído de passos no corredor."
+        },
+        {
+          "letra": "C",
+          "texto": "avisar sobre desnível, obstáculo ou mudança de direção."
+        },
+        {
+          "letra": "D",
+          "texto": "substituir o corrimão nas escadas."
+        },
+        {
+          "letra": "E",
+          "texto": "marcar vaga de estacionamento para idoso."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "O piso de alerta, com relevos em forma de tronco de cone, sinaliza perigo ou decisão. O direcional, com barras paralelas, guia o percurso.",
+      "aula": {
+        "titulo": "Piso tátil",
+        "texto": "**Alerta:** **bolinhas**, pare e preste atenção. **Direcional:** **linhas**, siga em frente. A norma específica é a **NBR 16537**.",
+        "exemplos": []
+      },
+      "dica": "Alerta é aviso de perigo.",
+      "dicaBolso": "Bolinha avisa, linha guia.",
+      "fonte": "ABNT NBR 9050 (acessibilidade a edificações, mobiliário, espaços e equipamentos urbanos) e NBR 16537",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "O BDI, no orçamento de obras públicas, é a taxa que se aplica sobre o custo direto para cobrir:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "somente a compra do material de acabamento."
+        },
+        {
+          "letra": "B",
+          "texto": "o salário dos operários e os encargos sociais."
+        },
+        {
+          "letra": "C",
+          "texto": "o valor do terreno e das desapropriações."
+        },
+        {
+          "letra": "D",
+          "texto": "os equipamentos alugados e o combustível."
+        },
+        {
+          "letra": "E",
+          "texto": "despesas indiretas, tributos e lucro."
+        }
+      ],
+      "gabarito": "E",
+      "explicacao": "O BDI reúne administração central, riscos, seguros, garantias, despesas financeiras, tributos e lucro. Material, mão de obra e equipamentos são custos diretos.",
+      "aula": {
+        "titulo": "BDI",
+        "texto": "**Preço = custo direto × (1 + BDI)**. **IRPJ e CSLL não entram** no BDI de obras públicas, e a **administração local** fica no custo direto (entendimentos do TCU).",
+        "exemplos": []
+      },
+      "dica": "A sigla fala em benefícios e despesas indiretas.",
+      "dicaBolso": "Custo direto fora, indireto e lucro dentro.",
+      "fonte": "Tribunal de Contas da União, Orientações para elaboração de planilhas orçamentárias de obras públicas",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Um serviço tem custo direto de R$ 200.000,00 e BDI de 25%. O preço de venda será de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "R$ 205.000,00."
+        },
+        {
+          "letra": "B",
+          "texto": "R$ 250.000,00."
+        },
+        {
+          "letra": "C",
+          "texto": "R$ 225.000,00."
+        },
+        {
+          "letra": "D",
+          "texto": "R$ 240.000,00."
+        },
+        {
+          "letra": "E",
+          "texto": "R$ 266.666,67."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "200.000 × (1 + 0,25) = 250.000.",
+      "aula": {
+        "titulo": "Aplicar o BDI",
+        "texto": "Multiplique o **custo direto** por **(1 + BDI)**. Para voltar do preço ao custo, **divida** pelo mesmo fator.",
+        "exemplos": []
+      },
+      "dica": "Some 25% ao custo.",
+      "dicaBolso": "Custo × 1,25.",
+      "fonte": "Tribunal de Contas da União, Orientações para elaboração de planilhas orçamentárias de obras públicas",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Nos orçamentos de obras com recursos da União, o sistema de referência de custos da construção civil mantido pela Caixa e pelo IBGE é o:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "SICRO."
+        },
+        {
+          "letra": "B",
+          "texto": "SIASG."
+        },
+        {
+          "letra": "C",
+          "texto": "SICAF."
+        },
+        {
+          "letra": "D",
+          "texto": "SINAPI."
+        },
+        {
+          "letra": "E",
+          "texto": "SIAFI."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "O SINAPI é a referência para edificações e saneamento. O SICRO, do DNIT, é para infraestrutura de transportes. SICAF é cadastro de fornecedores, e SIAFI, administração financeira.",
+      "aula": {
+        "titulo": "SINAPI e SICRO",
+        "texto": "**SINAPI:** **construção civil**. **SICRO:** **rodovias e transportes**. A Lei nº 14.133/2021 (art. 23, § 2º) põe os dois como primeira referência do valor estimado.",
+        "exemplos": []
+      },
+      "dica": "O outro sistema é de rodovias.",
+      "dicaBolso": "SINAPI: prédio. SICRO: estrada.",
+      "fonte": "Lei nº 14.133/2021, art. 23, § 2º (planalto.gov.br); Decreto nº 7.983/2013",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "A composição de custo unitário de um serviço apresenta:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "os insumos e seus coeficientes de consumo por unidade."
+        },
+        {
+          "letra": "B",
+          "texto": "a data de início e fim de cada etapa da obra."
+        },
+        {
+          "letra": "C",
+          "texto": "a planta baixa com as cotas de cada ambiente."
+        },
+        {
+          "letra": "D",
+          "texto": "o valor total do contrato e do seguro da obra."
+        },
+        {
+          "letra": "E",
+          "texto": "a lista de fornecedores habilitados na licitação."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "A composição mostra quanto se gasta de material, mão de obra e equipamento para fazer uma unidade, como 1 m² de alvenaria. O coeficiente multiplicado pelo preço dá o custo.",
+      "aula": {
+        "titulo": "Composição unitária",
+        "texto": "Exemplo para **1 m²**: tijolo (un), argamassa (m³), pedreiro (h), servente (h). **Coeficiente × preço**, somados, dão o **custo unitário**.",
+        "exemplos": []
+      },
+      "dica": "Pense na \"receita\" de 1 m² do serviço.",
+      "dicaBolso": "Insumo × coeficiente × preço.",
+      "fonte": "Tribunal de Contas da União, Orientações para elaboração de planilhas orçamentárias de obras públicas",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Na composição, um pedreiro gasta 0,8 hora por m² de alvenaria. Para 200 m², com dois pedreiros trabalhando 8 horas por dia, o serviço levará:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "5 dias."
+        },
+        {
+          "letra": "B",
+          "texto": "8 dias."
+        },
+        {
+          "letra": "C",
+          "texto": "10 dias."
+        },
+        {
+          "letra": "D",
+          "texto": "16 dias."
+        },
+        {
+          "letra": "E",
+          "texto": "20 dias."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "200 × 0,8 = 160 horas. Dois pedreiros × 8 h = 16 h por dia. 160 ÷ 16 = 10 dias.",
+      "aula": {
+        "titulo": "Duração pelo coeficiente",
+        "texto": "**Horas totais = quantidade × coeficiente**. **Dias = horas totais ÷ (equipe × jornada)**.",
+        "exemplos": []
+      },
+      "dica": "Comece pelo total de horas.",
+      "dicaBolso": "Quantidade × coeficiente ÷ equipe.",
+      "fonte": "PMI, Guia PMBOK; literatura de planejamento de obras",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "A curva ABC de serviços ou insumos de uma obra serve para:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "definir a sequência das atividades no canteiro."
+        },
+        {
+          "letra": "B",
+          "texto": "medir a resistência do concreto por idade."
+        },
+        {
+          "letra": "C",
+          "texto": "calcular a inclinação do telhado."
+        },
+        {
+          "letra": "D",
+          "texto": "classificar o solo pela granulometria."
+        },
+        {
+          "letra": "E",
+          "texto": "identificar os itens de maior peso no custo total."
+        }
+      ],
+      "gabarito": "E",
+      "explicacao": "Os itens são ordenados do maior para o menor custo. O grupo A tem poucos itens que concentram a maior parte do valor e exigem mais controle.",
+      "aula": {
+        "titulo": "Curva ABC",
+        "texto": "**A:** poucos itens, **muito valor** (cerca de 80%). **B:** intermediário. **C:** muitos itens, **pouco valor**. É onde a negociação e a fiscalização devem focar.",
+        "exemplos": []
+      },
+      "dica": "É uma classificação por importância.",
+      "dicaBolso": "A: poucos e caros.",
+      "fonte": "PMI, Guia PMBOK; literatura de planejamento de obras",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "A curva S de uma obra representa:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "a relação entre água e cimento no concreto."
+        },
+        {
+          "letra": "B",
+          "texto": "o avanço físico ou financeiro acumulado ao longo do tempo."
+        },
+        {
+          "letra": "C",
+          "texto": "o fluxo de pessoas dentro do canteiro."
+        },
+        {
+          "letra": "D",
+          "texto": "a tensão e a deformação do aço."
+        },
+        {
+          "letra": "E",
+          "texto": "a variação de temperatura do ambiente."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O avanço começa lento, acelera no meio e desacelera no fim, o que forma um S. Comparar o previsto com o realizado mostra atraso ou adiantamento.",
+      "aula": {
+        "titulo": "Curva S",
+        "texto": "Eixo horizontal: **tempo**. Vertical: **% acumulada**. **Realizado abaixo** do previsto indica **atraso**.",
+        "exemplos": []
+      },
+      "dica": "Os valores são acumulados.",
+      "dicaBolso": "S: acumulado no tempo.",
+      "fonte": "PMI, Guia PMBOK; literatura de planejamento de obras",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "O cronograma físico-financeiro relaciona:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "os cargos da equipe com os salários individuais."
+        },
+        {
+          "letra": "B",
+          "texto": "as cores dos ambientes com os fornecedores."
+        },
+        {
+          "letra": "C",
+          "texto": "os lotes vizinhos com os seus proprietários."
+        },
+        {
+          "letra": "D",
+          "texto": "as etapas da obra com os prazos e os desembolsos."
+        },
+        {
+          "letra": "E",
+          "texto": "as normas técnicas com as datas de publicação."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "Ele mostra quando cada etapa será feita e quanto custará por período. É base para medições, pagamentos e controle de atrasos.",
+      "aula": {
+        "titulo": "Cronograma físico-financeiro",
+        "texto": "**Linhas:** etapas. **Colunas:** meses. **Células:** % e valor. A **medição** paga o que foi **executado**, e não o que estava previsto.",
+        "exemplos": []
+      },
+      "dica": "Junta prazo e dinheiro.",
+      "dicaBolso": "Etapa, prazo e valor.",
+      "fonte": "PMI, Guia PMBOK; literatura de planejamento de obras",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "No método do caminho crítico (CPM), as atividades do caminho crítico são as que:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "têm folga total nula e definem a duração do projeto."
+        },
+        {
+          "letra": "B",
+          "texto": "têm o maior custo e podem ser adiadas sem efeito."
+        },
+        {
+          "letra": "C",
+          "texto": "têm folga maior e podem começar em qualquer data."
+        },
+        {
+          "letra": "D",
+          "texto": "são feitas por empresas terceirizadas da obra."
+        },
+        {
+          "letra": "E",
+          "texto": "oferecem maior risco de acidente aos operários."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "O caminho crítico é a sequência mais longa da rede. Qualquer atraso em uma de suas atividades atrasa a obra, salvo compensação.",
+      "aula": {
+        "titulo": "Caminho crítico",
+        "texto": "**Folga total = 0.** É o caminho **mais longo** em duração. Para encurtar a obra, é preciso encurtar atividades **desse caminho**.",
+        "exemplos": []
+      },
+      "dica": "\"Crítico\" não quer dizer caro.",
+      "dicaBolso": "Crítico: sem folga.",
+      "fonte": "PMI, Guia PMBOK; literatura de planejamento de obras",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "A tecnologia BIM difere do desenho em CAD 2D principalmente porque:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "serve apenas para imprimir as plantas em papel maior."
+        },
+        {
+          "letra": "B",
+          "texto": "dispensa a participação de profissionais habilitados."
+        },
+        {
+          "letra": "C",
+          "texto": "reúne geometria e informações da construção em modelo integrado."
+        },
+        {
+          "letra": "D",
+          "texto": "só permite representar o terreno e a sua vegetação."
+        },
+        {
+          "letra": "E",
+          "texto": "impede alterações no projeto depois do primeiro desenho."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "No BIM, uma parede é um objeto com material, espessura, custo e desempenho. A mudança em uma vista atualiza as demais, e dá para detectar interferências e extrair quantitativos.",
+      "aula": {
+        "titulo": "BIM",
+        "texto": "**Modelagem da Informação da Construção.** Apoia **compatibilização**, **quantitativos**, **planejamento (4D)** e **custos (5D)**. O formato aberto de troca é o **IFC**.",
+        "exemplos": []
+      },
+      "dica": "O I da sigla é de informação.",
+      "dicaBolso": "BIM: modelo com informação.",
+      "fonte": "Lei nº 14.133/2021, art. 19, § 3º (planalto.gov.br); Decreto nº 10.306/2020",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Compatibilizar projetos é:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "copiar o projeto de outra obra para reduzir o prazo."
+        },
+        {
+          "letra": "B",
+          "texto": "reduzir a escala do desenho para caber na folha."
+        },
+        {
+          "letra": "C",
+          "texto": "aprovar o projeto na Prefeitura sem o memorial."
+        },
+        {
+          "letra": "D",
+          "texto": "contratar um único fornecedor para toda a obra."
+        },
+        {
+          "letra": "E",
+          "texto": "sobrepor as disciplinas para eliminar interferências antes da obra."
+        }
+      ],
+      "gabarito": "E",
+      "explicacao": "A compatibilização cruza arquitetura, estrutura e instalações, e evita, por exemplo, tubo passando dentro de viga. Resolver no papel custa menos que na obra.",
+      "aula": {
+        "titulo": "Compatibilização",
+        "texto": "Ordem comum: **arquitetura → estrutura → instalações**. O conflito é registrado e resolvido pelos **autores** dos projetos.",
+        "exemplos": []
+      },
+      "dica": "Um cano atravessando uma viga é o exemplo clássico.",
+      "dicaBolso": "Conflito se resolve no projeto.",
+      "fonte": "PMI, Guia PMBOK; literatura de planejamento de obras",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "O memorial descritivo de uma obra é o documento que:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "apresenta apenas o valor de cada parcela do contrato."
+        },
+        {
+          "letra": "B",
+          "texto": "descreve materiais, técnicas e especificações dos serviços."
+        },
+        {
+          "letra": "C",
+          "texto": "registra a presença diária dos trabalhadores."
+        },
+        {
+          "letra": "D",
+          "texto": "comprova a propriedade do terreno no cartório."
+        },
+        {
+          "letra": "E",
+          "texto": "contém somente fotografias da obra concluída."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O memorial complementa os desenhos: diz o que será usado e como será executado. A ocorrência diária fica no diário de obra.",
+      "aula": {
+        "titulo": "Documentos da obra",
+        "texto": "**Memorial:** materiais e métodos. **Caderno de encargos:** condições e critérios de execução e aceitação. **Diário de obra:** ocorrências. **ART ou RRT:** responsabilidade técnica.",
+        "exemplos": []
+      },
+      "dica": "O nome já fala em descrever.",
+      "dicaBolso": "Memorial descreve, diário registra.",
+      "fonte": "PMI, Guia PMBOK; literatura de planejamento de obras",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "O documento que identifica o responsável técnico por projeto ou obra de arquitetura, registrado no CAU, é:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "a Anotação de Responsabilidade Técnica (ART)."
+        },
+        {
+          "letra": "B",
+          "texto": "o Certificado de Conclusão de Obra (Habite-se)."
+        },
+        {
+          "letra": "C",
+          "texto": "a Certidão de Acervo Municipal (CAM)."
+        },
+        {
+          "letra": "D",
+          "texto": "o Registro de Responsabilidade Técnica (RRT)."
+        },
+        {
+          "letra": "E",
+          "texto": "o Laudo de Vistoria do Corpo de Bombeiros."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "Arquitetos e urbanistas registram RRT no CAU (Lei nº 12.378/2010). Engenheiros registram ART no CREA (Lei nº 6.496/1977).",
+      "aula": {
+        "titulo": "ART e RRT",
+        "texto": "**ART:** engenheiros, **CREA**. **RRT:** arquitetos, **CAU**. O registro é feito em regra **antes ou no início** da atividade.",
+        "exemplos": []
+      },
+      "dica": "Cada conselho tem o seu.",
+      "dicaBolso": "CREA: ART. CAU: RRT.",
+      "fonte": "Lei nº 12.378/2010, art. 45, e Lei nº 6.496/1977 (planalto.gov.br)",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Loteamento, segundo a Lei nº 6.766/1979, é a subdivisão de gleba em lotes para edificação com:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "abertura ou ampliação de vias de circulação."
+        },
+        {
+          "letra": "B",
+          "texto": "aproveitamento integral do sistema viário já existente."
+        },
+        {
+          "letra": "C",
+          "texto": "união de dois ou mais lotes em um só terreno."
+        },
+        {
+          "letra": "D",
+          "texto": "mudança do uso rural, sem criação de lotes."
+        },
+        {
+          "letra": "E",
+          "texto": "construção de um único prédio de apartamentos."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "O loteamento abre novas vias ou logradouros, ou prolonga, modifica ou amplia os existentes. O desmembramento aproveita o sistema viário existente.",
+      "aula": {
+        "titulo": "Loteamento e desmembramento",
+        "texto": "**Loteamento:** **cria ou altera ruas**. **Desmembramento:** usa as ruas **que já existem**. **Remembramento:** junta lotes.",
+        "exemplos": []
+      },
+      "dica": "Procure a criação de ruas.",
+      "dicaBolso": "Rua nova: loteamento.",
+      "fonte": "Lei nº 6.766/1979, art. 2º, § 1º (planalto.gov.br)",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Salvo legislação estadual ou municipal mais exigente e casos de urbanização específica ou de interesse social, o lote deve ter, no mínimo:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "100 m² de área e 4 m de frente."
+        },
+        {
+          "letra": "B",
+          "texto": "150 m² de área e 6 m de frente."
+        },
+        {
+          "letra": "C",
+          "texto": "125 m² de área e 5 m de frente."
+        },
+        {
+          "letra": "D",
+          "texto": "200 m² de área e 8 m de frente."
+        },
+        {
+          "letra": "E",
+          "texto": "360 m² de área e 12 m de frente."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "É o que fixa o art. 4º, II, da Lei nº 6.766/1979. O Município pode exigir mais na sua lei de zoneamento.",
+      "aula": {
+        "titulo": "Lote mínimo",
+        "texto": "Lei federal: **125 m²** e **frente de 5 m**. A lei local costuma ser **mais exigente**. A exceção vale para **urbanização específica** ou **conjuntos de interesse social**.",
+        "exemplos": []
+      },
+      "dica": "São os menores números que a lei federal aceita em regra.",
+      "dicaBolso": "Lote: 125 m² e 5 m.",
+      "fonte": "Lei nº 6.766/1979, art. 4º, II (planalto.gov.br)",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Não é permitido, em regra, o parcelamento do solo em terrenos com declividade igual ou superior a:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "10%."
+        },
+        {
+          "letra": "B",
+          "texto": "15%."
+        },
+        {
+          "letra": "C",
+          "texto": "20%."
+        },
+        {
+          "letra": "D",
+          "texto": "45%."
+        },
+        {
+          "letra": "E",
+          "texto": "30%."
+        }
+      ],
+      "gabarito": "E",
+      "explicacao": "O art. 3º, parágrafo único, III, proíbe o parcelamento em declividade igual ou superior a 30%, salvo se atendidas exigências específicas das autoridades competentes.",
+      "aula": {
+        "titulo": "Onde não se pode lotear",
+        "texto": "Proibido em: áreas **alagadiças** sem escoamento, aterro com material **nocivo** não saneado, declividade **≥ 30%**, condições **geológicas** ruins, **preservação ecológica** e **poluição** excessiva.",
+        "exemplos": []
+      },
+      "dica": "É um terreno muito inclinado, com 30 m de subida em 100 m.",
+      "dicaBolso": "30% de rampa: não se loteia.",
+      "fonte": "Lei nº 6.766/1979, art. 3º, parágrafo único (planalto.gov.br)",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "O instrumento básico da política de desenvolvimento e expansão urbana, obrigatório para cidades com mais de vinte mil habitantes, é:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "o código tributário."
+        },
+        {
+          "letra": "B",
+          "texto": "o plano diretor."
+        },
+        {
+          "letra": "C",
+          "texto": "o plano plurianual."
+        },
+        {
+          "letra": "D",
+          "texto": "o código sanitário."
+        },
+        {
+          "letra": "E",
+          "texto": "o regimento interno da Câmara."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "Está no art. 182, § 1º, da Constituição e no Estatuto da Cidade. O plano é aprovado por lei municipal e revisto, pelo menos, a cada dez anos.",
+      "aula": {
+        "titulo": "Plano diretor",
+        "texto": "**Mais de 20 mil habitantes:** obrigatório. **Revisão:** a cada **10 anos**. Define a **função social** da propriedade urbana. Abrange o território do **Município como um todo**.",
+        "exemplos": []
+      },
+      "dica": "É o plano que orienta o crescimento da cidade.",
+      "dicaBolso": "20 mil habitantes, 10 anos.",
+      "fonte": "Constituição Federal, art. 182, § 1º, e Lei nº 10.257/2001, arts. 39 a 41 (planalto.gov.br)",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "O coeficiente de aproveitamento de um terreno é a relação entre:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "a área ocupada no térreo e a área permeável."
+        },
+        {
+          "letra": "B",
+          "texto": "a altura do prédio e a largura da rua."
+        },
+        {
+          "letra": "C",
+          "texto": "a testada do lote e a sua profundidade."
+        },
+        {
+          "letra": "D",
+          "texto": "a área edificável e a área do terreno."
+        },
+        {
+          "letra": "E",
+          "texto": "a área permeável e a área do terreno."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "Com coeficiente 2, um lote de 300 m² pode ter 600 m² construídos. A projeção no solo é tratada pela taxa de ocupação.",
+      "aula": {
+        "titulo": "Índices urbanísticos",
+        "texto": "**CA:** quanto se **constrói** no total. **TO:** quanto se **ocupa** no chão (projeção). **TP:** quanto fica **permeável**.",
+        "exemplos": []
+      },
+      "dica": "É ele que diz quantas vezes a área do lote pode ser construída.",
+      "dicaBolso": "CA soma os andares; TO olha o chão.",
+      "fonte": "Lei nº 10.257/2001, art. 28, § 1º (planalto.gov.br)",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Um lote de 400 m² tem taxa de ocupação máxima de 50% e coeficiente de aproveitamento 1,5. A projeção máxima e a área máxima construída são, respectivamente:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "200 m² e 600 m²."
+        },
+        {
+          "letra": "B",
+          "texto": "200 m² e 400 m²."
+        },
+        {
+          "letra": "C",
+          "texto": "300 m² e 600 m²."
+        },
+        {
+          "letra": "D",
+          "texto": "600 m² e 200 m²."
+        },
+        {
+          "letra": "E",
+          "texto": "250 m² e 550 m²."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "Projeção: 400 × 0,50 = 200 m². Área total: 400 × 1,5 = 600 m². Seriam, por exemplo, três pavimentos de 200 m².",
+      "aula": {
+        "titulo": "Calcular os índices",
+        "texto": "**TO × lote = projeção**. **CA × lote = área total**. Dividindo a área total pela projeção, acha-se o **número de pavimentos** cheios.",
+        "exemplos": []
+      },
+      "dica": "Faça duas multiplicações.",
+      "dicaBolso": "TO no chão, CA no total.",
+      "fonte": "Legislação urbanística: índices de uso e ocupação do solo",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "A sapata isolada é indicada quando:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "o solo superficial é mole até grande profundidade."
+        },
+        {
+          "letra": "B",
+          "texto": "a carga precisa ser levada a 20 m de profundidade."
+        },
+        {
+          "letra": "C",
+          "texto": "há solo resistente em pequena profundidade."
+        },
+        {
+          "letra": "D",
+          "texto": "o lençol freático impede qualquer escavação."
+        },
+        {
+          "letra": "E",
+          "texto": "o terreno é formado por aterro recente sem controle."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "A fundação rasa transfere a carga pela base, e por isso precisa de solo firme próximo da superfície. Nos outros casos, avalia-se fundação profunda ou melhoria do solo.",
+      "aula": {
+        "titulo": "Escolher a fundação",
+        "texto": "Decide-se pela **sondagem**, pela **carga** e pelos **vizinhos**. Solo firme **raso**: sapata, bloco ou radier. Firme só **no fundo**: estaca ou tubulão.",
+        "exemplos": []
+      },
+      "dica": "A sapata é uma fundação rasa.",
+      "dicaBolso": "Solo bom em cima: sapata.",
+      "fonte": "ABNT NBR 6122 (projeto e execução de fundações)",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "O ensaio SPT, feito na sondagem de simples reconhecimento, fornece:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "a resistência do concreto aos 28 dias de idade."
+        },
+        {
+          "letra": "B",
+          "texto": "a umidade relativa do ar e a direção do vento."
+        },
+        {
+          "letra": "C",
+          "texto": "o teor de cimento e a cor da argamassa."
+        },
+        {
+          "letra": "D",
+          "texto": "a tensão de escoamento das barras de aço."
+        },
+        {
+          "letra": "E",
+          "texto": "o tipo de solo, o nível da água e o índice de resistência N."
+        }
+      ],
+      "gabarito": "E",
+      "explicacao": "O N é o número de golpes de um martelo de 65 kg, caindo de 75 cm, para cravar os últimos 30 cm do amostrador. É a base mais comum do projeto de fundações.",
+      "aula": {
+        "titulo": "SPT",
+        "texto": "Crava-se **45 cm** em três trechos de 15; o **N** soma os golpes dos **dois últimos**. **N alto:** solo resistente. **N baixo:** solo mole ou fofo.",
+        "exemplos": []
+      },
+      "dica": "É um ensaio de solo.",
+      "dicaBolso": "SPT: golpes nos 30 cm finais.",
+      "fonte": "ABNT NBR 6484 (sondagem de simples reconhecimento com SPT)",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "A classe C25 de um concreto indica:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "consumo de 25 sacos de cimento por m³."
+        },
+        {
+          "letra": "B",
+          "texto": "resistência característica à compressão de 25 MPa."
+        },
+        {
+          "letra": "C",
+          "texto": "abatimento de 25 cm no tronco de cone."
+        },
+        {
+          "letra": "D",
+          "texto": "idade mínima de 25 dias para a desforma."
+        },
+        {
+          "letra": "E",
+          "texto": "cobrimento mínimo de 25 mm das armaduras."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O número é o fck, em megapascals, em regra aos 28 dias. Fck é o valor com 95% de probabilidade de ser ultrapassado.",
+      "aula": {
+        "titulo": "Classes de concreto",
+        "texto": "**C25 = fck 25 MPa.** Grupo I: **C20 a C50**. Grupo II: **C55 a C90**. Classe estrutural mínima para concreto armado: **C20**, conforme a agressividade do ambiente.",
+        "exemplos": []
+      },
+      "dica": "C de concreto, número de MPa.",
+      "dicaBolso": "C25: 25 MPa.",
+      "fonte": "ABNT NBR 6118 (projeto de estruturas de concreto) e NBR 8953",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "A relação água/cimento do concreto, quando aumenta sem outra correção, provoca:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "aumento da resistência e da durabilidade."
+        },
+        {
+          "letra": "B",
+          "texto": "aumento da resistência e redução do abatimento."
+        },
+        {
+          "letra": "C",
+          "texto": "redução da porosidade e maior proteção do aço."
+        },
+        {
+          "letra": "D",
+          "texto": "redução da resistência e aumento da porosidade."
+        },
+        {
+          "letra": "E",
+          "texto": "nenhuma mudança, desde que o cimento seja novo."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "A água que não reage evapora e deixa poros. Isso reduz a resistência e facilita a entrada de agentes que corroem a armadura. É a base da lei de Abrams.",
+      "aula": {
+        "titulo": "Relação água/cimento",
+        "texto": "**a/c = massa de água ÷ massa de cimento**. **Menor a/c:** mais resistência e durabilidade. Para dar fluidez sem mais água, usa-se **aditivo plastificante**.",
+        "exemplos": []
+      },
+      "dica": "Mais água, mais poros.",
+      "dicaBolso": "a/c sobe, resistência desce.",
+      "fonte": "ABNT NBR 6118 (projeto de estruturas de concreto)",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Na NBR 6118, o cobrimento das armaduras é definido em função, principalmente:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "da classe de agressividade ambiental."
+        },
+        {
+          "letra": "B",
+          "texto": "da cor escolhida para a fachada."
+        },
+        {
+          "letra": "C",
+          "texto": "do prazo do contrato da obra."
+        },
+        {
+          "letra": "D",
+          "texto": "do número de moradores do prédio."
+        },
+        {
+          "letra": "E",
+          "texto": "do preço do aço no mercado."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "A classe vai de I (fraca) a IV (muito forte) e define a/c máxima, classe mínima do concreto e cobrimento nominal. Em área marinha, o cobrimento é maior que em área rural.",
+      "aula": {
+        "titulo": "Durabilidade",
+        "texto": "**I:** rural ou submersa. **II:** urbana. **III:** marinha ou industrial. **IV:** respingos de maré ou indústria química agressiva. Quanto maior, **mais cobrimento**.",
+        "exemplos": []
+      },
+      "dica": "É preciso proteger o aço do ambiente.",
+      "dicaBolso": "Ambiente agressivo, cobrimento maior.",
+      "fonte": "ABNT NBR 6118 (projeto de estruturas de concreto)",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Em uma viga biapoiada com carga vertical para baixo, a armadura longitudinal principal, no meio do vão, fica:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "na face superior."
+        },
+        {
+          "letra": "B",
+          "texto": "no eixo da seção."
+        },
+        {
+          "letra": "C",
+          "texto": "na face inferior."
+        },
+        {
+          "letra": "D",
+          "texto": "somente nas laterais."
+        },
+        {
+          "letra": "E",
+          "texto": "fora da seção de concreto."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "O momento positivo traciona a face inferior, e o concreto resiste pouco à tração. Nos balanços e apoios contínuos, o momento é negativo, e o aço vai em cima.",
+      "aula": {
+        "titulo": "Onde vai o aço",
+        "texto": "**Vão:** tração **embaixo**. **Balanço e apoio contínuo:** tração **em cima**. Estribos: **cortante**, mais próximos perto dos apoios.",
+        "exemplos": []
+      },
+      "dica": "Qual lado estica quando a viga desce no meio?",
+      "dicaBolso": "Vão embaixo, balanço em cima.",
+      "fonte": "ABNT NBR 6118 (projeto de estruturas de concreto)",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Uma viga biapoiada de 6 m recebe carga uniforme de 10 kN/m. O momento fletor máximo é de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "30 kN·m."
+        },
+        {
+          "letra": "B",
+          "texto": "60 kN·m."
+        },
+        {
+          "letra": "C",
+          "texto": "90 kN·m."
+        },
+        {
+          "letra": "D",
+          "texto": "360 kN·m."
+        },
+        {
+          "letra": "E",
+          "texto": "45 kN·m."
+        }
+      ],
+      "gabarito": "E",
+      "explicacao": "M = q·L² ÷ 8 = 10 × 36 ÷ 8 = 45 kN·m, no meio do vão. As reações são de 30 kN em cada apoio.",
+      "aula": {
+        "titulo": "Momento na viga biapoiada",
+        "texto": "**Carga uniforme:** M = qL²/8 e R = qL/2. **Carga concentrada no meio:** M = PL/4. **Balanço com carga uniforme:** M = qL²/2.",
+        "exemplos": []
+      },
+      "dica": "Use qL² sobre 8.",
+      "dicaBolso": "qL² sobre 8.",
+      "fonte": "Resistência dos materiais: vigas isostáticas",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Na NBR 6120, o peso próprio dos elementos e das paredes fixas é classificado como ação:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "variável."
+        },
+        {
+          "letra": "B",
+          "texto": "permanente."
+        },
+        {
+          "letra": "C",
+          "texto": "excepcional."
+        },
+        {
+          "letra": "D",
+          "texto": "acidental de curta duração."
+        },
+        {
+          "letra": "E",
+          "texto": "dinâmica de impacto."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "As ações permanentes têm valor praticamente constante durante a vida da construção. Pessoas, móveis e veículos são cargas variáveis; explosões e colisões, excepcionais.",
+      "aula": {
+        "titulo": "Tipos de carga",
+        "texto": "**Permanente:** peso próprio, revestimento, parede. **Variável:** **uso** (pessoas, móveis), vento. **Excepcional:** explosão, choque. Concreto armado: **25 kN/m³**.",
+        "exemplos": []
+      },
+      "dica": "Ela está sempre lá.",
+      "dicaBolso": "Peso próprio não sai: permanente.",
+      "fonte": "ABNT NBR 6120 (ações para o cálculo de estruturas de edificações)",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "O peso específico do concreto armado adotado nos projetos é de 25 kN/m³. Uma laje maciça de 12 cm tem peso próprio de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "0,3 kN/m²."
+        },
+        {
+          "letra": "B",
+          "texto": "2,1 kN/m²."
+        },
+        {
+          "letra": "C",
+          "texto": "12,0 kN/m²."
+        },
+        {
+          "letra": "D",
+          "texto": "3,0 kN/m²."
+        },
+        {
+          "letra": "E",
+          "texto": "30,0 kN/m²."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "0,12 m × 25 kN/m³ = 3,0 kN/m².",
+      "aula": {
+        "titulo": "Peso da laje",
+        "texto": "**Espessura (m) × 25** = peso em **kN/m²**. Some **revestimento** e **carga de uso** para obter a carga total.",
+        "exemplos": []
+      },
+      "dica": "Passe a espessura para metros.",
+      "dicaBolso": "Espessura × 25.",
+      "fonte": "ABNT NBR 6120 (ações para o cálculo de estruturas de edificações)",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Uma vantagem da estrutura metálica em relação à de concreto moldado no local é:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "menor peso próprio e montagem mais rápida."
+        },
+        {
+          "letra": "B",
+          "texto": "dispensa de proteção contra incêndio e corrosão."
+        },
+        {
+          "letra": "C",
+          "texto": "impossibilidade de deformação sob carga."
+        },
+        {
+          "letra": "D",
+          "texto": "ausência de necessidade de projeto estrutural."
+        },
+        {
+          "letra": "E",
+          "texto": "maior massa, que facilita a fundação."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "O aço tem alta relação entre resistência e peso, e as peças chegam prontas. Em compensação, exige proteção contra corrosão e calor, porque perde resistência em altas temperaturas.",
+      "aula": {
+        "titulo": "Sistemas estruturais",
+        "texto": "**Aço:** leve e rápido, pede **proteção** ao fogo e à corrosão. **Concreto:** resistente ao fogo, **pesado**. **Madeira:** renovável e leve, pede **tratamento** e proteção da umidade.",
+        "exemplos": []
+      },
+      "dica": "A opção certa cita só qualidades reais.",
+      "dicaBolso": "Aço: leve e rápido, mas protegido.",
+      "fonte": "ABNT NBR 8800 (estruturas de aço)",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "A madeira usada em estruturas resiste mais aos esforços aplicados:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "na direção perpendicular às fibras."
+        },
+        {
+          "letra": "B",
+          "texto": "igualmente em todas as direções."
+        },
+        {
+          "letra": "C",
+          "texto": "na direção paralela às fibras."
+        },
+        {
+          "letra": "D",
+          "texto": "somente quando está encharcada."
+        },
+        {
+          "letra": "E",
+          "texto": "apenas na direção dos nós."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "A madeira é anisotrópica: suas propriedades mudam conforme a direção. Resiste bem no sentido das fibras e pouco na perpendicular. Umidade alta e nós reduzem a resistência.",
+      "aula": {
+        "titulo": "Madeira estrutural",
+        "texto": "**Anisotropia:** direção **importa**. **Paralela às fibras:** forte. A resistência de referência é dada para umidade de **12%**. Trate contra **fungos e cupins**.",
+        "exemplos": []
+      },
+      "dica": "Pense em rachar lenha: ela abre ao longo das fibras.",
+      "dicaBolso": "Madeira é forte ao longo das fibras.",
+      "fonte": "ABNT NBR 7190 (projeto de estruturas de madeira)",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Fissuras inclinadas a cerca de 45 graus nas paredes, junto a portas e janelas, com aumento progressivo, sugerem:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "excesso de iluminação natural."
+        },
+        {
+          "letra": "B",
+          "texto": "retração da tinta de acabamento."
+        },
+        {
+          "letra": "C",
+          "texto": "falta de ventilação cruzada."
+        },
+        {
+          "letra": "D",
+          "texto": "sobra de cobrimento na laje."
+        },
+        {
+          "letra": "E",
+          "texto": "recalque diferencial das fundações."
+        }
+      ],
+      "gabarito": "E",
+      "explicacao": "O afundamento desigual distorce a alvenaria e gera tração diagonal. Monitoram-se as fissuras e investigam-se solo, vazamentos e escavações vizinhas.",
+      "aula": {
+        "titulo": "Patologia: ler a fissura",
+        "texto": "**Inclinada 45°:** recalque. **Horizontal no topo da parede:** movimentação **térmica** da laje. **Mapeada:** **retração** da argamassa. **Ao longo da armadura:** **corrosão**.",
+        "exemplos": []
+      },
+      "dica": "A forma da fissura conta a causa.",
+      "dicaBolso": "45° crescendo: fundação.",
+      "fonte": "Literatura de patologia das construções",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "A carbonatação do concreto favorece a corrosão das armaduras porque:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "aumenta o pH e dissolve o cimento da pasta."
+        },
+        {
+          "letra": "B",
+          "texto": "reduz o pH e desfaz a camada que protege o aço."
+        },
+        {
+          "letra": "C",
+          "texto": "aumenta a espessura de cobrimento das barras."
+        },
+        {
+          "letra": "D",
+          "texto": "transforma o aço em material não metálico."
+        },
+        {
+          "letra": "E",
+          "texto": "elimina toda a umidade do interior da peça."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O gás carbônico reage com o hidróxido de cálcio e baixa o pH de cerca de 12,5 para menos de 9. O aço perde a película passivadora e, com umidade e oxigênio, enferruja.",
+      "aula": {
+        "titulo": "Carbonatação",
+        "texto": "A frente avança **da superfície para dentro**. Teste: **fenolftaleína**; a área **incolor** está carbonatada. Defesa: **a/c baixa**, **cobrimento** e **cura**.",
+        "exemplos": []
+      },
+      "dica": "O concreto protege o aço por ser alcalino.",
+      "dicaBolso": "CO₂ entra, pH cai, aço enferruja.",
+      "fonte": "Literatura de patologia do concreto armado",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "A NBR 15575 trata:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "do cálculo de pontes e de viadutos ferroviários."
+        },
+        {
+          "letra": "B",
+          "texto": "da representação gráfica de projetos mecânicos."
+        },
+        {
+          "letra": "C",
+          "texto": "da licitação e da contratação de obras públicas."
+        },
+        {
+          "letra": "D",
+          "texto": "do desempenho das edificações habitacionais, com foco no usuário."
+        },
+        {
+          "letra": "E",
+          "texto": "da sinalização viária em rodovias federais."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "A norma define requisitos e critérios de segurança, habitabilidade e sustentabilidade, com níveis mínimo, intermediário e superior e vida útil de projeto.",
+      "aula": {
+        "titulo": "Norma de desempenho",
+        "texto": "Em **seis partes**: gerais, estrutura, pisos, vedações, coberturas e sistemas **hidrossanitários**. **Mínimo** é **obrigatório**. **Vida útil de projeto** da estrutura: **50 anos ou mais**.",
+        "exemplos": []
+      },
+      "dica": "Pergunta como o prédio se comporta em uso.",
+      "dicaBolso": "15575: desempenho.",
+      "fonte": "ABNT NBR 15575 (desempenho de edificações habitacionais)",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Na ventilação cruzada, estratégia de conforto térmico, as aberturas são posicionadas:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "em paredes opostas ou adjacentes, para o ar atravessar."
+        },
+        {
+          "letra": "B",
+          "texto": "todas na mesma parede e na mesma altura."
+        },
+        {
+          "letra": "C",
+          "texto": "somente no teto, sem nenhuma entrada de ar."
+        },
+        {
+          "letra": "D",
+          "texto": "apenas voltadas para o interior do prédio."
+        },
+        {
+          "letra": "E",
+          "texto": "em uma única parede sem contato com o exterior."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "A diferença de pressão entre a fachada que recebe o vento e a oposta move o ar pelo ambiente. A posição deve considerar os ventos dominantes.",
+      "aula": {
+        "titulo": "Ventilação natural",
+        "texto": "**Cruzada:** entra por um lado e sai por outro. **Efeito chaminé:** ar quente **sobe** e sai por cima. Ajuda no **conforto**, na **economia** e na **salubridade**.",
+        "exemplos": []
+      },
+      "dica": "O ar precisa de entrada e saída.",
+      "dicaBolso": "Entra de um lado, sai do outro.",
+      "fonte": "ABNT NBR 15220 (desempenho térmico de edificações)",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "No Sul do Brasil, a fachada que recebe mais sol durante o inverno é a:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "sul."
+        },
+        {
+          "letra": "B",
+          "texto": "leste."
+        },
+        {
+          "letra": "C",
+          "texto": "norte."
+        },
+        {
+          "letra": "D",
+          "texto": "oeste."
+        },
+        {
+          "letra": "E",
+          "texto": "sudeste."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "Ao sul do Trópico de Capricórnio, o sol do meio-dia está sempre ao norte e fica baixo no inverno, o que aquece a fachada norte. A sul quase não recebe sol nessa estação.",
+      "aula": {
+        "titulo": "Orientação solar",
+        "texto": "**Norte:** sol de **inverno**, fácil de proteger com **brise horizontal** no verão. **Leste:** manhã. **Oeste:** tarde, **quente**. **Sul:** pouco sol, luz difusa.",
+        "exemplos": []
+      },
+      "dica": "No sul do Brasil, o sol passa pelo lado norte.",
+      "dicaBolso": "Norte aquece no inverno.",
+      "fonte": "Arquitetura bioclimática: geometria solar",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "No sistema de esgoto predial, o desconector, como o sifão, tem a função de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "aumentar a pressão da água nos chuveiros."
+        },
+        {
+          "letra": "B",
+          "texto": "separar a água quente da água fria."
+        },
+        {
+          "letra": "C",
+          "texto": "filtrar a água da chuva para reúso."
+        },
+        {
+          "letra": "D",
+          "texto": "medir o consumo de água da residência."
+        },
+        {
+          "letra": "E",
+          "texto": "impedir a passagem de gases da rede para o ambiente."
+        }
+      ],
+      "gabarito": "E",
+      "explicacao": "O fecho hídrico, a camada de água retida no sifão, veda os gases. A ventilação da rede protege esse fecho contra a sucção.",
+      "aula": {
+        "titulo": "Desconector",
+        "texto": "**Fecho hídrico** mínimo de **50 mm**. **Tubo ventilador** evita que a água do sifão seja **aspirada**. Ralo que fede: fecho **seco** ou sem ventilação.",
+        "exemplos": []
+      },
+      "dica": "A água parada no sifão é a barreira.",
+      "dicaBolso": "Sifão segura o cheiro.",
+      "fonte": "ABNT NBR 8160 (sistemas prediais de esgoto sanitário)",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "O reservatório superior de água fria de um edifício permite, principalmente:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "tratar o esgoto antes do lançamento na rede."
+        },
+        {
+          "letra": "B",
+          "texto": "abastecer os pontos por gravidade e garantir reserva."
+        },
+        {
+          "letra": "C",
+          "texto": "captar a água da chuva para o combate a pragas."
+        },
+        {
+          "letra": "D",
+          "texto": "eliminar a necessidade de registros e válvulas."
+        },
+        {
+          "letra": "E",
+          "texto": "aquecer a água sem consumo de energia."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "A altura gera a pressão nos pontos de uso, e o volume cobre a falta de abastecimento. A NBR 5626 recomenda reserva mínima correspondente a um dia de consumo.",
+      "aula": {
+        "titulo": "Água fria predial",
+        "texto": "Pressão: cada **10 m** de altura dá cerca de **100 kPa** (10 mca). Pressão **estática máxima** de **400 kPa** nos pontos. Acima disso, usa-se **válvula redutora**.",
+        "exemplos": []
+      },
+      "dica": "A água desce sozinha.",
+      "dicaBolso": "Altura vira pressão.",
+      "fonte": "ABNT NBR 5626 (sistemas prediais de água fria e quente)",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "No dimensionamento da drenagem urbana pelo método racional, a vazão de pico depende do coeficiente de escoamento, da intensidade da chuva e:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "do número de veículos na via."
+        },
+        {
+          "letra": "B",
+          "texto": "do tipo de iluminação pública."
+        },
+        {
+          "letra": "C",
+          "texto": "da população de cada domicílio."
+        },
+        {
+          "letra": "D",
+          "texto": "da área da bacia de contribuição."
+        },
+        {
+          "letra": "E",
+          "texto": "do preço da tubulação de concreto."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "Q = C × i × A. O coeficiente C cresce com a impermeabilização: por isso o asfalto e os telhados aumentam as enchentes.",
+      "aula": {
+        "titulo": "Método racional",
+        "texto": "**Q = C·i·A**, para bacias **pequenas**. **C alto:** superfície **impermeável**. Com i em mm/h e A em km², usa-se **Q = 0,278·C·i·A** (m³/s).",
+        "exemplos": []
+      },
+      "dica": "Quanto maior a superfície que recebe chuva, mais água.",
+      "dicaBolso": "C, i e A.",
+      "fonte": "Hidrologia aplicada: método racional",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "São exemplos de drenagem urbana sustentável:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "jardins de chuva, pisos permeáveis e bacias de detenção."
+        },
+        {
+          "letra": "B",
+          "texto": "canalização de todos os rios e asfaltamento das margens."
+        },
+        {
+          "letra": "C",
+          "texto": "ligação da água da chuva à rede de esgoto sanitário."
+        },
+        {
+          "letra": "D",
+          "texto": "aterramento das várzeas e retirada da vegetação."
+        },
+        {
+          "letra": "E",
+          "texto": "impermeabilização total dos lotes e das calçadas."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "Essas soluções retêm, infiltram e retardam o escoamento, o que reduz o pico da enchente. As demais aceleram a água ou poluem.",
+      "aula": {
+        "titulo": "Drenagem sustentável",
+        "texto": "**Infiltrar**, **reter** e **retardar** a água perto de onde ela cai. **Detenção:** seca fora da chuva. **Retenção:** mantém lâmina de água.",
+        "exemplos": []
+      },
+      "dica": "A água precisa de tempo e solo.",
+      "dicaBolso": "Segura, infiltra, solta devagar.",
+      "fonte": "Manual de drenagem urbana; infraestrutura verde",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Na sequência do projeto de arquitetura, a etapa que contém os desenhos necessários à aprovação pelos órgãos competentes é o:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "estudo de viabilidade."
+        },
+        {
+          "letra": "B",
+          "texto": "levantamento de dados."
+        },
+        {
+          "letra": "C",
+          "texto": "projeto legal."
+        },
+        {
+          "letra": "D",
+          "texto": "projeto executivo."
+        },
+        {
+          "letra": "E",
+          "texto": "programa de necessidades."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "O projeto legal reúne o que a legislação municipal e demais órgãos exigem. O projeto executivo traz os detalhes completos para a construção.",
+      "aula": {
+        "titulo": "Etapas do projeto",
+        "texto": "**Levantamento e programa → viabilidade → estudo preliminar → anteprojeto → projeto legal → projeto executivo**. O **as built** registra como a obra **ficou**.",
+        "exemplos": []
+      },
+      "dica": "Legal lembra lei e aprovação.",
+      "dicaBolso": "Legal aprova, executivo constrói.",
+      "fonte": "ABNT NBR 16636 (elaboração de projetos de edificações)",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Na Lei nº 14.133/2021, o conjunto de elementos suficientes para definir e dimensionar a obra, com base em estudos técnicos preliminares, que permite avaliar o custo e definir métodos e prazo, é o:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "anteprojeto."
+        },
+        {
+          "letra": "B",
+          "texto": "projeto executivo."
+        },
+        {
+          "letra": "C",
+          "texto": "termo de recebimento."
+        },
+        {
+          "letra": "D",
+          "texto": "plano de contratações anual."
+        },
+        {
+          "letra": "E",
+          "texto": "projeto básico."
+        }
+      ],
+      "gabarito": "E",
+      "explicacao": "É a definição do art. 6º, XXV. O anteprojeto subsidia o projeto básico na contratação integrada, e o projeto executivo detalha a execução completa.",
+      "aula": {
+        "titulo": "Projetos na Lei de Licitações",
+        "texto": "**Estudo técnico preliminar → anteprojeto → projeto básico → projeto executivo.** Na **contratação integrada**, o contratado faz os dois últimos; na **semi-integrada**, só o **executivo**.",
+        "exemplos": []
+      },
+      "dica": "É o que permite licitar com custo definido.",
+      "dicaBolso": "Básico define, executivo detalha.",
+      "fonte": "Lei nº 14.133/2021, art. 6º, XXIV a XXVI, XXXII e XXXIII (planalto.gov.br)",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Na empreitada por preço unitário, o contratado recebe conforme:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "um valor fixo e total, sem medição dos serviços."
+        },
+        {
+          "letra": "B",
+          "texto": "as unidades efetivamente executadas e medidas."
+        },
+        {
+          "letra": "C",
+          "texto": "o número de dias corridos no calendário."
+        },
+        {
+          "letra": "D",
+          "texto": "o lucro obtido pela administração com a obra."
+        },
+        {
+          "letra": "E",
+          "texto": "a quantidade de trabalhadores registrados."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O preço é certo por unidade. É adequada quando há incerteza nas quantidades, como em terraplenagem e fundações. No preço global, o valor total é certo.",
+      "aula": {
+        "titulo": "Regimes de execução",
+        "texto": "**Preço unitário:** paga por **unidade medida**. **Preço global:** **valor total** certo. **Integral:** obra **pronta para operar**. **Tarefa:** pequenos trabalhos.",
+        "exemplos": []
+      },
+      "dica": "A palavra \"unitário\" responde.",
+      "dicaBolso": "Unitário mede, global fecha.",
+      "fonte": "Lei nº 14.133/2021, art. 6º, XXVIII a XXXI (planalto.gov.br)",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Na Lei nº 14.133/2021, o contrato para reforma de edifício pode ter acréscimo de até:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "10% do valor inicial atualizado."
+        },
+        {
+          "letra": "B",
+          "texto": "25% do valor inicial atualizado."
+        },
+        {
+          "letra": "C",
+          "texto": "75% do valor inicial atualizado."
+        },
+        {
+          "letra": "D",
+          "texto": "50% do valor inicial atualizado."
+        },
+        {
+          "letra": "E",
+          "texto": "100% do valor inicial atualizado."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "O art. 125 obriga o contratado a aceitar acréscimos ou supressões de até 25% e, na reforma de edifício ou de equipamento, acréscimos de até 50%.",
+      "aula": {
+        "titulo": "Limites de alteração",
+        "texto": "**Obras, serviços e compras:** ± **25%**. **Reforma** de edifício ou equipamento: acréscimo de até **50%**; a **supressão** continua em **25%**.",
+        "exemplos": []
+      },
+      "dica": "A reforma tem o dobro do limite geral.",
+      "dicaBolso": "Obra 25, reforma 50.",
+      "fonte": "Lei nº 14.133/2021, art. 125 (planalto.gov.br)",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "A NR-18 exige que o canteiro de obras tenha:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Programa de Gerenciamento de Riscos com as medidas de prevenção."
+        },
+        {
+          "letra": "B",
+          "texto": "seguro de vida em nome do engenheiro da obra."
+        },
+        {
+          "letra": "C",
+          "texto": "autorização da Câmara de Vereadores para o início."
+        },
+        {
+          "letra": "D",
+          "texto": "piscina para combate a incêndio de grande porte."
+        },
+        {
+          "letra": "E",
+          "texto": "sala de aula com capacidade para cem pessoas."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "O PGR da obra, elaborado por profissional habilitado em segurança do trabalho, contém projetos da área de vivência, elétrico, de proteções coletivas e de proteção contra quedas, quando aplicável.",
+      "aula": {
+        "titulo": "PGR na obra",
+        "texto": "O **PGR** substituiu o antigo **PCMAT**. Em obras de até **7 m** de altura e no máximo **10 trabalhadores**, pode ser feito por **profissional qualificado** em segurança.",
+        "exemplos": []
+      },
+      "dica": "É o plano de prevenção da obra.",
+      "dicaBolso": "PGR no lugar do PCMAT.",
+      "fonte": "NR-18, item 18.4",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "A impermeabilização rígida é mais adequada para:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "lajes expostas ao sol, com grande variação térmica."
+        },
+        {
+          "letra": "B",
+          "texto": "juntas de dilatação de pontes e de viadutos."
+        },
+        {
+          "letra": "C",
+          "texto": "elementos com pouca movimentação, como baldrames e subsolos."
+        },
+        {
+          "letra": "D",
+          "texto": "coberturas metálicas sujeitas a vibração."
+        },
+        {
+          "letra": "E",
+          "texto": "terraços com estrutura muito deformável."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "Argamassas e cimentos poliméricos rígidos não acompanham movimentos. Em lajes expostas usam-se sistemas flexíveis, como mantas asfálticas e membranas.",
+      "aula": {
+        "titulo": "Rígida ou flexível",
+        "texto": "**Rígida:** argamassa com hidrófugo, cristalizante; local **estável**. **Flexível:** **manta asfáltica**, membranas; local que **se movimenta**.",
+        "exemplos": []
+      },
+      "dica": "O que é rígido trinca quando a base mexe.",
+      "dicaBolso": "Mexe? Flexível.",
+      "fonte": "ABNT NBR 9575 (impermeabilização: seleção e projeto)",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "A vistoria cautelar de vizinhança, feita antes de uma obra, tem como objetivo:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "calcular o valor do IPTU dos imóveis vizinhos."
+        },
+        {
+          "letra": "B",
+          "texto": "autorizar a demolição dos imóveis vizinhos."
+        },
+        {
+          "letra": "C",
+          "texto": "definir o preço de venda das unidades."
+        },
+        {
+          "letra": "D",
+          "texto": "fiscalizar o salário dos operários da obra."
+        },
+        {
+          "letra": "E",
+          "texto": "registrar o estado dos imóveis vizinhos."
+        }
+      ],
+      "gabarito": "E",
+      "explicacao": "O laudo, com fotos e descrição das fissuras e danos existentes, permite distinguir o que já havia do que a obra causou.",
+      "aula": {
+        "titulo": "Vistoria, perícia e avaliação",
+        "texto": "**Vistoria:** **constata** o estado. **Perícia:** apura a **causa**. **Avaliação:** estima o **valor** (NBR 14653). **Laudo:** documento com o resultado.",
+        "exemplos": []
+      },
+      "dica": "Serve de prova do \"antes\".",
+      "dicaBolso": "Fotografou antes, evita briga depois.",
+      "fonte": "ABNT NBR 13752 (perícias de engenharia na construção civil)",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "No tombamento de um bem cultural, o proprietário:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "perde a propriedade para o Município, sem indenização."
+        },
+        {
+          "letra": "B",
+          "texto": "continua dono, mas não pode destruir ou descaracterizar o bem."
+        },
+        {
+          "letra": "C",
+          "texto": "pode demolir o imóvel, se avisar os vizinhos."
+        },
+        {
+          "letra": "D",
+          "texto": "fica proibido de vender ou de alugar o imóvel."
+        },
+        {
+          "letra": "E",
+          "texto": "pode reformar livremente a fachada, sem autorização."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O Decreto-Lei nº 25/1937 proíbe destruir, demolir ou mutilar o bem tombado e exige autorização prévia para reparar, pintar ou restaurar. A venda é possível.",
+      "aula": {
+        "titulo": "Tombamento",
+        "texto": "**Não transfere** a propriedade. Exige **autorização** para intervir. Protege também a **vizinhança** (visibilidade). Órgãos: **IPHAN**, estaduais e municipais.",
+        "exemplos": []
+      },
+      "dica": "Tombar é registrar para proteger.",
+      "dicaBolso": "Tombou: é seu, mas é protegido.",
+      "fonte": "Decreto-Lei nº 25/1937, arts. 17 e 18 (planalto.gov.br)",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "O Habite-se, ou certificado de conclusão, é emitido pela Prefeitura para atestar que:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "o terreno está livre de dívidas com o banco."
+        },
+        {
+          "letra": "B",
+          "texto": "o engenheiro está em dia com o conselho."
+        },
+        {
+          "letra": "C",
+          "texto": "o imóvel tem valor de mercado definido."
+        },
+        {
+          "letra": "D",
+          "texto": "a obra foi concluída conforme o projeto aprovado."
+        },
+        {
+          "letra": "E",
+          "texto": "a obra pode ser iniciada no prazo do alvará."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "O alvará de construção autoriza o início. O Habite-se confirma que a edificação está em condições de ocupação e permite averbar a construção no registro de imóveis.",
+      "aula": {
+        "titulo": "Alvará e Habite-se",
+        "texto": "**Alvará de construção:** **antes**. **Habite-se:** **depois**, com vistoria. O **AVCB**, do Corpo de Bombeiros, trata da segurança contra incêndio.",
+        "exemplos": []
+      },
+      "dica": "O nome diz: pode habitar.",
+      "dicaBolso": "Alvará começa, Habite-se termina.",
+      "fonte": "Legislação municipal de obras; Lei nº 6.015/1973, art. 167, II (planalto.gov.br)",
+      "dificuldade": 1
+    }
+  ]
+}

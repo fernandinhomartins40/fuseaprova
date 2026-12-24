@@ -924,4 +924,4 @@ A Apostila Certa (R$ 97) aceita, além do Pix, o cartão em 1 a 3 parcelas sem j
 - **Autorais próprias (210):** Lei Orgânica, Estatuto (Lei 2.215/1991), Constituição, improbidade, leis federais e saúde pública, em `dados/autorais/cascavel-pr-2026/`. Entraram também as da biblioteca (D86).
 - **Lei Municipal nº 3.800/2004 (Plano de Cargos):** cai na prova, mas só foi achada a versão original, de 2004. Não há questões dela até aparecer a versão consolidada: ensinar texto revogado é pior que faltar.
 - **Regra de abertura:** a da D83 (200 ou mais questões da profissão, nenhuma de outra, só da banca, com o simulado montando). Cargo abaixo disso aparece como "em breve" e abre depois de receber autorais.
-- **Biblioteca:** novos assuntos `bib-farmacia-tecnico`, `bib-pedreiro-medidas-concreto` e `bib-pedreiro-alvenaria-acabamento`, que servem a qualquer concurso com essas profissões.
+- **Biblioteca:** novos assuntos `bib-farmacia-tecnico`, `bib-pedreiro-medidas-concreto` `bib-pedreiro-alvenaria-acabamento` e `bib-engenharia-obras-projetos` (Engenheiro Civil e Arquiteto), que servem a qualquer concurso com essas profissões.

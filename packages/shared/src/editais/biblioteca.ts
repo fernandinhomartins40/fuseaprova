@@ -301,6 +301,12 @@ export const BIBLIOTECA: Readonly<Record<string, Item>> = {
   },
   'jornalista-comunicacao': { nome: 'Comunicação pública', profissoes: ['jornalismo'] },
 
+  // Engenharia e arquitetura
+  'bib-engenharia-obras-projetos': {
+    nome: 'Obras, orçamento, estruturas e urbanismo',
+    profissoes: ['engenharia_civil', 'arquitetura'],
+  },
+
   // Operacional
   'bib-seguranca-trabalho-epi': {
     nome: 'Segurança no trabalho e EPI',

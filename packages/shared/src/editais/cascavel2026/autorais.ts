@@ -28,6 +28,13 @@ export const ASSUNTOS_AUTORAIS_CASCAVEL: PacoteEdital['assuntosAutorais'] = {
     nome: 'Lei Orgânica de Cascavel',
     cargos: 'todos',
   },
+  // Da biblioteca (D86): em Cascavel, só estes dois conteúdos específicos pedem licitações.
+  'bib-adm-licitacoes-14133': {
+    disciplina: 'especificos',
+    slug: 'bib-adm-licitacoes-14133',
+    nome: 'Licitações e contratos (Lei 14.133/2021)',
+    cargos: [6, 11],
+  },
   'aut-cascavel-estatuto': gerais(
     'aut-cascavel-estatuto',
     'Estatuto dos Servidores de Cascavel (Lei 2.215/1991)',
