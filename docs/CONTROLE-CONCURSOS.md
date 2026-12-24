@@ -22,6 +22,7 @@ Situação: ✅ pesquisado · ⚠️ pesquisado, mas sem concurso novo confirmad
 | 8 | ✅ Orós-CE, Prefeitura | Univ. Patativa do Assaré | encerradas em 06/12 | 27/12/2026 (nível médio) | sem tempo hábil; data de site de terceiros |
 | 9 | ✅ Lucas do Rio Verde-MT, Prefeitura | Selecon | 16/12 a 20/01 | 14/02/2027 | 19 cargos, só cadastro de reserva |
 | 10 | ✅ Paraíso-SP, Prefeitura | GL Consultoria | 15 a 29/12 | 17/01/2027 | 54 cargos |
+| 96 | ✅ Cascavel-PR, Prefeitura | FAFIPA | 01/01 a 31/01 | 28/02/2027 | 28 cargos, 10 vagas + CR; no ar desde 24/12 (D90) |
 | 11 | ✅ Pinhão-PR, Câmara | Instituto OMNI | 27/11 a 28/12 | 17/01/2027 | datas de site de notícias, conferir no edital |
 
 ## 2. Prefeituras e câmaras da segunda leva (51) — FOCO ATUAL

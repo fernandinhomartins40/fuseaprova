@@ -163,6 +163,10 @@ export const BIBLIOTECA: Readonly<Record<string, Item>> = {
     nome: 'Legislação farmacêutica',
     profissoes: ['farmacia', 'farmacia_tecnico'],
   },
+  'bib-farmacia-tecnico': {
+    nome: 'Farmácia: estoque e dispensação',
+    profissoes: ['farmacia_tecnico', 'farmacia'],
+  },
   'saude-etica-fisioterapia': { nome: 'Ética em fisioterapia', profissoes: ['fisioterapia'] },
   'saude-fisio-orto-neuro': {
     nome: 'Fisioterapia ortopédica e neurológica',
@@ -309,6 +313,14 @@ export const BIBLIOTECA: Readonly<Record<string, Item>> = {
     profissoes: ['mecanico'],
   },
   'pedreiro-construcao': { nome: 'Construção civil', profissoes: ['pedreiro'] },
+  'bib-pedreiro-medidas-concreto': {
+    nome: 'Medidas, fundação e concreto',
+    profissoes: ['pedreiro'],
+  },
+  'bib-pedreiro-alvenaria-acabamento': {
+    nome: 'Alvenaria, revestimento e piso',
+    profissoes: ['pedreiro'],
+  },
 };
 
 export const CONCURSOS_COM_BIBLIOTECA: ReadonlySet<string> = new Set([

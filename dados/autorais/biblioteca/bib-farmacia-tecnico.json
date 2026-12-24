@@ -1,0 +1,1881 @@
+{
+  "assunto": "bib-farmacia-tecnico",
+  "nome": "Farmácia: assistência farmacêutica, estoque e dispensação",
+  "cargos": "todos",
+  "status": "rascunho",
+  "origem": "autoral",
+  "questoes": [
+    {
+      "enunciado": "A sequência correta do ciclo da Assistência Farmacêutica é:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "seleção, programação, aquisição, armazenamento, distribuição e dispensação."
+        },
+        {
+          "letra": "B",
+          "texto": "aquisição, seleção, dispensação, programação, distribuição e armazenamento."
+        },
+        {
+          "letra": "C",
+          "texto": "programação, dispensação, seleção, armazenamento, aquisição e distribuição."
+        },
+        {
+          "letra": "D",
+          "texto": "distribuição, aquisição, programação, seleção, dispensação e armazenamento."
+        },
+        {
+          "letra": "E",
+          "texto": "armazenamento, seleção, distribuição, aquisição, programação e dispensação."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "Primeiro se escolhe o que será oferecido; depois se calcula a quantidade, compra-se, guarda-se, distribui-se às unidades e entrega-se ao paciente com orientação.",
+      "aula": {
+        "titulo": "Ciclo da Assistência Farmacêutica",
+        "texto": "**Selecionar** (o quê), **programar** (quanto), **adquirir** (comprar), **armazenar** (guardar), **distribuir** (às unidades) e **dispensar** (ao usuário, com orientação).",
+        "exemplos": []
+      },
+      "dica": "Não se compra antes de escolher e calcular.",
+      "dicaBolso": "Escolhe, calcula, compra, guarda, distribui, entrega.",
+      "fonte": "Ministério da Saúde, Diretrizes para estruturação de farmácias no âmbito do SUS",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "No ciclo da Assistência Farmacêutica, a etapa que define quais medicamentos farão parte da lista do Município é:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "a distribuição."
+        },
+        {
+          "letra": "B",
+          "texto": "a dispensação."
+        },
+        {
+          "letra": "C",
+          "texto": "a seleção."
+        },
+        {
+          "letra": "D",
+          "texto": "o armazenamento."
+        },
+        {
+          "letra": "E",
+          "texto": "a programação."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "A seleção escolhe medicamentos eficazes, seguros e com custo adequado para a população, com apoio de comissão técnica. Ela é o eixo do ciclo, porque as outras etapas dependem dela.",
+      "aula": {
+        "titulo": "Seleção de medicamentos",
+        "texto": "A **seleção** responde **\"quais?\"** e gera a relação municipal (**REMUME**), com base na **RENAME**. A **programação** responde **\"quanto?\"**.",
+        "exemplos": []
+      },
+      "dica": "Qual pergunta vem antes de \"quanto comprar\"?",
+      "dicaBolso": "Seleção: quais. Programação: quanto.",
+      "fonte": "Ministério da Saúde, Diretrizes para estruturação de farmácias no âmbito do SUS",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Estimar as quantidades de cada medicamento necessárias para um período, com base no consumo e no perfil de doenças, é tarefa da:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "prescrição."
+        },
+        {
+          "letra": "B",
+          "texto": "dispensação."
+        },
+        {
+          "letra": "C",
+          "texto": "farmacovigilância."
+        },
+        {
+          "letra": "D",
+          "texto": "seleção."
+        },
+        {
+          "letra": "E",
+          "texto": "programação."
+        }
+      ],
+      "gabarito": "E",
+      "explicacao": "A programação calcula a necessidade para evitar falta ou excesso. Usa consumo histórico, perfil epidemiológico, oferta de serviços, estoque e recursos.",
+      "aula": {
+        "titulo": "Programação",
+        "texto": "Métodos comuns: **consumo histórico** (o que já se usou), **perfil epidemiológico** (doenças da população) e **oferta de serviços** (atendimentos). Desconta-se o **estoque existente**.",
+        "exemplos": []
+      },
+      "dica": "A palavra-chave é \"quantidades\".",
+      "dicaBolso": "Programar é calcular.",
+      "fonte": "Ministério da Saúde, Diretrizes para estruturação de farmácias no âmbito do SUS",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "O objetivo central da Política Nacional de Medicamentos é garantir:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "a venda livre de todos os medicamentos, sem receita, em qualquer estabelecimento."
+        },
+        {
+          "letra": "B",
+          "texto": "segurança, eficácia e qualidade, uso racional e acesso aos medicamentos essenciais."
+        },
+        {
+          "letra": "C",
+          "texto": "a distribuição gratuita somente dos medicamentos produzidos em outros países."
+        },
+        {
+          "letra": "D",
+          "texto": "o aumento do consumo de medicamentos em todas as faixas de idade da população."
+        },
+        {
+          "letra": "E",
+          "texto": "a substituição dos profissionais de saúde por atendimento automático nas farmácias."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "A Portaria nº 3.916/1998 traz como propósito garantir segurança, eficácia e qualidade dos medicamentos, a promoção do uso racional e o acesso da população aos essenciais.",
+      "aula": {
+        "titulo": "Política Nacional de Medicamentos",
+        "texto": "Três ideias: medicamento **bom** (seguro, eficaz, com qualidade), **bem usado** (uso racional) e **ao alcance** (acesso aos essenciais).",
+        "exemplos": []
+      },
+      "dica": "A política não quer aumentar o consumo.",
+      "dicaBolso": "Bom, bem usado e acessível.",
+      "fonte": "Portaria GM/MS nº 3.916/1998 (Política Nacional de Medicamentos)",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Há uso racional de medicamentos quando o paciente recebe:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "vários medicamentos ao mesmo tempo, para garantir a cura mais rápida."
+        },
+        {
+          "letra": "B",
+          "texto": "o medicamento mais caro, por ser considerado sempre o mais eficaz."
+        },
+        {
+          "letra": "C",
+          "texto": "o medicamento indicado por um vizinho que teve os mesmos sintomas."
+        },
+        {
+          "letra": "D",
+          "texto": "o medicamento apropriado, na dose e no período adequados, ao menor custo."
+        },
+        {
+          "letra": "E",
+          "texto": "antibiótico em todos os casos de febre, resfriado e dor de garganta."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "Esse é o conceito da Organização Mundial da Saúde: medicamento apropriado à necessidade clínica, na dose individual, pelo período adequado e ao menor custo para o paciente e a comunidade.",
+      "aula": {
+        "titulo": "Uso racional",
+        "texto": "Confira os **certos**: **medicamento**, **dose**, **tempo**, **pessoa** e **orientação**. Mais remédio **não** quer dizer mais saúde.",
+        "exemplos": []
+      },
+      "dica": "Nem mais, nem menos: o necessário.",
+      "dicaBolso": "Certo no remédio, na dose, no tempo e no custo.",
+      "fonte": "OMS, conferência de Nairóbi (1985); Portaria GM/MS nº 3.916/1998 (Política Nacional de Medicamentos)",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Para a Política Nacional de Assistência Farmacêutica (Resolução CNS nº 338/2004), a assistência farmacêutica é:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "um conjunto de ações de saúde que tem o medicamento como insumo essencial."
+        },
+        {
+          "letra": "B",
+          "texto": "uma atividade limitada à compra e à entrega de caixas de medicamentos."
+        },
+        {
+          "letra": "C",
+          "texto": "um serviço exclusivo dos hospitais particulares de alta complexidade."
+        },
+        {
+          "letra": "D",
+          "texto": "uma ação comercial voltada ao aumento das vendas de medicamentos."
+        },
+        {
+          "letra": "E",
+          "texto": "uma tarefa apenas de registro contábil do estoque dos Municípios."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "A Resolução define a assistência farmacêutica como ações de promoção, proteção e recuperação da saúde, individual e coletiva, tendo o medicamento como insumo essencial e visando ao acesso e ao uso racional.",
+      "aula": {
+        "titulo": "Assistência farmacêutica",
+        "texto": "Vai da **pesquisa** e **produção** até o **acompanhamento do uso**. O foco é a **pessoa**, e o medicamento é o **meio**.",
+        "exemplos": []
+      },
+      "dica": "É muito mais que entregar caixas.",
+      "dicaBolso": "Medicamento é o insumo; a pessoa é o foco.",
+      "fonte": "Resolução CNS nº 338/2004 (Política Nacional de Assistência Farmacêutica)",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "A sigla RENAME significa:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Registro Nacional de Medicamentos Específicos."
+        },
+        {
+          "letra": "B",
+          "texto": "Rede Nacional de Médicos Especialistas."
+        },
+        {
+          "letra": "C",
+          "texto": "Relação Nacional de Medicamentos Essenciais."
+        },
+        {
+          "letra": "D",
+          "texto": "Relatório Nacional de Medicação Escolar."
+        },
+        {
+          "letra": "E",
+          "texto": "Regulamento Nacional de Medicamentos Estrangeiros."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "A RENAME orienta a oferta de medicamentos no SUS. O Município pode ter sua própria relação, a REMUME, conforme as necessidades locais.",
+      "aula": {
+        "titulo": "RENAME e REMUME",
+        "texto": "**RENAME:** nacional. **REMUME:** municipal. As duas usam o nome do **princípio ativo**, e não a marca.",
+        "exemplos": []
+      },
+      "dica": "São medicamentos que atendem às necessidades prioritárias.",
+      "dicaBolso": "RENAME: país. REMUME: município.",
+      "fonte": "Ministério da Saúde, Diretrizes para estruturação de farmácias no âmbito do SUS",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Dois lotes do mesmo medicamento estão na prateleira: um vence em março e o outro em outubro do mesmo ano. Deve ser entregue primeiro o lote que:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "chegou por último ao estoque."
+        },
+        {
+          "letra": "B",
+          "texto": "vence em outubro."
+        },
+        {
+          "letra": "C",
+          "texto": "tem a maior quantidade de caixas."
+        },
+        {
+          "letra": "D",
+          "texto": "está na prateleira mais alta."
+        },
+        {
+          "letra": "E",
+          "texto": "vence em março."
+        }
+      ],
+      "gabarito": "E",
+      "explicacao": "Usa-se o sistema PVPS: primeiro que vence, primeiro que sai. Assim se evitam perdas por validade.",
+      "aula": {
+        "titulo": "PVPS",
+        "texto": "**PVPS** (ou FEFO): **primeiro que vence, primeiro que sai**. Lotes com validade **mais próxima** ficam **na frente**. É melhor que olhar só a data de chegada (PEPS).",
+        "exemplos": []
+      },
+      "dica": "O que conta é a validade.",
+      "dicaBolso": "Vence antes, sai antes.",
+      "fonte": "Ministério da Saúde, Diretrizes para estruturação de farmácias no âmbito do SUS",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "As caixas de medicamentos no almoxarifado devem ser guardadas:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "diretamente no piso, para facilitar a limpeza."
+        },
+        {
+          "letra": "B",
+          "texto": "sobre estrados, afastadas das paredes e do chão."
+        },
+        {
+          "letra": "C",
+          "texto": "encostadas na parede, para economizar espaço."
+        },
+        {
+          "letra": "D",
+          "texto": "sob a janela, para receber a luz do sol."
+        },
+        {
+          "letra": "E",
+          "texto": "ao lado dos produtos de limpeza e dos alimentos."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O afastamento do piso e das paredes evita umidade e permite ventilação e limpeza. Luz solar e produtos químicos alteram os medicamentos.",
+      "aula": {
+        "titulo": "Armazenar bem",
+        "texto": "**Estrado ou prateleira**, **longe da parede**, sem **sol direto**, sem **umidade**, com **empilhamento** até o limite da caixa. Produto de limpeza fica em **outro local**.",
+        "exemplos": []
+      },
+      "dica": "Umidade sobe do chão e passa pela parede.",
+      "dicaBolso": "Nem chão, nem parede, nem sol.",
+      "fonte": "Ministério da Saúde, Diretrizes para estruturação de farmácias no âmbito do SUS",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "No recebimento de medicamentos, o técnico compara a nota fiscal com o pedido e confere, nas embalagens:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "apenas a cor da caixa e o nome do motorista."
+        },
+        {
+          "letra": "B",
+          "texto": "apenas o peso total informado pela transportadora."
+        },
+        {
+          "letra": "C",
+          "texto": "apenas o preço de venda ao consumidor final."
+        },
+        {
+          "letra": "D",
+          "texto": "nome, concentração, quantidade, lote e validade."
+        },
+        {
+          "letra": "E",
+          "texto": "apenas o nome do fabricante e a cidade de origem."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "O recebimento verifica especificação, quantidade, lote, validade e integridade. Diferenças são registradas e comunicadas antes da entrada no estoque.",
+      "aula": {
+        "titulo": "Recebimento",
+        "texto": "Confira **documento** (nota e pedido) e **produto** (nome, concentração, forma, quantidade, **lote**, **validade** e estado da embalagem). **Termolábil** é conferido e guardado **primeiro**.",
+        "exemplos": []
+      },
+      "dica": "É preciso garantir que chegou o que foi pedido, em condição de uso.",
+      "dicaBolso": "Nota, pedido e produto precisam bater.",
+      "fonte": "Ministério da Saúde, Diretrizes para estruturação de farmácias no âmbito do SUS",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Foram recebidos ao mesmo tempo insulina, soro fisiológico, dipirona e gaze. Deve ser guardada primeiro:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "a insulina, por exigir refrigeração."
+        },
+        {
+          "letra": "B",
+          "texto": "a gaze, por ocupar mais espaço."
+        },
+        {
+          "letra": "C",
+          "texto": "o soro fisiológico, por ser mais pesado."
+        },
+        {
+          "letra": "D",
+          "texto": "a dipirona, por ser a mais usada."
+        },
+        {
+          "letra": "E",
+          "texto": "a caixa que estiver mais perto da porta."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "A insulina é termolábil e perde a ação fora da faixa de temperatura. Deve ir logo para o refrigerador, entre 2 °C e 8 °C.",
+      "aula": {
+        "titulo": "Termolábeis primeiro",
+        "texto": "**Termolábil** é o que se altera com a temperatura: **insulina**, **vacinas** e alguns colírios. Guarde **de imediato** em **2 °C a 8 °C** e registre a temperatura.",
+        "exemplos": []
+      },
+      "dica": "Qual deles estraga no calor?",
+      "dicaBolso": "Geladeira primeiro.",
+      "fonte": "Ministério da Saúde, Diretrizes para estruturação de farmácias no âmbito do SUS",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "No refrigerador de medicamentos, os produtos termolábeis devem ficar:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "na porta, para facilitar o acesso da equipe."
+        },
+        {
+          "letra": "B",
+          "texto": "dentro do congelador, junto ao gelo reciclável."
+        },
+        {
+          "letra": "C",
+          "texto": "nas prateleiras centrais, longe do congelador."
+        },
+        {
+          "letra": "D",
+          "texto": "encostados na parede do fundo do equipamento."
+        },
+        {
+          "letra": "E",
+          "texto": "junto com os alimentos trazidos pelos servidores."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "As prateleiras centrais têm temperatura mais estável. A porta varia a cada abertura, e o congelamento inutiliza produtos como a insulina. Alimentos não podem ficar no equipamento.",
+      "aula": {
+        "titulo": "Organizar o refrigerador",
+        "texto": "**Centro:** temperatura estável. **Porta:** oscila. **Congelador:** pode **congelar e inutilizar**. Use **termômetro** de máxima e mínima e **registre** a leitura.",
+        "exemplos": []
+      },
+      "dica": "Onde a temperatura menos varia?",
+      "dicaBolso": "Centro sim; porta e gelo não.",
+      "fonte": "Ministério da Saúde, Diretrizes para estruturação de farmácias no âmbito do SUS",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "A temperatura do refrigerador de medicamentos marcou 13 °C pela manhã. O técnico deve:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "entregar os produtos rapidamente, antes que alguém perceba."
+        },
+        {
+          "letra": "B",
+          "texto": "colocar todos no congelador, para compensar o tempo perdido."
+        },
+        {
+          "letra": "C",
+          "texto": "anotar 5 °C na planilha, para manter o registro dentro da faixa."
+        },
+        {
+          "letra": "D",
+          "texto": "jogar todos os produtos no lixo comum, sem fazer registro."
+        },
+        {
+          "letra": "E",
+          "texto": "separar os produtos, não usar e comunicar ao farmacêutico."
+        }
+      ],
+      "gabarito": "E",
+      "explicacao": "Fora da faixa de 2 °C a 8 °C, os produtos ficam isolados até a avaliação do farmacêutico, que consulta o fabricante. Falsificar o registro põe pacientes em risco.",
+      "aula": {
+        "titulo": "Excursão de temperatura",
+        "texto": "Passou da faixa: **segregar**, **identificar** (\"não usar\"), manter **refrigerado**, **registrar** tempo e temperatura e **avisar o farmacêutico**. Ele decide o destino.",
+        "exemplos": []
+      },
+      "dica": "Não use e também não descarte por conta própria.",
+      "dicaBolso": "Fora da faixa: separa, registra, avisa.",
+      "fonte": "Ministério da Saúde, Diretrizes para estruturação de farmácias no âmbito do SUS",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Contar fisicamente os medicamentos e comparar o resultado com o saldo registrado é fazer:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "a prescrição."
+        },
+        {
+          "letra": "B",
+          "texto": "o inventário."
+        },
+        {
+          "letra": "C",
+          "texto": "a fatura."
+        },
+        {
+          "letra": "D",
+          "texto": "a licitação."
+        },
+        {
+          "letra": "E",
+          "texto": "a posologia."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O inventário confronta o estoque físico com o sistema ou a ficha. As divergências são investigadas e corrigidas com registro.",
+      "aula": {
+        "titulo": "Inventário",
+        "texto": "Pode ser **geral** (tudo de uma vez), **periódico** ou **rotativo** (uma parte por dia ou semana). Controlados exigem conferência **mais frequente**.",
+        "exemplos": []
+      },
+      "dica": "É a contagem do que há na prateleira.",
+      "dicaBolso": "Inventário: contar e comparar.",
+      "fonte": "Ministério da Saúde, Diretrizes para estruturação de farmácias no âmbito do SUS",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Um medicamento tem consumo médio de 300 comprimidos por mês. Com 1.200 comprimidos em estoque, a cobertura é de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "3 meses."
+        },
+        {
+          "letra": "B",
+          "texto": "5 meses."
+        },
+        {
+          "letra": "C",
+          "texto": "6 meses."
+        },
+        {
+          "letra": "D",
+          "texto": "4 meses."
+        },
+        {
+          "letra": "E",
+          "texto": "12 meses."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "Divide-se o estoque pelo consumo médio mensal: 1.200 ÷ 300 = 4 meses.",
+      "aula": {
+        "titulo": "Cobertura do estoque",
+        "texto": "**Cobertura = estoque ÷ consumo médio mensal (CMM)**. O CMM é a soma do consumo dos meses dividida pelo número de meses, sem contar os meses em que **faltou** o produto.",
+        "exemplos": []
+      },
+      "dica": "É uma divisão.",
+      "dicaBolso": "Estoque dividido pelo consumo do mês.",
+      "fonte": "Ministério da Saúde, Diretrizes para estruturação de farmácias no âmbito do SUS",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Nos últimos três meses, a farmácia entregou 420, 480 e 450 frascos de um medicamento. O consumo médio mensal foi de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "450 frascos."
+        },
+        {
+          "letra": "B",
+          "texto": "420 frascos."
+        },
+        {
+          "letra": "C",
+          "texto": "440 frascos."
+        },
+        {
+          "letra": "D",
+          "texto": "480 frascos."
+        },
+        {
+          "letra": "E",
+          "texto": "1.350 frascos."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "Soma-se 420 + 480 + 450 = 1.350 e divide-se por 3 meses: 450 frascos por mês.",
+      "aula": {
+        "titulo": "Consumo médio mensal",
+        "texto": "**CMM = soma do consumo ÷ número de meses**. Ele serve para calcular **estoque mínimo**, **ponto de reposição** e **pedido**.",
+        "exemplos": []
+      },
+      "dica": "Some e divida por três.",
+      "dicaBolso": "Soma e divide pelos meses.",
+      "fonte": "Ministério da Saúde, Diretrizes para estruturação de farmácias no âmbito do SUS",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "O estoque mínimo, ou de segurança, é a quantidade que:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "deve ser entregue de uma só vez ao primeiro paciente do dia."
+        },
+        {
+          "letra": "B",
+          "texto": "representa o maior volume que cabe no almoxarifado."
+        },
+        {
+          "letra": "C",
+          "texto": "cobre atrasos na entrega ou aumento inesperado do consumo."
+        },
+        {
+          "letra": "D",
+          "texto": "está vencida e espera a coleta para o descarte."
+        },
+        {
+          "letra": "E",
+          "texto": "foi emprestada a outra unidade, sem registro."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "O estoque de segurança evita a falta quando o fornecedor atrasa ou a procura aumenta. O estoque máximo é o que limita o excesso.",
+      "aula": {
+        "titulo": "Níveis de estoque",
+        "texto": "**Mínimo:** reserva de segurança. **Ponto de reposição:** hora de pedir. **Máximo:** limite para não sobrar e vencer.",
+        "exemplos": []
+      },
+      "dica": "Serve para o imprevisto.",
+      "dicaBolso": "Mínimo é a reserva.",
+      "fonte": "Ministério da Saúde, Diretrizes para estruturação de farmácias no âmbito do SUS",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Dispensar um medicamento, na farmácia do SUS, é:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "jogar fora o medicamento que passou da validade."
+        },
+        {
+          "letra": "B",
+          "texto": "trocar o medicamento prescrito por outro parecido."
+        },
+        {
+          "letra": "C",
+          "texto": "entregar o medicamento sem falar com o paciente."
+        },
+        {
+          "letra": "D",
+          "texto": "diagnosticar a doença e escolher o tratamento."
+        },
+        {
+          "letra": "E",
+          "texto": "entregar o medicamento e orientar sobre o uso correto."
+        }
+      ],
+      "gabarito": "E",
+      "explicacao": "A dispensação une a entrega à orientação sobre dose, horário, interações, conservação e reações. É atividade sob responsabilidade do farmacêutico, com apoio do técnico.",
+      "aula": {
+        "titulo": "Dispensação",
+        "texto": "Dispensar = **conferir** a receita + **separar** + **conferir de novo** + **orientar**. O técnico atua sob **supervisão do farmacêutico** e leva a ele as dúvidas clínicas.",
+        "exemplos": []
+      },
+      "dica": "Entregar é só metade da tarefa.",
+      "dicaBolso": "Dispensar é entregar e orientar.",
+      "fonte": "Ministério da Saúde, Diretrizes para estruturação de farmácias no âmbito do SUS; Lei nº 5.991/1973, art. 4º (planalto.gov.br)",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "A receita apresentada tem letra ilegível, e o nome do medicamento gera dúvida. A conduta correta é:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "entregar o medicamento mais parecido com o que parece estar escrito."
+        },
+        {
+          "letra": "B",
+          "texto": "não dispensar e pedir ao farmacêutico que contate o prescritor."
+        },
+        {
+          "letra": "C",
+          "texto": "perguntar às outras pessoas da fila o que elas acham que está escrito."
+        },
+        {
+          "letra": "D",
+          "texto": "entregar os dois medicamentos possíveis, para o paciente escolher."
+        },
+        {
+          "letra": "E",
+          "texto": "entregar a metade da quantidade, até que alguém confirme o nome."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "Receita ilegível não pode ser aviada: a Lei nº 5.991/1973 exige escrita legível (art. 35). A dúvida se resolve com o prescritor, e nunca por adivinhação.",
+      "aula": {
+        "titulo": "Receita ilegível",
+        "texto": "**Ilegível não se avia.** Leve ao **farmacêutico**, que contata o **prescritor**. Nomes parecidos, como **dobutamina** e **dopamina**, causam erros graves.",
+        "exemplos": []
+      },
+      "dica": "Na dúvida, pare.",
+      "dicaBolso": "Não leu com certeza, não entrega.",
+      "fonte": "Lei nº 5.991/1973, arts. 35 e 40 (planalto.gov.br)",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Uma receita deve conter, para ser conferida pela farmácia:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "apenas o nome do medicamento e a cidade em que o paciente mora."
+        },
+        {
+          "letra": "B",
+          "texto": "apenas o carimbo da unidade, com o horário de atendimento."
+        },
+        {
+          "letra": "C",
+          "texto": "nome do paciente e do fabricante, sem necessidade de assinatura."
+        },
+        {
+          "letra": "D",
+          "texto": "nome do paciente, medicamento, modo de usar, data e assinatura do prescritor."
+        },
+        {
+          "letra": "E",
+          "texto": "a renda da família e o número de moradores do domicílio."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "O art. 35 da Lei nº 5.991/1973 pede escrita legível, nome e endereço do paciente, modo de usar, data, assinatura do profissional, endereço do consultório e número de inscrição no conselho.",
+      "aula": {
+        "titulo": "Conferir a receita",
+        "texto": "Olhe **quem** (paciente), **o quê** (medicamento, concentração, forma), **como** (dose, via, horário, tempo), **quando** (data) e **por quem** (assinatura e conselho).",
+        "exemplos": []
+      },
+      "dica": "Sem assinatura e modo de usar, falta o principal.",
+      "dicaBolso": "Quem, o quê, como, quando e por quem.",
+      "fonte": "Lei nº 5.991/1973, art. 35 (planalto.gov.br)",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "A receita indica 1 comprimido a cada 8 horas, por 10 dias. A quantidade a separar é de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "30 comprimidos."
+        },
+        {
+          "letra": "B",
+          "texto": "10 comprimidos."
+        },
+        {
+          "letra": "C",
+          "texto": "20 comprimidos."
+        },
+        {
+          "letra": "D",
+          "texto": "24 comprimidos."
+        },
+        {
+          "letra": "E",
+          "texto": "80 comprimidos."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "De 8 em 8 horas são 3 tomadas por dia (24 ÷ 8). Em 10 dias: 3 × 10 = 30 comprimidos.",
+      "aula": {
+        "titulo": "Calcular a quantidade",
+        "texto": "**24 ÷ intervalo = tomadas por dia.** Depois multiplique por **dose** e por **dias**. De 6 em 6 horas são 4; de 8 em 8, 3; de 12 em 12, 2.",
+        "exemplos": []
+      },
+      "dica": "Quantas vezes o 8 cabe no 24?",
+      "dicaBolso": "24 ÷ intervalo × dose × dias.",
+      "fonte": "Cálculo farmacêutico: posologia",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Uma criança deve tomar 250 mg de um antibiótico em suspensão de 250 mg/5 mL, a cada 12 horas, por 7 dias. O volume total necessário é de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "35 mL."
+        },
+        {
+          "letra": "B",
+          "texto": "50 mL."
+        },
+        {
+          "letra": "C",
+          "texto": "70 mL."
+        },
+        {
+          "letra": "D",
+          "texto": "60 mL."
+        },
+        {
+          "letra": "E",
+          "texto": "100 mL."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "Cada dose de 250 mg corresponde a 5 mL. São 2 doses por dia: 10 mL. Em 7 dias: 70 mL. Se o frasco tiver 60 mL, serão necessários dois.",
+      "aula": {
+        "titulo": "Volume da suspensão",
+        "texto": "Passos: **mL por dose** → **doses por dia** → **dias**. Compare com o **volume do frasco** e **arredonde para cima** o número de frascos.",
+        "exemplos": []
+      },
+      "dica": "Comece achando quantos mL tem cada dose.",
+      "dicaBolso": "mL por dose × doses × dias.",
+      "fonte": "Cálculo farmacêutico: formas líquidas",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "São exemplos de formas farmacêuticas sólidas:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "xarope, elixir e solução."
+        },
+        {
+          "letra": "B",
+          "texto": "creme, pomada e gel."
+        },
+        {
+          "letra": "C",
+          "texto": "colírio, suspensão e xarope."
+        },
+        {
+          "letra": "D",
+          "texto": "aerossol, loção e emulsão."
+        },
+        {
+          "letra": "E",
+          "texto": "comprimido, cápsula e drágea."
+        }
+      ],
+      "gabarito": "E",
+      "explicacao": "Comprimido, cápsula e drágea são sólidos. Xarope, elixir, solução e suspensão são líquidos. Creme, pomada e gel são semissólidos.",
+      "aula": {
+        "titulo": "Formas farmacêuticas",
+        "texto": "**Sólidas:** comprimido, cápsula, drágea, pó, supositório. **Líquidas:** solução, xarope, suspensão, elixir. **Semissólidas:** creme, pomada, gel, pasta.",
+        "exemplos": []
+      },
+      "dica": "Pense no estado físico.",
+      "dicaBolso": "Sólida, líquida ou semissólida.",
+      "fonte": "Farmacopeia Brasileira",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "O medicamento que deve ser agitado antes do uso, porque as partículas sólidas se depositam no fundo do frasco, é:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "a solução."
+        },
+        {
+          "letra": "B",
+          "texto": "a suspensão."
+        },
+        {
+          "letra": "C",
+          "texto": "a cápsula."
+        },
+        {
+          "letra": "D",
+          "texto": "a pomada."
+        },
+        {
+          "letra": "E",
+          "texto": "o elixir."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "Na suspensão, o princípio ativo não está dissolvido, e por isso decanta. Sem agitar, as primeiras doses saem fracas e as últimas, fortes. Na solução, tudo está dissolvido.",
+      "aula": {
+        "titulo": "Agite antes de usar",
+        "texto": "**Suspensão:** partículas **não dissolvidas**, agitar **sempre**. **Solução:** tudo **dissolvido**, aspecto límpido.",
+        "exemplos": []
+      },
+      "dica": "As partículas estão suspensas no líquido.",
+      "dicaBolso": "Suspensão: agite.",
+      "fonte": "Farmacopeia Brasileira",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Um comprimido com revestimento gastrorresistente não deve ser partido ou triturado porque:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "o revestimento serve apenas para dar cor ao produto."
+        },
+        {
+          "letra": "B",
+          "texto": "o comprimido partido passa a ter validade maior."
+        },
+        {
+          "letra": "C",
+          "texto": "o revestimento aumenta a quantidade de princípio ativo."
+        },
+        {
+          "letra": "D",
+          "texto": "o revestimento impede que ele se dissolva no estômago."
+        },
+        {
+          "letra": "E",
+          "texto": "o comprimido inteiro é absorvido somente pela pele."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "O revestimento protege o fármaco do ácido do estômago, ou o estômago do fármaco, e só se dissolve no intestino. Ao partir, perde-se essa proteção.",
+      "aula": {
+        "titulo": "Gastrorresistente",
+        "texto": "**Gastrorresistente:** libera no **intestino**. **Liberação prolongada:** libera **aos poucos**. Nenhum dos dois deve ser **triturado**, salvo orientação do fabricante.",
+        "exemplos": []
+      },
+      "dica": "\"Gastro\" é estômago: resiste a ele.",
+      "dicaBolso": "Gastrorresistente: só abre no intestino.",
+      "fonte": "Farmacopeia Brasileira",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "A via de administração em que o medicamento é colocado embaixo da língua chama-se:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "sublingual."
+        },
+        {
+          "letra": "B",
+          "texto": "subcutânea."
+        },
+        {
+          "letra": "C",
+          "texto": "intramuscular."
+        },
+        {
+          "letra": "D",
+          "texto": "retal."
+        },
+        {
+          "letra": "E",
+          "texto": "intradérmica."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "Pela via sublingual, o fármaco é absorvido pela mucosa e vai direto para a circulação, com efeito rápido e sem a primeira passagem pelo fígado. O comprimido não deve ser engolido.",
+      "aula": {
+        "titulo": "Vias de administração",
+        "texto": "**Enterais:** oral, sublingual, retal. **Parenterais:** intravenosa, intramuscular, subcutânea, intradérmica. **Tópicas:** pele, olhos, nariz, ouvido.",
+        "exemplos": []
+      },
+      "dica": "\"Sub\" é embaixo; \"lingual\" é da língua.",
+      "dicaBolso": "Sublingual: embaixo da língua, sem engolir.",
+      "fonte": "Ministério da Saúde, Formulário Terapêutico Nacional",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "A insulina de uso diário pelo paciente em casa é aplicada, em geral, pela via:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "intradérmica."
+        },
+        {
+          "letra": "B",
+          "texto": "oral."
+        },
+        {
+          "letra": "C",
+          "texto": "subcutânea."
+        },
+        {
+          "letra": "D",
+          "texto": "retal."
+        },
+        {
+          "letra": "E",
+          "texto": "ocular."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "A insulina é aplicada no tecido subcutâneo do abdome, coxas, braços ou nádegas, com rodízio dos locais. Por via oral, seria destruída na digestão.",
+      "aula": {
+        "titulo": "Insulina",
+        "texto": "Via **subcutânea**, com **rodízio** de locais para evitar nódulos. Fechada: **2 °C a 8 °C**, sem congelar. Em uso: siga o prazo do fabricante, em geral cerca de **4 semanas**.",
+        "exemplos": []
+      },
+      "dica": "É aplicada na camada de gordura sob a pele.",
+      "dicaBolso": "Insulina: subcutânea com rodízio.",
+      "fonte": "Ministério da Saúde, Formulário Terapêutico Nacional",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Medicamento genérico é aquele que:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "tem marca própria e não pode substituir nenhum outro medicamento."
+        },
+        {
+          "letra": "B",
+          "texto": "é produzido sem registro e vendido somente em feiras livres."
+        },
+        {
+          "letra": "C",
+          "texto": "tem a metade da dose do medicamento de referência."
+        },
+        {
+          "letra": "D",
+          "texto": "é feito somente com plantas e não tem contraindicação."
+        },
+        {
+          "letra": "E",
+          "texto": "é intercambiável com o de referência e traz o nome do princípio ativo."
+        }
+      ],
+      "gabarito": "E",
+      "explicacao": "A Lei nº 9.787/1999 define o genérico como similar a um produto de referência e com ele intercambiável, com eficácia, segurança e qualidade comprovadas, designado pela DCB.",
+      "aula": {
+        "titulo": "Medicamento genérico",
+        "texto": "Embalagem com **tarja amarela** e a letra **G**, sem nome de marca. Mesmo **princípio ativo**, **dose**, **forma** e **via** da referência, com teste de **bioequivalência** quando cabível.",
+        "exemplos": []
+      },
+      "dica": "Procure a letra G na caixa.",
+      "dicaBolso": "Genérico: sem marca, mesmo efeito.",
+      "fonte": "Lei nº 9.787/1999 (planalto.gov.br)",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "O medicamento de referência é:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "a cópia mais barata, vendida sempre sem nome de marca."
+        },
+        {
+          "letra": "B",
+          "texto": "o produto inovador, com eficácia e segurança comprovadas no registro."
+        },
+        {
+          "letra": "C",
+          "texto": "o produto manipulado para um único paciente na farmácia."
+        },
+        {
+          "letra": "D",
+          "texto": "qualquer produto natural vendido sem registro sanitário."
+        },
+        {
+          "letra": "E",
+          "texto": "o medicamento que perdeu a validade e foi substituído."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "A referência é o produto inovador registrado, cuja eficácia, segurança e qualidade foram comprovadas cientificamente. Genéricos e similares se comparam a ele.",
+      "aula": {
+        "titulo": "Referência, genérico e similar",
+        "texto": "**Referência:** inovador, com marca. **Genérico:** nome do princípio ativo. **Similar:** marca própria; o **similar equivalente** pode substituir a referência quando está na **lista da Anvisa**.",
+        "exemplos": []
+      },
+      "dica": "É o que serve de comparação.",
+      "dicaBolso": "Referência é o original.",
+      "fonte": "Lei nº 9.787/1999 (planalto.gov.br)",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Nas farmácias do SUS, as prescrições devem usar obrigatoriamente:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "o nome de marca do laboratório escolhido pelo paciente."
+        },
+        {
+          "letra": "B",
+          "texto": "o apelido do medicamento usado na região do Município."
+        },
+        {
+          "letra": "C",
+          "texto": "a cor e o formato do comprimido que será entregue."
+        },
+        {
+          "letra": "D",
+          "texto": "a Denominação Comum Brasileira ou, na falta, a Internacional."
+        },
+        {
+          "letra": "E",
+          "texto": "o preço do medicamento, escrito por extenso na receita."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "O art. 3º da Lei nº 9.787/1999 obriga, no SUS, aquisições e prescrições pela DCB ou, na falta dela, pela DCI.",
+      "aula": {
+        "titulo": "DCB e DCI",
+        "texto": "**DCB:** nome do princípio ativo aprovado no Brasil. **DCI:** nome internacional, da OMS. Exemplo: **paracetamol** é DCB; a marca é outra coisa.",
+        "exemplos": []
+      },
+      "dica": "É o nome do princípio ativo.",
+      "dicaBolso": "SUS prescreve pelo nome genérico.",
+      "fonte": "Lei nº 9.787/1999, art. 3º (planalto.gov.br)",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "O captopril, a losartana e o enalapril são medicamentos usados principalmente como:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "anti-hipertensivos."
+        },
+        {
+          "letra": "B",
+          "texto": "antibióticos."
+        },
+        {
+          "letra": "C",
+          "texto": "antiparasitários."
+        },
+        {
+          "letra": "D",
+          "texto": "antialérgicos."
+        },
+        {
+          "letra": "E",
+          "texto": "anticoncepcionais."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "Captopril e enalapril são inibidores da ECA; a losartana bloqueia o receptor da angiotensina II. Todos reduzem a pressão arterial.",
+      "aula": {
+        "titulo": "Anti-hipertensivos",
+        "texto": "Final **-pril**: inibidor da **ECA** (pode dar **tosse seca**). Final **-sartana**: bloqueador da **angiotensina**. Final **-olol**: **betabloqueador**.",
+        "exemplos": []
+      },
+      "dica": "Observe o final dos nomes.",
+      "dicaBolso": "-pril e -sartana: pressão.",
+      "fonte": "Ministério da Saúde, Formulário Terapêutico Nacional",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "A metformina e a glibenclamida são usadas no tratamento:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "da asma."
+        },
+        {
+          "letra": "B",
+          "texto": "da hipertensão."
+        },
+        {
+          "letra": "C",
+          "texto": "do diabetes tipo 2."
+        },
+        {
+          "letra": "D",
+          "texto": "da epilepsia."
+        },
+        {
+          "letra": "E",
+          "texto": "da anemia."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "As duas são antidiabéticos orais. A metformina é tomada junto ou após as refeições para reduzir o desconforto gástrico. A glibenclamida pode causar hipoglicemia.",
+      "aula": {
+        "titulo": "Antidiabéticos orais",
+        "texto": "**Metformina:** reduz a produção de glicose pelo fígado. **Glibenclamida:** estimula o pâncreas a liberar **insulina**, com risco de **hipoglicemia** (suor, tremor, tontura).",
+        "exemplos": []
+      },
+      "dica": "Controlam o açúcar no sangue.",
+      "dicaBolso": "Metformina: diabetes, com comida.",
+      "fonte": "Ministério da Saúde, Formulário Terapêutico Nacional",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Amoxicilina e azitromicina pertencem à classe dos:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "analgésicos."
+        },
+        {
+          "letra": "B",
+          "texto": "diuréticos."
+        },
+        {
+          "letra": "C",
+          "texto": "antidepressivos."
+        },
+        {
+          "letra": "D",
+          "texto": "anticoagulantes."
+        },
+        {
+          "letra": "E",
+          "texto": "antimicrobianos."
+        }
+      ],
+      "gabarito": "E",
+      "explicacao": "São antibióticos, um tipo de antimicrobiano. Exigem prescrição e devem ser usados pelo tempo indicado. Eles não tratam vírus, como os da gripe.",
+      "aula": {
+        "titulo": "Antibióticos",
+        "texto": "Agem contra **bactérias**. Parar antes ou usar sem indicação favorece a **resistência bacteriana**. A receita vale **10 dias** a contar da emissão.",
+        "exemplos": []
+      },
+      "dica": "Tratam infecções por bactérias.",
+      "dicaBolso": "Antibiótico não cura gripe.",
+      "fonte": "Ministério da Saúde, Formulário Terapêutico Nacional; RDC Anvisa nº 471/2021",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "O omeprazol deve ser tomado, em geral:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "junto com bebida alcoólica."
+        },
+        {
+          "letra": "B",
+          "texto": "em jejum, antes do café da manhã."
+        },
+        {
+          "letra": "C",
+          "texto": "logo depois do almoço, triturado."
+        },
+        {
+          "letra": "D",
+          "texto": "somente quando houver febre alta."
+        },
+        {
+          "letra": "E",
+          "texto": "dissolvido em leite quente à noite."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O omeprazol inibe a bomba de prótons, que está mais ativa quando a pessoa come. Tomado antes da refeição, age melhor. As cápsulas não devem ser abertas ou mastigadas sem orientação.",
+      "aula": {
+        "titulo": "Omeprazol",
+        "texto": "Reduz o **ácido do estômago**. Tome **30 a 60 minutos antes** do café. Os **grânulos** são gastrorresistentes, por isso **não triture**.",
+        "exemplos": []
+      },
+      "dica": "Ele precisa chegar antes da comida.",
+      "dicaBolso": "Omeprazol: antes do café.",
+      "fonte": "Ministério da Saúde, Formulário Terapêutico Nacional",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Reação adversa a medicamento é:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "o efeito esperado, que o prescritor deseja obter com a dose usual."
+        },
+        {
+          "letra": "B",
+          "texto": "o dano causado por ingestão proposital de grande quantidade."
+        },
+        {
+          "letra": "C",
+          "texto": "a melhora dos sintomas nas primeiras horas do tratamento."
+        },
+        {
+          "letra": "D",
+          "texto": "resposta nociva e não intencional, em doses normalmente usadas."
+        },
+        {
+          "letra": "E",
+          "texto": "a perda do prazo de validade antes da abertura da embalagem."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "É a definição da OMS: resposta nociva e não intencional que ocorre com doses normalmente usadas no ser humano. A ingestão excessiva é intoxicação.",
+      "aula": {
+        "titulo": "Reação adversa",
+        "texto": "**Reação adversa:** dose **normal**, efeito **indesejado**. **Intoxicação:** dose **excessiva**. **Erro de medicação:** falha evitável no processo. As suspeitas são **notificadas**.",
+        "exemplos": []
+      },
+      "dica": "Não houve erro na dose.",
+      "dicaBolso": "Dose normal, efeito ruim: reação adversa.",
+      "fonte": "OMS e Anvisa, farmacovigilância",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "No Brasil, profissionais e cidadãos notificam à Anvisa suspeitas de reação adversa a medicamento pelo sistema:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "VigiMed."
+        },
+        {
+          "letra": "B",
+          "texto": "SISVAN."
+        },
+        {
+          "letra": "C",
+          "texto": "SINASC."
+        },
+        {
+          "letra": "D",
+          "texto": "SIAFI."
+        },
+        {
+          "letra": "E",
+          "texto": "SICONV."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "O VigiMed recebe eventos adversos de medicamentos e vacinas. O SISVAN trata da vigilância alimentar e nutricional, e o SINASC, dos nascidos vivos.",
+      "aula": {
+        "titulo": "Farmacovigilância",
+        "texto": "**Farmacovigilância** é detectar, avaliar, compreender e **prevenir** efeitos adversos. Notifica-se no **VigiMed**, mesmo só com a **suspeita**. **Queixa técnica** (defeito do produto) vai ao **Notivisa**.",
+        "exemplos": []
+      },
+      "dica": "O nome junta vigilância e medicamento.",
+      "dicaBolso": "VigiMed: reação a medicamento.",
+      "fonte": "Anvisa, sistema VigiMed",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "O paciente relata que tomou anti-inflamatório por conta própria e já usa varfarina, um anticoagulante. O risco principal é:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "queda de cabelo."
+        },
+        {
+          "letra": "B",
+          "texto": "aumento da visão."
+        },
+        {
+          "letra": "C",
+          "texto": "sangramento."
+        },
+        {
+          "letra": "D",
+          "texto": "perda do olfato."
+        },
+        {
+          "letra": "E",
+          "texto": "crescimento das unhas."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "Anti-inflamatórios não esteroidais aumentam o risco de sangramento, sobretudo gástrico, em quem usa varfarina. O técnico deve chamar o farmacêutico antes de qualquer entrega.",
+      "aula": {
+        "titulo": "Interação medicamentosa",
+        "texto": "**Interação:** um medicamento, alimento ou bebida **altera o efeito** de outro. Pergunte sempre: **\"o senhor usa outro remédio?\"**. Havendo dúvida, chame o **farmacêutico**.",
+        "exemplos": []
+      },
+      "dica": "O anticoagulante deixa o sangue menos propenso a coagular.",
+      "dicaBolso": "Varfarina + anti-inflamatório: sangramento.",
+      "fonte": "Ministério da Saúde, Formulário Terapêutico Nacional",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "A automedicação é perigosa, entre outros motivos, porque pode:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "garantir a cura de qualquer doença em poucos dias."
+        },
+        {
+          "letra": "B",
+          "texto": "aumentar o prazo de validade dos medicamentos."
+        },
+        {
+          "letra": "C",
+          "texto": "tornar desnecessária a leitura da bula do produto."
+        },
+        {
+          "letra": "D",
+          "texto": "reduzir a zero o risco de interação entre remédios."
+        },
+        {
+          "letra": "E",
+          "texto": "mascarar sintomas e atrasar o diagnóstico correto."
+        }
+      ],
+      "gabarito": "E",
+      "explicacao": "Tomar medicamento sem orientação pode esconder a doença, causar reações, interações, intoxicação e resistência bacteriana.",
+      "aula": {
+        "titulo": "Automedicação",
+        "texto": "Riscos: **mascarar** doença, **reação adversa**, **interação**, **intoxicação** e **resistência**. O papel da farmácia é **orientar** e **encaminhar** à consulta.",
+        "exemplos": []
+      },
+      "dica": "O sintoma some, mas a doença continua.",
+      "dicaBolso": "Remédio sem orientação esconde o problema.",
+      "fonte": "Portaria GM/MS nº 3.916/1998 (Política Nacional de Medicamentos)",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Na Portaria SVS/MS nº 344/1998, a Notificação de Receita B é, em regra, impressa em papel de cor:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "amarela."
+        },
+        {
+          "letra": "B",
+          "texto": "azul."
+        },
+        {
+          "letra": "C",
+          "texto": "branca."
+        },
+        {
+          "letra": "D",
+          "texto": "verde."
+        },
+        {
+          "letra": "E",
+          "texto": "rosa."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "A Notificação de Receita B, para psicotrópicos das listas B1 e B2, é azul. A Notificação A, para entorpecentes, é amarela. A de retinoides e a de talidomida têm modelos próprios.",
+      "aula": {
+        "titulo": "Cores da notificação",
+        "texto": "**A: amarela** (entorpecentes, como a morfina). **B: azul** (psicotrópicos, como o diazepam). **Lista C1:** receita de controle especial em **duas vias**, branca.",
+        "exemplos": []
+      },
+      "dica": "B também é a letra de \"blue\".",
+      "dicaBolso": "A amarela, B azul.",
+      "fonte": "Portaria SVS/MS nº 344/1998, arts. 40 a 45",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Os medicamentos sujeitos a controle especial devem ficar guardados:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "na prateleira aberta, junto com os analgésicos comuns."
+        },
+        {
+          "letra": "B",
+          "texto": "no balcão de atendimento, para agilizar a entrega."
+        },
+        {
+          "letra": "C",
+          "texto": "na gaveta da recepção, com acesso livre aos servidores."
+        },
+        {
+          "letra": "D",
+          "texto": "em armário ou sala com chave, sob responsabilidade do farmacêutico."
+        },
+        {
+          "letra": "E",
+          "texto": "no refrigerador da copa, separados por ordem de cor."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "A Portaria nº 344/1998 exige guarda sob chave ou outro dispositivo que ofereça segurança, em local exclusivo, sob a responsabilidade do farmacêutico (art. 67).",
+      "aula": {
+        "titulo": "Guarda dos controlados",
+        "texto": "**Chave**, **local exclusivo**, **farmacêutico responsável**, **escrituração** de entradas e saídas e **balanços** periódicos. Perda ou furto: registrar e comunicar à autoridade.",
+        "exemplos": []
+      },
+      "dica": "Só alguns podem ter acesso.",
+      "dicaBolso": "Controlado: na chave.",
+      "fonte": "Portaria SVS/MS nº 344/1998, art. 67",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Comprimidos vencidos encontrados na prateleira devem ser:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "retirados, identificados e segregados até o descarte adequado."
+        },
+        {
+          "letra": "B",
+          "texto": "entregues com desconto aos pacientes que aceitarem."
+        },
+        {
+          "letra": "C",
+          "texto": "misturados ao lote novo, para diluir o problema."
+        },
+        {
+          "letra": "D",
+          "texto": "jogados na pia, com bastante água corrente."
+        },
+        {
+          "letra": "E",
+          "texto": "colocados no lixo comum, junto com o papel."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "O produto vencido sai do estoque de uso, fica em área identificada, tem baixa registrada e segue para o gerenciamento de resíduos químicos. Pia e lixo comum contaminam água e solo.",
+      "aula": {
+        "titulo": "Vencido no estoque",
+        "texto": "**Segregar**, **identificar**, **registrar a baixa** e **encaminhar** conforme o **PGRSS**. Entregar produto vencido é **infração sanitária**.",
+        "exemplos": []
+      },
+      "dica": "Primeiro, impedir que alguém use.",
+      "dicaBolso": "Venceu: separa, registra, encaminha.",
+      "fonte": "RDC Anvisa nº 222/2018; Ministério da Saúde, Diretrizes para estruturação de farmácias no âmbito do SUS",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "O paciente devolve à farmácia sobras de comprimidos do tratamento, fora da embalagem original. O técnico deve:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "colocar na prateleira, junto ao lote mais parecido."
+        },
+        {
+          "letra": "B",
+          "texto": "entregar ao próximo paciente com a mesma receita."
+        },
+        {
+          "letra": "C",
+          "texto": "receber para descarte adequado, sem colocar no estoque."
+        },
+        {
+          "letra": "D",
+          "texto": "guardar na própria mochila, para uso da família."
+        },
+        {
+          "letra": "E",
+          "texto": "mandar o paciente jogar tudo no vaso sanitário."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "Não há garantia de que o produto foi conservado de forma correta, e por isso ele não volta ao estoque. A coleta para descarte evita contaminação e uso indevido.",
+      "aula": {
+        "titulo": "Sobras de medicamentos",
+        "texto": "Medicamento que saiu e voltou **sem garantia de conservação** não é reutilizado. Vai para a **logística reversa** ou para o **resíduo químico**, conforme a rotina local.",
+        "exemplos": []
+      },
+      "dica": "Ninguém sabe como ele foi guardado.",
+      "dicaBolso": "Sobra de casa: descarte, nunca estoque.",
+      "fonte": "Decreto nº 10.388/2020 (logística reversa de medicamentos domiciliares) (planalto.gov.br)",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "O art. 196 da Constituição Federal define a saúde como:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "direito dos contribuintes da previdência."
+        },
+        {
+          "letra": "B",
+          "texto": "dever exclusivo das famílias e das igrejas."
+        },
+        {
+          "letra": "C",
+          "texto": "serviço pago, com desconto para idosos."
+        },
+        {
+          "letra": "D",
+          "texto": "favor do governante aos mais pobres."
+        },
+        {
+          "letra": "E",
+          "texto": "direito de todos e dever do Estado."
+        }
+      ],
+      "gabarito": "E",
+      "explicacao": "O art. 196 garante o direito mediante políticas sociais e econômicas e o acesso universal e igualitário às ações e serviços de promoção, proteção e recuperação.",
+      "aula": {
+        "titulo": "Saúde na Constituição",
+        "texto": "**Art. 196:** direito de todos, dever do Estado. **Art. 197:** serviços de **relevância pública**. **Art. 198:** rede **regionalizada e hierarquizada**, com **descentralização**, **atendimento integral** e **participação da comunidade**.",
+        "exemplos": []
+      },
+      "dica": "Vale para todos, com ou sem contribuição.",
+      "dicaBolso": "Saúde: direito de todos.",
+      "fonte": "Constituição Federal, art. 196 (planalto.gov.br)",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "São diretrizes do Sistema Único de Saúde, segundo o art. 198 da Constituição:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "centralização, atendimento parcial e pagamento por consulta."
+        },
+        {
+          "letra": "B",
+          "texto": "descentralização, atendimento integral e participação da comunidade."
+        },
+        {
+          "letra": "C",
+          "texto": "privatização, atendimento hospitalar e sigilo das contas públicas."
+        },
+        {
+          "letra": "D",
+          "texto": "terceirização, atendimento de urgência e direção única federal."
+        },
+        {
+          "letra": "E",
+          "texto": "uniformização, atendimento coletivo e fim da vigilância."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 198 prevê descentralização com direção única em cada esfera, atendimento integral, com prioridade para as atividades preventivas, e participação da comunidade.",
+      "aula": {
+        "titulo": "Diretrizes do SUS",
+        "texto": "**Descentralização** (direção única em **cada** esfera), **integralidade** (prevenção com prioridade, sem prejuízo da assistência) e **participação** (conselhos e conferências).",
+        "exemplos": []
+      },
+      "dica": "São três e envolvem o povo.",
+      "dicaBolso": "DIP: descentraliza, integra, participa.",
+      "fonte": "Constituição Federal, art. 198 (planalto.gov.br)",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Segundo a Lei nº 8.080/1990, está incluída no campo de atuação do SUS a execução de ações de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "cobrança de impostos sobre medicamentos importados."
+        },
+        {
+          "letra": "B",
+          "texto": "fixação dos salários da indústria farmacêutica privada."
+        },
+        {
+          "letra": "C",
+          "texto": "concessão de aposentadoria por tempo de contribuição."
+        },
+        {
+          "letra": "D",
+          "texto": "assistência terapêutica integral, inclusive farmacêutica."
+        },
+        {
+          "letra": "E",
+          "texto": "fiscalização de trânsito nas rodovias estaduais."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "O art. 6º, I, \"d\", inclui a assistência terapêutica integral, inclusive farmacêutica, ao lado das vigilâncias sanitária e epidemiológica e da saúde do trabalhador.",
+      "aula": {
+        "titulo": "Farmácia no SUS",
+        "texto": "O **art. 6º** põe a **assistência farmacêutica** dentro do SUS. Por isso, o medicamento essencial é um **direito** do usuário.",
+        "exemplos": []
+      },
+      "dica": "Está ligada ao tratamento das pessoas.",
+      "dicaBolso": "SUS inclui remédio.",
+      "fonte": "Lei nº 8.080/1990, art. 6º, I, \"d\" (planalto.gov.br)",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Na Lei nº 8.142/1990, a instância que atua na formulação de estratégias e no controle da execução da política de saúde, em caráter permanente e deliberativo, é:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "o Conselho de Saúde."
+        },
+        {
+          "letra": "B",
+          "texto": "a Conferência de Saúde."
+        },
+        {
+          "letra": "C",
+          "texto": "a Câmara de Vereadores."
+        },
+        {
+          "letra": "D",
+          "texto": "o Conselho Tutelar."
+        },
+        {
+          "letra": "E",
+          "texto": "a Vigilância Sanitária."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "O art. 1º, § 2º, define o Conselho de Saúde como permanente e deliberativo. A Conferência se reúne a cada quatro anos para avaliar a situação de saúde e propor diretrizes.",
+      "aula": {
+        "titulo": "Conselho e Conferência",
+        "texto": "**Conselho:** **permanente e deliberativo**, com usuários em metade das vagas. **Conferência:** a cada **4 anos**, **propõe diretrizes**.",
+        "exemplos": []
+      },
+      "dica": "A palavra-chave é \"permanente\".",
+      "dicaBolso": "Conselho é sempre; conferência é de 4 em 4.",
+      "fonte": "Lei nº 8.142/1990, art. 1º (planalto.gov.br)",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Antes de fracionar ou separar medicamentos, o técnico deve, em relação às mãos:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "aquecê-las próximo ao equipamento de esterilização."
+        },
+        {
+          "letra": "B",
+          "texto": "usar as mesmas luvas do atendimento anterior."
+        },
+        {
+          "letra": "C",
+          "texto": "higienizá-las com água e sabonete ou álcool 70%."
+        },
+        {
+          "letra": "D",
+          "texto": "passar hidratante com perfume, para não ressecar."
+        },
+        {
+          "letra": "E",
+          "texto": "secá-las no próprio jaleco, para ganhar tempo."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "A higiene das mãos evita contaminação do produto e do profissional. Luva reutilizada leva sujeira de uma tarefa a outra.",
+      "aula": {
+        "titulo": "Higiene na farmácia",
+        "texto": "**Mãos limpas**, **bancada limpa**, um **medicamento por vez** e **sem adornos**. Separar um por vez também evita a **troca de produtos**.",
+        "exemplos": []
+      },
+      "dica": "É a medida mais simples e eficaz contra contaminação.",
+      "dicaBolso": "Mão limpa antes de tudo.",
+      "fonte": "Protocolo para a Prática de Higiene das Mãos, Portaria GM/MS nº 1.377/2013",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Para evitar troca entre medicamentos com nomes ou embalagens parecidos, a farmácia deve:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "guardá-los juntos, por serem fáceis de confundir."
+        },
+        {
+          "letra": "B",
+          "texto": "retirar as etiquetas, para o servidor decorar o local."
+        },
+        {
+          "letra": "C",
+          "texto": "entregar sempre o que estiver na frente da prateleira."
+        },
+        {
+          "letra": "D",
+          "texto": "misturá-los em uma só caixa, para economizar espaço."
+        },
+        {
+          "letra": "E",
+          "texto": "separá-los na prateleira e destacar as diferenças na etiqueta."
+        }
+      ],
+      "gabarito": "E",
+      "explicacao": "Separar, sinalizar e usar letras maiúsculas na parte diferente do nome (por exemplo, doBUTamina e doPamina) são barreiras recomendadas contra o erro.",
+      "aula": {
+        "titulo": "Nomes parecidos",
+        "texto": "São os medicamentos de **grafia, som ou aparência semelhantes**. Barreiras: **separar**, **alertar na etiqueta**, **ler três vezes** (ao pegar, ao separar e ao entregar) e **dupla conferência**.",
+        "exemplos": []
+      },
+      "dica": "A solução é tornar a diferença visível.",
+      "dicaBolso": "Parecidos ficam separados.",
+      "fonte": "Protocolo de Segurança na Prescrição, Uso e Administração de Medicamentos, Portaria GM/MS nº 2.095/2013",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "No sistema de distribuição por dose unitária em hospital, o medicamento é enviado ao setor:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "em caixas fechadas, para estoque de um mês no setor."
+        },
+        {
+          "letra": "B",
+          "texto": "pronto para uso, na dose de cada paciente e horário."
+        },
+        {
+          "letra": "C",
+          "texto": "a granel, para ser contado pela equipe de limpeza."
+        },
+        {
+          "letra": "D",
+          "texto": "somente depois da alta do paciente, para levar para casa."
+        },
+        {
+          "letra": "E",
+          "texto": "sem identificação, para manter o sigilo do paciente."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "A dose unitária sai da farmácia identificada, por paciente e horário, e reduz erros e sobras. No sistema coletivo, o setor recebe um estoque e prepara tudo.",
+      "aula": {
+        "titulo": "Sistemas de distribuição",
+        "texto": "**Coletivo:** estoque no setor, **mais erros**. **Individualizado:** por paciente, para um período. **Dose unitária:** pronta, por **paciente e horário**, a mais segura.",
+        "exemplos": []
+      },
+      "dica": "O nome diz: uma dose por vez.",
+      "dicaBolso": "Unitária: paciente, dose e hora certos.",
+      "fonte": "Ministério da Saúde, Diretrizes para estruturação de farmácias no âmbito do SUS",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Um usuário irritado reclama da falta de um medicamento. O técnico deve:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "responder no mesmo tom, para impor respeito."
+        },
+        {
+          "letra": "B",
+          "texto": "ignorar a pessoa e chamar o próximo da fila."
+        },
+        {
+          "letra": "C",
+          "texto": "prometer uma data de chegada sem ter a informação."
+        },
+        {
+          "letra": "D",
+          "texto": "ouvir com calma, explicar a situação e indicar o encaminhamento."
+        },
+        {
+          "letra": "E",
+          "texto": "culpar em voz alta o colega do almoxarifado."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "O bom atendimento une escuta, informação verdadeira e solução possível: registrar a demanda, consultar outra unidade ou o farmacêutico sobre alternativas com o prescritor.",
+      "aula": {
+        "titulo": "Atendimento ao público",
+        "texto": "**Ouvir**, **reconhecer** o problema, **informar** o que se sabe, **encaminhar** e **registrar**. Não prometa o que não pode garantir.",
+        "exemplos": []
+      },
+      "dica": "Informação honesta acalma mais que promessa.",
+      "dicaBolso": "Escuta, explica, encaminha.",
+      "fonte": "Política Nacional de Humanização, Ministério da Saúde",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "No atendimento, outra pessoa da fila pergunta qual é a doença do paciente que acabou de sair com medicamentos. O técnico deve:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "recusar-se a informar, porque o dado é sigiloso."
+        },
+        {
+          "letra": "B",
+          "texto": "informar, pois a farmácia é um lugar público."
+        },
+        {
+          "letra": "C",
+          "texto": "informar só o nome do medicamento entregue."
+        },
+        {
+          "letra": "D",
+          "texto": "mostrar a receita, sem dizer o nome da doença."
+        },
+        {
+          "letra": "E",
+          "texto": "informar apenas se a pessoa for moradora do bairro."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "Informações de saúde são sensíveis e protegidas pelo dever de sigilo. O nome do medicamento já pode revelar a doença, e por isso também não se informa.",
+      "aula": {
+        "titulo": "Sigilo na farmácia",
+        "texto": "Fale **baixo**, **não comente** receitas, guarde os **documentos** e **não exponha** a tela do computador. O medicamento conta a **história de saúde** da pessoa.",
+        "exemplos": []
+      },
+      "dica": "Até o nome do remédio revela a doença.",
+      "dicaBolso": "Receita é segredo.",
+      "fonte": "Lei nº 13.709/2018 (LGPD), art. 5º, II, e Código Penal, art. 154 (planalto.gov.br)",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "O técnico em farmácia, na rotina da dispensação, pode:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "alterar a dose da receita quando achar necessário."
+        },
+        {
+          "letra": "B",
+          "texto": "prescrever antibiótico para casos de febre."
+        },
+        {
+          "letra": "C",
+          "texto": "separar e entregar medicamentos sob supervisão do farmacêutico."
+        },
+        {
+          "letra": "D",
+          "texto": "assumir a responsabilidade técnica da farmácia sozinho."
+        },
+        {
+          "letra": "E",
+          "texto": "diagnosticar a doença a partir dos sintomas."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "O técnico apoia a dispensação, o estoque e a organização, sob supervisão. Diagnosticar, prescrever e alterar dose não fazem parte das suas atribuições.",
+      "aula": {
+        "titulo": "Limites do técnico",
+        "texto": "**Pode:** receber, conferir, armazenar, separar, registrar e orientar sobre a rotina. **Não pode:** diagnosticar, prescrever, mudar dose ou substituir o farmacêutico. Dúvida clínica: **farmacêutico**.",
+        "exemplos": []
+      },
+      "dica": "Ele apoia, e o farmacêutico responde.",
+      "dicaBolso": "Apoia, não prescreve.",
+      "fonte": "Lei nº 13.021/2014 e Lei nº 5.991/1973 (planalto.gov.br)",
+      "dificuldade": 1
+    }
+  ]
+}

@@ -78,6 +78,7 @@ A data da prova no edital é prevista e pode mudar. Confira no link antes de pub
 | 21/02 dom | [Prefeitura de Santa Luzia - PB (Concurso Público 01/2026)](https://educapb.selecao.net.br/informacoes/9/) | EDUCA-PB | **até 10/01** | nº 53 |
 | 28/02 dom | [Consórcio Intermunicipal de Saúde do Circuito das Águas - CONISCA (Seleção Pública 01/2026)](https://indepac.selecao.net.br/informacoes/130/) | INDEPAC | abrem 21/12, até 03/02 | novo |
 | 28/02 dom | [Câmara de Cachoeiro de Itapemirim/ES](https://concursos.access.org.br/informacoes/184/) | Instituto Access | **até 17/12** | novo |
+| 28/02 dom | [Prefeitura de Cascavel-PR (Edital 440/2026)](https://fafipa.selecao.net.br/concurso/4247-concurso-publico-do-municipio-de-cascavel-pr) | FAFIPA | abrem 01/01, até 31/01 | nº 96 |
 | 28/02 dom | [Prefeitura de Balneário Camboriú - Concurso Público Guarda Municipal - 001/2026](https://concursos.furb.br/concurso/595-prefeitura-municipal-de-balneario-camboriu-concurso-publico) | FURB | abrem 05/01, até 03/02 | nº 6 |
 | 28/02 dom | Sapucaia do Sul (ditado "Sapucaí do Sul") | INQC | **até 17/01** | nº 47 |
 | 28/02 dom | Simões Filho-BA, Câmara | Instituto Consulplan | **até 14/01** | nº 55 |

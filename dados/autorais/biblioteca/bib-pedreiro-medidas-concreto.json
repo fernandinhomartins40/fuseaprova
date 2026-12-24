@@ -1,0 +1,1773 @@
+{
+  "assunto": "bib-pedreiro-medidas-concreto",
+  "nome": "Obra: medidas, fundação e concreto",
+  "cargos": "todos",
+  "status": "rascunho",
+  "origem": "autoral",
+  "questoes": [
+    {
+      "enunciado": "Uma parede tem 5 m de comprimento e 3 m de altura, sem portas nem janelas. A área da parede é de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "15 m²."
+        },
+        {
+          "letra": "B",
+          "texto": "8 m²."
+        },
+        {
+          "letra": "C",
+          "texto": "16 m²."
+        },
+        {
+          "letra": "D",
+          "texto": "30 m²."
+        },
+        {
+          "letra": "E",
+          "texto": "53 m²."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "Área do retângulo é comprimento vezes altura: 5 × 3 = 15 m². O número 16 seria o perímetro, em metros.",
+      "aula": {
+        "titulo": "Área da parede",
+        "texto": "**Área = comprimento × altura**, em **m²**. Serve para calcular tijolos, reboco e tinta. Desconte as **portas e janelas**.",
+        "exemplos": []
+      },
+      "dica": "Multiplique os dois lados.",
+      "dicaBolso": "Área multiplica.",
+      "fonte": "SENAI, Matemática aplicada à construção",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Uma parede de 6 m por 3 m tem uma porta de 0,80 m por 2,10 m. A área de alvenaria, com o desconto da porta, é de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "16,20 m²."
+        },
+        {
+          "letra": "B",
+          "texto": "18,00 m²."
+        },
+        {
+          "letra": "C",
+          "texto": "16,32 m²."
+        },
+        {
+          "letra": "D",
+          "texto": "19,68 m²."
+        },
+        {
+          "letra": "E",
+          "texto": "15,10 m²."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "Parede: 6 × 3 = 18 m². Porta: 0,80 × 2,10 = 1,68 m². Sobra 18 − 1,68 = 16,32 m².",
+      "aula": {
+        "titulo": "Descontar o vão",
+        "texto": "Calcule a **área total**, depois a **área do vão** e **subtraia**. Use tudo na mesma unidade: metros.",
+        "exemplos": []
+      },
+      "dica": "Ache primeiro as duas áreas.",
+      "dicaBolso": "Parede menos porta.",
+      "fonte": "SENAI, Matemática aplicada à construção",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Para cercar um terreno retangular de 12 m por 25 m, sem descontar portão, o muro terá comprimento total de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "37 m."
+        },
+        {
+          "letra": "B",
+          "texto": "50 m."
+        },
+        {
+          "letra": "C",
+          "texto": "300 m."
+        },
+        {
+          "letra": "D",
+          "texto": "62 m."
+        },
+        {
+          "letra": "E",
+          "texto": "74 m."
+        }
+      ],
+      "gabarito": "E",
+      "explicacao": "O perímetro é a soma dos quatro lados: 12 + 25 + 12 + 25 = 74 m. O número 300 é a área, em m².",
+      "aula": {
+        "titulo": "Perímetro",
+        "texto": "**Perímetro** é a **volta**: some **todos os lados**. Serve para muro, rodapé e baldrame. **Área** é o **chão**.",
+        "exemplos": []
+      },
+      "dica": "É a volta completa no terreno.",
+      "dicaBolso": "Volta soma, chão multiplica.",
+      "fonte": "SENAI, Matemática aplicada à construção",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Um contrapiso terá 4 m de largura, 5 m de comprimento e 5 cm de espessura. O volume de massa, sem contar perdas, é de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "0,10 m³."
+        },
+        {
+          "letra": "B",
+          "texto": "1,00 m³."
+        },
+        {
+          "letra": "C",
+          "texto": "10,00 m³."
+        },
+        {
+          "letra": "D",
+          "texto": "20,00 m³."
+        },
+        {
+          "letra": "E",
+          "texto": "100,00 m³."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "Passe 5 cm para metros: 0,05 m. Volume: 4 × 5 × 0,05 = 1,00 m³.",
+      "aula": {
+        "titulo": "Volume de contrapiso",
+        "texto": "**Volume = comprimento × largura × espessura**, tudo em **metros**, resultado em **m³**. 1 m³ são **1.000 litros**.",
+        "exemplos": []
+      },
+      "dica": "Transforme os centímetros antes.",
+      "dicaBolso": "Tudo em metro, depois multiplica.",
+      "fonte": "SENAI, Matemática aplicada à construção",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Um pilar de 20 cm por 30 cm tem 3 m de altura. O volume de concreto é de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "0,018 m³."
+        },
+        {
+          "letra": "B",
+          "texto": "1,80 m³."
+        },
+        {
+          "letra": "C",
+          "texto": "18,00 m³."
+        },
+        {
+          "letra": "D",
+          "texto": "0,18 m³."
+        },
+        {
+          "letra": "E",
+          "texto": "0,60 m³."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "0,20 × 0,30 × 3 = 0,18 m³, isto é, 180 litros de concreto.",
+      "aula": {
+        "titulo": "Volume do pilar",
+        "texto": "Seção × altura. Passe **centímetros para metros**: 20 cm = 0,20 m; 30 cm = 0,30 m.",
+        "exemplos": []
+      },
+      "dica": "Multiplique as três medidas em metros.",
+      "dicaBolso": "20 cm é 0,20 m.",
+      "fonte": "SENAI, Matemática aplicada à construção",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Dois metros e trinta e cinco centímetros correspondem a:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "235 cm."
+        },
+        {
+          "letra": "B",
+          "texto": "23,5 cm."
+        },
+        {
+          "letra": "C",
+          "texto": "2.035 cm."
+        },
+        {
+          "letra": "D",
+          "texto": "2.350 cm."
+        },
+        {
+          "letra": "E",
+          "texto": "205 cm."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "Cada metro tem 100 cm: 2 × 100 + 35 = 235 cm.",
+      "aula": {
+        "titulo": "Metro e centímetro",
+        "texto": "**1 m = 100 cm = 1.000 mm**. De metro para centímetro, **multiplique por 100**. De centímetro para metro, **divida por 100**.",
+        "exemplos": []
+      },
+      "dica": "Quantos centímetros tem um metro?",
+      "dicaBolso": "1 m = 100 cm.",
+      "fonte": "SENAI, Matemática aplicada à construção",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Na planta, em escala 1:50, uma parede mede 8 cm. Na obra, ela terá:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "8 m."
+        },
+        {
+          "letra": "B",
+          "texto": "5 m."
+        },
+        {
+          "letra": "C",
+          "texto": "4 m."
+        },
+        {
+          "letra": "D",
+          "texto": "40 m."
+        },
+        {
+          "letra": "E",
+          "texto": "0,40 m."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "Na escala 1:50, cada 1 cm do desenho vale 50 cm na obra. 8 × 50 = 400 cm = 4 m.",
+      "aula": {
+        "titulo": "Escala",
+        "texto": "**Escala 1:50**: 1 cm no papel vale **50 cm** na obra. **1:100**: vale **1 m**. Multiplique a medida do desenho pelo número da escala.",
+        "exemplos": []
+      },
+      "dica": "Multiplique e depois passe para metros.",
+      "dicaBolso": "Papel × escala = obra.",
+      "fonte": "SENAI, Matemática aplicada à construção",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Se o desenho traz uma cota escrita de 3,20 m e a medida tirada com régua no papel dá valor diferente, o pedreiro deve:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "seguir a medida tirada com a régua no papel."
+        },
+        {
+          "letra": "B",
+          "texto": "fazer a média entre as duas medidas."
+        },
+        {
+          "letra": "C",
+          "texto": "escolher a menor, para gastar menos material."
+        },
+        {
+          "letra": "D",
+          "texto": "parar a obra e refazer o desenho sozinho."
+        },
+        {
+          "letra": "E",
+          "texto": "seguir a cota escrita e avisar o responsável."
+        }
+      ],
+      "gabarito": "E",
+      "explicacao": "A cota escrita prevalece sobre a medida no papel, porque a cópia pode ter sido ampliada ou reduzida. A diferença é levada ao responsável técnico.",
+      "aula": {
+        "titulo": "Cota manda",
+        "texto": "**Cota** é o **número escrito** da medida. Vale mais que a régua no papel. Dúvida se resolve com o **mestre ou engenheiro**, antes de executar.",
+        "exemplos": []
+      },
+      "dica": "A impressão pode ter mudado o tamanho do desenho.",
+      "dicaBolso": "Vale o número escrito.",
+      "fonte": "ABNT NBR 6492 (representação de projetos de arquitetura)",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "A planta baixa mostra a construção:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "vista de frente, com portas e telhado."
+        },
+        {
+          "letra": "B",
+          "texto": "vista de cima, cortada a cerca de 1,50 m do piso."
+        },
+        {
+          "letra": "C",
+          "texto": "vista de lado, com a altura do telhado."
+        },
+        {
+          "letra": "D",
+          "texto": "em tamanho real, no próprio terreno."
+        },
+        {
+          "letra": "E",
+          "texto": "somente com a lista de materiais da obra."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "A planta baixa é um corte horizontal, em geral a 1,50 m do piso. Por isso mostra paredes, portas, janelas e medidas dos cômodos. A vista da frente é a fachada.",
+      "aula": {
+        "titulo": "Tipos de desenho",
+        "texto": "**Planta baixa:** de cima. **Corte:** por dentro, mostra **alturas**. **Fachada:** de fora. **Locação:** posição da obra no **terreno**.",
+        "exemplos": []
+      },
+      "dica": "Imagine tirar o telhado e olhar para baixo.",
+      "dicaBolso": "Baixa: de cima. Corte: alturas.",
+      "fonte": "ABNT NBR 6492 (representação de projetos de arquitetura)",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Para saber a altura do peitoril da janela e do pé-direito, o pedreiro consulta, no projeto:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "a planta de locação."
+        },
+        {
+          "letra": "B",
+          "texto": "a planta de situação."
+        },
+        {
+          "letra": "C",
+          "texto": "o cronograma."
+        },
+        {
+          "letra": "D",
+          "texto": "o corte."
+        },
+        {
+          "letra": "E",
+          "texto": "o orçamento."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "O corte vertical mostra as alturas: peitoril, verga, pé-direito, laje e telhado. A locação mostra a posição da obra no terreno.",
+      "aula": {
+        "titulo": "Ler o corte",
+        "texto": "No **corte** aparecem **alturas e níveis**. **Pé-direito** é a altura do piso pronto ao teto. **Peitoril** é a altura da base da janela.",
+        "exemplos": []
+      },
+      "dica": "É o desenho que mostra o que está na vertical.",
+      "dicaBolso": "Altura está no corte.",
+      "fonte": "ABNT NBR 6492 (representação de projetos de arquitetura)",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "A ferramenta usada para verificar se dois pontos estão na mesma altura é:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "o nível."
+        },
+        {
+          "letra": "B",
+          "texto": "o prumo."
+        },
+        {
+          "letra": "C",
+          "texto": "a colher."
+        },
+        {
+          "letra": "D",
+          "texto": "a desempenadeira."
+        },
+        {
+          "letra": "E",
+          "texto": "o esquadro."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "O nível de bolha ou de mangueira confere a horizontal. O prumo confere a vertical, e o esquadro, o ângulo de 90 graus.",
+      "aula": {
+        "titulo": "Nível, prumo e esquadro",
+        "texto": "**Nível:** deitado, **horizontal**. **Prumo:** em pé, **vertical**. **Esquadro:** canto de **90°**. **Trena:** comprimento.",
+        "exemplos": []
+      },
+      "dica": "Pense na superfície da água parada.",
+      "dicaBolso": "Nível deitado, prumo em pé.",
+      "fonte": "SENAI, Construção civil: pedreiro de alvenaria",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "O esquadro é usado na obra para conferir:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "se a massa tem a quantidade certa de água."
+        },
+        {
+          "letra": "B",
+          "texto": "se a parede está com a altura correta."
+        },
+        {
+          "letra": "C",
+          "texto": "se o canto forma ângulo de 90 graus."
+        },
+        {
+          "letra": "D",
+          "texto": "se o piso tem caimento para o ralo."
+        },
+        {
+          "letra": "E",
+          "texto": "se o tijolo está bem queimado."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "O esquadro confere o ângulo reto dos cantos. Em medidas grandes, usa-se também a regra do 3, 4 e 5.",
+      "aula": {
+        "titulo": "Esquadro",
+        "texto": "Canto **fora de esquadro** gera recortes no piso, porta torta e móvel que não encosta. Confira **antes** de levantar a parede.",
+        "exemplos": []
+      },
+      "dica": "Lembre o formato da ferramenta: um L.",
+      "dicaBolso": "Esquadro: canto reto.",
+      "fonte": "SENAI, Construção civil: pedreiro de alvenaria",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Na locação da obra, a estrutura de madeira nivelada em volta da construção, onde se marcam os eixos das paredes, chama-se:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "andaime."
+        },
+        {
+          "letra": "B",
+          "texto": "cimbramento."
+        },
+        {
+          "letra": "C",
+          "texto": "verga."
+        },
+        {
+          "letra": "D",
+          "texto": "baldrame."
+        },
+        {
+          "letra": "E",
+          "texto": "gabarito."
+        }
+      ],
+      "gabarito": "E",
+      "explicacao": "O gabarito, ou tabeira, recebe pregos e linhas que marcam eixos de paredes, pilares e fundações. O cimbramento é o escoramento de lajes e vigas.",
+      "aula": {
+        "titulo": "Gabarito de obra",
+        "texto": "É feito com **pontaletes e tábuas niveladas**, afastado da obra (cerca de **1 a 1,5 m**), com **pregos** nos eixos e **linhas** esticadas. Erro aqui passa para a obra toda.",
+        "exemplos": []
+      },
+      "dica": "É onde se amarram as linhas.",
+      "dicaBolso": "Gabarito marca, andaime sustenta.",
+      "fonte": "SENAI, Construção civil: pedreiro de alvenaria",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Antes de abrir as valas da fundação, o terreno deve ser:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "molhado até formar uma camada de lama."
+        },
+        {
+          "letra": "B",
+          "texto": "limpo, regularizado e marcado conforme o projeto."
+        },
+        {
+          "letra": "C",
+          "texto": "coberto com brita solta em toda a área."
+        },
+        {
+          "letra": "D",
+          "texto": "adubado, para melhorar a resistência do solo."
+        },
+        {
+          "letra": "E",
+          "texto": "deixado com raízes, que ajudam a segurar a terra."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "Retiram-se vegetação, raízes e entulho, acerta-se o nível e só então se marca a obra. Matéria orgânica apodrece e deixa vazios sob a construção.",
+      "aula": {
+        "titulo": "Preparar o terreno",
+        "texto": "Ordem: **limpeza**, **regularização**, **locação**, **escavação**. Raiz, lixo e terra preta **não** podem ficar sob a fundação.",
+        "exemplos": []
+      },
+      "dica": "O solo precisa estar firme e sem material que apodrece.",
+      "dicaBolso": "Limpa, nivela, marca, cava.",
+      "fonte": "SENAI, Construção civil: pedreiro de alvenaria",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "A compactação de um aterro deve ser feita:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "em uma única camada alta, com terra encharcada."
+        },
+        {
+          "letra": "B",
+          "texto": "somente depois de pronto o piso cerâmico."
+        },
+        {
+          "letra": "C",
+          "texto": "em camadas de um metro, com terra bem seca."
+        },
+        {
+          "letra": "D",
+          "texto": "em camadas finas, com a terra levemente úmida."
+        },
+        {
+          "letra": "E",
+          "texto": "apenas com o peso da chuva, durante um mês."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "Camadas finas, em torno de 20 cm, permitem que o esforço do compactador chegue ao fundo. Terra seca demais não se une, e encharcada vira lama.",
+      "aula": {
+        "titulo": "Compactar o aterro",
+        "texto": "**Camadas de cerca de 20 cm**, **umidade certa** (a terra forma um bolo na mão sem escorrer) e compactador ou **soquete**. Aterro solto **cede** e trinca o piso.",
+        "exemplos": []
+      },
+      "dica": "O esforço não alcança camadas grossas.",
+      "dicaBolso": "Fina e úmida.",
+      "fonte": "SENAI, Fundações e concreto armado",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "A função da fundação é:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "transmitir o peso da construção para o solo."
+        },
+        {
+          "letra": "B",
+          "texto": "proteger a parede da luz do sol."
+        },
+        {
+          "letra": "C",
+          "texto": "aumentar a altura do pé-direito."
+        },
+        {
+          "letra": "D",
+          "texto": "dar acabamento à fachada da casa."
+        },
+        {
+          "letra": "E",
+          "texto": "apoiar somente o telhado da casa."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "A fundação recebe as cargas de paredes, pilares e lajes e as distribui em solo firme. Se for mal feita, a obra afunda e aparecem trincas.",
+      "aula": {
+        "titulo": "Para que serve a fundação",
+        "texto": "Caminho do peso: **laje → viga → pilar → fundação → solo**. O tipo de fundação depende do **solo** e da **carga** e é definido pelo **engenheiro**.",
+        "exemplos": []
+      },
+      "dica": "É a parte que encontra o chão.",
+      "dicaBolso": "Fundação leva o peso ao solo.",
+      "fonte": "SENAI, Fundações e concreto armado",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "São exemplos de fundação rasa, também chamada de superficial ou direta:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "estaca e tubulão."
+        },
+        {
+          "letra": "B",
+          "texto": "estaca-raiz e estaca pré-moldada."
+        },
+        {
+          "letra": "C",
+          "texto": "sapata e radier."
+        },
+        {
+          "letra": "D",
+          "texto": "verga e contraverga."
+        },
+        {
+          "letra": "E",
+          "texto": "chapisco e emboço."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "Sapata, bloco e radier transmitem a carga pela base, em pouca profundidade. Estacas e tubulões são fundações profundas.",
+      "aula": {
+        "titulo": "Rasa e profunda",
+        "texto": "**Rasas:** **sapata** (isolada ou corrida), **bloco** e **radier** (laje sobre o solo). **Profundas:** **estaca** e **tubulão**, quando o solo firme está **fundo**.",
+        "exemplos": []
+      },
+      "dica": "Radier é uma laje apoiada no chão.",
+      "dicaBolso": "Sapata e radier: rasas.",
+      "fonte": "ABNT NBR 6122 (projeto e execução de fundações)",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "A viga de concreto que liga as fundações e recebe as paredes do térreo chama-se:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "cumeeira."
+        },
+        {
+          "letra": "B",
+          "texto": "contraverga."
+        },
+        {
+          "letra": "C",
+          "texto": "viga calha."
+        },
+        {
+          "letra": "D",
+          "texto": "platibanda."
+        },
+        {
+          "letra": "E",
+          "texto": "viga baldrame."
+        }
+      ],
+      "gabarito": "E",
+      "explicacao": "O baldrame corre junto ao solo, distribui o peso das paredes e amarra a fundação. Precisa ser impermeabilizado para a umidade não subir.",
+      "aula": {
+        "titulo": "Viga baldrame",
+        "texto": "Fica no **nível do chão**, sob as **paredes do térreo**. Receba a **impermeabilização** no **topo** e nas **laterais** antes da alvenaria.",
+        "exemplos": []
+      },
+      "dica": "É onde se assenta a primeira fiada.",
+      "dicaBolso": "Baldrame: base das paredes.",
+      "fonte": "SENAI, Fundações e concreto armado",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "No fundo da vala, antes de armar a sapata, costuma-se lançar uma camada fina de concreto magro. Ela serve para:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "substituir a armadura de aço da sapata."
+        },
+        {
+          "letra": "B",
+          "texto": "regularizar o fundo e separar a armadura da terra."
+        },
+        {
+          "letra": "C",
+          "texto": "deixar a fundação mais leve e flexível."
+        },
+        {
+          "letra": "D",
+          "texto": "impedir a cura do concreto da sapata."
+        },
+        {
+          "letra": "E",
+          "texto": "dar cor ao concreto da fundação."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O concreto magro, chamado de lastro, tem pouco cimento. Ele limpa e nivela o fundo e evita que a terra contamine o concreto e o aço.",
+      "aula": {
+        "titulo": "Lastro de concreto magro",
+        "texto": "Camada de cerca de **5 cm**, com **pouco cimento**, **sem função estrutural**. Protege a armadura do contato com o **solo**.",
+        "exemplos": []
+      },
+      "dica": "O aço não pode encostar na terra.",
+      "dicaBolso": "Lastro: limpa e nivela.",
+      "fonte": "SENAI, Fundações e concreto armado",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "O cimento Portland, ao ser misturado com água:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "evapora e perde todo o peso."
+        },
+        {
+          "letra": "B",
+          "texto": "vira areia fina depois de seco."
+        },
+        {
+          "letra": "C",
+          "texto": "continua mole até receber a cal."
+        },
+        {
+          "letra": "D",
+          "texto": "reage e endurece com o passar do tempo."
+        },
+        {
+          "letra": "E",
+          "texto": "endurece apenas se for aquecido."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "O cimento é um aglomerante hidráulico: a reação com a água, chamada de hidratação, faz a pasta endurecer, inclusive em ambiente úmido.",
+      "aula": {
+        "titulo": "Cimento",
+        "texto": "É o **aglomerante**: a \"cola\" da massa. A reação com a água é a **hidratação**. A **pega** começa em torno de **1 hora** ou mais, por isso a massa tem **tempo de uso**.",
+        "exemplos": []
+      },
+      "dica": "É uma reação química, e não uma simples secagem.",
+      "dicaBolso": "Cimento + água = pedra.",
+      "fonte": "ABNT NBR 16697 (cimento Portland: requisitos)",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Os sacos de cimento devem ser guardados:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "em local seco, sobre estrado e longe da parede."
+        },
+        {
+          "letra": "B",
+          "texto": "no chão de terra, cobertos com areia."
+        },
+        {
+          "letra": "C",
+          "texto": "encostados na parede, em local úmido."
+        },
+        {
+          "letra": "D",
+          "texto": "ao ar livre, para não ficarem abafados."
+        },
+        {
+          "letra": "E",
+          "texto": "abertos, para o cimento respirar melhor."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "A umidade faz o cimento empedrar e perder a resistência. O estrado e o afastamento da parede impedem o contato com a água.",
+      "aula": {
+        "titulo": "Guardar cimento",
+        "texto": "**Seco**, **coberto**, sobre **estrado**, **longe da parede** e pilhas de até **10 sacos** (até 15, por no máximo 15 dias). Use primeiro o **mais antigo**. Validade: em geral **90 dias**.",
+        "exemplos": []
+      },
+      "dica": "Qual é o maior inimigo do cimento parado?",
+      "dicaBolso": "Cimento odeia umidade.",
+      "fonte": "ABNT NBR 12655 (concreto: preparo, controle e recebimento)",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Um saco de cimento está com pedras duras que não se desfazem com a mão. O pedreiro deve:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "moer as pedras e usar na laje."
+        },
+        {
+          "letra": "B",
+          "texto": "misturar com cimento novo no pilar."
+        },
+        {
+          "letra": "C",
+          "texto": "não usar esse cimento."
+        },
+        {
+          "letra": "D",
+          "texto": "molhar o saco e esperar um dia."
+        },
+        {
+          "letra": "E",
+          "texto": "usar o dobro da quantidade na viga."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "As pedras duras mostram que o cimento já reagiu com a umidade e perdeu a capacidade de colar. Usá-lo enfraquece a obra.",
+      "aula": {
+        "titulo": "Cimento empedrado",
+        "texto": "Torrão que se desfaz **na mão** pode ser só compressão da pilha. Pedra **dura** é cimento **já hidratado**: **descarte** para uso estrutural.",
+        "exemplos": []
+      },
+      "dica": "A reação já aconteceu dentro do saco.",
+      "dicaBolso": "Empedrou duro, não usa.",
+      "fonte": "ABNT NBR 12655 (concreto: preparo, controle e recebimento)",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "A cal hidratada melhora a argamassa de assentamento e reboco porque:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "faz a massa endurecer em um minuto."
+        },
+        {
+          "letra": "B",
+          "texto": "torna a massa resistente ao fogo."
+        },
+        {
+          "letra": "C",
+          "texto": "substitui a areia na mistura."
+        },
+        {
+          "letra": "D",
+          "texto": "aumenta o peso do tijolo."
+        },
+        {
+          "letra": "E",
+          "texto": "deixa a massa mais plástica e retém a água."
+        }
+      ],
+      "gabarito": "E",
+      "explicacao": "A cal dá trabalhabilidade, ou \"liga\", e segura a água, o que ajuda na aderência e reduz fissuras.",
+      "aula": {
+        "titulo": "Cal na argamassa",
+        "texto": "**Cimento:** resistência. **Cal:** liga e retenção de água. **Areia:** volume e controle da retração. **Água:** reação e plasticidade.",
+        "exemplos": []
+      },
+      "dica": "A massa com cal é mais macia de trabalhar.",
+      "dicaBolso": "Cal dá liga.",
+      "fonte": "SENAI, Construção civil: pedreiro de alvenaria",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "A areia e a brita usadas no concreto são chamadas de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "aditivos."
+        },
+        {
+          "letra": "B",
+          "texto": "agregados."
+        },
+        {
+          "letra": "C",
+          "texto": "aglomerantes."
+        },
+        {
+          "letra": "D",
+          "texto": "pigmentos."
+        },
+        {
+          "letra": "E",
+          "texto": "impermeabilizantes."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "Agregados dão volume e resistência ao concreto: areia é o miúdo, e brita, o graúdo. O aglomerante é o cimento.",
+      "aula": {
+        "titulo": "Agregados",
+        "texto": "**Miúdo:** areia (passa na peneira de **4,75 mm**). **Graúdo:** brita. **Aglomerante:** cimento e cal. **Aditivo:** produto que muda uma propriedade, em pequena dose.",
+        "exemplos": []
+      },
+      "dica": "Eles se agregam à pasta de cimento.",
+      "dicaBolso": "Areia miúda, brita graúda.",
+      "fonte": "ABNT NBR 7211 (agregados para concreto)",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Um traço de concreto é 1:2:3 em volume. Para 2 latas de cimento, são necessárias:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "2 latas de areia e 3 de brita."
+        },
+        {
+          "letra": "B",
+          "texto": "6 latas de areia e 4 de brita."
+        },
+        {
+          "letra": "C",
+          "texto": "4 latas de areia e 5 de brita."
+        },
+        {
+          "letra": "D",
+          "texto": "4 latas de areia e 6 de brita."
+        },
+        {
+          "letra": "E",
+          "texto": "3 latas de areia e 4 de brita."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "Multiplica-se cada parte por 2: cimento 1 × 2 = 2, areia 2 × 2 = 4 e brita 3 × 2 = 6.",
+      "aula": {
+        "titulo": "Multiplicar o traço",
+        "texto": "A ordem é **cimento : areia : brita**. Se o cimento dobra, **tudo dobra**. Use sempre a **mesma lata** para medir.",
+        "exemplos": []
+      },
+      "dica": "Dobre todas as partes.",
+      "dicaBolso": "Dobrou o cimento, dobra tudo.",
+      "fonte": "SENAI, Matemática aplicada à construção",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Uma argamassa tem traço 1:2:8 de cimento, cal e areia, em volume. Se forem usados 16 baldes de areia, serão necessários:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "2 baldes de cimento e 4 de cal."
+        },
+        {
+          "letra": "B",
+          "texto": "1 balde de cimento e 2 de cal."
+        },
+        {
+          "letra": "C",
+          "texto": "4 baldes de cimento e 2 de cal."
+        },
+        {
+          "letra": "D",
+          "texto": "2 baldes de cimento e 8 de cal."
+        },
+        {
+          "letra": "E",
+          "texto": "8 baldes de cimento e 16 de cal."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "16 baldes são o dobro de 8. Então dobra-se tudo: 1 × 2 = 2 de cimento e 2 × 2 = 4 de cal.",
+      "aula": {
+        "titulo": "Achar as partes do traço",
+        "texto": "Descubra **por quanto** a parte conhecida foi multiplicada (16 ÷ 8 = **2**) e multiplique as outras pelo **mesmo número**.",
+        "exemplos": []
+      },
+      "dica": "16 é quantas vezes 8?",
+      "dicaBolso": "Ache o fator e aplique em todos.",
+      "fonte": "SENAI, Matemática aplicada à construção",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "No preparo manual do concreto, a água deve ser colocada:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "de uma só vez, antes do cimento e da areia."
+        },
+        {
+          "letra": "B",
+          "texto": "somente depois de o concreto estar na forma."
+        },
+        {
+          "letra": "C",
+          "texto": "aos poucos, depois de misturar bem os materiais secos."
+        },
+        {
+          "letra": "D",
+          "texto": "em qualquer quantidade, até a massa escorrer."
+        },
+        {
+          "letra": "E",
+          "texto": "um dia depois da mistura dos materiais secos."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "Primeiro se misturam areia e cimento até a cor ficar igual, depois a brita, e a água entra aos poucos, na quantidade do traço. Assim a mistura fica uniforme.",
+      "aula": {
+        "titulo": "Mistura manual",
+        "texto": "**Superfície limpa e impermeável**; misture **areia + cimento** até cor uniforme; junte a **brita**; abra a **coroa** e ponha a **água aos poucos**.",
+        "exemplos": []
+      },
+      "dica": "Os secos vêm antes.",
+      "dicaBolso": "Seco primeiro, água aos poucos.",
+      "fonte": "SENAI, Fundações e concreto armado",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Ao misturar concreto na betoneira, é correto colocar primeiro:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "todo o cimento seco, sozinho."
+        },
+        {
+          "letra": "B",
+          "texto": "toda a areia seca, sozinha."
+        },
+        {
+          "letra": "C",
+          "texto": "o cimento já empedrado."
+        },
+        {
+          "letra": "D",
+          "texto": "a massa que sobrou do dia anterior."
+        },
+        {
+          "letra": "E",
+          "texto": "a brita com parte da água."
+        }
+      ],
+      "gabarito": "E",
+      "explicacao": "A brita com parte da água lava o tambor e evita que a massa grude. Depois entram o cimento, o restante da água e a areia.",
+      "aula": {
+        "titulo": "Ordem na betoneira",
+        "texto": "Ordem usual: **brita + parte da água**, **cimento**, **restante da água** e **areia**, com o tambor **girando**. Misture por uns **3 minutos** e **lave** a máquina no fim.",
+        "exemplos": []
+      },
+      "dica": "A brita ajuda a limpar o tambor.",
+      "dicaBolso": "Brita e água abrem a mistura.",
+      "fonte": "SENAI, Fundações e concreto armado",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "O molde em forma de cone, usado para verificar se o concreto fresco está mole ou seco demais, serve para o ensaio de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "compressão."
+        },
+        {
+          "letra": "B",
+          "texto": "abatimento, ou slump."
+        },
+        {
+          "letra": "C",
+          "texto": "estanqueidade."
+        },
+        {
+          "letra": "D",
+          "texto": "aderência."
+        },
+        {
+          "letra": "E",
+          "texto": "permeabilidade."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O ensaio de abatimento do tronco de cone, ou slump test, mede a consistência do concreto fresco. A resistência à compressão se mede em corpos de prova já endurecidos.",
+      "aula": {
+        "titulo": "Slump test",
+        "texto": "Enche-se o **cone** em **3 camadas**, com **25 golpes** em cada uma, retira-se o cone e mede-se **quanto o concreto baixou**. Baixou demais pode indicar **água em excesso**.",
+        "exemplos": []
+      },
+      "dica": "Mede quanto o concreto baixa.",
+      "dicaBolso": "Slump: quanto abaixou.",
+      "fonte": "ABNT NBR 16889 (concreto: abatimento do tronco de cone)",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "O vibrador de imersão é usado no concreto para:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "aumentar a quantidade de água da mistura."
+        },
+        {
+          "letra": "B",
+          "texto": "aquecer o concreto nos dias de frio."
+        },
+        {
+          "letra": "C",
+          "texto": "cortar as barras de aço da armadura."
+        },
+        {
+          "letra": "D",
+          "texto": "retirar o ar e preencher bem a forma."
+        },
+        {
+          "letra": "E",
+          "texto": "secar o concreto em poucos minutos."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "O adensamento elimina bolhas e vazios e envolve a armadura. Sem ele, surgem ninhos de concretagem, também chamados de bicheiras.",
+      "aula": {
+        "titulo": "Adensamento",
+        "texto": "Introduza a agulha **na vertical**, por **poucos segundos**, **sem encostar** na armadura nem na forma, e **retire devagar**. Vibrar demais **separa** a brita da pasta.",
+        "exemplos": []
+      },
+      "dica": "Buracos na peça aparecem quando falta essa etapa.",
+      "dicaBolso": "Vibrou, tirou o ar.",
+      "fonte": "ABNT NBR 14931 (execução de estruturas de concreto)",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Depois de retirar a forma de um pilar, aparecem vazios com brita solta e aço à vista. Esse defeito é chamado de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "ninho de concretagem, ou bicheira."
+        },
+        {
+          "letra": "B",
+          "texto": "eflorescência."
+        },
+        {
+          "letra": "C",
+          "texto": "cura úmida."
+        },
+        {
+          "letra": "D",
+          "texto": "junta de dilatação."
+        },
+        {
+          "letra": "E",
+          "texto": "contraflecha."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "O ninho resulta de falta de adensamento, concreto seco demais ou vazamento da nata pela forma. O reparo é definido pelo responsável técnico, porque o aço fica exposto à corrosão.",
+      "aula": {
+        "titulo": "Ninho de concretagem",
+        "texto": "Evite com **forma bem fechada**, **vibração correta** e lançamento de **altura baixa** (até cerca de 2 m). Não esconda com reboco: **avise o responsável**.",
+        "exemplos": []
+      },
+      "dica": "O nome lembra uma casa de abelhas.",
+      "dicaBolso": "Bicheira: faltou vibrar.",
+      "fonte": "ABNT NBR 14931 (execução de estruturas de concreto)",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "O concreto não deve ser lançado de grande altura porque:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "a água da mistura vira vapor."
+        },
+        {
+          "letra": "B",
+          "texto": "o cimento perde a cor cinza."
+        },
+        {
+          "letra": "C",
+          "texto": "a brita se separa da argamassa."
+        },
+        {
+          "letra": "D",
+          "texto": "a forma fica mais resistente."
+        },
+        {
+          "letra": "E",
+          "texto": "o aço muda de comprimento."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "A queda livre causa segregação: a brita vai para o fundo e a pasta fica em cima. Usa-se funil, calha, tromba ou janela na forma para diminuir a altura.",
+      "aula": {
+        "titulo": "Segregação",
+        "texto": "**Segregação** é a **separação** dos materiais. Ocorre por **queda alta**, **água demais** ou **vibração em excesso**. Limite usual de queda livre: cerca de **2 m**.",
+        "exemplos": []
+      },
+      "dica": "O material mais pesado chega primeiro ao fundo.",
+      "dicaBolso": "Alto demais separa.",
+      "fonte": "ABNT NBR 14931 (execução de estruturas de concreto)",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "A cura do concreto deve começar logo após o início do endurecimento e ser mantida, em obras comuns, por pelo menos:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "1 hora."
+        },
+        {
+          "letra": "B",
+          "texto": "6 horas."
+        },
+        {
+          "letra": "C",
+          "texto": "1 dia."
+        },
+        {
+          "letra": "D",
+          "texto": "60 dias."
+        },
+        {
+          "letra": "E",
+          "texto": "7 dias."
+        }
+      ],
+      "gabarito": "E",
+      "explicacao": "Manter a superfície úmida por cerca de 7 dias ou mais, conforme o cimento, evita a perda rápida de água, fissuras e baixa resistência. A resistência de projeto costuma ser medida aos 28 dias.",
+      "aula": {
+        "titulo": "Prazo da cura",
+        "texto": "**Molhe** várias vezes ao dia, cubra com **manta, areia ou lona**. **7 dias** é a referência prática. **28 dias** é a idade usual da **resistência** de projeto.",
+        "exemplos": []
+      },
+      "dica": "É cerca de uma semana.",
+      "dicaBolso": "Cura 7, resistência 28.",
+      "fonte": "ABNT NBR 14931 (execução de estruturas de concreto)",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "No concreto armado, a função principal do aço é:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "aumentar a quantidade de água da mistura."
+        },
+        {
+          "letra": "B",
+          "texto": "resistir aos esforços de tração."
+        },
+        {
+          "letra": "C",
+          "texto": "deixar a superfície mais lisa e brilhante."
+        },
+        {
+          "letra": "D",
+          "texto": "impedir a entrada de luz na peça."
+        },
+        {
+          "letra": "E",
+          "texto": "substituir o cimento na parte de baixo."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O concreto resiste bem à compressão e mal à tração. O aço, colocado onde a peça é puxada, resiste à tração.",
+      "aula": {
+        "titulo": "Concreto e aço",
+        "texto": "**Concreto:** aguenta ser **apertado** (compressão). **Aço:** aguenta ser **puxado** (tração). Em viga simples apoiada, o aço principal fica **embaixo**.",
+        "exemplos": []
+      },
+      "dica": "O concreto se rompe fácil quando é puxado.",
+      "dicaBolso": "Concreto aperta, aço puxa.",
+      "fonte": "ABNT NBR 6118 (estruturas de concreto)",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Os espaçadores, conhecidos como cocadas, são colocados entre a armadura e a forma para:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "deixar a armadura encostada na forma."
+        },
+        {
+          "letra": "B",
+          "texto": "aumentar o peso próprio da laje."
+        },
+        {
+          "letra": "C",
+          "texto": "facilitar a entrada de água na peça."
+        },
+        {
+          "letra": "D",
+          "texto": "garantir o cobrimento do aço pelo concreto."
+        },
+        {
+          "letra": "E",
+          "texto": "substituir os estribos do pilar."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "O cobrimento protege o aço da umidade e do fogo. Se a barra encosta na forma, ela fica exposta e enferruja.",
+      "aula": {
+        "titulo": "Cobrimento",
+        "texto": "O **cobrimento** é a camada de concreto **entre o aço e a superfície**. Vem definido no **projeto**. Falta de cobrimento: **ferrugem**, o concreto **estufa e solta**.",
+        "exemplos": []
+      },
+      "dica": "O aço não pode aparecer.",
+      "dicaBolso": "Cocada garante o cobrimento.",
+      "fonte": "ABNT NBR 6118 (estruturas de concreto)",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Os estribos, usados em vigas e pilares, têm a função de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "envolver as barras principais e resistir ao esforço cortante."
+        },
+        {
+          "letra": "B",
+          "texto": "ligar a viga ao piso cerâmico da obra."
+        },
+        {
+          "letra": "C",
+          "texto": "aumentar a quantidade de brita na mistura."
+        },
+        {
+          "letra": "D",
+          "texto": "permitir a passagem dos canos de esgoto."
+        },
+        {
+          "letra": "E",
+          "texto": "apoiar as tábuas da forma durante a cura."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "Os estribos mantêm as barras longitudinais na posição, resistem ao cisalhamento e evitam a flambagem das barras dos pilares.",
+      "aula": {
+        "titulo": "Estribos",
+        "texto": "São as \"**argolas**\" amarradas com **arame recozido**. O **espaçamento** do projeto não pode ser aumentado para economizar.",
+        "exemplos": []
+      },
+      "dica": "São as peças dobradas em volta das barras.",
+      "dicaBolso": "Estribo abraça as barras.",
+      "fonte": "ABNT NBR 6118 (estruturas de concreto)",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Antes de lançar o concreto, a forma de madeira deve estar:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "suja de serragem e solta."
+        },
+        {
+          "letra": "B",
+          "texto": "seca e com frestas abertas."
+        },
+        {
+          "letra": "C",
+          "texto": "limpa, bem travada e molhada."
+        },
+        {
+          "letra": "D",
+          "texto": "coberta com terra e folhas."
+        },
+        {
+          "letra": "E",
+          "texto": "com pregos soltos e sem escora."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "A forma limpa e travada mantém o formato da peça. Molhar a madeira evita que ela roube a água do concreto. As frestas deixariam fugir a nata de cimento.",
+      "aula": {
+        "titulo": "Forma pronta para concretar",
+        "texto": "Confira: **medidas**, **prumo e nível**, **travamento**, **escoras**, **limpeza**, **frestas vedadas**, **desmoldante** ou madeira **molhada**, e **armadura** na posição.",
+        "exemplos": []
+      },
+      "dica": "Madeira seca absorve água.",
+      "dicaBolso": "Limpa, firme e úmida.",
+      "fonte": "ABNT NBR 14931 (execução de estruturas de concreto)",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "A retirada das escoras de uma laje deve ser feita:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "no dia seguinte, em qualquer tipo de laje."
+        },
+        {
+          "letra": "B",
+          "texto": "logo que a superfície ficar seca ao toque."
+        },
+        {
+          "letra": "C",
+          "texto": "quando for preciso usar a madeira em outro local."
+        },
+        {
+          "letra": "D",
+          "texto": "antes da retirada das laterais das formas."
+        },
+        {
+          "letra": "E",
+          "texto": "no prazo autorizado pelo responsável técnico."
+        }
+      ],
+      "gabarito": "E",
+      "explicacao": "O prazo depende da resistência que o concreto já alcançou, do vão e do cimento. Retirar cedo pode causar deformação ou queda da laje.",
+      "aula": {
+        "titulo": "Desforma e escoras",
+        "texto": "**Laterais** saem primeiro, em poucos dias. **Fundos e escoras** ficam mais tempo. Retire as escoras do **meio para os apoios** em vãos comuns e **da ponta para o apoio** nos balanços, conforme o projeto.",
+        "exemplos": []
+      },
+      "dica": "A pressa derruba a laje.",
+      "dicaBolso": "Escora só sai com autorização.",
+      "fonte": "ABNT NBR 14931 (execução de estruturas de concreto)",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Na laje pré-moldada comum, as peças de enchimento apoiadas entre as vigotas são:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "as telhas de fibrocimento."
+        },
+        {
+          "letra": "B",
+          "texto": "as lajotas cerâmicas ou blocos de isopor."
+        },
+        {
+          "letra": "C",
+          "texto": "os azulejos quebrados."
+        },
+        {
+          "letra": "D",
+          "texto": "as pedras de fundação."
+        },
+        {
+          "letra": "E",
+          "texto": "as placas de vidro."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "As vigotas trabalham como pequenas vigas, e as lajotas ou o EPS preenchem os espaços. Por cima, vão a armadura de distribuição e a capa de concreto.",
+      "aula": {
+        "titulo": "Laje pré-moldada",
+        "texto": "Partes: **vigotas**, **enchimento** (lajota ou **EPS**), **armadura** de distribuição e **capa** de concreto. Escore **antes** de colocar as lajotas. Pise em **tábuas**, e não na lajota.",
+        "exemplos": []
+      },
+      "dica": "São peças leves, de cerâmica ou EPS.",
+      "dicaBolso": "Vigota, lajota, ferro e capa.",
+      "fonte": "ABNT NBR 14859 (lajes pré-fabricadas de concreto)",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Uma laje maciça de 4 m por 5 m, com 10 cm de espessura, precisa de um volume de concreto, com 5% a mais para perdas, de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "2,00 m³."
+        },
+        {
+          "letra": "B",
+          "texto": "2,50 m³."
+        },
+        {
+          "letra": "C",
+          "texto": "1,05 m³."
+        },
+        {
+          "letra": "D",
+          "texto": "2,10 m³."
+        },
+        {
+          "letra": "E",
+          "texto": "21,00 m³."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "4 × 5 × 0,10 = 2,00 m³. Com 5% de perda: 2,00 × 1,05 = 2,10 m³.",
+      "aula": {
+        "titulo": "Volume com perda",
+        "texto": "Ache o **volume** e **acrescente a perda**: 5% de 2,00 é **0,10**. Some os dois.",
+        "exemplos": []
+      },
+      "dica": "Calcule o volume e depois some 5%.",
+      "dicaBolso": "Volume + perda.",
+      "fonte": "SENAI, Matemática aplicada à construção",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Para fazer 1 m² de certa parede são gastos 25 tijolos. Para 18 m², prevendo mais 10% de perda, devem ser comprados:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "495 tijolos."
+        },
+        {
+          "letra": "B",
+          "texto": "450 tijolos."
+        },
+        {
+          "letra": "C",
+          "texto": "460 tijolos."
+        },
+        {
+          "letra": "D",
+          "texto": "500 tijolos."
+        },
+        {
+          "letra": "E",
+          "texto": "550 tijolos."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "18 × 25 = 450 tijolos. 10% de 450 são 45. Total: 450 + 45 = 495.",
+      "aula": {
+        "titulo": "Quantidade de tijolos",
+        "texto": "**Área × tijolos por m² + perda**. A perda cobre **quebras e recortes**, em geral de **5% a 10%**.",
+        "exemplos": []
+      },
+      "dica": "Calcule sem perda e some 10%.",
+      "dicaBolso": "Área × consumo + perda.",
+      "fonte": "SENAI, Matemática aplicada à construção",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Três pedreiros fazem um muro em 8 dias. No mesmo ritmo, quatro pedreiros farão o mesmo muro em:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "4 dias."
+        },
+        {
+          "letra": "B",
+          "texto": "5 dias."
+        },
+        {
+          "letra": "C",
+          "texto": "6 dias."
+        },
+        {
+          "letra": "D",
+          "texto": "7 dias."
+        },
+        {
+          "letra": "E",
+          "texto": "10 dias."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "Mais pessoas, menos dias: é regra de três inversa. 3 × 8 = 24 dias de trabalho; 24 ÷ 4 = 6 dias.",
+      "aula": {
+        "titulo": "Regra de três inversa",
+        "texto": "Multiplique **pessoas × dias** para achar o **trabalho total** e divida pelo **novo número de pessoas**.",
+        "exemplos": []
+      },
+      "dica": "Com mais gente, o prazo diminui.",
+      "dicaBolso": "Mais gente, menos dias.",
+      "fonte": "SENAI, Matemática aplicada à construção",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Um caminhão entregou areia que formou um volume de 2 m de comprimento, 3 m de largura e 1 m de altura média. A quantidade é de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "5 m³."
+        },
+        {
+          "letra": "B",
+          "texto": "6 m²."
+        },
+        {
+          "letra": "C",
+          "texto": "12 m³."
+        },
+        {
+          "letra": "D",
+          "texto": "60 m³."
+        },
+        {
+          "letra": "E",
+          "texto": "6 m³."
+        }
+      ],
+      "gabarito": "E",
+      "explicacao": "Volume: 2 × 3 × 1 = 6 m³. A unidade m² mede área, e não volume.",
+      "aula": {
+        "titulo": "Cubicar material",
+        "texto": "**Cubicar** é medir o **volume**: comprimento × largura × altura **média**. Areia, brita, terra e concreto se compram em **m³**.",
+        "exemplos": []
+      },
+      "dica": "Três medidas dão metro cúbico.",
+      "dicaBolso": "Três medidas: m³.",
+      "fonte": "SENAI, Matemática aplicada à construção",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "A terra retirada de uma vala costuma ocupar, depois de solta, volume maior do que tinha no solo. Esse aumento é chamado de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "recalque."
+        },
+        {
+          "letra": "B",
+          "texto": "empolamento."
+        },
+        {
+          "letra": "C",
+          "texto": "adensamento."
+        },
+        {
+          "letra": "D",
+          "texto": "cura."
+        },
+        {
+          "letra": "E",
+          "texto": "retração."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "Ao ser escavada, a terra se solta e ganha ar entre os grãos. Por isso é preciso prever mais viagens de caminhão. Recalque é o afundamento da fundação.",
+      "aula": {
+        "titulo": "Empolamento",
+        "texto": "Terra comum cresce, em média, **25% a 30%** depois de escavada. Exemplo: 10 m³ no corte viram cerca de **12,5 a 13 m³** no caminhão.",
+        "exemplos": []
+      },
+      "dica": "A terra solta \"cresce\".",
+      "dicaBolso": "Empolou: a terra cresceu.",
+      "fonte": "SENAI, Terraplenagem e movimento de terra",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Recalque diferencial é a situação em que:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "a tinta da parede muda de cor com o sol."
+        },
+        {
+          "letra": "B",
+          "texto": "o cimento endurece antes de ser usado."
+        },
+        {
+          "letra": "C",
+          "texto": "a telha fica com inclinação maior que a prevista."
+        },
+        {
+          "letra": "D",
+          "texto": "uma parte da fundação afunda mais que a outra."
+        },
+        {
+          "letra": "E",
+          "texto": "o piso recebe uma demão extra de rejunte."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "O afundamento desigual força as paredes e causa trincas inclinadas, em geral a 45 graus, perto de portas e janelas. A causa deve ser avaliada por profissional.",
+      "aula": {
+        "titulo": "Recalque diferencial",
+        "texto": "Sinal comum: **trinca inclinada** que aumenta. **Não** adianta só tapar: chame o **engenheiro**. Causas: **solo fraco**, aterro solto, **vazamento** de água.",
+        "exemplos": []
+      },
+      "dica": "\"Diferencial\" quer dizer desigual.",
+      "dicaBolso": "Afundou desigual, trincou inclinado.",
+      "fonte": "SENAI, Fundações e concreto armado",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Uma vala de fundação com mais de 1,25 m de profundidade só pode receber trabalhadores se tiver:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "taludes ou escoramento e meio de saída rápida."
+        },
+        {
+          "letra": "B",
+          "texto": "somente uma placa com o nome da obra."
+        },
+        {
+          "letra": "C",
+          "texto": "somente um colega olhando de longe."
+        },
+        {
+          "letra": "D",
+          "texto": "água no fundo, para firmar as paredes."
+        },
+        {
+          "letra": "E",
+          "texto": "terra retirada empilhada na borda."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "A NR-18 exige estabilidade garantida por talude ou escoramento e escada ou rampa próxima. A terra na borda aumenta o risco de desmoronamento.",
+      "aula": {
+        "titulo": "Segurança em vala",
+        "texto": "**Mais de 1,25 m:** **escorar** ou inclinar as laterais e pôr **escada**. **Terra retirada** longe da borda, na distância **definida no projeto**. Chuva pede nova avaliação.",
+        "exemplos": []
+      },
+      "dica": "A terra pode desabar em segundos.",
+      "dicaBolso": "Passou de 1,25 m: escore.",
+      "fonte": "NR-18 (Segurança e saúde no trabalho na indústria da construção)",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "A betoneira está girando, e uma pedra ficou presa. O pedreiro deve:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "retirar com a mão, com rapidez."
+        },
+        {
+          "letra": "B",
+          "texto": "empurrar com o pé, usando bota."
+        },
+        {
+          "letra": "C",
+          "texto": "desligar a máquina antes de mexer."
+        },
+        {
+          "letra": "D",
+          "texto": "colocar a pá com o tambor em giro."
+        },
+        {
+          "letra": "E",
+          "texto": "pedir ao ajudante que segure o tambor."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "As partes móveis prendem mão, roupa e ferramenta. Desliga-se e se corta a energia antes de qualquer intervenção.",
+      "aula": {
+        "titulo": "Betoneira segura",
+        "texto": "**Terreno firme**, **aterramento elétrico**, **proteção** nas engrenagens, sem **luva solta** ou manga larga perto do giro, e **desligada** para limpar.",
+        "exemplos": []
+      },
+      "dica": "Máquina em movimento não se toca.",
+      "dicaBolso": "Desligou, aí sim mexeu.",
+      "fonte": "NR-12 e NR-18",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "O cimento úmido em contato prolongado com a pele pode causar:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "resfriado e tosse."
+        },
+        {
+          "letra": "B",
+          "texto": "perda da audição."
+        },
+        {
+          "letra": "C",
+          "texto": "aumento da visão."
+        },
+        {
+          "letra": "D",
+          "texto": "queda de pressão atmosférica."
+        },
+        {
+          "letra": "E",
+          "texto": "queimadura e dermatite."
+        }
+      ],
+      "gabarito": "E",
+      "explicacao": "O cimento molhado é alcalino e irrita e queima a pele. Usam-se luvas e botas impermeáveis, e a pele atingida deve ser lavada com bastante água.",
+      "aula": {
+        "titulo": "Cimento e pele",
+        "texto": "Use **luva** e **bota impermeáveis**, **calça comprida** e **óculos**. Respingou? **Lave com muita água**. Roupa molhada de massa deve ser **trocada**.",
+        "exemplos": []
+      },
+      "dica": "É um produto que irrita e queima.",
+      "dicaBolso": "Massa na pele: lave logo.",
+      "fonte": "NR-6 e ficha de segurança do cimento Portland",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Ao fim do dia, as ferramentas usadas com massa devem ser:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "deixadas na masseira até o dia seguinte."
+        },
+        {
+          "letra": "B",
+          "texto": "lavadas, secas e guardadas em local protegido."
+        },
+        {
+          "letra": "C",
+          "texto": "jogadas no monte de areia, sem lavar."
+        },
+        {
+          "letra": "D",
+          "texto": "guardadas sujas, para a massa proteger o metal."
+        },
+        {
+          "letra": "E",
+          "texto": "enterradas no canteiro, para evitar furto."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "A massa endurecida estraga colher, desempenadeira e nível. Lavar logo, secar e guardar aumenta a vida útil e a segurança.",
+      "aula": {
+        "titulo": "Cuidar da ferramenta",
+        "texto": "**Lavar** antes de endurecer, **secar** para não enferrujar, **conferir** cabos e **guardar** no lugar. Cabo **rachado** se **troca**, não se remenda.",
+        "exemplos": []
+      },
+      "dica": "A massa vira pedra em poucas horas.",
+      "dicaBolso": "Lava, seca e guarda.",
+      "fonte": "SENAI, Construção civil: pedreiro de alvenaria",
+      "dificuldade": 1
+    }
+  ]
+}

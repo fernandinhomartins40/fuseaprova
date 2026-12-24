@@ -1,0 +1,1701 @@
+{
+  "assunto": "bib-pedreiro-alvenaria-acabamento",
+  "nome": "Alvenaria, revestimento, piso e impermeabilização",
+  "cargos": "todos",
+  "status": "rascunho",
+  "origem": "autoral",
+  "questoes": [
+    {
+      "enunciado": "A parede que serve só para fechar e dividir os ambientes, sem sustentar a laje, é de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "alvenaria de vedação."
+        },
+        {
+          "letra": "B",
+          "texto": "alvenaria estrutural."
+        },
+        {
+          "letra": "C",
+          "texto": "concreto protendido."
+        },
+        {
+          "letra": "D",
+          "texto": "contenção de solo."
+        },
+        {
+          "letra": "E",
+          "texto": "fundação corrida."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "A alvenaria de vedação apenas fecha vãos; o peso vai para vigas e pilares. A estrutural sustenta a construção e não pode ser cortada ou retirada sem projeto.",
+      "aula": {
+        "titulo": "Vedação e estrutural",
+        "texto": "**Vedação:** fecha. **Estrutural:** **sustenta** a laje e as paredes de cima. Nunca abra vão ou rasgo em parede estrutural **sem autorização do engenheiro**.",
+        "exemplos": []
+      },
+      "dica": "Vedar é fechar.",
+      "dicaBolso": "Vedação fecha, estrutural segura.",
+      "fonte": "SENAI, Construção civil: pedreiro de alvenaria",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Um morador pede para abrir uma porta em parede de alvenaria estrutural. O pedreiro deve:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "abrir com marreta, desde que use escora de madeira."
+        },
+        {
+          "letra": "B",
+          "texto": "abrir de noite, quando houver menos peso na laje."
+        },
+        {
+          "letra": "C",
+          "texto": "não abrir sem projeto e autorização do engenheiro."
+        },
+        {
+          "letra": "D",
+          "texto": "abrir somente a metade superior da parede."
+        },
+        {
+          "letra": "E",
+          "texto": "abrir e reforçar depois com gesso e massa fina."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "Na alvenaria estrutural, a parede sustenta o prédio. Um corte sem cálculo pode causar trincas ou desabamento.",
+      "aula": {
+        "titulo": "Parede que sustenta",
+        "texto": "Antes de cortar qualquer parede, descubra se ela é **estrutural**. Sinal comum: prédio **sem pilares e vigas aparentes**, com **blocos estruturais**. Na dúvida, **pare**.",
+        "exemplos": []
+      },
+      "dica": "Essa parede segura o peso de cima.",
+      "dicaBolso": "Parede estrutural não se corta.",
+      "fonte": "SENAI, Construção civil: pedreiro de alvenaria",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "O assentamento de uma parede deve começar:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "pelo meio, sem usar a linha de apoio."
+        },
+        {
+          "letra": "B",
+          "texto": "pela última fiada, de cima para baixo."
+        },
+        {
+          "letra": "C",
+          "texto": "pela porta, em qualquer altura da parede."
+        },
+        {
+          "letra": "D",
+          "texto": "pelos tijolos quebrados, para aproveitá-los."
+        },
+        {
+          "letra": "E",
+          "texto": "pelos cantos, com a linha esticada entre eles."
+        }
+      ],
+      "gabarito": "E",
+      "explicacao": "Os cantos, ou prumadas, são levantados primeiro, com prumo e nível. A linha esticada entre eles guia cada fiada.",
+      "aula": {
+        "titulo": "Começar pelos cantos",
+        "texto": "**1ª fiada:** marcação no esquadro. **Cantos:** em prumo e nível, em forma de escadinha. **Linha:** entre os cantos, guia as fiadas do meio.",
+        "exemplos": []
+      },
+      "dica": "A linha precisa de dois pontos firmes.",
+      "dicaBolso": "Canto primeiro, linha depois.",
+      "fonte": "SENAI, Construção civil: pedreiro de alvenaria",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "A primeira fiada da parede merece mais cuidado porque:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "é a única que fica aparente depois do reboco."
+        },
+        {
+          "letra": "B",
+          "texto": "define o alinhamento e o esquadro de toda a parede."
+        },
+        {
+          "letra": "C",
+          "texto": "é a única que não precisa de argamassa."
+        },
+        {
+          "letra": "D",
+          "texto": "pode ser feita sem conferir as medidas."
+        },
+        {
+          "letra": "E",
+          "texto": "será retirada quando a parede ficar pronta."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "Um erro na primeira fiada se repete nas seguintes. Conferem-se medidas, esquadro, nível e posição das portas antes de continuar.",
+      "aula": {
+        "titulo": "Primeira fiada",
+        "texto": "Também chamada de **marcação**. Confira **eixos**, **esquadro** (3, 4 e 5), **nível** e **vãos de porta**. A base deve estar **limpa e impermeabilizada**.",
+        "exemplos": []
+      },
+      "dica": "O que começa torto continua torto.",
+      "dicaBolso": "Primeira fiada certa, parede certa.",
+      "fonte": "SENAI, Construção civil: pedreiro de alvenaria",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "A espessura usual da junta de argamassa entre os tijolos ou blocos é de cerca de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "1 mm."
+        },
+        {
+          "letra": "B",
+          "texto": "4 cm."
+        },
+        {
+          "letra": "C",
+          "texto": "6 cm."
+        },
+        {
+          "letra": "D",
+          "texto": "1 cm."
+        },
+        {
+          "letra": "E",
+          "texto": "10 cm."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "Juntas em torno de 1 cm dão boa aderência sem gasto excessivo. Junta grossa consome massa, deforma mais e enfraquece a parede.",
+      "aula": {
+        "titulo": "Junta de assentamento",
+        "texto": "Junta de **10 mm**, igual na **horizontal** e na **vertical**. Junta **muito fina** não acerta diferenças; **muito grossa** retrai e trinca.",
+        "exemplos": []
+      },
+      "dica": "É a largura aproximada de um dedo mínimo.",
+      "dicaBolso": "Junta: 1 cm.",
+      "fonte": "ABNT NBR 8545 (alvenaria sem função estrutural)",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Em dia quente e seco, o tijolo cerâmico comum deve ser umedecido antes do assentamento para:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "não puxar a água da argamassa."
+        },
+        {
+          "letra": "B",
+          "texto": "ficar mais leve no transporte."
+        },
+        {
+          "letra": "C",
+          "texto": "mudar de cor e combinar com a massa."
+        },
+        {
+          "letra": "D",
+          "texto": "diminuir de tamanho na parede."
+        },
+        {
+          "letra": "E",
+          "texto": "aumentar o tempo de queima."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "O tijolo seco absorve depressa a água da massa, que perde aderência. Deve ficar úmido, e não encharcado. Bloco de concreto, em regra, é assentado seco.",
+      "aula": {
+        "titulo": "Molhar o tijolo",
+        "texto": "**Tijolo cerâmico:** umedecer, sem encharcar. **Bloco de concreto:** assentar **seco**, porque incha com a água e depois **retrai**, o que causa fissura.",
+        "exemplos": []
+      },
+      "dica": "O barro queimado é poroso.",
+      "dicaBolso": "Tijolo úmido, bloco de concreto seco.",
+      "fonte": "SENAI, Construção civil: pedreiro de alvenaria",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "A verga é a peça de concreto colocada:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "embaixo da fundação."
+        },
+        {
+          "letra": "B",
+          "texto": "no alto do telhado."
+        },
+        {
+          "letra": "C",
+          "texto": "sobre o vão de portas e janelas."
+        },
+        {
+          "letra": "D",
+          "texto": "dentro da caixa de gordura."
+        },
+        {
+          "letra": "E",
+          "texto": "entre o piso e o rodapé."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "A verga recebe o peso da parede sobre o vão. A contraverga fica embaixo da janela. As duas evitam trincas nos cantos.",
+      "aula": {
+        "titulo": "Verga e contraverga",
+        "texto": "**Verga:** **em cima** da porta e da janela. **Contraverga:** **embaixo** da janela. Devem passar do vão, em geral **20 cm ou mais** para cada lado.",
+        "exemplos": []
+      },
+      "dica": "É o apoio da parede sobre a abertura.",
+      "dicaBolso": "Verga em cima, contraverga embaixo.",
+      "fonte": "ABNT NBR 8545 (alvenaria sem função estrutural)",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Trincas inclinadas que saem dos cantos inferiores de uma janela indicam, em geral, falta de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "rejunte."
+        },
+        {
+          "letra": "B",
+          "texto": "cumeeira."
+        },
+        {
+          "letra": "C",
+          "texto": "chapisco no teto."
+        },
+        {
+          "letra": "D",
+          "texto": "desempenadeira."
+        },
+        {
+          "letra": "E",
+          "texto": "contraverga."
+        }
+      ],
+      "gabarito": "E",
+      "explicacao": "Os cantos do vão concentram esforços. Sem contraverga, a parede trinca abaixo da janela. Nos cantos de cima, a falta seria da verga.",
+      "aula": {
+        "titulo": "Trinca no canto da janela",
+        "texto": "**Canto de baixo:** faltou **contraverga**. **Canto de cima:** faltou **verga**, ou ela é **curta**. O reparo inclui reforço, e não só massa.",
+        "exemplos": []
+      },
+      "dica": "A trinca está embaixo da janela.",
+      "dicaBolso": "Trincou embaixo: contraverga.",
+      "fonte": "SENAI, Construção civil: pedreiro de alvenaria",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "O encunhamento, feito no encontro da parede de vedação com a viga ou laje de cima, deve ser executado:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "antes de assentar a primeira fiada."
+        },
+        {
+          "letra": "B",
+          "texto": "alguns dias depois de levantar a parede."
+        },
+        {
+          "letra": "C",
+          "texto": "no mesmo minuto do último tijolo."
+        },
+        {
+          "letra": "D",
+          "texto": "depois de pintar a parede."
+        },
+        {
+          "letra": "E",
+          "texto": "antes de concretar a viga."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "A argamassa da parede encolhe ao secar. Esperar alguns dias, em geral 7 ou mais, evita fresta e trinca no encontro com a estrutura.",
+      "aula": {
+        "titulo": "Encunhamento",
+        "texto": "É o **aperto** final entre parede e viga, com **tijolos inclinados** ou **massa expansiva**. Espere a parede **assentar**. Em prédio, começa-se pelos **andares de cima**.",
+        "exemplos": []
+      },
+      "dica": "A massa precisa encolher primeiro.",
+      "dicaBolso": "Espera assentar, depois aperta.",
+      "fonte": "ABNT NBR 8545 (alvenaria sem função estrutural)",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Para ligar a parede de tijolos ao pilar de concreto, evitando a trinca no encontro, usam-se:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "folhas de jornal e fita adesiva."
+        },
+        {
+          "letra": "B",
+          "texto": "tinta à base de óleo e massa corrida."
+        },
+        {
+          "letra": "C",
+          "texto": "cunhas de madeira deixadas na parede."
+        },
+        {
+          "letra": "D",
+          "texto": "telas ou ferros de amarração e chapisco no pilar."
+        },
+        {
+          "letra": "E",
+          "texto": "pedaços de vidro presos na argamassa."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "O pilar liso não segura a massa. O chapisco cria aspereza, e a tela ou o ferro-cabelo prende a parede ao pilar.",
+      "aula": {
+        "titulo": "Ligação parede e pilar",
+        "texto": "**Chapiscar** o pilar, fixar **tela metálica** ou **ferro-cabelo** a cada **duas ou três fiadas** e **preencher bem** a junta vertical.",
+        "exemplos": []
+      },
+      "dica": "É preciso aspereza e amarração.",
+      "dicaBolso": "Chapisca e amarra.",
+      "fonte": "SENAI, Construção civil: pedreiro de alvenaria",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Tijolos levantados em prumo quer dizer que a parede está:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "na vertical, sem inclinar para os lados."
+        },
+        {
+          "letra": "B",
+          "texto": "com a superfície lisa e pintada."
+        },
+        {
+          "letra": "C",
+          "texto": "com todos os tijolos molhados."
+        },
+        {
+          "letra": "D",
+          "texto": "mais larga embaixo do que em cima."
+        },
+        {
+          "letra": "E",
+          "texto": "apoiada em escoras de madeira."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "O prumo mostra a linha vertical. Confere-se a parede durante a subida, a cada poucas fiadas, porque depois não há como corrigir sem desmanchar.",
+      "aula": {
+        "titulo": "Parede em prumo",
+        "texto": "Encoste o **taco** do prumo no alto da parede e deixe o **peso** descer. Se o peso **encosta de leve**, está em prumo. **Afastado ou forçado**: a parede está torta.",
+        "exemplos": []
+      },
+      "dica": "É a posição do fio com o peso.",
+      "dicaBolso": "Prumo: em pé de verdade.",
+      "fonte": "SENAI, Construção civil: pedreiro de alvenaria",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Para nivelar a altura de pontos distantes, um em cada lado da obra, a ferramenta manual mais indicada é:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "a colher de pedreiro."
+        },
+        {
+          "letra": "B",
+          "texto": "o esquadro de madeira."
+        },
+        {
+          "letra": "C",
+          "texto": "o nível de mangueira."
+        },
+        {
+          "letra": "D",
+          "texto": "a trena de bolso."
+        },
+        {
+          "letra": "E",
+          "texto": "o fio de prumo."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "A água nas duas pontas de uma mangueira transparente fica na mesma altura, mesmo com obstáculo no caminho. Não pode haver bolha de ar nem dobra.",
+      "aula": {
+        "titulo": "Nível de mangueira",
+        "texto": "**Mangueira transparente**, **cheia**, **sem bolhas** e **sem dobras**. Marque os pontos quando a água **parar**. Serve de base para piso, teto e alvenaria.",
+        "exemplos": []
+      },
+      "dica": "Usa água para comparar os dois pontos.",
+      "dicaBolso": "Água parada marca o nível.",
+      "fonte": "SENAI, Construção civil: pedreiro de alvenaria",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "A ordem correta das camadas do revestimento de argamassa em uma parede é:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "reboco, chapisco e emboço."
+        },
+        {
+          "letra": "B",
+          "texto": "emboço, reboco e chapisco."
+        },
+        {
+          "letra": "C",
+          "texto": "chapisco, reboco e emboço."
+        },
+        {
+          "letra": "D",
+          "texto": "emboço, chapisco e reboco."
+        },
+        {
+          "letra": "E",
+          "texto": "chapisco, emboço e reboco."
+        }
+      ],
+      "gabarito": "E",
+      "explicacao": "O chapisco cria aderência, o emboço regulariza a superfície e o reboco dá o acabamento.",
+      "aula": {
+        "titulo": "Três camadas",
+        "texto": "**Chapisco:** áspero, para **segurar**. **Emboço:** massa grossa, para **acertar**. **Reboco:** massa fina, para **alisar**. A massa única une as duas últimas.",
+        "exemplos": []
+      },
+      "dica": "Primeiro aderir, depois acertar, depois alisar.",
+      "dicaBolso": "CER: chapisco, emboço, reboco.",
+      "fonte": "ABNT NBR 7200 (revestimento de argamassa: execução)",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "O chapisco é aplicado na parede para:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "dar o acabamento final para a pintura."
+        },
+        {
+          "letra": "B",
+          "texto": "aumentar a aderência da camada seguinte."
+        },
+        {
+          "letra": "C",
+          "texto": "impedir a passagem de som entre cômodos."
+        },
+        {
+          "letra": "D",
+          "texto": "substituir a argamassa de assentamento."
+        },
+        {
+          "letra": "E",
+          "texto": "esconder os canos aparentes."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O chapisco, de cimento e areia grossa, com traço comum 1:3, deixa a superfície áspera para o emboço se prender.",
+      "aula": {
+        "titulo": "Chapisco",
+        "texto": "Traço usual **1:3** (cimento e **areia grossa**), massa **mole**, lançada com a colher. Não se alisa. Espere cerca de **3 dias** antes do emboço.",
+        "exemplos": []
+      },
+      "dica": "A superfície fica áspera de propósito.",
+      "dicaBolso": "Chapisco é o que gruda.",
+      "fonte": "ABNT NBR 7200 (revestimento de argamassa: execução)",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "As taliscas e as mestras são feitas na parede para:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "prender o telhado à estrutura da casa."
+        },
+        {
+          "letra": "B",
+          "texto": "marcar o lugar das lâmpadas no teto."
+        },
+        {
+          "letra": "C",
+          "texto": "reforçar a fundação contra recalques."
+        },
+        {
+          "letra": "D",
+          "texto": "definir a espessura e o prumo do emboço."
+        },
+        {
+          "letra": "E",
+          "texto": "escoar a água da chuva pela fachada."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "As taliscas são pontos de referência; as mestras, faixas de massa que ligam as taliscas. A régua corre sobre as mestras e corta o excesso.",
+      "aula": {
+        "titulo": "Taliscas e mestras",
+        "texto": "**Talisca:** caco ou madeira assentado no **prumo**. **Mestra:** **faixa vertical** de massa entre taliscas. **Sarrafear:** passar a **régua** apoiada nas mestras.",
+        "exemplos": []
+      },
+      "dica": "São guias para a régua.",
+      "dicaBolso": "Talisca é ponto, mestra é faixa.",
+      "fonte": "ABNT NBR 7200 (revestimento de argamassa: execução)",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Sarrafear a massa é:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "passar a régua para retirar o excesso e nivelar."
+        },
+        {
+          "letra": "B",
+          "texto": "molhar a parede antes do chapisco."
+        },
+        {
+          "letra": "C",
+          "texto": "misturar cimento e areia na masseira."
+        },
+        {
+          "letra": "D",
+          "texto": "cortar o tijolo com a serra."
+        },
+        {
+          "letra": "E",
+          "texto": "aplicar tinta com rolo."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "A régua de alumínio, apoiada nas mestras, corta a sobra de massa. Depois se usa a desempenadeira para dar acabamento.",
+      "aula": {
+        "titulo": "Sarrafear e desempenar",
+        "texto": "Espere a massa **puxar** (firmar). **Sarrafear:** régua em **zigue-zague**, de baixo para cima. **Desempenar:** desempenadeira em **movimentos circulares**, com borrifo de água.",
+        "exemplos": []
+      },
+      "dica": "A ferramenta é uma régua comprida.",
+      "dicaBolso": "Régua corta, desempenadeira alisa.",
+      "fonte": "ABNT NBR 7200 (revestimento de argamassa: execução)",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Se o reboco for desempenado cedo demais, com a massa ainda muito mole, o resultado comum é:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "aumento da resistência da parede."
+        },
+        {
+          "letra": "B",
+          "texto": "secagem imediata do reboco."
+        },
+        {
+          "letra": "C",
+          "texto": "fissura e superfície irregular."
+        },
+        {
+          "letra": "D",
+          "texto": "redução do peso da parede."
+        },
+        {
+          "letra": "E",
+          "texto": "mudança da cor do tijolo."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "A massa mole demais escorre e retrai mais, o que causa fissuras. É preciso esperar o ponto, quando o dedo marca sem grudar.",
+      "aula": {
+        "titulo": "Ponto da massa",
+        "texto": "**Ponto:** aperte com o dedo; ele **marca**, mas a massa **não gruda**. **Cedo:** fissura e escorrimento. **Tarde:** não alisa e esfarela.",
+        "exemplos": []
+      },
+      "dica": "A massa tem hora certa.",
+      "dicaBolso": "Dedo marca e não gruda: é a hora.",
+      "fonte": "ABNT NBR 7200 (revestimento de argamassa: execução)",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Um reboco que soa oco quando recebe batidas leves está:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "com excesso de resistência."
+        },
+        {
+          "letra": "B",
+          "texto": "bem aderido ao tijolo."
+        },
+        {
+          "letra": "C",
+          "texto": "pronto para receber azulejo."
+        },
+        {
+          "letra": "D",
+          "texto": "com umidade ideal de cura."
+        },
+        {
+          "letra": "E",
+          "texto": "descolado da base."
+        }
+      ],
+      "gabarito": "E",
+      "explicacao": "O som oco, ou cavo, mostra que há vazio entre a camada e a base. A área deve ser retirada, limpa, chapiscada e refeita.",
+      "aula": {
+        "titulo": "Som cavo",
+        "texto": "**Bata de leve** com o cabo do martelo. **Som cheio:** aderido. **Som oco:** **solto**, precisa refazer. Causas: base **suja**, **sem chapisco** ou **muito seca**.",
+        "exemplos": []
+      },
+      "dica": "Onde há ar, o som muda.",
+      "dicaBolso": "Som oco: soltou.",
+      "fonte": "ABNT NBR 7200 (revestimento de argamassa: execução)",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "A camada de argamassa feita sobre a laje ou o lastro para nivelar e receber o piso é o:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "chapisco."
+        },
+        {
+          "letra": "B",
+          "texto": "contrapiso."
+        },
+        {
+          "letra": "C",
+          "texto": "rufo."
+        },
+        {
+          "letra": "D",
+          "texto": "baldrame."
+        },
+        {
+          "letra": "E",
+          "texto": "forro."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O contrapiso regulariza a base, embute tubulações e dá o caimento para os ralos.",
+      "aula": {
+        "titulo": "Contrapiso",
+        "texto": "Traço comum **1:4** a **1:5** (cimento e areia), massa **seca tipo farofa**, **compactada** e sarrafeada. Espessura usual de **3 a 6 cm**. Faça a **cura**.",
+        "exemplos": []
+      },
+      "dica": "Fica embaixo do piso.",
+      "dicaBolso": "Contrapiso: base do piso.",
+      "fonte": "SENAI, Construção civil: pedreiro de revestimento",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "No piso do box de um banheiro, o contrapiso deve ter:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "caimento em direção à porta."
+        },
+        {
+          "letra": "B",
+          "texto": "nível perfeito, sem inclinação."
+        },
+        {
+          "letra": "C",
+          "texto": "inclinação para o canto oposto ao ralo."
+        },
+        {
+          "letra": "D",
+          "texto": "caimento em direção ao ralo."
+        },
+        {
+          "letra": "E",
+          "texto": "ondulações para evitar escorregão."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "O caimento, em torno de 1% a 2% no box, leva a água ao ralo. Sem ele, a água empoça e infiltra.",
+      "aula": {
+        "titulo": "Caimento",
+        "texto": "**1%** quer dizer descer **1 cm a cada 1 metro**. Área molhada: cerca de **1%** no piso e até **2%** no box, sempre para o **ralo**. Teste com um **balde de água**.",
+        "exemplos": []
+      },
+      "dica": "Para onde a água deve correr?",
+      "dicaBolso": "Água desce para o ralo.",
+      "fonte": "ABNT NBR 13753 (revestimento de piso interno com placas cerâmicas)",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Um piso deve ter caimento de 1% em um trecho de 3 m até o ralo. O desnível total será de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "3 cm."
+        },
+        {
+          "letra": "B",
+          "texto": "1 cm."
+        },
+        {
+          "letra": "C",
+          "texto": "3 mm."
+        },
+        {
+          "letra": "D",
+          "texto": "10 cm."
+        },
+        {
+          "letra": "E",
+          "texto": "30 cm."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "1% de 3 m: 3 m são 300 cm, e 1% de 300 cm é 3 cm.",
+      "aula": {
+        "titulo": "Calcular o caimento",
+        "texto": "**1% = 1 cm por metro.** Multiplique pelos **metros** até o ralo. Com 2% em 3 m, seriam **6 cm**.",
+        "exemplos": []
+      },
+      "dica": "É um centímetro por metro.",
+      "dicaBolso": "1% é 1 cm por metro.",
+      "fonte": "SENAI, Matemática aplicada à construção",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "A argamassa colante indicada para áreas externas é, em geral, do tipo:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "AC-I."
+        },
+        {
+          "letra": "B",
+          "texto": "gesso cola."
+        },
+        {
+          "letra": "C",
+          "texto": "AC-II."
+        },
+        {
+          "letra": "D",
+          "texto": "massa corrida."
+        },
+        {
+          "letra": "E",
+          "texto": "cal pura."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "A AC-I é para interiores. A AC-II suporta variação de temperatura, umidade e vento, em pisos e paredes externos. A AC-III tem aderência maior e serve para situações mais exigentes.",
+      "aula": {
+        "titulo": "Tipos de argamassa colante",
+        "texto": "**AC-I:** interior. **AC-II:** **interior e exterior**. **AC-III:** alta aderência, como **piso sobre piso**, piscina e peças grandes, conforme o fabricante.",
+        "exemplos": []
+      },
+      "dica": "O número cresce com a exigência.",
+      "dicaBolso": "I dentro, II fora, III exigente.",
+      "fonte": "ABNT NBR 14081 (argamassa colante industrializada)",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "No assentamento de cerâmica, a argamassa colante deve ser espalhada com:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "rolo de lã."
+        },
+        {
+          "letra": "B",
+          "texto": "colher de madeira."
+        },
+        {
+          "letra": "C",
+          "texto": "régua de alumínio."
+        },
+        {
+          "letra": "D",
+          "texto": "pincel de cerdas finas."
+        },
+        {
+          "letra": "E",
+          "texto": "desempenadeira dentada."
+        }
+      ],
+      "gabarito": "E",
+      "explicacao": "O lado liso espalha, e o lado dentado forma cordões de altura uniforme. Ao apertar a peça, os cordões se desfazem e cobrem todo o verso.",
+      "aula": {
+        "titulo": "Desempenadeira dentada",
+        "texto": "**Lado liso:** aplica. **Lado dentado:** forma **cordões**. Peça grande pede **dupla camada**: massa na base **e** no verso. Bata com **martelo de borracha**.",
+        "exemplos": []
+      },
+      "dica": "A ferramenta tem dentes.",
+      "dicaBolso": "Dentes formam cordões.",
+      "fonte": "ABNT NBR 13753 e NBR 13754 (revestimento cerâmico)",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "A argamassa colante espalhada na parede formou uma película seca e já não gruda no dedo. O pedreiro deve:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "molhar com água e assentar a peça."
+        },
+        {
+          "letra": "B",
+          "texto": "retirar essa massa e aplicar uma nova."
+        },
+        {
+          "letra": "C",
+          "texto": "assentar a peça e bater com mais força."
+        },
+        {
+          "letra": "D",
+          "texto": "cobrir a película com pó de cimento."
+        },
+        {
+          "letra": "E",
+          "texto": "esperar o dia seguinte para assentar."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O tempo em aberto acabou. A peça colocada sobre a película não adere e solta depois. Molhar a superfície não recupera a massa.",
+      "aula": {
+        "titulo": "Tempo em aberto",
+        "texto": "É o tempo em que a massa **espalhada** ainda cola. **Teste do dedo:** não sujou, **perdeu**. Espalhe **panos pequenos**, de até **1 m²**, ainda menores com **sol e vento**.",
+        "exemplos": []
+      },
+      "dica": "A massa já perdeu a cola.",
+      "dicaBolso": "Não sujou o dedo, raspa e refaz.",
+      "fonte": "ABNT NBR 13753 e NBR 13754 (revestimento cerâmico)",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Os espaçadores plásticos usados entre as peças cerâmicas servem para:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "aumentar o brilho da cerâmica."
+        },
+        {
+          "letra": "B",
+          "texto": "colar uma peça na outra."
+        },
+        {
+          "letra": "C",
+          "texto": "impedir a secagem do contrapiso."
+        },
+        {
+          "letra": "D",
+          "texto": "manter as juntas com a mesma largura."
+        },
+        {
+          "letra": "E",
+          "texto": "substituir a argamassa colante."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "As juntas uniformes absorvem a dilatação e as diferenças de tamanho das peças e permitem o rejuntamento. A largura é indicada pelo fabricante.",
+      "aula": {
+        "titulo": "Juntas da cerâmica",
+        "texto": "**Junta de assentamento:** entre as peças, com **espaçador**. **Junta de movimentação:** maior, com material **flexível**, em panos grandes. Piso **sem junta** pode **estufar**.",
+        "exemplos": []
+      },
+      "dica": "O nome da peça já explica.",
+      "dicaBolso": "Espaçador: junta igual.",
+      "fonte": "ABNT NBR 13753 e NBR 13754 (revestimento cerâmico)",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Depois do assentamento da cerâmica, o rejuntamento deve ser feito, em geral:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "após 72 horas, com as juntas limpas."
+        },
+        {
+          "letra": "B",
+          "texto": "no mesmo instante do assentamento."
+        },
+        {
+          "letra": "C",
+          "texto": "antes de colar as peças no piso."
+        },
+        {
+          "letra": "D",
+          "texto": "depois de um ano de uso do piso."
+        },
+        {
+          "letra": "E",
+          "texto": "com as juntas cheias de pó e areia."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "O prazo de cerca de três dias permite que a argamassa colante perca umidade e firme. Junta suja prejudica a aderência do rejunte. Siga também o prazo do fabricante.",
+      "aula": {
+        "titulo": "Rejuntar",
+        "texto": "**Espere cerca de 72 h**, **limpe** as juntas, **umedeça** se o fabricante pedir, aplique com **desempenadeira de borracha** em **diagonal** e limpe o excesso com **esponja úmida**.",
+        "exemplos": []
+      },
+      "dica": "São cerca de três dias.",
+      "dicaBolso": "72 horas e junta limpa.",
+      "fonte": "ABNT NBR 13753 e NBR 13754 (revestimento cerâmico)",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Uma sala de 4 m por 6 m receberá piso cerâmico. Com 10% a mais para recortes, a compra deve ser de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "24,0 m²."
+        },
+        {
+          "letra": "B",
+          "texto": "24,1 m²."
+        },
+        {
+          "letra": "C",
+          "texto": "26,4 m²."
+        },
+        {
+          "letra": "D",
+          "texto": "25,0 m²."
+        },
+        {
+          "letra": "E",
+          "texto": "34,0 m²."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "Área: 4 × 6 = 24 m². 10% de 24 são 2,4. Total: 26,4 m².",
+      "aula": {
+        "titulo": "Comprar piso",
+        "texto": "**Área + 10%** no assentamento reto; na **diagonal**, cerca de **15%**. Compre tudo do **mesmo lote**, para não variar cor e tamanho, e arredonde para **caixas inteiras**.",
+        "exemplos": []
+      },
+      "dica": "Ache a área e some 10%.",
+      "dicaBolso": "Área + sobra para recorte.",
+      "fonte": "SENAI, Matemática aplicada à construção",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "A impermeabilização da viga baldrame serve para evitar:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "a entrada de luz pela janela."
+        },
+        {
+          "letra": "B",
+          "texto": "o barulho entre um cômodo e outro."
+        },
+        {
+          "letra": "C",
+          "texto": "a dilatação das telhas no verão."
+        },
+        {
+          "letra": "D",
+          "texto": "o desgaste do piso pelo uso."
+        },
+        {
+          "letra": "E",
+          "texto": "a subida da umidade do solo pela parede."
+        }
+      ],
+      "gabarito": "E",
+      "explicacao": "A umidade sobe pelos poros da alvenaria por capilaridade. A barreira sobre o baldrame corta esse caminho.",
+      "aula": {
+        "titulo": "Umidade que sobe",
+        "texto": "Aplique **argamassa polimérica** ou **emulsão asfáltica** no **topo e nas laterais** do baldrame, em demãos cruzadas. As primeiras fiadas também podem receber massa com **impermeabilizante**.",
+        "exemplos": []
+      },
+      "dica": "A água vem de baixo.",
+      "dicaBolso": "Baldrame selado, parede seca.",
+      "fonte": "ABNT NBR 9575 (impermeabilização: seleção e projeto)",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Manchas de umidade no rodapé, até cerca de um metro de altura, com reboco esfarelando, indicam mais provavelmente:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "goteira no centro do telhado."
+        },
+        {
+          "letra": "B",
+          "texto": "umidade que sobe do solo."
+        },
+        {
+          "letra": "C",
+          "texto": "excesso de tinta na parede."
+        },
+        {
+          "letra": "D",
+          "texto": "falta de verga na janela."
+        },
+        {
+          "letra": "E",
+          "texto": "falta de rejunte no teto."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "A mancha contínua na parte de baixo é típica da umidade ascendente. A de telhado aparece no alto da parede ou no teto. Pintar por cima não resolve.",
+      "aula": {
+        "titulo": "De onde vem a umidade",
+        "texto": "**Embaixo:** solo. **No alto ou no teto:** telhado ou laje. **Ponto isolado, perto de banheiro:** **cano**. Trate a **causa** antes do acabamento.",
+        "exemplos": []
+      },
+      "dica": "Observe a altura da mancha.",
+      "dicaBolso": "Mancha embaixo: vem do chão.",
+      "fonte": "ABNT NBR 9575 (impermeabilização: seleção e projeto)",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Antes de cobrir com proteção a impermeabilização de uma laje, deve-se fazer o teste de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "compressão, com carga de tijolos por um mês."
+        },
+        {
+          "letra": "B",
+          "texto": "abatimento, com cone metálico por uma hora."
+        },
+        {
+          "letra": "C",
+          "texto": "aderência, com fita adesiva por dez minutos."
+        },
+        {
+          "letra": "D",
+          "texto": "estanqueidade, com lâmina de água por 72 horas."
+        },
+        {
+          "letra": "E",
+          "texto": "esquadro, com linha de náilon por um dia."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "A laje é tampada e coberta com água por pelo menos 72 horas. Se não houver vazamento, faz-se a proteção mecânica.",
+      "aula": {
+        "titulo": "Teste de estanqueidade",
+        "texto": "**Tampe o ralo**, forme uma **lâmina de água** e observe **72 horas** por baixo. Só depois vem a **proteção mecânica**, que evita furos na manta.",
+        "exemplos": []
+      },
+      "dica": "É um teste feito com água.",
+      "dicaBolso": "72 h com água, sem pingar.",
+      "fonte": "ABNT NBR 9574 (execução de impermeabilização)",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Nos cantos entre o piso e a parede que receberão manta asfáltica, a superfície deve ser:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "arredondada, em meia-cana."
+        },
+        {
+          "letra": "B",
+          "texto": "deixada em ponta viva."
+        },
+        {
+          "letra": "C",
+          "texto": "coberta com areia solta."
+        },
+        {
+          "letra": "D",
+          "texto": "cortada em degraus."
+        },
+        {
+          "letra": "E",
+          "texto": "molhada até encharcar."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "O canto vivo dobra a manta e provoca ruptura. O arredondamento permite que ela acompanhe a curva sem romper.",
+      "aula": {
+        "titulo": "Preparar a base da manta",
+        "texto": "Base **limpa**, **seca**, com **caimento**, **cantos arredondados** e **sem pontas**. A manta **sobe na parede** e entra no **ralo**. Emendas com sobreposição de cerca de **10 cm**.",
+        "exemplos": []
+      },
+      "dica": "A manta não gosta de dobra seca.",
+      "dicaBolso": "Canto redondo, manta inteira.",
+      "fonte": "ABNT NBR 9574 (execução de impermeabilização)",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "As calhas instaladas no telhado têm a função de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "sustentar o peso das telhas e do forro."
+        },
+        {
+          "letra": "B",
+          "texto": "ventilar o espaço entre o forro e as telhas."
+        },
+        {
+          "letra": "C",
+          "texto": "recolher a água da chuva e levá-la aos condutores."
+        },
+        {
+          "letra": "D",
+          "texto": "impedir a entrada de luz pelas frestas."
+        },
+        {
+          "letra": "E",
+          "texto": "ligar o telhado à fundação da casa."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "A calha recebe a água do beiral, e os condutores verticais a levam à rede de águas pluviais. A água da chuva não pode ir para a rede de esgoto.",
+      "aula": {
+        "titulo": "Drenar a água da chuva",
+        "texto": "**Calha:** recolhe. **Condutor:** desce. **Caixa de areia:** retém sujeira. **Rufo:** protege o **encontro** da parede com o telhado. Limpe antes do **período de chuva**.",
+        "exemplos": []
+      },
+      "dica": "É um canal na beira do telhado.",
+      "dicaBolso": "Calha recolhe, rufo protege.",
+      "fonte": "ABNT NBR 10844 (instalações prediais de águas pluviais)",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "A água da chuva recolhida no telhado deve ser ligada:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "à rede de esgoto sanitário."
+        },
+        {
+          "letra": "B",
+          "texto": "à caixa de gordura da cozinha."
+        },
+        {
+          "letra": "C",
+          "texto": "à fossa séptica da casa."
+        },
+        {
+          "letra": "D",
+          "texto": "ao ralo sifonado do banheiro."
+        },
+        {
+          "letra": "E",
+          "texto": "à rede de águas pluviais."
+        }
+      ],
+      "gabarito": "E",
+      "explicacao": "As redes são separadas. A chuva na rede de esgoto causa transbordamento e volta de esgoto nas casas.",
+      "aula": {
+        "titulo": "Chuva não vai no esgoto",
+        "texto": "**Pluvial:** chuva. **Esgoto:** vaso, pia, chuveiro. Misturar é irregular e **sobrecarrega** a rede. A chuva também pode ser **aproveitada** para limpeza e jardim.",
+        "exemplos": []
+      },
+      "dica": "Cada água tem sua rede.",
+      "dicaBolso": "Chuva no pluvial, esgoto no esgoto.",
+      "fonte": "ABNT NBR 10844 e NBR 8160",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Um dreno feito com tubo furado, brita e manta geotêxtil atrás de um muro de arrimo serve para:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "aumentar o peso do muro contra o vento."
+        },
+        {
+          "letra": "B",
+          "texto": "escoar a água e aliviar a pressão sobre o muro."
+        },
+        {
+          "letra": "C",
+          "texto": "impedir a cura do concreto do muro."
+        },
+        {
+          "letra": "D",
+          "texto": "dar acabamento à parte visível do muro."
+        },
+        {
+          "letra": "E",
+          "texto": "apoiar a cerca elétrica sobre o muro."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "A água acumulada na terra empurra o muro. O dreno a retira, e a manta impede que a terra entupa a brita. Os furos no muro são os barbacãs.",
+      "aula": {
+        "titulo": "Drenagem do muro",
+        "texto": "**Barbacãs:** furos no muro. **Brita:** caminho da água. **Manta geotêxtil:** filtro. Muro de arrimo sem dreno pode **tombar** depois de chuva forte.",
+        "exemplos": []
+      },
+      "dica": "A água faz força sobre o muro.",
+      "dicaBolso": "Muro com dreno não empurra.",
+      "fonte": "SENAI, Fundações e contenções",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "A ferramenta usada para pegar e lançar a massa no assentamento de tijolos é:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "a talhadeira."
+        },
+        {
+          "letra": "B",
+          "texto": "o serrote."
+        },
+        {
+          "letra": "C",
+          "texto": "a desempenadeira dentada."
+        },
+        {
+          "letra": "D",
+          "texto": "a colher de pedreiro."
+        },
+        {
+          "letra": "E",
+          "texto": "o pé de cabra."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "A colher serve para pegar, espalhar e cortar a massa e para bater de leve no tijolo. A talhadeira corta e abre rasgos, junto com a marreta.",
+      "aula": {
+        "titulo": "Ferramentas manuais",
+        "texto": "**Colher:** massa. **Talhadeira e marreta:** cortar e quebrar. **Desempenadeira lisa:** acabar. **Dentada:** cerâmica. **Régua:** sarrafear.",
+        "exemplos": []
+      },
+      "dica": "É a ferramenta símbolo da profissão.",
+      "dicaBolso": "Colher leva a massa.",
+      "fonte": "SENAI, Construção civil: pedreiro de alvenaria",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Para abrir um rasgo na parede de vedação, a fim de embutir um cano, o pedreiro usa manualmente:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "talhadeira e marreta."
+        },
+        {
+          "letra": "B",
+          "texto": "colher e esponja."
+        },
+        {
+          "letra": "C",
+          "texto": "prumo e linha."
+        },
+        {
+          "letra": "D",
+          "texto": "serrote e plaina."
+        },
+        {
+          "letra": "E",
+          "texto": "rolo e bandeja."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "A talhadeira, batida pela marreta, corta o tijolo. Usam-se óculos e luvas. Antes de cortar, verifica-se se há fiação, cano ou função estrutural na parede.",
+      "aula": {
+        "titulo": "Abrir rasgo",
+        "texto": "**Antes:** a parede é estrutural? Há **fio** ou **cano**? **Durante:** óculos, luvas e corte **só na profundidade necessária**. **Depois:** preencha bem com massa.",
+        "exemplos": []
+      },
+      "dica": "Uma corta, a outra bate.",
+      "dicaBolso": "Talhadeira corta, marreta bate.",
+      "fonte": "SENAI, Construção civil: pedreiro de alvenaria",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Ao usar a serra mármore para cortar cerâmica, é indispensável:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "retirar a proteção do disco, para ver melhor."
+        },
+        {
+          "letra": "B",
+          "texto": "segurar a peça com a mão perto do disco."
+        },
+        {
+          "letra": "C",
+          "texto": "usar óculos, protetor auditivo e a proteção do disco."
+        },
+        {
+          "letra": "D",
+          "texto": "usar luva de tecido solta e manga comprida aberta."
+        },
+        {
+          "letra": "E",
+          "texto": "ligar a máquina com o disco encostado na peça."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "O corte lança fragmentos e poeira e faz muito barulho. O disco sem proteção pode causar corte grave. A máquina é ligada fora da peça.",
+      "aula": {
+        "titulo": "Serra mármore",
+        "texto": "**Óculos**, **protetor auditivo**, **máscara** contra poeira e **coifa** no lugar. Peça **bem apoiada**. **Disco certo** e sem trinca. **Desligue da tomada** para trocar o disco.",
+        "exemplos": []
+      },
+      "dica": "Pense em olhos, ouvidos e mãos.",
+      "dicaBolso": "Disco sempre com proteção.",
+      "fonte": "NR-6, NR-12 e NR-18",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "A extensão elétrica usada com a furadeira está com o fio desencapado. O pedreiro deve:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "usar com cuidado, sem encostar no fio."
+        },
+        {
+          "letra": "B",
+          "texto": "enrolar o fio com um pano molhado."
+        },
+        {
+          "letra": "C",
+          "texto": "esconder o fio embaixo da areia."
+        },
+        {
+          "letra": "D",
+          "texto": "usar só em dias sem chuva."
+        },
+        {
+          "letra": "E",
+          "texto": "retirá-la de uso e pedir a troca."
+        }
+      ],
+      "gabarito": "E",
+      "explicacao": "O fio exposto causa choque e incêndio. O equipamento com defeito sai de uso e é reparado por profissional autorizado.",
+      "aula": {
+        "titulo": "Elétrica na obra",
+        "texto": "**Cabo inteiro**, **plugue bom**, **aterramento** e **dispositivo DR**. Cabo **longe da água** e **suspenso** ou protegido. Conserto só por **eletricista autorizado**.",
+        "exemplos": []
+      },
+      "dica": "Defeito elétrico não se contorna.",
+      "dicaBolso": "Fio exposto: tira de uso.",
+      "fonte": "NR-10 e NR-18",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Os andaimes de obra devem ter:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "piso com tábuas soltas e espaçadas."
+        },
+        {
+          "letra": "B",
+          "texto": "piso completo, guarda-corpo, rodapé e base firme."
+        },
+        {
+          "letra": "C",
+          "texto": "apoio sobre tijolos empilhados."
+        },
+        {
+          "letra": "D",
+          "texto": "rodas sem trava durante o trabalho."
+        },
+        {
+          "letra": "E",
+          "texto": "escada improvisada com caixotes."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "A NR-18 exige forração completa e antiderrapante do piso, sistema de proteção contra quedas e apoio firme e nivelado. Tábua solta e base improvisada causam quedas.",
+      "aula": {
+        "titulo": "Andaime seguro",
+        "texto": "**Base** sobre apoio sólido, **piso** sem vãos, **guarda-corpo** e **rodapé**, **acesso** por escada própria e **travamento**. Rodízio só com **trava** e **ninguém em cima** ao mover.",
+        "exemplos": []
+      },
+      "dica": "Procure a opção completa.",
+      "dicaBolso": "Base, piso, guarda-corpo e acesso.",
+      "fonte": "NR-18 (Segurança e saúde no trabalho na indústria da construção)",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "O capacete de segurança na obra protege principalmente contra:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "choque elétrico nos pés."
+        },
+        {
+          "letra": "B",
+          "texto": "poeira nos pulmões."
+        },
+        {
+          "letra": "C",
+          "texto": "barulho das máquinas."
+        },
+        {
+          "letra": "D",
+          "texto": "queda de objetos e batidas na cabeça."
+        },
+        {
+          "letra": "E",
+          "texto": "respingo de massa nas mãos."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "O capacete reduz o impacto. Poeira pede respirador; barulho, protetor auditivo; respingo nas mãos, luva. Capacete trincado ou que sofreu impacto forte deve ser trocado.",
+      "aula": {
+        "titulo": "EPI do pedreiro",
+        "texto": "**Capacete:** cabeça. **Óculos:** olhos. **Protetor:** ouvidos. **Respirador:** pulmões. **Luva e bota:** mãos e pés. **Cinto:** trabalho em **altura**.",
+        "exemplos": []
+      },
+      "dica": "É a parte do corpo que ele cobre.",
+      "dicaBolso": "Cada EPI, uma parte do corpo.",
+      "fonte": "NR-6 (Equipamento de Proteção Individual)",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "O entulho da obra, com restos de tijolo, concreto e argamassa, deve ser:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "separado e levado a local autorizado."
+        },
+        {
+          "letra": "B",
+          "texto": "jogado em terreno baldio."
+        },
+        {
+          "letra": "C",
+          "texto": "queimado no fim do expediente."
+        },
+        {
+          "letra": "D",
+          "texto": "despejado no córrego mais perto."
+        },
+        {
+          "letra": "E",
+          "texto": "colocado na calçada, sem recipiente."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "A Resolução Conama nº 307/2002 classifica esses resíduos como classe A, que podem ser reciclados como agregados, e proíbe o descarte em terrenos vagos, encostas e corpos de água.",
+      "aula": {
+        "titulo": "Resíduos da construção",
+        "texto": "**Classe A:** tijolo, concreto, argamassa (vira **agregado**). **B:** plástico, papel, metal, madeira e gesso. **C:** sem reciclagem viável. **D:** **perigosos**, como tintas e solventes.",
+        "exemplos": []
+      },
+      "dica": "Existe lugar próprio para isso.",
+      "dicaBolso": "Entulho: separa e destina.",
+      "fonte": "Resolução Conama nº 307/2002, arts. 3º e 4º",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Manter o canteiro de obras limpo e organizado é importante, principalmente, porque:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "aumenta o prazo de validade do cimento aberto."
+        },
+        {
+          "letra": "B",
+          "texto": "dispensa o uso de equipamentos de proteção."
+        },
+        {
+          "letra": "C",
+          "texto": "evita acidentes e perda de material."
+        },
+        {
+          "letra": "D",
+          "texto": "permite trabalhar sem ler o projeto."
+        },
+        {
+          "letra": "E",
+          "texto": "reduz a quantidade de aço da estrutura."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "Caminhos livres evitam tropeços; pregos retirados evitam perfurações; material bem guardado não se perde. A limpeza não dispensa o uso de EPI.",
+      "aula": {
+        "titulo": "Canteiro organizado",
+        "texto": "**Circulação livre**, **madeira sem prego**, **material empilhado** com segurança, **entulho retirado** todo dia e **ferramenta no lugar**.",
+        "exemplos": []
+      },
+      "dica": "Pense em tropeço e em desperdício.",
+      "dicaBolso": "Obra limpa, menos acidente.",
+      "fonte": "NR-18 (Segurança e saúde no trabalho na indústria da construção)",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Os tijolos devem ser empilhados na obra:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "na beira da vala aberta, para facilitar o uso."
+        },
+        {
+          "letra": "B",
+          "texto": "em pilha alta e inclinada, encostada na parede nova."
+        },
+        {
+          "letra": "C",
+          "texto": "no meio do caminho por onde passam os carrinhos."
+        },
+        {
+          "letra": "D",
+          "texto": "sobre a laje recém-concretada, em um só ponto."
+        },
+        {
+          "letra": "E",
+          "texto": "em local plano, com altura segura e longe de bordas."
+        }
+      ],
+      "gabarito": "E",
+      "explicacao": "A pilha baixa e amarrada em base plana não tomba. Peso na borda da vala causa desmoronamento, e a carga concentrada em laje nova pode danificá-la.",
+      "aula": {
+        "titulo": "Empilhar material",
+        "texto": "**Base firme**, **pilha amarrada** e baixa, **passagem livre**, **longe de vala e borda**. Na laje, **espalhe** a carga e consulte o responsável.",
+        "exemplos": []
+      },
+      "dica": "Evite o que pode tombar ou ceder.",
+      "dicaBolso": "Plano, baixo e longe da borda.",
+      "fonte": "NR-11 e NR-18",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Para consertar uma fissura fina e estável no reboco, o pedreiro deve primeiro:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "pintar por cima, para esconder a marca."
+        },
+        {
+          "letra": "B",
+          "texto": "abrir e limpar a fissura, retirando partes soltas."
+        },
+        {
+          "letra": "C",
+          "texto": "molhar com óleo, para amaciar a massa."
+        },
+        {
+          "letra": "D",
+          "texto": "cobrir com fita adesiva e papel."
+        },
+        {
+          "letra": "E",
+          "texto": "bater com marreta em toda a parede."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "A limpeza e a abertura em forma de V permitem que o material de reparo penetre e adira. Se a fissura cresce ou é inclinada, procura-se a causa com o responsável técnico.",
+      "aula": {
+        "titulo": "Reparo de fissura",
+        "texto": "**Estável e fina:** abrir em **V**, limpar, umedecer e **preencher** com massa adequada; tela, se preciso. **Crescendo ou inclinada:** pode ser **estrutural**; chame o **engenheiro**.",
+        "exemplos": []
+      },
+      "dica": "O remendo só gruda em base limpa.",
+      "dicaBolso": "Abre, limpa e preenche.",
+      "fonte": "ABNT NBR 7200 (revestimento de argamassa: execução)",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "A mancha branca que aparece na superfície de tijolos e concreto, causada por sais levados pela água, chama-se:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "segregação."
+        },
+        {
+          "letra": "B",
+          "texto": "empolamento."
+        },
+        {
+          "letra": "C",
+          "texto": "adensamento."
+        },
+        {
+          "letra": "D",
+          "texto": "eflorescência."
+        },
+        {
+          "letra": "E",
+          "texto": "encunhamento."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "A água dissolve sais do material e, ao evaporar, deixa o pó branco. Limpa-se a superfície, mas é preciso eliminar a entrada de umidade.",
+      "aula": {
+        "titulo": "Eflorescência",
+        "texto": "**Água + sais = mancha branca**. Limpar com **escova seca** ajuda, mas ela **volta** se a **infiltração** continuar.",
+        "exemplos": []
+      },
+      "dica": "É um pó branco na parede.",
+      "dicaBolso": "Pó branco: tem água passando.",
+      "fonte": "SENAI, Patologia das construções",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Na construção de um muro longo, as juntas de dilatação servem para:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "permitir a movimentação sem trincar o muro."
+        },
+        {
+          "letra": "B",
+          "texto": "deixar passar a água da rua para o terreno."
+        },
+        {
+          "letra": "C",
+          "texto": "economizar tijolos na última fiada."
+        },
+        {
+          "letra": "D",
+          "texto": "apoiar os pilares durante a concretagem."
+        },
+        {
+          "letra": "E",
+          "texto": "marcar o limite entre os vizinhos."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "O material se expande no calor e encolhe no frio. A junta, preenchida com material flexível, absorve esse movimento.",
+      "aula": {
+        "titulo": "Junta de dilatação",
+        "texto": "Calor **expande**, frio **encolhe**. O **projeto** define a distância entre as juntas. Preencha com **selante flexível**, nunca com massa rígida.",
+        "exemplos": []
+      },
+      "dica": "O sol faz o muro \"crescer\".",
+      "dicaBolso": "Junta deixa mexer sem trincar.",
+      "fonte": "SENAI, Construção civil: pedreiro de alvenaria",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "O pedreiro percebe que uma escora da laje em execução está cedendo. A primeira atitude é:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "continuar o trabalho com mais rapidez."
+        },
+        {
+          "letra": "B",
+          "texto": "subir na laje para verificar o peso."
+        },
+        {
+          "letra": "C",
+          "texto": "afastar as pessoas e avisar o responsável."
+        },
+        {
+          "letra": "D",
+          "texto": "retirar a escora sozinho, para trocar."
+        },
+        {
+          "letra": "E",
+          "texto": "esperar o fim do dia para comentar."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "O risco é de desabamento. Isola-se a área e chama-se o responsável, que decide o reforço. Ninguém deve ficar em cima nem embaixo da laje.",
+      "aula": {
+        "titulo": "Risco de queda da laje",
+        "texto": "**Pare**, **afaste** todos, **isole** e **avise**. A NR-1 garante ao trabalhador **interromper** a atividade diante de **risco grave e iminente**.",
+        "exemplos": []
+      },
+      "dica": "Primeiro as pessoas, depois a obra.",
+      "dicaBolso": "Escora cedeu: todos fora.",
+      "fonte": "NR-1, item 1.4.3, e NR-18",
+      "dificuldade": 1
+    }
+  ]
+}

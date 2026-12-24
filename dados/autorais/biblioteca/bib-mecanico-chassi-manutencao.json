@@ -1665,6 +1665,475 @@
       "dicaBolso": "Cadeado e etiqueta: ninguém liga.",
       "fonte": "NR-12, capítulo sobre manutenção, inspeção, preparação, ajuste, reparo e limpeza (gov.br/trabalho-e-emprego).",
       "dificuldade": 2
+    },
+    {
+      "enunciado": "Nos freios a ar de um caminhão, o componente que produz o ar comprimido é:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "o compressor."
+        },
+        {
+          "letra": "B",
+          "texto": "a câmara de freio."
+        },
+        {
+          "letra": "C",
+          "texto": "o cilindro mestre."
+        },
+        {
+          "letra": "D",
+          "texto": "a válvula de descarga rápida."
+        },
+        {
+          "letra": "E",
+          "texto": "o servo a vácuo."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "O compressor, acionado pelo motor, aspira o ar e o envia sob pressão aos reservatórios. As câmaras de freio, chamadas de cuícas, só transformam essa pressão em força.",
+      "aula": {
+        "titulo": "Caminho do ar no freio",
+        "texto": "**Compressor** gera, **reservatório** guarda, **válvula do pedal** libera e **câmara de freio (cuíca)** empurra a alavanca que abre as sapatas.",
+        "exemplos": []
+      },
+      "dica": "Procure quem gera, e não quem usa o ar.",
+      "dicaBolso": "Compressor gera, cuíca empurra.",
+      "fonte": "SENAI, Mecânica de veículos pesados: freios pneumáticos",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Em um caminhão com freio de estacionamento por mola acumuladora, quando o ar do sistema acaba:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "o freio fica totalmente liberado."
+        },
+        {
+          "letra": "B",
+          "texto": "o motor acelera sem controle."
+        },
+        {
+          "letra": "C",
+          "texto": "a mola aplica o freio e trava as rodas."
+        },
+        {
+          "letra": "D",
+          "texto": "a bateria descarrega na mesma hora."
+        },
+        {
+          "letra": "E",
+          "texto": "a direção fica travada para um lado."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "Na câmara de mola acumuladora, o ar mantém a mola comprimida e o freio solto. Sem ar, a mola se expande e aplica o freio. É um sistema de segurança.",
+      "aula": {
+        "titulo": "Mola acumuladora",
+        "texto": "**Com ar:** mola comprimida, veículo **livre**. **Sem ar:** mola solta, freio **aplicado**. A mola guarda muita força: **nunca** abra essa câmara sem travar a mola com o parafuso próprio.",
+        "exemplos": [],
+        "atencao": "Não confunda com a câmara de serviço, que freia quando recebe ar."
+      },
+      "dica": "O sistema foi feito para falhar do lado seguro.",
+      "dicaBolso": "Sem ar, a mola freia.",
+      "fonte": "SENAI, Mecânica de veículos pesados: freios pneumáticos",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Ao pisar na embreagem e engatar a primeira marcha, ouve-se um arranhado. A causa mais provável é:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "o pneu dianteiro está com pressão baixa."
+        },
+        {
+          "letra": "B",
+          "texto": "o filtro de ar está com excesso de poeira."
+        },
+        {
+          "letra": "C",
+          "texto": "a lâmpada do freio está com o filamento rompido."
+        },
+        {
+          "letra": "D",
+          "texto": "o radiador está com o nível de água baixo."
+        },
+        {
+          "letra": "E",
+          "texto": "a embreagem não está desacoplando por completo."
+        }
+      ],
+      "gabarito": "E",
+      "explicacao": "Se a embreagem não desacopla, o eixo de entrada do câmbio continua girando e os dentes arranham. Verificam-se a regulagem, o acionamento e o conjunto da embreagem.",
+      "aula": {
+        "titulo": "Embreagem arrastando",
+        "texto": "**Arrasta:** não desacopla, a marcha **arranha**. **Patina:** não acopla, o motor gira e o veículo **não ganha força**. São defeitos opostos.",
+        "exemplos": []
+      },
+      "dica": "A peça continua girando quando deveria parar.",
+      "dicaBolso": "Arranhou: arrasta. Girou em falso: patina.",
+      "fonte": "SENAI, Mecânica de veículos pesados: embreagem",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "A função dos anéis sincronizadores na caixa de mudanças é:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "aumentar a pressão do óleo do motor."
+        },
+        {
+          "letra": "B",
+          "texto": "igualar as rotações antes do engate da marcha."
+        },
+        {
+          "letra": "C",
+          "texto": "reduzir a temperatura do diferencial."
+        },
+        {
+          "letra": "D",
+          "texto": "travar as rodas durante o estacionamento."
+        },
+        {
+          "letra": "E",
+          "texto": "ligar o câmbio diretamente à bateria."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O sincronizador usa atrito para igualar a rotação da engrenagem e do eixo, o que permite o engate suave. Gasto, ele causa arranhado em uma marcha específica.",
+      "aula": {
+        "titulo": "Sincronizador",
+        "texto": "Funciona como um **pequeno freio cônico**: iguala as rotações e só depois deixa a luva engatar. Se só **uma marcha** arranha, suspeite do **sincronizador** dela.",
+        "exemplos": []
+      },
+      "dica": "O nome já diz: sincronizar.",
+      "dicaBolso": "Sincronizou, engatou.",
+      "fonte": "SENAI, Mecânica de veículos pesados: caixa de mudanças",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "O óleo de uma caixa de câmbio mecânica deve ser:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "o mesmo óleo do motor, em qualquer veículo."
+        },
+        {
+          "letra": "B",
+          "texto": "misturado com fluido de freio, em partes iguais."
+        },
+        {
+          "letra": "C",
+          "texto": "completado até transbordar pelo respiro da caixa."
+        },
+        {
+          "letra": "D",
+          "texto": "o especificado pelo fabricante, no nível indicado."
+        },
+        {
+          "letra": "E",
+          "texto": "trocado por graxa nos veículos com mais de dez anos."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "Cada transmissão pede viscosidade e aditivos próprios. Nível baixo gasta os dentes, e nível alto gera espuma, calor e vazamento pelos retentores.",
+      "aula": {
+        "titulo": "Óleo da transmissão",
+        "texto": "Confira no **manual** a **viscosidade** (por exemplo, SAE 80W-90) e a classe **API GL**. O nível correto costuma ser a borda do **bujão de enchimento**, com o veículo nivelado.",
+        "exemplos": []
+      },
+      "dica": "Na dúvida, quem manda é o manual.",
+      "dicaBolso": "Óleo certo, nível certo.",
+      "fonte": "SENAI, Mecânica de veículos pesados: lubrificação da transmissão",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Há marca de graxa espalhada na parte interna da roda dianteira e estalos ao fazer curvas. O mecânico deve verificar primeiro:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "a coifa e a junta homocinética."
+        },
+        {
+          "letra": "B",
+          "texto": "o alternador e a correia."
+        },
+        {
+          "letra": "C",
+          "texto": "a bomba de combustível."
+        },
+        {
+          "letra": "D",
+          "texto": "o motor de partida."
+        },
+        {
+          "letra": "E",
+          "texto": "a válvula termostática."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "A coifa rasgada deixa sair a graxa e entrar poeira e água, o que gasta a junta homocinética. O estalo em curva é o sinal típico desse desgaste.",
+      "aula": {
+        "titulo": "Junta homocinética",
+        "texto": "A **homocinética** leva o giro à roda mesmo com ela **esterçada**. A **coifa** protege a graxa. Trocar a coifa rasgada logo no início **evita perder a junta**.",
+        "exemplos": []
+      },
+      "dica": "Graxa espalhada pede uma borracha rasgada.",
+      "dicaBolso": "Estalo na curva: homocinética.",
+      "fonte": "SENAI, Mecânica de automóveis: transmissão",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "O regulador de tensão do alternador tem a função de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "aumentar a rotação do motor nas subidas."
+        },
+        {
+          "letra": "B",
+          "texto": "inverter os polos da bateria durante a partida."
+        },
+        {
+          "letra": "C",
+          "texto": "manter a tensão de carga dentro do limite do sistema."
+        },
+        {
+          "letra": "D",
+          "texto": "medir a quantidade de combustível do tanque."
+        },
+        {
+          "letra": "E",
+          "texto": "desligar os faróis quando o motor esquenta."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "A tensão gerada mudaria com a rotação do motor. O regulador a mantém por volta de 14 V nos sistemas de 12 V e de 28 V nos de 24 V, o que protege a bateria e os equipamentos.",
+      "aula": {
+        "titulo": "Regulador de tensão",
+        "texto": "Tensão **baixa** demais: bateria **não carrega**. Tensão **alta** demais: a bateria **ferve** e lâmpadas **queimam**. O regulador evita os dois casos.",
+        "exemplos": []
+      },
+      "dica": "O nome da peça responde.",
+      "dicaBolso": "14 V no carro, 28 V no caminhão.",
+      "fonte": "SENAI, Eletricidade de veículos: sistema de carga",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Duas baterias iguais de 12 V são ligadas em série em um caminhão. A tensão disponível é de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "6 V."
+        },
+        {
+          "letra": "B",
+          "texto": "12 V."
+        },
+        {
+          "letra": "C",
+          "texto": "36 V."
+        },
+        {
+          "letra": "D",
+          "texto": "48 V."
+        },
+        {
+          "letra": "E",
+          "texto": "24 V."
+        }
+      ],
+      "gabarito": "E",
+      "explicacao": "Na ligação em série, as tensões se somam: 12 + 12 = 24 V, e a capacidade em ampère-hora não muda. Em paralelo, a tensão ficaria em 12 V e as capacidades se somariam.",
+      "aula": {
+        "titulo": "Série e paralelo",
+        "texto": "**Série:** positivo de uma no negativo da outra, **soma a tensão**. **Paralelo:** positivo com positivo, negativo com negativo, **soma a capacidade**.",
+        "exemplos": []
+      },
+      "dica": "Série soma os volts.",
+      "dicaBolso": "Série soma volts, paralelo soma ampères-hora.",
+      "fonte": "SENAI, Eletricidade de veículos: baterias",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "O relé é usado no circuito elétrico do veículo para:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "guardar energia para a partida do motor."
+        },
+        {
+          "letra": "B",
+          "texto": "comandar uma corrente alta por meio de uma corrente baixa."
+        },
+        {
+          "letra": "C",
+          "texto": "proteger o circuito, queimando no curto-circuito."
+        },
+        {
+          "letra": "D",
+          "texto": "transformar a corrente contínua em alternada."
+        },
+        {
+          "letra": "E",
+          "texto": "medir a temperatura do líquido de arrefecimento."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "Uma corrente pequena passa pela bobina e fecha os contatos por onde passa a corrente alta de faróis, buzina ou ventoinha. Quem queima para proteger é o fusível.",
+      "aula": {
+        "titulo": "Relé e fusível",
+        "texto": "**Relé:** liga e desliga cargas pesadas por **comando leve**. **Fusível:** **proteção**, abre o circuito no excesso de corrente. **Nunca** troque o fusível por outro de maior amperagem.",
+        "exemplos": []
+      },
+      "dica": "Pense em um interruptor comandado por outro.",
+      "dicaBolso": "Relé comanda, fusível protege.",
+      "fonte": "SENAI, Eletricidade de veículos: componentes",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Um mecânico vai soldar o chassi de um caminhão com módulos eletrônicos. Antes da solda elétrica, ele deve:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "ligar o motor e mantê-lo em alta rotação."
+        },
+        {
+          "letra": "B",
+          "texto": "molhar o chassi com água e detergente."
+        },
+        {
+          "letra": "C",
+          "texto": "encher o tanque para reduzir os gases."
+        },
+        {
+          "letra": "D",
+          "texto": "desligar a bateria e os módulos, conforme o manual."
+        },
+        {
+          "letra": "E",
+          "texto": "retirar somente a lâmpada do freio."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "A corrente de solda pode queimar módulos e alternador. Desligam-se a bateria e os conectores indicados, e o cabo terra da máquina fica perto do ponto de solda.",
+      "aula": {
+        "titulo": "Solda em veículo eletrônico",
+        "texto": "Antes de soldar: **bateria desligada**, **módulos desconectados**, **terra perto da solda**, material inflamável **longe** e **extintor** ao lado.",
+        "exemplos": []
+      },
+      "dica": "A corrente procura caminho até as peças eletrônicas.",
+      "dicaBolso": "Vai soldar? Desligue bateria e módulos.",
+      "fonte": "SENAI, Mecânica de veículos pesados: segurança e reparo de chassi",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "No escapamento de motores a diesel modernos, o reagente ARLA 32 é usado para:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "reduzir os óxidos de nitrogênio dos gases."
+        },
+        {
+          "letra": "B",
+          "texto": "aumentar a octanagem do combustível."
+        },
+        {
+          "letra": "C",
+          "texto": "lubrificar o turbocompressor do motor."
+        },
+        {
+          "letra": "D",
+          "texto": "limpar os bicos injetores por dentro."
+        },
+        {
+          "letra": "E",
+          "texto": "resfriar o óleo da caixa de câmbio."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "O ARLA 32, solução de ureia a 32,5% em água, é injetado no catalisador do sistema SCR. Lá, transforma os óxidos de nitrogênio em nitrogênio e vapor de água. Ele tem tanque próprio.",
+      "aula": {
+        "titulo": "ARLA 32",
+        "texto": "Vai em **tanque separado**, nunca misturado ao diesel. Age no **escapamento** (sistema **SCR**). A falta ou a adulteração aumenta a **poluição** e pode reduzir o torque do motor.",
+        "exemplos": []
+      },
+      "dica": "Ele não entra no motor.",
+      "dicaBolso": "ARLA 32: menos NOx no escape.",
+      "fonte": "Ibama e Conama, Programa Proconve: ARLA 32 e sistema SCR",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Um colega sofreu corte no braço com sangramento forte na oficina. A primeira medida é:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "lavar o corte com gasolina e óleo."
+        },
+        {
+          "letra": "B",
+          "texto": "passar graxa para fechar o ferimento."
+        },
+        {
+          "letra": "C",
+          "texto": "comprimir o local com pano limpo e pedir socorro."
+        },
+        {
+          "letra": "D",
+          "texto": "dar café e mandar o colega caminhar."
+        },
+        {
+          "letra": "E",
+          "texto": "retirar com alicate o objeto encravado."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "A compressão direta com pano limpo controla a maioria dos sangramentos. Chama-se o SAMU (192). Produtos de oficina contaminam, e objeto encravado não deve ser retirado.",
+      "aula": {
+        "titulo": "Sangramento",
+        "texto": "**Comprima** com pano limpo, **mantenha** a pressão, **deite** a pessoa e chame o **192**. Use **luvas**. Objeto encravado **fica no lugar** até o socorro chegar.",
+        "exemplos": []
+      },
+      "dica": "O objetivo é parar a perda de sangue.",
+      "dicaBolso": "Aperta, mantém e liga 192.",
+      "fonte": "Ministério da Saúde, SAMU 192: suporte básico de vida",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Ao verificar a pressão do ar de um sistema de freio pneumático, o manômetro cai rapidamente com o motor desligado e o pedal solto. Isso indica:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "excesso de óleo no cárter."
+        },
+        {
+          "letra": "B",
+          "texto": "bateria com carga completa."
+        },
+        {
+          "letra": "C",
+          "texto": "pneus com pressão acima do normal."
+        },
+        {
+          "letra": "D",
+          "texto": "alinhamento incorreto da direção."
+        },
+        {
+          "letra": "E",
+          "texto": "vazamento de ar no sistema."
+        }
+      ],
+      "gabarito": "E",
+      "explicacao": "Com o motor parado e o pedal solto, a pressão deve se manter. A queda rápida mostra fuga em conexões, mangueiras, válvulas ou câmaras, que se localiza com água e sabão.",
+      "aula": {
+        "titulo": "Teste de estanqueidade",
+        "texto": "Encha o sistema, **desligue** o motor e **observe o manômetro**. Caiu? Passe **água e sabão** nas conexões: a **bolha** mostra o vazamento.",
+        "exemplos": []
+      },
+      "dica": "Se o ar não foi usado, para onde ele foi?",
+      "dicaBolso": "Pressão caiu parada: vazamento.",
+      "fonte": "SENAI, Mecânica de veículos pesados: freios pneumáticos",
+      "dificuldade": 1
     }
   ]
 }

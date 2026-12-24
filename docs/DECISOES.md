@@ -917,3 +917,11 @@ O dono decidiu manter Palmital em R$ 197 até a prova (21/02/2027), sem subir pa
 ## D89: apostila online no cartão em até 3x sem juros (23/12/2026, decisão do dono)
 
 A Apostila Certa (R$ 97) aceita, além do Pix, o cartão em 1 a 3 parcelas sem juros, como dizem os anúncios de Palmital. `POST /apostila/cartao` cria o parcelamento no Asaas e devolve a página dele, onde o aluno digita o cartão; o webhook libera como no Pix. O que for pago primeiro cancela a outra cobrança. A taxa do Asaas fica com o dono. Vale só para a apostila: os pacotes de simulados seguem no Pix.
+
+## D90: Cascavel-PR aberto antes das inscrições (24/12/2026, pedido do dono)
+
+- Concurso `cascavel-pr-2026` (Edital nº 440/2026, FAFIPA, 28 cargos, inscrições de 01 a 31/01/2027, prova em 28/02/2027) no ar com venda aberta. Preço pela D85, nível B: R$ 197 até 08/02/2027 e R$ 297 depois.
+- **Autorais próprias (210):** Lei Orgânica, Estatuto (Lei 2.215/1991), Constituição, improbidade, leis federais e saúde pública, em `dados/autorais/cascavel-pr-2026/`. Entraram também as da biblioteca (D86).
+- **Lei Municipal nº 3.800/2004 (Plano de Cargos):** cai na prova, mas só foi achada a versão original, de 2004. Não há questões dela até aparecer a versão consolidada: ensinar texto revogado é pior que faltar.
+- **Regra de abertura:** a da D83 (200 ou mais questões da profissão, nenhuma de outra, só da banca, com o simulado montando). Cargo abaixo disso aparece como "em breve" e abre depois de receber autorais.
+- **Biblioteca:** novos assuntos `bib-farmacia-tecnico`, `bib-pedreiro-medidas-concreto` e `bib-pedreiro-alvenaria-acabamento`, que servem a qualquer concurso com essas profissões.
