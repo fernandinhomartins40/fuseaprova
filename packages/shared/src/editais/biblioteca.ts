@@ -121,7 +121,10 @@ export const BIBLIOTECA: Readonly<Record<string, Item>> = {
     nome: 'SUSP e direitos humanos',
     profissoes: ['guarda_municipal'],
   },
-  'aut-paraiso-gcm-eca-idoso': { nome: 'ECA e Estatuto do Idoso', profissoes: ['guarda_municipal'] },
+  'aut-paraiso-gcm-eca-idoso': {
+    nome: 'ECA e Estatuto do Idoso',
+    profissoes: ['guarda_municipal'],
+  },
   'aut-paraiso-gcm-estatuto-desarmamento': {
     nome: 'Estatuto do Desarmamento',
     profissoes: ['guarda_municipal'],
@@ -335,6 +338,7 @@ export const CONCURSOS_COM_BIBLIOTECA: ReadonlySet<string> = new Set([
   'piranguinho-mg-2026',
   'itu-sp-2026',
   'claudio-mg-2026',
+  'cascavel-pr-2026',
 ]);
 
 /** O pacote com os assuntos da biblioteca das profissões dos seus cargos (a regra do pacote vence). */

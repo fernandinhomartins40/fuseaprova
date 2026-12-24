@@ -236,7 +236,7 @@ def registrar(arquivo: Path, nome: str, de: str, lista: str) -> None:
         return
     imports = list(re.finditer(r"^import .*;\n", t, re.M))
     t = t[:imports[-1].end()] + f"import {{ {nome} }} from '{de}';\n" + t[imports[-1].end():]
-    t = re.sub(rf"(export const {lista}: [^=]+= \[\n(?:  .*\n)*?)(\];)", rf"\1  {nome},\n\2", t, count=1)
+    t = re.sub(rf"(export const {lista}: [^=]+= \[\n(?:  .*\n)*?)(\](?:\.map\(comBiblioteca\))?;)", rf"\1  {nome},\n\2", t, count=1)
     assert nome + ',' in t, arquivo
     arquivo.write_text(t, encoding='utf-8', newline='\n')
 

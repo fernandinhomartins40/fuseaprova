@@ -102,3 +102,9 @@ Os 10 brasões que só existiam abaixo de 200 px foram refeitos pelo Codex (imag
 | tio-hugo-rs.png | Refeito: a primeira tentativa tirou o "RS" do listel |
 
 A licença continua a do arquivo de origem (tabelas acima). As versões de baixa resolução ficam no histórico do Git.
+
+## 24/12/2026
+
+| Arquivo | Município | Fonte | Licença |
+|---|---|---|---|
+| cascavel-pr.png | Cascavel-PR | Wikimedia Commons, "Brasão de Cascavel (PR).svg" (autor: Prefeitura de Cascavel), PNG de 960 px | Domínio público |

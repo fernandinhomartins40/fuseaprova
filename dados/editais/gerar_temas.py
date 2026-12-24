@@ -292,7 +292,7 @@ def gerar(slug: str) -> None:
     X, pasta = d['constante'], EDITAIS / d['pasta']
     saida = {}
     for c in d['cargos']:
-        nivel = c.get('comuns') or c.get('nivel')
+        nivel = c.get('comuns') or (c['prova'] if c.get('prova') in d.get('comuns', {}) else c.get('nivel'))
         por: dict[str, list[str]] = {P: [], M: [], G: [], E: []}
         for materia, texto in d.get('comuns', {}).get(nivel, {}).items():
             disc = disciplina_da_materia(materia)

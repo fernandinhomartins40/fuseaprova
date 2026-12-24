@@ -82,6 +82,7 @@ import { PACOTE_PIRANGUINHO_2026 } from './piranguinho2026/pacote.js';
 import { PACOTE_SAO_GONCALO_2026 } from './saoGoncalo2026/pacote.js';
 
 import { comBiblioteca } from './biblioteca.js';
+import { PACOTE_CASCAVEL_2026 } from './cascavel2026/pacote.js';
 
 export * from './biblioteca.js';
 export * from './pacote.js';
@@ -166,6 +167,7 @@ export const EDITAIS: readonly PacoteEdital[] = [
   PACOTE_DEFENSORIA_DF_2026,
   PACOTE_PIRANGUINHO_2026,
   PACOTE_SAO_GONCALO_2026,
+  PACOTE_CASCAVEL_2026,
 ].map(comBiblioteca);
 
 /** Pacote do concurso pelo `concursos.slug` (null = concurso ainda sem pacote). */
