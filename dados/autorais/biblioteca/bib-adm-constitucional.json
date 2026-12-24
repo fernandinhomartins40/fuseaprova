@@ -1,0 +1,1674 @@
+{
+ "assunto": "bib-adm-constitucional",
+ "nome": "Direito Constitucional: direitos, Estado, municípios e Poderes",
+ "cargos": "todos",
+ "status": "rascunho",
+ "origem": "autoral",
+ "questoes": [
+  {
+   "enunciado": "É fundamento da República Federativa do Brasil, segundo o art. 1º da Constituição:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "a solução pacífica dos conflitos."
+    },
+    {
+     "letra": "B",
+     "texto": "a dignidade da pessoa humana."
+    },
+    {
+     "letra": "C",
+     "texto": "a erradicação da pobreza."
+    },
+    {
+     "letra": "D",
+     "texto": "a defesa da paz."
+    },
+    {
+     "letra": "E",
+     "texto": "a redução das desigualdades regionais."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "O art. 1º lista soberania, cidadania, dignidade da pessoa humana, valores sociais do trabalho e da livre iniciativa e pluralismo político. Erradicar a pobreza e reduzir desigualdades são objetivos (art. 3º), e defesa da paz e solução pacífica são princípios das relações internacionais (art. 4º).",
+   "aula": {
+    "titulo": "Fundamentos da República",
+    "texto": "Os três primeiros artigos se confundem nas provas. **Fundamento** é a base do Estado, **objetivo** é a meta a alcançar e **princípio internacional** guia a relação com outros países.",
+    "exemplos": [],
+    "macete": "SoCiDiVaPlu: fundamentos. Objetivos começam com verbo."
+   },
+   "dica": "Procure uma base, e não uma meta a cumprir.",
+   "dicaBolso": "Fundamentos: SoCiDiVaPlu.",
+   "fonte": "Constituição Federal, art. 1º (planalto.gov.br)",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Constitui objetivo fundamental da República Federativa do Brasil:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "a soberania nacional diante dos outros países."
+    },
+    {
+     "letra": "B",
+     "texto": "a cidadania como base do Estado brasileiro."
+    },
+    {
+     "letra": "C",
+     "texto": "o pluralismo político e partidário."
+    },
+    {
+     "letra": "D",
+     "texto": "construir uma sociedade livre, justa e solidária."
+    },
+    {
+     "letra": "E",
+     "texto": "a independência nacional nas relações externas."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "O art. 3º traz a construção de uma sociedade livre, justa e solidária, ao lado de desenvolvimento, erradicação da pobreza e promoção do bem de todos. Soberania, pluralismo e cidadania são fundamentos, e independência nacional é princípio das relações internacionais.",
+   "aula": {
+    "titulo": "Objetivos fundamentais",
+    "texto": "Os objetivos são escritos com **verbos de ação**, porque descrevem o que o Estado deve **buscar**. Essa pista gramatical resolve a maioria das questões.",
+    "exemplos": [],
+    "macete": "ConGaErPro: Construir, Garantir, Erradicar e Promover."
+   },
+   "dica": "Observe qual opção começa com um verbo.",
+   "dicaBolso": "Objetivo tem verbo no infinitivo.",
+   "fonte": "Constituição Federal, art. 3º (planalto.gov.br)",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Sem consentimento do morador, a entrada na casa por determinação judicial só é permitida:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "durante o dia."
+    },
+    {
+     "letra": "B",
+     "texto": "com testemunha do bairro."
+    },
+    {
+     "letra": "C",
+     "texto": "em dias úteis apenas."
+    },
+    {
+     "letra": "D",
+     "texto": "somente à noite."
+    },
+    {
+     "letra": "E",
+     "texto": "a qualquer hora."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "O art. 5º, XI, admite a entrada por ordem judicial apenas durante o dia. Em flagrante delito, desastre ou para prestar socorro, a entrada pode ocorrer a qualquer hora, sem ordem. A Constituição não fala em dia útil nem em testemunha.",
+   "aula": {
+    "titulo": "Inviolabilidade do domicílio",
+    "texto": "**Casa**, para esse fim, abrange também quarto de hotel ocupado e escritório fechado ao público. A proteção vale até contra **agentes públicos**.",
+    "exemplos": [],
+    "atencao": "Separe a ordem judicial das situações de urgência, que não têm limite de horário."
+   },
+   "dica": "A ordem do juiz tem limite de horário. Qual?",
+   "dicaBolso": "Ordem judicial: de dia. Flagrante, desastre e socorro: sempre.",
+   "fonte": "Constituição Federal, art. 5º, XI (planalto.gov.br)",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Uma pessoa está presa ilegalmente. A ação constitucional adequada para proteger sua liberdade de locomoção é:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "a ação popular."
+    },
+    {
+     "letra": "B",
+     "texto": "o mandado de segurança."
+    },
+    {
+     "letra": "C",
+     "texto": "o habeas corpus."
+    },
+    {
+     "letra": "D",
+     "texto": "o mandado de injunção."
+    },
+    {
+     "letra": "E",
+     "texto": "o habeas data."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "O habeas corpus protege a liberdade de ir e vir contra ilegalidade ou abuso de poder. O habeas data trata de informações pessoais, o mandado de injunção da falta de norma, a ação popular do patrimônio público, e o mandado de segurança de direito líquido e certo não amparado por habeas corpus ou habeas data.",
+   "aula": {
+    "titulo": "Habeas corpus",
+    "texto": "Cada **remédio constitucional** responde a um problema. Identificar **o que foi violado** leva direto ao nome da ação.",
+    "exemplos": [],
+    "atencao": "A ação também pode ser preventiva, quando há apenas ameaça."
+   },
+   "dica": "O que foi atingido: o corpo, a informação ou um outro direito?",
+   "dicaBolso": "Liberdade de ir e vir: habeas corpus.",
+   "fonte": "Constituição Federal, art. 5º, LXVIII (planalto.gov.br)",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Um servidor teve negado, sem motivo legal, o pagamento de férias comprovado por documentos. Ele quer proteger esse direito contra o ato da autoridade. A ação adequada é:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "o habeas data."
+    },
+    {
+     "letra": "B",
+     "texto": "o habeas corpus."
+    },
+    {
+     "letra": "C",
+     "texto": "o mandado de injunção."
+    },
+    {
+     "letra": "D",
+     "texto": "a ação popular."
+    },
+    {
+     "letra": "E",
+     "texto": "o mandado de segurança."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "Há direito líquido e certo, provado por documentos, violado por autoridade pública, o que é caso de mandado de segurança. Não se pede informação pessoal (habeas data), não falta norma (injunção), não está em jogo a liberdade de locomoção nem a anulação de ato lesivo ao patrimônio público.",
+   "aula": {
+    "titulo": "Mandado de segurança e habeas data",
+    "texto": "**Líquido e certo** é o direito que se prova de imediato, com **documentos**, sem precisar ouvir testemunhas. Essa ação é **residual** em relação a outras duas.",
+    "exemplos": [],
+    "atencao": "O prazo para impetrar é de 120 dias da ciência do ato, segundo a lei."
+   },
+   "dica": "O direito está provado no papel, e quem o violou é autoridade.",
+   "dicaBolso": "Direito líquido e certo: mandado de segurança.",
+   "fonte": "Constituição Federal, art. 5º, LXIX e LXXII (planalto.gov.br)",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Cabe habeas data para:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "anular ato lesivo ao meio ambiente praticado por autoridade."
+    },
+    {
+     "letra": "B",
+     "texto": "garantir a liberdade de quem sofreu prisão por dívida civil."
+    },
+    {
+     "letra": "C",
+     "texto": "conhecer e corrigir dados sobre a própria pessoa em registros públicos."
+    },
+    {
+     "letra": "D",
+     "texto": "suprir a falta de lei que torne viável um direito constitucional."
+    },
+    {
+     "letra": "E",
+     "texto": "obter cópia de contrato firmado entre a prefeitura e uma empresa."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "O art. 5º, LXXII, limita a ação a informações relativas à pessoa do impetrante, em registros de entidades governamentais ou de caráter público, e à retificação de dados. Informação sobre contrato é buscada pela Lei de Acesso, e sua recusa pode ser combatida por mandado de segurança.",
+   "aula": {
+    "titulo": "Habeas data",
+    "texto": "A ação é **gratuita** e **personalíssima** em regra. Antes de propor, é preciso mostrar que houve **recusa** do órgão em informar ou corrigir.",
+    "exemplos": [],
+    "atencao": "Interesse geral em dados públicos não se confunde com dado pessoal."
+   },
+   "dica": "A informação precisa ser de quem?",
+   "dicaBolso": "Habeas data: dados da própria pessoa.",
+   "fonte": "Constituição Federal, art. 5º, LXXII (planalto.gov.br)",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Para propor ação popular contra ato lesivo ao patrimônio público, é parte legítima:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "qualquer pessoa jurídica."
+    },
+    {
+     "letra": "B",
+     "texto": "qualquer cidadão."
+    },
+    {
+     "letra": "C",
+     "texto": "somente partido político."
+    },
+    {
+     "letra": "D",
+     "texto": "qualquer estrangeiro de passagem."
+    },
+    {
+     "letra": "E",
+     "texto": "somente o Ministério Público."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "O art. 5º, LXXIII, legitima qualquer cidadão, isto é, quem está no gozo dos direitos políticos. Pessoa jurídica não tem essa legitimidade (Súmula 365 do STF), e o Ministério Público e partidos usam outros instrumentos.",
+   "aula": {
+    "titulo": "Ação popular",
+    "texto": "A ação protege o **patrimônio público**, a **moralidade**, o **meio ambiente** e o patrimônio **histórico e cultural**. Quem age de boa-fé não paga custas.",
+    "exemplos": [],
+    "atencao": "A prova da cidadania é feita com o título de eleitor ou documento equivalente."
+   },
+   "dica": "A legitimidade está ligada a quem vota.",
+   "dicaBolso": "Ação popular é do cidadão.",
+   "fonte": "Constituição Federal, art. 5º, LXXIII (planalto.gov.br)",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "NÃO tem legitimidade para impetrar mandado de segurança coletivo:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "o cidadão, em nome dos moradores do bairro."
+    },
+    {
+     "letra": "B",
+     "texto": "a organização sindical legalmente constituída."
+    },
+    {
+     "letra": "C",
+     "texto": "a entidade de classe em defesa de seus membros."
+    },
+    {
+     "letra": "D",
+     "texto": "o partido político com representação no Congresso."
+    },
+    {
+     "letra": "E",
+     "texto": "a associação em funcionamento há pelo menos um ano."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "O art. 5º, LXX, dá legitimidade a partido com representação no Congresso e a organização sindical, entidade de classe ou associação constituída e em funcionamento há pelo menos um ano, em defesa dos seus membros. O cidadão sozinho não pode representar o grupo.",
+   "aula": {
+    "titulo": "Mandado de segurança coletivo",
+    "texto": "O instrumento **coletivo** evita muitas ações iguais. A entidade age em nome próprio na defesa dos associados e não precisa de **autorização** de cada um (Súmula 629 do STF).",
+    "exemplos": [],
+    "atencao": "Cidadão sozinho tem outra ação para defender o patrimônio de todos."
+   },
+   "dica": "Uma das opções não é uma entidade.",
+   "dicaBolso": "MS coletivo: partido, sindicato, entidade e associação.",
+   "fonte": "Constituição Federal, art. 5º, LXX (planalto.gov.br)",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Um grupo quer fazer manifestação pacífica e sem armas em uma praça. Segundo a Constituição, é necessário:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "ter entre os organizadores um partido político."
+    },
+    {
+     "letra": "B",
+     "texto": "conseguir ordem judicial que permita o ato."
+    },
+    {
+     "letra": "C",
+     "texto": "obter autorização da prefeitura com taxa paga."
+    },
+    {
+     "letra": "D",
+     "texto": "aguardar aprovação da Câmara de Vereadores."
+    },
+    {
+     "letra": "E",
+     "texto": "apenas avisar previamente a autoridade competente."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "O art. 5º, XVI, assegura a reunião independentemente de autorização, exigindo só prévio aviso e que não se frustre outra reunião marcada antes para o mesmo local. Taxa, ordem judicial e apoio de partido não são condições.",
+   "aula": {
+    "titulo": "Direito de reunião",
+    "texto": "Avisar é diferente de **pedir**. O aviso serve para o poder público organizar o trânsito e a **segurança** e evitar conflito de datas.",
+    "exemplos": [],
+    "atencao": "A falta de paz ou a presença de armas retira a proteção do direito."
+   },
+   "dica": "Compare \"autorização\" com \"aviso\".",
+   "dicaBolso": "Reunião: aviso, sim; autorização, não.",
+   "fonte": "Constituição Federal, art. 5º, XVI (planalto.gov.br)",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Segundo a Constituição, é inafiançável e imprescritível:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "o furto qualificado."
+    },
+    {
+     "letra": "B",
+     "texto": "a tortura."
+    },
+    {
+     "letra": "C",
+     "texto": "o homicídio culposo."
+    },
+    {
+     "letra": "D",
+     "texto": "a prática do racismo."
+    },
+    {
+     "letra": "E",
+     "texto": "o tráfico de drogas."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "O art. 5º, XLII, prevê que o racismo é inafiançável e imprescritível. Tráfico e tortura são inafiançáveis e insuscetíveis de graça ou anistia (inciso XLIII), mas prescrevem. Furto e homicídio culposo seguem as regras comuns.",
+   "aula": {
+    "titulo": "Crimes inafiançáveis",
+    "texto": "**Inafiançável** é o crime que não admite fiança, e **imprescritível** é o que pode ser punido a qualquer tempo. A ação de grupos armados contra a ordem constitucional tem as mesmas duas características.",
+    "exemplos": [],
+    "macete": "RAção não prescreve: RAcismo e AÇÃO de grupos armados."
+   },
+   "dica": "Só uma das condutas listadas nunca prescreve.",
+   "dicaBolso": "Racismo: sem fiança e sem prescrição.",
+   "fonte": "Constituição Federal, art. 5º, XLII a XLIV (planalto.gov.br)",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Um tratado internacional sobre direitos humanos equivale a emenda constitucional quando for aprovado:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "em sessão conjunta do Congresso, em um turno, por maioria simples."
+    },
+    {
+     "letra": "B",
+     "texto": "pelo Senado Federal, em dois turnos, por dois terços dos votos."
+    },
+    {
+     "letra": "C",
+     "texto": "por decreto do Presidente, depois de ouvido o Supremo Tribunal."
+    },
+    {
+     "letra": "D",
+     "texto": "em cada Casa do Congresso, em dois turnos, por três quintos dos votos."
+    },
+    {
+     "letra": "E",
+     "texto": "em cada Casa do Congresso, em um turno, por maioria absoluta."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "O art. 5º, §3º, exige o mesmo rito das emendas: duas Casas, dois turnos e três quintos dos votos. Sem esse rito, o tratado de direitos humanos tem, segundo o STF, posição abaixo da Constituição e acima das leis.",
+   "aula": {
+    "titulo": "Tratados de direitos humanos",
+    "texto": "A exigência de **rito especial** garante que só um amplo acordo político coloque o tratado no topo. A Convenção sobre os Direitos das **Pessoas com Deficiência** passou por ele.",
+    "exemplos": [],
+    "atencao": "Tratado sobre comércio, por exemplo, não pode receber essa força por esse caminho."
+   },
+   "dica": "O rito é igual ao usado para mudar a própria Constituição.",
+   "dicaBolso": "2 Casas, 2 turnos, 3/5 = força de emenda.",
+   "fonte": "Constituição Federal, art. 5º, §3º (planalto.gov.br)",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "São direitos sociais expressos no art. 6º da Constituição:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "educação, saúde, alimentação e moradia."
+    },
+    {
+     "letra": "B",
+     "texto": "nacionalidade, partido, plebiscito e referendo."
+    },
+    {
+     "letra": "C",
+     "texto": "soberania, cidadania, autonomia e igualdade."
+    },
+    {
+     "letra": "D",
+     "texto": "voto, propriedade, herança e reunião."
+    },
+    {
+     "letra": "E",
+     "texto": "habeas corpus, sigilo, crença e expressão."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "O art. 6º inclui educação, saúde, alimentação, trabalho, moradia, transporte, lazer, segurança, previdência, proteção à maternidade e à infância e assistência aos desamparados. Os demais grupos misturam direitos individuais, políticos e fundamentos da República.",
+   "aula": {
+    "titulo": "Direitos sociais",
+    "texto": "Os direitos **sociais** pedem **ação** do Estado para melhorar a vida das pessoas. Os individuais, em geral, pedem que o Estado **não interfira**.",
+    "exemplos": [],
+    "atencao": "A alimentação, a moradia e o transporte foram incluídos depois de 1988 por emendas."
+   },
+   "dica": "Procure o grupo que depende de serviços públicos e políticas.",
+   "dicaBolso": "Direito social pede serviço do Estado.",
+   "fonte": "Constituição Federal, art. 6º (planalto.gov.br)",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "É cargo privativo de brasileiro nato:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Ministro da Educação."
+    },
+    {
+     "letra": "B",
+     "texto": "Governador de Estado."
+    },
+    {
+     "letra": "C",
+     "texto": "Prefeito Municipal."
+    },
+    {
+     "letra": "D",
+     "texto": "Deputado Federal."
+    },
+    {
+     "letra": "E",
+     "texto": "Presidente da Câmara dos Deputados."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "O art. 12, §3º, reserva ao nato os cargos de Presidente e Vice, Presidentes da Câmara e do Senado, Ministro do STF, carreira diplomática, oficial das Forças Armadas e Ministro da Defesa. O naturalizado pode ser deputado, mas não presidir a Casa.",
+   "aula": {
+    "titulo": "Cargos privativos de brasileiro nato",
+    "texto": "A lista protege a **linha de sucessão** presidencial e áreas de **defesa** e diplomacia. Fora os casos da Constituição, a lei não pode separar natos e naturalizados.",
+    "exemplos": [],
+    "macete": "MP3.COM: Ministro do STF, Presidentes (3), Carreira diplomática, Oficial e Ministro da Defesa."
+   },
+   "dica": "Quem pode assumir a Presidência da República em uma ausência?",
+   "dicaBolso": "Na linha de sucessão, só brasileiro nato.",
+   "fonte": "Constituição Federal, art. 12, §§2º e 3º (planalto.gov.br)",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "As idades mínimas para ser eleito prefeito e vereador são, respectivamente:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "30 e 21 anos."
+    },
+    {
+     "letra": "B",
+     "texto": "18 e 21 anos."
+    },
+    {
+     "letra": "C",
+     "texto": "21 e 18 anos."
+    },
+    {
+     "letra": "D",
+     "texto": "25 e 18 anos."
+    },
+    {
+     "letra": "E",
+     "texto": "21 e 16 anos."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "O art. 14, §3º, VI, fixa 21 anos para prefeito e 18 para vereador. Trinta anos é a idade para governador, e 35 para presidente e senador. Aos 16 anos é possível votar, mas não ser votado.",
+   "aula": {
+    "titulo": "Idade mínima para eleição",
+    "texto": "Votar é a capacidade eleitoral **ativa**, e ser votado é a **passiva**. Para esta, há outras condições, como filiação partidária e **domicílio eleitoral**.",
+    "exemplos": [],
+    "macete": "35-30-21-18: telefone das idades."
+   },
+   "dica": "O cargo com mandato no Executivo exige idade maior.",
+   "dicaBolso": "Prefeito 21, vereador 18.",
+   "fonte": "Constituição Federal, art. 14, §3º, VI (planalto.gov.br)",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "A esposa do prefeito em exercício no primeiro mandato nunca teve cargo eletivo e quer ser candidata a vereadora no mesmo município. Sem que o prefeito se afaste, ela:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "é elegível, pois o impedimento só atinge parentes de sangue."
+    },
+    {
+     "letra": "B",
+     "texto": "é inelegível, por ser cônjuge do chefe do Executivo local."
+    },
+    {
+     "letra": "C",
+     "texto": "é elegível, desde que o partido seja diferente."
+    },
+    {
+     "letra": "D",
+     "texto": "é inelegível, mesmo se concorresse em outro Estado."
+    },
+    {
+     "letra": "E",
+     "texto": "é elegível, pois o impedimento só vale para o cargo de prefeito."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "O art. 14, §7º, torna inelegíveis, no território do titular, o cônjuge e os parentes até o segundo grau ou por adoção, salvo se já titulares de mandato e candidatos à reeleição. A regra vale para qualquer cargo no município, mas não em outro Estado.",
+   "aula": {
+    "titulo": "Inelegibilidade reflexa",
+    "texto": "A norma evita que a **máquina pública** favoreça a família de quem governa. Ela depende do **território** em que o titular exerce o cargo.",
+    "exemplos": [],
+    "atencao": "A separação no curso do mandato não afasta o impedimento (Súmula Vinculante 18)."
+   },
+   "dica": "A regra protege a disputa na cidade onde o marido governa.",
+   "dicaBolso": "Cônjuge e parente até 2º grau: inelegíveis no território.",
+   "fonte": "Constituição Federal, art. 14, §§5º e 7º (planalto.gov.br)",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "A organização político-administrativa do Brasil compreende entes autônomos, que são:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "a União, as Regiões, os Estados e as Comarcas."
+    },
+    {
+     "letra": "B",
+     "texto": "os Estados, os Municípios, os Distritos e os Bairros."
+    },
+    {
+     "letra": "C",
+     "texto": "o Executivo, o Legislativo, o Judiciário e a União."
+    },
+    {
+     "letra": "D",
+     "texto": "a União, os Estados, os Territórios e os Municípios."
+    },
+    {
+     "letra": "E",
+     "texto": "a União, os Estados, o Distrito Federal e os Municípios."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "O art. 18 cita União, Estados, Distrito Federal e Municípios, todos autônomos. Territórios, se criados, integram a União e não têm autonomia. Executivo, Legislativo e Judiciário são Poderes, e comarcas são divisões da Justiça.",
+   "aula": {
+    "titulo": "Entes federativos",
+    "texto": "**Autonomia** é a capacidade de ter normas, governo e administração próprios dentro da Constituição. **Soberania** pertence à República Federativa, e não a um ente isolado.",
+    "exemplos": [],
+    "atencao": "Nenhum ente é superior aos outros: cada um atua dentro das suas competências."
+   },
+   "dica": "Cuidado com a figura que integra a União e hoje não existe na prática.",
+   "dicaBolso": "Quatro entes autônomos; Território não é um deles.",
+   "fonte": "Constituição Federal, art. 18 (planalto.gov.br)",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "A criação de um novo Município é feita por:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "lei federal, aprovada pelo Congresso, depois de ouvido o governador do Estado."
+    },
+    {
+     "letra": "B",
+     "texto": "decreto do governador, depois de autorização da Câmara do município de origem."
+    },
+    {
+     "letra": "C",
+     "texto": "lei estadual, no período fixado em lei complementar federal, após estudos e plebiscito."
+    },
+    {
+     "letra": "D",
+     "texto": "decisão da Assembleia Legislativa, sem consulta às populações envolvidas."
+    },
+    {
+     "letra": "E",
+     "texto": "lei orgânica do novo município, votada por dois terços dos seus vereadores."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "O art. 18, §4º, exige lei estadual, dentro do período determinado por lei complementar federal, divulgação de estudos de viabilidade e plebiscito com as populações dos Municípios envolvidos. A lei orgânica só surge depois, quando o município já existe.",
+   "aula": {
+    "titulo": "Criação de municípios",
+    "texto": "As exigências nasceram para conter a criação de cidades sem **condições de se manter**. Consultar todas as populações **envolvidas** evita separações sem apoio.",
+    "exemplos": [],
+    "atencao": "Plebiscito vem antes da lei; referendo vem depois."
+   },
+   "dica": "O Estado cria, mas a União define quando isso é possível.",
+   "dicaBolso": "Município novo: lei estadual + LC federal + estudo + plebiscito.",
+   "fonte": "Constituição Federal, art. 18, §4º (planalto.gov.br)",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "A lei orgânica do Município é votada em:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "dois turnos, com aprovação de três quintos e promulgação pelo governador."
+    },
+    {
+     "letra": "B",
+     "texto": "dois turnos, com intervalo mínimo de dez dias, e aprovada por dois terços da Câmara."
+    },
+    {
+     "letra": "C",
+     "texto": "turno único, com aprovação por maioria simples e sanção do prefeito municipal."
+    },
+    {
+     "letra": "D",
+     "texto": "turno único, com aprovação de dois terços e referendo popular obrigatório."
+    },
+    {
+     "letra": "E",
+     "texto": "dois turnos, com intervalo mínimo de trinta dias, e aprovada por maioria absoluta."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "O art. 29 exige dois turnos, interstício mínimo de dez dias e voto de dois terços dos membros da Câmara, que a promulga. Não há sanção do prefeito nem participação do governador, e três quintos é quórum de emenda à Constituição Federal.",
+   "aula": {
+    "titulo": "Lei orgânica",
+    "texto": "A lei orgânica funciona como a norma **mais alta do município**, respeitando as Constituições Federal e Estadual. O rito difícil dá **estabilidade** às regras.",
+    "exemplos": [],
+    "macete": "2-10-2/3."
+   },
+   "dica": "Três números: turnos, dias e fração.",
+   "dicaBolso": "Lei orgânica: 2 turnos, 10 dias, 2/3.",
+   "fonte": "Constituição Federal, art. 29, caput (planalto.gov.br)",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "A competência para fixar o horário de funcionamento do comércio local é:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "da União, por se tratar de direito comercial."
+    },
+    {
+     "letra": "B",
+     "texto": "do Estado, por envolver relações de consumo."
+    },
+    {
+     "letra": "C",
+     "texto": "do sindicato, por envolver jornada de empregados."
+    },
+    {
+     "letra": "D",
+     "texto": "do Município, por ser assunto de interesse local."
+    },
+    {
+     "letra": "E",
+     "texto": "da associação comercial, por acordo entre lojistas."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "A Súmula Vinculante 38 confirma a competência municipal, com base no interesse local do art. 30, I. Já o horário bancário é da União (Súmula 19 do STJ). Acordos privados não substituem a norma.",
+   "aula": {
+    "titulo": "Interesse local",
+    "texto": "**Interesse local** não quer dizer interesse exclusivo, mas **predominante** do município. É a mesma lógica usada em zoneamento e transporte urbano.",
+    "exemplos": [],
+    "atencao": "O município não pode, com isso, legislar sobre direito do trabalho."
+   },
+   "dica": "Quem conhece melhor a rotina da cidade?",
+   "dicaBolso": "Horário do comércio: Município. Horário de banco: União.",
+   "fonte": "Constituição Federal, art. 30, I (planalto.gov.br); STF, Súmula Vinculante 38",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Legislar sobre direito civil, penal, processual e do trabalho é competência:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "privativa da União."
+    },
+    {
+     "letra": "B",
+     "texto": "suplementar dos Municípios."
+    },
+    {
+     "letra": "C",
+     "texto": "exclusiva dos Estados."
+    },
+    {
+     "letra": "D",
+     "texto": "comum de todos os entes."
+    },
+    {
+     "letra": "E",
+     "texto": "concorrente dos entes."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "O art. 22, I, coloca esses ramos na competência privativa da União, que pode autorizar os Estados, por lei complementar, a tratar de questões específicas. A concorrente (art. 24) inclui direito tributário, financeiro e urbanístico. A comum (art. 23) é administrativa, não legislativa.",
+   "aula": {
+    "titulo": "Competências legislativas",
+    "texto": "Ajuda separar dois tipos de tarefa: **fazer** (competência administrativa) e **criar normas** (competência legislativa). Os artigos 21 e 23 tratam da primeira, e os 22 e 24, da segunda.",
+    "exemplos": [],
+    "macete": "Privativa: CAPACETE de PM. Concorrente: PUFETO (Penitenciário, Urbanístico, Financeiro, Econômico, Tributário, Orçamento)."
+   },
+   "dica": "O país inteiro precisa das mesmas regras nessas matérias.",
+   "dicaBolso": "Código vale para o Brasil todo: União.",
+   "fonte": "Constituição Federal, arts. 21 a 24 e 30 (planalto.gov.br)",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Em matéria de competência concorrente, não existe lei federal de normas gerais, e um Estado editou lei plena. Depois, a União aprova a lei geral, contrária em parte à estadual. Nesse caso, a lei estadual:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "prevalece, por ter sido aprovada antes da federal."
+    },
+    {
+     "letra": "B",
+     "texto": "é anulada desde a origem, com devolução de valores."
+    },
+    {
+     "letra": "C",
+     "texto": "tem a eficácia suspensa no que for contrária à lei federal."
+    },
+    {
+     "letra": "D",
+     "texto": "continua a valer se a Assembleia a confirmar."
+    },
+    {
+     "letra": "E",
+     "texto": "é revogada por inteiro a partir da lei federal."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "O art. 24, §4º, prevê que a lei federal superveniente suspende a eficácia da estadual no que lhe for contrário. Não há revogação, porque uma lei de um ente não revoga a de outro. Se a lei federal for revogada, a estadual volta a produzir efeitos.",
+   "aula": {
+    "titulo": "Competência concorrente",
+    "texto": "A União fica com as **normas gerais**, e os Estados completam. No silêncio da União, o Estado exerce a competência **legislativa plena**.",
+    "exemplos": [],
+    "atencao": "Suspender é diferente de revogar: a lei continua existindo."
+   },
+   "dica": "Uma lei federal pode revogar uma lei estadual?",
+   "dicaBolso": "Lei geral da União suspende a estadual só no conflito.",
+   "fonte": "Constituição Federal, art. 24 (planalto.gov.br)",
+   "dificuldade": 3
+  },
+  {
+   "enunciado": "Sobre prefeitos e vereadores, a Constituição estabelece que:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "o prefeito é julgado perante o Supremo Tribunal Federal."
+    },
+    {
+     "letra": "B",
+     "texto": "o prefeito é julgado perante o Tribunal de Justiça."
+    },
+    {
+     "letra": "C",
+     "texto": "o vereador é inviolável por opiniões em todo o país."
+    },
+    {
+     "letra": "D",
+     "texto": "o vereador só pode ser processado com licença da Câmara."
+    },
+    {
+     "letra": "E",
+     "texto": "o prefeito pode criar Tribunal de Contas Municipal por lei."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "O art. 29, X, prevê o julgamento do prefeito perante o Tribunal de Justiça. A inviolabilidade do vereador vale no exercício do mandato e na circunscrição do Município (inciso VIII), e não exige licença para processo. Novos tribunais de contas municipais são proibidos (art. 31, §4º).",
+   "aula": {
+    "titulo": "Regras dos municípios",
+    "texto": "O vereador tem **imunidade material**, ligada às palavras, mas não tem a imunidade processual dos parlamentares federais. O alcance é **limitado ao município**.",
+    "exemplos": [],
+    "atencao": "Em crime de competência federal, o prefeito responde perante o Tribunal Regional Federal (Súmula 702 do STF)."
+   },
+   "dica": "Pense na Justiça do Estado em segunda instância.",
+   "dicaBolso": "Prefeito: TJ. Vereador: palavra livre dentro do município.",
+   "fonte": "Constituição Federal, art. 31, §4º, e art. 29, VIII e X (planalto.gov.br)",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Conforme a Constituição, a Câmara Municipal não pode gastar com folha de pagamento, incluído o subsídio dos vereadores, mais do que:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "60% de sua receita."
+    },
+    {
+     "letra": "B",
+     "texto": "95% de sua receita."
+    },
+    {
+     "letra": "C",
+     "texto": "50% de sua receita."
+    },
+    {
+     "letra": "D",
+     "texto": "70% de sua receita."
+    },
+    {
+     "letra": "E",
+     "texto": "54% de sua receita."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "O art. 29-A, §1º, fixa 70%, e o descumprimento é crime de responsabilidade do Presidente da Câmara. Os percentuais de 54%, 60% e 95% aparecem na Lei de Responsabilidade Fiscal, com outros significados.",
+   "aula": {
+    "titulo": "Gastos da Câmara Municipal",
+    "texto": "A Câmara tem dois freios: o total de suas despesas, que depende da **população** do município, e a parte que pode ir para a **folha**. O repasse do Executivo deve ser feito até o **dia 20** de cada mês.",
+    "exemplos": [],
+    "atencao": "Esse limite usa a receita da Câmara, e não a receita corrente líquida do município."
+   },
+   "dica": "O número é maior que os limites de pessoal da LRF.",
+   "dicaBolso": "Folha da Câmara: até 70% da receita dela.",
+   "fonte": "Constituição Federal, art. 29-A (planalto.gov.br)",
+   "dificuldade": 3
+  },
+  {
+   "enunciado": "O Estado pode intervir em seu Município quando:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "não forem prestadas contas devidas, na forma da lei."
+    },
+    {
+     "letra": "B",
+     "texto": "a Câmara rejeitar projeto enviado pelo Executivo."
+    },
+    {
+     "letra": "C",
+     "texto": "o prefeito e os vereadores forem de partidos rivais."
+    },
+    {
+     "letra": "D",
+     "texto": "houver aumento de impostos acima da inflação."
+    },
+    {
+     "letra": "E",
+     "texto": "a população reprovar a gestão em pesquisa oficial."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "O art. 35 traz casos fechados: dívida fundada não paga por dois anos seguidos sem força maior, falta de prestação de contas, não aplicação do mínimo em ensino e saúde e representação provida pelo Tribunal de Justiça. Divergência política não autoriza intervenção.",
+   "aula": {
+    "titulo": "Intervenção no município",
+    "texto": "A regra é a **não intervenção**, porque o município é autônomo. Por isso, as hipóteses são interpretadas de forma **restrita**.",
+    "exemplos": [],
+    "atencao": "A União só intervém em municípios se estiverem em Território Federal."
+   },
+   "dica": "Procure o descumprimento de um dever constitucional, e não uma disputa política.",
+   "dicaBolso": "Intervir é exceção: dívida, contas, mínimos e decisão do TJ.",
+   "fonte": "Constituição Federal, art. 35 (planalto.gov.br)",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Os princípios expressos no caput do art. 37 da Constituição são legalidade, impessoalidade, moralidade, publicidade e:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "transparência."
+    },
+    {
+     "letra": "B",
+     "texto": "razoabilidade."
+    },
+    {
+     "letra": "C",
+     "texto": "economicidade."
+    },
+    {
+     "letra": "D",
+     "texto": "proporcionalidade."
+    },
+    {
+     "letra": "E",
+     "texto": "eficiência."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "A eficiência foi incluída pela Emenda nº 19/1998 e completa a lista. Economicidade aparece no art. 70, e razoabilidade e proporcionalidade são reconhecidas, mas não estão no caput do art. 37. Transparência se liga à publicidade.",
+   "aula": {
+    "titulo": "Princípios da administração",
+    "texto": "Esses princípios valem para a administração **direta e indireta** de todos os Poderes e entes. Outros princípios existem de forma **implícita** ou em leis.",
+    "exemplos": [],
+    "macete": "LIMPE."
+   },
+   "dica": "O acrônimo forma uma palavra ligada a higiene.",
+   "dicaBolso": "LIMPE: o E é de eficiência.",
+   "fonte": "Constituição Federal, art. 37, caput (planalto.gov.br)",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "O prazo de validade de um concurso público é de:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "até dois anos, prorrogável duas vezes, por um ano."
+    },
+    {
+     "letra": "B",
+     "texto": "no mínimo dois anos, prorrogável sem limite."
+    },
+    {
+     "letra": "C",
+     "texto": "até quatro anos, sem possibilidade de prorrogação."
+    },
+    {
+     "letra": "D",
+     "texto": "até dois anos, prorrogável uma vez, por igual período."
+    },
+    {
+     "letra": "E",
+     "texto": "até um ano, prorrogável uma vez, por dois anos."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "O art. 37, III, fixa até dois anos, com uma prorrogação por igual período. Assim, se o edital previu um ano, a prorrogação também será de um ano. Não existe prazo mínimo nem prorrogação sem limite.",
+   "aula": {
+    "titulo": "Validade do concurso",
+    "texto": "Durante o prazo improrrogável, o aprovado tem **prioridade** sobre novos concursados. Quem passa **dentro das vagas** do edital tem, segundo o STF, direito à nomeação no prazo de validade.",
+    "exemplos": [],
+    "atencao": "A prorrogação é decisão da administração, dentro do prazo original."
+   },
+   "dica": "O tempo máximo total chega a quatro anos, em duas partes iguais.",
+   "dicaBolso": "Concurso: até 2 + igual período, uma vez só.",
+   "fonte": "Constituição Federal, art. 37, III e IV (planalto.gov.br)",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Havendo compatibilidade de horários, a acumulação remunerada que a Constituição NÃO permite é a de:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "dois cargos privativos de profissionais de saúde."
+    },
+    {
+     "letra": "B",
+     "texto": "um cargo efetivo e o mandato de vereador."
+    },
+    {
+     "letra": "C",
+     "texto": "dois cargos de assistente administrativo."
+    },
+    {
+     "letra": "D",
+     "texto": "um cargo de professor e um técnico ou científico."
+    },
+    {
+     "letra": "E",
+     "texto": "dois cargos de professor."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "O art. 37, XVI, só admite exceções ligadas a professor e a profissionais de saúde com profissão regulamentada, e o art. 38, III, permite acumular com o mandato de vereador se os horários forem compatíveis. Dois cargos administrativos não se encaixam em nenhuma delas.",
+   "aula": {
+    "titulo": "Acumulação de cargos",
+    "texto": "A regra é a **proibição**, que alcança também empregos e funções em autarquias, fundações e **estatais**. Mesmo quando a acumulação é permitida, é preciso observar o **teto**.",
+    "exemplos": [],
+    "atencao": "A regra do professor foi ampliada por emenda recente, e materiais antigos podem estar desatualizados."
+   },
+   "dica": "As exceções envolvem ensino, saúde e vereança.",
+   "dicaBolso": "Dois cargos administrativos: não pode.",
+   "fonte": "Constituição Federal, art. 37, XVI, e art. 38, III (planalto.gov.br)",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Um servidor efetivo da prefeitura foi eleito prefeito do mesmo município. Conforme a Constituição, ele:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "perderá o cargo efetivo no dia da posse como prefeito."
+    },
+    {
+     "letra": "B",
+     "texto": "será afastado do cargo e poderá optar pela remuneração."
+    },
+    {
+     "letra": "C",
+     "texto": "continuará no cargo, se houver compatibilidade de horários."
+    },
+    {
+     "letra": "D",
+     "texto": "acumulará os dois cargos e as duas remunerações."
+    },
+    {
+     "letra": "E",
+     "texto": "receberá obrigatoriamente só a remuneração do cargo efetivo."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "O art. 38, II, manda afastar o servidor investido no mandato de prefeito e faculta a opção pela remuneração. A acumulação por compatibilidade de horários é possível só para vereador (inciso III). O vínculo efetivo não se perde.",
+   "aula": {
+    "titulo": "Servidor eleito",
+    "texto": "As regras variam com o **mandato**: federal, estadual ou distrital leva ao afastamento; prefeito pode **escolher** a remuneração; e vereador depende do **horário**.",
+    "exemplos": [],
+    "atencao": "O tempo de mandato conta para quase tudo, menos para promoção por merecimento."
+   },
+   "dica": "O trabalho de prefeito permite ficar no cargo? E o salário, quem escolhe?",
+   "dicaBolso": "Prefeito: afasta e escolhe o salário.",
+   "fonte": "Constituição Federal, art. 38 (planalto.gov.br)",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "A estabilidade do servidor nomeado para cargo efetivo em virtude de concurso público é adquirida após:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "cinco anos de efetivo exercício."
+    },
+    {
+     "letra": "B",
+     "texto": "a data da posse no cargo."
+    },
+    {
+     "letra": "C",
+     "texto": "um ano de estágio probatório."
+    },
+    {
+     "letra": "D",
+     "texto": "dois anos de efetivo exercício."
+    },
+    {
+     "letra": "E",
+     "texto": "três anos de efetivo exercício."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "O art. 41 exige três anos de efetivo exercício e avaliação especial de desempenho por comissão. O prazo de dois anos valia antes da Emenda nº 19/1998.",
+   "aula": {
+    "titulo": "Estabilidade",
+    "texto": "**Efetivo exercício** conta o tempo trabalhado, e não o tempo desde a aprovação. Durante o período, o servidor é acompanhado no **estágio probatório**.",
+    "exemplos": [],
+    "atencao": "Quem ocupa só cargo em comissão nunca adquire essa garantia."
+   },
+   "dica": "O prazo antigo era um ano menor.",
+   "dicaBolso": "Estabilidade: 3 anos e avaliação.",
+   "fonte": "Constituição Federal, art. 41 (planalto.gov.br)",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Uma proposta de emenda à Constituição pode ser apresentada:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "pelo Presidente da República."
+    },
+    {
+     "letra": "B",
+     "texto": "por prefeitos de cinco capitais."
+    },
+    {
+     "letra": "C",
+     "texto": "pelo Procurador-Geral da República."
+    },
+    {
+     "letra": "D",
+     "texto": "pelo Presidente do Supremo Tribunal."
+    },
+    {
+     "letra": "E",
+     "texto": "por qualquer deputado, sozinho."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "O art. 60 dá a iniciativa a um terço, no mínimo, da Câmara ou do Senado, ao Presidente da República e a mais da metade das Assembleias Legislativas. Deputado sozinho, Procurador-Geral, prefeitos e Presidente do STF não podem propor emenda.",
+   "aula": {
+    "titulo": "Emenda à Constituição",
+    "texto": "A emenda exige **dois turnos** em cada Casa e **três quintos** dos votos, e é promulgada pelas Mesas das duas Casas, **sem sanção**.",
+    "exemplos": [],
+    "atencao": "O Presidente pode propor, mas não pode vetar a emenda aprovada."
+   },
+   "dica": "Um dos legitimados é chefe de Poder.",
+   "dicaBolso": "PEC: 1/3 de uma Casa, Presidente ou mais da metade das Assembleias.",
+   "fonte": "Constituição Federal, art. 60 (planalto.gov.br)",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "NÃO é cláusula pétrea prevista no art. 60, §4º, da Constituição:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "o voto direto, secreto, universal e periódico."
+    },
+    {
+     "letra": "B",
+     "texto": "a forma federativa de Estado."
+    },
+    {
+     "letra": "C",
+     "texto": "a separação dos Poderes."
+    },
+    {
+     "letra": "D",
+     "texto": "o sistema presidencialista de governo."
+    },
+    {
+     "letra": "E",
+     "texto": "os direitos e garantias individuais."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "As quatro cláusulas são a forma federativa, o voto direto, secreto, universal e periódico, a separação dos Poderes e os direitos e garantias individuais. O presidencialismo não está na lista do §4º.",
+   "aula": {
+    "titulo": "Cláusulas pétreas",
+    "texto": "As cláusulas pétreas não impedem toda mudança no tema: proíbem proposta **tendente a abolir** o núcleo protegido. Ampliar um direito, por exemplo, é possível.",
+    "exemplos": [],
+    "macete": "FoVo SeDi: Forma federativa, Voto, Separação, Direitos."
+   },
+   "dica": "A lista fala em forma de Estado, não em sistema de governo.",
+   "dicaBolso": "Pétreas: federação, voto, Poderes e direitos individuais.",
+   "fonte": "Constituição Federal, art. 60, §4º (planalto.gov.br)",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "A lei complementar se distingue da lei ordinária por exigir:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "aprovação só do Senado Federal, por voto secreto."
+    },
+    {
+     "letra": "B",
+     "texto": "maioria absoluta para aprovação e matéria reservada pela Constituição."
+    },
+    {
+     "letra": "C",
+     "texto": "aprovação de três quintos, em dois turnos, em cada Casa."
+    },
+    {
+     "letra": "D",
+     "texto": "maioria simples para aprovação e iniciativa exclusiva do Judiciário."
+    },
+    {
+     "letra": "E",
+     "texto": "aprovação de dois terços e sanção obrigatória do Presidente."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "O art. 69 exige maioria absoluta, e a Constituição indica as matérias que dependem de lei complementar. A lei ordinária é aprovada por maioria simples, presente a maioria absoluta. Três quintos em dois turnos é rito de emenda.",
+   "aula": {
+    "titulo": "Lei complementar",
+    "texto": "**Maioria absoluta** é o primeiro número inteiro acima da metade de **todos os membros**. A maioria simples considera apenas os **presentes** à votação.",
+    "exemplos": [],
+    "atencao": "Não há hierarquia entre as duas espécies, e sim campos diferentes."
+   },
+   "dica": "O quórum é contado sobre o total de membros da Casa.",
+   "dicaBolso": "LC: maioria absoluta e tema reservado.",
+   "fonte": "Constituição Federal, arts. 47 e 69 (planalto.gov.br)",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "As medidas provisórias perdem eficácia, desde a edição, se não forem convertidas em lei no prazo de:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "trinta dias, prorrogável duas vezes por igual período."
+    },
+    {
+     "letra": "B",
+     "texto": "quarenta e cinco dias, sem possibilidade de prorrogação."
+    },
+    {
+     "letra": "C",
+     "texto": "sessenta dias, prorrogável uma vez por igual período."
+    },
+    {
+     "letra": "D",
+     "texto": "noventa dias, prorrogável uma vez por trinta dias."
+    },
+    {
+     "letra": "E",
+     "texto": "cento e vinte dias, prorrogável uma vez por sessenta dias."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "O art. 62, §§3º e 7º, prevê sessenta dias mais sessenta, sem contar o recesso do Congresso. Os quarenta e cinco dias são o marco para a urgência, que tranca a pauta da Casa em que a medida estiver (§6º).",
+   "aula": {
+    "titulo": "Medida provisória",
+    "texto": "A medida provisória tem **força de lei** imediata, e por isso exige **relevância e urgência**. Algumas matérias são proibidas, como direito penal e **direitos políticos**.",
+    "exemplos": [],
+    "atencao": "O prazo da validade e o do trancamento da pauta são diferentes."
+   },
+   "dica": "No total, com a prorrogação, chega-se a 120 dias.",
+   "dicaBolso": "MP: 60 + 60; pauta tranca no 45º dia.",
+   "fonte": "Constituição Federal, art. 62 (planalto.gov.br)",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Recebido o projeto aprovado, o Presidente da República pode vetá-lo no prazo de quinze dias úteis. O veto parcial:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "só pode ocorrer se o projeto tiver vício formal."
+    },
+    {
+     "letra": "B",
+     "texto": "depende de autorização prévia do Senado Federal."
+    },
+    {
+     "letra": "C",
+     "texto": "pode atingir uma única palavra dentro do artigo."
+    },
+    {
+     "letra": "D",
+     "texto": "é definitivo e não pode ser derrubado pelo Congresso."
+    },
+    {
+     "letra": "E",
+     "texto": "abrange texto integral de artigo, parágrafo, inciso ou alínea."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "O art. 66, §2º, só admite veto parcial de texto integral de artigo, parágrafo, inciso ou alínea, para evitar que o corte de uma palavra inverta o sentido. O veto pode ser jurídico ou político e pode ser rejeitado por maioria absoluta de deputados e senadores.",
+   "aula": {
+    "titulo": "Veto",
+    "texto": "O veto por **inconstitucionalidade** é jurídico, e por **contrariedade ao interesse público** é político. Passado o prazo sem manifestação, ocorre a **sanção tácita**.",
+    "exemplos": [],
+    "atencao": "As prefeituras seguem o mesmo modelo, conforme a lei orgânica."
+   },
+   "dica": "O que aconteceria se fosse possível cortar só a palavra \"não\"?",
+   "dicaBolso": "Veto parcial: dispositivo inteiro, nunca palavra solta.",
+   "fonte": "Constituição Federal, art. 66 (planalto.gov.br)",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Sobre o Congresso Nacional, é correto afirmar que:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "os senadores representam os Estados e o Distrito Federal, com mandato de oito anos."
+    },
+    {
+     "letra": "B",
+     "texto": "cada Estado elege dois senadores, com um suplente para cada titular."
+    },
+    {
+     "letra": "C",
+     "texto": "a Câmara dos Deputados é composta por três representantes de cada Estado."
+    },
+    {
+     "letra": "D",
+     "texto": "os senadores representam o povo e são eleitos pelo sistema proporcional."
+    },
+    {
+     "letra": "E",
+     "texto": "os deputados federais representam os Estados, com mandato de oito anos cada um."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "O art. 46 prevê três senadores por Estado e pelo Distrito Federal, eleitos pelo sistema majoritário, com mandato de oito anos e dois suplentes. A Câmara representa o povo, é eleita pelo sistema proporcional e tem mandato de quatro anos.",
+   "aula": {
+    "titulo": "Congresso Nacional",
+    "texto": "O Legislativo federal é **bicameral**. Uma Casa dá peso à **população**, e a outra iguala os Estados, o que é próprio da **federação**.",
+    "exemplos": [],
+    "atencao": "Nos Estados e nos Municípios, o Legislativo tem uma só Casa."
+   },
+   "dica": "Uma Casa representa o povo, a outra representa os entes.",
+   "dicaBolso": "Câmara: povo, 4 anos. Senado: Estados, 8 anos.",
+   "fonte": "Constituição Federal, art. 44 a 46 (planalto.gov.br)",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Para criar uma comissão parlamentar de inquérito na Câmara dos Deputados, exige-se:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "aprovação do Presidente da República e fato relacionado ao orçamento."
+    },
+    {
+     "letra": "B",
+     "texto": "requerimento de dois terços dos membros e prazo máximo de trinta dias."
+    },
+    {
+     "letra": "C",
+     "texto": "requerimento de um terço dos membros, fato determinado e prazo certo."
+    },
+    {
+     "letra": "D",
+     "texto": "requerimento de qualquer deputado e autorização do Supremo Tribunal."
+    },
+    {
+     "letra": "E",
+     "texto": "voto favorável da maioria absoluta, fato determinado e prazo aberto."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "O art. 58, §3º, exige requerimento de um terço dos membros, apuração de fato determinado e prazo certo. É um direito da minoria, por isso não depende de votação em plenário nem de autorização de outro Poder.",
+   "aula": {
+    "titulo": "CPI",
+    "texto": "A CPI tem **poderes de investigação** próprios de autoridade judicial, mas não julga nem condena. Suas conclusões vão ao **Ministério Público**, se for o caso.",
+    "exemplos": [],
+    "atencao": "Há medidas que só juiz pode determinar, como a interceptação telefônica."
+   },
+   "dica": "A criação depende de uma minoria significativa.",
+   "dicaBolso": "CPI: 1/3, fato determinado e prazo certo.",
+   "fonte": "Constituição Federal, art. 58, §3º (planalto.gov.br)",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Compete privativamente ao Presidente da República:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "julgar as contas prestadas pelos ministros."
+    },
+    {
+     "letra": "B",
+     "texto": "sancionar, promulgar e fazer publicar as leis."
+    },
+    {
+     "letra": "C",
+     "texto": "julgar os crimes de responsabilidade dos senadores."
+    },
+    {
+     "letra": "D",
+     "texto": "elaborar e aprovar, sozinho, a lei orçamentária."
+    },
+    {
+     "letra": "E",
+     "texto": "declarar a inconstitucionalidade de leis em abstrato."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "O art. 84, IV, atribui ao Presidente sancionar, promulgar e publicar as leis, além de expedir decretos para sua execução. O controle abstrato é do STF, o orçamento é aprovado pelo Congresso, e as contas dos administradores são julgadas pelo TCU.",
+   "aula": {
+    "titulo": "Atribuições do Presidente",
+    "texto": "O Presidente acumula duas funções: **chefe de Estado**, quando representa o país no exterior, e **chefe de Governo**, quando dirige a administração. Prefeitos e governadores têm atribuições equivalentes, **por simetria**.",
+    "exemplos": [],
+    "atencao": "O Executivo propõe o orçamento, mas não o aprova."
+   },
+   "dica": "Em que momento o Executivo participa da criação das leis?",
+   "dicaBolso": "Presidente sanciona, promulga e publica.",
+   "fonte": "Constituição Federal, art. 84 (planalto.gov.br)",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "São garantias dos juízes previstas no art. 95 da Constituição:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "estabilidade, mobilidade e participação em custas."
+    },
+    {
+     "letra": "B",
+     "texto": "elegibilidade, filiação partidária e gratificação."
+    },
+    {
+     "letra": "C",
+     "texto": "vitaliciedade, foro livre e dedicação parcial."
+    },
+    {
+     "letra": "D",
+     "texto": "vitaliciedade, inamovibilidade e irredutibilidade de subsídio."
+    },
+    {
+     "letra": "E",
+     "texto": "estabilidade, inviolabilidade e imunidade tributária."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "O art. 95 prevê vitaliciedade, adquirida no primeiro grau após dois anos de exercício, inamovibilidade, salvo interesse público, e irredutibilidade de subsídio. Receber custas e ter atividade político-partidária são vedações.",
+   "aula": {
+    "titulo": "Garantias dos juízes",
+    "texto": "As garantias protegem a **independência** de quem julga, e não são privilégio pessoal. Em troca, a Constituição impõe **vedações**, como a de exercer outro cargo, salvo um de magistério.",
+    "exemplos": [],
+    "macete": "VII: Vitaliciedade, Inamovibilidade, Irredutibilidade."
+   },
+   "dica": "A garantia de permanência do juiz é mais forte que a estabilidade.",
+   "dicaBolso": "Juiz: vitalício, inamovível e com subsídio irredutível.",
+   "fonte": "Constituição Federal, arts. 92, 93 e 95 (planalto.gov.br)",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Uma lei municipal contraria a Constituição do Estado. A ação direta de inconstitucionalidade contra ela, com base na Constituição Estadual, é julgada:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "pelo Tribunal de Justiça do Estado."
+    },
+    {
+     "letra": "B",
+     "texto": "pela Assembleia Legislativa."
+    },
+    {
+     "letra": "C",
+     "texto": "pelo Superior Tribunal de Justiça."
+    },
+    {
+     "letra": "D",
+     "texto": "pelo Tribunal de Contas do Estado."
+    },
+    {
+     "letra": "E",
+     "texto": "pelo Supremo Tribunal Federal."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "O art. 125, §2º, prevê a representação de inconstitucionalidade de leis estaduais ou municipais em face da Constituição Estadual, julgada pelo Tribunal de Justiça. A ADI no STF (art. 102, I, \"a\") só alcança lei federal ou estadual. Lei municipal pode chegar ao STF por ADPF ou recurso extraordinário.",
+   "aula": {
+    "titulo": "Controle de constitucionalidade municipal",
+    "texto": "O controle **concentrado** tem como parâmetro a norma superior. Mudando o **parâmetro** (Constituição Federal ou Estadual), pode mudar o tribunal competente.",
+    "exemplos": [],
+    "atencao": "O controle **difuso** pode ser feito por qualquer juiz em um caso concreto."
+   },
+   "dica": "Qual tribunal é o guardião da Constituição do Estado?",
+   "dicaBolso": "Lei municipal x Constituição Estadual: TJ.",
+   "fonte": "Constituição Federal, art. 102, I, \"a\", e art. 125, §2º (planalto.gov.br)",
+   "dificuldade": 3
+  },
+  {
+   "enunciado": "Entre os legitimados para propor ação direta de inconstitucionalidade no STF está:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "o prefeito de capital com mais de um milhão de habitantes."
+    },
+    {
+     "letra": "B",
+     "texto": "o sindicato local com mais de um ano de funcionamento."
+    },
+    {
+     "letra": "C",
+     "texto": "o cidadão em pleno gozo dos direitos políticos."
+    },
+    {
+     "letra": "D",
+     "texto": "o Defensor Público-Geral do Estado interessado."
+    },
+    {
+     "letra": "E",
+     "texto": "o partido político com representação no Congresso Nacional."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "O art. 103 lista Presidente, Mesas do Senado, da Câmara e das Assembleias ou da Câmara Legislativa do DF, governadores, Procurador-Geral da República, Conselho Federal da OAB, partido com representação no Congresso e confederação sindical ou entidade de classe nacional. Prefeito, cidadão e sindicato local não estão na lista.",
+   "aula": {
+    "titulo": "Legitimados da ADI",
+    "texto": "Alguns legitimados são **universais**, e outros precisam mostrar **pertinência temática**, isto é, relação entre a lei e seus interesses, como governadores e confederações.",
+    "exemplos": [],
+    "atencao": "Basta um parlamentar eleito para o partido ter representação no Congresso."
+   },
+   "dica": "A lista reúne autoridades e entidades de alcance nacional, além dos chefes e Mesas dos Estados.",
+   "dicaBolso": "Partido com cadeira no Congresso pode propor ADI.",
+   "fonte": "Constituição Federal, art. 103 (planalto.gov.br)",
+   "dificuldade": 3
+  },
+  {
+   "enunciado": "A súmula vinculante aprovada pelo STF produz efeito vinculante em relação:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "somente aos tribunais superiores, sem alcançar juízes de primeiro grau."
+    },
+    {
+     "letra": "B",
+     "texto": "somente à administração federal, por se tratar de tribunal da União."
+    },
+    {
+     "letra": "C",
+     "texto": "ao próprio Legislativo, que fica impedido de mudar a lei sobre o tema."
+    },
+    {
+     "letra": "D",
+     "texto": "aos particulares que tenham participado do processo de origem, apenas."
+    },
+    {
+     "letra": "E",
+     "texto": "aos demais órgãos do Judiciário e à administração pública de todos os entes."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "O art. 103-A vincula os demais órgãos do Judiciário e a administração direta e indireta federal, estadual e municipal. A função de legislar não é atingida. A aprovação depende de dois terços dos membros do STF e de reiteradas decisões sobre matéria constitucional.",
+   "aula": {
+    "titulo": "Súmula vinculante",
+    "texto": "Se um ato administrativo contrariar a súmula, cabe **reclamação** ao STF, que pode anular o ato. Para a administração, a lei exige antes o **esgotamento** das vias administrativas.",
+    "exemplos": [],
+    "atencao": "O próprio STF pode rever ou cancelar o enunciado."
+   },
+   "dica": "O nome indica obediência. Quem cria leis também fica preso?",
+   "dicaBolso": "Vincula juízes e administração, não o legislador.",
+   "fonte": "Constituição Federal, art. 103-A (planalto.gov.br)",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Promover, privativamente, a ação penal pública é função institucional:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "da Advocacia Pública."
+    },
+    {
+     "letra": "B",
+     "texto": "da Defensoria Pública."
+    },
+    {
+     "letra": "C",
+     "texto": "do Ministério Público."
+    },
+    {
+     "letra": "D",
+     "texto": "do Conselho Nacional de Justiça."
+    },
+    {
+     "letra": "E",
+     "texto": "da Polícia Civil."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "O art. 129, I, atribui essa função ao Ministério Público. A Defensoria presta assistência jurídica aos necessitados, a Advocacia Pública representa os entes, a polícia investiga, e o CNJ faz o controle administrativo do Judiciário.",
+   "aula": {
+    "titulo": "Ministério Público",
+    "texto": "O Ministério Público defende a **ordem jurídica**, o regime **democrático** e os interesses sociais e individuais **indisponíveis**. Seus princípios são unidade, indivisibilidade e independência funcional.",
+    "exemplos": [],
+    "atencao": "O inquérito civil também é promovido por ele; o policial, pela polícia."
+   },
+   "dica": "Quem acusa em nome da sociedade no processo criminal?",
+   "dicaBolso": "Ação penal pública: Ministério Público.",
+   "fonte": "Constituição Federal, art. 127 a 129 (planalto.gov.br)",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Os Municípios devem aplicar, anualmente, pelo menos que percentuais da receita de impostos e transferências em saúde e em manutenção e desenvolvimento do ensino?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "15% em saúde e 25% em ensino."
+    },
+    {
+     "letra": "B",
+     "texto": "15% em saúde e 18% em ensino."
+    },
+    {
+     "letra": "C",
+     "texto": "12% em saúde e 25% em ensino."
+    },
+    {
+     "letra": "D",
+     "texto": "18% em saúde e 20% em ensino."
+    },
+    {
+     "letra": "E",
+     "texto": "25% em saúde e 15% em ensino."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "A LC nº 141/2012 fixa 15% para a saúde nos Municípios, e o art. 212 da Constituição fixa 25% para o ensino. Os 12% são dos Estados em saúde, e os 18% são da União em ensino.",
+   "aula": {
+    "titulo": "Mínimos constitucionais",
+    "texto": "São exceções à regra de **não vincular impostos** a despesas. Deixar de aplicar os mínimos pode levar à **intervenção** do Estado no Município e à rejeição de contas.",
+    "exemplos": [],
+    "macete": "Município: 15 na saúde, 25 na escola."
+   },
+   "dica": "O ensino tem o percentual maior.",
+   "dicaBolso": "Município: 15% saúde, 25% ensino.",
+   "fonte": "Constituição Federal, arts. 196 a 200 e 198, §2º, III; Lei Complementar nº 141/2012, art. 7º (planalto.gov.br)",
+   "dificuldade": 3
+  },
+  {
+   "enunciado": "A norma constitucional que só produz todos os seus efeitos depois de editada uma lei que a complete tem eficácia:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "plena."
+    },
+    {
+     "letra": "B",
+     "texto": "exaurida."
+    },
+    {
+     "letra": "C",
+     "texto": "derrogada."
+    },
+    {
+     "letra": "D",
+     "texto": "limitada."
+    },
+    {
+     "letra": "E",
+     "texto": "contida."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "As normas de eficácia limitada dependem de complementação, como o direito de greve do servidor (art. 37, VII). As de eficácia plena já produzem todos os efeitos, e as de eficácia contida também, mas podem ser restringidas por lei. A exaurida já cumpriu seu papel, como regras transitórias.",
+   "aula": {
+    "titulo": "Eficácia das normas",
+    "texto": "A classificação mais usada é a de **José Afonso da Silva**. Mesmo a norma que espera complemento produz algum efeito: impede leis **contrárias** e orienta a interpretação.",
+    "exemplos": [],
+    "macete": "Plena: pronta. Contida: pronta, mas pode encolher. Limitada: espera lei."
+   },
+   "dica": "A norma nasceu incompleta e precisa de ajuda do legislador.",
+   "dicaBolso": "Precisa de lei para funcionar: eficácia limitada.",
+   "fonte": "Constituição Federal, art. 5º, §1º, e art. 37, VII (planalto.gov.br); doutrina",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Um cidadão foi à prefeitura pedir certidão para defender um direito seu, e o atendente exigiu taxa. Segundo a Constituição, a obtenção dessa certidão é assegurada:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "mediante taxa fixada pelo chefe do setor."
+    },
+    {
+     "letra": "B",
+     "texto": "independentemente do pagamento de taxas."
+    },
+    {
+     "letra": "C",
+     "texto": "apenas se o pedido for feito por advogado."
+    },
+    {
+     "letra": "D",
+     "texto": "somente com autorização do prefeito."
+    },
+    {
+     "letra": "E",
+     "texto": "depois de vinte dias de publicação em edital."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "O art. 5º, XXXIV, garante a todos, sem taxas, o direito de petição e a obtenção de certidões em repartições públicas para defesa de direitos e esclarecimento de situações de interesse pessoal. Não são exigidos advogado nem autorização do chefe do Executivo.",
+   "aula": {
+    "titulo": "Petição e certidões",
+    "texto": "O **direito de petição** permite levar um pedido ou denunciar ilegalidade a qualquer dos Poderes. É uma das formas mais **simples** de participação do cidadão.",
+    "exemplos": [],
+    "atencao": "A recusa ilegal em fornecer a certidão pode ser combatida por mandado de segurança."
+   },
+   "dica": "A Constituição quis facilitar ou dificultar a defesa de direitos?",
+   "dicaBolso": "Certidão para defender direito: sem taxa.",
+   "fonte": "Constituição Federal, art. 5º, XXXIV (planalto.gov.br)",
+   "dificuldade": 1
+  }
+ ]
+}

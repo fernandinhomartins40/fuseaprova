@@ -1,0 +1,1675 @@
+{
+  "assunto": "bib-mecanico-motores-sistemas",
+  "nome": "Motores, lubrificação, arrefecimento, injeção e elétrica",
+  "cargos": "todos",
+  "status": "rascunho",
+  "origem": "autoral",
+  "questoes": [
+    {
+      "enunciado": "A ordem correta dos tempos do motor de quatro tempos é:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "compressão, admissão, escape e combustão."
+        },
+        {
+          "letra": "B",
+          "texto": "combustão, admissão, compressão e escape."
+        },
+        {
+          "letra": "C",
+          "texto": "admissão, compressão, combustão e escape."
+        },
+        {
+          "letra": "D",
+          "texto": "admissão, combustão, compressão e escape."
+        },
+        {
+          "letra": "E",
+          "texto": "escape, compressão, admissão e combustão."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "Primeiro o cilindro se enche, depois a carga é comprimida, queima e empurra o pistão, e por fim os gases saem. Queimar antes de comprimir, ou expulsar antes de queimar, quebra a sequência do ciclo.",
+      "aula": {
+        "titulo": "Os quatro tempos",
+        "texto": "O ciclo tem quatro cursos do pistão: **admissão** (entra a carga), **compressão** (ela é apertada), **combustão** (queima e gera força) e **escape** (saem os gases). Só a **combustão** produz trabalho; os outros três consomem energia guardada no volante do motor.",
+        "exemplos": [],
+        "macete": "Entra, aperta, queima e sai."
+      },
+      "dica": "Acompanhe o caminho da mistura: ela precisa entrar antes de ser apertada.",
+      "dicaBolso": "Admissão, compressão, combustão, escape.",
+      "fonte": "BRUNETTI, Franco. Motores de Combustão Interna. São Paulo: Blucher, 2012.",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Em um motor de quatro tempos, um ciclo completo de cada cilindro corresponde a:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "uma volta do virabrequim."
+        },
+        {
+          "letra": "B",
+          "texto": "duas voltas do virabrequim."
+        },
+        {
+          "letra": "C",
+          "texto": "três voltas do virabrequim."
+        },
+        {
+          "letra": "D",
+          "texto": "meia volta do virabrequim."
+        },
+        {
+          "letra": "E",
+          "texto": "quatro voltas do virabrequim."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "Cada tempo ocupa meia volta do virabrequim, então quatro tempos somam duas voltas, ou 720 graus. Uma volta por ciclo é característica do motor de dois tempos.",
+      "aula": {
+        "titulo": "Duas voltas por ciclo",
+        "texto": "Cada curso do pistão corresponde a **180 graus** (meia volta) do virabrequim. Quatro cursos: 4 x 180 = **720 graus**, isto é, **duas voltas**. Nesse tempo, o **comando de válvulas** dá **uma volta**, porque gira com a metade da rotação.",
+        "exemplos": [],
+        "macete": "4 tempos, 2 voltas, 1 giro do comando."
+      },
+      "dica": "Cada tempo vale meia volta.",
+      "dicaBolso": "Quatro tempos: 720 graus.",
+      "fonte": "BRUNETTI, Franco. Motores de Combustão Interna. São Paulo: Blucher, 2012.",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "A principal diferença entre o motor do ciclo Otto e o motor do ciclo Diesel está na forma de iniciar a combustão. No motor Diesel, ela ocorre:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "pelo calor do ar comprimido, que inflama o combustível injetado."
+        },
+        {
+          "letra": "B",
+          "texto": "pela faísca da vela, que inflama a mistura de ar e combustível."
+        },
+        {
+          "letra": "C",
+          "texto": "pela faísca do alternador, enviada diretamente ao bico injetor."
+        },
+        {
+          "letra": "D",
+          "texto": "pelo calor da água do radiador, que aquece o cabeçote do motor."
+        },
+        {
+          "letra": "E",
+          "texto": "pela chama do turbocompressor, que aquece o ar antes da admissão."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "No Diesel, só o ar é comprimido; ele fica tão quente que o combustível injetado se inflama sozinho. A faísca da vela é própria do ciclo Otto, e turbo, alternador e radiador não dão início à queima.",
+      "aula": {
+        "titulo": "Otto e Diesel",
+        "texto": "**Otto**: usa gasolina, etanol ou gás e inflama por **faísca da vela**. **Diesel**: comprime **somente ar**, com taxa de compressão mais alta, e o combustível se inflama **ao ser injetado no ar quente**. Por isso o motor Diesel não tem vela de ignição.",
+        "exemplos": [],
+        "atencao": "A vela aquecedora do Diesel só ajuda na partida a frio: não é vela de ignição."
+      },
+      "dica": "Um deles não precisa de vela de ignição.",
+      "dicaBolso": "Otto, faísca; Diesel, compressão.",
+      "fonte": "BRUNETTI, Franco. Motores de Combustão Interna. São Paulo: Blucher, 2012; VARELLA, C. A. A.; SANTOS, G. S. Noções Básicas de Motores Diesel. Seropédica: UFRRJ, 2010.",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "A peça que transforma o movimento de sobe e desce dos pistões em movimento de rotação é:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "o cárter."
+        },
+        {
+          "letra": "B",
+          "texto": "o comando de válvulas."
+        },
+        {
+          "letra": "C",
+          "texto": "o cabeçote."
+        },
+        {
+          "letra": "D",
+          "texto": "o coletor de admissão."
+        },
+        {
+          "letra": "E",
+          "texto": "o virabrequim."
+        }
+      ],
+      "gabarito": "E",
+      "explicacao": "O virabrequim, ou árvore de manivelas, recebe a força das bielas e gira. O comando de válvulas só aciona as válvulas, o cabeçote fecha os cilindros, o cárter guarda o óleo e o coletor conduz a carga.",
+      "aula": {
+        "titulo": "Virabrequim",
+        "texto": "O **virabrequim (árvore de manivelas)** recebe a força do pistão pela **biela** e a converte em **rotação**. Em uma ponta fica o **volante do motor**, ligado à embreagem, e na outra saem as polias e o acionamento do comando.",
+        "exemplos": [],
+        "macete": "Pistão empurra, biela liga, virabrequim gira."
+      },
+      "dica": "Também é chamada de árvore de manivelas.",
+      "dicaBolso": "Virabrequim: sobe e desce vira giro.",
+      "fonte": "BRUNETTI, Franco. Motores de Combustão Interna. São Paulo: Blucher, 2012.",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "A peça que liga o pistão ao virabrequim é:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "o balancim."
+        },
+        {
+          "letra": "B",
+          "texto": "o tucho."
+        },
+        {
+          "letra": "C",
+          "texto": "o anel de segmento."
+        },
+        {
+          "letra": "D",
+          "texto": "a biela."
+        },
+        {
+          "letra": "E",
+          "texto": "a válvula."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "A biela une o pistão, pelo pino, ao moente do virabrequim. Tucho, balancim e válvula fazem parte da distribuição, e os anéis ficam no pistão para vedar e controlar o óleo.",
+      "aula": {
+        "titulo": "Biela",
+        "texto": "A **biela** tem dois olhais: o **menor** prende no **pino do pistão**, e o **maior**, com **bronzinas**, abraça o **moente do virabrequim**. Trabalha sob esforço alto; folga na bronzina causa a conhecida **batida de biela**.",
+        "exemplos": []
+      },
+      "dica": "Ela tem um pé, um corpo e uma cabeça.",
+      "dicaBolso": "Biela liga pistão e virabrequim.",
+      "fonte": "BRUNETTI, Franco. Motores de Combustão Interna. São Paulo: Blucher, 2012.",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Os anéis de segmento instalados no pistão têm a função de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "vedar a câmara de combustão e controlar o óleo na parede do cilindro."
+        },
+        {
+          "letra": "B",
+          "texto": "equilibrar o giro do motor e armazenar energia entre as explosões."
+        },
+        {
+          "letra": "C",
+          "texto": "filtrar as impurezas do combustível antes da entrada no cilindro."
+        },
+        {
+          "letra": "D",
+          "texto": "abrir e fechar a passagem de ar e de gases no cabeçote do motor."
+        },
+        {
+          "letra": "E",
+          "texto": "prender a biela ao virabrequim e reduzir o atrito entre essas peças."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "Anéis de compressão vedam os gases, e o anel raspador retira o excesso de óleo. Abrir e fechar passagens é função das válvulas, reduzir atrito da biela é da bronzina e armazenar energia é do volante.",
+      "aula": {
+        "titulo": "Anéis do pistão",
+        "texto": "Em geral, são **dois anéis de compressão**, que **vedam** e levam calor do pistão para o cilindro, e **um anel de óleo (raspador)**. Anel gasto deixa passar **óleo para cima** (fumaça azul) e **gases para baixo** (pressão no cárter), com perda de força.",
+        "exemplos": []
+      },
+      "dica": "Pense em vedação e em raspagem.",
+      "dicaBolso": "Anel veda gás e raspa óleo.",
+      "fonte": "BRUNETTI, Franco. Motores de Combustão Interna. São Paulo: Blucher, 2012.",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Um carro solta fumaça azulada pelo escapamento, e o nível do óleo baixa com frequência, sem vazamento externo. A causa mais provável é:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "falta de carga na bateria por defeito no alternador do veículo."
+        },
+        {
+          "letra": "B",
+          "texto": "água na câmara de combustão por junta do cabeçote queimada."
+        },
+        {
+          "letra": "C",
+          "texto": "pastilhas de freio gastas, com atrito de metal contra o disco."
+        },
+        {
+          "letra": "D",
+          "texto": "excesso de combustível na mistura por filtro de ar muito sujo."
+        },
+        {
+          "letra": "E",
+          "texto": "queima de óleo por desgaste de anéis ou de vedadores de válvula."
+        }
+      ],
+      "gabarito": "E",
+      "explicacao": "Fumaça azul indica óleo queimando na câmara, que entra por anéis gastos, cilindros gastos ou vedadores de válvula. Excesso de combustível dá fumaça preta, e água na câmara dá fumaça branca com perda de líquido.",
+      "aula": {
+        "titulo": "A cor da fumaça",
+        "texto": "**Azul**: queima de **óleo**. **Preta**: **excesso de combustível** ou falta de ar. **Branca e contínua**, com queda do nível do líquido: **água ou aditivo** na câmara, sinal de junta do cabeçote queimada. Vapor branco só na partida em dia frio é normal.",
+        "exemplos": [],
+        "macete": "Azul, óleo; preta, combustível; branca, água."
+      },
+      "dica": "Para onde está indo o óleo que some?",
+      "dicaBolso": "Fumaça azul: motor queimando óleo.",
+      "fonte": "BRUNETTI, Franco. Motores de Combustão Interna. São Paulo: Blucher, 2012; BOSCH, Robert. Manual de Tecnologia Automotiva. São Paulo: Blucher, 2005.",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Um motor a diesel solta fumaça preta em excesso. Antes de desmontar o motor, a primeira verificação indicada é:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "o nível da água do radiador, pois a falta dela escurece os gases."
+        },
+        {
+          "letra": "B",
+          "texto": "a carga da bateria, pois a tensão baixa altera a cor da fumaça."
+        },
+        {
+          "letra": "C",
+          "texto": "o filtro de ar, pois o ar insuficiente deixa a queima incompleta."
+        },
+        {
+          "letra": "D",
+          "texto": "a pressão dos pneus, pois a carga no eixo altera a combustão."
+        },
+        {
+          "letra": "E",
+          "texto": "o fluido de freio, pois o seu vencimento contamina o escapamento."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "Fumaça preta é combustível mal queimado, por falta de ar ou por excesso de combustível. O filtro de ar obstruído é a causa mais simples e barata de checar; depois vêm os bicos, a bomba e o turbo.",
+      "aula": {
+        "titulo": "Fumaça preta no diesel",
+        "texto": "A **fuligem preta** aparece quando há **pouco ar para muito combustível**. A ordem sensata é do simples ao complexo: **filtro de ar, mangueiras de admissão, bicos injetores, turbocompressor e bomba injetora**.",
+        "exemplos": [],
+        "macete": "Faltou ar, saiu preto."
+      },
+      "dica": "Comece pela peça barata que deixa o motor respirar.",
+      "dicaBolso": "Fumaça preta: veja o filtro de ar.",
+      "fonte": "VARELLA, C. A. A.; SANTOS, G. S. Noções Básicas de Motores Diesel. Seropédica: UFRRJ, 2010.",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "A taxa de compressão de um motor é a relação entre:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "o diâmetro do cilindro e o comprimento total da biela do motor."
+        },
+        {
+          "letra": "B",
+          "texto": "o volume total do cilindro e o volume da câmara de combustão."
+        },
+        {
+          "letra": "C",
+          "texto": "a quantidade de ar e a quantidade de combustível na mistura."
+        },
+        {
+          "letra": "D",
+          "texto": "a rotação do virabrequim e a rotação do comando de válvulas."
+        },
+        {
+          "letra": "E",
+          "texto": "a potência do motor e o peso do veículo em ordem de marcha."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "A taxa compara o volume com o pistão embaixo (cilindrada do cilindro mais câmara) com o volume que sobra com ele em cima. Ar e combustível formam a relação da mistura, e as demais relações são de outros parâmetros.",
+      "aula": {
+        "titulo": "Taxa de compressão",
+        "texto": "Com o pistão no **ponto morto inferior**, o volume é o **total**; no **ponto morto superior**, sobra só a **câmara de combustão**. Taxa = total ÷ câmara. O **Diesel** usa taxas bem maiores que o **Otto**, porque precisa do calor da compressão.",
+        "exemplos": [
+          "Volume total de 500 cm³ e câmara de 50 cm³: taxa de 10:1."
+        ]
+      },
+      "dica": "Compare o espaço com o pistão embaixo e com ele em cima.",
+      "dicaBolso": "Taxa: volume total dividido pela câmara.",
+      "fonte": "BRUNETTI, Franco. Motores de Combustão Interna. São Paulo: Blucher, 2012.",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Um cilindro tem cilindrada unitária de 450 cm³ e câmara de combustão de 50 cm³. A taxa de compressão é de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "8:1."
+        },
+        {
+          "letra": "B",
+          "texto": "9:1."
+        },
+        {
+          "letra": "C",
+          "texto": "10:1."
+        },
+        {
+          "letra": "D",
+          "texto": "12:1."
+        },
+        {
+          "letra": "E",
+          "texto": "15:1."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "O volume total é 450 + 50 = 500 cm³, e 500 ÷ 50 = 10. O erro comum é dividir 450 por 50, sem somar a câmara, o que daria 9:1.",
+      "aula": {
+        "titulo": "Cálculo da taxa",
+        "texto": "Fórmula: **(cilindrada unitária + câmara) ÷ câmara**. A **cilindrada unitária** é o volume varrido pelo pistão. Quem esquece de **somar a câmara** no numerador erra por uma unidade.",
+        "exemplos": [
+          "(450 + 50) ÷ 50 = 500 ÷ 50 = 10."
+        ],
+        "atencao": "Some a câmara antes de dividir."
+      },
+      "dica": "O volume total inclui a câmara.",
+      "dicaBolso": "Some a câmara e depois divida.",
+      "fonte": "BRUNETTI, Franco. Motores de Combustão Interna. São Paulo: Blucher, 2012.",
+      "dificuldade": 3
+    },
+    {
+      "enunciado": "Um motor de quatro cilindros tem cilindrada total de 1.600 cm³. A cilindrada de cada cilindro é de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "160 cm³."
+        },
+        {
+          "letra": "B",
+          "texto": "200 cm³."
+        },
+        {
+          "letra": "C",
+          "texto": "400 cm³."
+        },
+        {
+          "letra": "D",
+          "texto": "800 cm³."
+        },
+        {
+          "letra": "E",
+          "texto": "1.600 cm³."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "A cilindrada total é a soma dos volumes varridos em todos os cilindros: 1.600 ÷ 4 = 400 cm³. Dividir por dois ou por dez não corresponde ao número de cilindros do motor.",
+      "aula": {
+        "titulo": "Cilindrada",
+        "texto": "**Cilindrada unitária** é o volume que o pistão desloca do ponto morto inferior ao superior. **Cilindrada total** = unitária x número de cilindros. Motor **1.6** tem cerca de 1.600 cm³, isto é, **1,6 litro**.",
+        "exemplos": [
+          "4 cilindros de 400 cm³: 1.600 cm³, motor 1.6."
+        ]
+      },
+      "dica": "Divida igualmente entre os cilindros.",
+      "dicaBolso": "Total dividido pelo número de cilindros.",
+      "fonte": "BRUNETTI, Franco. Motores de Combustão Interna. São Paulo: Blucher, 2012.",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "A função do comando de válvulas é:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "transmitir a rotação do motor para a caixa de câmbio do veículo."
+        },
+        {
+          "letra": "B",
+          "texto": "regular a entrada de água do radiador para o bloco do motor."
+        },
+        {
+          "letra": "C",
+          "texto": "controlar a quantidade de óleo que sai do cárter para as galerias."
+        },
+        {
+          "letra": "D",
+          "texto": "abrir as válvulas de admissão e de escape no momento certo do ciclo."
+        },
+        {
+          "letra": "E",
+          "texto": "enviar a corrente elétrica da bobina para a vela de cada cilindro."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "Os ressaltos do comando acionam as válvulas em sincronia com os pistões. A água é regulada pela válvula termostática, o óleo pela bomba e sua válvula, e a rotação segue ao câmbio pela embreagem.",
+      "aula": {
+        "titulo": "Comando de válvulas",
+        "texto": "O **eixo comando** tem **ressaltos (cames)** que empurram as válvulas, direto ou por tuchos e balancins. Ele gira com **metade da rotação do virabrequim** e precisa estar **sincronizado** por correia, corrente ou engrenagem.",
+        "exemplos": [],
+        "macete": "Came empurra, mola fecha."
+      },
+      "dica": "Ele é movido pela correia dentada em muitos motores.",
+      "dicaBolso": "Comando abre válvula na hora certa.",
+      "fonte": "BRUNETTI, Franco. Motores de Combustão Interna. São Paulo: Blucher, 2012.",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "O rompimento da correia dentada em um motor do tipo interferente pode causar:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "descarga imediata da bateria, sem dano às peças internas do motor."
+        },
+        {
+          "letra": "B",
+          "texto": "mistura do óleo do motor com o fluido do freio no reservatório."
+        },
+        {
+          "letra": "C",
+          "texto": "aumento da pressão do óleo, com vazamento pela tampa do cabeçote."
+        },
+        {
+          "letra": "D",
+          "texto": "travamento das rodas dianteiras, com perda do controle da direção."
+        },
+        {
+          "letra": "E",
+          "texto": "choque entre pistões e válvulas, com empenamento das válvulas."
+        }
+      ],
+      "gabarito": "E",
+      "explicacao": "Sem a correia, o comando para com válvulas abertas, e os pistões que ainda se movem podem bater nelas. Freio, bateria e direção não dependem do sincronismo entre virabrequim e comando.",
+      "aula": {
+        "titulo": "Correia dentada",
+        "texto": "A **correia dentada** mantém **virabrequim e comando sincronizados**. Deve ser trocada no **prazo do fabricante** (quilometragem ou tempo), junto com o **tensor**. Trocar antes sai muito mais barato do que refazer o cabeçote.",
+        "exemplos": [],
+        "atencao": "Contato com óleo ou água estraga a correia antes do prazo."
+      },
+      "dica": "O que acontece se o pistão sobe com a válvula aberta?",
+      "dicaBolso": "Correia rompida, válvula torta.",
+      "fonte": "BRUNETTI, Franco. Motores de Combustão Interna. São Paulo: Blucher, 2012; BOSCH, Robert. Manual de Tecnologia Automotiva. São Paulo: Blucher, 2005.",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "A principal função do óleo lubrificante no motor é:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "reduzir o atrito e o desgaste entre as peças em movimento."
+        },
+        {
+          "letra": "B",
+          "texto": "aquecer a água do radiador durante a partida em dia frio."
+        },
+        {
+          "letra": "C",
+          "texto": "aumentar a octanagem do combustível dentro dos cilindros."
+        },
+        {
+          "letra": "D",
+          "texto": "acionar o sistema de ignição no momento da compressão."
+        },
+        {
+          "letra": "E",
+          "texto": "carregar a bateria quando o motor trabalha em marcha lenta."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "O óleo forma uma película que separa as peças e reduz atrito e desgaste; também ajuda a resfriar, limpar, vedar e proteger da corrosão. Ele não altera o combustível nem participa da parte elétrica.",
+      "aula": {
+        "titulo": "Para que serve o óleo",
+        "texto": "O óleo faz cinco trabalhos: **lubrifica, resfria, limpa, veda e protege contra corrosão**. Fica no **cárter**, é puxado pela **bomba de óleo**, passa pelo **filtro** e chega às bronzinas, ao comando e aos cilindros.",
+        "exemplos": [],
+        "macete": "Lubrifica, refresca, limpa, veda e protege."
+      },
+      "dica": "Pense no que acontece quando metal esfrega em metal.",
+      "dicaBolso": "Óleo separa as peças e evita desgaste.",
+      "fonte": "BRUNETTI, Franco. Motores de Combustão Interna. São Paulo: Blucher, 2012.",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Na especificação SAE 5W-30 de um óleo lubrificante, o número 5W indica:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "a quantidade de litros necessária para encher o cárter do motor."
+        },
+        {
+          "letra": "B",
+          "texto": "a porcentagem de aditivo detergente presente na fórmula do óleo."
+        },
+        {
+          "letra": "C",
+          "texto": "a pressão de trabalho do óleo, em bar, com o motor aquecido."
+        },
+        {
+          "letra": "D",
+          "texto": "o comportamento da viscosidade do óleo em baixa temperatura."
+        },
+        {
+          "letra": "E",
+          "texto": "a quilometragem máxima, em milhares, até a próxima troca de óleo."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "O W vem de winter, inverno, e classifica a viscosidade a frio: quanto menor o número, mais fácil o óleo circula na partida. O 30 se refere à viscosidade em temperatura alta. Nada diz sobre volume, prazo ou pressão.",
+      "aula": {
+        "titulo": "Lendo o rótulo SAE",
+        "texto": "**SAE** classifica a **viscosidade**. Em **5W-30**: **5W** é o comportamento **a frio**, e **30** é a viscosidade com o motor **quente**. Óleo com os dois números é **multiviscoso**. Use sempre a especificação do **manual do veículo**.",
+        "exemplos": [],
+        "macete": "W de winter: inverno, partida a frio."
+      },
+      "dica": "A inicial vem da palavra inglesa para inverno.",
+      "dicaBolso": "5W a frio, 30 a quente.",
+      "fonte": "Classificação SAE J300 de viscosidade de óleos para motores (SAE International).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "No rótulo do óleo do motor, a classificação API, como API SN ou API CI-4, informa:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "a origem do óleo, com S para base sintética e C para base comum mineral."
+        },
+        {
+          "letra": "B",
+          "texto": "o nível de desempenho do óleo, com S para motores Otto e C para Diesel."
+        },
+        {
+          "letra": "C",
+          "texto": "a viscosidade do óleo, com S para uso no frio e C para uso no calor."
+        },
+        {
+          "letra": "D",
+          "texto": "o volume da embalagem, com S para um litro e C para vinte litros de óleo."
+        },
+        {
+          "letra": "E",
+          "texto": "o prazo de validade, com S para seis meses e C para doze meses de uso."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "API trata do desempenho: a série S (de spark, faísca) atende motores Otto, e a série C (de compressão) atende motores Diesel. A viscosidade é informada pela classificação SAE, e a base aparece escrita à parte.",
+      "aula": {
+        "titulo": "Classificação API",
+        "texto": "São informações diferentes: **SAE = viscosidade**; **API = desempenho**. Na API, **S** vale para motores **Otto** e **C** para motores **Diesel**. A segunda letra avança com o alfabeto, e as mais novas são, em geral, mais exigentes.",
+        "exemplos": [],
+        "macete": "S de spark (faísca); C de compressão."
+      },
+      "dica": "As iniciais lembram faísca e compressão.",
+      "dicaBolso": "SAE é viscosidade, API é desempenho.",
+      "fonte": "American Petroleum Institute (API), Engine Oil Licensing and Certification System, API 1509.",
+      "dificuldade": 3
+    },
+    {
+      "enunciado": "A luz de pressão do óleo acende no painel com o motor em funcionamento. O operador deve:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "parar em local seguro, desligar o motor e verificar o nível do óleo."
+        },
+        {
+          "letra": "B",
+          "texto": "seguir até o fim do serviço e avisar a oficina no dia seguinte."
+        },
+        {
+          "letra": "C",
+          "texto": "desligar só o ar-condicionado e manter o motor em marcha lenta."
+        },
+        {
+          "letra": "D",
+          "texto": "acelerar o motor até a luz se apagar e continuar a trabalhar."
+        },
+        {
+          "letra": "E",
+          "texto": "completar a água do radiador e seguir em velocidade mais baixa."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "Pressão baixa significa peças sem lubrificação, o que pode travar o motor em minutos. Por isso ele deve ser desligado de imediato. Acelerar, seguir viagem ou mexer na água não resolve a falta de óleo sob pressão.",
+      "aula": {
+        "titulo": "Luz do óleo",
+        "texto": "A luz vermelha do óleo avisa **falta de pressão**, por **nível baixo, bomba com defeito, filtro entupido ou folga excessiva**. O motor deve ser **desligado na hora**. Se o nível estiver correto e a luz continuar, **não se liga de novo**: chama-se o socorro.",
+        "exemplos": [],
+        "atencao": "Luz vermelha é parada imediata; amarela é revisão em breve."
+      },
+      "dica": "Sem lubrificação, o estrago leva poucos minutos.",
+      "dicaBolso": "Luz do óleo acendeu: desligue o motor.",
+      "fonte": "BOSCH, Robert. Manual de Tecnologia Automotiva. São Paulo: Blucher, 2005.",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Para verificar corretamente o nível do óleo do motor com a vareta, o veículo deve estar:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "suspenso no elevador, com as quatro rodas sem apoio no chão."
+        },
+        {
+          "letra": "B",
+          "texto": "em piso inclinado, com o motor ligado em marcha lenta."
+        },
+        {
+          "letra": "C",
+          "texto": "em piso plano, com o motor acelerado em alta rotação."
+        },
+        {
+          "letra": "D",
+          "texto": "em piso plano, com o motor desligado há alguns minutos."
+        },
+        {
+          "letra": "E",
+          "texto": "em piso inclinado, com o motor desligado há poucos segundos."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "No piso plano e depois de alguns minutos parado, o óleo escorre para o cárter, e a leitura fica real. Inclinação e motor ligado enganam a medida. O nível certo fica entre as marcas de mínimo e de máximo.",
+      "aula": {
+        "titulo": "Como medir o nível",
+        "texto": "Passos: **piso plano**, **motor desligado por alguns minutos**, puxar a vareta, **limpar**, recolocar até o fim e ler. O nível deve ficar **entre o mínimo e o máximo**. Óleo **acima do máximo** também faz mal: espuma e pode vazar.",
+        "exemplos": [],
+        "atencao": "Siga o manual: alguns fabricantes pedem a medida com motor quente, outros com ele frio."
+      },
+      "dica": "Dê tempo para o óleo voltar ao fundo.",
+      "dicaBolso": "Plano, parado e entre as marcas.",
+      "fonte": "BOSCH, Robert. Manual de Tecnologia Automotiva. São Paulo: Blucher, 2005.",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "O óleo do motor apresenta aspecto leitoso, parecido com café com leite. Isso indica:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "óleo novo e de boa qualidade, que ainda não passou pelo filtro."
+        },
+        {
+          "letra": "B",
+          "texto": "mistura de água no óleo, com suspeita de junta do cabeçote danificada."
+        },
+        {
+          "letra": "C",
+          "texto": "excesso de aditivo no combustível, que clareia o óleo do cárter."
+        },
+        {
+          "letra": "D",
+          "texto": "filtro de ar limpo demais, que deixa o óleo mais claro que o normal."
+        },
+        {
+          "letra": "E",
+          "texto": "bateria com carga alta, que aquece o óleo acima do ponto previsto."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "A cor leitosa vem da emulsão de água com óleo. As causas mais comuns são junta do cabeçote queimada, cabeçote trincado ou falha no resfriador de óleo. O motor não deve rodar assim, pois a lubrificação fica perdida.",
+      "aula": {
+        "titulo": "Óleo leitoso",
+        "texto": "**Água no óleo** forma uma **emulsão clara**, que **não lubrifica**. Confirma-se com a **queda do nível do líquido de arrefecimento** e teste de pressão. Um pouco de borra clara só na tampa, em carro de trajetos curtos, pode ser apenas condensação.",
+        "exemplos": [],
+        "macete": "Café com leite no cárter: junta sob suspeita."
+      },
+      "dica": "O leite da comparação é, na verdade, água.",
+      "dicaBolso": "Óleo leitoso: tem água nele.",
+      "fonte": "BRUNETTI, Franco. Motores de Combustão Interna. São Paulo: Blucher, 2012.",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "A válvula termostática do sistema de arrefecimento serve para:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "girar a hélice do radiador quando o veículo está em alta velocidade."
+        },
+        {
+          "letra": "B",
+          "texto": "liberar o excesso de pressão do reservatório quando a tampa é aberta."
+        },
+        {
+          "letra": "C",
+          "texto": "medir o nível do líquido e acender a luz de aviso quando ele baixar."
+        },
+        {
+          "letra": "D",
+          "texto": "bombear o líquido pelas mangueiras enquanto o motor está em movimento."
+        },
+        {
+          "letra": "E",
+          "texto": "controlar a passagem do líquido ao radiador conforme a temperatura do motor."
+        }
+      ],
+      "gabarito": "E",
+      "explicacao": "Com o motor frio, ela fica fechada para que ele aqueça logo; quando a temperatura sobe, abre e libera o líquido para o radiador. Quem bombeia é a bomba d'água, e a pressão é controlada pela válvula da tampa.",
+      "aula": {
+        "titulo": "Válvula termostática",
+        "texto": "Ela mantém o motor na **temperatura ideal**. **Fechada**: o líquido circula só no motor, que aquece rápido. **Aberta**: o líquido vai ao **radiador**. Se **trava fechada**, o motor **superaquece**; se **trava aberta**, ele trabalha **frio** e gasta mais.",
+        "exemplos": [],
+        "atencao": "Retirar a válvula não é conserto: o motor passa a trabalhar frio e gasta mais."
+      },
+      "dica": "O nome junta calor e controle.",
+      "dicaBolso": "Termostática: abre quando esquenta.",
+      "fonte": "BRUNETTI, Franco. Motores de Combustão Interna. São Paulo: Blucher, 2012.",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "O motor está superaquecido. O mecânico NÃO deve:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "abrir a tampa do radiador com o motor ainda quente."
+        },
+        {
+          "letra": "B",
+          "texto": "desligar o motor e esperar que ele esfrie por completo."
+        },
+        {
+          "letra": "C",
+          "texto": "completar o nível com o líquido certo depois de esfriar."
+        },
+        {
+          "letra": "D",
+          "texto": "conferir se o eletroventilador está em funcionamento."
+        },
+        {
+          "letra": "E",
+          "texto": "verificar se há vazamento nas mangueiras do sistema."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "Quente, o sistema está sob pressão, e ao abrir a tampa o líquido fervente jorra e queima. Parar, esperar esfriar, procurar vazamentos e checar a ventoinha são as atitudes corretas.",
+      "aula": {
+        "titulo": "Motor superaquecido",
+        "texto": "O sistema trabalha **pressurizado**, o que faz o líquido ferver só acima de **100 °C**. Abrir a tampa quente derruba a pressão, e o líquido **ferve e espirra**. Espere esfriar, use pano grosso e proteja o rosto. Causas comuns: **vazamento, ventoinha, bomba d'água, termostática e radiador entupido**.",
+        "exemplos": [],
+        "atencao": "Jogar água fria no bloco quente pode trincar o cabeçote."
+      },
+      "dica": "O sistema funciona sob pressão.",
+      "dicaBolso": "Radiador quente não se abre.",
+      "fonte": "BOSCH, Robert. Manual de Tecnologia Automotiva. São Paulo: Blucher, 2005; NR-6 (gov.br/trabalho-e-emprego).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "O aditivo do líquido de arrefecimento, usado na proporção do fabricante, serve para:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "acelerar o aquecimento, evaporar a água e limpar o filtro do motor."
+        },
+        {
+          "letra": "B",
+          "texto": "aumentar a octanagem, limpar os bicos e reduzir a emissão de fumaça."
+        },
+        {
+          "letra": "C",
+          "texto": "elevar o ponto de ebulição, baixar o de congelamento e evitar corrosão."
+        },
+        {
+          "letra": "D",
+          "texto": "recarregar a bateria, proteger os cabos e resfriar o motor de partida."
+        },
+        {
+          "letra": "E",
+          "texto": "engrossar o óleo do cárter, vedar as juntas e reduzir o atrito interno."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "O aditivo, à base de etilenoglicol, amplia a faixa de temperatura em que a água fica líquida e protege os metais. Octanagem, óleo do cárter e bateria pertencem a outros sistemas do veículo.",
+      "aula": {
+        "titulo": "Aditivo do radiador",
+        "texto": "**Água pura** ferve e congela mais cedo e ainda **enferruja** o sistema. O **aditivo** resolve os dois problemas. Use **água desmineralizada** e a **proporção do fabricante**: aditivo demais também prejudica a troca de calor. Troque no prazo do manual.",
+        "exemplos": [],
+        "atencao": "O etilenoglicol é tóxico: mantenha longe de crianças e animais."
+      },
+      "dica": "Ele protege no calor, no frio e contra a ferrugem.",
+      "dicaBolso": "Aditivo: ferve mais tarde e não enferruja.",
+      "fonte": "BOSCH, Robert. Manual de Tecnologia Automotiva. São Paulo: Blucher, 2005.",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "O veículo esquenta somente no trânsito parado e volta à temperatura normal na estrada. A suspeita principal é de defeito:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "no amortecedor dianteiro ou em suas buchas de apoio."
+        },
+        {
+          "letra": "B",
+          "texto": "na bomba de combustível ou em seu filtro de tela."
+        },
+        {
+          "letra": "C",
+          "texto": "no regulador de tensão ou em suas escovas internas."
+        },
+        {
+          "letra": "D",
+          "texto": "no eletroventilador ou em seu comando elétrico."
+        },
+        {
+          "letra": "E",
+          "texto": "no motor de partida ou em seu relé de acionamento."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "Parado, quem força o ar pelo radiador é a ventoinha; na estrada, o próprio movimento do carro faz esse trabalho. Por isso o defeito aparece só em baixa velocidade. Os outros componentes não afetam o arrefecimento dessa forma.",
+      "aula": {
+        "titulo": "Esquenta só parado",
+        "texto": "Se o problema ocorre **só em baixa velocidade**, verifique **motor da ventoinha, fusível, relé e sensor (interruptor) de temperatura**. Se ocorre **também na estrada**, suspeite de **radiador entupido, bomba d'água, termostática ou falta de líquido**.",
+        "exemplos": [],
+        "macete": "Parado é ventoinha; andando é vento."
+      },
+      "dica": "Na estrada, o vento faz o serviço de qual peça?",
+      "dicaBolso": "Esquenta no trânsito: olhe a ventoinha.",
+      "fonte": "BOSCH, Robert. Manual de Tecnologia Automotiva. São Paulo: Blucher, 2005.",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "A função do filtro de combustível é:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "aquecer o combustível para facilitar a partida a frio."
+        },
+        {
+          "letra": "B",
+          "texto": "reter impurezas antes que cheguem aos injetores."
+        },
+        {
+          "letra": "C",
+          "texto": "aumentar a pressão do combustível na linha de retorno."
+        },
+        {
+          "letra": "D",
+          "texto": "medir a quantidade de combustível que há no tanque."
+        },
+        {
+          "letra": "E",
+          "texto": "misturar o ar com o combustível na proporção certa."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O filtro segura sujeira e partículas que entupiriam ou desgastariam bomba e injetores. A mistura depende da injeção, o nível é medido pela boia, e a pressão vem da bomba e do regulador.",
+      "aula": {
+        "titulo": "Filtro de combustível",
+        "texto": "Filtro **sujo** causa **perda de força, falhas em aceleração e dificuldade de partida**. Deve ser trocado no prazo do manual. No **diesel**, muitos filtros têm **separador de água**, que precisa ser **drenado** com frequência.",
+        "exemplos": []
+      },
+      "dica": "O nome da peça já diz o que ela faz.",
+      "dicaBolso": "Filtro limpo, injetor protegido.",
+      "fonte": "BOSCH, Robert. Manual de Tecnologia Automotiva. São Paulo: Blucher, 2005.",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Em motores a diesel, o copo ou dreno do filtro separador deve ser aberto periodicamente para:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "deixar entrar ar no sistema, o que facilita a partida do motor a frio."
+        },
+        {
+          "letra": "B",
+          "texto": "medir a octanagem do diesel, que muda conforme a estação do ano."
+        },
+        {
+          "letra": "C",
+          "texto": "retirar o excesso de óleo do cárter, que sobe até a linha de combustível."
+        },
+        {
+          "letra": "D",
+          "texto": "soltar o gás do escapamento, que volta para o tanque de combustível."
+        },
+        {
+          "letra": "E",
+          "texto": "retirar a água acumulada, que corrói e desgasta o sistema de injeção."
+        }
+      ],
+      "gabarito": "E",
+      "explicacao": "A água se condensa no tanque, desce por ser mais densa e, se chegar à bomba e aos bicos, causa corrosão e desgaste. Deixar entrar ar é justamente um problema: o motor falha ou não pega.",
+      "aula": {
+        "titulo": "Água no diesel",
+        "texto": "O **separador de água** usa a diferença de densidade: a **água fica no fundo** e sai pelo **dreno**. Drenar é tarefa de rotina do operador de caminhão e máquina. **Encher o tanque no fim do dia** reduz a condensação durante a noite.",
+        "exemplos": [],
+        "macete": "Água no fundo, dreno aberto."
+      },
+      "dica": "O líquido indesejado é mais denso que o combustível.",
+      "dicaBolso": "Drene a água do filtro de diesel.",
+      "fonte": "VARELLA, C. A. A.; SANTOS, G. S. Noções Básicas de Motores Diesel. Seropédica: UFRRJ, 2010.",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Depois da troca do filtro de combustível, um motor a diesel gira na partida, mas não pega. A causa mais provável e a providência são:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "ar no sistema de alimentação, que exige a sangria da linha."
+        },
+        {
+          "letra": "B",
+          "texto": "óleo demais no cárter, que exige a drenagem imediata do motor."
+        },
+        {
+          "letra": "C",
+          "texto": "falta de faísca na vela, que exige a regulagem do eletrodo."
+        },
+        {
+          "letra": "D",
+          "texto": "bateria invertida, que exige a troca do alternador do veículo."
+        },
+        {
+          "letra": "E",
+          "texto": "embreagem gasta, que exige a regulagem do cabo do pedal."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "A troca do filtro pode deixar entrar ar, que se comprime e impede a pressão de injeção; a sangria o retira. Motor Diesel não tem vela de faísca, e, se a partida gira, a bateria está atendendo.",
+      "aula": {
+        "titulo": "Sangria do sistema diesel",
+        "texto": "O **ar é compressível**: com ele na linha, a bomba não gera pressão para abrir o bico. A **sangria** usa a **bomba manual** e os **parafusos de sangria**, até o diesel sair **sem bolhas**. Encher o filtro novo, quando o fabricante permite, ajuda a evitar o problema.",
+        "exemplos": [],
+        "atencao": "Em common rail, siga o manual: nunca afrouxe tubos de alta pressão com o motor ligado."
+      },
+      "dica": "O que pode ter entrado na linha com ela aberta?",
+      "dicaBolso": "Entrou ar no diesel? Faça a sangria.",
+      "fonte": "VARELLA, C. A. A.; SANTOS, G. S. Noções Básicas de Motores Diesel. Seropédica: UFRRJ, 2010.",
+      "dificuldade": 3
+    },
+    {
+      "enunciado": "No sistema de injeção eletrônica, os sensores têm a função de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "armazenar a energia elétrica usada na partida do motor."
+        },
+        {
+          "letra": "B",
+          "texto": "informar à central as condições de funcionamento do motor."
+        },
+        {
+          "letra": "C",
+          "texto": "gerar a alta tensão que produz a faísca na vela de ignição."
+        },
+        {
+          "letra": "D",
+          "texto": "filtrar o ar que entra no motor durante a fase de admissão."
+        },
+        {
+          "letra": "E",
+          "texto": "injetar o combustível no coletor conforme a ordem da central."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "Sensores medem e informam; a central (ECU) decide; atuadores executam. Injetar combustível e gerar faísca são tarefas de atuadores, como o eletroinjetor e a bobina. Guardar energia é função da bateria.",
+      "aula": {
+        "titulo": "Sensores, central e atuadores",
+        "texto": "Três papéis: **sensores** são os sentidos (temperatura, rotação, pressão do coletor, oxigênio); a **central eletrônica (ECU)** é o cérebro; **atuadores** são os músculos (**injetores, bobina, atuador de marcha lenta**).",
+        "exemplos": [],
+        "macete": "Sensor sente, central pensa, atuador age."
+      },
+      "dica": "Sensor vem de sentir.",
+      "dicaBolso": "Sensor informa, atuador executa.",
+      "fonte": "BOSCH, Robert. Manual de Tecnologia Automotiva. São Paulo: Blucher, 2005.",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "São exemplos de atuadores do sistema de injeção eletrônica:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "sensor de temperatura e sonda lambda."
+        },
+        {
+          "letra": "B",
+          "texto": "sensor de fase e sensor do acelerador."
+        },
+        {
+          "letra": "C",
+          "texto": "sensor MAP e sensor de detonação."
+        },
+        {
+          "letra": "D",
+          "texto": "eletroinjetor e bobina de ignição."
+        },
+        {
+          "letra": "E",
+          "texto": "sonda lambda e sensor de rotação."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "Eletroinjetor e bobina recebem a ordem da central e agem. Sonda lambda, MAP, rotação, temperatura, detonação, fase e posição do acelerador são sensores, pois apenas informam.",
+      "aula": {
+        "titulo": "Quem é atuador",
+        "texto": "**Atuadores**: **eletroinjetores, bobina, bomba de combustível, corpo de borboleta eletrônico, eletroventilador**. **Sensores**: rotação, fase, **MAP (pressão do coletor)**, temperatura, detonação, acelerador e **sonda lambda**.",
+        "exemplos": []
+      },
+      "dica": "Procure peças que fazem alguma coisa, não que medem.",
+      "dicaBolso": "Injetor e bobina agem.",
+      "fonte": "BOSCH, Robert. Manual de Tecnologia Automotiva. São Paulo: Blucher, 2005.",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "A sonda lambda, instalada no escapamento, informa à central:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "a quantidade de combustível que resta dentro do tanque."
+        },
+        {
+          "letra": "B",
+          "texto": "a rotação do motor e a posição do pistão no cilindro."
+        },
+        {
+          "letra": "C",
+          "texto": "a quantidade de oxigênio presente nos gases de escape."
+        },
+        {
+          "letra": "D",
+          "texto": "a pressão do óleo que chega às bronzinas do virabrequim."
+        },
+        {
+          "letra": "E",
+          "texto": "a temperatura da água que sai do motor para o radiador."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "Pela quantidade de oxigênio, a central sabe se a mistura está rica ou pobre e corrige a injeção. Temperatura, pressão do óleo, nível do tanque e rotação são medidos por outros sensores.",
+      "aula": {
+        "titulo": "Sonda lambda",
+        "texto": "**Pouco oxigênio** no escape: mistura **rica** (combustível demais). **Muito oxigênio**: mistura **pobre** (ar demais). A central ajusta o **tempo de injeção** sem parar. Sonda com defeito aumenta o **consumo e a poluição** e pode danificar o **catalisador**.",
+        "exemplos": [],
+        "macete": "Lambda cheira o escapamento."
+      },
+      "dica": "Ela fica no caminho dos gases queimados.",
+      "dicaBolso": "Lambda mede oxigênio no escape.",
+      "fonte": "BOSCH, Robert. Manual de Tecnologia Automotiva. São Paulo: Blucher, 2005.",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "No sistema common rail dos motores a diesel modernos, é correto afirmar que:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "a faísca da vela é comandada pela pressão do óleo que circula no cabeçote."
+        },
+        {
+          "letra": "B",
+          "texto": "a pressão de injeção depende só da força da mola existente no bico injetor."
+        },
+        {
+          "letra": "C",
+          "texto": "cada cilindro tem um carburador próprio, regulado à mão pelo mecânico da oficina."
+        },
+        {
+          "letra": "D",
+          "texto": "o combustível entra no cilindro sem pressão, puxado pelo vácuo da admissão."
+        },
+        {
+          "letra": "E",
+          "texto": "o combustível fica sob alta pressão em um tubo comum, que alimenta os injetores."
+        }
+      ],
+      "gabarito": "E",
+      "explicacao": "No common rail, a bomba de alta mantém o rail pressurizado, e a central abre eletronicamente cada injetor. Não há carburador nem vela no Diesel, e a pressão não vem da mola do bico, como em sistemas mecânicos.",
+      "aula": {
+        "titulo": "Common rail",
+        "texto": "**Common rail** quer dizer **trilho (tubo) comum**. A **bomba de alta pressão** enche o rail, e a **central** comanda quando e quanto cada injetor abre, com **várias injeções por ciclo**. O resultado é menos ruído, consumo e fumaça. As pressões passam de **1.000 bar**.",
+        "exemplos": [],
+        "atencao": "Um jato nessa pressão fura a pele: nunca procure vazamento com a mão."
+      },
+      "dica": "O nome em inglês significa trilho comum.",
+      "dicaBolso": "Rail: tubo comum sob alta pressão.",
+      "fonte": "BOSCH, Robert. Manual de Tecnologia Automotiva. São Paulo: Blucher, 2005.",
+      "dificuldade": 3
+    },
+    {
+      "enunciado": "O turbocompressor aumenta a potência do motor porque:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "usa o óleo do cárter para lubrificar melhor as paredes dos cilindros."
+        },
+        {
+          "letra": "B",
+          "texto": "usa o calor do motor para evaporar o combustível dentro do tanque."
+        },
+        {
+          "letra": "C",
+          "texto": "usa a energia dos gases de escape para mandar mais ar aos cilindros."
+        },
+        {
+          "letra": "D",
+          "texto": "usa a água do radiador para resfriar os gases dentro do escapamento."
+        },
+        {
+          "letra": "E",
+          "texto": "usa a energia da bateria para aumentar a faísca das velas de ignição."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "Os gases de escape giram a turbina, que move o compressor e empurra mais ar para o motor; com mais ar, queima-se mais combustível. Bateria, radiador e óleo não são a fonte de energia do turbo.",
+      "aula": {
+        "titulo": "Turbocompressor",
+        "texto": "Duas rodas no mesmo eixo: a **turbina**, girada pelos **gases de escape**, e o **compressor**, que **empurra ar** para a admissão. O **intercooler** resfria esse ar, que fica mais denso. Como o eixo gira muito rápido, **óleo limpo** é vital.",
+        "exemplos": [],
+        "atencao": "Depois de esforço, deixe o motor em marcha lenta por um instante antes de desligar, se o manual indicar."
+      },
+      "dica": "O que sai pelo escape ainda tem energia.",
+      "dicaBolso": "Turbo: gás de escape empurra mais ar.",
+      "fonte": "BRUNETTI, Franco. Motores de Combustão Interna. São Paulo: Blucher, 2012.",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "A função da bateria no veículo é:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "aumentar a tensão para produzir a faísca em cada vela."
+        },
+        {
+          "letra": "B",
+          "texto": "armazenar energia e fornecer corrente para a partida do motor."
+        },
+        {
+          "letra": "C",
+          "texto": "gerar energia com o motor ligado e carregar o motor de partida."
+        },
+        {
+          "letra": "D",
+          "texto": "proteger os circuitos contra excesso de corrente elétrica."
+        },
+        {
+          "letra": "E",
+          "texto": "transformar corrente contínua em alternada para os faróis."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "A bateria guarda energia química e a entrega como corrente, sobretudo na partida. Gerar energia com o motor ligado é papel do alternador, elevar a tensão é da bobina, e proteger circuitos é do fusível.",
+      "aula": {
+        "titulo": "Bateria",
+        "texto": "A bateria **armazena** energia, alimenta o **motor de partida** e os equipamentos com o motor **desligado**. Com ele **ligado**, quem sustenta o sistema e a recarrega é o **alternador**. Em carros leves, a tensão nominal é de **12 V**; muitos caminhões usam **24 V**.",
+        "exemplos": [],
+        "macete": "Bateria guarda, alternador gera."
+      },
+      "dica": "Ela trabalha mais no momento de dar a partida.",
+      "dicaBolso": "Bateria guarda e dá a partida.",
+      "fonte": "BOSCH, Robert. Manual de Tecnologia Automotiva. São Paulo: Blucher, 2005.",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Com o motor em funcionamento, o componente que recarrega a bateria e alimenta os equipamentos elétricos é:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "o relé auxiliar."
+        },
+        {
+          "letra": "B",
+          "texto": "a caixa de fusíveis."
+        },
+        {
+          "letra": "C",
+          "texto": "a bobina de ignição."
+        },
+        {
+          "letra": "D",
+          "texto": "o alternador."
+        },
+        {
+          "letra": "E",
+          "texto": "o motor de partida."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "O alternador, movido pela correia, transforma energia mecânica em elétrica. O motor de partida faz o inverso, só para ligar o motor; a bobina eleva a tensão, e relé e fusível comandam e protegem.",
+      "aula": {
+        "titulo": "Alternador",
+        "texto": "O **alternador** gera **corrente alternada**, que os **diodos retificadores** convertem em **contínua**, e o **regulador de tensão** mantém perto de **14 V**. Luz da bateria acesa com o motor ligado sugere **falha de carga**: correia, alternador ou regulador.",
+        "exemplos": []
+      },
+      "dica": "É acionado pela correia do motor.",
+      "dicaBolso": "Motor ligado, alternador carrega.",
+      "fonte": "BOSCH, Robert. Manual de Tecnologia Automotiva. São Paulo: Blucher, 2005.",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Ao retirar a bateria de um veículo com negativo ligado à carroceria, o primeiro cabo a ser desligado deve ser:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "o negativo, para evitar curto se a chave tocar na carroceria."
+        },
+        {
+          "letra": "B",
+          "texto": "qualquer um, desde que a chave de ignição esteja na posição ligada."
+        },
+        {
+          "letra": "C",
+          "texto": "o positivo, para descarregar a energia que sobrou na carroceria."
+        },
+        {
+          "letra": "D",
+          "texto": "os dois ao mesmo tempo, para equilibrar a carga nos dois polos."
+        },
+        {
+          "letra": "E",
+          "texto": "o positivo, porque o negativo mantém a central sem memória."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "Com o negativo solto, a carroceria deixa de fazer parte do circuito, e a chave que encosta no metal enquanto solta o positivo não causa curto. Na montagem, a ordem se inverte: primeiro o positivo, por último o negativo.",
+      "aula": {
+        "titulo": "Ordem dos cabos",
+        "texto": "**Retirar**: primeiro o **negativo**, depois o positivo. **Instalar**: primeiro o **positivo**, por último o **negativo**. A ignição fica **desligada**. Sem anéis nem relógio: um curto na bateria queima na hora.",
+        "exemplos": [],
+        "macete": "O negativo é o primeiro a sair e o último a entrar."
+      },
+      "dica": "Qual cabo está ligado à lataria?",
+      "dicaBolso": "Negativo sai primeiro e entra por último.",
+      "fonte": "BOSCH, Robert. Manual de Tecnologia Automotiva. São Paulo: Blucher, 2005.",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Com o motor desligado, uma bateria de 12 V carregada marca cerca de 12,6 V no multímetro. Com o motor ligado, a leitura continua em 12,6 V e cai aos poucos. Isso indica defeito:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "no radiador, pois a tensão deveria subir junto com a temperatura."
+        },
+        {
+          "letra": "B",
+          "texto": "no sistema de freio, pois a tensão deveria ficar perto de 24 V."
+        },
+        {
+          "letra": "C",
+          "texto": "no motor de partida, pois a tensão deveria ficar abaixo de 10 V."
+        },
+        {
+          "letra": "D",
+          "texto": "na bomba de combustível, pois a tensão deveria cair para 5 V."
+        },
+        {
+          "letra": "E",
+          "texto": "no sistema de carga, pois a tensão deveria ficar perto de 14 V."
+        }
+      ],
+      "gabarito": "E",
+      "explicacao": "Com o motor ligado, o alternador deve elevar a tensão para algo em torno de 13,8 V a 14,5 V. Se ela não sobe, a bateria está alimentando tudo sozinha. Os outros sistemas não explicam a falta de carga.",
+      "aula": {
+        "titulo": "Teste do alternador",
+        "texto": "Valores de referência em sistema de **12 V**: **motor desligado**, perto de **12,6 V** com a bateria carregada; **motor ligado**, entre **13,8 V e 14,5 V**. Abaixo disso, verifique **correia, conexões, alternador e regulador**. Acima de 15 V, o regulador pode estar com defeito.",
+        "exemplos": [],
+        "atencao": "Multímetro em volts de corrente contínua, em paralelo com os polos."
+      },
+      "dica": "Quem deveria elevar a tensão com o motor ligado?",
+      "dicaBolso": "Ligado sem chegar a 14 V: falta carga.",
+      "fonte": "BOSCH, Robert. Manual de Tecnologia Automotiva. São Paulo: Blucher, 2005.",
+      "dificuldade": 3
+    },
+    {
+      "enunciado": "Ao dar a partida, ouve-se apenas um estalo, os faróis ficam fracos e o motor não gira. A primeira verificação deve ser:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "a carga da bateria e o aperto e a limpeza dos terminais."
+        },
+        {
+          "letra": "B",
+          "texto": "a regulagem dos faróis e o estado das lentes dianteiras."
+        },
+        {
+          "letra": "C",
+          "texto": "a pressão dos pneus e o desgaste da banda de rodagem."
+        },
+        {
+          "letra": "D",
+          "texto": "o filtro de ar e o estado da caixa do filtro do motor."
+        },
+        {
+          "letra": "E",
+          "texto": "o nível de água e o estado das mangueiras do radiador."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "Luz fraca junto com o estalo do solenoide indica falta de corrente, por bateria descarregada ou mau contato nos terminais. Pneus, água e filtro de ar não impedem o motor de partida de girar.",
+      "aula": {
+        "titulo": "Não gira na partida",
+        "texto": "Do simples ao complexo: **1)** bateria e **terminais** (frouxos ou oxidados); **2)** cabo massa; **3)** **solenoide e motor de partida**. Se o motor **gira, mas não pega**, o problema muda: falta **combustível, faísca ou compressão**.",
+        "exemplos": [],
+        "macete": "Estalo e luz fraca: bateria ou terminal."
+      },
+      "dica": "O farol fraco é a pista.",
+      "dicaBolso": "Estalou e não girou: veja a bateria.",
+      "fonte": "BOSCH, Robert. Manual de Tecnologia Automotiva. São Paulo: Blucher, 2005.",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Ao fazer partida auxiliar com cabos (chupeta), o cabo negativo deve ter a última ponta ligada:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "ao para-choque plástico do veículo que socorre, longe das baterias."
+        },
+        {
+          "letra": "B",
+          "texto": "ao polo positivo da bateria boa, depois de ligar o motor que socorre."
+        },
+        {
+          "letra": "C",
+          "texto": "a uma parte metálica do motor do veículo sem carga, longe da bateria."
+        },
+        {
+          "letra": "D",
+          "texto": "ao polo positivo da bateria descarregada, sobre o outro cabo já ligado."
+        },
+        {
+          "letra": "E",
+          "texto": "à mangueira do radiador do veículo sem carga, longe do motor quente."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "A faísca da última ligação deve ocorrer longe da bateria, que pode soltar hidrogênio, um gás explosivo. Juntar o negativo ao positivo causa curto, e mangueira e plástico não conduzem corrente.",
+      "aula": {
+        "titulo": "Partida com cabos",
+        "texto": "Ordem: **positivo com positivo**; depois, **negativo da bateria boa**; por último, **massa no motor do carro sem carga**. Use óculos e baterias da **mesma tensão**. Retire os cabos na **ordem inversa**. Em veículos com muita eletrônica, siga o manual.",
+        "exemplos": [],
+        "atencao": "Nunca ligue veículo de 12 V em bateria de 24 V."
+      },
+      "dica": "Bateria pode soltar gás: onde a faísca é menos perigosa?",
+      "dicaBolso": "Última garra na massa, longe da bateria.",
+      "fonte": "BOSCH, Robert. Manual de Tecnologia Automotiva. São Paulo: Blucher, 2005.",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "A função do fusível em um circuito elétrico do veículo é:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "permitir que uma corrente baixa comande outra corrente mais alta."
+        },
+        {
+          "letra": "B",
+          "texto": "transformar a corrente contínua da bateria em corrente alternada."
+        },
+        {
+          "letra": "C",
+          "texto": "armazenar energia para uso quando a bateria estiver descarregada."
+        },
+        {
+          "letra": "D",
+          "texto": "interromper a passagem de corrente quando ela passa do limite."
+        },
+        {
+          "letra": "E",
+          "texto": "aumentar a corrente para que os faróis iluminem com mais força."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "O fusível é o elo fraco: queima e abre o circuito para proteger fios e aparelhos. Comandar corrente alta com corrente baixa é função do relé, e armazenar energia é da bateria.",
+      "aula": {
+        "titulo": "Fusível e relé",
+        "texto": "**Fusível protege**: queima quando a corrente passa do valor marcado. **Relé comanda**: usa corrente pequena para ligar corrente grande. Fusível queimado se troca por outro de **mesma amperagem**, depois de achar a causa.",
+        "exemplos": [],
+        "atencao": "Fio ou papel-alumínio no lugar do fusível causa incêndio."
+      },
+      "dica": "Ele se sacrifica para salvar o circuito.",
+      "dicaBolso": "Fusível protege, relé comanda.",
+      "fonte": "BOSCH, Robert. Manual de Tecnologia Automotiva. São Paulo: Blucher, 2005.",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Um circuito de 12 V alimenta uma lâmpada de 60 W. A corrente que passa pela lâmpada é de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "0,2 A."
+        },
+        {
+          "letra": "B",
+          "texto": "5 A."
+        },
+        {
+          "letra": "C",
+          "texto": "12 A."
+        },
+        {
+          "letra": "D",
+          "texto": "48 A."
+        },
+        {
+          "letra": "E",
+          "texto": "720 A."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "Como potência = tensão x corrente, a corrente é 60 ÷ 12 = 5 A. Dividir ao contrário dá 0,2 A, subtrair dá 48 e multiplicar dá 720, resultados que não respeitam a fórmula.",
+      "aula": {
+        "titulo": "Potência, tensão e corrente",
+        "texto": "**P = V x I**: potência (watts) = tensão (volts) x corrente (ampères). Logo, **I = P ÷ V**. A conta serve para escolher **fio e fusível**, sempre com folga. Já a **Lei de Ohm** é **V = R x I**.",
+        "exemplos": [
+          "Duas lâmpadas de 60 W em 12 V: 120 ÷ 12 = 10 A."
+        ],
+        "macete": "P em cima, V e I embaixo: cubra o que procura."
+      },
+      "dica": "Divida a potência pela tensão.",
+      "dicaBolso": "Corrente = potência ÷ tensão.",
+      "fonte": "BOSCH, Robert. Manual de Tecnologia Automotiva. São Paulo: Blucher, 2005.",
+      "dificuldade": 3
+    },
+    {
+      "enunciado": "A vela de ignição com eletrodos cobertos de fuligem preta e seca indica, em geral:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "mistura pobre, com ar em excesso e superaquecimento."
+        },
+        {
+          "letra": "B",
+          "texto": "funcionamento ideal, com a temperatura correta de trabalho."
+        },
+        {
+          "letra": "C",
+          "texto": "excesso de carga do alternador sobre a bobina de ignição."
+        },
+        {
+          "letra": "D",
+          "texto": "passagem de água da junta para dentro do cilindro."
+        },
+        {
+          "letra": "E",
+          "texto": "mistura rica, com combustível em excesso na queima."
+        }
+      ],
+      "gabarito": "E",
+      "explicacao": "Fuligem preta e seca é carvão do combustível que não queimou por completo, típico de mistura rica. A vela normal tem cor de castanho-claro a cinza, e a mistura pobre deixa o isolador esbranquiçado.",
+      "aula": {
+        "titulo": "Leitura da vela",
+        "texto": "**Castanho-claro**: normal. **Preta e seca**: mistura **rica** ou filtro de ar sujo. **Preta e molhada de óleo**: anéis ou vedadores gastos. **Branca e com eletrodo queimado**: **superaquecimento** ou mistura **pobre**.",
+        "exemplos": [],
+        "macete": "Preta seca, gasolina demais; preta oleosa, óleo."
+      },
+      "dica": "Fuligem é sobra de combustível.",
+      "dicaBolso": "Vela preta e seca: mistura rica.",
+      "fonte": "BOSCH, Robert. Manual de Tecnologia Automotiva. São Paulo: Blucher, 2005.",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "O óleo lubrificante usado, retirado do motor na oficina, deve ser:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "queimado no fundo do pátio, para não ocupar espaço na oficina."
+        },
+        {
+          "letra": "B",
+          "texto": "despejado na terra, para diminuir a poeira e o mato do terreno."
+        },
+        {
+          "letra": "C",
+          "texto": "guardado em recipiente próprio e entregue a coletor autorizado."
+        },
+        {
+          "letra": "D",
+          "texto": "misturado ao diesel, para abastecer os caminhões mais antigos."
+        },
+        {
+          "letra": "E",
+          "texto": "jogado no ralo, desde que misturado antes com água e sabão."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "A norma ambiental exige recolhimento e entrega a coletor autorizado, para rerrefino. Descarte em esgoto, solo ou água é proibido, e a queima libera gases tóxicos. Um litro de óleo contamina enorme volume de água.",
+      "aula": {
+        "titulo": "Destino do óleo usado",
+        "texto": "A **Resolução CONAMA 362/2005** manda que todo óleo usado seja **recolhido, coletado e destinado ao rerrefino**. A oficina guarda em **recipiente fechado, em área com contenção**, e exige o **comprovante** do coletor. Filtros e estopas sujas também têm coleta especial.",
+        "exemplos": [],
+        "atencao": "Óleo usado não serve para madeira, cerca ou animal: é resíduo perigoso."
+      },
+      "dica": "Ele pode virar óleo novo em indústria própria.",
+      "dicaBolso": "Óleo usado: coletor autorizado e rerrefino.",
+      "fonte": "Resolução CONAMA nº 362/2005 (gov.br/mma).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "No teste de compressão, um cilindro marcou valor bem abaixo dos demais. Após colocar um pouco de óleo nesse cilindro, a compressão subiu. O defeito provável está:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "na junta, entre cilindros vizinhos."
+        },
+        {
+          "letra": "B",
+          "texto": "na vela ou no cabo de ignição."
+        },
+        {
+          "letra": "C",
+          "texto": "nas válvulas ou em suas sedes."
+        },
+        {
+          "letra": "D",
+          "texto": "nos anéis ou na parede do cilindro."
+        },
+        {
+          "letra": "E",
+          "texto": "na bomba de óleo ou no pescador."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "O óleo veda por um momento a folga entre anéis e cilindro; se a compressão sobe, a fuga é ali. Se não subisse, a suspeita seria de válvulas ou da junta, que o óleo não alcança. Vela e bomba não alteram esse teste.",
+      "aula": {
+        "titulo": "Teste de compressão com óleo",
+        "texto": "É o chamado **teste úmido**. **Subiu** com o óleo: desgaste de **anéis ou cilindro**. **Não subiu**: **válvula, sede ou junta**. Dois cilindros **vizinhos** baixos ao mesmo tempo sugerem **junta queimada entre eles**.",
+        "exemplos": [],
+        "macete": "Subiu, anel; não subiu, válvula."
+      },
+      "dica": "Que folga o óleo consegue vedar por um instante?",
+      "dicaBolso": "Óleo fez subir: anel gasto.",
+      "fonte": "BRUNETTI, Franco. Motores de Combustão Interna. São Paulo: Blucher, 2012.",
+      "dificuldade": 3
+    },
+    {
+      "enunciado": "Na montagem do cabeçote, os parafusos devem ser apertados:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "com chave de impacto, de uma só vez e no maior torque que ela alcançar."
+        },
+        {
+          "letra": "B",
+          "texto": "com torquímetro, em etapas e na sequência indicada pelo fabricante."
+        },
+        {
+          "letra": "C",
+          "texto": "com chave de fenda, um lado inteiro primeiro e depois o outro lado."
+        },
+        {
+          "letra": "D",
+          "texto": "com torquímetro, de uma só vez e das pontas para o centro do cabeçote."
+        },
+        {
+          "letra": "E",
+          "texto": "com alicate de pressão, em qualquer ordem, até o parafuso parar de girar."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O aperto em etapas e na sequência do manual, em geral do centro para as pontas, distribui a força e evita empenamento e vazamento pela junta. Aperto sem controle espana a rosca ou empena a peça.",
+      "aula": {
+        "titulo": "Aperto do cabeçote",
+        "texto": "O torque correto, a **sequência** (em geral do **centro para as extremidades**) e o número de **etapas** vêm no **manual de reparação**. Muitos motores pedem ainda um **aperto angular** no fim e **parafusos novos**. As faces devem estar **limpas e planas**.",
+        "exemplos": [],
+        "atencao": "Junta de cabeçote retirada não se reaproveita."
+      },
+      "dica": "A força precisa se espalhar por igual na peça.",
+      "dicaBolso": "Cabeçote: torque, etapas e sequência.",
+      "fonte": "BRUNETTI, Franco. Motores de Combustão Interna. São Paulo: Blucher, 2012; Telecurso 2000 Profissionalizante, Mecânica: Manutenção (Fundação Roberto Marinho e FIESP).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Em um motor com regulagem mecânica de válvulas, a folga muito pequena, abaixo da especificada, pode fazer com que a válvula:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "não feche por completo com o motor quente, com perda de compressão e queima da sede."
+        },
+        {
+          "letra": "B",
+          "texto": "receba óleo em excesso, com aumento da compressão e economia de combustível."
+        },
+        {
+          "letra": "C",
+          "texto": "não abra por completo com o motor quente, com batidas fortes e ruído metálico constante."
+        },
+        {
+          "letra": "D",
+          "texto": "fique presa ao pistão, com inversão do sentido de rotação do virabrequim."
+        },
+        {
+          "letra": "E",
+          "texto": "gire mais rápido que o comando, com quebra da correia dentada e parada do motor."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "Com o calor, as peças se dilatam; sem folga suficiente, a válvula fica um pouco aberta, perde compressão e queima. Ruído metálico e abertura menor são sinais do contrário, isto é, de folga em excesso.",
+      "aula": {
+        "titulo": "Folga de válvulas",
+        "texto": "A folga compensa a **dilatação** das peças com o calor. **Pequena demais**: a válvula **não veda** e queima. **Grande demais**: **ruído (tec-tec)** e abertura menor. Motores com **tucho hidráulico** dispensam a regulagem.",
+        "exemplos": [],
+        "macete": "Sem folga, queima; com folga demais, bate."
+      },
+      "dica": "O metal quente cresce: o que acontece se não houver espaço?",
+      "dicaBolso": "Folga pequena: válvula não fecha.",
+      "fonte": "BRUNETTI, Franco. Motores de Combustão Interna. São Paulo: Blucher, 2012.",
+      "dificuldade": 3
+    },
+    {
+      "enunciado": "Os dois faróis de um veículo são ligados em paralelo. Por isso, quando uma lâmpada queima:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "a outra recebe 24 V, porque a tensão das duas lâmpadas passa a se somar."
+        },
+        {
+          "letra": "B",
+          "texto": "o fusível se queima, porque a corrente total do circuito dobra de valor."
+        },
+        {
+          "letra": "C",
+          "texto": "a bateria deixa de carregar, porque o circuito do alternador se abre."
+        },
+        {
+          "letra": "D",
+          "texto": "a outra também se apaga, porque a corrente precisa passar pelas duas lâmpadas."
+        },
+        {
+          "letra": "E",
+          "texto": "a outra continua acesa, porque cada uma tem seu próprio caminho de corrente."
+        }
+      ],
+      "gabarito": "E",
+      "explicacao": "No circuito em paralelo, cada lâmpada recebe a tensão da bateria por um caminho próprio. No circuito em série, sim, a queima de uma interrompe a outra. Com uma lâmpada a menos, a corrente total diminui, não dobra.",
+      "aula": {
+        "titulo": "Série e paralelo",
+        "texto": "**Paralelo**: **mesma tensão** em cada ramo, e um não depende do outro; é o caso das lâmpadas do carro. **Série**: **um só caminho**, e a corrente é a mesma; se abrir em um ponto, tudo para. O **fusível** é ligado em **série** com o que protege.",
+        "exemplos": [],
+        "macete": "Paralelo, independente; série, um por todos."
+      },
+      "dica": "Pense em um carro caolho: um farol aceso e o outro apagado.",
+      "dicaBolso": "Em paralelo, um queima e o outro segue.",
+      "fonte": "BOSCH, Robert. Manual de Tecnologia Automotiva. São Paulo: Blucher, 2005.",
+      "dificuldade": 2
+    }
+  ]
+}

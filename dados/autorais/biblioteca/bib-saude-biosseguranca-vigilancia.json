@@ -1,0 +1,1547 @@
+{
+  "assunto": "bib-saude-biosseguranca-vigilancia",
+  "nome": "Saúde: biossegurança, resíduos, vacinação e humanização",
+  "cargos": "todos",
+  "status": "rascunho",
+  "origem": "autoral",
+  "questoes": [
+    {
+      "enunciado": "Segundo a Organização Mundial da Saúde e a Anvisa, um dos cinco momentos para a higiene das mãos na assistência é:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "somente ao final do plantão, antes de ir para casa."
+        },
+        {
+          "letra": "B",
+          "texto": "apenas quando as mãos estiverem visivelmente sujas."
+        },
+        {
+          "letra": "C",
+          "texto": "somente depois de retirar o uniforme no vestiário."
+        },
+        {
+          "letra": "D",
+          "texto": "apenas antes das refeições feitas no serviço."
+        },
+        {
+          "letra": "E",
+          "texto": "antes de realizar procedimento limpo ou asséptico."
+        }
+      ],
+      "gabarito": "E",
+      "explicacao": "Os cinco momentos são: antes de tocar o paciente, antes de procedimento limpo ou asséptico, após risco de exposição a fluidos corporais, após tocar o paciente e após tocar superfícies próximas a ele. Higienizar só no fim do plantão ou só com sujeira visível deixa a transmissão correr.",
+      "aula": {
+        "titulo": "Os cinco momentos",
+        "texto": "A higiene das mãos é feita em **cinco momentos**: **1) antes de tocar o paciente; 2) antes de procedimento limpo ou asséptico; 3) após risco de exposição a fluidos; 4) após tocar o paciente; 5) após tocar superfícies próximas ao paciente**. É a medida isolada mais eficaz contra infecções relacionadas à assistência.",
+        "exemplos": [],
+        "macete": "Dois antes, três depois."
+      },
+      "dica": "Pense em proteger o paciente antes de um curativo.",
+      "dicaBolso": "Antes do procedimento asséptico, mãos limpas.",
+      "fonte": "Segurança do Paciente em Serviços de Saúde: Higienização das Mãos, Anvisa (gov.br/anvisa); RDC Anvisa nº 42/2010.",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "A fricção das mãos com preparação alcoólica, quando as mãos não estão visivelmente sujas, deve durar cerca de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "2 a 5 segundos."
+        },
+        {
+          "letra": "B",
+          "texto": "2 a 3 minutos."
+        },
+        {
+          "letra": "C",
+          "texto": "5 a 10 minutos."
+        },
+        {
+          "letra": "D",
+          "texto": "15 a 20 minutos."
+        },
+        {
+          "letra": "E",
+          "texto": "20 a 30 segundos."
+        }
+      ],
+      "gabarito": "E",
+      "explicacao": "A Anvisa orienta fricção com preparação alcoólica por 20 a 30 segundos, até a secagem. Poucos segundos não cobrem todas as áreas, e minutos são tempos de outros procedimentos, como a degermação cirúrgica.",
+      "aula": {
+        "titulo": "Álcool nas mãos",
+        "texto": "Com as mãos **sem sujeira visível**, a **fricção com preparação alcoólica** é preferida: dura **20 a 30 segundos** e cobre palmas, dorsos, entre os dedos, polegares, pontas dos dedos e punhos, até secar. Com **sujeira visível, sangue ou outros fluidos**, usa-se **água e sabonete**.",
+        "exemplos": [],
+        "atencao": "Sujeira visível pede água e sabonete, não álcool."
+      },
+      "dica": "É um tempo menor do que o da lavagem com água e sabonete.",
+      "dicaBolso": "Álcool: 20 a 30 segundos, até secar.",
+      "fonte": "Segurança do Paciente em Serviços de Saúde: Higienização das Mãos, Anvisa (gov.br/anvisa).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "O uso de luvas na assistência:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "deve ser mantido ao circular pelos corredores, para proteger a equipe."
+        },
+        {
+          "letra": "B",
+          "texto": "dispensa a troca entre o curativo de um paciente e a medicação do outro."
+        },
+        {
+          "letra": "C",
+          "texto": "dispensa a higiene das mãos, porque a luva já forma uma barreira completa."
+        },
+        {
+          "letra": "D",
+          "texto": "não substitui a higiene das mãos, que deve ser feita antes de calçá-las e depois de retirá-las."
+        },
+        {
+          "letra": "E",
+          "texto": "permite atender vários pacientes seguidos, desde que a luva pareça limpa."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "A luva pode ter microfuros e as mãos se contaminam na retirada, por isso a higiene continua obrigatória. A troca é feita a cada paciente e a cada procedimento, e não se circula de luvas fora do local de atendimento.",
+      "aula": {
+        "titulo": "Luvas e mãos limpas",
+        "texto": "Luva é **barreira temporária**, não substituta da higiene. Regra: **higienizar, calçar, atender, retirar e higienizar de novo**. A luva é **trocada entre pacientes** e entre um sítio contaminado e um limpo no mesmo paciente. Tocar maçaneta e telefone de luva espalha micro-organismos.",
+        "exemplos": []
+      },
+      "dica": "A luva pode ter furos invisíveis.",
+      "dicaBolso": "Luva não substitui a lavagem das mãos.",
+      "fonte": "Segurança do Paciente em Serviços de Saúde: Higienização das Mãos, Anvisa (gov.br/anvisa).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "As precauções-padrão devem ser aplicadas:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "a todos os pacientes, independentemente de diagnóstico conhecido."
+        },
+        {
+          "letra": "B",
+          "texto": "apenas aos pacientes que apresentam febre no momento do atendimento."
+        },
+        {
+          "letra": "C",
+          "texto": "somente aos pacientes internados em unidade de terapia intensiva."
+        },
+        {
+          "letra": "D",
+          "texto": "somente aos pacientes com diagnóstico confirmado de HIV ou hepatite."
+        },
+        {
+          "letra": "E",
+          "texto": "apenas quando o paciente pede que a equipe use proteção."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "As precauções-padrão partem do princípio de que todo sangue e fluido corporal pode ser infectante, e por isso valem para qualquer paciente. Restringir a quem tem diagnóstico conhecido deixa a equipe exposta a quem ainda não sabe que está doente.",
+      "aula": {
+        "titulo": "Precauções-padrão",
+        "texto": "As **precauções-padrão** valem para **todo paciente**: **higiene das mãos**, **luvas** no contato com fluidos, **avental e óculos ou protetor facial** quando houver risco de respingo, **descarte seguro de perfurocortantes** e limpeza do ambiente. Sobre elas se somam as precauções por **contato, gotículas ou aerossóis**.",
+        "exemplos": [],
+        "macete": "Padrão é para todos."
+      },
+      "dica": "Muita gente infectada não sabe que está.",
+      "dicaBolso": "Precaução-padrão: todo paciente, sempre.",
+      "fonte": "Medidas de Prevenção de Infecção Relacionada à Assistência à Saúde, Anvisa, 2017 (gov.br/anvisa).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Para atender um paciente com suspeita de tuberculose pulmonar, além das precauções-padrão, o profissional deve usar:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "avental de tecido e touca, sem necessidade de máscara."
+        },
+        {
+          "letra": "B",
+          "texto": "apenas luvas de procedimento, sem proteção respiratória."
+        },
+        {
+          "letra": "C",
+          "texto": "máscara de proteção respiratória do tipo N95 ou PFF2."
+        },
+        {
+          "letra": "D",
+          "texto": "máscara cirúrgica comum, trocada uma vez por semana."
+        },
+        {
+          "letra": "E",
+          "texto": "protetor auricular, porque a transmissão ocorre pela tosse."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "A tuberculose se transmite por aerossóis, partículas pequenas que ficam suspensas no ar, e a máscara cirúrgica não filtra adequadamente essas partículas. A precaução para aerossóis exige N95 ou PFF2 e quarto com porta fechada.",
+      "aula": {
+        "titulo": "Precaução para aerossóis",
+        "texto": "**Aerossóis** são partículas muito pequenas que ficam **suspensas no ar** por longo tempo. Doenças: **tuberculose pulmonar, sarampo e varicela**. O profissional usa **máscara N95 ou PFF2**, e o paciente fica em **quarto privativo com porta fechada**. Quando sai do quarto, o paciente usa **máscara cirúrgica**.",
+        "exemplos": [],
+        "macete": "TB, sarampo e catapora: PFF2."
+      },
+      "dica": "Partícula pequena exige filtro mais eficiente.",
+      "dicaBolso": "Aerossol pede N95 ou PFF2.",
+      "fonte": "Medidas de Prevenção de Infecção Relacionada à Assistência à Saúde, Anvisa, 2017 (gov.br/anvisa).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "A precaução para gotículas, com uso de máscara cirúrgica pelo profissional, é indicada para paciente com suspeita de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "varicela."
+        },
+        {
+          "letra": "B",
+          "texto": "doença meningocócica."
+        },
+        {
+          "letra": "C",
+          "texto": "escabiose."
+        },
+        {
+          "letra": "D",
+          "texto": "tuberculose pulmonar."
+        },
+        {
+          "letra": "E",
+          "texto": "sarampo."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "A doença meningocócica se transmite por gotículas, que caem a curta distância, e a máscara cirúrgica protege. Tuberculose, sarampo e varicela pedem precaução para aerossóis, e a escabiose pede precaução de contato.",
+      "aula": {
+        "titulo": "Precaução para gotículas",
+        "texto": "**Gotículas** são partículas maiores, que **caem a cerca de 1 metro** de quem tosse ou fala. Exemplos: **doença meningocócica, coqueluche, influenza, caxumba e rubéola**. O profissional usa **máscara cirúrgica** ao se aproximar do paciente.",
+        "exemplos": [],
+        "macete": "Gota cai perto: máscara cirúrgica basta."
+      },
+      "dica": "Três das alternativas são doenças de aerossol.",
+      "dicaBolso": "Meningite meningocócica: gotículas.",
+      "fonte": "Medidas de Prevenção de Infecção Relacionada à Assistência à Saúde, Anvisa, 2017 (gov.br/anvisa).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Na precaução de contato, indicada para pacientes colonizados ou infectados por bactéria multirresistente, o profissional deve:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "usar só máscara N95, porque a transmissão é pelo ar."
+        },
+        {
+          "letra": "B",
+          "texto": "usar luvas e avental ao entrar em contato com o paciente ou com o ambiente dele."
+        },
+        {
+          "letra": "C",
+          "texto": "dispensar a higiene das mãos, já que usará luvas o tempo todo."
+        },
+        {
+          "letra": "D",
+          "texto": "manter o paciente em quarto com pressão negativa e janelas fechadas."
+        },
+        {
+          "letra": "E",
+          "texto": "compartilhar o estetoscópio com os demais pacientes da enfermaria."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "A transmissão é pelo contato direto ou por objetos, por isso se usam luvas e avental, com artigos de uso exclusivo do paciente. Pressão negativa e N95 são medidas de aerossol, e a higiene das mãos continua obrigatória.",
+      "aula": {
+        "titulo": "Precaução de contato",
+        "texto": "Indicada para **bactérias multirresistentes, escabiose, diarreia infecciosa em paciente com fralda** e outras situações de transmissão por toque. Usam-se **luvas e avental**, **artigos exclusivos** (estetoscópio, termômetro) e quarto privativo ou coorte. **Higiene das mãos** antes e depois.",
+        "exemplos": []
+      },
+      "dica": "A transmissão acontece pelas mãos e pelos objetos.",
+      "dicaBolso": "Contato: luva, avental e objeto exclusivo.",
+      "fonte": "Medidas de Prevenção de Infecção Relacionada à Assistência à Saúde, Anvisa, 2017 (gov.br/anvisa).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Segundo a NR-32, em relação às agulhas usadas, é vedado ao trabalhador:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "descartar a agulha em recipiente rígido e identificado."
+        },
+        {
+          "letra": "B",
+          "texto": "usar luvas de procedimento durante a aplicação de injeção."
+        },
+        {
+          "letra": "C",
+          "texto": "reencapar a agulha e desconectá-la manualmente da seringa."
+        },
+        {
+          "letra": "D",
+          "texto": "descartar a seringa com a agulha acoplada no coletor."
+        },
+        {
+          "letra": "E",
+          "texto": "manter o coletor de perfurocortantes perto do local de uso."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "A NR-32 proíbe o reencape e a desconexão manual de agulhas, porque são momentos de grande risco de picada. Descartar o conjunto inteiro em recipiente rígido e próximo do local de uso é justamente o correto.",
+      "aula": {
+        "titulo": "Agulha não se reencapa",
+        "texto": "A **NR-32** proíbe **reencapar** e **desconectar à mão** as agulhas. O conjunto **seringa e agulha** vai inteiro para o **coletor rígido**, que fica **perto do local do procedimento**. Quem gerou o perfurocortante é responsável pelo seu descarte.",
+        "exemplos": [],
+        "macete": "Usou, descartou inteiro: sem tampinha."
+      },
+      "dica": "O acidente acontece na hora de pôr a tampa.",
+      "dicaBolso": "Reencapar agulha é proibido.",
+      "fonte": "NR-32, item 32.2.4.15 (gov.br/trabalho-e-emprego); RDC Anvisa nº 222/2018, art. 89.",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "De acordo com a RDC nº 222/2018, o recipiente de descarte de perfurocortantes deve ser substituído quando o nível de preenchimento atingir:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "1/4 da capacidade."
+        },
+        {
+          "letra": "B",
+          "texto": "1/3 da capacidade."
+        },
+        {
+          "letra": "C",
+          "texto": "1/2 da capacidade."
+        },
+        {
+          "letra": "D",
+          "texto": "2/3 da capacidade."
+        },
+        {
+          "letra": "E",
+          "texto": "3/4 da capacidade."
+        }
+      ],
+      "gabarito": "E",
+      "explicacao": "O art. 87 manda substituir o recipiente do Grupo E conforme a demanda ou quando o preenchimento chegar a três quartos, ou de acordo com o fabricante. O limite de dois terços é o dos sacos de resíduos, outra regra da mesma norma.",
+      "aula": {
+        "titulo": "Caixa de perfurocortante",
+        "texto": "A caixa de **perfurocortantes (Grupo E)** é trocada ao atingir **3/4 da capacidade**, ou conforme o fabricante. É **proibido esvaziá-la à mão ou reaproveitá-la**. Encher além do limite faz agulhas ficarem expostas na abertura.",
+        "exemplos": [],
+        "macete": "Caixa: três quartos. Saco: dois terços."
+      },
+      "dica": "O limite da caixa é maior do que o do saco de lixo.",
+      "dicaBolso": "Perfurocortante: troca com 3/4.",
+      "fonte": "RDC Anvisa nº 222/2018, art. 87 (bvsms.saude.gov.br).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Segundo a RDC nº 222/2018, os sacos de resíduos do Grupo A devem ser substituídos:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "ao atingir 3/4 da capacidade, com reaproveitamento após lavagem."
+        },
+        {
+          "letra": "B",
+          "texto": "somente no fim do mês, no dia da coleta externa do município."
+        },
+        {
+          "letra": "C",
+          "texto": "somente quando estiverem completamente cheios, sem prazo máximo."
+        },
+        {
+          "letra": "D",
+          "texto": "ao atingir 2/3 da capacidade ou a cada 48 horas, independentemente do volume."
+        },
+        {
+          "letra": "E",
+          "texto": "a cada sete dias, mesmo que o saco esteja quase vazio."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "O art. 14 fixa a troca ao atingir dois terços ou a cada 48 horas, e os resíduos de fácil putrefação saem em no máximo 24 horas. É proibido esvaziar ou reaproveitar os sacos.",
+      "aula": {
+        "titulo": "Saco de resíduo infectante",
+        "texto": "O **saco do Grupo A** é trocado com **2/3 da capacidade** ou **a cada 48 horas**, mesmo que pouco cheio. Resíduo de **fácil putrefação**: no máximo **24 horas**. Saco **nunca é esvaziado nem reaproveitado**.",
+        "exemplos": [],
+        "macete": "Dois terços ou dois dias."
+      },
+      "dica": "Há um limite de volume e outro de tempo.",
+      "dicaBolso": "Grupo A: 2/3 ou 48 horas.",
+      "fonte": "RDC Anvisa nº 222/2018, arts. 13 e 14 (bvsms.saude.gov.br).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Na classificação dos resíduos de serviços de saúde, as agulhas, lâminas de bisturi e ampolas de vidro pertencem ao grupo:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "E, dos perfurocortantes."
+        },
+        {
+          "letra": "B",
+          "texto": "D, dos resíduos comuns."
+        },
+        {
+          "letra": "C",
+          "texto": "C, dos rejeitos radioativos."
+        },
+        {
+          "letra": "D",
+          "texto": "A, dos resíduos com possível agente biológico."
+        },
+        {
+          "letra": "E",
+          "texto": "B, dos resíduos com produtos químicos."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "O Grupo E reúne materiais perfurocortantes ou escarificantes, como agulhas, lâminas, lancetas e ampolas de vidro. O A é o de risco biológico, o B o químico, o C o radioativo e o D o comum.",
+      "aula": {
+        "titulo": "Os cinco grupos de resíduos",
+        "texto": "**A**: risco biológico (infectante). **B**: químico. **C**: radioativo. **D**: comum, sem risco, como resto de alimento e papel de escritório. **E**: perfurocortante. Separar na origem reduz custo e risco.",
+        "exemplos": [],
+        "macete": "A de agente; B de bioquímico; C de césio; D de doméstico; E de espeta."
+      },
+      "dica": "O grupo é o mesmo para tudo o que fura ou corta.",
+      "dicaBolso": "Fura ou corta: Grupo E.",
+      "fonte": "RDC Anvisa nº 222/2018, Anexo I (bvsms.saude.gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Medicamentos vencidos e restos de produtos saneantes descartados em uma unidade de saúde são classificados como resíduos do grupo:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A."
+        },
+        {
+          "letra": "B",
+          "texto": "B."
+        },
+        {
+          "letra": "C",
+          "texto": "C."
+        },
+        {
+          "letra": "D",
+          "texto": "E."
+        },
+        {
+          "letra": "E",
+          "texto": "D."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O Grupo B é o dos resíduos com produtos químicos que podem trazer risco à saúde ou ao ambiente, como medicamentos e saneantes. Os demais grupos tratam de risco biológico, radioativo, comum e perfurocortante.",
+      "aula": {
+        "titulo": "Resíduo químico",
+        "texto": "O **Grupo B** inclui **medicamentos vencidos ou não usados, saneantes, reagentes de laboratório e efluentes de equipamentos**. Ele segue regras próprias de identificação e destino conforme o risco: **inflamável, corrosivo, reativo ou tóxico**.",
+        "exemplos": []
+      },
+      "dica": "Pense em produto químico.",
+      "dicaBolso": "Remédio vencido: Grupo B, químico.",
+      "fonte": "RDC Anvisa nº 222/2018, art. 3º e Anexo I (bvsms.saude.gov.br).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "O documento que descreve todas as etapas do manejo dos resíduos de um serviço de saúde, da geração à disposição final, é o:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Plano de Gerenciamento de Resíduos de Serviços de Saúde (PGRSS)."
+        },
+        {
+          "letra": "B",
+          "texto": "Programa de Controle Médico de Saúde Ocupacional (PCMSO)."
+        },
+        {
+          "letra": "C",
+          "texto": "Relatório Anual de Gestão enviado ao Ministério da Saúde."
+        },
+        {
+          "letra": "D",
+          "texto": "Plano Municipal de Saúde aprovado pelo conselho local."
+        },
+        {
+          "letra": "E",
+          "texto": "Cadastro Nacional de Estabelecimentos de Saúde (CNES)."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "O PGRSS é obrigatório para todo serviço gerador e descreve segregação, acondicionamento, coleta, armazenamento, transporte, tratamento e destino. PCMSO trata da saúde do trabalhador, e os demais são instrumentos de gestão ou cadastro.",
+      "aula": {
+        "titulo": "PGRSS",
+        "texto": "Todo serviço que gera resíduos de saúde precisa de **PGRSS**. Ele detalha as etapas: **segregação, acondicionamento, identificação, coleta e transporte internos, armazenamento, coleta externa, tratamento e disposição final**, além da capacitação da equipe.",
+        "exemplos": []
+      },
+      "dica": "A sigla tem RSS, de resíduos de serviços de saúde.",
+      "dicaBolso": "PGRSS: o plano dos resíduos.",
+      "fonte": "RDC Anvisa nº 222/2018, arts. 5º e 6º (bvsms.saude.gov.br).",
+      "dificuldade": 3
+    },
+    {
+      "enunciado": "A NR-32 tem como objetivo:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "regulamentar o atendimento aos pacientes nos planos de saúde particulares."
+        },
+        {
+          "letra": "B",
+          "texto": "definir os valores dos salários pagos aos profissionais de enfermagem do país."
+        },
+        {
+          "letra": "C",
+          "texto": "estabelecer medidas de proteção à segurança e à saúde dos trabalhadores dos serviços de saúde."
+        },
+        {
+          "letra": "D",
+          "texto": "estabelecer as regras de prescrição de medicamentos controlados."
+        },
+        {
+          "letra": "E",
+          "texto": "organizar a eleição dos conselhos municipais de saúde."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "A NR-32 é a norma regulamentadora de segurança e saúde no trabalho em serviços de saúde. Ela não trata de salários, planos de saúde, prescrição ou conselhos de saúde.",
+      "aula": {
+        "titulo": "NR-32",
+        "texto": "A **NR-32** protege **quem trabalha em serviços de saúde**, em qualquer nível de complexidade. Aborda **riscos biológicos, químicos e radiações ionizantes**, **resíduos**, **vacinação do trabalhador**, refeitórios, lavanderia e limpeza.",
+        "exemplos": []
+      },
+      "dica": "NR quer dizer norma regulamentadora do trabalho.",
+      "dicaBolso": "NR-32: segurança de quem trabalha na saúde.",
+      "fonte": "NR-32, item 32.1.1 (gov.br/trabalho-e-emprego).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Segundo a NR-32, no trabalho com risco biológico é vedado:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "o uso de crachá de identificação preso ao uniforme."
+        },
+        {
+          "letra": "B",
+          "texto": "a guarda dos EPIs em local limpo, separado dos alimentos."
+        },
+        {
+          "letra": "C",
+          "texto": "a higiene das mãos em lavatório de uso exclusivo para esse fim."
+        },
+        {
+          "letra": "D",
+          "texto": "o uso de adornos, como anéis e pulseiras, e de calçados abertos."
+        },
+        {
+          "letra": "E",
+          "texto": "o uso de luvas descartáveis durante a coleta de sangue."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "A NR-32 proíbe adornos, calçados abertos, comer e fumar no posto de trabalho e guardar alimentos em locais de material biológico. Crachá, guarda correta de EPI, lavatório exclusivo e luvas são exigências, não proibições.",
+      "aula": {
+        "titulo": "Proibições da NR-32",
+        "texto": "Em área com risco biológico, a NR-32 proíbe: **adornos (anéis, pulseiras, relógio)**, **calçados abertos**, **fumar**, **comer e beber no posto de trabalho**, **guardar alimentos em locais não destinados a isso** e **manipular lentes de contato** no posto.",
+        "exemplos": [],
+        "macete": "Sem anel, sem chinelo, sem lanche no posto."
+      },
+      "dica": "Anel acumula micro-organismos e rasga luvas.",
+      "dicaBolso": "Adorno e sapato aberto: proibidos.",
+      "fonte": "NR-32, item 32.2.4.5 (gov.br/trabalho-e-emprego).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "A NR-32 determina que o empregador forneça gratuitamente aos trabalhadores dos serviços de saúde a vacinação contra:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "sarampo, poliomielite e BCG."
+        },
+        {
+          "letra": "B",
+          "texto": "tétano, difteria e hepatite B."
+        },
+        {
+          "letra": "C",
+          "texto": "raiva, rotavírus e varicela."
+        },
+        {
+          "letra": "D",
+          "texto": "dengue, febre amarela e HPV."
+        },
+        {
+          "letra": "E",
+          "texto": "covid-19, herpes-zóster e cólera."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "A norma exige programa de vacinação gratuita contra tétano, difteria e hepatite B, além das demais indicadas no PCMSO. As outras combinações não constam como obrigação expressa da NR-32.",
+      "aula": {
+        "titulo": "Vacinas do trabalhador da saúde",
+        "texto": "A NR-32 manda o empregador oferecer **gratuitamente** as vacinas contra **tétano, difteria e hepatite B**, além das previstas no **PCMSO**. A vacinação deve ser **registrada** no prontuário do trabalhador e o comprovante, entregue a ele. Quem recusar deve assinar a recusa.",
+        "exemplos": [],
+        "macete": "DTHB: difteria, tétano, hepatite B."
+      },
+      "dica": "Uma delas protege contra infecção transmitida pelo sangue.",
+      "dicaBolso": "NR-32: tétano, difteria e hepatite B grátis.",
+      "fonte": "NR-32, item 32.2.4.17.1 (gov.br/trabalho-e-emprego).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Um técnico se feriu com agulha usada em paciente. A primeira conduta no local da lesão é:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "espremer o ferimento com força para expulsar o sangue contaminado."
+        },
+        {
+          "letra": "B",
+          "texto": "esperar o fim do plantão para relatar o acidente à chefia."
+        },
+        {
+          "letra": "C",
+          "texto": "aplicar hipoclorito de sódio puro no local, esfregando com escova."
+        },
+        {
+          "letra": "D",
+          "texto": "fazer um corte no local para facilitar a saída do sangue."
+        },
+        {
+          "letra": "E",
+          "texto": "lavar com água e sabão, sem espremer, e procurar logo o serviço de referência."
+        }
+      ],
+      "gabarito": "E",
+      "explicacao": "A lesão deve ser lavada com água e sabão, sem espremer nem cortar, porque isso aumenta a área lesada. Substâncias cáusticas não são indicadas, e a avaliação deve ser imediata, pois a profilaxia tem prazo.",
+      "aula": {
+        "titulo": "Acidente com material biológico",
+        "texto": "Pele ferida: **lavar com água e sabão**. Mucosa: **lavar com água ou soro fisiológico**. **Não espremer, não cortar, não usar cáusticos**. Em seguida, **comunicar e ir ao serviço de referência** para avaliar o risco e a profilaxia, e registrar o **acidente de trabalho**.",
+        "exemplos": [],
+        "atencao": "Espremer aumenta a lesão e não tira o vírus."
+      },
+      "dica": "A conduta é suave e rápida.",
+      "dicaBolso": "Lavar, não espremer, ir logo ao atendimento.",
+      "fonte": "Protocolo Clínico e Diretrizes Terapêuticas para Profilaxia Pós-Exposição de Risco à Infecção pelo HIV, IST e Hepatites Virais, Ministério da Saúde (gov.br/aids).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Na profilaxia pós-exposição ao HIV (PEP), indicada após acidente de risco, o ideal é começar os antirretrovirais:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "nas primeiras 2 horas, com limite de até 72 horas após a exposição."
+        },
+        {
+          "letra": "B",
+          "texto": "somente se o trabalhador apresentar febre nas semanas seguintes."
+        },
+        {
+          "letra": "C",
+          "texto": "somente depois do resultado do teste do paciente-fonte, em até 30 dias."
+        },
+        {
+          "letra": "D",
+          "texto": "após 7 dias, quando já é possível detectar o vírus no sangue."
+        },
+        {
+          "letra": "E",
+          "texto": "em até 6 meses, desde que o esquema dure apenas três dias."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "A PEP deve começar o quanto antes, idealmente nas primeiras 2 horas, e no máximo em 72 horas. O esquema dura 28 dias. Esperar sintomas ou resultados demorados faz perder a janela de proteção.",
+      "aula": {
+        "titulo": "PEP",
+        "texto": "A **PEP** é uma urgência: começar **idealmente em até 2 horas** e **no máximo em 72 horas**, por **28 dias**. Não se espera o resultado da fonte para iniciar quando há risco. O acompanhamento inclui testes de HIV, sífilis e hepatites ao longo do seguimento.",
+        "exemplos": [],
+        "macete": "2 horas ideal, 72 horas limite, 28 dias de remédio."
+      },
+      "dica": "Quanto antes, melhor; há um teto de três dias.",
+      "dicaBolso": "PEP: até 72 horas, ideal em 2.",
+      "fonte": "Protocolo Clínico e Diretrizes Terapêuticas para Profilaxia Pós-Exposição de Risco à Infecção pelo HIV, IST e Hepatites Virais, Ministério da Saúde (gov.br/aids).",
+      "dificuldade": 3
+    },
+    {
+      "enunciado": "Na classificação de Spaulding, um artigo crítico, como o instrumental cirúrgico, deve passar por:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "desinfecção de baixo nível."
+        },
+        {
+          "letra": "B",
+          "texto": "desinfecção de nível intermediário."
+        },
+        {
+          "letra": "C",
+          "texto": "esterilização."
+        },
+        {
+          "letra": "D",
+          "texto": "limpeza simples."
+        },
+        {
+          "letra": "E",
+          "texto": "lavagem com água corrente."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "Artigos críticos penetram tecidos estéreis ou o sistema vascular e exigem esterilização. Desinfecção de alto nível é para semicríticos, e limpeza ou desinfecção de baixo nível, para não críticos.",
+      "aula": {
+        "titulo": "Classificação de Spaulding",
+        "texto": "**Críticos**: penetram tecido estéril (instrumental cirúrgico, agulhas): **esterilização**. **Semicríticos**: contato com mucosa ou pele não íntegra (cânulas, espéculos): **desinfecção de alto nível** ou esterilização. **Não críticos**: pele íntegra (estetoscópio, termômetro de axila): **limpeza ou desinfecção de baixo nível**.",
+        "exemplos": [],
+        "macete": "Crítico corta; semicrítico toca mucosa; não crítico toca pele."
+      },
+      "dica": "O artigo entra em tecido estéril.",
+      "dicaBolso": "Crítico: esterilizar.",
+      "fonte": "RDC Anvisa nº 15/2012 (gov.br/anvisa).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Antes de qualquer processo de desinfecção ou esterilização, o artigo deve:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "ir direto para a autoclave, ainda com sangue."
+        },
+        {
+          "letra": "B",
+          "texto": "ser embalado sem lavagem, para não estragar."
+        },
+        {
+          "letra": "C",
+          "texto": "ser guardado úmido, para facilitar a ação do produto."
+        },
+        {
+          "letra": "D",
+          "texto": "ser limpo, com remoção da sujeira e da matéria orgânica."
+        },
+        {
+          "letra": "E",
+          "texto": "ser deixado ao ar livre por um dia inteiro."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "A matéria orgânica protege os micro-organismos e impede a ação do agente desinfetante ou esterilizante. Por isso a limpeza é sempre a primeira etapa do processamento.",
+      "aula": {
+        "titulo": "Limpeza vem primeiro",
+        "texto": "A **limpeza** remove **sujeira e matéria orgânica** e é a etapa **indispensável** antes de desinfetar ou esterilizar. Sem ela, o sangue seco forma uma camada que protege os micro-organismos. Depois vêm secagem, preparo, embalagem, esterilização e guarda.",
+        "exemplos": [],
+        "macete": "Sujo não esteriliza."
+      },
+      "dica": "O que impede o produto de chegar aos micro-organismos?",
+      "dicaBolso": "Primeiro limpar, depois esterilizar.",
+      "fonte": "RDC Anvisa nº 15/2012 (gov.br/anvisa).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "O método de esterilização mais usado em serviços de saúde para materiais que suportam calor e umidade é:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "a exposição à luz do sol por um dia."
+        },
+        {
+          "letra": "B",
+          "texto": "a fervura em água por cinco minutos."
+        },
+        {
+          "letra": "C",
+          "texto": "a imersão em álcool 70% por um minuto."
+        },
+        {
+          "letra": "D",
+          "texto": "o vapor saturado sob pressão, na autoclave."
+        },
+        {
+          "letra": "E",
+          "texto": "a secagem ao ar em bancada limpa."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "A autoclave, com vapor sob pressão, é o método de escolha para materiais termorresistentes. Fervura, álcool e sol não garantem a eliminação dos esporos e não esterilizam.",
+      "aula": {
+        "titulo": "Autoclave",
+        "texto": "A **autoclave** esteriliza com **vapor saturado sob pressão**, que elimina inclusive **esporos**. É segura, rápida e barata. Cada ciclo é monitorado com **indicadores físicos, químicos e biológicos**. Fervura e álcool são, no máximo, desinfecção.",
+        "exemplos": [],
+        "atencao": "Fervura não esteriliza."
+      },
+      "dica": "O equipamento funciona como uma panela de pressão.",
+      "dicaBolso": "Esterilizar a vapor: autoclave.",
+      "fonte": "RDC Anvisa nº 15/2012 (gov.br/anvisa).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "O álcool a 70% é usado nos serviços de saúde principalmente para:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "limpeza de material com sangue seco."
+        },
+        {
+          "letra": "B",
+          "texto": "tratamento de resíduos do Grupo A antes do descarte."
+        },
+        {
+          "letra": "C",
+          "texto": "esterilização de instrumental cirúrgico."
+        },
+        {
+          "letra": "D",
+          "texto": "desinfecção de alto nível de endoscópios."
+        },
+        {
+          "letra": "E",
+          "texto": "desinfecção de superfícies e de artigos não críticos."
+        }
+      ],
+      "gabarito": "E",
+      "explicacao": "O álcool a 70% é desinfetante de nível intermediário ou baixo, indicado para superfícies e artigos não críticos, como estetoscópio e bancadas. Ele não esteriliza, e com sangue seco a limpeza deve vir antes.",
+      "aula": {
+        "titulo": "Álcool 70%",
+        "texto": "O **álcool a 70%** é usado em **fricção** sobre superfícies limpas e artigos **não críticos**, como bancadas, estetoscópios e termômetros. A concentração de 70% age melhor do que a de 96%, porque a água ajuda a desnaturar proteínas. Não substitui a limpeza e **não esteriliza**.",
+        "exemplos": []
+      },
+      "dica": "Ele é desinfetante, não esterilizante.",
+      "dicaBolso": "Álcool 70%: superfície e artigo não crítico.",
+      "fonte": "Segurança do Paciente em Serviços de Saúde: Limpeza e Desinfecção de Superfícies, Anvisa, 2012 (gov.br/anvisa).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Na limpeza de superfícies de unidades de saúde, a técnica correta é:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "limpar do local mais limpo para o mais sujo e de cima para baixo."
+        },
+        {
+          "letra": "B",
+          "texto": "varrer a seco o chão das enfermarias antes de passar o pano."
+        },
+        {
+          "letra": "C",
+          "texto": "espalhar o produto no chão e deixar secar sem retirar a sujeira."
+        },
+        {
+          "letra": "D",
+          "texto": "limpar do local mais sujo para o mais limpo e de baixo para cima."
+        },
+        {
+          "letra": "E",
+          "texto": "usar o mesmo pano em todos os quartos, para economizar material."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "A limpeza vai do mais limpo para o mais sujo e de cima para baixo, para não levar sujeira a áreas já limpas. Varrer a seco espalha poeira e micro-organismos no ar, e o mesmo pano em todos os quartos dissemina contaminação.",
+      "aula": {
+        "titulo": "Técnica de limpeza",
+        "texto": "Regras básicas: **do mais limpo para o mais sujo**, **de cima para baixo**, **de dentro para fora** e **sem varrição a seco** em áreas de assistência. Usa-se a técnica dos **dois baldes** (um com solução e outro com água de enxágue) e panos separados por área.",
+        "exemplos": [],
+        "macete": "Limpo para sujo, alto para baixo."
+      },
+      "dica": "Pense em não sujar de novo o que já foi limpo.",
+      "dicaBolso": "Do limpo para o sujo, de cima para baixo.",
+      "fonte": "Segurança do Paciente em Serviços de Saúde: Limpeza e Desinfecção de Superfícies, Anvisa, 2012 (gov.br/anvisa).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Diante de respingo de sangue no piso, a conduta correta é:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "cobrir o sangue com jornal e esperar a equipe da noite fazer a limpeza."
+        },
+        {
+          "letra": "B",
+          "texto": "retirar a matéria orgânica com papel absorvente, usando luvas, e depois limpar e desinfetar o local."
+        },
+        {
+          "letra": "C",
+          "texto": "passar o pano seco por cima e deixar o produto desinfetante para o fim do dia."
+        },
+        {
+          "letra": "D",
+          "texto": "jogar água sobre o sangue e espalhar pelo corredor até secar."
+        },
+        {
+          "letra": "E",
+          "texto": "passar álcool sobre o sangue sem retirar o excesso, com as mãos sem luvas."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "Primeiro se retira a matéria orgânica com material absorvente e luvas, depois se limpa e desinfeta. Espalhar o sangue, adiar a limpeza ou tocá-lo sem luvas aumenta o risco de contaminação.",
+      "aula": {
+        "titulo": "Sangue no chão",
+        "texto": "Técnica para **matéria orgânica**: **luvas**, **retirar o excesso com papel absorvente**, descartar como resíduo infectante, **limpar com água e sabão** e **aplicar desinfetante** indicado. Sinalizar o piso molhado evita quedas.",
+        "exemplos": []
+      },
+      "dica": "Primeiro tirar o sangue, depois desinfetar.",
+      "dicaBolso": "Retira, limpa e desinfeta, de luvas.",
+      "fonte": "Segurança do Paciente em Serviços de Saúde: Limpeza e Desinfecção de Superfícies, Anvisa, 2012 (gov.br/anvisa).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "O Programa Nacional de Segurança do Paciente define como meta a identificação correta do paciente. Uma prática adequada é:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "confirmar o nome só pelo prontuário, sem perguntar ao paciente."
+        },
+        {
+          "letra": "B",
+          "texto": "chamar o paciente apenas pelo número do leito, para agilizar o atendimento."
+        },
+        {
+          "letra": "C",
+          "texto": "conferir pelo menos dois identificadores, como nome completo e data de nascimento."
+        },
+        {
+          "letra": "D",
+          "texto": "usar somente o primeiro nome, para criar um clima mais próximo."
+        },
+        {
+          "letra": "E",
+          "texto": "identificar o paciente pela doença, como \"a do diabetes do quarto 3\"."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "A identificação segura usa ao menos dois identificadores, como nome completo e data de nascimento, conferidos com o paciente ou a pulseira. Número do leito e diagnóstico não são identificadores confiáveis.",
+      "aula": {
+        "titulo": "Identificação do paciente",
+        "texto": "Antes de **medicamento, coleta, exame, procedimento ou transfusão**, confere-se a identidade com **dois identificadores**, por exemplo **nome completo e data de nascimento**. O **número do leito não serve**, porque o paciente pode trocar de leito.",
+        "exemplos": [],
+        "macete": "Dois dados, sempre."
+      },
+      "dica": "O leito muda; o nome completo e a data de nascimento não.",
+      "dicaBolso": "Nome completo e data de nascimento.",
+      "fonte": "Portaria GM/MS nº 529/2013 e Protocolo de Identificação do Paciente, Ministério da Saúde (gov.br/saude).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Entre as metas internacionais de segurança do paciente adotadas no Brasil, está:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "a redução do risco de quedas e de lesões por pressão."
+        },
+        {
+          "letra": "B",
+          "texto": "o uso de abreviaturas para acelerar as prescrições."
+        },
+        {
+          "letra": "C",
+          "texto": "a redução do número de profissionais por plantão."
+        },
+        {
+          "letra": "D",
+          "texto": "a suspensão das visitas de familiares aos pacientes."
+        },
+        {
+          "letra": "E",
+          "texto": "o aumento do tempo de espera para cirurgias eletivas."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "As metas incluem identificação do paciente, comunicação efetiva, segurança na medicação, cirurgia segura, higiene das mãos e redução do risco de quedas e de lesões por pressão. As demais opções não são metas e algumas até aumentam o risco.",
+      "aula": {
+        "titulo": "Metas de segurança do paciente",
+        "texto": "São seis metas: **1) identificar corretamente; 2) melhorar a comunicação; 3) melhorar a segurança dos medicamentos de alta vigilância; 4) cirurgia segura; 5) higiene das mãos; 6) reduzir quedas e lesões por pressão**.",
+        "exemplos": [],
+        "atencao": "Abreviaturas são fonte conhecida de erro de medicação."
+      },
+      "dica": "Pense em dano evitável ao paciente internado.",
+      "dicaBolso": "Prevenir queda e lesão por pressão.",
+      "fonte": "Programa Nacional de Segurança do Paciente, Portaria GM/MS nº 529/2013, e protocolos do Ministério da Saúde (gov.br/saude).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "A notificação de doenças de notificação compulsória deve ser feita:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "apenas no caso de morte, para fins de estatística."
+        },
+        {
+          "letra": "B",
+          "texto": "apenas pelos hospitais públicos, ficando dispensados os privados."
+        },
+        {
+          "letra": "C",
+          "texto": "somente depois da confirmação por exame de laboratório."
+        },
+        {
+          "letra": "D",
+          "texto": "somente se o paciente autorizar por escrito a comunicação."
+        },
+        {
+          "letra": "E",
+          "texto": "já diante da suspeita, quando a doença constar da lista nacional."
+        }
+      ],
+      "gabarito": "E",
+      "explicacao": "A lista nacional determina a notificação de casos suspeitos ou confirmados, sem depender de autorização do paciente. Vale para serviços públicos e privados, e esperar o exame atrasa as medidas de controle.",
+      "aula": {
+        "titulo": "Notificar na suspeita",
+        "texto": "A notificação é **obrigatória** e se faz **na suspeita**, nos serviços **públicos e privados**. Ela não quebra o sigilo de forma indevida, porque é comunicação à **autoridade de saúde**, que mantém os dados protegidos. A confirmação vem depois, na investigação.",
+        "exemplos": []
+      },
+      "dica": "Esperar o exame atrasa a investigação.",
+      "dicaBolso": "Suspeitou? Notifica.",
+      "fonte": "Lista Nacional de Notificação Compulsória, Portaria de Consolidação GM/MS nº 4/2017, Anexo V, com a redação da Portaria GM/MS nº 11.211/2026.",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Na Lista Nacional de Notificação Compulsória, a sigla ESAVI corresponde a:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "equipe de serviço de atendimento à violência infantil."
+        },
+        {
+          "letra": "B",
+          "texto": "evento supostamente atribuível à vacinação ou imunização."
+        },
+        {
+          "letra": "C",
+          "texto": "estratégia de saúde de atenção à vida do idoso."
+        },
+        {
+          "letra": "D",
+          "texto": "esquema simplificado de aplicação de vacinas injetáveis."
+        },
+        {
+          "letra": "E",
+          "texto": "estoque de soros e antivenenos da vigilância."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "ESAVI é o nome atual dos eventos que ocorrem após a vacinação e que podem ou não ter relação com a vacina. A Portaria GM/MS nº 11.211/2026 trocou a antiga expressão \"eventos adversos graves ou óbitos pós-vacinação\" por ESAVI.",
+      "aula": {
+        "titulo": "ESAVI",
+        "texto": "**ESAVI** é o **evento supostamente atribuível à vacinação ou imunização**. \"Supostamente\" porque a relação com a vacina é **investigada**. A notificação garante a **segurança das vacinas** e a confiança da população.",
+        "exemplos": []
+      },
+      "dica": "A sigla começa com evento e termina com imunização.",
+      "dicaBolso": "ESAVI: evento após vacina, investigado.",
+      "fonte": "Portaria GM/MS nº 11.211/2026, art. 4º, V (in.gov.br).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Pelo Calendário Nacional de Vacinação de 2026, a vacina contra o vírus sincicial respiratório (VSR) é aplicada na gestante:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "antes da gravidez, como condição para engravidar."
+        },
+        {
+          "letra": "B",
+          "texto": "somente se a gestante tiver mais de 40 anos de idade."
+        },
+        {
+          "letra": "C",
+          "texto": "em três doses, no primeiro trimestre da gravidez."
+        },
+        {
+          "letra": "D",
+          "texto": "em dose única a cada gestação, a partir da 28ª semana."
+        },
+        {
+          "letra": "E",
+          "texto": "apenas no puerpério, até 45 dias após o parto."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "A vacina VSR é dose única em cada gestação, a partir da 28ª semana, sem restrição de idade materna. Ela protege o bebê contra bronquiolite nos primeiros meses de vida.",
+      "aula": {
+        "titulo": "Vacina VSR na gestação",
+        "texto": "A **vacina contra o VSR** entrou no calendário da **gestante**: **dose única em cada gestação, a partir da 28ª semana**, sem limite de idade materna. Os anticorpos passam ao bebê e o protegem da **bronquiolite** e de outras infecções respiratórias graves nos primeiros meses.",
+        "exemplos": [],
+        "macete": "VSR: 28ª semana."
+      },
+      "dica": "A vacina é aplicada no último trimestre.",
+      "dicaBolso": "VSR na gestante: a partir da 28ª semana.",
+      "fonte": "Instrução Normativa do Calendário Nacional de Vacinação 2026, Ministério da Saúde (gov.br/saude).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Segundo o Calendário Nacional de Vacinação de 2026, a vacina oral contra o rotavírus tem a primeira dose limitada à idade de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "até 2 anos e 11 meses."
+        },
+        {
+          "letra": "B",
+          "texto": "até 11 meses e 29 dias."
+        },
+        {
+          "letra": "C",
+          "texto": "até 15 dias de vida."
+        },
+        {
+          "letra": "D",
+          "texto": "até 9 anos de idade."
+        },
+        {
+          "letra": "E",
+          "texto": "até 4 anos e 11 meses."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "A primeira dose pode ser aplicada de 1 mês e 15 dias até 11 meses e 29 dias. Se perder esse prazo, a criança perde as duas doses. O esquema é aos 2 e aos 4 meses.",
+      "aula": {
+        "titulo": "Rotavírus tem idade limite",
+        "texto": "A **vacina rotavírus** é **oral**, aos **2 e 4 meses**. **1ª dose**: de 1 mês e 15 dias até **11 meses e 29 dias**. **2ª dose**: de 3 meses e 15 dias até 23 meses e 29 dias. Fora da faixa, não se aplica. Se a criança cuspir ou vomitar, **não se repete** a dose.",
+        "exemplos": [],
+        "atencao": "Perdeu a idade da 1ª dose, perdeu a vacina."
+      },
+      "dica": "O limite da primeira dose fica antes do primeiro aniversário.",
+      "dicaBolso": "Rotavírus: 1ª dose até 11 meses e 29 dias.",
+      "fonte": "Instrução Normativa do Calendário Nacional de Vacinação 2026, Ministério da Saúde (gov.br/saude).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "No Calendário Nacional de Vacinação de 2026, a vacina contra a febre amarela para a criança é aplicada:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "ao nascer, com reforço aos 2 meses."
+        },
+        {
+          "letra": "B",
+          "texto": "aos 9 anos, em dose única."
+        },
+        {
+          "letra": "C",
+          "texto": "aos 9 meses, com reforço aos 4 anos."
+        },
+        {
+          "letra": "D",
+          "texto": "aos 12 meses, com reforço aos 15 meses."
+        },
+        {
+          "letra": "E",
+          "texto": "aos 2, 4 e 6 meses, sem reforço."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "O calendário prevê uma dose aos 9 meses e um reforço aos 4 anos. Aos 2, 4 e 6 meses ficam vacinas como a penta, e aos 9 anos a dose única é a do HPV.",
+      "aula": {
+        "titulo": "Febre amarela no calendário",
+        "texto": "**Febre amarela**: **9 meses e reforço aos 4 anos**. É vacina **atenuada**, com cuidados em gestantes, pessoas imunodeprimidas e idosos, que passam por avaliação. Para quem viaja a área de risco, vacinar **pelo menos 10 dias antes**.",
+        "exemplos": [],
+        "macete": "Nove meses e quatro anos."
+      },
+      "dica": "A primeira dose fica perto do primeiro aniversário, mas antes dele.",
+      "dicaBolso": "Febre amarela: 9 meses e 4 anos.",
+      "fonte": "Instrução Normativa do Calendário Nacional de Vacinação 2026, Ministério da Saúde (gov.br/saude).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Pelo Calendário Nacional de Vacinação de 2026, as doses de reforço contra a poliomielite, aos 15 meses e aos 4 anos, são feitas com:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "a vacina pentavalente, na coxa."
+        },
+        {
+          "letra": "B",
+          "texto": "a vacina oral (VOP), em gotas."
+        },
+        {
+          "letra": "C",
+          "texto": "a vacina tríplice viral, no braço."
+        },
+        {
+          "letra": "D",
+          "texto": "a vacina inativada (VIP), injetável."
+        },
+        {
+          "letra": "E",
+          "texto": "a vacina BCG, no braço direito."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "O calendário de 2026 traz a VIP com esquema de 3 doses (2, 4 e 6 meses) e 2 reforços (15 meses e 4 anos). A gotinha oral (VOP) não aparece mais entre as vacinas do calendário.",
+      "aula": {
+        "titulo": "Pólio só com VIP",
+        "texto": "A proteção contra a **poliomielite** é feita com a **VIP (inativada, injetável)**: **2, 4 e 6 meses** e **reforços aos 15 meses e aos 4 anos**. A antiga gotinha (VOP) saiu do calendário de rotina.",
+        "exemplos": [],
+        "atencao": "Questões antigas ainda trazem a gotinha nos reforços."
+      },
+      "dica": "A gotinha foi substituída.",
+      "dicaBolso": "Pólio: VIP nas doses e nos reforços.",
+      "fonte": "Instrução Normativa do Calendário Nacional de Vacinação 2026, Ministério da Saúde (gov.br/saude).",
+      "dificuldade": 3
+    },
+    {
+      "enunciado": "A vacina BCG, segundo o Calendário Nacional de Vacinação de 2026, pode ser aplicada na criança não vacinada ao nascer até a idade de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "1 ano e 11 meses."
+        },
+        {
+          "letra": "B",
+          "texto": "4 anos, 11 meses e 29 dias."
+        },
+        {
+          "letra": "C",
+          "texto": "6 meses de idade."
+        },
+        {
+          "letra": "D",
+          "texto": "14 anos e 11 meses."
+        },
+        {
+          "letra": "E",
+          "texto": "30 dias de vida."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "A instrução normativa permite aplicar a BCG na criança que chega sem vacina até 4 anos, 11 meses e 29 dias, se estiver assintomática e sem sinais de imunodepressão. A partir de 5 anos a BCG não é aplicada, salvo em contatos de hanseníase.",
+      "aula": {
+        "titulo": "BCG em atraso",
+        "texto": "A **BCG** é dada **ao nascer**, por via **intradérmica** no braço direito. Se não foi aplicada, pode ser feita **até 4 anos, 11 meses e 29 dias**. O recém-nascido com **menos de 2.000 g** espera atingir esse peso. A partir dos 5 anos, só contatos de hanseníase recebem.",
+        "exemplos": []
+      },
+      "dica": "O limite fica antes dos 5 anos.",
+      "dicaBolso": "BCG atrasada: até antes dos 5 anos.",
+      "fonte": "Instrução Normativa do Calendário Nacional de Vacinação 2026, Ministério da Saúde (gov.br/saude).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "O Calendário Nacional de Vacinação de 2026 indica a vacina contra o HPV para meninas e meninos:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "aos 6 meses, com reforço anual."
+        },
+        {
+          "letra": "B",
+          "texto": "ao nascer, em três doses."
+        },
+        {
+          "letra": "C",
+          "texto": "após os 60 anos, em dose única."
+        },
+        {
+          "letra": "D",
+          "texto": "aos 18 anos, em duas doses."
+        },
+        {
+          "letra": "E",
+          "texto": "aos 9 anos, em dose única."
+        }
+      ],
+      "gabarito": "E",
+      "explicacao": "A vacina HPV4 é dose única para meninas e meninos aos 9 anos, com janela até 14 anos, 11 meses e 29 dias.",
+      "aula": {
+        "titulo": "HPV",
+        "texto": "A vacina **HPV4** protege contra os tipos que causam **câncer do colo do útero, de pênis, ânus e garganta** e **verrugas genitais**. Esquema atual: **dose única aos 9 anos**, para **meninas e meninos**, com janela até 14 anos, 11 meses e 29 dias.",
+        "exemplos": [],
+        "macete": "Nove anos, uma dose, para os dois."
+      },
+      "dica": "Ela é aplicada antes do início da vida sexual.",
+      "dicaBolso": "HPV: dose única aos 9 anos.",
+      "fonte": "Instrução Normativa do Calendário Nacional de Vacinação 2026, Ministério da Saúde (gov.br/saude).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "A Política Nacional de Humanização (HumanizaSUS) adota como princípio:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "a transversalidade, a indissociabilidade entre atenção e gestão e o protagonismo dos sujeitos."
+        },
+        {
+          "letra": "B",
+          "texto": "a substituição do trabalho em equipe pelo atendimento de um só profissional."
+        },
+        {
+          "letra": "C",
+          "texto": "a redução do contato entre profissionais e usuários para evitar conflitos."
+        },
+        {
+          "letra": "D",
+          "texto": "o atendimento por ordem de chegada em qualquer situação, sem exceção."
+        },
+        {
+          "letra": "E",
+          "texto": "a centralização das decisões no gestor e a separação entre quem cuida e quem decide."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "Os três princípios da PNH são transversalidade, indissociabilidade entre atenção e gestão e protagonismo, corresponsabilidade e autonomia dos sujeitos e coletivos. As demais opções vão contra a proposta da política.",
+      "aula": {
+        "titulo": "Princípios da PNH",
+        "texto": "A **Política Nacional de Humanização (2003)** tem três princípios: **transversalidade** (a humanização atravessa todas as práticas), **indissociabilidade entre atenção e gestão** e **protagonismo, corresponsabilidade e autonomia** de usuários e trabalhadores.",
+        "exemplos": [],
+        "macete": "Transversal, inseparável e protagonista."
+      },
+      "dica": "Trabalhadores e usuários participam das decisões.",
+      "dicaBolso": "PNH: atravessa, une e dá voz.",
+      "fonte": "Política Nacional de Humanização, Ministério da Saúde (gov.br/saude).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "São diretrizes da Política Nacional de Humanização:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "uniforme obrigatório para usuários e horário único de atendimento."
+        },
+        {
+          "letra": "B",
+          "texto": "prontuário em papel, fila por ordem de chegada e visitas restritas."
+        },
+        {
+          "letra": "C",
+          "texto": "atendimento só por especialistas e suspensão de grupos educativos."
+        },
+        {
+          "letra": "D",
+          "texto": "terceirização da gestão e fim dos conselhos de saúde."
+        },
+        {
+          "letra": "E",
+          "texto": "clínica ampliada, cogestão, ambiência e valorização do trabalhador."
+        }
+      ],
+      "gabarito": "E",
+      "explicacao": "As diretrizes da PNH incluem acolhimento, gestão participativa e cogestão, ambiência, clínica ampliada e compartilhada, valorização do trabalhador e defesa dos direitos dos usuários. As demais opções não são diretrizes e algumas contrariam a política.",
+      "aula": {
+        "titulo": "Diretrizes da PNH",
+        "texto": "Diretrizes: **acolhimento**, **gestão participativa e cogestão**, **ambiência** (espaço físico acolhedor), **clínica ampliada e compartilhada**, **valorização do trabalhador** e **defesa dos direitos dos usuários**, como visita aberta e direito a acompanhante.",
+        "exemplos": []
+      },
+      "dica": "Procure a alternativa com espaço acolhedor e decisões compartilhadas.",
+      "dicaBolso": "Clínica ampliada, cogestão e ambiência.",
+      "fonte": "Política Nacional de Humanização, Ministério da Saúde (gov.br/saude).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Na Política Nacional de Humanização, a clínica ampliada propõe:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "tratar apenas o órgão doente, sem considerar o modo de vida do paciente."
+        },
+        {
+          "letra": "B",
+          "texto": "transferir todo paciente crônico para o hospital de referência."
+        },
+        {
+          "letra": "C",
+          "texto": "considerar a pessoa em sua história, contexto e singularidade, além da doença."
+        },
+        {
+          "letra": "D",
+          "texto": "ampliar o horário dos médicos e reduzir o das outras categorias."
+        },
+        {
+          "letra": "E",
+          "texto": "aumentar o número de exames pedidos em cada consulta."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "A clínica ampliada olha a pessoa inteira, com seu contexto de vida, e não só a doença, e envolve a equipe e o próprio usuário no projeto de cuidado. Pedir mais exames ou focar só no órgão doente vai na direção oposta.",
+      "aula": {
+        "titulo": "Clínica ampliada",
+        "texto": "A **clínica ampliada** amplia o olhar: além do diagnóstico, considera **história, família, trabalho, cultura e desejos** do usuário. Usa ferramentas como o **Projeto Terapêutico Singular (PTS)**, construído pela equipe com a pessoa.",
+        "exemplos": []
+      },
+      "dica": "Ampliar o olhar além da doença.",
+      "dicaBolso": "Clínica ampliada: a pessoa, não só a doença.",
+      "fonte": "Política Nacional de Humanização, Ministério da Saúde (gov.br/saude).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "No acolhimento com classificação de risco em um serviço de urgência, o paciente classificado com a cor vermelha deve:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "ser liberado após orientação, sem atendimento médico."
+        },
+        {
+          "letra": "B",
+          "texto": "aguardar a ordem de chegada, como todos os demais pacientes."
+        },
+        {
+          "letra": "C",
+          "texto": "esperar até quatro horas, por ter quadro considerado não urgente."
+        },
+        {
+          "letra": "D",
+          "texto": "ser atendido imediatamente, por estar em situação de emergência."
+        },
+        {
+          "letra": "E",
+          "texto": "ser encaminhado para atendimento na unidade básica no dia seguinte."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "Na classificação de risco, vermelho indica emergência, com atendimento imediato. Ordem de chegada é justamente o que a classificação substitui, e casos não urgentes recebem cores como verde ou azul.",
+      "aula": {
+        "titulo": "Classificação de risco",
+        "texto": "A **classificação de risco** organiza o atendimento pela **gravidade**, não pela ordem de chegada. De forma geral: **vermelho, emergência (imediato)**; **laranja, muito urgente**; **amarelo, urgente**; **verde, pouco urgente**; **azul, não urgente**. Ninguém sai sem ser acolhido.",
+        "exemplos": [],
+        "macete": "Vermelho, agora; azul, pode esperar."
+      },
+      "dica": "Pense no semáforo: vermelho exige parar tudo.",
+      "dicaBolso": "Vermelho: atendimento imediato.",
+      "fonte": "Política Nacional de Humanização: acolhimento e classificação de risco nos serviços de urgência, Ministério da Saúde, 2009 (bvsms.saude.gov.br).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Sobre o direito a acompanhante nos serviços de saúde, a legislação brasileira garante:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "à parturiente, acompanhante de sua escolha durante o trabalho de parto, o parto e o pós-parto imediato."
+        },
+        {
+          "letra": "B",
+          "texto": "acompanhante somente se a família pagar uma taxa diária ao serviço."
+        },
+        {
+          "letra": "C",
+          "texto": "acompanhante apenas para pacientes com mais de 80 anos, em internação de urgência."
+        },
+        {
+          "letra": "D",
+          "texto": "acompanhante apenas quando o hospital tiver quarto individual disponível."
+        },
+        {
+          "letra": "E",
+          "texto": "acompanhante apenas para cirurgias, nunca durante o parto."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "A Lei nº 8.080/1990, art. 19-J (redação da Lei nº 14.737/2023), garante a toda mulher acompanhante maior de idade, de sua escolha, durante todo o atendimento em consultas, exames e procedimentos, em serviços públicos ou privados. Isso inclui o trabalho de parto, o parto e o pós-parto imediato. A pessoa idosa internada também tem direito a acompanhante, a partir dos 60 anos.",
+      "aula": {
+        "titulo": "Direito a acompanhante",
+        "texto": "**Toda mulher** pode levar **acompanhante maior de idade** em **consultas, exames e procedimentos**, em serviço público ou privado e sem aviso prévio (Lei nº 8.080/1990, art. 19-J). Vale também para o **parto**. A **pessoa idosa** internada ou em observação tem o mesmo direito (Estatuto da Pessoa Idosa, art. 16). Crianças e adolescentes têm direito à permanência de um responsável (ECA, art. 12).",
+        "exemplos": []
+      },
+      "dica": "O acompanhante é escolha da mulher, não do hospital.",
+      "dicaBolso": "Parto com acompanhante é direito.",
+      "fonte": "Lei nº 8.080/1990, art. 19-J, com redação da Lei nº 14.737/2023 (planalto.gov.br); Lei nº 10.741/2003, art. 16.",
+      "dificuldade": 3
+    },
+    {
+      "enunciado": "Analise as afirmativas sobre biossegurança.\nI. A máscara cirúrgica protege o profissional contra aerossóis da tuberculose.\nII. O coletor de perfurocortantes não pode ser esvaziado e reaproveitado manualmente.\nIII. O uso de luvas dispensa a higiene das mãos após o atendimento.\nEstá correto o que se afirma em:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "I, apenas."
+        },
+        {
+          "letra": "B",
+          "texto": "II, apenas."
+        },
+        {
+          "letra": "C",
+          "texto": "III, apenas."
+        },
+        {
+          "letra": "D",
+          "texto": "I e II, apenas."
+        },
+        {
+          "letra": "E",
+          "texto": "I, II e III."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "Só a II está certa: a RDC nº 222/2018 proíbe esvaziar à mão e reaproveitar o coletor. A I erra porque aerossóis pedem N95 ou PFF2, e a III erra porque a higiene das mãos continua obrigatória após retirar as luvas.",
+      "aula": {
+        "titulo": "Revisão de biossegurança",
+        "texto": "Três ideias que caem muito: **aerossol pede N95/PFF2**, não máscara cirúrgica; **coletor de perfurocortante** é trocado com 3/4 e **nunca esvaziado à mão**; **luva não substitui a higiene das mãos**.",
+        "exemplos": []
+      },
+      "dica": "Duas afirmativas têm erros clássicos.",
+      "dicaBolso": "Só a caixa de perfurocortante está certa.",
+      "fonte": "RDC Anvisa nº 222/2018, art. 87; Medidas de Prevenção de Infecção Relacionada à Assistência à Saúde, Anvisa, 2017.",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Os equipamentos de proteção individual (EPI) usados na assistência devem ser:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "dispensados quando o profissional já tem muitos anos de experiência."
+        },
+        {
+          "letra": "B",
+          "texto": "comprados pelo próprio trabalhador e trocados uma vez por ano."
+        },
+        {
+          "letra": "C",
+          "texto": "levados para casa ao fim do plantão para lavagem com a roupa da família."
+        },
+        {
+          "letra": "D",
+          "texto": "usados somente quando o paciente tiver diagnóstico de doença grave."
+        },
+        {
+          "letra": "E",
+          "texto": "fornecidos pelo empregador, sem custo, e usados conforme o risco da tarefa."
+        }
+      ],
+      "gabarito": "E",
+      "explicacao": "O empregador fornece o EPI adequado ao risco, gratuitamente, e o trabalhador deve usá-lo e conservá-lo. EPI contaminado não vai para casa, e a experiência não elimina o risco biológico.",
+      "aula": {
+        "titulo": "EPI na saúde",
+        "texto": "O empregador **fornece gratuitamente** o EPI adequado ao risco e **treina** o trabalhador; o trabalhador **usa, guarda e conserva**. Na NR-32, os EPIs descartáveis ou não devem estar disponíveis em número suficiente nos postos de trabalho, e a vestimenta usada não deve sair do local de trabalho.",
+        "exemplos": []
+      },
+      "dica": "Quem tem de fornecer a proteção?",
+      "dicaBolso": "EPI: grátis, adequado e usado sempre que houver risco.",
+      "fonte": "NR-6 e NR-32 (gov.br/trabalho-e-emprego).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "O símbolo de risco biológico (infectante) deve estar presente:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "nos sacos e recipientes que acondicionam resíduos do Grupo A."
+        },
+        {
+          "letra": "B",
+          "texto": "nas lixeiras de papel dos escritórios administrativos."
+        },
+        {
+          "letra": "C",
+          "texto": "nos recipientes de recicláveis, como papel e plástico limpos."
+        },
+        {
+          "letra": "D",
+          "texto": "nas embalagens de alimentos servidos aos pacientes."
+        },
+        {
+          "letra": "E",
+          "texto": "nos sacos que acondicionam resíduos comuns do Grupo D."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "Os resíduos do Grupo A são identificados com o símbolo de substância infectante. A RDC nº 222/2018 dispensa identificação nos sacos de resíduos comuns do Grupo D, e escritórios e recicláveis não geram resíduo infectante.",
+      "aula": {
+        "titulo": "Identificação dos resíduos",
+        "texto": "Cada grupo tem identificação própria: **A, símbolo de risco biológico**; **B, símbolo do risco químico**; **C, símbolo de radiação**; **E, símbolo infectante com a inscrição \"perfurocortante\"**. Os sacos do **Grupo D não precisam de identificação**.",
+        "exemplos": []
+      },
+      "dica": "O símbolo mostra risco de infecção.",
+      "dicaBolso": "Símbolo infectante: Grupo A.",
+      "fonte": "RDC Anvisa nº 222/2018, art. 22 e Anexo II (bvsms.saude.gov.br).",
+      "dificuldade": 1
+    }
+  ]
+}

@@ -1,0 +1,1674 @@
+{
+  "assunto": "bib-adm-direito-administrativo",
+  "nome": "Direito Administrativo: atos, poderes, agentes e improbidade",
+  "cargos": "todos",
+  "status": "rascunho",
+  "origem": "autoral",
+  "questoes": [
+    {
+      "enunciado": "Uma placa de obra pública trouxe o nome e a foto do prefeito em destaque. A conduta viola, principalmente, o princípio da:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "especialidade."
+        },
+        {
+          "letra": "B",
+          "texto": "autotutela."
+        },
+        {
+          "letra": "C",
+          "texto": "impessoalidade."
+        },
+        {
+          "letra": "D",
+          "texto": "eficiência."
+        },
+        {
+          "letra": "E",
+          "texto": "continuidade."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "O art. 37, §1º, proíbe nomes, símbolos ou imagens que caracterizem promoção pessoal na publicidade dos órgãos, regra ligada à impessoalidade. Eficiência trata do bom resultado, autotutela da revisão dos próprios atos, e continuidade da prestação sem interrupção.",
+      "aula": {
+        "titulo": "Publicidade dos atos e obras",
+        "texto": "A publicidade dos governos deve ter caráter **educativo, informativo ou de orientação social**. A obra pertence ao **ente público**, e não a quem ocupa o cargo naquele momento.",
+        "exemplos": [],
+        "atencao": "Dar transparência é obrigação; promover o gestor é desvio."
+      },
+      "dica": "A obra é do órgão ou da pessoa que o dirige?",
+      "dicaBolso": "Promoção pessoal fere a impessoalidade.",
+      "fonte": "Constituição Federal, art. 37, §1º (planalto.gov.br)",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Para a administração pública, o princípio da legalidade significa que o agente:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "pode afastar a lei se a medida for mais econômica."
+        },
+        {
+          "letra": "B",
+          "texto": "só precisa cumprir as leis do próprio município."
+        },
+        {
+          "letra": "C",
+          "texto": "deve seguir a lei apenas quando houver punição prevista."
+        },
+        {
+          "letra": "D",
+          "texto": "só pode fazer o que a lei autoriza ou determina."
+        },
+        {
+          "letra": "E",
+          "texto": "pode fazer tudo o que a lei não proíbe."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "Para a administração, a lei é a condição para agir. A liberdade de fazer o que não é proibido vale para os particulares (art. 5º, II). Economia não autoriza descumprir a lei, e o agente se submete às normas de todos os entes que lhe sejam aplicáveis.",
+      "aula": {
+        "titulo": "Legalidade administrativa",
+        "texto": "O princípio protege o cidadão contra o **arbítrio**. A vontade que vale é a da **lei**, e não a de quem ocupa o cargo.",
+        "exemplos": [],
+        "atencao": "A mesma palavra tem sentidos diferentes para o cidadão e para o agente público."
+      },
+      "dica": "Compare a liberdade de um particular com a de um servidor.",
+      "dicaBolso": "Particular: pode o não proibido. Servidor: só o autorizado.",
+      "fonte": "Constituição Federal, art. 37, caput, e art. 5º, II; doutrina (planalto.gov.br)",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "A regra de que o agente público não pode abrir mão de bens e interesses da coletividade, por não ser dono deles, decorre do princípio da:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "indisponibilidade do interesse público."
+        },
+        {
+          "letra": "B",
+          "texto": "reserva do possível."
+        },
+        {
+          "letra": "C",
+          "texto": "livre iniciativa administrativa."
+        },
+        {
+          "letra": "D",
+          "texto": "presunção de legitimidade."
+        },
+        {
+          "letra": "E",
+          "texto": "supremacia do interesse público."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "A indisponibilidade impõe limites e deveres ao administrador, que cuida do que é de todos. A supremacia, por outro lado, justifica poderes especiais da administração sobre o particular, como a desapropriação. Presunção de legitimidade é atributo do ato.",
+      "aula": {
+        "titulo": "Supremacia e indisponibilidade",
+        "texto": "O regime administrativo tem dois pilares. Um dá **prerrogativas** à administração, e o outro lhe impõe **sujeições**, como licitar e fazer concurso.",
+        "exemplos": [],
+        "macete": "Supremacia dá poder; indisponibilidade dá dever."
+      },
+      "dica": "O princípio procurado cria limites para quem administra.",
+      "dicaBolso": "Não é dono, não pode abrir mão.",
+      "fonte": "Doutrina; Constituição Federal, art. 37 (planalto.gov.br)",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Segundo a Súmula Vinculante 13, viola a Constituição a nomeação, para cargo em comissão, de parente da autoridade nomeante, em linha reta, colateral ou por afinidade, até o:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "segundo grau, inclusive."
+        },
+        {
+          "letra": "B",
+          "texto": "terceiro grau, inclusive."
+        },
+        {
+          "letra": "C",
+          "texto": "quarto grau, inclusive."
+        },
+        {
+          "letra": "D",
+          "texto": "quinto grau, inclusive."
+        },
+        {
+          "letra": "E",
+          "texto": "primeiro grau, apenas."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "A súmula fixa o terceiro grau, inclusive, e alcança cônjuge e companheiro. Assim, tios e sobrinhos estão incluídos. Ela abrange também o nepotismo cruzado, feito por designações recíprocas.",
+      "aula": {
+        "titulo": "Nepotismo",
+        "texto": "O **nepotismo** ofende a moralidade e a impessoalidade mesmo sem uma lei que o proíba. A regra vale para os **três Poderes** e para todos os entes.",
+        "exemplos": [],
+        "atencao": "O STF costuma analisar de outro modo os cargos políticos, como o de secretário."
+      },
+      "dica": "O limite inclui sobrinhos, mas não primos.",
+      "dicaBolso": "SV 13: até o terceiro grau.",
+      "fonte": "STF, Súmula Vinculante 13 (stf.jus.br)",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "São elementos ou requisitos do ato administrativo:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "agente, testemunha, registro, prazo e publicação."
+        },
+        {
+          "letra": "B",
+          "texto": "legalidade, moralidade, forma, prazo e sanção."
+        },
+        {
+          "letra": "C",
+          "texto": "competência, imperatividade, motivo, custo e prazo."
+        },
+        {
+          "letra": "D",
+          "texto": "presunção, autoexecutoriedade, tipicidade e forma."
+        },
+        {
+          "letra": "E",
+          "texto": "competência, finalidade, forma, motivo e objeto."
+        }
+      ],
+      "gabarito": "E",
+      "explicacao": "O art. 2º da Lei da Ação Popular lista competência, forma, objeto, motivo e finalidade. Imperatividade, autoexecutoriedade, presunção de legitimidade e tipicidade são atributos do ato, e legalidade e moralidade são princípios.",
+      "aula": {
+        "titulo": "Elementos do ato",
+        "texto": "Cada elemento responde a uma pergunta: **quem** pratica, **para quê**, **como**, **por quê** e **o quê**. O defeito em um deles pode levar à anulação.",
+        "exemplos": [],
+        "macete": "CoFiFoMOb."
+      },
+      "dica": "Cuidado para não misturar com os atributos do ato.",
+      "dicaBolso": "CoFiFoMOb: competência, finalidade, forma, motivo e objeto.",
+      "fonte": "Lei nº 4.717/1965, art. 2º (planalto.gov.br); doutrina",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "A fiscalização interditou na hora, sem ordem judicial, um estabelecimento com risco de desabamento. O atributo do ato administrativo que permite essa atuação direta é a:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "tipicidade."
+        },
+        {
+          "letra": "B",
+          "texto": "autoexecutoriedade."
+        },
+        {
+          "letra": "C",
+          "texto": "vinculação."
+        },
+        {
+          "letra": "D",
+          "texto": "presunção de legitimidade."
+        },
+        {
+          "letra": "E",
+          "texto": "discricionariedade."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "A autoexecutoriedade permite executar o ato sem ordem judicial prévia, quando a lei autoriza ou a situação é urgente. A presunção de legitimidade faz supor que o ato é válido, e a tipicidade exige previsão em lei. As outras duas não são atributos gerais do ato.",
+      "aula": {
+        "titulo": "Atributos do ato",
+        "texto": "Nem todo ato pode ser executado dessa maneira. A **cobrança de multa** não paga, por exemplo, depende de execução judicial.",
+        "exemplos": [],
+        "macete": "PATI: Presunção, Autoexecutoriedade, Tipicidade e Imperatividade."
+      },
+      "dica": "O agente agiu por conta própria, sem passar pelo juiz.",
+      "dicaBolso": "Executar sem juiz: autoexecutoriedade.",
+      "fonte": "Doutrina de Direito Administrativo",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Um ato válido que autorizava feira em uma praça tornou-se inconveniente por causa de obras no local. A administração deve extingui-lo por:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "revogação, com efeitos a partir de então."
+        },
+        {
+          "letra": "B",
+          "texto": "anulação, com efeitos desde a origem."
+        },
+        {
+          "letra": "C",
+          "texto": "cassação, por culpa do beneficiário."
+        },
+        {
+          "letra": "D",
+          "texto": "caducidade, por erro de competência."
+        },
+        {
+          "letra": "E",
+          "texto": "convalidação, com efeitos retroativos."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "O ato é legal, mas deixou de ser conveniente, o que leva à revogação, com efeitos ex nunc. A anulação supõe ilegalidade, a cassação supõe descumprimento de condições pelo beneficiário, e a convalidação corrige defeito sanável em vez de extinguir.",
+      "aula": {
+        "titulo": "Anulação e revogação",
+        "texto": "Para definir o caminho, pergunte se há **vício de legalidade** ou se mudou a **conveniência**. Só a própria administração revoga; a anulação pode ser feita também pelo **Judiciário**.",
+        "exemplos": [],
+        "macete": "Anula o ilegal (ex tunc); revoga o inconveniente (ex nunc)."
+      },
+      "dica": "Havia algum defeito legal no ato?",
+      "dicaBolso": "Ato legal e inoportuno: revogar, sem retroagir.",
+      "fonte": "STF, Súmula 473; Lei nº 9.784/1999, art. 53 (planalto.gov.br)",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Na Lei nº 9.784/1999, o direito da administração de anular atos com efeitos favoráveis para os destinatários de boa-fé decai em:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "três anos, contados da ciência do vício pelo órgão."
+        },
+        {
+          "letra": "B",
+          "texto": "dois anos, contados da data em que foram publicados."
+        },
+        {
+          "letra": "C",
+          "texto": "cinco anos, contados do pedido do interessado."
+        },
+        {
+          "letra": "D",
+          "texto": "dez anos, contados do fim do exercício financeiro."
+        },
+        {
+          "letra": "E",
+          "texto": "cinco anos, contados da data em que foram praticados."
+        }
+      ],
+      "gabarito": "E",
+      "explicacao": "O art. 54 fixa cinco anos a contar da prática do ato, salvo comprovada má-fé. No caso de efeitos patrimoniais contínuos, conta-se do primeiro pagamento. A ciência do vício e o pedido do interessado não são marcos iniciais.",
+      "aula": {
+        "titulo": "Prazo para anular",
+        "texto": "O prazo protege a **segurança jurídica** e a confiança de quem recebeu o benefício. Depois dele, mantém-se a situação, mesmo que houvesse defeito.",
+        "exemplos": [],
+        "atencao": "A má-fé comprovada afasta essa proteção."
+      },
+      "dica": "É o prazo mais comum nas relações com a administração.",
+      "dicaBolso": "Ato favorável e boa-fé: 5 anos para anular.",
+      "fonte": "Lei nº 9.784/1999, art. 54 (planalto.gov.br)",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Um ato foi assinado por servidor sem competência para isso, em matéria que não é exclusiva de outra autoridade. Sem lesão ao interesse público nem prejuízo a terceiros, a autoridade competente pode:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "revogar o ato, com efeitos desde a sua origem."
+        },
+        {
+          "letra": "B",
+          "texto": "transformar o ato em lei de iniciativa do Executivo."
+        },
+        {
+          "letra": "C",
+          "texto": "convalidar o ato, corrigindo o defeito sanável."
+        },
+        {
+          "letra": "D",
+          "texto": "manter o ato como está, sem nenhuma providência."
+        },
+        {
+          "letra": "E",
+          "texto": "declarar o ato inexistente por falta de publicação."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "O art. 55 permite convalidar atos com defeitos sanáveis. O vício de competência não exclusiva é o exemplo clássico, e a correção se chama ratificação. Revogar não serve para ilegalidade, e deixar o defeito sem tratamento contraria a autotutela.",
+      "aula": {
+        "titulo": "Convalidação",
+        "texto": "Em geral, são sanáveis os vícios de **competência** não exclusiva e de **forma** não essencial. Vícios de **motivo**, **objeto** e **finalidade** levam à anulação.",
+        "exemplos": [],
+        "macete": "FOCO na convalidação: FOrma e COmpetência."
+      },
+      "dica": "O defeito está em quem assinou, e a lei permite consertar.",
+      "dicaBolso": "Competência e forma podem ser sanadas.",
+      "fonte": "Doutrina; Lei nº 9.784/1999, art. 55 (planalto.gov.br)",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "A chefia exonerou um ocupante de cargo em comissão e escreveu que o motivo era falta de verba. Depois se provou que havia verba e que outra pessoa foi nomeada no dia seguinte. Nesse caso, a exoneração:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "transforma o cargo em comissão em cargo de provimento efetivo."
+        },
+        {
+          "letra": "B",
+          "texto": "é válida, pois o Judiciário não pode examinar atos discricionários."
+        },
+        {
+          "letra": "C",
+          "texto": "é válida, pois cargo em comissão dispensa motivação em qualquer hipótese."
+        },
+        {
+          "letra": "D",
+          "texto": "pode ser anulada, pois o motivo declarado é falso e vincula a validade do ato."
+        },
+        {
+          "letra": "E",
+          "texto": "só pode ser revista se o servidor provar perseguição política pessoal."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "A exoneração em cargo em comissão não precisa ser motivada, mas, se o motivo é declarado, ele deve ser verdadeiro. É a teoria dos motivos determinantes. O Judiciário pode verificar a existência do motivo sem entrar no mérito, e o vício não muda a natureza do cargo.",
+      "aula": {
+        "titulo": "Motivos determinantes",
+        "texto": "**Motivo** é o fato que justifica o ato, e **motivação** é a explicação escrita. Ao escrever as razões, a administração se **prende** a elas.",
+        "exemplos": [],
+        "atencao": "O caminho mais seguro para o gestor é dizer a verdade ou não motivar quando a lei permite."
+      },
+      "dica": "O ato não precisava de justificativa, mas ela foi dada.",
+      "dicaBolso": "Motivou sem precisar? O motivo tem de ser verdadeiro.",
+      "fonte": "Doutrina e jurisprudência do STJ sobre a teoria dos motivos determinantes",
+      "dificuldade": 3
+    },
+    {
+      "enunciado": "Distribuir tarefas, dar ordens e rever atos dos subordinados são manifestações do poder:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "de polícia."
+        },
+        {
+          "letra": "B",
+          "texto": "disciplinar."
+        },
+        {
+          "letra": "C",
+          "texto": "regulamentar."
+        },
+        {
+          "letra": "D",
+          "texto": "hierárquico."
+        },
+        {
+          "letra": "E",
+          "texto": "vinculado."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "O poder hierárquico organiza a estrutura interna, com ordens, fiscalização e revisão. O disciplinar apura faltas e pune, o de polícia limita atividades de particulares e o regulamentar detalha as leis por decretos.",
+      "aula": {
+        "titulo": "Poder hierárquico",
+        "texto": "A **hierarquia** existe dentro da mesma pessoa jurídica. Entre o município e uma autarquia sua, não há subordinação, e sim **vinculação**.",
+        "exemplos": [],
+        "atencao": "Punir servidor está mais ligado a outro poder, embora os dois se relacionem."
+      },
+      "dica": "Pense na relação do chefe com a sua equipe no dia a dia.",
+      "dicaBolso": "Ordem e revisão interna: poder hierárquico.",
+      "fonte": "Doutrina de Direito Administrativo",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "A aplicação de advertência a um servidor que descumpriu deveres funcionais decorre, de modo direto, do poder:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "regulamentar."
+        },
+        {
+          "letra": "B",
+          "texto": "discricionário absoluto."
+        },
+        {
+          "letra": "C",
+          "texto": "constituinte."
+        },
+        {
+          "letra": "D",
+          "texto": "de polícia."
+        },
+        {
+          "letra": "E",
+          "texto": "disciplinar."
+        }
+      ],
+      "gabarito": "E",
+      "explicacao": "O poder disciplinar permite apurar infrações e punir servidores e pessoas com vínculo especial, como empresas contratadas. O poder de polícia atinge os particulares em geral, e o regulamentar edita normas. Não existe discricionariedade absoluta.",
+      "aula": {
+        "titulo": "Poder disciplinar",
+        "texto": "Antes de punir, é obrigatório garantir **contraditório** e **ampla defesa**. A sanção deve ser **proporcional** à gravidade da falta.",
+        "exemplos": [],
+        "atencao": "Multa de trânsito a motorista comum não é poder disciplinar."
+      },
+      "dica": "Há um vínculo especial entre o punido e a administração.",
+      "dicaBolso": "Punir quem tem vínculo: poder disciplinar.",
+      "fonte": "Doutrina; Lei nº 8.112/1990, arts. 116 e 127 (planalto.gov.br)",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "A vigilância sanitária exige que restaurantes cumpram regras de higiene e aplica multa a quem descumpre. Essa atuação é exercício do poder:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "disciplinar interno."
+        },
+        {
+          "letra": "B",
+          "texto": "de polícia administrativa."
+        },
+        {
+          "letra": "C",
+          "texto": "de polícia judiciária."
+        },
+        {
+          "letra": "D",
+          "texto": "regulamentar autônomo."
+        },
+        {
+          "letra": "E",
+          "texto": "hierárquico municipal."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 78 do CTN define poder de polícia como a atividade que limita direitos em favor do interesse público, como a higiene e a segurança. A polícia judiciária investiga crimes, e os poderes hierárquico e disciplinar atuam sobre quem tem vínculo com a administração.",
+      "aula": {
+        "titulo": "Poder de polícia",
+        "texto": "O poder de polícia aparece em **licenças**, **fiscalizações** e **sanções**. Seus atributos mais citados são discricionariedade, autoexecutoriedade e **coercibilidade**.",
+        "exemplos": [],
+        "atencao": "O nome não tem relação com as forças policiais."
+      },
+      "dica": "O Estado está limitando uma atividade privada pelo bem de todos.",
+      "dicaBolso": "Limitar o particular pelo interesse público: poder de polícia.",
+      "fonte": "Código Tributário Nacional, art. 78 (planalto.gov.br)",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Segundo tese do STF, a delegação do poder de polícia a sociedade de economia mista que preste exclusivamente serviço público de atuação própria do Estado, em regime não concorrencial e com capital majoritariamente público, é:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "constitucional, desde que feita por meio de lei."
+        },
+        {
+          "letra": "B",
+          "texto": "inconstitucional, por envolver sanção de multa."
+        },
+        {
+          "letra": "C",
+          "texto": "constitucional, desde que feita por contrato."
+        },
+        {
+          "letra": "D",
+          "texto": "constitucional, com livre definição por decreto."
+        },
+        {
+          "letra": "E",
+          "texto": "inconstitucional, por se tratar de pessoa privada."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "No Tema 532, o STF admitiu a delegação por lei a pessoas jurídicas de direito privado da administração indireta que cumpram os requisitos do enunciado. Contrato e decreto não bastam, e a aplicação de multa foi admitida nesse contexto.",
+      "aula": {
+        "titulo": "Delegação do poder de polícia",
+        "texto": "As fases ou **ciclos** de polícia são ordem, consentimento, fiscalização e sanção. A discussão era se uma entidade privada do Estado poderia **aplicar sanções**.",
+        "exemplos": [],
+        "atencao": "A tese não autoriza entregar a função a uma empresa particular qualquer."
+      },
+      "dica": "A entidade é privada na forma, mas presta serviço típico do Estado. Que instrumento o STF exigiu?",
+      "dicaBolso": "Tema 532: pode delegar, por lei, com requisitos.",
+      "fonte": "STF, RE 633.782, Tema 532 (stf.jus.br)",
+      "dificuldade": 3
+    },
+    {
+      "enunciado": "Um secretário com competência para remover servidores transferiu uma servidora para longe só para se vingar de uma discussão pessoal. O ato tem vício de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "usurpação de função."
+        },
+        {
+          "letra": "B",
+          "texto": "incapacidade civil."
+        },
+        {
+          "letra": "C",
+          "texto": "desvio de finalidade."
+        },
+        {
+          "letra": "D",
+          "texto": "excesso de competência."
+        },
+        {
+          "letra": "E",
+          "texto": "omissão regulamentar."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "O secretário tinha competência, mas usou o ato para fim diferente do interesse público, o que é desvio de finalidade. No excesso de poder, o agente vai além do que sua competência permite. Usurpação é praticada por quem nem é agente público.",
+      "aula": {
+        "titulo": "Abuso de poder",
+        "texto": "O **abuso de poder** tem duas espécies principais. Em uma, falta competência para ir tão longe; na outra, a competência existe, mas o **objetivo** está errado.",
+        "exemplos": [],
+        "macete": "Passou do limite: excesso de poder. Mudou o fim: desvio de poder."
+      },
+      "dica": "A autoridade podia remover. O que estava errado era o propósito.",
+      "dicaBolso": "Fim pessoal: desvio. Passou do limite: excesso.",
+      "fonte": "Lei nº 4.717/1965, art. 2º, parágrafo único, \"e\" (planalto.gov.br)",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "A pessoa jurídica de direito público, criada por lei específica para executar atividades típicas da administração com gestão própria, é:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "a organização social."
+        },
+        {
+          "letra": "B",
+          "texto": "a empresa pública."
+        },
+        {
+          "letra": "C",
+          "texto": "a sociedade de economia mista."
+        },
+        {
+          "letra": "D",
+          "texto": "a secretaria municipal."
+        },
+        {
+          "letra": "E",
+          "texto": "a autarquia."
+        }
+      ],
+      "gabarito": "E",
+      "explicacao": "A autarquia tem personalidade de direito público e é criada diretamente por lei específica. Empresa pública e sociedade de economia mista são de direito privado e têm criação autorizada por lei. Secretaria é órgão, sem personalidade, e organização social é entidade privada qualificada.",
+      "aula": {
+        "titulo": "Autarquia",
+        "texto": "A administração **indireta** reúne entidades com personalidade própria. Elas surgem da **descentralização**, que passa a atividade a outra pessoa jurídica.",
+        "exemplos": [],
+        "atencao": "Dividir tarefas entre órgãos internos é desconcentração, outra figura."
+      },
+      "dica": "A palavra-chave é \"direito público\".",
+      "dicaBolso": "Autarquia: direito público, criada por lei.",
+      "fonte": "Decreto-Lei nº 200/1967, art. 5º, I; Constituição Federal, art. 37, XIX (planalto.gov.br)",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "A criação de uma nova secretaria dentro da estrutura da prefeitura, sem personalidade jurídica própria, é exemplo de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "privatização."
+        },
+        {
+          "letra": "B",
+          "texto": "delegação contratual."
+        },
+        {
+          "letra": "C",
+          "texto": "desconcentração."
+        },
+        {
+          "letra": "D",
+          "texto": "concessão."
+        },
+        {
+          "letra": "E",
+          "texto": "descentralização."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "Na desconcentração, as tarefas são divididas internamente, entre órgãos da mesma pessoa jurídica. Na descentralização, passam para outra pessoa, como uma autarquia ou uma concessionária.",
+      "aula": {
+        "titulo": "Órgão e entidade",
+        "texto": "**Órgão** é unidade sem personalidade, e **entidade** é unidade com personalidade jurídica. Quem responde pelos atos do órgão é o **ente** a que ele pertence.",
+        "exemplos": [],
+        "macete": "descOncentração cria Órgão; descEntralização cria Entidade."
+      },
+      "dica": "Surgiu uma nova pessoa jurídica ou só um novo setor?",
+      "dicaBolso": "Novo órgão interno: desconcentração.",
+      "fonte": "Doutrina; Lei nº 9.784/1999, art. 1º, §2º (planalto.gov.br)",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Sobre a empresa pública e a sociedade de economia mista, assinale a alternativa correta.",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A empresa pública precisa ter parte do capital nas mãos de particulares."
+        },
+        {
+          "letra": "B",
+          "texto": "As duas são pessoas jurídicas de direito público, criadas por decreto."
+        },
+        {
+          "letra": "C",
+          "texto": "As duas gozam de imunidade tributária em qualquer atividade que exerçam."
+        },
+        {
+          "letra": "D",
+          "texto": "A sociedade de economia mista adota sempre a forma de sociedade anônima."
+        },
+        {
+          "letra": "E",
+          "texto": "Os empregados das duas são nomeados sem concurso, por serem celetistas."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "A economia mista é sempre S.A., com maioria do capital votante público. A empresa pública tem capital integralmente público e pode adotar qualquer forma admitida. Ambas são de direito privado, exigem concurso público e, se atuam em concorrência, não têm privilégios fiscais.",
+      "aula": {
+        "titulo": "Empresas estatais",
+        "texto": "As estatais existem para atender **segurança nacional** ou **relevante interesse coletivo** ou para prestar serviço público. Sua criação depende de **autorização em lei**.",
+        "exemplos": [],
+        "atencao": "Empregado de estatal segue a CLT, mas entra por concurso."
+      },
+      "dica": "Uma delas tem sócios privados. Que forma societária facilita isso?",
+      "dicaBolso": "Economia mista: sempre S.A., capital misto.",
+      "fonte": "Constituição Federal, art. 173, §1º, II; Lei nº 13.303/2016 (planalto.gov.br)",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "A investidura em cargo efetivo depende de aprovação prévia em concurso público. Já os cargos em comissão:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "são de livre nomeação e exoneração, para direção, chefia e assessoramento."
+        },
+        {
+          "letra": "B",
+          "texto": "exigem concurso de títulos, sem prova escrita de conhecimentos."
+        },
+        {
+          "letra": "C",
+          "texto": "podem ser criados por decreto para qualquer atividade técnica ou braçal."
+        },
+        {
+          "letra": "D",
+          "texto": "dão estabilidade ao ocupante depois de três anos de efetivo exercício."
+        },
+        {
+          "letra": "E",
+          "texto": "são ocupados só por pessoas sem vínculo com a administração."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "O art. 37, II e V, admite livre nomeação e exoneração para cargos em comissão declarados em lei, destinados a direção, chefia e assessoramento. Eles não geram estabilidade, não servem para tarefas rotineiras, e a lei deve reservar um percentual a servidores de carreira.",
+      "aula": {
+        "titulo": "Cargo efetivo e em comissão",
+        "texto": "O **concurso** é a porta de entrada comum. As funções de **confiança**, por sua vez, são exclusivas de servidores com cargo efetivo.",
+        "exemplos": [],
+        "atencao": "Cargo em comissão e função de confiança têm regras diferentes de ocupação."
+      },
+      "dica": "O vínculo se baseia em confiança. Que consequência isso tem?",
+      "dicaBolso": "Comissão: confiança, sem concurso e sem estabilidade.",
+      "fonte": "Constituição Federal, art. 37, II (planalto.gov.br)",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "NÃO é causa de perda do cargo do servidor estável prevista no art. 41 da Constituição:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "a sentença definitiva que reconheça infração grave do servidor."
+        },
+        {
+          "letra": "B",
+          "texto": "a mudança do partido político que governa o ente."
+        },
+        {
+          "letra": "C",
+          "texto": "o processo administrativo com ampla defesa."
+        },
+        {
+          "letra": "D",
+          "texto": "a sentença judicial transitada em julgado."
+        },
+        {
+          "letra": "E",
+          "texto": "a avaliação periódica de desempenho, na forma da lei complementar."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 41, §1º, prevê sentença judicial transitada em julgado, processo administrativo com ampla defesa e avaliação periódica de desempenho. A estabilidade existe justamente para que a troca de governo não derrube servidores. Há ainda a hipótese de excesso de gasto com pessoal, no art. 169.",
+      "aula": {
+        "titulo": "Perda do cargo por servidor estável",
+        "texto": "A **estabilidade** vem após **três anos** de efetivo exercício e avaliação especial. Ela protege o **serviço público**, e não só o servidor.",
+        "exemplos": [],
+        "atencao": "Estável não é o mesmo que intocável."
+      },
+      "dica": "Uma das opções é exatamente o que a estabilidade quer impedir.",
+      "dicaBolso": "Governo muda, servidor estável fica.",
+      "fonte": "Constituição Federal, art. 41 (planalto.gov.br)",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "O servidor estável demitido teve a demissão invalidada por decisão judicial e voltou ao cargo, com ressarcimento das vantagens. Essa forma de provimento é a:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "readaptação."
+        },
+        {
+          "letra": "B",
+          "texto": "promoção."
+        },
+        {
+          "letra": "C",
+          "texto": "reversão."
+        },
+        {
+          "letra": "D",
+          "texto": "reintegração."
+        },
+        {
+          "letra": "E",
+          "texto": "recondução."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "Reintegração é o retorno do estável quando a demissão é invalidada. Readaptação decorre de limitação de saúde, reversão é a volta do aposentado, e recondução é o retorno ao cargo anterior, por exemplo, do ocupante que cede lugar ao reintegrado.",
+      "aula": {
+        "titulo": "Formas de retorno ao cargo",
+        "texto": "Cada forma de retorno tem uma **causa** própria. Conhecer a causa basta para acertar o nome, mesmo em estatutos **municipais** que seguem o modelo federal.",
+        "exemplos": [],
+        "macete": "Reintegra o demitido, reverte o aposentado, readapta o limitado, reconduz o que volta."
+      },
+      "dica": "A demissão foi considerada inválida.",
+      "dicaBolso": "Demissão anulada: reintegração.",
+      "fonte": "Lei nº 8.112/1990, arts. 24, 25, 28 e 29 (planalto.gov.br); Constituição Federal, art. 41, §2º",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Uma ambulância do município, em serviço, bateu em um carro estacionado corretamente. Quanto à indenização, o município responde:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "somente se ficar provada a culpa do motorista."
+        },
+        {
+          "letra": "B",
+          "texto": "apenas se o motorista for condenado criminalmente."
+        },
+        {
+          "letra": "C",
+          "texto": "de forma objetiva, sem necessidade de provar culpa."
+        },
+        {
+          "letra": "D",
+          "texto": "apenas depois de o motorista deixar de pagar."
+        },
+        {
+          "letra": "E",
+          "texto": "de forma alguma, pois o dano foi causado em serviço."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "O art. 37, §6º, adota a responsabilidade objetiva: basta provar a conduta do agente nessa qualidade, o dano e o nexo. A culpa só interessa na ação regressiva do município contra o motorista. A esfera criminal é independente.",
+      "aula": {
+        "titulo": "Responsabilidade civil do Estado",
+        "texto": "A teoria adotada é a do **risco administrativo**, que admite defesas, como a **culpa exclusiva da vítima** e o caso fortuito ou força maior externos.",
+        "exemplos": [],
+        "atencao": "Objetiva para o Estado, subjetiva para o agente."
+      },
+      "dica": "O que a vítima precisa provar, segundo a Constituição?",
+      "dicaBolso": "Estado paga sem culpa; agente responde com culpa.",
+      "fonte": "Constituição Federal, art. 37, §6º (planalto.gov.br)",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "A vítima de dano causado por servidor no exercício da função quer ser indenizada. De acordo com a tese do STF no Tema 940, a ação deve ser proposta contra:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "a pessoa jurídica de direito público, com direito de regresso contra o servidor."
+        },
+        {
+          "letra": "B",
+          "texto": "o prefeito, por ser o representante legal do município perante a Justiça."
+        },
+        {
+          "letra": "C",
+          "texto": "o servidor, com direito de regresso contra a pessoa jurídica de direito público."
+        },
+        {
+          "letra": "D",
+          "texto": "o servidor e a pessoa jurídica, sempre em conjunto e de forma obrigatória."
+        },
+        {
+          "letra": "E",
+          "texto": "o chefe imediato do servidor, por falha no dever de fiscalização da equipe."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "O STF afirmou que o agente é parte ilegítima para a ação da vítima, que deve ser movida contra a pessoa jurídica. O ente pode cobrar depois do servidor, se houver dolo ou culpa. Chefe e prefeito não respondem pelo simples cargo que ocupam.",
+      "aula": {
+        "titulo": "Ação contra o agente",
+        "texto": "A tese é conhecida como **dupla garantia**: a vítima cobra de quem tem condições de pagar, e o servidor só responde perante a **própria administração**.",
+        "exemplos": [],
+        "atencao": "A ação de regresso exige prova de dolo ou culpa."
+      },
+      "dica": "De quem é mais garantido receber, e contra quem vem a cobrança depois?",
+      "dicaBolso": "Vítima processa o ente; o ente cobra do agente.",
+      "fonte": "Constituição Federal, art. 37, §6º; STF, RE 1.027.633, Tema 940 (stf.jus.br)",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Um ônibus de empresa concessionária do transporte coletivo feriu um pedestre. A responsabilidade da empresa é:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "objetiva, mas apenas em relação aos passageiros do veículo."
+        },
+        {
+          "letra": "B",
+          "texto": "inexistente, pois só o município titular do serviço responde."
+        },
+        {
+          "letra": "C",
+          "texto": "solidária e automática com o fabricante do veículo."
+        },
+        {
+          "letra": "D",
+          "texto": "subjetiva, pois se trata de pessoa jurídica de direito privado."
+        },
+        {
+          "letra": "E",
+          "texto": "objetiva, inclusive perante quem não era usuário do serviço."
+        }
+      ],
+      "gabarito": "E",
+      "explicacao": "O art. 37, §6º, alcança as pessoas de direito privado prestadoras de serviço público. O STF reconheceu que a regra vale para usuários e não usuários. O município pode responder de forma subsidiária, mas isso não afasta a empresa.",
+      "aula": {
+        "titulo": "Concessionárias e prestadoras privadas",
+        "texto": "Quem assume um **serviço público** recebe a remuneração e também os **riscos**. O critério é a atividade prestada, e não a natureza da empresa.",
+        "exemplos": [],
+        "atencao": "Estatal que explora atividade econômica comum não entra nessa regra."
+      },
+      "dica": "A Constituição fala em prestadoras de serviço público. Ela distingue as vítimas?",
+      "dicaBolso": "Concessionária: objetiva para usuário e terceiro.",
+      "fonte": "Constituição Federal, art. 37, §6º (planalto.gov.br)",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Um preso foi morto dentro do presídio, em situação em que o Estado poderia ter agido para evitar. Segundo o STF, o Estado:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "responde somente quando há rebelião com reféns."
+        },
+        {
+          "letra": "B",
+          "texto": "responde, por descumprir o dever específico de proteção."
+        },
+        {
+          "letra": "C",
+          "texto": "não responde, pois o crime foi praticado por terceiro."
+        },
+        {
+          "letra": "D",
+          "texto": "responde apenas se a família provar a compra de vagas."
+        },
+        {
+          "letra": "E",
+          "texto": "só responde se um agente público for o autor do crime."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "No Tema 592, o STF fixou que o Estado responde pela morte do detento quando não observa seu dever específico de proteção. Se provar que não podia evitar a morte, o nexo se rompe. A autoria por outro preso não afasta a responsabilidade.",
+      "aula": {
+        "titulo": "Omissão e custódia",
+        "texto": "Na **omissão**, examina-se se havia um **dever concreto** de agir. Pessoas e coisas sob **custódia** do Estado exigem cuidado maior.",
+        "exemplos": [],
+        "atencao": "A responsabilidade não é integral: o Estado pode provar que não havia como evitar."
+      },
+      "dica": "Quem tinha a guarda da pessoa?",
+      "dicaBolso": "Custódia gera dever específico de proteção.",
+      "fonte": "STF, RE 841.526, Tema 592 (stf.jus.br)",
+      "dificuldade": 3
+    },
+    {
+      "enunciado": "Na Lei nº 8.987/1995, serviço adequado é o que satisfaz condições como regularidade, continuidade, eficiência, segurança, atualidade, generalidade, cortesia e:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "lucro mínimo garantido."
+        },
+        {
+          "letra": "B",
+          "texto": "gratuidade para todos."
+        },
+        {
+          "letra": "C",
+          "texto": "sigilo dos custos."
+        },
+        {
+          "letra": "D",
+          "texto": "modicidade das tarifas."
+        },
+        {
+          "letra": "E",
+          "texto": "exclusividade do prestador."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "O art. 6º, §1º, fecha a lista com a modicidade das tarifas, que devem ser acessíveis ao usuário. Gratuidade geral não é exigida, a exclusividade é exceção, e os custos devem ser transparentes.",
+      "aula": {
+        "titulo": "Serviço adequado",
+        "texto": "O usuário tem direito a um serviço que funcione, seja **atualizado**, trate bem as pessoas e tenha **preço razoável**. Essas condições servem de medida na fiscalização do contrato.",
+        "exemplos": [],
+        "atencao": "Preço acessível não quer dizer serviço de graça."
+      },
+      "dica": "A condição que falta trata do preço pago pelo usuário.",
+      "dicaBolso": "Tarifa módica: preço que cabe no bolso.",
+      "fonte": "Lei nº 8.987/1995, art. 6º, §1º (planalto.gov.br)",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Pela Lei nº 8.987/1995, NÃO caracteriza descontinuidade do serviço a interrupção:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "por desentendimento com o poder concedente."
+        },
+        {
+          "letra": "B",
+          "texto": "por inadimplemento do usuário, após prévio aviso."
+        },
+        {
+          "letra": "C",
+          "texto": "por greve de fornecedores, sem aviso aos usuários."
+        },
+        {
+          "letra": "D",
+          "texto": "por falta de pessoal no período de férias coletivas."
+        },
+        {
+          "letra": "E",
+          "texto": "por decisão da empresa de reduzir custos no mês."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 6º, §3º, admite a interrupção em emergência ou, após aviso prévio, por razões técnicas ou de segurança e por inadimplemento do usuário, considerado o interesse da coletividade. Economia de custos, férias e conflitos não justificam parar o serviço.",
+      "aula": {
+        "titulo": "Interrupção do serviço",
+        "texto": "A **continuidade** é a regra, e as exceções estão na lei. Nos casos que permitem planejamento, o **aviso** é parte essencial da legalidade do corte.",
+        "exemplos": [],
+        "atencao": "Corte por falta de pagamento não pode começar na sexta, no fim de semana, em feriado ou na véspera."
+      },
+      "dica": "A lei admite poucas situações, e uma delas envolve quem não paga.",
+      "dicaBolso": "Pode interromper: emergência ou aviso prévio com motivo legal.",
+      "fonte": "Lei nº 8.987/1995, art. 6º, §3º (planalto.gov.br)",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Durante o contrato, o poder concedente retomou o serviço por motivo de interesse público, com lei autorizativa específica e indenização prévia. Essa forma de extinção é a:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "caducidade."
+        },
+        {
+          "letra": "B",
+          "texto": "reversão."
+        },
+        {
+          "letra": "C",
+          "texto": "anulação."
+        },
+        {
+          "letra": "D",
+          "texto": "rescisão."
+        },
+        {
+          "letra": "E",
+          "texto": "encampação."
+        }
+      ],
+      "gabarito": "E",
+      "explicacao": "O art. 37 define a encampação com esses três elementos. A caducidade decorre da inexecução pela concessionária, a rescisão é pedida pela empresa na Justiça por falta do concedente, e a anulação por ilegalidade. Reversão é a passagem dos bens ao poder público.",
+      "aula": {
+        "titulo": "Extinção da concessão",
+        "texto": "As palavras-chave resolvem o tema: **interesse público**, **culpa da empresa**, **culpa do poder público** e **ilegalidade** levam a nomes diferentes.",
+        "exemplos": [],
+        "macete": "Encampa por interesse; caduca por culpa."
+      },
+      "dica": "A empresa não descumpriu nada. O que motivou a retomada?",
+      "dicaBolso": "Encampação: interesse público, lei e indenização prévia.",
+      "fonte": "Lei nº 8.987/1995, arts. 35, 37 e 38 (planalto.gov.br)",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Na comparação com a concessão, a permissão de serviço público prevista na Lei nº 8.987/1995 caracteriza-se por:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "transferir a titularidade do serviço."
+        },
+        {
+          "letra": "B",
+          "texto": "ser feita só a consórcio de empresas."
+        },
+        {
+          "letra": "C",
+          "texto": "ser feita a título precário, inclusive a pessoa física."
+        },
+        {
+          "letra": "D",
+          "texto": "dispensar licitação em qualquer hipótese."
+        },
+        {
+          "letra": "E",
+          "texto": "ter prazo indeterminado e caráter irrevogável."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "O art. 2º, IV, define a permissão como delegação a título precário, mediante licitação, a pessoa física ou jurídica. A concessão é feita a pessoa jurídica ou consórcio. Em nenhuma das duas a titularidade passa ao particular.",
+      "aula": {
+        "titulo": "Concessão e permissão",
+        "texto": "O poder público continua **dono do serviço** e transfere só a **execução**. A Constituição exige licitação para as duas formas de delegação.",
+        "exemplos": [],
+        "atencao": "Precário significa que pode ser revogado, e não que seja de má qualidade."
+      },
+      "dica": "Uma delas aceita pessoa física. Qual é o grau de estabilidade dela?",
+      "dicaBolso": "Permissão: precária, pessoa física ou jurídica, com licitação.",
+      "fonte": "Lei nº 8.987/1995, art. 2º, II e IV (planalto.gov.br)",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Ruas e praças, o prédio da prefeitura e um terreno público sem destinação são, respectivamente, bens:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "de uso comum do povo, de uso especial e dominicais."
+        },
+        {
+          "letra": "B",
+          "texto": "dominicais, de uso comum do povo e de uso especial."
+        },
+        {
+          "letra": "C",
+          "texto": "dominicais, de uso especial e de uso comum do povo."
+        },
+        {
+          "letra": "D",
+          "texto": "de uso comum do povo, dominicais e de uso especial."
+        },
+        {
+          "letra": "E",
+          "texto": "de uso especial, de uso comum do povo e dominicais."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "O art. 99 do Código Civil inclui ruas e praças no uso comum, edifícios destinados a serviço no uso especial e bens sem destinação pública entre os dominicais.",
+      "aula": {
+        "titulo": "Bens públicos",
+        "texto": "A classificação depende da **destinação** do bem. Quando ele passa a servir a um fim público, ocorre a **afetação**; quando deixa de servir, a **desafetação**.",
+        "exemplos": [],
+        "atencao": "Todos os bens públicos, inclusive os dominicais, não podem ser adquiridos por usucapião."
+      },
+      "dica": "Pergunte: todos usam, o serviço usa ou ninguém usa?",
+      "dicaBolso": "Comum: todos. Especial: serviço. Dominical: sem destino.",
+      "fonte": "Código Civil, art. 99 (planalto.gov.br)",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Quanto ao regime dos bens públicos, assinale a alternativa correta.",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Os de uso comum podem ser penhorados por credores do município."
+        },
+        {
+          "letra": "B",
+          "texto": "Os de uso comum nunca podem ter uso cobrado, por força de lei."
+        },
+        {
+          "letra": "C",
+          "texto": "Os dominicais podem ser adquiridos por usucapião após vinte anos."
+        },
+        {
+          "letra": "D",
+          "texto": "Os de uso especial podem ser vendidos mesmo enquanto afetados."
+        },
+        {
+          "letra": "E",
+          "texto": "Os dominicais podem ser alienados, observadas as exigências da lei."
+        }
+      ],
+      "gabarito": "E",
+      "explicacao": "O art. 101 admite a alienação dos dominicais. Os de uso comum e especial são inalienáveis enquanto conservarem a qualificação (art. 100). Nenhum bem público sofre usucapião ou penhora, e o art. 103 permite cobrar pelo uso comum.",
+      "aula": {
+        "titulo": "Alienação de bens públicos",
+        "texto": "As proteções dos bens públicos evitam que o patrimônio coletivo se perca por **dívida**, pelo **tempo** ou por venda sem controle.",
+        "exemplos": [],
+        "atencao": "Para vender um bem afetado, primeiro é preciso mudar sua destinação."
+      },
+      "dica": "Qual categoria não tem destinação pública?",
+      "dicaBolso": "Dominical pode ser vendido; usucapião, jamais.",
+      "fonte": "Código Civil, arts. 100 a 102 (planalto.gov.br)",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Para proteger um casarão histórico, o poder público restringiu alterações na fachada, mas o imóvel continuou pertencendo ao dono. A intervenção usada foi:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "o confisco."
+        },
+        {
+          "letra": "B",
+          "texto": "o tombamento."
+        },
+        {
+          "letra": "C",
+          "texto": "a requisição administrativa."
+        },
+        {
+          "letra": "D",
+          "texto": "a ocupação temporária."
+        },
+        {
+          "letra": "E",
+          "texto": "a desapropriação."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O tombamento protege o patrimônio cultural com restrições, sem retirar a propriedade. A desapropriação transfere o bem, com indenização, a requisição atende a perigo iminente e a ocupação temporária usa o imóvel por um tempo, em geral para apoiar obras.",
+      "aula": {
+        "titulo": "Tombamento",
+        "texto": "As intervenções podem ser **restritivas**, que limitam o uso, ou **supressivas**, que retiram a propriedade. O dono do bem protegido deve **conservá-lo**.",
+        "exemplos": [],
+        "atencao": "Imóvel protegido pode ser vendido, mas as restrições o acompanham."
+      },
+      "dica": "O objetivo é preservar memória e cultura.",
+      "dicaBolso": "Valor histórico protegido, dono mantido: tombamento.",
+      "fonte": "Constituição Federal, art. 5º, XXIV, e art. 216, §1º; Decreto-Lei nº 25/1937 (planalto.gov.br)",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Depois da Lei nº 14.230/2021, a configuração de ato de improbidade administrativa exige:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "simples descumprimento da lei, ainda que por erro de interpretação do servidor."
+        },
+        {
+          "letra": "B",
+          "texto": "condenação criminal anterior, com sentença transitada em julgado."
+        },
+        {
+          "letra": "C",
+          "texto": "prejuízo aos cofres públicos, em todos os tipos de conduta previstos."
+        },
+        {
+          "letra": "D",
+          "texto": "conduta dolosa, com vontade livre e consciente de alcançar o resultado ilícito."
+        },
+        {
+          "letra": "E",
+          "texto": "culpa grave, caracterizada por imprudência ou negligência no exercício do cargo."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "O art. 1º, §§1º e 2º, exige dolo, e o §3º esclarece que o mero exercício da função sem prova de ato doloso com fim ilícito afasta a responsabilidade. Não existe mais improbidade por culpa, e o dano só é exigido na modalidade de lesão ao erário.",
+      "aula": {
+        "titulo": "Dolo na improbidade",
+        "texto": "A reforma separou a **desonestidade** da simples **má gestão**. Erros de boa-fé podem gerar outras consequências, mas não são tratados como improbidade.",
+        "exemplos": [],
+        "atencao": "A culpa ainda pode gerar ressarcimento por outras vias."
+      },
+      "dica": "A lei passou a punir o desonesto, não o desajeitado.",
+      "dicaBolso": "Sem dolo não há improbidade.",
+      "fonte": "Lei nº 8.429/1992, art. 1º, §§1º a 3º, com a Lei nº 14.230/2021 (planalto.gov.br)",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Um fiscal recebeu dinheiro, de forma dolosa, para não autuar uma empresa irregular. Na Lei de Improbidade, essa conduta é ato que importa:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "lesão ao erário por culpa."
+        },
+        {
+          "letra": "B",
+          "texto": "violação de princípios, sem outra classificação."
+        },
+        {
+          "letra": "C",
+          "texto": "enriquecimento ilícito."
+        },
+        {
+          "letra": "D",
+          "texto": "crime eleitoral do agente."
+        },
+        {
+          "letra": "E",
+          "texto": "infração administrativa sem punição."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "Auferir vantagem patrimonial indevida em razão do cargo é a marca do art. 9º. Não existe mais lesão ao erário culposa. Embora o ato também ofenda princípios, prevalece o tipo mais específico, e a conduta pode ainda ser crime comum, e não eleitoral.",
+      "aula": {
+        "titulo": "Enriquecimento ilícito",
+        "texto": "A lei tem **três grupos** de atos: o que o agente **ganha** (art. 9º), o que o erário **perde** (art. 10) e o que ofende **princípios** (art. 11).",
+        "exemplos": [],
+        "macete": "9 ganha, 10 perde, 11 princípio."
+      },
+      "dica": "O bolso de quem mudou?",
+      "dicaBolso": "Agente ganhou vantagem: art. 9º.",
+      "fonte": "Lei nº 8.429/1992, art. 9º (planalto.gov.br)",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Para o ato de improbidade que importa enriquecimento ilícito, a Lei nº 8.429/1992 prevê, entre outras sanções, a suspensão dos direitos políticos por até:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "14 anos."
+        },
+        {
+          "letra": "B",
+          "texto": "4 anos."
+        },
+        {
+          "letra": "C",
+          "texto": "8 anos."
+        },
+        {
+          "letra": "D",
+          "texto": "12 anos."
+        },
+        {
+          "letra": "E",
+          "texto": "20 anos."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "O art. 12, I, com a redação da Lei nº 14.230/2021, prevê até 14 anos. Para lesão ao erário, o limite é de 12 anos (inciso II). No caso de violação de princípios, não há suspensão de direitos políticos, e a proibição de contratar é de até 4 anos.",
+      "aula": {
+        "titulo": "Sanções do art. 9º",
+        "texto": "As sanções formam uma **escada** conforme a gravidade. O juiz pode aplicá-las isolada ou cumulativamente, de acordo com a **gravidade do fato**.",
+        "exemplos": [],
+        "macete": "14, 12 e 4 (no art. 11, só proibição de contratar)."
+      },
+      "dica": "É a conduta mais grave da lei, com o prazo mais longo.",
+      "dicaBolso": "Art. 9º: até 14 anos. Art. 10: até 12 anos.",
+      "fonte": "Lei nº 8.429/1992, art. 12, I (planalto.gov.br)",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Servidor condenado exclusivamente por ato de improbidade que atenta contra os princípios da administração pode receber a sanção de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "multa civil de até 24 vezes o valor da sua remuneração."
+        },
+        {
+          "letra": "B",
+          "texto": "suspensão dos direitos políticos por até 14 anos."
+        },
+        {
+          "letra": "C",
+          "texto": "multa civil de até 100 vezes a sua remuneração."
+        },
+        {
+          "letra": "D",
+          "texto": "proibição de contratar com o poder público por 12 anos."
+        },
+        {
+          "letra": "E",
+          "texto": "perda da função e prisão por até quatro anos."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "O art. 12, III, prevê multa de até 24 vezes a remuneração e proibição de contratar por até 4 anos. A suspensão dos direitos políticos e a perda da função não constam mais desse inciso, e prisão nunca foi sanção de improbidade, que tem natureza civil.",
+      "aula": {
+        "titulo": "Sanções do art. 11",
+        "texto": "A reforma tornou **taxativa** a lista do art. 11, ou seja, só as condutas escritas ali configuram o tipo. As sanções também foram **abrandadas** em relação aos outros grupos.",
+        "exemplos": [],
+        "atencao": "O limite anterior de cem vezes a remuneração não vale mais."
+      },
+      "dica": "O grupo menos grave ficou com multa e proibição de contratar.",
+      "dicaBolso": "Art. 11: multa até 24 vezes e 4 anos sem contratar.",
+      "fonte": "Lei nº 8.429/1992, art. 12, III (planalto.gov.br)",
+      "dificuldade": 3
+    },
+    {
+      "enunciado": "A ação para aplicar as sanções da Lei de Improbidade prescreve em:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "três anos, contados da abertura do inquérito civil pelo Ministério Público."
+        },
+        {
+          "letra": "B",
+          "texto": "doze anos, contados da data em que o dano foi totalmente reparado."
+        },
+        {
+          "letra": "C",
+          "texto": "oito anos, contados do fato ou, se permanente, do fim da permanência."
+        },
+        {
+          "letra": "D",
+          "texto": "dez anos, contados da publicação do julgamento das contas do agente."
+        },
+        {
+          "letra": "E",
+          "texto": "cinco anos, contados do término do mandato ou da função de confiança."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "O art. 23, alterado em 2021, fixou oito anos a partir da ocorrência do fato ou, nas infrações permanentes, do dia em que cessou a permanência. A contagem a partir do fim do mandato era a regra antiga.",
+      "aula": {
+        "titulo": "Prescrição na improbidade",
+        "texto": "Uma regra única de prazo substituiu critérios que variavam conforme o **vínculo** do agente. A lei também lista marcos que **interrompem** a contagem, como o ajuizamento da ação.",
+        "exemplos": [],
+        "atencao": "O STF invalidou a regra que reduzia o prazo pela metade depois da interrupção."
+      },
+      "dica": "A reforma trocou o marco do fim do mandato pelo próprio fato.",
+      "dicaBolso": "Improbidade: 8 anos do fato.",
+      "fonte": "Lei nº 8.429/1992, art. 23 (planalto.gov.br)",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "O autor de ato de improbidade que causou dano ao erário morreu e deixou herança. Seu herdeiro:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "responde por todas as sanções aplicadas ao falecido."
+        },
+        {
+          "letra": "B",
+          "texto": "responde pela reparação do dano até o limite da herança."
+        },
+        {
+          "letra": "C",
+          "texto": "não responde por nada, pois a ação se extingue."
+        },
+        {
+          "letra": "D",
+          "texto": "fica com os direitos políticos suspensos por oito anos."
+        },
+        {
+          "letra": "E",
+          "texto": "responde com seus próprios bens, sem nenhum limite."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 8º sujeita o sucessor apenas à obrigação de reparar o dano, até o limite do valor da herança ou do patrimônio transferido. Sanções pessoais, como a suspensão de direitos políticos, não passam para os herdeiros.",
+      "aula": {
+        "titulo": "Sucessores",
+        "texto": "**Punição** é pessoal, mas a **dívida** acompanha o patrimônio. É a mesma lógica que a Constituição usa para as penas em geral.",
+        "exemplos": [],
+        "atencao": "A fusão e a incorporação de empresas seguem regra parecida de limite."
+      },
+      "dica": "Separe a punição da devolução do dinheiro.",
+      "dicaBolso": "Herdeiro repara o dano só com a herança.",
+      "fonte": "Lei nº 8.429/1992, art. 8º (planalto.gov.br)",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Pela Lei nº 9.784/1999, o processo administrativo deve observar, entre outros critérios:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "a cobrança de custas processais em todos os pedidos."
+        },
+        {
+          "letra": "B",
+          "texto": "o sigilo de todos os atos até a decisão final."
+        },
+        {
+          "letra": "C",
+          "texto": "a aplicação retroativa de nova interpretação da norma."
+        },
+        {
+          "letra": "D",
+          "texto": "a impulsão de ofício, sem prejuízo da atuação dos interessados."
+        },
+        {
+          "letra": "E",
+          "texto": "a presença obrigatória de advogado em todas as fases."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "O inciso XII do parágrafo único do art. 2º prevê a impulsão de ofício. A lei proíbe cobrança de despesas, salvo previsão legal, torna facultativa a assistência de advogado, exige divulgação oficial dos atos e veda aplicar nova interpretação de forma retroativa.",
+      "aula": {
+        "titulo": "Processo administrativo",
+        "texto": "O processo administrativo busca a **verdade material** com **formas simples**. A administração pode dar andamento e buscar provas sem esperar o interessado.",
+        "exemplos": [],
+        "atencao": "A falta de advogado em processo disciplinar também não ofende a Constituição (Súmula Vinculante 5)."
+      },
+      "dica": "O processo precisa esperar o interessado para andar?",
+      "dicaBolso": "A administração movimenta o processo por conta própria.",
+      "fonte": "Lei nº 9.784/1999, art. 2º, parágrafo único (planalto.gov.br)",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Conforme a Lei nº 9.784/1999, pode ser objeto de delegação:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "a atribuição exclusiva de uma autoridade."
+        },
+        {
+          "letra": "B",
+          "texto": "a matéria de competência exclusiva do órgão."
+        },
+        {
+          "letra": "C",
+          "texto": "a edição de atos de caráter normativo."
+        },
+        {
+          "letra": "D",
+          "texto": "a decisão de recursos administrativos."
+        },
+        {
+          "letra": "E",
+          "texto": "a assinatura de atos de rotina do setor de pessoal."
+        }
+      ],
+      "gabarito": "E",
+      "explicacao": "O art. 13 proíbe delegar atos normativos, decisão de recursos administrativos e matérias de competência exclusiva do órgão ou autoridade. Atos de rotina não estão na lista, e a delegação pode ser parcial, publicada em meio oficial e revogada a qualquer tempo.",
+      "aula": {
+        "titulo": "Delegação de competência",
+        "texto": "A delegação pode ser feita até para quem **não é subordinado**. Já a **avocação** é o caminho contrário, excepcional, em que o superior chama para si a tarefa do subordinado.",
+        "exemplos": [],
+        "macete": "CENORA não se delega: Competência Exclusiva, NOrmativo, Recurso Administrativo."
+      },
+      "dica": "Três das proibições legais estão nas opções. Procure o que é tarefa comum.",
+      "dicaBolso": "Não se delega norma, recurso nem competência exclusiva.",
+      "fonte": "Lei nº 9.784/1999, art. 13 (planalto.gov.br)",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Sem prazo específico em outra lei, o recurso administrativo regido pela Lei nº 9.784/1999 deve ser interposto em:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "trinta dias, contados do fim da instrução."
+        },
+        {
+          "letra": "B",
+          "texto": "cinco dias, contados da abertura do processo."
+        },
+        {
+          "letra": "C",
+          "texto": "quarenta e cinco dias, contados do protocolo do pedido."
+        },
+        {
+          "letra": "D",
+          "texto": "quinze dias, contados da publicação do edital."
+        },
+        {
+          "letra": "E",
+          "texto": "dez dias, contados da ciência ou divulgação oficial da decisão."
+        }
+      ],
+      "gabarito": "E",
+      "explicacao": "O art. 59 fixa dez dias a partir da ciência ou da divulgação oficial da decisão recorrida. O recurso vai à autoridade que decidiu, que pode reconsiderar em cinco dias ou encaminhar ao superior. Trinta dias é, em regra, o prazo para a administração decidir.",
+      "aula": {
+        "titulo": "Recurso administrativo",
+        "texto": "O recurso permite rever a decisão por razões de **legalidade** e de **mérito**. Em geral, ele não impede que a decisão **produza efeitos** enquanto é examinado.",
+        "exemplos": [],
+        "atencao": "Na lei federal, o recurso pode até resultar em situação pior para quem recorre, após ser ouvido."
+      },
+      "dica": "É um prazo curto, maior que uma semana.",
+      "dicaBolso": "Recorrer: 10 dias. Reconsiderar: 5. Decidir: 30.",
+      "fonte": "Lei nº 9.784/1999, arts. 56 e 59 (planalto.gov.br)",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "De acordo com a LINDB, o agente público responderá pessoalmente por suas decisões ou opiniões técnicas em caso de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "dolo ou erro grosseiro."
+        },
+        {
+          "letra": "B",
+          "texto": "divergência com o entendimento da maioria."
+        },
+        {
+          "letra": "C",
+          "texto": "resultado diferente do que era esperado."
+        },
+        {
+          "letra": "D",
+          "texto": "qualquer erro, ainda que leve."
+        },
+        {
+          "letra": "E",
+          "texto": "mudança de entendimento do tribunal."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "O art. 28 limita a responsabilidade pessoal a dolo ou erro grosseiro. Erro leve, divergência técnica, mudança posterior de jurisprudência ou resultado abaixo do esperado não bastam.",
+      "aula": {
+        "titulo": "LINDB e decisões públicas",
+        "texto": "A lei manda considerar os **obstáculos reais** do gestor e as **consequências práticas** da decisão. O objetivo é evitar que o medo de punição **paralise** a administração.",
+        "exemplos": [],
+        "atencao": "Na improbidade o critério é mais estreito: só o dolo interessa."
+      },
+      "dica": "A lei protege quem erra de boa-fé, mas não quem age com descuido absurdo.",
+      "dicaBolso": "LINDB: dolo ou erro grosseiro.",
+      "fonte": "Decreto-Lei nº 4.657/1942 (LINDB), arts. 20, 22 e 28 (planalto.gov.br)",
+      "dificuldade": 3
+    },
+    {
+      "enunciado": "A prefeitura quer transferir recursos a uma organização da sociedade civil para executar plano de trabalho proposto pela própria organização. O instrumento previsto na Lei nº 13.019/2014 é o:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "contrato de gestão."
+        },
+        {
+          "letra": "B",
+          "texto": "acordo de cooperação."
+        },
+        {
+          "letra": "C",
+          "texto": "termo de fomento."
+        },
+        {
+          "letra": "D",
+          "texto": "termo de colaboração."
+        },
+        {
+          "letra": "E",
+          "texto": "contrato de concessão."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "O termo de fomento é usado quando o plano é proposto pela organização. No termo de colaboração, a proposta parte da administração. O acordo de cooperação não envolve transferência de recursos, e o contrato de gestão é próprio das organizações sociais.",
+      "aula": {
+        "titulo": "Parcerias com entidades privadas",
+        "texto": "Duas perguntas identificam o instrumento: **há dinheiro** envolvido? **Quem propôs** o plano? Em regra, a escolha da entidade passa por **chamamento público**.",
+        "exemplos": [],
+        "macete": "Fomento: a ideia é da entidade. Colaboração: a ideia é da administração."
+      },
+      "dica": "Observe de quem partiu a ideia e se há repasse.",
+      "dicaBolso": "OSC propõe e recebe: termo de fomento.",
+      "fonte": "Lei nº 13.019/2014, arts. 16 e 17 (planalto.gov.br)",
+      "dificuldade": 3
+    },
+    {
+      "enunciado": "Durante uma enchente, a defesa civil usou um galpão particular para abrigar famílias, por causa do perigo público iminente. Ao dono do galpão é assegurada:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "participação nos lucros do serviço prestado."
+        },
+        {
+          "letra": "B",
+          "texto": "indenização posterior, se houver dano."
+        },
+        {
+          "letra": "C",
+          "texto": "devolução do imóvel só após nova lei."
+        },
+        {
+          "letra": "D",
+          "texto": "isenção permanente de todos os impostos."
+        },
+        {
+          "letra": "E",
+          "texto": "indenização prévia e em dinheiro, sempre."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 5º, XXV, permite usar a propriedade particular em caso de iminente perigo público, com indenização ulterior se houver dano. A indenização prévia e em dinheiro é regra da desapropriação, em que o dono perde o bem.",
+      "aula": {
+        "titulo": "Requisição administrativa",
+        "texto": "A figura se chama **requisição administrativa** e é temporária. A urgência explica por que o uso vem primeiro e o **acerto** depois.",
+        "exemplos": [],
+        "atencao": "Sem dano, não há o que indenizar pelo uso em situação de perigo."
+      },
+      "dica": "O dono não perdeu o imóvel. O que faz surgir o pagamento?",
+      "dicaBolso": "Perigo iminente: usa já, indeniza depois se houver dano.",
+      "fonte": "Constituição Federal, art. 5º, XXV (planalto.gov.br)",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Um decreto editado para regulamentar uma lei municipal criou uma obrigação nova, com multa, que a lei não previa. Esse decreto:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "é válido, desde que publicado no diário oficial do município."
+        },
+        {
+          "letra": "B",
+          "texto": "só seria inválido se contrariasse uma portaria anterior."
+        },
+        {
+          "letra": "C",
+          "texto": "é válido, pois decreto e lei têm a mesma força normativa."
+        },
+        {
+          "letra": "D",
+          "texto": "extrapolou o poder regulamentar, pois não pode inovar além da lei."
+        },
+        {
+          "letra": "E",
+          "texto": "revogou a lei, por ser norma mais recente sobre o tema."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "O decreto regulamentar detalha a lei para permitir sua fiel execução e não cria obrigação ou sanção sem base legal. A publicação não corrige esse defeito, e um ato infralegal não tem força para revogar lei.",
+      "aula": {
+        "titulo": "Poder regulamentar",
+        "texto": "A lei diz **o que** deve ser feito, e o regulamento explica **como**. Quando o Executivo passa do limite, o Legislativo pode **sustar** o ato normativo.",
+        "exemplos": [],
+        "atencao": "Decretos que organizam a administração, sem aumento de despesa, têm base própria na Constituição."
+      },
+      "dica": "Compare a força de uma lei com a de um decreto que a explica.",
+      "dicaBolso": "Decreto explica a lei; não cria obrigação nova.",
+      "fonte": "Constituição Federal, art. 84, IV (planalto.gov.br); doutrina",
+      "dificuldade": 2
+    }
+  ]
+}

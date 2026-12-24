@@ -1,0 +1,1674 @@
+{
+ "assunto": "bib-contabil-geral",
+ "nome": "Contabilidade geral: patrimônio, escrituração e demonstrações",
+ "cargos": "todos",
+ "status": "rascunho",
+ "origem": "autoral",
+ "questoes": [
+  {
+   "enunciado": "O patrimônio de uma entidade, objeto de estudo da contabilidade, é formado pelo conjunto de:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "receitas, custos e despesas."
+    },
+    {
+     "letra": "B",
+     "texto": "direitos, despesas e capital."
+    },
+    {
+     "letra": "C",
+     "texto": "sócios, empregados e clientes."
+    },
+    {
+     "letra": "D",
+     "texto": "bens, receitas e lucros."
+    },
+    {
+     "letra": "E",
+     "texto": "bens, direitos e obrigações."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "O patrimônio reúne bens e direitos (ativo) e obrigações (passivo). Receitas, custos e despesas são contas de resultado, que explicam a variação do patrimônio, e as pessoas não fazem parte dele.",
+   "aula": {
+    "titulo": "Patrimônio e equação básica",
+    "texto": "A contabilidade acompanha o que a entidade **tem**, o que tem **a receber** e o que **deve**. A diferença entre esses lados é a **riqueza própria** da entidade, chamada de situação líquida.",
+    "exemplos": [],
+    "macete": "BDO: Bens, Direitos e Obrigações."
+   },
+   "dica": "Pense no que se tem, no que se tem a receber e no que se deve.",
+   "dicaBolso": "Patrimônio = bens + direitos + obrigações.",
+   "fonte": "NBC TG Estrutura Conceitual (CPC 00 R2); Lei nº 6.404/1976, art. 178 (planalto.gov.br)",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Uma empresa possui caixa de R$ 15.000, estoques de R$ 40.000, veículos de R$ 60.000, duplicatas a receber de R$ 25.000, fornecedores a pagar de R$ 30.000 e empréstimos de R$ 50.000. O patrimônio líquido é de:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "R$ 80.000."
+    },
+    {
+     "letra": "B",
+     "texto": "R$ 110.000."
+    },
+    {
+     "letra": "C",
+     "texto": "R$ 35.000."
+    },
+    {
+     "letra": "D",
+     "texto": "R$ 60.000."
+    },
+    {
+     "letra": "E",
+     "texto": "R$ 140.000."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "O ativo soma 15.000 + 40.000 + 60.000 + 25.000 = 140.000, e o passivo 30.000 + 50.000 = 80.000. A diferença é 60.000. Esquecer as duplicatas leva a 35.000, e descontar só os fornecedores leva a 110.000.",
+   "aula": {
+    "titulo": "Cálculo do patrimônio líquido",
+    "texto": "A **equação fundamental** diz que o ativo é igual à soma do passivo com o patrimônio líquido. Conhecendo duas das partes, sempre se encontra a terceira.",
+    "exemplos": [],
+    "macete": "A = P + PL."
+   },
+   "dica": "Some tudo o que é bem ou direito e depois tire as dívidas.",
+   "dicaBolso": "PL = ativo menos passivo.",
+   "fonte": "Lei nº 6.404/1976, art. 178 (planalto.gov.br); CPC 00 (R2)",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Quando as obrigações de uma entidade superam a soma de seus bens e direitos, a situação patrimonial é chamada de:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "passivo a descoberto."
+    },
+    {
+     "letra": "B",
+     "texto": "superávit financeiro."
+    },
+    {
+     "letra": "C",
+     "texto": "situação líquida positiva."
+    },
+    {
+     "letra": "D",
+     "texto": "capital a integralizar."
+    },
+    {
+     "letra": "E",
+     "texto": "ativo permanente."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "Se o passivo é maior que o ativo, o patrimônio líquido fica negativo e se fala em passivo a descoberto. A situação positiva é o contrário, capital a integralizar é a parte prometida pelos sócios, e os outros termos não descrevem essa relação.",
+   "aula": {
+    "titulo": "Passivo a descoberto",
+    "texto": "A situação líquida pode ser **positiva**, **nula** ou **negativa**. Na negativa, vender tudo o que existe não bastaria para pagar os credores.",
+    "exemplos": [],
+    "atencao": "Ter prejuízo no ano não significa, por si só, situação líquida negativa."
+   },
+   "dica": "Faltam bens e direitos para cobrir parte das dívidas.",
+   "dicaBolso": "Passivo maior que o ativo: passivo a descoberto.",
+   "fonte": "CPC 00 (R2); Lei nº 6.404/1976, art. 178 (planalto.gov.br)",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "O método das partidas dobradas estabelece que:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "os débitos representam perdas e os créditos, ganhos."
+    },
+    {
+     "letra": "B",
+     "texto": "todo fato é registrado duas vezes no livro diário."
+    },
+    {
+     "letra": "C",
+     "texto": "a cada débito corresponde um crédito de igual valor total."
+    },
+    {
+     "letra": "D",
+     "texto": "o total das receitas é sempre igual ao das despesas."
+    },
+    {
+     "letra": "E",
+     "texto": "cada lançamento deve usar duas contas do ativo."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "Nas partidas dobradas, a soma dos débitos é igual à soma dos créditos, em cada lançamento e no conjunto. Um lançamento pode ter mais de duas contas, de qualquer grupo, e débito não é sinônimo de perda. Receitas e despesas raramente são iguais.",
+   "aula": {
+    "titulo": "Método das partidas dobradas",
+    "texto": "Todo fato tem uma **origem** e uma **aplicação** de recursos. Registrar os dois lados permite conferir se a escrituração está equilibrada por meio do **balancete**.",
+    "exemplos": [],
+    "atencao": "Débito e crédito são apenas os dois lados da conta."
+   },
+   "dica": "O nome \"dobradas\" lembra dois lados de mesmo peso.",
+   "dicaBolso": "Total de débitos = total de créditos.",
+   "fonte": "CFC, ITG 2000 (R1) (escrituração contábil)",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Assinale a conta que tem, normalmente, saldo devedor.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Capital social subscrito."
+    },
+    {
+     "letra": "B",
+     "texto": "Estoques de mercadorias."
+    },
+    {
+     "letra": "C",
+     "texto": "Depreciação acumulada."
+    },
+    {
+     "letra": "D",
+     "texto": "Fornecedores a pagar."
+    },
+    {
+     "letra": "E",
+     "texto": "Receita de vendas."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "Estoques são ativo, e as contas de ativo têm saldo devedor. Fornecedores são passivo, capital social é patrimônio líquido, e receita é conta de resultado credora. Depreciação acumulada fica no ativo, mas é retificadora, por isso credora.",
+   "aula": {
+    "titulo": "Natureza das contas",
+    "texto": "Aumentos de **ativo** e de **despesa** ficam no lado esquerdo da conta. Aumentos de **passivo**, **patrimônio líquido** e **receita** ficam no lado direito. As contas **retificadoras** funcionam ao contrário do seu grupo.",
+    "exemplos": [],
+    "macete": "Ativo e despesa: devedoras. O resto: credoras."
+   },
+   "dica": "Quatro delas crescem por crédito; uma cresce por débito.",
+   "dicaBolso": "Ativo e despesa têm saldo devedor.",
+   "fonte": "CFC, ITG 2000 (R1); CPC 00 (R2)",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "A compra de mercadorias a prazo, por R$ 8.000, sem considerar tributos, deve ser registrada com:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "débito em despesas e crédito em receitas."
+    },
+    {
+     "letra": "B",
+     "texto": "débito em caixa e crédito em fornecedores."
+    },
+    {
+     "letra": "C",
+     "texto": "débito em estoques e crédito em caixa."
+    },
+    {
+     "letra": "D",
+     "texto": "débito em estoques e crédito em fornecedores."
+    },
+    {
+     "letra": "E",
+     "texto": "débito em fornecedores e crédito em estoques."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "O estoque aumenta (débito no ativo) e nasce uma dívida (crédito no passivo). O caixa não participa, porque a compra é a prazo. A despesa só surge na venda, com a baixa do custo da mercadoria.",
+   "aula": {
+    "titulo": "Compra de mercadorias a prazo",
+    "texto": "Antes de lançar, pergunte **quais contas mudaram** e se cada uma **aumentou ou diminuiu**. Só depois escolha o lado do registro, conforme a natureza da conta.",
+    "exemplos": [],
+    "atencao": "Comprar mercadoria não é despesa: o valor fica no ativo até a venda."
+   },
+   "dica": "Entrou um bem e surgiu uma dívida.",
+   "dicaBolso": "Compra a prazo: D estoques, C fornecedores.",
+   "fonte": "CFC, ITG 2000 (R1)",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "A empresa comprou um veículo de R$ 90.000, pagou R$ 30.000 à vista e financiou o restante. O registro em um único lançamento é de:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "terceira fórmula, com dois débitos e um crédito."
+    },
+    {
+     "letra": "B",
+     "texto": "fórmula simples, com um único débito sem crédito."
+    },
+    {
+     "letra": "C",
+     "texto": "quarta fórmula, com dois débitos e dois créditos."
+    },
+    {
+     "letra": "D",
+     "texto": "primeira fórmula, com um débito e um crédito."
+    },
+    {
+     "letra": "E",
+     "texto": "segunda fórmula, com um débito e dois créditos."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "Há um débito em veículos (90.000) e dois créditos, em caixa (30.000) e em financiamentos (60.000), o que caracteriza a segunda fórmula. A terceira teria vários débitos e um crédito, e a quarta vários de cada lado. Não existe lançamento sem contrapartida.",
+   "aula": {
+    "titulo": "Fórmulas de lançamento",
+    "texto": "As **fórmulas** apenas contam quantas contas aparecem em cada lado do lançamento. Em todas elas, os **totais** dos dois lados precisam ser iguais.",
+    "exemplos": [],
+    "macete": "1ª: 1-1; 2ª: 1-2+; 3ª: 2+-1; 4ª: 2+-2+."
+   },
+   "dica": "Conte quantas contas são debitadas e quantas são creditadas.",
+   "dicaBolso": "Um débito e vários créditos: segunda fórmula.",
+   "fonte": "CFC, ITG 2000 (R1)",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "O pagamento em dinheiro de uma dívida com fornecedor, sem juros nem desconto, é um fato contábil:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "permutativo, pois reduz ativo e passivo no mesmo valor."
+    },
+    {
+     "letra": "B",
+     "texto": "modificativo aumentativo, pois elimina uma obrigação."
+    },
+    {
+     "letra": "C",
+     "texto": "modificativo diminutivo, pois diminui o patrimônio líquido."
+    },
+    {
+     "letra": "D",
+     "texto": "misto aumentativo, pois envolve mais de uma conta."
+    },
+    {
+     "letra": "E",
+     "texto": "administrativo, pois não altera os elementos patrimoniais."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "Saem dinheiro e dívida em valores iguais, portanto o patrimônio líquido não muda. Se houvesse juros ou desconto, o fato seria misto. Também não é mero ato administrativo, já que o caixa e o passivo mudaram.",
+   "aula": {
+    "titulo": "Fatos permutativos",
+    "texto": "Os fatos são classificados pelo efeito no **patrimônio líquido**: trocam elementos, **modificam** a riqueza própria ou fazem as duas coisas ao mesmo tempo.",
+    "exemplos": [],
+    "macete": "Permuta troca; modifica muda; misto faz os dois."
+   },
+   "dica": "O que aconteceu com a riqueza própria da empresa?",
+   "dicaBolso": "Pagou dívida sem juros: fato permutativo.",
+   "fonte": "Doutrina contábil; CPC 00 (R2)",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Uma duplicata a pagar de R$ 5.000 foi quitada com desconto, pelo valor de R$ 4.700. Esse fato é classificado como:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "misto diminutivo."
+    },
+    {
+     "letra": "B",
+     "texto": "misto aumentativo."
+    },
+    {
+     "letra": "C",
+     "texto": "permutativo entre passivos."
+    },
+    {
+     "letra": "D",
+     "texto": "modificativo diminutivo."
+    },
+    {
+     "letra": "E",
+     "texto": "permutativo entre ativos."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "Houve troca entre caixa e dívida (4.700) e também ganho com o desconto obtido (300), que aumenta o patrimônio líquido. Seria misto diminutivo se a empresa pagasse juros, gastando mais que o valor da dívida.",
+   "aula": {
+    "titulo": "Fatos mistos",
+    "texto": "Um fato **misto** (ou composto) reúne uma **troca** de elementos e um **resultado**. O sinal do resultado define o complemento do nome.",
+    "exemplos": [],
+    "atencao": "Desconto obtido é receita para quem paga; desconto concedido é despesa para quem recebe."
+   },
+   "dica": "A dívida baixada foi maior que o dinheiro que saiu.",
+   "dicaBolso": "Quitou com desconto: troca mais ganho.",
+   "fonte": "Doutrina contábil; CPC 00 (R2)",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Em dezembro, uma empresa pagou R$ 12.000 de aluguel referente aos meses de janeiro a dezembro do ano seguinte. Pelo regime de competência, no balanço de 31 de dezembro o valor aparece como:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "receita diferida, no passivo."
+    },
+    {
+     "letra": "B",
+     "texto": "aluguel a pagar, no passivo."
+    },
+    {
+     "letra": "C",
+     "texto": "despesa antecipada, no ativo."
+    },
+    {
+     "letra": "D",
+     "texto": "despesa do período, no resultado."
+    },
+    {
+     "letra": "E",
+     "texto": "prejuízo acumulado, no patrimônio líquido."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "O aluguel ainda não foi consumido, então a empresa tem um direito de uso futuro, registrado no ativo como despesa antecipada. A cada mês do ano seguinte, 1.000 passam para o resultado. Não há dívida, porque o valor já foi pago.",
+   "aula": {
+    "titulo": "Regime de competência",
+    "texto": "Pela **competência**, o efeito é reconhecido no período a que pertence, e não quando o dinheiro se movimenta. Seguros e assinaturas anuais recebem o mesmo tratamento.",
+    "exemplos": [],
+    "atencao": "No regime de caixa, o valor todo seria despesa de dezembro."
+   },
+   "dica": "Em 31 de dezembro a empresa já usou o imóvel naquele contrato?",
+   "dicaBolso": "Pagou antes de usar: despesa antecipada no ativo.",
+   "fonte": "CPC 00 (R2); Lei nº 6.404/1976, art. 177 (planalto.gov.br)",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Em março, uma empresa prestou serviços de R$ 20.000 para receber em abril, recebeu R$ 7.000 de serviços de fevereiro e incorreu em despesas de R$ 9.000, pagas em abril. O resultado de março pelo regime de competência foi de:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "R$ 18.000."
+    },
+    {
+     "letra": "B",
+     "texto": "R$ 20.000."
+    },
+    {
+     "letra": "C",
+     "texto": "R$ 7.000."
+    },
+    {
+     "letra": "D",
+     "texto": "R$ 2.000 negativos."
+    },
+    {
+     "letra": "E",
+     "texto": "R$ 11.000."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "Pela competência entram a receita dos serviços prestados em março (20.000) e as despesas incorridas no mês (9.000), o que resulta em 11.000. Os 7.000 pertencem a fevereiro e só contam no regime de caixa, em que o resultado de março seria 7.000.",
+   "aula": {
+    "titulo": "Competência x caixa",
+    "texto": "Para a competência, pergunte **quando o serviço foi prestado** ou **quando o gasto foi consumido**. As datas de recebimento e pagamento interessam ao fluxo de caixa.",
+    "exemplos": [],
+    "atencao": "Um mesmo mês pode ter lucro por competência e falta de dinheiro em caixa."
+   },
+   "dica": "Descarte o que foi recebido por serviço de outro mês.",
+   "dicaBolso": "Competência: conta o fato, não o dinheiro.",
+   "fonte": "CPC 00 (R2); Lei nº 6.404/1976, art. 177 (planalto.gov.br)",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Segundo a Lei nº 6.404/1976, no balanço patrimonial as contas do ativo são dispostas em ordem:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "crescente de data de aquisição."
+    },
+    {
+     "letra": "B",
+     "texto": "decrescente de grau de liquidez."
+    },
+    {
+     "letra": "C",
+     "texto": "crescente de grau de liquidez."
+    },
+    {
+     "letra": "D",
+     "texto": "decrescente de valor monetário."
+    },
+    {
+     "letra": "E",
+     "texto": "alfabética dentro de cada grupo."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "O §1º do art. 178 manda dispor as contas do ativo em ordem decrescente de grau de liquidez, começando pelas disponibilidades. Valor, data e ordem alfabética não são critérios legais.",
+   "aula": {
+    "titulo": "Ordem das contas no ativo",
+    "texto": "**Liquidez** é a facilidade de um elemento virar dinheiro. A ordem do balanço ajuda o leitor a ver, de cima para baixo, com que recursos a empresa pode contar **mais cedo**.",
+    "exemplos": [],
+    "atencao": "No passivo, a ideia equivalente é a do prazo de exigência das dívidas."
+   },
+   "dica": "O caixa aparece no começo ou no fim do ativo?",
+   "dicaBolso": "Ativo: do mais líquido para o menos líquido.",
+   "fonte": "Lei nº 6.404/1976, art. 178 (planalto.gov.br)",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "O ativo não circulante é composto por ativo realizável a longo prazo, investimentos, imobilizado e:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "disponível."
+    },
+    {
+     "letra": "B",
+     "texto": "estoques."
+    },
+    {
+     "letra": "C",
+     "texto": "intangível."
+    },
+    {
+     "letra": "D",
+     "texto": "permanente."
+    },
+    {
+     "letra": "E",
+     "texto": "diferido."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "O art. 178, §1º, II, completa a lista com o intangível. O diferido e o permanente saíram da estrutura com as reformas da lei societária, e disponível e estoques ficam, em regra, no ativo circulante.",
+   "aula": {
+    "titulo": "Grupos do ativo não circulante",
+    "texto": "O não circulante reúne o que a empresa **não pretende transformar em dinheiro logo** ou que usa para funcionar por vários períodos. Cada subgrupo tem critérios próprios de avaliação.",
+    "exemplos": [],
+    "macete": "RIII: Realizável, Investimentos, Imobilizado, Intangível."
+   },
+   "dica": "Marcas e softwares ficam nesse subgrupo.",
+   "dicaBolso": "Não circulante: realizável e mais três letras I.",
+   "fonte": "Lei nº 6.404/1976, art. 178, §1º, II (planalto.gov.br)",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Uma indústria comprou um terreno sem uso nas suas atividades, com a intenção de obter renda de aluguel. No balanço, o terreno deve ser classificado em:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "investimentos."
+    },
+    {
+     "letra": "B",
+     "texto": "intangível."
+    },
+    {
+     "letra": "C",
+     "texto": "imobilizado."
+    },
+    {
+     "letra": "D",
+     "texto": "disponibilidades."
+    },
+    {
+     "letra": "E",
+     "texto": "estoques."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "O imobilizado é destinado à manutenção das atividades, o que não é o caso. Como o terreno é mantido para renda, vai para investimentos, como propriedade para investimento. Seria estoque se a empresa vendesse terrenos no seu negócio.",
+   "aula": {
+    "titulo": "Classificação de contas",
+    "texto": "O mesmo bem pode ir para grupos diferentes conforme a **finalidade** que a entidade lhe dá: usar na operação, vender no curso normal do negócio ou obter **renda e valorização**.",
+    "exemplos": [],
+    "atencao": "Quem define o grupo é o uso do bem, e não o seu tipo."
+   },
+   "dica": "Pergunte para que a empresa mantém o terreno.",
+   "dicaBolso": "Imóvel para renda: investimentos.",
+   "fonte": "Lei nº 6.404/1976, art. 179 (planalto.gov.br)",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Nas sociedades por ações, o patrimônio líquido é dividido em capital social, reservas de capital, ajustes de avaliação patrimonial, reservas de lucros, ações em tesouraria e:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "lucros a distribuir no futuro."
+    },
+    {
+     "letra": "B",
+     "texto": "provisões para contingências."
+    },
+    {
+     "letra": "C",
+     "texto": "dividendos a pagar."
+    },
+    {
+     "letra": "D",
+     "texto": "prejuízos acumulados."
+    },
+    {
+     "letra": "E",
+     "texto": "adiantamentos de clientes."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "O art. 178, §2º, III, inclui os prejuízos acumulados. A lei não admite manter lucros sem destinação no balanço das companhias. Dividendos a pagar, adiantamentos de clientes e provisões são obrigações e ficam no passivo.",
+   "aula": {
+    "titulo": "Composição do patrimônio líquido",
+    "texto": "O patrimônio líquido mostra o que pertence aos **sócios**. Parte vem do que eles investiram e parte do que a empresa **ganhou e reteve**, menos as perdas.",
+    "exemplos": [],
+    "atencao": "Ações em tesouraria reduzem o patrimônio líquido, pois são ações próprias recompradas."
+   },
+   "dica": "O resultado negativo também precisa de um lugar no grupo.",
+   "dicaBolso": "Lucro tem destino; prejuízo fica acumulado no PL.",
+   "fonte": "Lei nº 6.404/1976, art. 178, §2º, III, e art. 182 (planalto.gov.br)",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Uma companhia com capital social de R$ 1.000.000 e reserva legal de R$ 190.000 apurou lucro líquido de R$ 400.000, sem reservas de capital. O valor a destinar à reserva legal é de:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "R$ 40.000."
+    },
+    {
+     "letra": "B",
+     "texto": "R$ 80.000."
+    },
+    {
+     "letra": "C",
+     "texto": "R$ 10.000."
+    },
+    {
+     "letra": "D",
+     "texto": "R$ 20.000."
+    },
+    {
+     "letra": "E",
+     "texto": "R$ 200.000."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "A regra manda destinar 5% do lucro (20.000), mas a reserva não pode passar de 20% do capital (200.000). Como já existem 190.000, só cabem mais 10.000. Aplicar os 5% sem olhar o teto leva a 20.000.",
+   "aula": {
+    "titulo": "Reserva legal",
+    "texto": "A **reserva legal** protege a integridade do capital e só pode ser usada para **compensar prejuízos** ou **aumentar o capital**. Há uma porcentagem anual e um limite total.",
+    "exemplos": [],
+    "macete": "5 por ano até 20 no total."
+   },
+   "dica": "Calcule a porcentagem e compare com o teto que falta completar.",
+   "dicaBolso": "Reserva legal: 5% do lucro, até 20% do capital.",
+   "fonte": "Lei nº 6.404/1976, art. 193 (planalto.gov.br)",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "A demonstração que apresenta receitas, custos e despesas para chegar ao lucro ou prejuízo líquido do exercício é:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "o balancete de verificação."
+    },
+    {
+     "letra": "B",
+     "texto": "o Balanço Patrimonial."
+    },
+    {
+     "letra": "C",
+     "texto": "a Demonstração do Valor Adicionado."
+    },
+    {
+     "letra": "D",
+     "texto": "a Demonstração dos Fluxos de Caixa."
+    },
+    {
+     "letra": "E",
+     "texto": "a Demonstração do Resultado do Exercício."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "O art. 187 descreve a DRE, que parte da receita bruta e chega ao resultado líquido. O balanço mostra a posição patrimonial, a de fluxos de caixa trata do dinheiro, o balancete confere saldos e a do valor adicionado mostra a distribuição da riqueza gerada.",
+   "aula": {
+    "titulo": "Função da DRE",
+    "texto": "O resultado é apurado em **etapas**, e cada subtotal responde a uma pergunta: quanto se ganhou com a venda, com a operação e depois dos tributos.",
+    "exemplos": [],
+    "atencao": "Os saldos das contas de resultado são zerados no fim do exercício."
+   },
+   "dica": "Procure o demonstrativo que responde: ganhou ou perdeu?",
+   "dicaBolso": "DRE: do faturamento ao lucro líquido.",
+   "fonte": "Lei nº 6.404/1976, art. 187 (planalto.gov.br)",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Uma loja apresentou receita bruta de vendas de R$ 200.000, devoluções de R$ 10.000, tributos sobre vendas de R$ 30.000, custo das mercadorias vendidas de R$ 90.000 e despesas com pessoal de R$ 25.000. O lucro bruto foi de:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "R$ 70.000."
+    },
+    {
+     "letra": "B",
+     "texto": "R$ 110.000."
+    },
+    {
+     "letra": "C",
+     "texto": "R$ 160.000."
+    },
+    {
+     "letra": "D",
+     "texto": "R$ 100.000."
+    },
+    {
+     "letra": "E",
+     "texto": "R$ 45.000."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "A receita líquida é 200.000 − 10.000 − 30.000 = 160.000. Tirando o custo de 90.000, o lucro bruto é 70.000. O valor de 45.000 já desconta as despesas com pessoal, que só entram depois do lucro bruto.",
+   "aula": {
+    "titulo": "Lucro bruto",
+    "texto": "O caminho é: receita bruta, menos **deduções**, igual a receita líquida; menos o **custo do que foi vendido**, igual a lucro bruto. As **despesas operacionais** vêm em seguida.",
+    "exemplos": [],
+    "atencao": "Devoluções e tributos sobre vendas são deduções, não despesas operacionais."
+   },
+   "dica": "Pare a conta antes de descontar as despesas da operação.",
+   "dicaBolso": "Lucro bruto = receita líquida menos CMV.",
+   "fonte": "Lei nº 6.404/1976, art. 187 (planalto.gov.br)",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Uma empresa tinha estoque inicial de R$ 30.000, fez compras líquidas de R$ 120.000 e apurou estoque final de R$ 45.000. O custo das mercadorias vendidas foi de:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "R$ 75.000."
+    },
+    {
+     "letra": "B",
+     "texto": "R$ 105.000."
+    },
+    {
+     "letra": "C",
+     "texto": "R$ 120.000."
+    },
+    {
+     "letra": "D",
+     "texto": "R$ 135.000."
+    },
+    {
+     "letra": "E",
+     "texto": "R$ 195.000."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "CMV = estoque inicial + compras − estoque final = 30.000 + 120.000 − 45.000 = 105.000. O valor de 135.000 inverte os sinais dos estoques, e 120.000 considera apenas as compras.",
+   "aula": {
+    "titulo": "Custo das mercadorias vendidas",
+    "texto": "No **inventário periódico**, o custo é descoberto por diferença: o que havia, mais o que entrou, menos o que **sobrou** na contagem.",
+    "exemplos": [],
+    "macete": "CMV = EI + C − EF."
+   },
+   "dica": "O que estava disponível e não está mais na prateleira foi vendido.",
+   "dicaBolso": "CMV = estoque inicial + compras − estoque final.",
+   "fonte": "CPC 16 (R1), Estoques",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "De acordo com o CPC 16, os estoques devem ser mensurados pelo:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "valor de venda praticado na data do balanço."
+    },
+    {
+     "letra": "B",
+     "texto": "valor da última compra corrigido pela inflação."
+    },
+    {
+     "letra": "C",
+     "texto": "valor de custo ou valor realizável líquido, dos dois o maior."
+    },
+    {
+     "letra": "D",
+     "texto": "valor de custo ou valor realizável líquido, dos dois o menor."
+    },
+    {
+     "letra": "E",
+     "texto": "valor de reposição informado pelo fornecedor."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "O CPC 16 adota o menor valor entre o custo e o valor realizável líquido, para não deixar no ativo um número que não será recuperado. Usar o maior, o preço de venda ou o de reposição anteciparia ganhos ainda não realizados.",
+   "aula": {
+    "titulo": "Mensuração de estoques",
+    "texto": "O **valor realizável líquido** é o preço estimado de venda menos os gastos para **concluir e vender**. Se ele cair abaixo do custo, a perda é reconhecida na hora.",
+    "exemplos": [],
+    "atencao": "Se a causa da perda desaparecer, a redução pode ser revertida até o valor do custo."
+   },
+   "dica": "A norma evita que o ativo fique superavaliado.",
+   "dicaBolso": "Estoque: custo ou realizável líquido, o menor.",
+   "fonte": "CPC 16 (R1), Estoques",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Uma empresa comprou 50 unidades a R$ 10,00 e depois 50 unidades a R$ 14,00, sem estoque anterior. Vendeu 70 unidades. Pelo método PEPS, o custo das unidades vendidas foi de:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "R$ 840,00."
+    },
+    {
+     "letra": "B",
+     "texto": "R$ 980,00."
+    },
+    {
+     "letra": "C",
+     "texto": "R$ 900,00."
+    },
+    {
+     "letra": "D",
+     "texto": "R$ 700,00."
+    },
+    {
+     "letra": "E",
+     "texto": "R$ 780,00."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "No PEPS saem primeiro as mais antigas: 50 × 10 = 500 e mais 20 × 14 = 280, total de 780. O valor de 840 é o do custo médio (70 × 12), e 900 seria o do UEPS, que o CPC 16 não aceita.",
+   "aula": {
+    "titulo": "PEPS",
+    "texto": "O critério de custeio define **qual custo** sai do estoque primeiro. O CPC 16 admite o **PEPS** e o **custo médio ponderado** para itens intercambiáveis.",
+    "exemplos": [],
+    "macete": "PEPS: Primeiro que Entra, Primeiro que Sai."
+   },
+   "dica": "Esgote o lote antigo antes de usar o preço novo.",
+   "dicaBolso": "PEPS baixa primeiro o custo mais antigo.",
+   "fonte": "CPC 16 (R1), Estoques",
+   "dificuldade": 3
+  },
+  {
+   "enunciado": "Em período de preços crescentes, a empresa que adota o PEPS, em comparação com a que adota o custo médio ponderado, tende a apresentar:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "custo menor, lucro bruto menor e estoque final menor."
+    },
+    {
+     "letra": "B",
+     "texto": "custo maior, lucro bruto menor e estoque final menor."
+    },
+    {
+     "letra": "C",
+     "texto": "custo menor, lucro bruto maior e estoque final maior."
+    },
+    {
+     "letra": "D",
+     "texto": "custo, lucro bruto e estoque final idênticos."
+    },
+    {
+     "letra": "E",
+     "texto": "custo maior, lucro bruto maior e estoque final igual."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "O PEPS baixa os custos mais antigos, que são os menores quando os preços sobem. Com custo menor, o lucro bruto cresce, e no estoque ficam as compras recentes, mais caras. Os valores só seriam idênticos com preços estáveis.",
+   "aula": {
+    "titulo": "Efeito do critério de estoque",
+    "texto": "O critério escolhido não muda o dinheiro gasto nas compras, mas muda **como o custo se divide** entre o resultado do período e o **estoque que sobra**.",
+    "exemplos": [],
+    "atencao": "Se os preços caírem, os efeitos se invertem."
+   },
+   "dica": "Se saem os custos antigos, quais ficam no estoque?",
+   "dicaBolso": "Preço subindo e PEPS: lucro maior e estoque mais caro.",
+   "fonte": "CPC 16 (R1), Estoques",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Uma empresa comprou uma máquina por R$ 50.000, pagou R$ 2.000 de frete e R$ 3.000 de instalação. Depois que a máquina entrou em uso, gastou R$ 800 com limpeza mensal. O custo inicial da máquina no imobilizado é de:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "R$ 53.000."
+    },
+    {
+     "letra": "B",
+     "texto": "R$ 55.800."
+    },
+    {
+     "letra": "C",
+     "texto": "R$ 50.000."
+    },
+    {
+     "letra": "D",
+     "texto": "R$ 55.000."
+    },
+    {
+     "letra": "E",
+     "texto": "R$ 52.000."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "O custo inclui o preço e os gastos necessários para colocar o bem no local e em condições de uso: 50.000 + 2.000 + 3.000 = 55.000. A limpeza é gasto de manutenção e vai para o resultado.",
+   "aula": {
+    "titulo": "Custo do imobilizado",
+    "texto": "O CPC 27 separa os gastos **até o bem ficar pronto para funcionar** dos gastos de **conservação do dia a dia**. Os primeiros formam o ativo e os outros são despesas.",
+    "exemplos": [],
+    "atencao": "Tributos de compra que a empresa pode recuperar não entram no custo."
+   },
+   "dica": "O que foi preciso para a máquina começar a trabalhar?",
+   "dicaBolso": "Frete e instalação entram no custo; manutenção, não.",
+   "fonte": "CPC 27, Ativo Imobilizado",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Um equipamento de custo R$ 40.000, sem valor residual e com vida útil de 8 anos, foi vendido à vista por R$ 22.000 após 4 anos completos de depreciação linear. Na venda, a empresa apurou:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "perda de R$ 18.000."
+    },
+    {
+     "letra": "B",
+     "texto": "ganho de R$ 2.000."
+    },
+    {
+     "letra": "C",
+     "texto": "ganho de R$ 22.000."
+    },
+    {
+     "letra": "D",
+     "texto": "ganho de R$ 18.000."
+    },
+    {
+     "letra": "E",
+     "texto": "perda de R$ 2.000."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "A depreciação anual é 5.000, então em 4 anos acumulou 20.000 e o valor contábil ficou em 20.000. Vendido por 22.000, gera ganho de 2.000. A perda de 18.000 aparece quando se compara a venda com o custo original, sem a depreciação.",
+   "aula": {
+    "titulo": "Depreciação com venda do bem",
+    "texto": "Na baixa de um imobilizado, o resultado é a diferença entre o **valor recebido** e o **valor contábil** do bem na data da venda.",
+    "exemplos": [],
+    "atencao": "O preço de compra original não serve de base direta para medir ganho ou perda."
+   },
+   "dica": "Descubra primeiro quanto o bem vale na contabilidade depois de 4 anos.",
+   "dicaBolso": "Ganho = preço de venda menos valor contábil.",
+   "fonte": "CPC 27, Ativo Imobilizado",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Um ativo tem valor contábil de R$ 100.000, valor justo líquido de despesas de venda de R$ 82.000 e valor em uso de R$ 90.000. A perda por desvalorização a reconhecer é de:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "R$ 10.000."
+    },
+    {
+     "letra": "B",
+     "texto": "R$ 8.000."
+    },
+    {
+     "letra": "C",
+     "texto": "R$ 28.000."
+    },
+    {
+     "letra": "D",
+     "texto": "R$ 0,00."
+    },
+    {
+     "letra": "E",
+     "texto": "R$ 18.000."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "O valor recuperável é o maior entre o valor justo líquido de venda e o valor em uso, ou seja, 90.000. A perda é 100.000 − 90.000 = 10.000. Quem usa o menor dos dois chega a 18.000.",
+   "aula": {
+    "titulo": "Teste de recuperabilidade",
+    "texto": "O **impairment** garante que nenhum ativo fique registrado por mais do que se pode recuperar, seja **vendendo**, seja **usando** o bem.",
+    "exemplos": [],
+    "atencao": "Supõe-se que a empresa escolherá a alternativa mais vantajosa."
+   },
+   "dica": "Entre vender e continuar usando, qual opção traz mais?",
+   "dicaBolso": "Recuperável = o maior entre venda líquida e uso.",
+   "fonte": "CPC 01 (R1), Redução ao Valor Recuperável",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Uma empresa investiu durante anos em propaganda e tornou sua marca famosa. Segundo o CPC 04, essa marca gerada internamente:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "é registrada como ativo imobilizado em andamento."
+    },
+    {
+     "letra": "B",
+     "texto": "não é reconhecida como ativo intangível."
+    },
+    {
+     "letra": "C",
+     "texto": "é reconhecida pela soma dos gastos com propaganda."
+    },
+    {
+     "letra": "D",
+     "texto": "é reconhecida pelo valor de mercado estimado."
+    },
+    {
+     "letra": "E",
+     "texto": "é registrada como receita diferida no passivo."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "O CPC 04 proíbe reconhecer marcas geradas internamente, porque seus gastos não se separam do custo de desenvolver o negócio como um todo. A propaganda é despesa quando incorrida. Se a marca fosse comprada de terceiro, teria custo identificável.",
+   "aula": {
+    "titulo": "Marca gerada internamente",
+    "texto": "Para entrar no ativo, um intangível precisa ser **identificável**, **controlado** e ter **custo medido com confiabilidade**. Comprar de terceiros facilita cumprir esse último requisito.",
+    "exemplos": [],
+    "atencao": "Valer muito no mercado não basta para aparecer no balanço."
+   },
+   "dica": "Como separar o custo da marca do custo do negócio inteiro?",
+   "dicaBolso": "Marca própria fora do balanço; marca comprada, dentro.",
+   "fonte": "CPC 04 (R1), Ativo Intangível",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "O setor jurídico avaliou três processos contra a empresa: A, perda provável de R$ 40.000; B, perda possível de R$ 25.000; e C, perda remota de R$ 10.000. Havendo estimativa confiável, a provisão a reconhecer é de:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "R$ 40.000."
+    },
+    {
+     "letra": "B",
+     "texto": "R$ 25.000."
+    },
+    {
+     "letra": "C",
+     "texto": "R$ 50.000."
+    },
+    {
+     "letra": "D",
+     "texto": "R$ 65.000."
+    },
+    {
+     "letra": "E",
+     "texto": "R$ 75.000."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "Só a perda provável gera provisão, portanto 40.000. A perda possível é divulgada em nota explicativa como passivo contingente, e a remota não exige registro nem divulgação. Somar os processos contraria o CPC 25.",
+   "aula": {
+    "titulo": "Provisão para ação judicial",
+    "texto": "O CPC 25 gradua o risco em três níveis, e cada nível tem um **tratamento** próprio. O **julgamento** é feito com a melhor informação disponível na data do balanço.",
+    "exemplos": [],
+    "macete": "Provável registra, possível explica, remota cala."
+   },
+   "dica": "Apenas um dos três níveis de risco entra no passivo.",
+   "dicaBolso": "Só a perda provável vira provisão.",
+   "fonte": "CPC 25, Provisões, Passivos Contingentes e Ativos Contingentes",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Uma empresa move ação judicial e tem probabilidade alta, mas ainda não praticamente certa, de ganhar R$ 300.000. Quanto a esse possível ganho, ela deve:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "reconhecer o ativo e a receita pelo valor pedido."
+    },
+    {
+     "letra": "B",
+     "texto": "registrar o valor como redução das provisões."
+    },
+    {
+     "letra": "C",
+     "texto": "divulgar em nota explicativa, sem reconhecer o ativo."
+    },
+    {
+     "letra": "D",
+     "texto": "omitir qualquer informação até o dinheiro entrar."
+    },
+    {
+     "letra": "E",
+     "texto": "reconhecer metade do valor como receita diferida."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "O ativo contingente não é reconhecido, e, quando a entrada de benefícios é provável, deve ser divulgado. O ativo só é registrado quando o ganho se torna praticamente certo, porque então deixa de ser contingente. Não há regra de reconhecer metade.",
+   "aula": {
+    "titulo": "Ativo contingente",
+    "texto": "As normas exigem **mais certeza para ganhos** do que para perdas no tema das contingências. Assim, o resultado não é inflado com valores que podem nunca chegar.",
+    "exemplos": [],
+    "atencao": "Compare: perda provável é registrada, mas ganho provável só é divulgado."
+   },
+   "dica": "O leitor precisa saber, mas o balanço ainda não pode contar com o valor.",
+   "dicaBolso": "Ganho provável: só nota explicativa.",
+   "fonte": "CPC 25, Provisões, Passivos Contingentes e Ativos Contingentes",
+   "dificuldade": 3
+  },
+  {
+   "enunciado": "Segundo o CPC 47, a receita deve ser reconhecida quando a entidade:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "recebe o pagamento, ainda que o produto não tenha sido entregue ao cliente."
+    },
+    {
+     "letra": "B",
+     "texto": "registra o pedido no sistema e separa o produto no próprio depósito."
+    },
+    {
+     "letra": "C",
+     "texto": "assina o contrato com o cliente, mesmo antes de qualquer entrega ou serviço."
+    },
+    {
+     "letra": "D",
+     "texto": "emite a proposta comercial com o preço e o prazo de entrega definidos."
+    },
+    {
+     "letra": "E",
+     "texto": "satisfaz a obrigação de desempenho ao transferir o controle do bem ou serviço."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "O ponto central é a transferência do controle ao cliente, o que satisfaz a obrigação de desempenho. Assinatura, proposta e separação de produto não transferem nada, e dinheiro recebido antes da entrega é passivo de contrato.",
+   "aula": {
+    "titulo": "Reconhecimento de receita",
+    "texto": "O CPC 47 usa **cinco etapas**: identificar o contrato, identificar as obrigações, determinar o preço, **alocar** o preço e reconhecer a receita em cada obrigação cumprida.",
+    "exemplos": [],
+    "atencao": "A transferência pode ocorrer em um momento específico ou ao longo do tempo."
+   },
+   "dica": "A empresa precisa ter cumprido a sua parte no contrato.",
+   "dicaBolso": "Receita nasce quando o cliente passa a ter o controle.",
+   "fonte": "CPC 47, Receita de Contrato com Cliente",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Na Demonstração dos Fluxos de Caixa, o recebimento de clientes por vendas de mercadorias é classificado nas atividades:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "extraordinárias."
+    },
+    {
+     "letra": "B",
+     "texto": "de investimento."
+    },
+    {
+     "letra": "C",
+     "texto": "não monetárias."
+    },
+    {
+     "letra": "D",
+     "texto": "operacionais."
+    },
+    {
+     "letra": "E",
+     "texto": "de financiamento."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "O recebimento pela atividade principal é fluxo operacional. Investimento trata da compra e venda de ativos de longo prazo, e financiamento, de empréstimos e aportes dos sócios. Os outros dois não são grupos da demonstração.",
+   "aula": {
+    "titulo": "Atividades da DFC",
+    "texto": "A classificação mostra **de onde vem o dinheiro**: do próprio negócio, da venda de bens duradouros ou de **sócios e credores**. Um negócio saudável costuma gerar caixa na primeira dessas origens.",
+    "exemplos": [],
+    "atencao": "Transações sem dinheiro, como trocar dívida por ações, ficam fora da demonstração."
+   },
+   "dica": "É o dinheiro da atividade principal da empresa.",
+   "dicaBolso": "Recebeu de cliente: fluxo operacional.",
+   "fonte": "CPC 03 (R2), Demonstração dos Fluxos de Caixa",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Uma empresa teve lucro líquido de R$ 50.000, depreciação de R$ 8.000, aumento de clientes a receber de R$ 12.000 e aumento de fornecedores de R$ 5.000. Pelo método indireto, o caixa gerado nas atividades operacionais foi de:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "R$ 51.000."
+    },
+    {
+     "letra": "B",
+     "texto": "R$ 65.000."
+    },
+    {
+     "letra": "C",
+     "texto": "R$ 35.000."
+    },
+    {
+     "letra": "D",
+     "texto": "R$ 59.000."
+    },
+    {
+     "letra": "E",
+     "texto": "R$ 75.000."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "Parte-se do lucro, soma-se a despesa que não consumiu caixa (8.000), subtrai-se o aumento de clientes (12.000) e soma-se o aumento de fornecedores (5.000): 50.000 + 8.000 − 12.000 + 5.000 = 51.000.",
+   "aula": {
+    "titulo": "Método indireto",
+    "texto": "No **método indireto**, o lucro é ajustado pelo que **não passou pelo caixa** e pela variação das contas operacionais. Vender mais a prazo consome caixa, e comprar mais a prazo o poupa.",
+    "exemplos": [],
+    "atencao": "Depreciação não gera dinheiro: ela apenas é devolvida ao lucro porque não houve saída."
+   },
+   "dica": "Aumento de ativo operacional prende dinheiro; aumento de passivo libera.",
+   "dicaBolso": "Ativo sobe, caixa desce; passivo sobe, caixa sobe.",
+   "fonte": "CPC 03 (R2), Demonstração dos Fluxos de Caixa",
+   "dificuldade": 3
+  },
+  {
+   "enunciado": "O livro que registra os fatos contábeis em ordem cronológica, dia a dia, é o:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Registro de inventário."
+    },
+    {
+     "letra": "B",
+     "texto": "Caixa."
+    },
+    {
+     "letra": "C",
+     "texto": "Balancete."
+    },
+    {
+     "letra": "D",
+     "texto": "Razão."
+    },
+    {
+     "letra": "E",
+     "texto": "Diário."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "O Diário é o livro cronológico e obrigatório. O Razão organiza os mesmos fatos por conta, o livro Caixa controla só o dinheiro, o registro de inventário lista os estoques e o balancete é um demonstrativo de saldos, não um livro.",
+   "aula": {
+    "titulo": "Livros contábeis",
+    "texto": "Os mesmos fatos podem ser vistos de duas maneiras: **pela data** em que ocorreram ou **pela conta** que movimentaram. Cada livro principal atende a uma dessas visões.",
+    "exemplos": [],
+    "atencao": "Na escrituração digital, os livros são entregues em arquivo eletrônico, mas a função é a mesma."
+   },
+   "dica": "O nome lembra algo feito todos os dias.",
+   "dicaBolso": "Diário: por data. Razão: por conta.",
+   "fonte": "CFC, ITG 2000 (R1)",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "O balancete de verificação tem como principal finalidade:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "registrar os fatos contábeis em ordem cronológica."
+    },
+    {
+     "letra": "B",
+     "texto": "apurar o valor de mercado da empresa na data do balanço."
+    },
+    {
+     "letra": "C",
+     "texto": "comprovar que todos os lançamentos usaram a conta certa."
+    },
+    {
+     "letra": "D",
+     "texto": "conferir se a soma dos saldos devedores é igual à dos credores."
+    },
+    {
+     "letra": "E",
+     "texto": "substituir o balanço patrimonial nas pequenas empresas."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "O balancete lista as contas do Razão e testa a igualdade entre saldos devedores e credores. Ele não revela todos os erros: um lançamento em conta errada, com valor certo, mantém a igualdade. O registro cronológico é do Diário.",
+   "aula": {
+    "titulo": "Balancete de verificação",
+    "texto": "A igualdade dos totais decorre das **partidas dobradas**. Por isso, quando os totais não batem, há erro certo. Quando batem, ainda pode haver **erro escondido**.",
+    "exemplos": [],
+    "atencao": "Balancete fechado não garante escrituração correta."
+   },
+   "dica": "Que igualdade o método das partidas dobradas exige?",
+   "dicaBolso": "Balancete testa a igualdade, não a exatidão das contas.",
+   "fonte": "CFC, ITG 2000 (R1)",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Um lançamento correto nas contas foi feito por R$ 1.500 quando o valor certo era R$ 5.100. A forma indicada para retificar é:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "estornar R$ 3.600 do lançamento original."
+    },
+    {
+     "letra": "B",
+     "texto": "apagar o registro original e refazer a página."
+    },
+    {
+     "letra": "C",
+     "texto": "complementar o lançamento com mais R$ 3.600."
+    },
+    {
+     "letra": "D",
+     "texto": "corrigir o saldo somente no balanço anual."
+    },
+    {
+     "letra": "E",
+     "texto": "transferir R$ 1.500 para outra conta do ativo."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "O valor registrado ficou menor que o devido, então se complementa a diferença: 5.100 − 1.500 = 3.600. O estorno anula valores, o que aumentaria o erro, a transferência corrige conta errada, e rasurar ou apagar registros não é permitido.",
+   "aula": {
+    "titulo": "Retificação de lançamentos",
+    "texto": "A norma prevê **três formas** de corrigir: **estorno**, que anula; **transferência**, que muda de conta; e **complementação**, que acerta a diferença de valor. O histórico deve explicar o motivo.",
+    "exemplos": [],
+    "macete": "ETC: Estorno, Transferência e Complementação."
+   },
+   "dica": "Faltou ou sobrou valor no registro original?",
+   "dicaBolso": "Lançou a menos: complementa a diferença.",
+   "fonte": "CFC, ITG 2000 (R1)",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "NÃO integra o conjunto completo de demonstrações contábeis previsto no CPC 26:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "as notas explicativas às demonstrações."
+    },
+    {
+     "letra": "B",
+     "texto": "o balancete mensal de verificação."
+    },
+    {
+     "letra": "C",
+     "texto": "a demonstração dos fluxos de caixa do período."
+    },
+    {
+     "letra": "D",
+     "texto": "a demonstração do resultado do período."
+    },
+    {
+     "letra": "E",
+     "texto": "o balanço patrimonial ao final do período."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "O balancete é um instrumento interno de conferência. O CPC 26 inclui balanço, demonstração do resultado, do resultado abrangente, das mutações do patrimônio líquido, dos fluxos de caixa, do valor adicionado quando exigida, e as notas.",
+   "aula": {
+    "titulo": "Conjunto completo de demonstrações",
+    "texto": "As demonstrações publicadas atendem **usuários externos**, como investidores e credores. Já os relatórios internos ajudam a equipe contábil a **conferir e gerir**.",
+    "exemplos": [],
+    "atencao": "A Demonstração do Valor Adicionado é obrigatória apenas para quem a lei ou o regulador exige, como as companhias abertas."
+   },
+   "dica": "Uma das peças serve para conferência interna.",
+   "dicaBolso": "Balancete é conferência interna, não demonstração.",
+   "fonte": "CPC 26 (R1), Apresentação das Demonstrações Contábeis",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Pela Lei nº 6.404/1976, a companhia fechada fica dispensada de elaborar a Demonstração dos Fluxos de Caixa quando, na data do balanço, seu patrimônio líquido for inferior a:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "R$ 78 milhões."
+    },
+    {
+     "letra": "B",
+     "texto": "R$ 10 milhões."
+    },
+    {
+     "letra": "C",
+     "texto": "R$ 5 milhões."
+    },
+    {
+     "letra": "D",
+     "texto": "R$ 500 mil."
+    },
+    {
+     "letra": "E",
+     "texto": "R$ 2 milhões."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "O §6º do art. 176 fixa o limite em R$ 2 milhões de patrimônio líquido, válido para companhias fechadas. O valor de R$ 78 milhões é usado em outro tema da lei, a publicação simplificada de companhias fechadas de menor receita.",
+   "aula": {
+    "titulo": "Dispensa da DFC",
+    "texto": "A lei societária dá **tratamento mais simples** a companhias fechadas e pequenas, porque há menos investidores externos dependendo da informação.",
+    "exemplos": [],
+    "atencao": "A dispensa da lei não afasta o que normas contábeis específicas possam exigir da entidade."
+   },
+   "dica": "O critério é o patrimônio líquido, e o valor é pequeno para uma companhia.",
+   "dicaBolso": "Fechada com PL abaixo de 2 milhões: sem DFC obrigatória.",
+   "fonte": "Lei nº 6.404/1976, art. 176, §6º (planalto.gov.br)",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "A empresa Alfa possui 30% do capital votante da Beta, com influência significativa. Beta lucrou R$ 200.000 no ano e distribuiu R$ 50.000 em dividendos. No resultado de Alfa, a equivalência patrimonial gera:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "receita de R$ 200.000."
+    },
+    {
+     "letra": "B",
+     "texto": "receita de R$ 60.000."
+    },
+    {
+     "letra": "C",
+     "texto": "receita de R$ 15.000."
+    },
+    {
+     "letra": "D",
+     "texto": "receita de R$ 45.000."
+    },
+    {
+     "letra": "E",
+     "texto": "receita de R$ 75.000."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "Alfa reconhece a sua parte no lucro: 30% de 200.000 = 60.000. Os dividendos (15.000) não são receita nesse método, pois reduzem o valor do investimento. O valor de 45.000 é a variação líquida da conta de investimento, e não o resultado.",
+   "aula": {
+    "titulo": "Equivalência patrimonial",
+    "texto": "No método da **equivalência patrimonial**, o investimento acompanha a variação do patrimônio líquido da investida. Dividendo recebido é só a **troca** de investimento por caixa.",
+    "exemplos": [],
+    "atencao": "Presume-se influência significativa com 20% ou mais do poder de voto."
+   },
+   "dica": "O que importa para o resultado é o lucro da investida, não o que ela pagou.",
+   "dicaBolso": "MEP: receita é a parte no lucro; dividendo baixa o investimento.",
+   "fonte": "Lei nº 6.404/1976, art. 248 (planalto.gov.br); CPC 18 (R2)",
+   "dificuldade": 3
+  },
+  {
+   "enunciado": "O estatuto de uma companhia é omisso sobre dividendos. No exercício, houve lucro líquido de R$ 500.000, com R$ 25.000 destinados à reserva legal e sem outros ajustes. O dividendo obrigatório é de:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "R$ 237.500."
+    },
+    {
+     "letra": "B",
+     "texto": "R$ 250.000."
+    },
+    {
+     "letra": "C",
+     "texto": "R$ 118.750."
+    },
+    {
+     "letra": "D",
+     "texto": "R$ 125.000."
+    },
+    {
+     "letra": "E",
+     "texto": "R$ 475.000."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "Com estatuto omisso, o dividendo é metade do lucro ajustado: (500.000 − 25.000) ÷ 2 = 237.500. O percentual de 25%, que leva a 118.750, é o mínimo para quando a assembleia altera um estatuto omisso, e não a regra automática.",
+   "aula": {
+    "titulo": "Dividendo obrigatório",
+    "texto": "O **dividendo obrigatório** protege o acionista minoritário. Primeiro se ajusta o lucro com as **reservas** previstas em lei e só depois se aplica o percentual.",
+    "exemplos": [],
+    "atencao": "Os 25% aparecem na lei em outra situação, a de mudança do estatuto omisso."
+   },
+   "dica": "Tire a reserva legal antes de calcular e veja o que a lei prevê para o silêncio do estatuto.",
+   "dicaBolso": "Estatuto omisso: 50% do lucro ajustado.",
+   "fonte": "Lei nº 6.404/1976, art. 202 (planalto.gov.br)",
+   "dificuldade": 3
+  },
+  {
+   "enunciado": "Uma empresa tem ativo circulante de R$ 240.000, dos quais R$ 90.000 são estoques, e passivo circulante de R$ 120.000. Os índices de liquidez corrente e seca são, respectivamente:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "2,00 e 0,75."
+    },
+    {
+     "letra": "B",
+     "texto": "1,25 e 2,00."
+    },
+    {
+     "letra": "C",
+     "texto": "2,00 e 2,75."
+    },
+    {
+     "letra": "D",
+     "texto": "2,00 e 1,25."
+    },
+    {
+     "letra": "E",
+     "texto": "0,50 e 0,80."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "Corrente: 240.000 ÷ 120.000 = 2,00. Seca, que exclui os estoques: 150.000 ÷ 120.000 = 1,25. O valor 0,75 é a relação entre estoques e passivo circulante, e 0,50 inverte a divisão.",
+   "aula": {
+    "titulo": "Liquidez corrente",
+    "texto": "Os índices de **liquidez** medem quantos reais há para cada real de dívida. A versão **seca** é mais rigorosa, pois não conta com a venda das mercadorias.",
+    "exemplos": [],
+    "atencao": "Liquidez alta não significa lucro alto."
+   },
+   "dica": "Na segunda conta, retire as mercadorias do ativo.",
+   "dicaBolso": "Seca = corrente sem os estoques.",
+   "fonte": "Doutrina de análise das demonstrações contábeis",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Se o ativo circulante de uma entidade é menor que o passivo circulante, então:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "o índice de liquidez corrente é maior que 1."
+    },
+    {
+     "letra": "B",
+     "texto": "o ativo total é menor que o passivo total."
+    },
+    {
+     "letra": "C",
+     "texto": "o capital circulante líquido é negativo."
+    },
+    {
+     "letra": "D",
+     "texto": "o resultado do exercício é obrigatoriamente prejuízo."
+    },
+    {
+     "letra": "E",
+     "texto": "o patrimônio líquido é obrigatoriamente negativo."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "O capital circulante líquido é a diferença entre ativo e passivo circulantes, e portanto fica negativo. A liquidez corrente fica menor que 1. A empresa pode ter muito imobilizado e, assim, patrimônio líquido positivo, e pode até ter lucro.",
+   "aula": {
+    "titulo": "Capital circulante líquido",
+    "texto": "O **capital circulante líquido** mostra a folga de **curto prazo**. Ele usa só uma parte do balanço, por isso não permite concluir, sozinho, sobre o conjunto do patrimônio.",
+    "exemplos": [],
+    "atencao": "Falta de folga no curto prazo não é o mesmo que insolvência."
+   },
+   "dica": "Só compare os dois grupos citados, sem concluir sobre o resto.",
+   "dicaBolso": "CCL = ativo circulante menos passivo circulante.",
+   "fonte": "Doutrina de análise das demonstrações contábeis",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Pela Estrutura Conceitual, as características qualitativas fundamentais da informação financeira útil são:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "comparabilidade e verificabilidade."
+    },
+    {
+     "letra": "B",
+     "texto": "relevância e representação fidedigna."
+    },
+    {
+     "letra": "C",
+     "texto": "confidencialidade e objetividade."
+    },
+    {
+     "letra": "D",
+     "texto": "tempestividade e compreensibilidade."
+    },
+    {
+     "letra": "E",
+     "texto": "prudência e materialidade exata."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "O CPC 00 aponta duas características fundamentais: relevância e representação fidedigna. Comparabilidade, verificabilidade, tempestividade e compreensibilidade são características de melhoria. Confidencialidade e objetividade são deveres éticos do profissional.",
+   "aula": {
+    "titulo": "Características fundamentais",
+    "texto": "Uma informação útil precisa **fazer diferença na decisão** e **retratar o fato como ele é**. As características de **melhoria** aumentam essa utilidade, mas não salvam uma informação irrelevante ou falsa.",
+    "exemplos": [],
+    "macete": "Melhoria: Com-Ve-Te-Com."
+   },
+   "dica": "Uma diz respeito à decisão, a outra à fidelidade do retrato.",
+   "dicaBolso": "Fundamentais: relevante e fiel.",
+   "fonte": "CPC 00 (R2), Estrutura Conceitual",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Após novo laudo técnico, a empresa aumentou a vida útil estimada de suas máquinas de 10 para 14 anos. Essa alteração deve ser tratada como mudança de:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "política contábil, com reapresentação dos anos anteriores."
+    },
+    {
+     "letra": "B",
+     "texto": "estimativa contábil, com ajuste retroativo dos balanços antigos."
+    },
+    {
+     "letra": "C",
+     "texto": "erro de períodos anteriores, com ajuste no patrimônio líquido."
+    },
+    {
+     "letra": "D",
+     "texto": "estimativa contábil, com efeito do período atual em diante."
+    },
+    {
+     "letra": "E",
+     "texto": "política contábil, com efeito lançado só em nota explicativa."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "Vida útil é estimativa, e a revisão com base em informação nova é aplicada de forma prospectiva. Não houve erro, pois a estimativa antiga usava os dados da época. A reapresentação retroativa vale, em regra, para mudança de política e para erros.",
+   "aula": {
+    "titulo": "Estimativa x política",
+    "texto": "O CPC 23 separa três casos: **mudar a regra** adotada, **rever uma previsão** e **consertar um engano**. Cada um tem reflexo diferente nos anos anteriores.",
+    "exemplos": [],
+    "atencao": "Uma estimativa que se mostra diferente depois não vira erro por isso."
+   },
+   "dica": "Surgiu informação nova ou alguém errou no passado?",
+   "dicaBolso": "Estimativa nova olha para a frente.",
+   "fonte": "CPC 23, Políticas Contábeis, Mudança de Estimativa e Retificação de Erro",
+   "dificuldade": 3
+  },
+  {
+   "enunciado": "No encerramento do exercício, uma empresa tinha os saldos: receita de vendas, R$ 80.000; CMV, R$ 35.000; despesas administrativas, R$ 18.000; receitas financeiras, R$ 3.000; despesas financeiras, R$ 5.000; e dividendos a pagar, R$ 6.000. Sem considerar tributos, o resultado do exercício foi de:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "R$ 25.000."
+    },
+    {
+     "letra": "B",
+     "texto": "R$ 19.000."
+    },
+    {
+     "letra": "C",
+     "texto": "R$ 27.000."
+    },
+    {
+     "letra": "D",
+     "texto": "R$ 45.000."
+    },
+    {
+     "letra": "E",
+     "texto": "R$ 22.000."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "Receitas: 80.000 + 3.000 = 83.000. Custos e despesas: 35.000 + 18.000 + 5.000 = 58.000. Resultado: 25.000. Dividendos a pagar são passivo e destinação do lucro, não despesa, e descontá-los leva a 19.000.",
+   "aula": {
+    "titulo": "Apuração do resultado",
+    "texto": "No encerramento, só as contas de **resultado** são zeradas e levadas à apuração. As contas **patrimoniais** continuam com saldo no exercício seguinte.",
+    "exemplos": [],
+    "atencao": "Distribuir lucro aos sócios não diminui o lucro apurado."
+   },
+   "dica": "Uma das contas citadas é patrimonial. Deixe-a de fora.",
+   "dicaBolso": "Dividendo destina o lucro; não é despesa.",
+   "fonte": "CFC, ITG 2000 (R1); Lei nº 6.404/1976, art. 187 (planalto.gov.br)",
+   "dificuldade": 3
+  },
+  {
+   "enunciado": "Uma empresa vendeu uma máquina por R$ 121.000, para receber em parcela única após dois anos, com juros embutidos de 10% ao ano. A receita de venda a reconhecer na data da operação é de:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "R$ 96.800."
+    },
+    {
+     "letra": "B",
+     "texto": "R$ 110.000."
+    },
+    {
+     "letra": "C",
+     "texto": "R$ 100.000."
+    },
+    {
+     "letra": "D",
+     "texto": "R$ 121.000."
+    },
+    {
+     "letra": "E",
+     "texto": "R$ 60.500."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "O valor presente é 121.000 ÷ 1,10 ÷ 1,10 = 100.000, que é a receita da venda. Os 21.000 restantes são juros, reconhecidos como receita financeira ao longo dos dois anos. Dividir só uma vez leva a 110.000.",
+   "aula": {
+    "titulo": "Ajuste a valor presente",
+    "texto": "O **ajuste a valor presente** separa o preço do produto do **preço do tempo**. Operações de longo prazo sempre são ajustadas, e as de curto prazo, quando o efeito é relevante.",
+    "exemplos": [],
+    "atencao": "A receita financeira surge aos poucos, com a passagem do tempo."
+   },
+   "dica": "Retire os juros de um ano e depois os do outro.",
+   "dicaBolso": "Venda a longo prazo: receita pelo valor presente.",
+   "fonte": "CPC 12, Ajuste a Valor Presente; Lei nº 6.404/1976, arts. 183 e 184 (planalto.gov.br)",
+   "dificuldade": 3
+  },
+  {
+   "enunciado": "Assinale a situação que NÃO gera lançamento contábil no patrimônio, por ser apenas um ato administrativo.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Incêndio que destruiu parte do estoque de mercadorias."
+    },
+    {
+     "letra": "B",
+     "texto": "Pagamento de salário em atraso aos empregados."
+    },
+    {
+     "letra": "C",
+     "texto": "Compra de material de escritório com pagamento a prazo."
+    },
+    {
+     "letra": "D",
+     "texto": "Recebimento de duplicata vencida de um cliente."
+    },
+    {
+     "letra": "E",
+     "texto": "Assinatura de contrato de fornecimento ainda não executado."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "A assinatura, sozinha, não muda bens, direitos nem obrigações registrados. O pagamento, o recebimento, a compra a prazo e a perda por incêndio alteram o patrimônio, mesmo quando o evento não depende da vontade da empresa.",
+   "aula": {
+    "titulo": "Atos e fatos administrativos",
+    "texto": "O **fato contábil** altera o patrimônio, em quantidade ou em composição. O **ato** é uma decisão que pode ter reflexo no futuro e, se for relevante, é acompanhado em contas de **compensação** ou em nota.",
+    "exemplos": [],
+    "atencao": "Um evento involuntário também pode ser fato contábil."
+   },
+   "dica": "Em qual situação nada entrou, nada saiu e nada passou a ser devido?",
+   "dicaBolso": "Ato é decisão; fato muda o patrimônio.",
+   "fonte": "Doutrina contábil; CFC, ITG 2000 (R1)",
+   "dificuldade": 1
+  }
+ ]
+}

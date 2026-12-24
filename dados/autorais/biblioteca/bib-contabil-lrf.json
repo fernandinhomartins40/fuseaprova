@@ -1,0 +1,1341 @@
+{
+ "assunto": "bib-contabil-lrf",
+ "nome": "Lei de Responsabilidade Fiscal (LC 101/2000)",
+ "cargos": "todos",
+ "status": "rascunho",
+ "origem": "autoral",
+ "questoes": [
+  {
+   "enunciado": "Pela Lei de Responsabilidade Fiscal, a despesa total com pessoal dos Municípios não pode exceder, em cada período de apuração, o seguinte percentual da receita corrente líquida:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "6%."
+    },
+    {
+     "letra": "B",
+     "texto": "50%."
+    },
+    {
+     "letra": "C",
+     "texto": "49%."
+    },
+    {
+     "letra": "D",
+     "texto": "60%."
+    },
+    {
+     "letra": "E",
+     "texto": "54%."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "O art. 19 fixa 50% para a União e 60% para Estados e Municípios. Os 54% e os 6% são as fatias do Executivo e do Legislativo municipal dentro dos 60%, e 49% é a parte do Executivo estadual.",
+   "aula": {
+    "titulo": "Limite global de pessoal",
+    "texto": "A LRF limita o gasto com pessoal em **percentual da receita corrente líquida (RCL)**. O limite global de cada esfera é dividido depois entre os **Poderes e órgãos** pelo art. 20.",
+    "exemplos": [],
+    "macete": "União 50; Estados e Municípios 60."
+   },
+   "dica": "Para Estados e Municípios o percentual global é o mesmo.",
+   "dicaBolso": "Município: até 60% da RCL com pessoal.",
+   "fonte": "Lei Complementar nº 101/2000, art. 19, III (planalto.gov.br)",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Na esfera municipal, o limite de despesa com pessoal é repartido da seguinte forma:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "6% para o Legislativo e 49% para o Executivo, com os outros 5% reservados ao Judiciário local."
+    },
+    {
+     "letra": "B",
+     "texto": "6% para o Legislativo e 60% para o Executivo, somando 66% da receita."
+    },
+    {
+     "letra": "C",
+     "texto": "10% para o Legislativo e 50% para o Executivo, sem considerar o Tribunal de Contas."
+    },
+    {
+     "letra": "D",
+     "texto": "3% para o Legislativo, 3% para o Tribunal de Contas do Estado e 54% para o Executivo municipal."
+    },
+    {
+     "letra": "E",
+     "texto": "6% para o Legislativo, incluído o Tribunal de Contas municipal, se houver, e 54% para o Executivo."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "O art. 20, III, dá 6% ao Legislativo, incluído o Tribunal de Contas do Município quando houver, e 54% ao Executivo, somando os 60%. Município não tem Judiciário, e a soma não pode passar do limite global.",
+   "aula": {
+    "titulo": "Repartição no Município",
+    "texto": "A soma das partes sempre fecha no **limite global**. Nos Estados, a divisão inclui Judiciário e Ministério Público, mas no Município há só **dois Poderes**.",
+    "exemplos": [],
+    "macete": "54 + 6 = 60."
+   },
+   "dica": "A soma das duas partes tem de dar o limite global municipal.",
+   "dicaBolso": "Município: Executivo 54%, Legislativo 6%.",
+   "fonte": "Lei Complementar nº 101/2000, art. 20, III (planalto.gov.br)",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "A despesa total com pessoal é apurada somando-se a realizada:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "nos seis meses do semestre de referência, pelo regime de competência."
+    },
+    {
+     "letra": "B",
+     "texto": "no exercício anterior inteiro, corrigida pelo índice oficial de inflação."
+    },
+    {
+     "letra": "C",
+     "texto": "no mês em referência e nos onze meses imediatamente anteriores, pelo regime de competência."
+    },
+    {
+     "letra": "D",
+     "texto": "de janeiro a dezembro do exercício financeiro, pelo regime de caixa."
+    },
+    {
+     "letra": "E",
+     "texto": "no quadrimestre de referência, multiplicada por três."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "O §2º do art. 18 manda somar o mês de referência e os onze anteriores, adotando o regime de competência. Não é o ano civil nem um quadrimestre multiplicado, e não se usa o exercício anterior corrigido.",
+   "aula": {
+    "titulo": "Período de apuração",
+    "texto": "A apuração em **doze meses móveis** evita distorções do calendário, como o décimo terceiro concentrado em dezembro. A cada nova verificação a janela anda para a frente.",
+    "exemplos": [],
+    "atencao": "A verificação é quadrimestral, mas o período somado é sempre de doze meses."
+   },
+   "dica": "Pense em uma janela de doze meses que vai andando.",
+   "dicaBolso": "Pessoal: mês de referência mais onze anteriores, por competência.",
+   "fonte": "Lei Complementar nº 101/2000, art. 18, §2º (planalto.gov.br)",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "O cumprimento dos limites de despesa com pessoal é verificado, em regra, ao final de cada:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "mês."
+    },
+    {
+     "letra": "B",
+     "texto": "quadrimestre."
+    },
+    {
+     "letra": "C",
+     "texto": "exercício."
+    },
+    {
+     "letra": "D",
+     "texto": "trimestre."
+    },
+    {
+     "letra": "E",
+     "texto": "bimestre."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "O art. 22 prevê a verificação ao final de cada quadrimestre. O bimestre é o período do Relatório Resumido da Execução Orçamentária, e o Município pequeno pode optar pelo semestre.",
+   "aula": {
+    "titulo": "Verificação dos limites",
+    "texto": "Os relatórios da LRF têm **ritmos diferentes**: a execução do orçamento é mostrada a cada **dois meses**, e a gestão fiscal, que inclui os limites de pessoal e dívida, a cada **quatro meses**.",
+    "exemplos": [],
+    "atencao": "Municípios com menos de 50 mil habitantes podem optar pela verificação semestral (art. 63)."
+   },
+   "dica": "É o mesmo período do Relatório de Gestão Fiscal.",
+   "dicaBolso": "Limite de pessoal: verificado a cada quadrimestre.",
+   "fonte": "Lei Complementar nº 101/2000, art. 22 (planalto.gov.br)",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Quando a despesa com pessoal ultrapassa 95% do limite, fica vedado ao Poder que houver incorrido no excesso:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "criar cargo, emprego ou função."
+    },
+    {
+     "letra": "B",
+     "texto": "pagar o décimo terceiro salário."
+    },
+    {
+     "letra": "C",
+     "texto": "repor servidor da saúde que se aposentou."
+    },
+    {
+     "letra": "D",
+     "texto": "conceder a revisão geral anual prevista na Constituição."
+    },
+    {
+     "letra": "E",
+     "texto": "pagar o adicional de férias dos servidores."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "Acima de 95% do limite, o art. 22 proíbe, entre outros, criar cargo, emprego ou função. A revisão geral anual é ressalvada, e a reposição por aposentadoria ou falecimento nas áreas de educação, saúde e segurança é permitida. Décimo terceiro e férias são direitos já devidos.",
+   "aula": {
+    "titulo": "Limite prudencial",
+    "texto": "O **limite prudencial** funciona como uma luz amarela. A lei proíbe medidas que aumentem a folha, mas preserva **direitos já adquiridos** e serviços essenciais.",
+    "exemplos": [],
+    "macete": "90 alerta, 95 trava, 100 corta."
+   },
+   "dica": "A vedação mira atos que fazem a folha crescer.",
+   "dicaBolso": "Acima de 95%: nada de criar cargo.",
+   "fonte": "Lei Complementar nº 101/2000, art. 22, parágrafo único (planalto.gov.br)",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Os Tribunais de Contas devem alertar o Poder ou órgão quando constatarem que a despesa com pessoal ultrapassou:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "80% do limite."
+    },
+    {
+     "letra": "B",
+     "texto": "50% da receita corrente líquida."
+    },
+    {
+     "letra": "C",
+     "texto": "90% do limite."
+    },
+    {
+     "letra": "D",
+     "texto": "100% do limite."
+    },
+    {
+     "letra": "E",
+     "texto": "95% do limite."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "O art. 59, §1º, II, manda alertar quando o montante da despesa com pessoal ultrapassar 90% do limite. Os 95% são o limite prudencial do art. 22, que já traz vedações, e os 100% correspondem ao excesso.",
+   "aula": {
+    "titulo": "Alerta do Tribunal de Contas",
+    "texto": "O alerta é **preventivo**: ele avisa o gestor antes que as restrições comecem. O Tribunal também alerta quando dívida, operações de crédito e garantias passam de 90% dos seus limites.",
+    "exemplos": [],
+    "macete": "Alerta 90, prudencial 95."
+   },
+   "dica": "O alerta vem antes do limite prudencial.",
+   "dicaBolso": "Tribunal alerta aos 90% do limite.",
+   "fonte": "Lei Complementar nº 101/2000, art. 59, §1º, II (planalto.gov.br)",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Ultrapassado o limite de despesa com pessoal no quadrimestre, o percentual excedente deve ser eliminado:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "nos três quadrimestres seguintes, com pelo menos 25% no primeiro."
+    },
+    {
+     "letra": "B",
+     "texto": "até o final do mandato do chefe do Poder."
+    },
+    {
+     "letra": "C",
+     "texto": "até o final do exercício, sem percentual mínimo por período."
+    },
+    {
+     "letra": "D",
+     "texto": "nos dois quadrimestres seguintes, com pelo menos um terço no primeiro."
+    },
+    {
+     "letra": "E",
+     "texto": "no quadrimestre seguinte, de uma só vez."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "O art. 23 dá dois quadrimestres, com redução de pelo menos um terço no primeiro. Três quadrimestres com 25% no primeiro é a regra de recondução da dívida consolidada (art. 31).",
+   "aula": {
+    "titulo": "Eliminação do excesso",
+    "texto": "A LRF define um **caminho de volta** ao limite. Entre as medidas previstas pela Constituição estão a redução de **cargos em comissão** e a exoneração de servidores não estáveis.",
+    "exemplos": [],
+    "atencao": "Pessoal: 2 quadrimestres e 1/3. Dívida: 3 quadrimestres e 25%."
+   },
+   "dica": "Não confunda com o prazo de recondução da dívida.",
+   "dicaBolso": "Excesso de pessoal: dois quadrimestres, um terço no primeiro.",
+   "fonte": "Lei Complementar nº 101/2000, art. 23 (planalto.gov.br)",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Se o Poder não reduzir o excesso de despesa com pessoal no prazo, enquanto perdurar o excesso ele NÃO poderá:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "receber transferências voluntárias."
+    },
+    {
+     "letra": "B",
+     "texto": "receber as transferências constitucionais do fundo de participação."
+    },
+    {
+     "letra": "C",
+     "texto": "pagar os salários dos servidores efetivos."
+    },
+    {
+     "letra": "D",
+     "texto": "arrecadar os tributos de sua competência."
+    },
+    {
+     "letra": "E",
+     "texto": "prestar serviços de saúde à população."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "O §3º do art. 23 veda receber transferências voluntárias, obter garantias e contratar operações de crédito, com ressalvas. As transferências constitucionais são obrigatórias e não podem ser cortadas por essa regra, e a lei não suspende salários, tributos nem serviços.",
+   "aula": {
+    "titulo": "Sanções pelo excesso",
+    "texto": "As sanções atingem o que é **voluntário** ou depende de **crédito**: convênios, garantias e empréstimos. O ente continua recebendo as receitas que a Constituição garante.",
+    "exemplos": [],
+    "atencao": "Fundo de participação é transferência constitucional, não voluntária."
+   },
+   "dica": "Qual dessas receitas depende da vontade de quem repassa?",
+   "dicaBolso": "Excesso não corrigido: sem transferência voluntária.",
+   "fonte": "Lei Complementar nº 101/2000, art. 23, §3º (planalto.gov.br)",
+   "dificuldade": 3
+  },
+  {
+   "enunciado": "De acordo com a LRF, é nulo de pleno direito o ato que resulte em aumento da despesa com pessoal praticado:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "no último quadrimestre do primeiro ano de mandato."
+    },
+    {
+     "letra": "B",
+     "texto": "no ano anterior ao da eleição municipal."
+    },
+    {
+     "letra": "C",
+     "texto": "nos 30 dias seguintes à publicação da lei orçamentária."
+    },
+    {
+     "letra": "D",
+     "texto": "nos 90 dias anteriores ao final do mandato do titular do Poder."
+    },
+    {
+     "letra": "E",
+     "texto": "nos 180 dias anteriores ao final do mandato do titular do Poder."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "O art. 21 considera nulo o ato que aumente a despesa com pessoal nos 180 dias anteriores ao final do mandato. A regra serve para impedir que o gestor que está saindo comprometa a folha do sucessor.",
+   "aula": {
+    "titulo": "Fim de mandato e pessoal",
+    "texto": "Além do prazo de 180 dias, a lei também anula atos de aumento cujas **parcelas sejam implementadas depois do fim do mandato**. É uma proteção para o **sucessor**.",
+    "exemplos": [],
+    "atencao": "Não confunda com o art. 42, que trata dos dois últimos quadrimestres e de obrigações sem caixa."
+   },
+   "dica": "É um período de seis meses.",
+   "dicaBolso": "Aumento de folha nos últimos 180 dias: nulo.",
+   "fonte": "Lei Complementar nº 101/2000, art. 21 (planalto.gov.br)",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Nos dois últimos quadrimestres do mandato, a LRF veda ao titular de Poder:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "pagar restos a pagar inscritos em exercícios anteriores ao do último ano do mandato."
+    },
+    {
+     "letra": "B",
+     "texto": "contrair obrigação de despesa que não possa ser paga dentro do mandato ou que deixe parcelas para o ano seguinte sem caixa."
+    },
+    {
+     "letra": "C",
+     "texto": "nomear servidores aprovados em concurso realizado nos anos anteriores ao mandato."
+    },
+    {
+     "letra": "D",
+     "texto": "realizar licitações de qualquer valor ou modalidade, salvo para concluir obras já iniciadas antes."
+    },
+    {
+     "letra": "E",
+     "texto": "empenhar qualquer despesa nova, ainda que haja dinheiro em caixa suficiente para o pagamento integral."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "O art. 42 não proíbe toda despesa: proíbe a obrigação que não puder ser paga no mandato ou que deixe parcelas para o ano seguinte sem caixa. Havendo dinheiro, a despesa é possível, e licitar ou pagar restos a pagar não é vedado.",
+   "aula": {
+    "titulo": "Obrigações no fim do mandato",
+    "texto": "Os **dois últimos quadrimestres** vão de maio a dezembro do último ano. A ideia é que o gestor **não deixe contas sem dinheiro** para quem vier depois.",
+    "exemplos": [],
+    "atencao": "Para o cálculo, consideram-se os encargos e despesas compromissadas a pagar até o fim do exercício."
+   },
+   "dica": "O problema é deixar a conta sem dinheiro para o próximo gestor.",
+   "dicaBolso": "Último ano: obrigação nova só com caixa para pagar.",
+   "fonte": "Lei Complementar nº 101/2000, art. 42 (planalto.gov.br)",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "O Relatório Resumido da Execução Orçamentária deve ser publicado:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "até quinze dias após o encerramento de cada mês."
+    },
+    {
+     "letra": "B",
+     "texto": "até trinta dias após o encerramento de cada semestre."
+    },
+    {
+     "letra": "C",
+     "texto": "até sessenta dias após o encerramento de cada quadrimestre."
+    },
+    {
+     "letra": "D",
+     "texto": "até trinta dias após o encerramento de cada bimestre."
+    },
+    {
+     "letra": "E",
+     "texto": "até o dia 30 de abril do exercício seguinte."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "A Constituição (art. 165, §3º) e o art. 52 da LRF fixam a publicação até trinta dias após cada bimestre. O quadrimestre é o período do Relatório de Gestão Fiscal, e 30 de abril não é prazo do RREO.",
+   "aula": {
+    "titulo": "RREO",
+    "texto": "O **RREO** mostra como o orçamento está sendo executado: receitas arrecadadas, despesas empenhadas, liquidadas e pagas. Ele é publicado pelo **Poder Executivo** e abrange todos os Poderes.",
+    "exemplos": [],
+    "macete": "RREO: R de resumido, B de bimestre."
+   },
+   "dica": "É o relatório mais frequente da LRF.",
+   "dicaBolso": "RREO: 30 dias após cada bimestre.",
+   "fonte": "Lei Complementar nº 101/2000, art. 52; Constituição Federal, art. 165, §3º (planalto.gov.br)",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "O Relatório de Gestão Fiscal é emitido:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "ao final de cada bimestre, apenas pelo chefe do Executivo, e publicado em até sessenta dias."
+    },
+    {
+     "letra": "B",
+     "texto": "ao final de cada mês, pelo contador do ente, e publicado em até dez dias."
+    },
+    {
+     "letra": "C",
+     "texto": "ao final de cada quadrimestre, pelos titulares dos Poderes e órgãos, e publicado até trinta dias após o período."
+    },
+    {
+     "letra": "D",
+     "texto": "uma vez por ano, junto com a prestação de contas, e publicado até 30 de junho."
+    },
+    {
+     "letra": "E",
+     "texto": "ao final de cada trimestre, pelo Tribunal de Contas, e publicado em até quinze dias."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "O art. 54 manda cada Poder e órgão emitir o RGF ao fim de cada quadrimestre, e o §2º do art. 55 fixa a publicação em até trinta dias após o período. Ele não é só do Executivo e não é elaborado pelo Tribunal de Contas.",
+   "aula": {
+    "titulo": "RGF",
+    "texto": "O **RGF** compara com os limites da LRF a despesa com pessoal, a dívida, as garantias e as operações de crédito. Por isso, **cada Poder** emite o seu.",
+    "exemplos": [],
+    "atencao": "No último quadrimestre do ano, o RGF traz também as disponibilidades de caixa e os restos a pagar."
+   },
+   "dica": "Ele acompanha os limites, que são verificados a cada quatro meses.",
+   "dicaBolso": "RGF: quadrimestral, por Poder, em até 30 dias.",
+   "fonte": "Lei Complementar nº 101/2000, arts. 54 e 55, §2º (planalto.gov.br)",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Além dos titulares dos Poderes e órgãos, o Relatório de Gestão Fiscal deve ser assinado:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "pelo contador da empresa que presta assessoria ao ente, quando houver."
+    },
+    {
+     "letra": "B",
+     "texto": "pelo presidente do Tribunal de Contas e pelo procurador-geral do Ministério Público de Contas."
+    },
+    {
+     "letra": "C",
+     "texto": "por todos os vereadores ou deputados que compõem a comissão de orçamento."
+    },
+    {
+     "letra": "D",
+     "texto": "por um representante da sociedade civil indicado pelo conselho municipal."
+    },
+    {
+     "letra": "E",
+     "texto": "pelas autoridades responsáveis pela administração financeira e pelo controle interno."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "O parágrafo único do art. 54 exige também a assinatura das autoridades responsáveis pela administração financeira e pelo controle interno, além de outras definidas por ato próprio. Tribunal de Contas e comissões parlamentares fiscalizam, mas não assinam.",
+   "aula": {
+    "titulo": "Assinatura do RGF",
+    "texto": "A assinatura do **controle interno** reforça a responsabilidade pela informação. Quem assina responde pela **veracidade** do que está no relatório.",
+    "exemplos": [],
+    "atencao": "O Tribunal de Contas analisa o relatório depois; não é seu signatário."
+   },
+   "dica": "Pense em quem cuida do dinheiro e de quem fiscaliza por dentro.",
+   "dicaBolso": "RGF: assinam também finanças e controle interno.",
+   "fonte": "Lei Complementar nº 101/2000, art. 54, parágrafo único (planalto.gov.br)",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Os Municípios com população inferior a cinquenta mil habitantes podem optar por:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "dispensar a elaboração da lei de diretrizes orçamentárias."
+    },
+    {
+     "letra": "B",
+     "texto": "verificar os limites de pessoal e publicar o RGF semestralmente."
+    },
+    {
+     "letra": "C",
+     "texto": "gastar até 70% da receita corrente líquida com pessoal."
+    },
+    {
+     "letra": "D",
+     "texto": "contratar operação de crédito sem observar limite algum."
+    },
+    {
+     "letra": "E",
+     "texto": "deixar de publicar o Relatório Resumido da Execução Orçamentária."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "O art. 63 faculta aos Municípios com menos de 50 mil habitantes a verificação semestral dos limites e a publicação semestral do RGF. Os limites de pessoal são os mesmos, e o RREO continua obrigatório.",
+   "aula": {
+    "titulo": "Municípios pequenos",
+    "texto": "A LRF dá **flexibilidade de prazos** aos municípios pequenos, que têm estrutura administrativa menor. As **regras de fundo**, como limites e metas, continuam iguais.",
+    "exemplos": [],
+    "atencao": "A opção muda a periodicidade, não o limite de gasto."
+   },
+   "dica": "A facilidade é de prazo, e não de limite.",
+   "dicaBolso": "Menos de 50 mil habitantes: RGF semestral, se optar.",
+   "fonte": "Lei Complementar nº 101/2000, art. 63 (planalto.gov.br)",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Se, ao final de um bimestre, a receita puder não comportar o cumprimento das metas de resultado, os Poderes devem promover a limitação de empenho e de movimentação financeira:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "nos trinta dias subsequentes, segundo os critérios da LDO."
+    },
+    {
+     "letra": "B",
+     "texto": "até o final do exercício, cortando todas as despesas na mesma proporção."
+    },
+    {
+     "letra": "C",
+     "texto": "nos noventa dias subsequentes, por decreto do Tribunal de Contas."
+    },
+    {
+     "letra": "D",
+     "texto": "no exercício seguinte, por meio da lei orçamentária anual."
+    },
+    {
+     "letra": "E",
+     "texto": "imediatamente, inclusive sobre o serviço da dívida pública."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "O art. 9º manda limitar empenhos nos trinta dias seguintes, pelos critérios da LDO. O §2º afasta da limitação as obrigações constitucionais e legais e o serviço da dívida, e o Tribunal de Contas apenas alerta.",
+   "aula": {
+    "titulo": "Limitação de empenho",
+    "texto": "A **limitação de empenho**, também chamada de contingenciamento, ajusta a despesa ao comportamento real da receita. Se a receita se recuperar, a **recomposição** das dotações é feita de forma proporcional.",
+    "exemplos": [],
+    "atencao": "O serviço da dívida e as obrigações constitucionais e legais ficam fora do corte."
+   },
+   "dica": "É o prazo de um mês, com critérios definidos antes, na LDO.",
+   "dicaBolso": "Receita fraca no bimestre: limitar empenho em 30 dias.",
+   "fonte": "Lei Complementar nº 101/2000, art. 9º (planalto.gov.br)",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "O Anexo de Metas Fiscais, que integra o projeto de lei de diretrizes orçamentárias, estabelece metas anuais relativas a receitas, despesas, resultados nominal e primário e montante da dívida pública:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "para os dez exercícios seguintes, em valores constantes."
+    },
+    {
+     "letra": "B",
+     "texto": "para o exercício a que se referir e para os dois seguintes."
+    },
+    {
+     "letra": "C",
+     "texto": "para os quatro exercícios do plano plurianual."
+    },
+    {
+     "letra": "D",
+     "texto": "apenas para o exercício a que se referir."
+    },
+    {
+     "letra": "E",
+     "texto": "para o exercício anterior, como comparação."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "O §1º do art. 4º fixa metas para o exercício de referência e para os dois seguintes, em valores correntes e constantes. Os quatro anos correspondem ao PPA, e o horizonte de dez anos não é regra geral da LRF.",
+   "aula": {
+    "titulo": "Anexo de Metas Fiscais",
+    "texto": "O **Anexo de Metas Fiscais** dá uma visão de **três anos** das contas públicas. Ele também avalia o cumprimento das metas do ano anterior e a evolução do patrimônio líquido.",
+    "exemplos": [],
+    "macete": "Metas fiscais: o ano e mais dois."
+   },
+   "dica": "Conte o ano da lei e mais dois.",
+   "dicaBolso": "Metas fiscais: três exercícios.",
+   "fonte": "Lei Complementar nº 101/2000, art. 4º, §1º (planalto.gov.br)",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "A LDO deve conter um anexo que avalia os passivos contingentes e outros riscos capazes de afetar as contas públicas, informando as providências a tomar caso se concretizem. Trata-se do Anexo de:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Restos a Pagar."
+    },
+    {
+     "letra": "B",
+     "texto": "Renúncia de Receita."
+    },
+    {
+     "letra": "C",
+     "texto": "Prioridades e Metas."
+    },
+    {
+     "letra": "D",
+     "texto": "Metas Fiscais."
+    },
+    {
+     "letra": "E",
+     "texto": "Riscos Fiscais."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "O §3º do art. 4º descreve o Anexo de Riscos Fiscais. O de Metas Fiscais trata de receitas, despesas, resultados e dívida, e não existe anexo de restos a pagar na LDO.",
+   "aula": {
+    "titulo": "Anexo de Riscos Fiscais",
+    "texto": "Uma ação judicial com chance de derrota ou uma garantia dada a outra entidade podem virar despesa. O **Anexo de Riscos Fiscais** mostra esses perigos e o plano para enfrentá-los, que pode usar a **reserva de contingência**.",
+    "exemplos": [],
+    "atencao": "Os dois anexos, metas e riscos, ficam na LDO, não na LOA."
+   },
+   "dica": "A palavra-chave é passivo contingente.",
+   "dicaBolso": "Passivo contingente: Anexo de Riscos Fiscais.",
+   "fonte": "Lei Complementar nº 101/2000, art. 4º, §3º (planalto.gov.br)",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "A reserva de contingência prevista na lei orçamentária anual tem a forma de utilização e o montante definidos:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "na lei de diretrizes orçamentárias, com base na receita corrente líquida."
+    },
+    {
+     "letra": "B",
+     "texto": "na própria Constituição, que fixa o percentual de 10% da receita."
+    },
+    {
+     "letra": "C",
+     "texto": "pelo Tribunal de Contas, com base no superávit financeiro."
+    },
+    {
+     "letra": "D",
+     "texto": "por decreto do Executivo, com base na arrecadação do mês anterior."
+    },
+    {
+     "letra": "E",
+     "texto": "no plano plurianual, com base na despesa com pessoal."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "O art. 5º, III, manda que a forma de uso e o montante, calculado sobre a RCL, sejam definidos na LDO. A reserva fica na LOA e atende passivos contingentes e outros riscos e eventos fiscais imprevistos.",
+   "aula": {
+    "titulo": "Reserva de contingência",
+    "texto": "A **reserva de contingência** é uma dotação global, sem destino específico, guardada para o **imprevisto**. Ela pode servir de fonte para créditos adicionais.",
+    "exemplos": [],
+    "atencao": "A reserva fica na LOA, mas as regras de uso vêm da LDO."
+   },
+   "dica": "Qual lei orienta a elaboração da LOA?",
+   "dicaBolso": "Reserva de contingência: regras na LDO, base na RCL.",
+   "fonte": "Lei Complementar nº 101/2000, art. 5º, III (planalto.gov.br)",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Até trinta dias após a publicação dos orçamentos, o Poder Executivo deve estabelecer:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "os critérios de limitação de empenho para o exercício seguinte."
+    },
+    {
+     "letra": "B",
+     "texto": "o parecer prévio sobre as contas do exercício anterior."
+    },
+    {
+     "letra": "C",
+     "texto": "a programação financeira e o cronograma de execução mensal de desembolso."
+    },
+    {
+     "letra": "D",
+     "texto": "o plano plurianual e as metas fiscais para os quatro anos seguintes."
+    },
+    {
+     "letra": "E",
+     "texto": "o relatório de gestão fiscal do primeiro quadrimestre do exercício."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "O art. 8º manda fixar, em até trinta dias da publicação dos orçamentos, a programação financeira e o cronograma mensal de desembolso. Os critérios de limitação de empenho ficam na LDO, e o parecer prévio cabe ao Tribunal de Contas.",
+   "aula": {
+    "titulo": "Programação financeira",
+    "texto": "Orçamento aprovado não significa dinheiro disponível todo de uma vez. A **programação financeira** casa o ritmo dos **pagamentos** com o ritmo da **arrecadação**.",
+    "exemplos": [],
+    "atencao": "Recursos vinculados só podem atender ao seu objeto, mesmo em exercício diverso (parágrafo único)."
+   },
+   "dica": "É o planejamento de quando o dinheiro vai sair, mês a mês.",
+   "dicaBolso": "30 dias após o orçamento: cronograma mensal de desembolso.",
+   "fonte": "Lei Complementar nº 101/2000, art. 8º (planalto.gov.br)",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Um Município recebeu, em novembro, recursos vinculados a um programa federal de saúde, mas não conseguiu gastá-los até dezembro. Segundo a LRF, esses recursos:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "viram reserva de contingência do orçamento seguinte."
+    },
+    {
+     "letra": "B",
+     "texto": "passam a ser recursos livres a partir de 1º de janeiro seguinte."
+    },
+    {
+     "letra": "C",
+     "texto": "devem ser devolvidos integralmente no último dia do exercício."
+    },
+    {
+     "letra": "D",
+     "texto": "continuam reservados ao objeto da vinculação, ainda que em exercício diverso."
+    },
+    {
+     "letra": "E",
+     "texto": "podem pagar a folha de qualquer secretaria no exercício seguinte."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "O parágrafo único do art. 8º determina que os recursos vinculados sejam usados exclusivamente para atender ao objeto de sua vinculação, ainda que em exercício diverso daquele do ingresso. Eles não se tornam livres com a virada do ano.",
+   "aula": {
+    "titulo": "Recursos vinculados",
+    "texto": "A **vinculação** acompanha o dinheiro e não termina com o exercício. Por isso, a contabilidade controla os saldos por **fonte ou destinação de recursos**.",
+    "exemplos": [],
+    "atencao": "Gastar recurso vinculado com outra finalidade é desvio, mesmo que a despesa seja legítima."
+   },
+   "dica": "A destinação do recurso muda com a virada do ano?",
+   "dicaBolso": "Recurso vinculado segue vinculado no ano seguinte.",
+   "fonte": "Lei Complementar nº 101/2000, art. 8º, parágrafo único (planalto.gov.br)",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "A LRF considera requisito essencial da responsabilidade na gestão fiscal:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "conceder isenções para atrair empresas, sem estimar o impacto."
+    },
+    {
+     "letra": "B",
+     "texto": "instituir apenas os impostos que tenham maior potencial de arrecadação no território."
+    },
+    {
+     "letra": "C",
+     "texto": "instituir, prever e efetivamente arrecadar todos os tributos da competência constitucional do ente."
+    },
+    {
+     "letra": "D",
+     "texto": "depender principalmente das transferências constitucionais da União."
+    },
+    {
+     "letra": "E",
+     "texto": "cobrar os tributos apenas nos anos em que houver déficit nas contas públicas."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "O art. 11 exige instituir, prever e efetivamente arrecadar todos os tributos da competência do ente. O parágrafo único veda transferências voluntárias a quem descumprir a regra quanto aos impostos.",
+   "aula": {
+    "titulo": "Arrecadação própria",
+    "texto": "O ente que deixa de cobrar o que pode **transfere o custo** a outros entes ou a gerações futuras. Por isso, a LRF exige **esforço de arrecadação própria**.",
+    "exemplos": [],
+    "atencao": "A sanção do parágrafo único está ligada aos impostos."
+   },
+   "dica": "A responsabilidade fiscal começa por cobrar o que é seu.",
+   "dicaBolso": "Tributo de competência própria: instituir e arrecadar.",
+   "fonte": "Lei Complementar nº 101/2000, art. 11 (planalto.gov.br)",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Para conceder benefício tributário que gere renúncia de receita, a LRF exige estimativa do impacto orçamentário-financeiro e o atendimento da LDO, além de:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "comprovação de que o beneficiário não tem débitos com nenhum ente da Federação."
+    },
+    {
+     "letra": "B",
+     "texto": "prova de que a renúncia já estava na estimativa de receita sem afetar as metas, ou medidas de compensação."
+    },
+    {
+     "letra": "C",
+     "texto": "aprovação prévia do Tribunal de Contas e parecer favorável do Ministério Público."
+    },
+    {
+     "letra": "D",
+     "texto": "publicação de edital com prazo para que outros contribuintes peçam o mesmo benefício."
+    },
+    {
+     "letra": "E",
+     "texto": "autorização do Senado Federal, em resolução aprovada pela maioria absoluta dos senadores."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "O art. 14 exige, além da estimativa e da LDO, pelo menos uma de duas condições: a renúncia já considerada na receita sem afetar as metas, ou medidas de compensação, como aumento de alíquota ou criação de tributo. Tribunal de Contas, Senado e edital não fazem parte da regra.",
+   "aula": {
+    "titulo": "Renúncia de receita",
+    "texto": "**Renúncia de receita** inclui anistia, remissão, subsídio, crédito presumido e isenção em caráter não geral, entre outros. Quem abre mão de receita precisa mostrar como o **equilíbrio** será mantido.",
+    "exemplos": [],
+    "atencao": "Basta uma das duas condições, mas a estimativa de impacto é sempre exigida."
+   },
+   "dica": "Abrir mão de receita exige mostrar que as contas continuam fechando.",
+   "dicaBolso": "Renúncia: estimativa e LDO, mais neutralidade ou compensação.",
+   "fonte": "Lei Complementar nº 101/2000, art. 14 (planalto.gov.br)",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Considera-se despesa obrigatória de caráter continuado a despesa corrente derivada de lei, medida provisória ou ato administrativo normativo que fixe para o ente a obrigação legal de sua execução por período superior a:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "quatro exercícios."
+    },
+    {
+     "letra": "B",
+     "texto": "três exercícios."
+    },
+    {
+     "letra": "C",
+     "texto": "cinco exercícios."
+    },
+    {
+     "letra": "D",
+     "texto": "dois exercícios."
+    },
+    {
+     "letra": "E",
+     "texto": "um exercício."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "O art. 17 define essa despesa como a que obriga o ente por período superior a dois exercícios. Para criá-la, é preciso estimativa de impacto, origem dos recursos e compensação por aumento permanente de receita ou redução permanente de despesa.",
+   "aula": {
+    "titulo": "Despesa obrigatória de caráter continuado",
+    "texto": "Um reajuste permanente ou um novo benefício pesam no orçamento **por muitos anos**. Por isso, a LRF exige que se mostre de onde virá o dinheiro **antes** de executar a despesa.",
+    "exemplos": [],
+    "macete": "Continuada: mais de dois anos."
+   },
+   "dica": "É mais do que o ano corrente e o seguinte.",
+   "dicaBolso": "Despesa continuada: obrigação por mais de dois exercícios.",
+   "fonte": "Lei Complementar nº 101/2000, art. 17 (planalto.gov.br)",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "A criação ou expansão de ação governamental que aumente a despesa deve ser acompanhada de estimativa do impacto orçamentário-financeiro:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "até o fim do mandato do chefe do Executivo."
+    },
+    {
+     "letra": "B",
+     "texto": "apenas no exercício em que deva entrar em vigor."
+    },
+    {
+     "letra": "C",
+     "texto": "nos quatro anos do plano plurianual em vigor."
+    },
+    {
+     "letra": "D",
+     "texto": "no exercício anterior e no exercício corrente."
+    },
+    {
+     "letra": "E",
+     "texto": "no exercício em que deva entrar em vigor e nos dois subsequentes."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "O art. 16 pede estimativa para o ano de entrada em vigor e os dois seguintes, além de declaração do ordenador da despesa sobre a adequação à LOA e a compatibilidade com o PPA e a LDO. Esses documentos são condição prévia para empenho e licitação.",
+   "aula": {
+    "titulo": "Aumento de despesa",
+    "texto": "O **ordenador de despesa** declara que há orçamento para o gasto e que ele combina com o planejamento. Sem isso, a despesa é considerada **não autorizada, irregular e lesiva** ao patrimônio público.",
+    "exemplos": [],
+    "atencao": "A estimativa e a declaração devem vir antes do empenho e da licitação."
+   },
+   "dica": "É o mesmo horizonte de três anos usado na renúncia de receita.",
+   "dicaBolso": "Ação nova: impacto no ano e nos dois seguintes.",
+   "fonte": "Lei Complementar nº 101/2000, art. 16 (planalto.gov.br)",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Os valores dos contratos de terceirização de mão de obra que se referem à substituição de servidores e empregados públicos:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "são contabilizados como \"Outras Despesas de Pessoal\" e entram no limite."
+    },
+    {
+     "letra": "B",
+     "texto": "são computados como investimento, por ampliarem a capacidade do órgão."
+    },
+    {
+     "letra": "C",
+     "texto": "ficam fora do limite, por se tratarem de serviços de terceiros."
+    },
+    {
+     "letra": "D",
+     "texto": "só entram no limite se o contrato tiver duração superior a cinco anos."
+    },
+    {
+     "letra": "E",
+     "texto": "entram no limite apenas no último ano do mandato do prefeito."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "O §1º do art. 18 manda contabilizar como \"Outras Despesas de Pessoal\" a terceirização que substitui servidores. Assim, ela entra no cálculo do limite, independentemente da duração do contrato ou do ano de mandato.",
+   "aula": {
+    "titulo": "Terceirização e pessoal",
+    "texto": "Sem essa regra, bastaria **terceirizar** para fugir do limite de pessoal. A lei olha para a **essência**: se o terceirizado faz o trabalho de um servidor, o custo conta como pessoal.",
+    "exemplos": [],
+    "atencao": "A regra vale para mão de obra que substitui servidores, não para qualquer serviço terceirizado."
+   },
+   "dica": "Trocar o servidor pelo terceirizado muda a natureza do gasto?",
+   "dicaBolso": "Terceirizado no lugar de servidor: conta como pessoal.",
+   "fonte": "Lei Complementar nº 101/2000, art. 18, §1º (planalto.gov.br)",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Analise as despesas a seguir quanto ao cômputo no limite de pessoal:\nI. Indenização por demissão de servidores ou empregados.\nII. Despesa decorrente de decisão judicial da competência de período anterior ao da apuração.\nIII. Remuneração dos ocupantes de cargos em comissão.\nSegundo a LRF, NÃO são computadas no limite as despesas indicadas em:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "I, II e III."
+    },
+    {
+     "letra": "B",
+     "texto": "I e II, apenas."
+    },
+    {
+     "letra": "C",
+     "texto": "I e III, apenas."
+    },
+    {
+     "letra": "D",
+     "texto": "III, apenas."
+    },
+    {
+     "letra": "E",
+     "texto": "II e III, apenas."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "O §1º do art. 19 exclui as indenizações por demissão e as decisões judiciais de período anterior ao da apuração, entre outras. Os cargos em comissão são pessoal ativo e entram normalmente no cálculo.",
+   "aula": {
+    "titulo": "Exclusões do limite de pessoal",
+    "texto": "As **exclusões** do art. 19 tiram do cálculo gastos que não refletem a folha corrente do período, como indenizações e **passivos de anos anteriores**. Também saem os incentivos à demissão voluntária.",
+    "exemplos": [],
+    "atencao": "Cargos em comissão são justamente uma das primeiras despesas a cortar em caso de excesso."
+   },
+   "dica": "Separe o que é folha normal do período do que é passado ou indenização.",
+   "dicaBolso": "Indenização e sentença de período anterior: fora do limite.",
+   "fonte": "Lei Complementar nº 101/2000, art. 19, §1º (planalto.gov.br)",
+   "dificuldade": 3
+  },
+  {
+   "enunciado": "Sobre a receita corrente líquida (RCL) na LRF, é correto afirmar que ela:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "é calculada apenas com base nos impostos de competência própria do ente."
+    },
+    {
+     "letra": "B",
+     "texto": "é apurada uma vez por ano, sempre no mês de dezembro."
+    },
+    {
+     "letra": "C",
+     "texto": "é apurada somando as receitas arrecadadas no mês em referência e nos onze anteriores, excluídas as duplicidades."
+    },
+    {
+     "letra": "D",
+     "texto": "corresponde à soma das receitas correntes e de capital previstas na lei orçamentária anual."
+    },
+    {
+     "letra": "E",
+     "texto": "inclui as receitas de operações de crédito contratadas no exercício."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "O §3º do art. 2º manda somar as receitas arrecadadas no mês de referência e nos onze anteriores, excluídas as duplicidades. A RCL parte das receitas correntes, com deduções; não inclui receitas de capital, como operações de crédito, nem se limita aos impostos próprios.",
+   "aula": {
+    "titulo": "Receita corrente líquida",
+    "texto": "A **RCL** é a base para os limites de pessoal, de dívida e para a reserva de contingência. Nos Municípios, deduz-se, entre outras, a **contribuição dos servidores** para o regime próprio de previdência.",
+    "exemplos": [],
+    "atencao": "Receita de capital não entra na RCL."
+   },
+   "dica": "É a mesma janela de doze meses usada para a despesa com pessoal.",
+   "dicaBolso": "RCL: receitas correntes de doze meses, com deduções.",
+   "fonte": "Lei Complementar nº 101/2000, art. 2º, IV e §3º (planalto.gov.br)",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Sobre a operação de crédito por antecipação de receita orçamentária (ARO), assinale a alternativa correta.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Destina-se a financiar obras públicas de grande valor."
+    },
+    {
+     "letra": "B",
+     "texto": "Pode ser renovada enquanto existir operação anterior não resgatada."
+    },
+    {
+     "letra": "C",
+     "texto": "Pode ser contratada a partir do primeiro dia útil do exercício, sem restrição."
+    },
+    {
+     "letra": "D",
+     "texto": "É permitida no último ano de mandato, desde que aprovada pela Câmara."
+    },
+    {
+     "letra": "E",
+     "texto": "Deve ser liquidada, com juros e encargos, até o dia 10 de dezembro de cada ano."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "O art. 38 exige a liquidação até 10 de dezembro, a contratação só a partir do décimo dia do exercício e proíbe nova ARO enquanto houver anterior não resgatada e no último ano de mandato. Ela serve para insuficiência de caixa, não para obras.",
+   "aula": {
+    "titulo": "Antecipação de receita",
+    "texto": "A **ARO** é um empréstimo de curtíssimo prazo para cobrir **falta temporária de caixa** dentro do ano. Por isso, deve começar e terminar no mesmo exercício.",
+    "exemplos": [],
+    "macete": "Começa no dia 10 do ano, termina em 10 de dezembro."
+   },
+   "dica": "A operação deve começar e acabar no mesmo ano.",
+   "dicaBolso": "ARO: do 10º dia do ano até 10 de dezembro.",
+   "fonte": "Lei Complementar nº 101/2000, art. 38 (planalto.gov.br)",
+   "dificuldade": 3
+  },
+  {
+   "enunciado": "Se a dívida consolidada de um ente ultrapassar o limite ao final de um quadrimestre, ela deverá ser reconduzida ao limite:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "até o término dos três quadrimestres subsequentes, reduzindo o excedente em pelo menos 25% no primeiro."
+    },
+    {
+     "letra": "B",
+     "texto": "até o fim do mandato, com metade do excedente no primeiro ano."
+    },
+    {
+     "letra": "C",
+     "texto": "até o término dos dois quadrimestres subsequentes, reduzindo um terço do excedente no primeiro."
+    },
+    {
+     "letra": "D",
+     "texto": "no exercício seguinte, por meio de nova lei orçamentária."
+    },
+    {
+     "letra": "E",
+     "texto": "no prazo de doze meses, sem percentual mínimo de redução."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "O art. 31 dá três quadrimestres, com redução de pelo menos 25% do excedente no primeiro. Dois quadrimestres com um terço no primeiro é a regra da despesa com pessoal (art. 23).",
+   "aula": {
+    "titulo": "Recondução da dívida",
+    "texto": "Enquanto a dívida estiver acima do limite, o ente fica **proibido de contratar operações de crédito**, salvo para refinanciar a dívida mobiliária, e deve obter resultado primário para reduzir o excesso.",
+    "exemplos": [],
+    "atencao": "Dívida: 3 e 25%. Pessoal: 2 e 1/3."
+   },
+   "dica": "A dívida tem prazo maior que o da despesa com pessoal.",
+   "dicaBolso": "Dívida acima do limite: três quadrimestres, 25% no primeiro.",
+   "fonte": "Lei Complementar nº 101/2000, art. 31 (planalto.gov.br)",
+   "dificuldade": 3
+  },
+  {
+   "enunciado": "O limite da dívida consolidada líquida dos Municípios, fixado em resolução do Senado Federal, corresponde a:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "0,5 vez a receita corrente líquida."
+    },
+    {
+     "letra": "B",
+     "texto": "3 vezes a receita corrente líquida."
+    },
+    {
+     "letra": "C",
+     "texto": "60% da receita corrente líquida."
+    },
+    {
+     "letra": "D",
+     "texto": "1,2 vez a receita corrente líquida."
+    },
+    {
+     "letra": "E",
+     "texto": "2 vezes a receita corrente líquida."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "A Resolução nº 40/2001 do Senado fixa a dívida consolidada líquida dos Municípios em até 1,2 vez a RCL, e a dos Estados e do Distrito Federal em até 2 vezes. Os 60% são o limite de pessoal.",
+   "aula": {
+    "titulo": "Limite da dívida municipal",
+    "texto": "A LRF manda o **Senado** fixar os limites de endividamento de Estados, Distrito Federal e Municípios, como prevê a Constituição. Os limites são calculados em relação à **receita corrente líquida**.",
+    "exemplos": [],
+    "macete": "Estado 2, Município 1,2."
+   },
+   "dica": "O limite municipal é menor que o estadual.",
+   "dicaBolso": "Dívida consolidada líquida municipal: até 1,2 vez a RCL.",
+   "fonte": "Resolução do Senado Federal nº 40/2001, art. 3º; LC nº 101/2000, art. 30",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Um Município vendeu imóveis desnecessários e quer usar o dinheiro para pagar contas de energia e de material de limpeza. Segundo a LRF:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "é obrigatório, pois a receita de capital deve cobrir o custeio."
+    },
+    {
+     "letra": "B",
+     "texto": "é permitido, desde que a venda tenha sido feita por leilão público com ampla divulgação."
+    },
+    {
+     "letra": "C",
+     "texto": "é permitido, desde que as despesas de custeio estejam previstas na lei orçamentária anual do ano."
+    },
+    {
+     "letra": "D",
+     "texto": "é vedado, pois receita da venda de bens não paga despesa corrente, salvo se a lei a destinar à previdência."
+    },
+    {
+     "letra": "E",
+     "texto": "é vedado apenas no último ano de mandato do prefeito."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "O art. 44 proíbe aplicar receita de capital vinda da alienação de bens e direitos para financiar despesa corrente, com exceção da destinação legal aos regimes de previdência. A previsão na LOA ou o leilão não afastam a vedação.",
+   "aula": {
+    "titulo": "Receita de alienação de bens",
+    "texto": "Vender o patrimônio para pagar o dia a dia é **consumir o capital**. A LRF quer que o dinheiro da venda de bens vá para **investimento** ou para outro uso de capital.",
+    "exemplos": [],
+    "atencao": "A exceção é a destinação, por lei, aos regimes de previdência social."
+   },
+   "dica": "Pense em vender a casa para pagar a conta de luz.",
+   "dicaBolso": "Dinheiro de venda de bem não paga custeio.",
+   "fonte": "Lei Complementar nº 101/2000, art. 44 (planalto.gov.br)",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "A entrega de recursos a outro ente da Federação, a título de cooperação, auxílio ou assistência financeira, que não decorra de determinação constitucional, legal ou dos destinados ao SUS, é chamada de:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "operação de crédito."
+    },
+    {
+     "letra": "B",
+     "texto": "repartição de receita tributária."
+    },
+    {
+     "letra": "C",
+     "texto": "transferência voluntária."
+    },
+    {
+     "letra": "D",
+     "texto": "transferência constitucional."
+    },
+    {
+     "letra": "E",
+     "texto": "subvenção econômica."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "É a definição do art. 25. Transferências constitucionais e repartição de tributos decorrem de determinação constitucional, operação de crédito é empréstimo, e subvenção econômica é repasse a empresas.",
+   "aula": {
+    "titulo": "Transferência voluntária",
+    "texto": "As **transferências voluntárias** costumam ser feitas por convênio. Para recebê-las, o ente precisa comprovar regularidade, como estar em dia com tributos, empréstimos e **prestação de contas**.",
+    "exemplos": [],
+    "atencao": "As sanções que suspendem esses repasses não atingem ações de educação, saúde e assistência social."
+   },
+   "dica": "Quem repassa não é obrigado pela Constituição nem por lei.",
+   "dicaBolso": "Cooperação sem obrigação legal: transferência voluntária.",
+   "fonte": "Lei Complementar nº 101/2000, art. 25 (planalto.gov.br)",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Segundo a LRF, a transparência da gestão fiscal é assegurada também mediante:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "sigilo dos dados de despesa até a aprovação definitiva das contas pelo Tribunal de Contas."
+    },
+    {
+     "letra": "B",
+     "texto": "acesso às informações somente mediante pagamento de taxa e comprovação de interesse pessoal."
+    },
+    {
+     "letra": "C",
+     "texto": "divulgação dos relatórios fiscais apenas aos vereadores e deputados."
+    },
+    {
+     "letra": "D",
+     "texto": "publicação das contas somente ao fim do mandato do chefe do Executivo."
+    },
+    {
+     "letra": "E",
+     "texto": "incentivo à participação popular e audiências públicas na elaboração dos planos, da LDO e dos orçamentos."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "O art. 48, §1º, I, prevê o incentivo à participação popular e as audiências públicas na elaboração e discussão dos planos, da LDO e dos orçamentos. A LRF manda divulgar amplamente, inclusive por meio eletrônico, sem sigilo nem cobrança.",
+   "aula": {
+    "titulo": "Transparência e participação",
+    "texto": "A **transparência** na LRF vai além de publicar: inclui liberar informações sobre a execução em **tempo real** e chamar a sociedade a participar do planejamento.",
+    "exemplos": [],
+    "atencao": "Os dados de execução devem ser liberados em tempo real, em meio eletrônico de acesso público."
+   },
+   "dica": "Quem deve ser chamado a participar do planejamento?",
+   "dicaBolso": "Transparência inclui audiências públicas e participação popular.",
+   "fonte": "Lei Complementar nº 101/2000, art. 48, §1º, I (planalto.gov.br)",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "As contas apresentadas pelo chefe do Poder Executivo ficam disponíveis para consulta e apreciação pelos cidadãos e instituições da sociedade:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "durante todo o exercício, no Legislativo e no órgão técnico responsável por sua elaboração."
+    },
+    {
+     "letra": "B",
+     "texto": "apenas por sessenta dias, na sede do Tribunal de Contas do Estado."
+    },
+    {
+     "letra": "C",
+     "texto": "somente após o julgamento definitivo pelo Poder Legislativo."
+    },
+    {
+     "letra": "D",
+     "texto": "apenas para partidos políticos com representação na Câmara."
+    },
+    {
+     "letra": "E",
+     "texto": "por trinta dias, mediante requerimento escrito e justificado."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "O art. 49 da LRF determina a disponibilidade durante todo o exercício, no Legislativo e no órgão técnico que as elaborou. Os sessenta dias anuais são a regra do art. 31, §3º, da Constituição para as contas municipais.",
+   "aula": {
+    "titulo": "Contas à disposição",
+    "texto": "A LRF **ampliou** a regra da Constituição, que já deixava as contas municipais à disposição dos contribuintes por sessenta dias por ano. A ideia é permitir o **controle social** a qualquer tempo.",
+    "exemplos": [],
+    "atencao": "Constituição: 60 dias por ano. LRF: o exercício inteiro."
+   },
+   "dica": "A LRF foi além do prazo da Constituição.",
+   "dicaBolso": "Contas do Executivo: disponíveis o ano todo.",
+   "fonte": "Lei Complementar nº 101/2000, art. 49 (planalto.gov.br)",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Reconhecida a calamidade pública pela Assembleia Legislativa, no caso de Estados e Municípios, e enquanto ela perdurar:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "o ente pode deixar de publicar todos os relatórios fiscais sem prazo."
+    },
+    {
+     "letra": "B",
+     "texto": "suspendem-se os prazos de recondução de pessoal e dívida, e dispensam-se as metas fiscais e a limitação de empenho."
+    },
+    {
+     "letra": "C",
+     "texto": "o Tribunal de Contas assume a gestão financeira do ente atingido."
+    },
+    {
+     "letra": "D",
+     "texto": "ficam autorizadas operações de crédito por antecipação de receita mesmo no último ano de mandato."
+    },
+    {
+     "letra": "E",
+     "texto": "ficam revogados os limites de pessoal e de dívida até o fim do mandato do governante."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "O art. 65 suspende a contagem dos prazos dos arts. 23 e 31 e dispensa o atingimento dos resultados fiscais e a limitação de empenho do art. 9º. Os limites não são revogados, e a transparência continua.",
+   "aula": {
+    "titulo": "Calamidade pública",
+    "texto": "Em situações extremas, a LRF dá **fôlego** temporário ao ente, sem abandonar as regras. O reconhecimento cabe ao **Congresso Nacional**, para a União, e às **Assembleias Legislativas**, para Estados e Municípios.",
+    "exemplos": [],
+    "atencao": "Para Municípios, quem reconhece a calamidade para esse fim é a Assembleia Legislativa."
+   },
+   "dica": "A regra suspende prazos; não apaga os limites.",
+   "dicaBolso": "Calamidade: suspende prazos de recondução e dispensa metas.",
+   "fonte": "Lei Complementar nº 101/2000, art. 65 (planalto.gov.br)",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Um Município tem receita corrente líquida de R$ 50.000.000. Sabendo que a despesa com pessoal do Poder Executivo é de R$ 26.000.000, é correto concluir que o Executivo:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "ultrapassou o limite prudencial, mas não o limite máximo."
+    },
+    {
+     "letra": "B",
+     "texto": "está acima do limite global de 60% do Município."
+    },
+    {
+     "letra": "C",
+     "texto": "ultrapassou o limite máximo de despesa com pessoal."
+    },
+    {
+     "letra": "D",
+     "texto": "está abaixo do limite de alerta do Tribunal de Contas."
+    },
+    {
+     "letra": "E",
+     "texto": "está exatamente no limite de alerta de 90%."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "O limite do Executivo municipal é 54% de 50.000.000, ou 27.000.000. O prudencial (95%) é 25.650.000, e o alerta (90%) é 24.300.000. Com 26.000.000, o Executivo passou do prudencial, mas ficou abaixo do máximo. Em relação à RCL, isso é 52%, abaixo dos 60% globais.",
+   "aula": {
+    "titulo": "Cálculo do limite do Executivo",
+    "texto": "Para resolver, calcule o **limite do Poder**, e não o global do Município. Depois, aplique **90%** e **95%** sobre esse limite.",
+    "exemplos": [],
+    "atencao": "Os percentuais de alerta e prudencial incidem sobre o limite do Poder, não sobre a RCL."
+   },
+   "dica": "Calcule 54% da RCL e depois 95% desse valor.",
+   "dicaBolso": "Executivo municipal: 54%; prudencial = 95% disso.",
+   "fonte": "Lei Complementar nº 101/2000, arts. 18, 19 e 20, III (planalto.gov.br)",
+   "dificuldade": 3
+  }
+ ]
+}
