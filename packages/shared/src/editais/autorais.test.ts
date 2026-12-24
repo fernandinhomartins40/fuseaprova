@@ -3,6 +3,7 @@ import { existsSync, readdirSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { describe, expect, it } from 'vitest';
+import { BIBLIOTECA } from './biblioteca.js';
 import { EDITAIS } from './index.js';
 import { arquivoAutoralDo } from './pacote.js';
 
@@ -18,10 +19,12 @@ describe.each(comPasta.map((p) => [p.slug, p] as const))('autorais de %s (D82)',
       if (a.cargos !== 'todos') for (const c of a.cargos) expect(codigos, chave).toContain(c);
       if (chave.startsWith('aut-')) expect(a.slug).toBe(chave);
     }
-    expect(arquivos.map((f) => f.replace(/\.json$/, '')).sort()).toEqual(
-      Object.keys(p.assuntosAutorais)
-        .filter((k) => k.startsWith('aut-'))
-        .sort(),
+    // As regras da biblioteca (D86) têm o arquivo em outra pasta: aqui só as do próprio concurso.
+    const nomes = arquivos.map((f) => f.replace(/\.json$/, ''));
+    const regras = Object.keys(p.assuntosAutorais);
+    expect(regras).toEqual(expect.arrayContaining(nomes));
+    expect(nomes).toEqual(
+      expect.arrayContaining(regras.filter((k) => k.startsWith('aut-') && !(k in BIBLIOTECA))),
     );
   });
 
