@@ -151,6 +151,7 @@ export function rotasAuth(r: Registrador): void {
     await iniciarSessao(deps, req, reply, novo.id, agora, { evento: 'cadastro' });
     // D84: a central de vendas do painel avisa o Meta (sem esperar: nunca atrasa o cadastro).
     void avisarVenda(deps.config.campanhas, deps.log, {
+      origem: 'fuseaprova',
       evento: 'cadastro',
       event_id: `cadastro-${novo.id}`,
       cliente_id: novo.id,

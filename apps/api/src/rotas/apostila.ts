@@ -32,6 +32,7 @@ import { entregar, historico, obterSimulado, resultado, salvarResposta, sinalSim
 import { conferirSenha, gerarHashSenha } from '../servicos/senhas.js';
 import { encerrarSessao, encerrarSessoesDoUsuario, gerarToken } from '../servicos/sessoes.js';
 import { concursoAtivo } from '../servicos/usuario.js';
+import { avisarVenda } from '../servicos/vendasPainel.js';
 import { iniciarSessao } from './auth.js';
 
 const { usuarios, redefinicoesSenha } = schema;
@@ -84,6 +85,20 @@ export function rotasApostilaOnline(r: Registrador): void {
     }
     await iniciarSessao(deps, req, reply, novo.id, agora, { evento: 'cadastro', cookie: NOME_COOKIE_APOSTILA });
     deps.enviarEmail(emailApostilaBoasVindas(deps.config, novo));
+    // D92: o painel avisa o Meta no pixel da Apostila Certa (sem esperar: nunca atrasa o cadastro).
+    void avisarVenda(deps.config.campanhas, deps.log, {
+      origem: 'apostilacerta',
+      evento: 'cadastro',
+      event_id: `cadastro-${novo.id}`,
+      cliente_id: novo.id,
+      email: novo.email,
+      telefone: novo.celular,
+      url: `${deps.config.apostila.url}/cadastro`,
+      ip: req.ip,
+      navegador: req.headers['user-agent']?.slice(0, 300),
+      fbc: corpo.origem?.fbc,
+      campanha: corpo.origem?.campanha,
+    });
     reply.status(201);
     return sessaoResposta(db, novo);
   });

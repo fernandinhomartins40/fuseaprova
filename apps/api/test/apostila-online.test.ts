@@ -1,6 +1,6 @@
 import { and, eq } from 'drizzle-orm';
 import type { LightMyRequestResponse } from 'fastify';
-import { afterAll, beforeAll, describe, expect, it } from 'vitest';
+import { afterAll, beforeAll, describe, expect, it, vi } from 'vitest';
 import { schema } from '@fuse/db';
 import { completarCpf } from '@fuse/shared';
 import {
@@ -167,6 +167,39 @@ describe('apostila online: pagamento (402 e webhook)', () => {
     expect(repetido.json().campos.cpf).toMatch(/outra conta/);
     await comprar(cookie);
     expect((await t.chamar('apostilaMaterias', { cookie })).statusCode).toBe(200);
+  });
+
+  it('D92: cadastro e compra avisam o painel só com a origem da Apostila Certa', async () => {
+    const campanhas = t.app.deps.config.campanhas;
+    const antes = { ...campanhas };
+    Object.assign(campanhas, { url: 'https://painel.teste/campanhas/mcp', chave: 'zf_teste' });
+    const envio = vi.fn(async (_url: string, _init: RequestInit) => new Response('{}', { status: 200 }));
+    vi.stubGlobal('fetch', envio);
+    try {
+      const corpo = { ...dados(), origem: { fbc: 'fb.1.1000.abc', campanha: '500' } };
+      const r = await t.chamar('apostilaCadastro', { corpo });
+      expect(r.statusCode, r.body).toBe(201);
+      const p = await comprar(cookieApostila(r)!);
+      await vi.waitFor(() => expect(envio).toHaveBeenCalledTimes(2));
+      const eventos = envio.mock.calls.map(([, init]) => JSON.parse(String(init.body)));
+      expect(eventos[0]).toMatchObject({
+        origem: 'apostilacerta',
+        evento: 'cadastro',
+        event_id: `cadastro-${r.json().usuario.id}`,
+        fbc: 'fb.1.1000.abc',
+        campanha: '500',
+      });
+      expect(eventos[1]).toMatchObject({ origem: 'apostilacerta', evento: 'compra', event_id: `compra-${p.id}`, valor: p.valorCentavos / 100 });
+      for (const e of eventos) {
+        expect(e.url).toContain('apostilacerta.com');
+        // A política promete: nome e CPF não saem para a medição de anúncios.
+        expect(JSON.stringify(e)).not.toContain(corpo.cpf);
+        expect(JSON.stringify(e)).not.toContain(corpo.nome);
+      }
+    } finally {
+      vi.unstubAllGlobals();
+      Object.assign(campanhas, antes);
+    }
   });
 
   it('o Pix do Fuse Aprova não libera a apostila', async () => {

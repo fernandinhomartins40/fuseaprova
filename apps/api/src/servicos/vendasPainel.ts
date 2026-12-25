@@ -1,5 +1,5 @@
 /**
- * D84: avisa a central de vendas do painel de campanhas (Fuse Agência) a cada cadastro e compra.
+ * D84 e D92: avisa a central de vendas do painel de campanhas (Fuse Agência) a cada cadastro e compra.
  * O painel guarda o evento e repassa ao Meta pela API de Conversões, que assim aprende quem compra.
  * Usa a mesma chave do MCP do painel (CAMPANHAS_MCP_CHAVE). Sem chave, não faz nada. Nunca
  * bloqueia nem derruba o cadastro ou o pagamento: falha vai só para o log.
@@ -8,6 +8,8 @@ import type { FastifyBaseLogger } from 'fastify';
 import type { Config } from '../config.js';
 
 export interface EventoVenda {
+  /** D92: cada marca tem o seu pixel no painel; uma nunca alimenta o da outra. */
+  origem: 'fuseaprova' | 'apostilacerta';
   evento: 'cadastro' | 'compra';
   /** O mesmo id não conta duas vezes no painel nem na Meta. */
   event_id: string;
@@ -34,7 +36,7 @@ export async function avisarVenda(
 ): Promise<boolean> {
   if (!cfg.chave) return false;
   const f = opcoes.fetch ?? fetch;
-  const corpo = JSON.stringify({ ...e, origem: 'fuseaprova', moeda: 'BRL' });
+  const corpo = JSON.stringify({ ...e, moeda: 'BRL' });
   let erro = '';
   for (let tentativa = 0; tentativa < 3; tentativa++) {
     if (tentativa) await espera((opcoes.pausaMs ?? 5000) * tentativa);

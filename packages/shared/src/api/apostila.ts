@@ -41,6 +41,9 @@ export const ApostilaSessaoResposta = z.object({
 });
 export type ApostilaSessaoResposta = z.infer<typeof ApostilaSessaoResposta>;
 
+/** Versão dos termos e da política da Apostila Certa (própria: o texto não é o do Fuse Aprova). */
+export const VERSAO_TERMOS_APOSTILA = '2026-12-25';
+
 export const MENSAGENS_APOSTILA_CONTA = {
   nome: 'Informe o seu nome.',
   emailExistente: 'Já existe uma conta com este e-mail. Entre com a sua senha.',
@@ -52,7 +55,7 @@ export const MENSAGENS_APOSTILA_CONTA = {
  * POST /apostila/auth/cadastro (D91): conta provisória, só com nome, e-mail, celular e senha. O nome
  * completo e o CPF, exigidos na cobrança, ficam para a hora de pagar (`ApostilaDadosEntrada`).
  */
-export const ApostilaCadastroEntrada = CadastroEntrada.omit({ origem: true, concurso: true }).extend({
+export const ApostilaCadastroEntrada = CadastroEntrada.omit({ concurso: true }).extend({
   nome: z
     .string({ required_error: MENSAGENS_APOSTILA_CONTA.nome })
     .trim()

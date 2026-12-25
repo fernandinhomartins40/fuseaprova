@@ -71,11 +71,31 @@ export function Privacidade() {
       <h2>Para quê</h2>
       <p>
         Para criar e proteger a sua conta, cobrar e confirmar o pagamento pelo nosso processador de
-        pagamentos e mostrar o seu progresso. Não vendemos os seus dados e não usamos anúncios de
-        terceiros.
+        pagamentos, mostrar o seu progresso e saber quais dos nossos anúncios funcionam. Não vendemos
+        os seus dados e não mostramos anúncios de outras empresas no site.
       </p>
       <h2>Com quem compartilhamos</h2>
-      <p>Só com o processador de pagamentos (Asaas), para gerar e confirmar a cobrança. Os dados do cartão são digitados na página dele e não passam por nós.</p>
+      <p>
+        Com o processador de pagamentos (Asaas), para gerar e confirmar a cobrança. Os dados do cartão
+        são digitados na página dele e não passam por nós.
+      </p>
+      <p>
+        E com a Meta (Facebook e Instagram), onde anunciamos, como explicado a seguir.
+      </p>
+      <h2>Medição dos nossos anúncios</h2>
+      <p>
+        Quando você cria a conta e quando paga, o nosso servidor avisa a Meta que houve um cadastro ou
+        uma compra. Isso serve para medir os nossos anúncios e mostrá-los a pessoas com interesse
+        parecido, e a Meta pode reconhecer a sua conta do Facebook ou do Instagram. Vão o e-mail, o
+        celular e o número da sua conta em forma de código (hash), o endereço IP e o navegador usados
+        no cadastro, o código do anúncio em que você clicou e o valor da compra. Não enviamos o seu
+        nome, o CPF, a senha, o cargo nem as suas respostas.
+      </p>
+      <p>
+        O site não tem código de rastreamento da Meta. Se você chegar por um anúncio, o seu navegador
+        guarda o código dele por até 28 dias, para o cadastro informar de onde veio. Você pode se opor
+        a esse uso pelo contato abaixo.
+      </p>
       <h2>Seus direitos</h2>
       <p>
         Você pode pedir a cópia, a correção ou a exclusão dos seus dados. A exclusão apaga a conta e

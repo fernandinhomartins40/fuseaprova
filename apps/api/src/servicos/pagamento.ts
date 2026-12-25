@@ -525,18 +525,18 @@ export async function confirmarPagamento(
   });
   if (!resultado) return false;
   enviarEmailConfirmacao(deps, resultado.pedido, resultado.usuario);
-  // D84: só a marca Fuse Aprova vai para o pixel do Fuse Aprova (a Apostila Certa fica fora).
-  if (resultado.usuario.marca === 'fuse') {
-    void avisarVenda(deps.config.campanhas, deps.log, {
-      evento: 'compra',
-      event_id: `compra-${resultado.pedido.id}`,
-      cliente_id: resultado.usuario.id,
-      email: resultado.usuario.email,
-      telefone: resultado.usuario.celular,
-      valor: resultado.pedido.valorCentavos / 100,
-      url: `${deps.config.appUrl}/pagamento`,
-    });
-  }
+  // D84 e D92: a origem separa os pixels (a compra da Apostila Certa não vai para o do Fuse Aprova).
+  const daApostila = resultado.usuario.marca === 'apostila';
+  void avisarVenda(deps.config.campanhas, deps.log, {
+    origem: daApostila ? 'apostilacerta' : 'fuseaprova',
+    evento: 'compra',
+    event_id: `compra-${resultado.pedido.id}`,
+    cliente_id: resultado.usuario.id,
+    email: resultado.usuario.email,
+    telefone: resultado.usuario.celular,
+    valor: resultado.pedido.valorCentavos / 100,
+    url: `${daApostila ? deps.config.apostila.url : deps.config.appUrl}/pagamento`,
+  });
   await cancelarOutrasCobrancas(deps, resultado.pedido);
   return true;
 }

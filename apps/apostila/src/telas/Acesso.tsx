@@ -7,9 +7,10 @@ import {
   MENSAGENS_APOSTILA_CONTA,
   MENSAGENS_CADASTRO,
   PRECO_APOSTILA_ONLINE_CENTAVOS,
-  VERSAO_TERMOS_ATUAL,
+  VERSAO_TERMOS_APOSTILA,
 } from '@fuse/shared/api';
 import { ErroApi, chamar, mensagemDeErro } from '../api/cliente';
+import { lerOrigemAnuncio } from '../app/origemAnuncio';
 import { formatarPreco } from '../app/sessao';
 import { Campo, CamposNovaSenha } from './Campos';
 
@@ -44,7 +45,8 @@ export function Cadastro() {
     ...f,
     // O aceite é o próprio botão: o texto logo acima dele diz isso.
     aceiteTermos: true as const,
-    versaoTermos: VERSAO_TERMOS_ATUAL,
+    versaoTermos: VERSAO_TERMOS_APOSTILA,
+    origem: lerOrigemAnuncio(),
   };
   const m = useMutation({
     mutationFn: () => chamar('apostilaCadastro', { corpo, semRedirecionar: true }),

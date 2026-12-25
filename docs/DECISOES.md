@@ -934,3 +934,12 @@ A Apostila Certa (R$ 97) aceita, além do Pix, o cartão em 1 a 3 parcelas sem j
 - **Cadastro:** só nome, e-mail, WhatsApp e senha (com o olho para conferir). O aceite dos termos é o botão de criar a conta, com o aviso logo acima. A tela diz o preço, que a conta é grátis e os 7 dias para desistir.
 - **Na hora de pagar:** a conta provisória completa o nome e o CPF (`PUT /apostila/me/dados`), e em seguida saem o Pix e o cartão. O CPF entra uma vez só e continua único na marca; corrigir é com o atendimento.
 - **Sem migração:** a coluna do CPF já aceitava vazio. Contas antigas seguem iguais. Vale só para a Apostila Certa: o cadastro do Fuse Aprova não mudou.
+
+## D92: pixel próprio da Apostila Certa (25/12/2026, pedido do dono)
+
+- **Como na D84:** o servidor avisa o painel de campanhas no cadastro e na compra, e o painel repassa à Meta pela API de Conversões. Nada da Meta roda no navegador (sem CDN e sem mudar a CSP).
+- **Pixels separados:** cada aviso leva a origem (`fuseaprova` ou `apostilacerta`), e o painel guarda um pixel por origem (`configurar_vendas` com `origem`). Campanha nova usa o pixel do site do link.
+- **Origem do anúncio:** a Apostila Certa guarda `fbclid` e `utm_campaign` por 28 dias em `apostila-origem`, e o cadastro leva os dois.
+- **Política de privacidade:** a frase "não usamos anúncios de terceiros" saiu. O texto novo diz o que vai para a Meta (e-mail, celular e id em hash, IP, navegador, código do anúncio e valor) e o que não vai (nome, CPF, senha, cargo e respostas). Os termos da apostila ganharam versão própria (`VERSAO_TERMOS_APOSTILA`).
+- **Oposição (LGPD):** quem pedir pelo contato deve ser atendido à mão; não há botão para isso.
+- **Pixel pendente:** a Meta só cria um pixel por conta de anúncio pela API e negou o segundo (#10). Até ele ser criado à mão, `apostilacerta` está no painel com pixel "nenhum": os eventos ficam guardados na central, não vão à Meta e nunca usam o pixel do Fuse Aprova.

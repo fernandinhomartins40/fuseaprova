@@ -15,7 +15,7 @@ describe('D84: aviso de venda ao painel', () => {
       await avisarVenda(
         { ...cfg, chave: '' },
         log,
-        { evento: 'cadastro', event_id: 'c1', cliente_id: 'u1' },
+        { origem: 'fuseaprova', evento: 'cadastro', event_id: 'c1', cliente_id: 'u1' },
         { fetch: f },
       ),
     ).toBe(false);
@@ -27,7 +27,7 @@ describe('D84: aviso de venda ao painel', () => {
     await avisarVenda(
       cfg,
       log,
-      { evento: 'compra', event_id: 'compra-p1', cliente_id: 'u1', email: 'a@x.com', valor: 197 },
+      { origem: 'fuseaprova', evento: 'compra', event_id: 'compra-p1', cliente_id: 'u1', email: 'a@x.com', valor: 197 },
       { fetch: f },
     );
     const [url, init] = f.mock.calls[0] as unknown as [string, RequestInit];
@@ -50,7 +50,7 @@ describe('D84: aviso de venda ao painel', () => {
       await avisarVenda(
         cfg,
         log,
-        { evento: 'cadastro', event_id: 'c1', cliente_id: 'u1' },
+        { origem: 'fuseaprova', evento: 'cadastro', event_id: 'c1', cliente_id: 'u1' },
         { fetch: rede, pausaMs: 0 },
       ),
     ).toBe(true);
@@ -60,7 +60,7 @@ describe('D84: aviso de venda ao painel', () => {
       await avisarVenda(
         cfg,
         log,
-        { evento: 'cadastro', event_id: 'c2', cliente_id: 'u1' },
+        { origem: 'fuseaprova', evento: 'cadastro', event_id: 'c2', cliente_id: 'u1' },
         { fetch: recusa, pausaMs: 0 },
       ),
     ).toBe(false);

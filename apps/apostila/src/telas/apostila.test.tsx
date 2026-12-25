@@ -5,6 +5,7 @@ import { MemoryRouter } from 'react-router-dom';
 import { QueryClientProvider } from '@tanstack/react-query';
 import axe from 'axe-core';
 import { criarQueryClient, Rotas } from '../app/App';
+import { guardarOrigemAnuncio, lerOrigemAnuncio } from '../app/origemAnuncio';
 import { reiniciar, simular } from '../../mock/servidor';
 
 /** O fetch do teste fala com a API simulada (a mesma do dev:mock), sem rede. */
@@ -84,6 +85,26 @@ describe('acesso e pagamento', () => {
     expect(await screen.findByText('Informe o seu nome.')).toBeInTheDocument();
     expect(screen.getByText('Informe um e-mail válido.')).toBeInTheDocument();
     expect(screen.getByLabelText('WhatsApp com DDD')).toHaveAttribute('aria-invalid', 'true');
+  });
+
+  it('D92: o cadastro leva a origem do anúncio, e a política conta o que vai para a Meta', async () => {
+    guardarOrigemAnuncio('?fbclid=abc&utm_campaign=500', Date.now());
+    expect(lerOrigemAnuncio()).toMatchObject({ campanha: '500', fbc: expect.stringMatching(/^fb\.1\.\d+\.abc$/) });
+    expect(lerOrigemAnuncio(Date.now() + 29 * 86400000)).toEqual({});
+    montar('/cadastro');
+    const envio = vi.spyOn(globalThis, 'fetch');
+    await userEvent.type(screen.getByLabelText('Seu nome'), 'Maria');
+    await userEvent.type(screen.getByLabelText('E-mail'), 'maria@exemplo.com.br');
+    await userEvent.type(screen.getByLabelText('WhatsApp com DDD'), '42998765432');
+    await userEvent.type(screen.getByLabelText('Crie uma senha'), 'senha-forte-123');
+    await userEvent.click(screen.getByRole('button', { name: 'Criar minha conta' }));
+    await screen.findByRole('button', { name: 'Continuar para o pagamento' });
+    const cadastro = envio.mock.calls.find(([url]) => String(url).endsWith('/apostila/auth/cadastro'))!;
+    expect(JSON.parse(String(cadastro[1]!.body)).origem.campanha).toBe('500');
+    localStorage.clear();
+    document.body.innerHTML = '';
+    montar('/privacidade');
+    expect(await screen.findByRole('heading', { name: 'Medição dos nossos anúncios' })).toBeInTheDocument();
   });
 
   it('D91: conta provisória sem CPF; o CPF é pedido só na hora de pagar', async () => {
