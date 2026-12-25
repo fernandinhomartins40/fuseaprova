@@ -26,7 +26,7 @@ export const colunasPedido = (() => {
 
 export interface CtxAuditoria {
   deps: Deps;
-  usuario: { id: string; chaveIa?: { nome: string } | undefined };
+  usuario: { id: string; chaveIa?: { nome: string } | undefined; viaSuperPainel?: true | undefined };
   req: FastifyRequest;
   agora: Date;
 }
@@ -41,7 +41,11 @@ export function auditarSuper(
 ): Promise<void> {
   const { detalhes, ...resto } = extra;
   const ia = ctx.usuario.chaveIa;
-  const marcados = ia ? { ...detalhes, viaIa: ia.nome } : (detalhes ?? null);
+  const marcados = ia
+    ? { ...detalhes, viaIa: ia.nome }
+    : ctx.usuario.viaSuperPainel
+      ? { ...detalhes, via: 'fuse-control' }
+      : (detalhes ?? null);
   return auditar(db, ctx.usuario.id, acao, alvo, marcados, ctx.agora, { ip: ctx.req.ip, ...resto });
 }
 

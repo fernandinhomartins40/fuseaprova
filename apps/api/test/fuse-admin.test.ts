@@ -14,7 +14,7 @@ afterAll(() => t.fechar());
 
 /** Chamada assinada como o Fuse Control faz. */
 function chamar(
-  metodo: 'GET' | 'POST',
+  metodo: 'GET' | 'POST' | 'PUT' | 'PATCH',
   caminho: string,
   corpo?: unknown,
   o: { chave?: string; ts?: number } = {},
@@ -54,7 +54,7 @@ describe('conector Fuse Admin v1', () => {
     expect(cap.json()).toEqual({
       version: '1',
       app: 'fuseaprova',
-      features: ['health', 'metrics', 'users', 'actions'],
+      features: ['health', 'metrics', 'users', 'actions', 'super_admin'],
     });
     expect((await chamar('GET', '/fuse-admin/v1/health')).json()).toMatchObject({
       ok: true,
@@ -165,6 +165,63 @@ describe('conector Fuse Admin v1', () => {
         })
       ).statusCode,
     ).toBe(400);
+  });
+
+  it('traz /super, /admin e o painel da apostila inteiros, sem abrir login, 2FA nem rota de aluno', async () => {
+    const base = '/fuse-admin/v1/internal';
+    const url = `/api${base}/super/usuarios`;
+    expect((await t.app.inject({ method: 'GET', url })).statusCode).toBe(401);
+    const sup = await t.superadmin();
+    for (const c of ['/super/usuarios', '/super/sistema', '/super/pagamentos', '/admin/painel']) {
+      const r = await chamar('GET', base + c);
+      expect(r.statusCode, `${c} ${r.body}`).toBe(200);
+    }
+    for (const c of ['/super/2fa', '/me', '/apostila/painel/eu'])
+      expect((await chamar('GET', base + c)).statusCode, c).toBe(404);
+
+    // Exportar pede reconfirmação no site; aqui o código já foi pedido pelo super painel.
+    const a = await t.cadastrar();
+    const exportar = `${base}/super/usuarios/${a.id}/exportar`;
+    const e = await chamar('POST', exportar, { motivo: 'pedido do titular' });
+    expect(e.statusCode, e.body).toBe(200);
+    const [log] = await t.db
+      .select()
+      .from(schema.auditoria)
+      .where(eq(schema.auditoria.alvo, `usuario:${a.id}`));
+    expect(log).toMatchObject({ detalhes: { via: 'fuse-control' } });
+    expect(log!.adminId).toBeTruthy();
+    const semMotivo = await chamar('POST', exportar, {});
+    expect(semMotivo.statusCode).toBe(400);
+    expect(typeof semMotivo.json().error).toBe('string');
+
+    // A apostila é outra marca: precisa do superadmin dela, com 2FA.
+    const resumo = `${base}/apostila/painel/resumo`;
+    expect((await chamar('GET', resumo)).statusCode).toBe(503);
+    const [dono] = await t.db
+      .select()
+      .from(schema.usuarios)
+      .where(eq(schema.usuarios.id, sup.id));
+    const { id: _id, ...dados } = dono!;
+    await t.db
+      .insert(schema.usuarios)
+      .values({ ...dados, marca: 'apostila', email: 'dono-conector@apostila.com', cpf: null });
+    const r = await chamar('GET', resumo);
+    expect(r.statusCode, r.body).toBe(200);
+  });
+
+  it('envio de arquivo em JSON: confere o tipo, guarda e devolve igual', async () => {
+    await t.superadmin();
+    const base = '/fuse-admin/v1/internal/super/comprovantes';
+    const pdf = Buffer.concat([Buffer.from('%PDF-1.4\n'), Buffer.alloc(3 * 1024 * 1024, 32)]);
+    const arquivo = `data:application/pdf;base64,${pdf.toString('base64')}`;
+    const r = await chamar('POST', base, { arquivo });
+    expect(r.statusCode, r.body).toBe(200);
+    const lido = await chamar('GET', `${base}/${r.json().arquivo}`);
+    expect(lido.statusCode).toBe(200);
+    expect(lido.rawPayload.equals(pdf)).toBe(true);
+    const falso = `data:application/pdf;base64,${Buffer.from('nada').toString('base64')}`;
+    expect((await chamar('POST', base, { arquivo: falso })).statusCode).toBe(400);
+    expect((await chamar('POST', base, {})).statusCode).toBe(400);
   });
 
   it('sem FUSE_ADMIN_KEY as rotas não existem', async () => {

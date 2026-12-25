@@ -5,24 +5,35 @@
  * com o caminho a partir de /fuse-admin/v1. Sem FUSE_ADMIN_KEY as rotas nem existem (404).
  * As ações valem só para alunos (contas da equipe ficam no /super, com 2FA) e reaproveitam os
  * mesmos serviços do /super, com auditoria marcada "via fuse-control".
+ *
+ * /internal traz os painéis inteiros (/super, /admin e o da apostila), com as mesmas rotas e
+ * handlers. Quem age é o superadmin ativo mais antigo com 2FA, um por marca; o código das ações
+ * sensíveis é pedido pelo super painel.
  */
 import { createHmac, timingSafeEqual } from 'node:crypto';
-import { and, desc, eq, isNull, or, sql, type SQL } from 'drizzle-orm';
+import { and, asc, desc, eq, isNotNull, isNull, or, sql, type SQL } from 'drizzle-orm';
 import type { FastifyInstance, FastifyRequest } from 'fastify';
 import { schema } from '@fuse/db';
 import { diaSP, MS_DIA, somenteDigitos } from '@fuse/shared';
-import { PREFIXO_API } from '@fuse/shared/api';
+import { PREFIXO_API, type DefinicaoRota } from '@fuse/shared/api';
 import type { Deps, Usuario } from '../contexto.js';
 import { auditar } from '../rotas/admin/comum.js';
+import { rotasAdminConteudo } from '../rotas/admin/conteudo.js';
+import { rotasAdminGestao } from '../rotas/admin/gestao.js';
+import { rotasApostilaPainel } from '../rotas/apostilaPainel.js';
+import { rotasSuper } from '../rotas/super/index.js';
 import { bloquearConta, desbloquearConta, enviarLinkSenha } from '../servicos/contaUsuario.js';
 import { consultar, contar, contem, dataSql, iso, type Db } from '../util.js';
+import { enviarComprovante, enviarImagem } from './arquivosPainel.js';
+import { ErroHttp } from './erros.js';
+import { criarRegistrador } from './registrar.js';
 
 const { usuarios } = schema;
 
 const PREFIXO = '/fuse-admin/v1';
 const JANELA_MS = 5 * 60_000;
 const UUID = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
-const FEATURES = ['health', 'metrics', 'users', 'actions'] as const;
+const FEATURES = ['health', 'metrics', 'users', 'actions', 'super_admin'] as const;
 
 class ErroConector extends Error {
   constructor(
@@ -95,6 +106,53 @@ function texto(v: unknown, campo: string, max: number): string {
   return t.slice(0, max);
 }
 
+/** Os painéis da equipe, menos o login e o 2FA próprios do site. */
+const doPainel = (def: DefinicaoRota): boolean =>
+  ['superadmin', 'conteudo', 'apostila_super'].includes(def.guarda) &&
+  !def.caminho.startsWith('/super/2fa');
+
+/** Quem age pelo super painel: o superadmin ativo mais antigo da marca, com o 2FA configurado. */
+async function donoDaMarca(db: Db, marca: Usuario['marca']): Promise<Usuario> {
+  const [u] = await db
+    .select()
+    .from(usuarios)
+    .where(
+      and(
+        eq(usuarios.marca, marca),
+        eq(usuarios.papel, 'superadmin'),
+        isNull(usuarios.excluidoEm),
+        isNull(usuarios.bloqueadoEm),
+        isNotNull(usuarios.totpAtivadoEm),
+      ),
+    )
+    .orderBy(asc(usuarios.criadoEm), asc(usuarios.id))
+    .limit(1);
+  if (!u) throw new ErroConector(503, 'Nenhum superadmin ativo com 2FA nesta marca.');
+  return u;
+}
+
+const ARQUIVO = /^data:([\w.+-]+\/[\w.+-]+);base64,([A-Za-z0-9+/]+={0,2})$/;
+
+/**
+ * O super painel manda arquivo em JSON (data URL), porque a assinatura cobre o corpo em texto. Os
+ * handlers de envio leem `req.file()`: aqui ele devolve o arquivo do JSON, com o mesmo limite.
+ */
+function arquivoDoJson(req: FastifyRequest): void {
+  const v = (req.body as { arquivo?: unknown } | null | undefined)?.arquivo;
+  const m = typeof v === 'string' ? ARQUIVO.exec(v) : null;
+  const file = async (o?: { limits?: { fileSize?: number } }) => {
+    if (!m) return undefined;
+    const dados = Buffer.from(m[2]!, 'base64');
+    return {
+      fieldname: 'arquivo',
+      mimetype: m[1]!,
+      file: { truncated: dados.length > (o?.limits?.fileSize ?? 2 * 1024 * 1024) },
+      toBuffer: async () => dados,
+    };
+  };
+  req.file = file as unknown as FastifyRequest['file'];
+}
+
 export function registrarFuseAdmin(app: FastifyInstance, deps: Deps): void {
   const chave = deps.config.fuseAdminKey;
   if (!chave) return;
@@ -104,7 +162,9 @@ export function registrarFuseAdmin(app: FastifyInstance, deps: Deps): void {
     async (inst) => {
       // A assinatura cobre o corpo exatamente como chegou: guarda o texto antes do parse.
       inst.removeContentTypeParser('application/json');
-      inst.addContentTypeParser('application/json', { parseAs: 'string' }, (req, corpo, feito) => {
+      // 8 MB: o comprovante de até 5 MB vem em base64 dentro do JSON.
+      const leitura = { parseAs: 'string', bodyLimit: 8 * 1024 * 1024 } as const;
+      inst.addContentTypeParser('application/json', leitura, (req, corpo, feito) => {
         const cru = String(corpo ?? '');
         corposCrus.set(req, cru);
         if (!cru.trim()) return feito(null, undefined);
@@ -287,6 +347,53 @@ export function registrarFuseAdmin(app: FastifyInstance, deps: Deps): void {
         }
         return { ok: true, user: mapUsuario(await alunoPorId(deps.db, u.id), agora) };
       });
+
+      void inst.register(
+        async (interno) => {
+          interno.setErrorHandler((erro, _req, reply) => {
+            if (!(erro instanceof ErroHttp)) throw erro; // os demais seguem para o tratador de cima
+            const { erro: mensagem, campos } = erro.corpo();
+            const partes = new Set([mensagem, ...Object.values(campos ?? {})]);
+            return reply.status(erro.status).send({ error: [...partes].join(' ') });
+          });
+
+          interno.addHook('preHandler', async (req) => {
+            const agora = deps.relogio.agora();
+            const url = req.routeOptions.url ?? '';
+            const marca = url.includes('/internal/apostila/') ? 'apostila' : 'fuse';
+            const u = await donoDaMarca(deps.db, marca);
+            req.usuario = { ...u, sessaoId: '', sessaoDoisFatoresEm: agora, viaSuperPainel: true };
+            if (req.method === 'GET') return;
+            // O contrato exige a reconfirmação no corpo; quem confere o código é o super painel.
+            const reconfirmado = { codigo: '000000' };
+            const corpo = req.body && typeof req.body === 'object' ? req.body : {};
+            req.body = { ...corpo, confirmacao: reconfirmado, reconfirmacao: reconfirmado };
+            arquivoDoJson(req);
+            req.log.info(
+              { ator: req.headers['x-fuse-actor'], rota: url },
+              'fuse-admin: ação do super painel',
+            );
+          });
+
+          const r = criarRegistrador(interno, deps, {
+            rateLimit: false,
+            prefixo: '',
+            filtro: doPainel,
+          });
+          rotasSuper(r);
+          rotasAdminConteudo(r);
+          rotasAdminGestao(r);
+          rotasApostilaPainel(r);
+
+          interno.get<{ Params: { nome: string } }>('/super/comprovantes/:nome', (req, reply) =>
+            enviarComprovante(deps, reply, req.params.nome),
+          );
+          interno.get<{ Params: { nome: string } }>('/admin/uploads/:nome', (req, reply) =>
+            enviarImagem(deps, reply, req.params.nome),
+          );
+        },
+        { prefix: '/internal' },
+      );
     },
     { prefix: `${PREFIXO_API}${PREFIXO}` },
   );

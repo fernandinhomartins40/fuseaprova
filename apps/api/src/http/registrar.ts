@@ -178,7 +178,13 @@ async function exigirForaDeManutencao(def: DefinicaoRota, deps: Deps): Promise<v
 export function criarRegistrador(
   app: FastifyInstance,
   deps: Deps,
-  opcoes: { rateLimit: boolean },
+  opcoes: {
+    rateLimit: boolean;
+    /** Só estas rotas (o conector do super painel registra um subconjunto). Padrão: todas. */
+    filtro?: (def: DefinicaoRota) => boolean;
+    /** Início do endereço; '' quando quem registra já tem prefixo. Padrão: PREFIXO_API. */
+    prefixo?: string;
+  },
 ): Registrador & { registradas: Set<NomeRota> } {
   const registradas = new Set<NomeRota>();
   // S-16: o balde comum fica no banco: sobrevive a deploy e reinício (antes era memória).
@@ -189,11 +195,12 @@ export function criarRegistrador(
     registradas,
     rota(nome, handler) {
       const def = ROTAS[nome] as DefinicaoRota;
+      if (opcoes.filtro && !opcoes.filtro(def)) return;
       registradas.add(nome);
       const limite = def.limite;
       app.route({
         method: def.metodo,
-        url: PREFIXO_API + def.caminho,
+        url: (opcoes.prefixo ?? PREFIXO_API) + def.caminho,
         config:
           opcoes.rateLimit && limite && !limite.balde
             ? {

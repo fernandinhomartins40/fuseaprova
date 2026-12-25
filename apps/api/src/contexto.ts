@@ -56,4 +56,6 @@ export interface UsuarioSessao extends Usuario {
   sessaoDoisFatoresEm: Date | null;
   /** Requisição feita pela IA com uma chave do MCP (sem sessão de navegador). */
   chaveIa?: { id: string; nome: string; permissoes: string[] };
+  /** Requisição assinada do super painel (Fuse Control), que já pediu o código das ações sensíveis. */
+  viaSuperPainel?: true;
 }
