@@ -141,6 +141,34 @@ describe('apostila online: pagamento (402 e webhook)', () => {
     expect((await t.chamar('apostilaCartao', { cookie: a.cookie, corpo: { parcelas: 3 } })).statusCode).toBe(409);
   });
 
+  it('D91: conta provisória sem CPF; completa os dados e só então gera a cobrança', async () => {
+    const { cpf, ...semCpf } = dados();
+    const r = await t.chamar('apostilaCadastro', { corpo: { ...semCpf, nome: 'Paula' } });
+    expect(r.statusCode, r.body).toBe(201);
+    const cookie = cookieApostila(r)!;
+    expect((await t.chamar('apostilaMe', { cookie })).json()).toMatchObject({ nome: 'Paula', dadosCompletos: false });
+    // Várias contas sem CPF convivem; sem os dados, não há cobrança.
+    const { cpf: _outro, ...semCpf2 } = dados();
+    const outra = cookieApostila(await t.chamar('apostilaCadastro', { corpo: semCpf2 }))!;
+    expect(outra).toBeDefined();
+    expect((await t.chamar('apostilaPix', { cookie })).statusCode).not.toBe(200);
+    expect((await t.chamar('apostilaDados', { corpo: { nome: 'Paula Lima', cpf } })).statusCode).toBe(401);
+    expect((await t.chamar('apostilaDados', { cookie, corpo: { nome: 'Paula', cpf } })).statusCode).toBe(400);
+    expect((await t.chamar('apostilaDados', { cookie, corpo: { nome: 'Paula Lima', cpf: '11111111111' } })).statusCode).toBe(400);
+
+    const ok = await t.chamar('apostilaDados', { cookie, corpo: { nome: 'Paula Lima', cpf } });
+    expect(ok.statusCode, ok.body).toBe(200);
+    expect(ok.json()).toMatchObject({ nome: 'Paula Lima', dadosCompletos: true });
+    // Repetir o mesmo CPF não faz mal; trocar, ou usar o de outra conta, é recusado.
+    expect((await t.chamar('apostilaDados', { cookie, corpo: { nome: 'Paula Lima', cpf } })).statusCode).toBe(200);
+    expect((await t.chamar('apostilaDados', { cookie, corpo: { nome: 'Paula Lima', cpf: dados().cpf } })).statusCode).toBe(409);
+    const repetido = await t.chamar('apostilaDados', { cookie: outra, corpo: { nome: 'Rita Souza', cpf } });
+    expect(repetido.statusCode).toBe(409);
+    expect(repetido.json().campos.cpf).toMatch(/outra conta/);
+    await comprar(cookie);
+    expect((await t.chamar('apostilaMaterias', { cookie })).statusCode).toBe(200);
+  });
+
   it('o Pix do Fuse Aprova não libera a apostila', async () => {
     const f = await t.alunoPago();
     const a = await cadastrarApostila({ email: f.email });

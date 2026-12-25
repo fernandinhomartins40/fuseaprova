@@ -1,8 +1,16 @@
 import { useState, type FormEvent } from 'react';
 import { Link, useNavigate, useParams } from 'react-router-dom';
 import { useMutation, useQueryClient } from '@tanstack/react-query';
-import { CadastroEntrada, erroDeValidacao, MENSAGENS_CADASTRO, VERSAO_TERMOS_ATUAL } from '@fuse/shared/api';
+import {
+  ApostilaCadastroEntrada,
+  erroDeValidacao,
+  MENSAGENS_APOSTILA_CONTA,
+  MENSAGENS_CADASTRO,
+  PRECO_APOSTILA_ONLINE_CENTAVOS,
+  VERSAO_TERMOS_ATUAL,
+} from '@fuse/shared/api';
 import { ErroApi, chamar, mensagemDeErro } from '../api/cliente';
+import { formatarPreco } from '../app/sessao';
 import { Campo, CamposNovaSenha } from './Campos';
 
 /** Depois de entrar (login, cadastro ou senha nova): matérias se já pagou, senão o Pix. */
@@ -26,20 +34,16 @@ function ErroGeral({ erro }: { erro: unknown }) {
   );
 }
 
+/** D91: conta provisória. Só o necessário para entrar; o CPF fica para a hora de pagar. */
 export function Cadastro() {
   const entrou = useEntrou();
-  const [f, setF] = useState({ nome: '', email: '', cpf: '', celular: '', senha: '', confirma: '' });
-  const [aceite, setAceite] = useState(false);
-  const [erroConfirma, setErroConfirma] = useState<string | null>(null);
+  const [f, setF] = useState({ nome: '', email: '', celular: '', senha: '' });
   const muda = (k: keyof typeof f) => (v: string) => setF((x) => ({ ...x, [k]: v }));
   const [locais, setLocais] = useState<Record<string, string>>({});
   const corpo = {
-    nome: f.nome,
-    email: f.email,
-    cpf: f.cpf,
-    celular: f.celular,
-    senha: f.senha,
-    aceiteTermos: aceite as true,
+    ...f,
+    // O aceite é o próprio botão: o texto logo acima dele diz isso.
+    aceiteTermos: true as const,
     versaoTermos: VERSAO_TERMOS_ATUAL,
   };
   const m = useMutation({
@@ -50,60 +54,42 @@ export function Cadastro() {
   const existente = m.error instanceof ErroApi && m.error.codigo === 'conta_existente';
   const enviar = (e: FormEvent) => {
     e.preventDefault();
-    // Mostra todos os erros de uma vez: os do formulário e o da confirmação.
-    const erro = !f.confirma ? MENSAGENS_CADASTRO.confirmarSenha : f.confirma !== f.senha ? MENSAGENS_CADASTRO.senhasDiferentes : null;
-    const r = CadastroEntrada.safeParse(corpo);
+    // Mostra todos os erros de uma vez.
+    const r = ApostilaCadastroEntrada.safeParse(corpo);
     const campos = r.success ? {} : (erroDeValidacao(r.error).campos ?? {});
-    setErroConfirma(erro);
     setLocais(campos);
     m.reset();
-    if (!erro && !Object.keys(campos).length) m.mutate();
+    if (!Object.keys(campos).length) m.mutate();
   };
   return (
     <section className="painel">
-      <h1>Criar conta</h1>
+      <h1>Crie sua conta grátis</h1>
+      <p>
+        Leva menos de um minuto e você ainda não paga nada. A apostila completa do seu cargo custa{' '}
+        <strong>{formatarPreco(PRECO_APOSTILA_ONLINE_CENTAVOS)}</strong>, uma vez só, no Pix ou em até
+        3x sem juros, com 7 dias para desistir.
+      </p>
       {existente && (
         <div className="aviso-conta" role="alert">
-          <p>{MENSAGENS_CADASTRO.contaExistente}</p>
+          <p>{MENSAGENS_APOSTILA_CONTA.emailExistente}</p>
           <p>
             <Link to="/entrar">Entrar</Link> · <Link to="/recuperar">Esqueci minha senha</Link>
           </p>
         </div>
       )}
       <form noValidate onSubmit={enviar}>
-        <Campo rotulo="Nome completo" valor={f.nome} onValor={muda('nome')} autoComplete="name" erro={c.nome} />
+        <Campo rotulo="Seu nome" valor={f.nome} onValor={muda('nome')} autoComplete="name" erro={c.nome} />
         <Campo rotulo="E-mail" type="email" valor={f.email} onValor={muda('email')} autoComplete="email" erro={existente ? undefined : c.email} />
-        <Campo rotulo="CPF" mascara="cpf" valor={f.cpf} onValor={muda('cpf')} autoComplete="off" erro={existente ? undefined : c.cpf} />
-        <Campo rotulo="Celular com DDD" type="tel" mascara="celular" valor={f.celular} onValor={muda('celular')} autoComplete="tel" erro={c.celular} />
-        <CamposNovaSenha
-          senha={f.senha}
-          confirma={f.confirma}
-          onSenha={muda('senha')}
-          onConfirma={(v) => {
-            muda('confirma')(v);
-            setErroConfirma(null);
-          }}
-          erroSenha={c.senha}
-          erroConfirma={erroConfirma}
-          pessoal={[f.email, f.nome]}
-        />
-        <div className="campo">
-          <label className="linha">
-            <input type="checkbox" checked={aceite} onChange={(e) => setAceite(e.target.checked)} />{' '}
-            <span>
-              Li e aceito os <Link to="/termos">Termos de uso</Link> e a{' '}
-              <Link to="/privacidade">Política de privacidade</Link>.
-            </span>
-          </label>
-          {c.aceiteTermos && (
-            <p className="erro" role="alert">
-              {c.aceiteTermos}
-            </p>
-          )}
-        </div>
+        <Campo rotulo="WhatsApp com DDD" type="tel" mascara="celular" valor={f.celular} onValor={muda('celular')} autoComplete="tel" erro={c.celular} />
+        <Campo rotulo="Crie uma senha" senha valor={f.senha} onValor={muda('senha')} autoComplete="new-password" erro={c.senha} />
+        <p className="nota">Pelo menos 8 caracteres. Toque no olho para conferir o que digitou.</p>
+        <p className="nota">
+          Ao criar a conta, você aceita os <Link to="/termos">Termos de uso</Link> e a{' '}
+          <Link to="/privacidade">Política de privacidade</Link>.
+        </p>
         {!existente && <ErroGeral erro={m.error} />}
         <button className="botao" type="submit" disabled={m.isPending}>
-          {m.isPending ? 'Criando…' : 'Criar conta'}
+          {m.isPending ? 'Criando…' : 'Criar minha conta'}
         </button>
       </form>
       <p>

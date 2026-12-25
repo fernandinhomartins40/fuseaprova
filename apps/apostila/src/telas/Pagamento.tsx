@@ -3,7 +3,8 @@ import { useNavigate } from 'react-router-dom';
 import { useMutation, useQuery } from '@tanstack/react-query';
 import { PARCELAS_APOSTILA_MAX, type ApostilasPixResposta } from '@fuse/shared/api';
 import { chamar, mensagemDeErro } from '../api/cliente';
-import { formatarPreco } from '../app/sessao';
+import { formatarPreco, useMe } from '../app/sessao';
+import { ComDadosDePagamento } from './DadosPagamento';
 
 /** QR code, copia e cola e o aviso de espera de um Pix (apostila e extras da loja). */
 export function QrPix(p: {
@@ -112,7 +113,27 @@ function Cartao({ valorCentavos }: { valorCentavos: number }) {
   );
 }
 
+/** /pagamento: o que a pessoa leva, os dados que faltam (conta provisória) e o Pix ou o cartão. */
 export function Pagamento() {
+  const me = useMe();
+  return (
+    <section className="painel">
+      <h1>Pagamento</h1>
+      {me.data && !me.data.comprado && (
+        <p>
+          Apostila completa do seu cargo: aulas curtas, questões comentadas e o seu progresso salvo.{' '}
+          <strong>{formatarPreco(me.data.precoCentavos)}</strong>, uma vez só, com 7 dias para
+          desistir.
+        </p>
+      )}
+      <ComDadosDePagamento>
+        <PixOuCartao />
+      </ComDadosDePagamento>
+    </section>
+  );
+}
+
+function PixOuCartao() {
   const ir = useNavigate();
   const pix = useMutation({ mutationFn: () => chamar('apostilaPix') });
   const gerar = pix.mutate;
@@ -130,8 +151,7 @@ export function Pagamento() {
   }, [comprado, ir]);
 
   return (
-    <section className="painel">
-      <h1>Pagamento</h1>
+    <>
       <h2>Pague no Pix</h2>
       {pix.isError && (
         <p role="alert" className="erro">
@@ -148,6 +168,6 @@ export function Pagamento() {
         />
       )}
       {status.data && <Cartao valorCentavos={status.data.valorCentavos} />}
-    </section>
+    </>
   );
 }

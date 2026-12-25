@@ -927,3 +927,10 @@ A Apostila Certa (R$ 97) aceita, além do Pix, o cartão em 1 a 3 parcelas sem j
 - **Biblioteca:** novos assuntos `bib-farmacia-tecnico`, `bib-pedreiro-medidas-concreto` `bib-pedreiro-alvenaria-acabamento` e `bib-engenharia-obras-projetos` (Engenheiro Civil e Arquiteto), que servem a qualquer concurso com essas profissões.
 - **Outros concursos:** a biblioteca foi publicada em produção em todos os concursos que a usam, e 96 cargos passaram a vender em 15 concursos. Ficaram fechados, mesmo passando na conta, os cargos em que as questões não são da área (em Santa Teresa-ES: Bibliotecário, Biomédico, técnicos de segurança e de turismo, defesa civil, mobilidade e médicos especialistas; no CONISCA: Auxiliar de Serviços Diversos; em Birigui: Acupunturista, Museólogo, técnicos de edificações e de segurança; em Itu: Economista; em Penápolis: técnico de segurança).
 - `concurso:auditar --todos` audita também os cargos fechados, para saber quais já podem abrir.
+
+## D91: Apostila Certa com cadastro provisório (25/12/2026, pedido do dono)
+
+- **Motivo:** os anúncios de 23 a 25/12 levaram 160 visitas ao site e nenhum cadastro. O formulário pedia seis campos, com CPF e senha repetida, antes de a pessoa ver o pagamento.
+- **Cadastro:** só nome, e-mail, WhatsApp e senha (com o olho para conferir). O aceite dos termos é o botão de criar a conta, com o aviso logo acima. A tela diz o preço, que a conta é grátis e os 7 dias para desistir.
+- **Na hora de pagar:** a conta provisória completa o nome e o CPF (`PUT /apostila/me/dados`), e em seguida saem o Pix e o cartão. O CPF entra uma vez só e continua único na marca; corrigir é com o atendimento.
+- **Sem migração:** a coluna do CPF já aceitava vazio. Contas antigas seguem iguais. Vale só para a Apostila Certa: o cadastro do Fuse Aprova não mudou.

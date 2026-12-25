@@ -65,7 +65,7 @@ export function Privacidade() {
       </p>
       <h2>O que guardamos</h2>
       <p>
-        Nome, e-mail, CPF (exigido para emitir a cobrança), a senha cifrada, o cargo escolhido, os
+        Nome, e-mail, celular, CPF (pedido só na hora de pagar, porque é exigido para emitir a cobrança), a senha cifrada, o cargo escolhido, os
         pagamentos e as suas marcações de acerto e erro.
       </p>
       <h2>Para quê</h2>

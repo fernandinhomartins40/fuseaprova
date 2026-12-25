@@ -5,6 +5,7 @@
  * `produto = 'apostila_online'`): quem paga uma marca não ganha a outra.
  */
 import { z } from 'zod';
+import { CadastroEntrada, CampoCpf, CampoNome } from './auth.js';
 import { Alternativas, AulaQuestao, DisciplinaResumo, Uuid, ZAreaCargo, ZLetra, ZOrigemQuestao } from './comum.js';
 
 /** Cookie da sessão da apostila (o do Fuse Aprova é `fuse_sessao`). */
@@ -40,12 +41,41 @@ export const ApostilaSessaoResposta = z.object({
 });
 export type ApostilaSessaoResposta = z.infer<typeof ApostilaSessaoResposta>;
 
+export const MENSAGENS_APOSTILA_CONTA = {
+  nome: 'Informe o seu nome.',
+  emailExistente: 'Já existe uma conta com este e-mail. Entre com a sua senha.',
+  cpfExistente: 'Este CPF já está em outra conta. Entre com o e-mail dela ou fale com o atendimento.',
+  cpfJaInformado: 'O CPF desta conta já foi informado. Para corrigir, fale com o atendimento.',
+} as const;
+
+/**
+ * POST /apostila/auth/cadastro (D91): conta provisória, só com nome, e-mail, celular e senha. O nome
+ * completo e o CPF, exigidos na cobrança, ficam para a hora de pagar (`ApostilaDadosEntrada`).
+ */
+export const ApostilaCadastroEntrada = CadastroEntrada.omit({ origem: true, concurso: true }).extend({
+  nome: z
+    .string({ required_error: MENSAGENS_APOSTILA_CONTA.nome })
+    .trim()
+    .max(120, 'O nome pode ter no máximo 120 caracteres.')
+    .refine((n) => /\p{L}{2,}/u.test(n), MENSAGENS_APOSTILA_CONTA.nome)
+    .transform((n) => n.replace(/\s+/g, ' ')),
+  /** A tela nova não envia; aceito para quem estava com a página antiga aberta. */
+  cpf: CampoCpf.optional(),
+});
+export type ApostilaCadastroEntrada = z.input<typeof ApostilaCadastroEntrada>;
+
+/** PUT /apostila/me/dados (D91): completa a conta provisória antes do pagamento. */
+export const ApostilaDadosEntrada = z.object({ nome: CampoNome, cpf: CampoCpf });
+export type ApostilaDadosEntrada = z.input<typeof ApostilaDadosEntrada>;
+
 /** GET /apostila/me */
 export const ApostilaMeResposta = z.object({
   id: Uuid,
   nome: z.string(),
   email: z.string(),
   comprado: z.boolean(),
+  /** D91: false = conta provisória; faltam o nome completo e o CPF para gerar a cobrança. */
+  dadosCompletos: z.boolean(),
   cargo: ApostilaCargo.nullable(),
   precoCentavos: z.number().int(),
 });

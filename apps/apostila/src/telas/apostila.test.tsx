@@ -80,9 +80,33 @@ describe('acesso e pagamento', () => {
 
   it('o cadastro mostra o erro de cada campo', async () => {
     montar('/cadastro');
-    await userEvent.click(screen.getByRole('button', { name: 'Criar conta' }));
+    await userEvent.click(screen.getByRole('button', { name: 'Criar minha conta' }));
+    expect(await screen.findByText('Informe o seu nome.')).toBeInTheDocument();
+    expect(screen.getByText('Informe um e-mail válido.')).toBeInTheDocument();
+    expect(screen.getByLabelText('WhatsApp com DDD')).toHaveAttribute('aria-invalid', 'true');
+  });
+
+  it('D91: conta provisória sem CPF; o CPF é pedido só na hora de pagar', async () => {
+    montar('/cadastro');
+    expect(screen.queryByLabelText('CPF')).not.toBeInTheDocument();
+    await userEvent.type(screen.getByLabelText('Seu nome'), 'Maria');
+    await userEvent.type(screen.getByLabelText('E-mail'), 'maria@exemplo.com.br');
+    await userEvent.type(screen.getByLabelText('WhatsApp com DDD'), '42998765432');
+    expect(screen.getByLabelText('WhatsApp com DDD')).toHaveValue('(42) 99876-5432');
+    await userEvent.type(screen.getByLabelText('Crie uma senha'), 'senha-forte-123');
+    await userEvent.click(screen.getByRole('button', { name: 'Criar minha conta' }));
+
+    const continuar = await screen.findByRole('button', { name: 'Continuar para o pagamento' });
+    expect(screen.queryByAltText(/QR code do Pix/)).not.toBeInTheDocument();
+    await userEvent.click(continuar);
     expect(await screen.findByText('Esse CPF não é válido.')).toBeInTheDocument();
-    expect(screen.getByLabelText('CPF')).toHaveAttribute('aria-invalid', 'true');
+    const nome = screen.getByLabelText('Nome completo');
+    await userEvent.clear(nome);
+    await userEvent.type(nome, 'Maria Souza');
+    await userEvent.type(screen.getByLabelText('CPF'), '12345678909');
+    expect(screen.getByLabelText('CPF')).toHaveValue('123.456.789-09');
+    await userEvent.click(continuar);
+    expect(await screen.findByAltText(/QR code do Pix/)).toBeInTheDocument();
   });
 });
 
@@ -137,9 +161,9 @@ describe('matéria do aluno: ensina e pergunta', () => {
 });
 
 describe('senha e conta', () => {
-  it('cadastro: mostra a senha, mede a força e confere a confirmação', async () => {
-    montar('/cadastro');
-    const senha = await screen.findByLabelText('Senha');
+  it('senha nova: mostra a senha, mede a força e confere a confirmação', async () => {
+    montar('/redefinir/token-de-teste-com-mais-de-20-caracteres');
+    const senha = await screen.findByLabelText('Nova senha');
     expect(senha).toHaveAttribute('type', 'password');
     await userEvent.type(senha, 'abc');
     expect(screen.getByText(/Força da senha: Muito fraca/)).toBeInTheDocument();
@@ -153,15 +177,10 @@ describe('senha e conta', () => {
     expect(screen.getByText(/As senhas coincidem/)).toBeInTheDocument();
   });
 
-  it('cadastro: CPF e celular ganham máscara; confirmação errada não envia', async () => {
-    montar('/cadastro');
-    const cpf = await screen.findByLabelText('CPF');
-    await userEvent.type(cpf, '12345678909');
-    expect(cpf).toHaveValue('123.456.789-09');
-    await userEvent.type(screen.getByLabelText('Celular com DDD'), '42998765432');
-    expect(screen.getByLabelText('Celular com DDD')).toHaveValue('(42) 99876-5432');
-    await userEvent.type(screen.getByLabelText('Senha'), 'senha-forte-123');
-    await userEvent.click(screen.getByRole('button', { name: 'Criar conta' }));
+  it('senha nova: sem a confirmação, não envia', async () => {
+    montar('/redefinir/token-de-teste-com-mais-de-20-caracteres');
+    await userEvent.type(await screen.findByLabelText('Nova senha'), 'senha-forte-123');
+    await userEvent.click(screen.getByRole('button', { name: 'Salvar e entrar' }));
     expect(await screen.findByText('Repita a senha para confirmar.')).toBeInTheDocument();
   });
 
@@ -256,7 +275,11 @@ describe('acessibilidade (axe)', () => {
     expect(r.violations.map((v) => `${v.id}: ${v.nodes[0]?.html}`)).toEqual([]);
   };
   it('início', () => rodar('/', /Estude só o que cai/));
-  it('cadastro', () => rodar('/cadastro', 'Criar conta'));
+  it('cadastro', () => rodar('/cadastro', 'Crie sua conta grátis'));
+  it('dados que faltam na conta provisória', () => {
+    simular('POST', '/api/apostila/auth/cadastro', {});
+    return rodar('/pagamento', 'Falta só isto para pagar');
+  });
   it('entrar', () => rodar('/entrar', 'Entrar'));
   it('esqueci a senha', () => rodar('/recuperar', 'Esqueci minha senha'));
   it('nova senha', () => rodar('/redefinir/token-de-teste-com-mais-de-20-caracteres', 'Criar uma nova senha'));

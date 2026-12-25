@@ -7,7 +7,7 @@ import { and, eq, gt, isNull, or } from 'drizzle-orm';
 import { schema } from '@fuse/db';
 import {
   MENSAGEM_RECUPERAR,
-  MENSAGENS_CADASTRO,
+  MENSAGENS_APOSTILA_CONTA,
   NOME_COOKIE_APOSTILA,
   VALIDADE_LINK_SENHA_MS,
   type ApostilaSessaoResposta,
@@ -50,13 +50,13 @@ export function rotasApostilaOnline(r: Registrador): void {
   r.rota('apostilaCadastro', async ({ corpo, deps, req, reply, agora }) => {
     const { db } = deps;
     const contaExistente = () => {
-      const msg = MENSAGENS_CADASTRO.contaExistente;
-      return falha('conta_existente', msg, { email: msg, cpf: msg });
+      const msg = MENSAGENS_APOSTILA_CONTA.emailExistente;
+      return falha('conta_existente', msg, { email: msg });
     };
     const [existente] = await db
       .select({ id: usuarios.id })
       .from(usuarios)
-      .where(and(eq(usuarios.marca, 'apostila'), or(eq(usuarios.email, corpo.email), eq(usuarios.cpf, corpo.cpf))))
+      .where(and(eq(usuarios.marca, 'apostila'), or(eq(usuarios.email, corpo.email), corpo.cpf ? eq(usuarios.cpf, corpo.cpf) : undefined)))
       .limit(1);
     if (existente) throw contaExistente();
     const concurso = await concursoAtivo(db);
@@ -68,7 +68,7 @@ export function rotasApostilaOnline(r: Registrador): void {
           marca: 'apostila',
           nome: corpo.nome,
           email: corpo.email,
-          cpf: corpo.cpf,
+          cpf: corpo.cpf ?? null,
           celular: corpo.celular,
           senhaHash: await gerarHashSenha(corpo.senha),
           concursoId: concurso?.id ?? null,
@@ -190,6 +190,29 @@ export function rotasApostilaOnline(r: Registrador): void {
   r.rota('apostilaMeAtualizar', async ({ usuario, corpo, deps, agora }) =>
     apostilaMe(deps.db, await trocarCargoApostila(deps.db, usuario, corpo.cargoId, agora)),
   );
+
+  // D91: o CPF entra uma vez só (a cobrança no Asaas já usa este CPF); corrigir é com o atendimento.
+  r.rota('apostilaDados', async ({ usuario, corpo, deps }) => {
+    const { nome, cpf } = corpo;
+    if (usuario.cpf) {
+      if (usuario.cpf === cpf) return apostilaMe(deps.db, usuario);
+      const msg = MENSAGENS_APOSTILA_CONTA.cpfJaInformado;
+      throw falha('conflito', msg, { cpf: msg });
+    }
+    try {
+      const [u] = (await deps.db
+        .update(usuarios)
+        .set({ nome, cpf })
+        .where(and(eq(usuarios.id, usuario.id), isNull(usuarios.cpf)))
+        .returning()) as [Usuario | undefined];
+      if (!u) throw falha('conflito', MENSAGENS_APOSTILA_CONTA.cpfJaInformado, { cpf: MENSAGENS_APOSTILA_CONTA.cpfJaInformado });
+      return await apostilaMe(deps.db, u);
+    } catch (e) {
+      const msg = MENSAGENS_APOSTILA_CONTA.cpfExistente;
+      if (ehViolacaoUnica(e)) throw falha('conflito', msg, { cpf: msg });
+      throw e;
+    }
+  });
 
   r.rota('apostilaCargos', async ({ deps }) => ({ cargos: await cargosDaApostila(deps.db) }));
 

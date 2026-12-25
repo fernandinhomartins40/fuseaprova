@@ -48,6 +48,7 @@ const ALTERNATIVAS = [
 const novoEstado = () => ({
   logado: false,
   comprado: false,
+  dadosCompletos: true, // D91: o cadastro cria a conta provisória (false)
   cargo: null as (typeof CARGOS)[number] | null,
   pixEm: null as number | null,
   marcas: new Map<string, 'acertou' | 'errou'>(),
@@ -123,6 +124,7 @@ export function simular(metodo: string, caminhoCompleto: string, corpo: unknown)
     nome: 'Aluno Teste',
     email: 'aluno@exemplo.com.br',
     comprado: estado.comprado,
+    dadosCompletos: estado.dadosCompletos,
     cargo: estado.cargo,
     precoCentavos: 9700,
   });
@@ -142,6 +144,7 @@ export function simular(metodo: string, caminhoCompleto: string, corpo: unknown)
   }
   if (k === 'POST /apostila/auth/cadastro' || k === 'POST /apostila/auth/login') {
     estado.logado = true;
+    if (k.endsWith('cadastro')) estado.dadosCompletos = false;
     return ok('apostilaLogin', {
       usuario: { id: id(99), nome: 'Aluno Teste', email: 'aluno@exemplo.com.br' },
       comprado: estado.comprado,
@@ -176,6 +179,10 @@ export function simular(metodo: string, caminhoCompleto: string, corpo: unknown)
   if (k === 'DELETE /apostila/me') {
     estado.logado = false;
     return ok('apostilaExcluir', { ok: true });
+  }
+  if (k === 'PUT /apostila/me/dados') {
+    estado.dadosCompletos = true;
+    return ok('apostilaDados', me());
   }
   if (k === 'PATCH /apostila/me') {
     estado.cargo = CARGOS.find((c) => c.id === (corpo as { cargoId: string }).cargoId) ?? null;

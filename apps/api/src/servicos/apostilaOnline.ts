@@ -59,7 +59,7 @@ export async function apostilaMe(db: Db, u: Usuario): Promise<ApostilaMeResposta
     cargoDe(db, u),
     precoDoProduto(db, 'apostila_online'),
   ]);
-  return { id: u.id, nome: u.nome, email: u.email, comprado, cargo, precoCentavos };
+  return { id: u.id, nome: u.nome, email: u.email, comprado, dadosCompletos: !!u.cpf && !!u.celular, cargo, precoCentavos };
 }
 
 /**
