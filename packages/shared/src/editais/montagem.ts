@@ -28,7 +28,8 @@ export interface MontagemConcurso {
   municipio: string;
   uf: string;
   ano: number;
-  dataProva: string;
+  /** null = sem data (ainda não marcada ou suspensa). */
+  dataProva: string | null;
   links: { titulo: string; url: string }[];
   cargos: CargoDaMontagem[];
   /** D77: o edital público (página do concurso); vai para `concursos.edital`. */

@@ -10,6 +10,7 @@ import {
 import { CARGOS_PALMITAL, DATAS_PALMITAL } from './palmital2026/cargos.js';
 import { EDITAL_PUBLICO_PALMITAL } from './palmital2026/editalPublico.js';
 import { EDITAIS, pacoteDoConcurso } from './index.js';
+import { MONTAGENS } from './montagens.js';
 
 describe('EditalPublico (D77)', () => {
   it('o de Palmital passa no schema e repete os dados de hoje', () => {
@@ -49,6 +50,16 @@ describe('EditalPublico (D77)', () => {
     expect(linksDeInscricao({ links: [orgao, pdf, banca] })).toEqual([banca]);
     expect(linksDeInscricao({ links: [orgao, pdf] })).toEqual([orgao]);
     expect(linksDeInscricao({ links: [pdf] })).toEqual([]);
+  });
+
+  it('D95: São Gonçalo fica sem data de prova, com o aviso da suspensão e a venda aberta', () => {
+    const m = MONTAGENS.find((x) => x.slug === 'sao-goncalo-rj-2026')!;
+    const e = EditalPublicoSchema.parse(m.edital);
+    expect(m.dataProva).toBeNull();
+    expect(e.aviso?.titulo).toBe('Prova suspensa pela Justiça');
+    expect(e.inscricoes?.fim).toBe('2026-12-23');
+    expect(e.cronograma.every((x) => x.inicio < '2027-01-01')).toBe(true);
+    expect(vendaAberta({ venda: 'vendendo', dataProva: m.dataProva }, new Date('2027-03-01'))).toBe(true);
   });
 
   it('D94: todo concurso tem de 1 a 2 páginas de inscrição, específicas e em https', () => {

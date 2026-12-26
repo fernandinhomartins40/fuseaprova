@@ -119,7 +119,7 @@ def gerar(slug: str) -> None:
         assert cargos_app[-1]['comuns'] in d['comuns'], (c['nome'], cargos_app[-1]['comuns'])
 
     edital = {k: d[k] for k in ('orgao', 'numero', 'banca', 'publicacao', 'regime', 'validade', 'links',
-                                'cronograma', 'inscricoes') if d.get(k)}
+                                'cronograma', 'inscricoes', 'aviso') if d.get(k)}
     edital['cargos'] = cargos_edital
     edital['provas'] = [p for p in d['provas'] if p['nivel'] in NIVEIS]
     if d.get('notaMinima'):
@@ -185,7 +185,7 @@ def gerar(slug: str) -> None:
         f"  banca: '{d['banca']}',\n"
         f"  orgao: {json.dumps(d['orgao'], ensure_ascii=False)},\n"
         f"  municipio: {json.dumps(cidade, ensure_ascii=False)},\n"
-        f"  uf: '{d['uf']}',\n  ano: {d['ano']},\n  dataProva: '{d['dataProva']}',\n"
+        f"  uf: '{d['uf']}',\n  ano: {d['ano']},\n  dataProva: {json.dumps(d['dataProva'])},\n"
         f"  links: [{json.dumps(link, ensure_ascii=False)}],\n"
         f"  cargos: CARGOS_{X}.map((c) =>\n"
         f"    montarCargo(c, PROVAS_{X}, COMUNS_{X}[COMUNS_DO_CARGO_{X}[c.codigo]!]!, ESPECIFICOS_{X}[c.codigo]!),\n"

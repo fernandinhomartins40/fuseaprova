@@ -64,6 +64,8 @@ export const EditalPublicoSchema = z.object({
       provavel: z.boolean().optional(),
     }),
   ),
+  /** D95: recado importante no alto da página do concurso (prova suspensa, por exemplo). */
+  aviso: z.object({ titulo: texto, texto: texto }).optional(),
   /** Prazo das inscrições (para o cartão da vitrine). */
   inscricoes: z.object({ inicio: dia, fim: dia }).optional(),
   cargos: z.array(CargoEditalSchema).min(1),

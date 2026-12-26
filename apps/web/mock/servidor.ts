@@ -1942,6 +1942,7 @@ const EDITAL_MOCK = {
   ],
   provas: [{ nivel: 'superior' as const, materias: [{ nome: 'Português', questoes: 10, valor: 2, total: 20 }] }],
   retificacoes: [],
+  aviso: { titulo: 'Prova suspensa pela Justiça', texto: 'Ainda não há nova data.' },
 };
 
 function vitrineMock() {

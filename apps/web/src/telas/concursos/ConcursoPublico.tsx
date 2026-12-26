@@ -47,6 +47,14 @@ export default function ConcursoPublico() {
       <CabecalhoVoltar para="/concursos" />
       <div className={s.pilha}>
         <CabecalhoConcurso c={c} />
+        {e.aviso ? (
+          <section className={s.aviso} aria-labelledby="aviso-concurso">
+            <h2 id="aviso-concurso" className={s.subtitulo}>
+              {e.aviso.titulo}
+            </h2>
+            <p className={s.texto}>{e.aviso.texto}</p>
+          </section>
+        ) : null}
         <InscricaoOficial c={c} />
 
         <Cartao como="section">

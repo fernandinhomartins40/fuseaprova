@@ -15,8 +15,8 @@ export const EDITAL_PUBLICO_SAO_GONCALO: EditalPublico = {
       url: 'https://selecon.selecao.net.br/informacoes/73/',
     },
     {
-      titulo: 'Edital nº 001/PMSG/2026 consolidado até a Retificação nº 03',
-      url: 'https://anexos-r2.selecao.net.br/uploads/746/concursos/73/anexos/e53c8ab7-edf1-4519-b5b5-630d875a9f8b.pdf',
+      titulo: 'Edital nº 001/PMSG/2026 consolidado até a Retificação nº 04',
+      url: 'https://anexos-r2.selecao.net.br/uploads/746/concursos/73/anexos/791ca49f-60a9-4932-86fb-0f4bfd51556c.pdf',
     },
     {
       titulo: 'Retificação nº 01',
@@ -29,6 +29,10 @@ export const EDITAL_PUBLICO_SAO_GONCALO: EditalPublico = {
     {
       titulo: 'Retificação nº 03',
       url: 'https://anexos-r2.selecao.net.br/uploads/746/concursos/73/anexos/1ca5aa3b-a83f-43a6-8c08-e886b4f8895f.pdf',
+    },
+    {
+      titulo: 'Retificação nº 04',
+      url: 'https://anexos-r2.selecao.net.br/uploads/746/concursos/73/anexos/a9eba4dd-5369-420e-9a6b-dda2a5e30b98.pdf',
     },
     {
       titulo: 'Comunicado de 23/11/2026: suspensão do cronograma',
@@ -47,8 +51,8 @@ export const EDITAL_PUBLICO_SAO_GONCALO: EditalPublico = {
     },
     {
       inicio: '2026-09-28',
-      texto: 'Período de inscrições (prorrogado pela Retificação nº 03)',
-      fim: '2026-12-15',
+      texto: 'Período de inscrições (prorrogado pela Retificação nº 04)',
+      fim: '2026-12-23',
     },
     {
       inicio: '2026-10-19',
@@ -61,47 +65,23 @@ export const EDITAL_PUBLICO_SAO_GONCALO: EditalPublico = {
         'Cronograma suspenso por decisão judicial (Ação Civil Pública nº 3040954-15.2026.8.19.0004); novas datas a divulgar',
     },
     {
-      inicio: '2026-12-16',
+      inicio: '2026-12-18',
+      texto:
+        'Retificação nº 04: todas as etapas depois das inscrições, inclusive a Prova Objetiva (antes em 24/01/2027), ficam suspensas até nova decisão judicial',
+    },
+    {
+      inicio: '2026-12-28',
       texto: 'Vencimento do boleto e último dia para pagamento',
-    },
-    {
-      inicio: '2027-01-11',
-      texto: 'Homologação final das inscrições',
-    },
-    {
-      inicio: '2027-01-20',
-      texto: 'Cartão de Convocação com local da Prova Objetiva',
-    },
-    {
-      inicio: '2027-01-24',
-      texto: 'Aplicação da Prova Objetiva (1ª Etapa), data anterior à suspensão',
-    },
-    {
-      inicio: '2027-01-25',
-      texto: 'Gabarito preliminar',
-    },
-    {
-      inicio: '2027-02-16',
-      texto: 'Resultado final da Prova Objetiva e convocação para a PCF',
-    },
-    {
-      inicio: '2027-02-27',
-      texto: 'Prova de Capacidade Física (2ª Etapa)',
-      fim: '2027-02-28',
-    },
-    {
-      inicio: '2027-04-10',
-      texto: 'Avaliação Médica (3ª Etapa)',
-      fim: '2027-04-11',
-    },
-    {
-      inicio: '2027-05-02',
-      texto: 'Avaliação Psicológica (4ª Etapa)',
     },
   ],
   inscricoes: {
     inicio: '2026-09-28',
-    fim: '2026-12-15',
+    fim: '2026-12-23',
+  },
+  aviso: {
+    titulo: 'Prova suspensa pela Justiça',
+    texto:
+      'A prova objetiva, que seria em 24/01/2027, está suspensa por decisão judicial (Ação Civil Pública nº 3040954-15.2026.8.19.0004), e ainda não há nova data. O concurso não foi cancelado, e as inscrições já feitas continuam válidas. O novo cronograma sairá no site da banca.',
   },
   cargos: [
     {
@@ -205,6 +185,13 @@ export const EDITAL_PUBLICO_SAO_GONCALO: EditalPublico = {
       resumo:
         'Por decisão judicial (Ação Civil Pública nº 3040954-15.2026.8.19.0004), o cronograma está suspenso e as inscrições serão prorrogadas por 30 dias a partir da publicação da decisão. O concurso não foi cancelado; as novas datas, inclusive a da prova (antes 24/01/2027), ainda serão divulgadas.',
       url: 'https://anexos-r2.selecao.net.br/uploads/746/concursos/73/anexos/d505c817-09c1-46a2-90e2-9af71117eaaa.pdf',
+    },
+    {
+      data: '2026-12-18',
+      titulo: 'Retificação nº 04: prova suspensa',
+      resumo:
+        'Inscrições até 23/12/2026 (boleto até 28/12); as já feitas continuam válidas. Por decisão judicial, ficam suspensas todas as etapas depois das inscrições, inclusive a Prova Objetiva de 24/01/2027. O novo cronograma ainda será divulgado.',
+      url: 'https://anexos-r2.selecao.net.br/uploads/746/concursos/73/anexos/a9eba4dd-5369-420e-9a6b-dda2a5e30b98.pdf',
     },
   ],
 };

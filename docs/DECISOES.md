@@ -956,3 +956,9 @@ A Apostila Certa (R$ 97) aceita, além do Pix, o cartão em 1 a 3 parcelas sem j
 - O link sai de `edital.links` (`linksDeInscricao`): fica a página da banca, sem PDF nem site da prefeitura. Concurso com dois editais mostra os dois.
 - Inscrição ainda não aberta ou já encerrada: o botão vira "Página oficial do concurso", com a data.
 - **Concurso novo:** o primeiro link do edital deve ser a página do concurso na banca, nunca a página inicial dela.
+
+## D95: concurso com a prova suspensa (26/12/2026, decisão do dono)
+
+- São Gonçalo-RJ: a Retificação nº 04 (18/12/2026) suspendeu a prova por decisão judicial. O concurso fica sem data da prova e **a venda continua aberta** (sem data, vale a situação `vendendo`).
+- O edital público ganhou o campo opcional `aviso` (título e texto), mostrado no alto de `/concursos/<slug>`.
+- Sem data não há contagem de dias nem Intensivão. Quando sair a nova data: preencher a data da prova e tirar o aviso.

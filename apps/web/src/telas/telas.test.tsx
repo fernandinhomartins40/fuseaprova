@@ -501,6 +501,10 @@ ${paragrafo}`);
     v.unmount();
     abrir('/concursos/vila-modelo-pr-2026');
     expect(await screen.findByRole('heading', { name: 'Linha do tempo' })).toBeInTheDocument();
+    // D95: o aviso do edital aparece no alto da página.
+    expect(screen.getByRole('region', { name: 'Prova suspensa pela Justiça' })).toHaveTextContent(
+      'Ainda não há nova data.',
+    );
     // D94: a inscrição oficial leva à página da banca.
     const inscricao = screen.getByRole('heading', { name: 'Inscrição oficial' }).closest('section')!;
     expect(within(inscricao).getByRole('link')).toHaveAttribute(
