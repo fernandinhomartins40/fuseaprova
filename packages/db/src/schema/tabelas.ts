@@ -656,6 +656,12 @@ export const cupons = pgTable('cupons', {
   umPorAluno: boolean('um_por_aluno').notNull().default(false),
   /** Só estes e-mails (minúsculos) podem usar; null = qualquer aluno. */
   emails: text('emails').array(),
+  /** D96: convite de uma pessoa só. O celular convidado (só dígitos) precisa ser o do cadastro. */
+  celular: varchar('celular', { length: 11 }),
+  /** D96: CPF dono do convite; vazio, fica o do primeiro aluno que gerar a cobrança com ele. */
+  cpf: varchar('cpf', { length: 11 }),
+  /** D96: máximo de parcelas no cartão com este cupom; null = o normal. */
+  parcelasMax: smallint('parcelas_max'),
   /** Só para este concurso; null = qualquer um. */
   concursoId: uuid('concurso_id').references(() => concursos.id, { onDelete: 'cascade' }),
   ativo: boolean('ativo').notNull().default(true),

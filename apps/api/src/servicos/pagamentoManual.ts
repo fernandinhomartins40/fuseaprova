@@ -30,6 +30,7 @@ import { liberarConcurso, precoDoConcurso, revogarConcurso } from './concursos.j
 import { confirmarPagamento, enviarEmailConfirmacao, valorMenorQueOPedido, type Pedido } from './pagamento.js';
 import { encerrarSessoesDoUsuario } from './sessoes.js';
 import { concursoDoUsuario } from './usuario.js';
+import { avisarVenda } from './vendasPainel.js';
 
 /** V-02: reembolso já pedido ao Asaas — o concurso do pagamento não é religado. */
 const MSG_REEMBOLSO_PEDIDO =
@@ -44,6 +45,18 @@ export interface DadosAprovacao {
   referencia?: string | undefined;
   comprovante?: string | undefined;
   acaoAsaas: 'receber_em_dinheiro' | 'cancelar';
+}
+
+/** D96: quem pagou por fora não recebe mais lembrete da campanha do WhatsApp. */
+function pararLembretes(deps: Deps, pedido: Pedido, aluno: Usuario): void {
+  if (pedido.produto !== 'concurso' || aluno.marca !== 'fuse' || !aluno.celular) return;
+  void avisarVenda(deps.config.campanhas, deps.log, {
+    origem: 'fuseaprova',
+    evento: 'parar',
+    event_id: `parar-${pedido.id}`,
+    cliente_id: aluno.id,
+    telefone: aluno.celular,
+  });
 }
 
 /** Grava a auditoria dentro da transação da mudança. */
@@ -301,6 +314,7 @@ export async function aprovarPedidoManual(
     };
   }
   enviarEmailConfirmacao(deps, r.depois, r.aluno);
+  pararLembretes(deps, r.depois, r.aluno);
   const cobranca = r.antes.asaasPaymentId && !r.antes.canceladoEm ? r.antes.asaasPaymentId : null;
   const asaas = await tratarCobrancaAberta(deps, cobranca, d, agora, r.depois.valorCentavos, r.antes.canceladoEm !== null);
   return {
@@ -411,6 +425,7 @@ export async function aprovarPagamentoManual(
     };
   }
   enviarEmailConfirmacao(deps, r.depois, r.aluno);
+  pararLembretes(deps, r.depois, r.aluno);
   return {
     resposta: {
       pedidoId: r.depois.id,

@@ -24,7 +24,7 @@ import { emailApostilasLiberadas, emailBoasVindas, emailReembolso } from '../int
 import { emailApostilaExtraLiberado, emailApostilaLiberada, emailApostilaReembolso } from '../integracoes/emailApostila.js';
 import { lerDataAsaas, removerCobrancaAsaas } from '../integracoes/asaas.js';
 import { concursoAbertoPorId, liberarConcurso, precoDoConcurso, revogarConcurso } from './concursos.js';
-import { cupomValido, descricaoCupom, garantirReservaCupom, precoComCupom, type FormaCupom } from './precos.js';
+import { cupomValido, descricaoCupom, garantirReservaCupom, precoComCupom, prenderCupomAoCpf, type FormaCupom } from './precos.js';
 import { encerrarSessoesDoUsuario } from './sessoes.js';
 import { concursoDoUsuario } from './usuario.js';
 import { iso, isoOuNull, type Db } from '../util.js';
@@ -210,6 +210,7 @@ async function dadosDaCompra(
   }
   // D23: cupom conferido aqui (inválido = 400 com campos.cupom); o valor sai só do servidor.
   const cupom = cupomCodigo ? await cupomValido(db, cupomCodigo, concurso.id, agora, u.id, forma) : null;
+  if (cupom && u.cpf) await prenderCupomAoCpf(db, cupom, u.cpf);
   const preco = precoComCupom(await precoDoConcurso(deps, db, u.id, concurso.id, agora), cupom, forma);
   return { u, concurso, cupom, preco };
 }
@@ -255,6 +256,9 @@ export async function gerarCartao(
   const { db, asaas } = deps;
   const resultado = await umPorAluno(usuario.id, async () => {
     const { u, concurso, cupom, preco } = await dadosDaCompra(deps, usuario.id, agora, concursoIdPedido, cupomCodigo, 'cartao');
+    if (cupom?.parcelasMax && parcelas > cupom.parcelasMax) {
+      throw falha('validacao', `Com este cupom, o cartão vai até ${cupom.parcelasMax}x.`, { parcelas: `Até ${cupom.parcelasMax}x.` });
+    }
     const [pendente] = await db
       .select()
       .from(pedidos)
@@ -361,6 +365,8 @@ export async function consultarCupom(
     valePix: cupom.valePix,
     valeCartao: cupom.valeCartao,
     valorCartaoCentavos: cartao,
+    parcelasMax: cupom.parcelasMax,
+    validoAte: isoOuNull(cupom.validoAte),
   };
 }
 

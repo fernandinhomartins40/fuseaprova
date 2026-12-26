@@ -10,7 +10,8 @@ import type { Config } from '../config.js';
 export interface EventoVenda {
   /** D92: cada marca tem o seu pixel no painel; uma nunca alimenta o da outra. */
   origem: 'fuseaprova' | 'apostilacerta';
-  evento: 'cadastro' | 'compra';
+  /** 'parar' (D96): pagou por fora; sai dos lembretes do WhatsApp, sem contar como venda na Meta. */
+  evento: 'cadastro' | 'compra' | 'parar';
   /** O mesmo id não conta duas vezes no painel nem na Meta. */
   event_id: string;
   cliente_id: string;

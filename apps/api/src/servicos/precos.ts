@@ -9,7 +9,7 @@
  *   cancelados no Asaas (DELETE /payments/{id}) e marcados vencidos aqui: o aluno gera outro, já
  *   com o valor novo, na próxima vez que abrir o pagamento. Um Pix antigo nunca fica pagável.
  */
-import { and, count, eq, inArray, isNotNull, sql } from 'drizzle-orm';
+import { and, count, eq, inArray, isNotNull, isNull, sql } from 'drizzle-orm';
 import { schema } from '@fuse/db';
 import { aplicarCupom, descreverCupom, formatarReais, normalizarCodigoCupom, precoParaAluno, precoVigenteConcurso } from '@fuse/shared';
 import { PrecosProduto } from '@fuse/shared/api';
@@ -152,6 +152,11 @@ export async function motivoCupomInvalido(
     const [u] = await db.select({ email: usuarios.email }).from(usuarios).where(eq(usuarios.id, o.usuarioId));
     if (!u || !cupom.emails.includes(u.email.toLowerCase())) return 'Este cupom não vale para a sua conta.';
   }
+  // D96: convite pessoal. O CPF manda; sem CPF ainda, vale o celular que recebeu o convite.
+  if ((cupom.cpf || cupom.celular) && o.usuarioId) {
+    const [u] = await db.select({ cpf: usuarios.cpf, celular: usuarios.celular }).from(usuarios).where(eq(usuarios.id, o.usuarioId));
+    if (cupom.cpf ? u?.cpf !== cupom.cpf : !mesmoCelular(u?.celular, cupom.celular)) return MENSAGEM_CUPOM_PESSOAL;
+  }
   if (cupom.umPorAluno && o.usuarioId) {
     const [ja] = await db
       .select({ id: pedidos.id })
@@ -164,6 +169,23 @@ export async function motivoCupomInvalido(
     return MENSAGEM_LIMITE_CUPOM;
   }
   return null;
+}
+
+export const MENSAGEM_CUPOM_PESSOAL =
+  'Este presente é pessoal: só vale na conta com o CPF e o WhatsApp de quem recebeu o convite.';
+
+/** Mesmo DDD e mesmos 8 últimos dígitos (o nono dígito varia entre o WhatsApp e o cadastro). */
+function mesmoCelular(a: string | null | undefined, b: string | null | undefined): boolean {
+  const chave = (n: string) => n.slice(0, 2) + n.slice(-8);
+  return !!a && !!b && chave(a) === chave(b);
+}
+
+/** D96: a primeira cobrança prende o convite pessoal ao CPF do aluno; outro CPF não usa mais. */
+export async function prenderCupomAoCpf(db: Db, cupom: Cupom, cpf: string): Promise<void> {
+  if (!cupom.celular || cupom.cpf) return;
+  await db.update(cupons).set({ cpf }).where(and(eq(cupons.id, cupom.id), isNull(cupons.cpf)));
+  const [c] = await db.select({ cpf: cupons.cpf }).from(cupons).where(eq(cupons.id, cupom.id));
+  if (c?.cpf !== cpf) throw falha('validacao', MENSAGEM_CUPOM_PESSOAL, { cupom: MENSAGEM_CUPOM_PESSOAL });
 }
 
 export type FormaCupom = 'pix' | 'cartao';

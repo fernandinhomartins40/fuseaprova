@@ -962,3 +962,10 @@ A Apostila Certa (R$ 97) aceita, além do Pix, o cartão em 1 a 3 parcelas sem j
 - São Gonçalo-RJ: a Retificação nº 04 (18/12/2026) suspendeu a prova por decisão judicial. O concurso fica sem data da prova e **a venda continua aberta** (sem data, vale a situação `vendendo`).
 - O edital público ganhou o campo opcional `aviso` (título e texto), mostrado no alto de `/concursos/<slug>`.
 - Sem data não há contagem de dias nem Intensivão. Quando sair a nova data: preencher a data da prova e tirar o aviso.
+
+## D96: convite pessoal com desconto (26/12/2026, pedido do dono)
+
+- Campanha "presente de Natal": R$ 100 de desconto (R$ 197 por R$ 97), por 3 dias, no Pix ou em até 2x no cartão, só para quem está no grupo de Palmital ou se cadastrou e não pagou. Aluno pagante nunca recebe.
+- O cupom ganhou `celular`, `cpf` e `parcelas_max`. Cada pessoa tem o seu código, com 1 uso. Quem já tem cadastro: vale só no CPF dele. Quem não tem: a conta precisa ter o WhatsApp convidado, e a primeira cobrança prende o convite ao CPF.
+- O Pix gerado antes do fim do prazo segue pagável até vencer (24 h).
+- Lembretes pelo painel de campanhas, que para de escrever a quem comprar (evento `compra`), pagar por fora (evento `parar`), responder ou pedir para sair.

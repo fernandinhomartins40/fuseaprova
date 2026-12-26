@@ -281,6 +281,13 @@
       "when": 1798243200000,
       "tag": "0039_indice_questao_recente",
       "breakpoints": true
+    },
+    {
+      "idx": 40,
+      "version": "7",
+      "when": 1798329600000,
+      "tag": "0040_cupom_pessoal",
+      "breakpoints": true
     }
   ]
 }

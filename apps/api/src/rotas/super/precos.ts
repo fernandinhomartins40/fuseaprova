@@ -113,6 +113,9 @@ async function itensCupons(db: Db, appUrl: string, agora: Date, onde?: ReturnTyp
     valeCartao: c.valeCartao,
     valorCartao: c.valorCartao,
     emails: c.emails,
+    celular: c.celular,
+    cpf: c.cpf,
+    parcelasMax: c.parcelasMax,
     concursoId: c.concursoId,
     concursoNome: concursoNome ?? null,
     ativo: c.ativo,
@@ -150,6 +153,9 @@ function dadosCupom(c: Omit<CupomSalvarEntrada, 'motivo' | 'confirmacao'> & { co
     valeCartao: c.valeCartao ?? true,
     valorCartao: c.valorCartao ?? null,
     emails: c.emails?.length ? [...new Set(c.emails)] : null,
+    celular: c.celular ?? null,
+    cpf: c.cpf ?? null,
+    parcelasMax: c.parcelasMax ?? null,
     concursoId: c.concursoId,
     ativo: c.ativo,
   };
@@ -182,6 +188,8 @@ function resumoCupom(c: Cupom) {
     limiteUsos: c.limiteUsos,
     umPorAluno: c.umPorAluno,
     emails: c.emails?.length ?? null,
+    pessoal: !!(c.celular || c.cpf),
+    parcelasMax: c.parcelasMax,
     concursoId: c.concursoId,
     ativo: c.ativo,
   };

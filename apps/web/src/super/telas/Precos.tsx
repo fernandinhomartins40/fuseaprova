@@ -318,6 +318,8 @@ interface FormCupom {
   valorCartao: string;
   /** Um e-mail por linha; vazio = qualquer aluno. */
   emails: string;
+  /** D96: convite pessoal (criado pela campanha): a tela não edita, só preserva ao salvar. */
+  pessoal: Pick<CupomSalvarEntrada, 'celular' | 'cpf' | 'parcelasMax'>;
   concursoId: string;
   ativo: boolean;
   motivo: string;
@@ -336,6 +338,7 @@ const VAZIO: FormCupom = {
   valeCartao: true,
   valorCartao: '',
   emails: '',
+  pessoal: {},
   concursoId: '',
   ativo: true,
   motivo: '',
@@ -358,6 +361,7 @@ function formDe(c: CupomItem): FormCupom {
     valeCartao: c.valeCartao,
     valorCartao: c.valorCartao === null ? '' : c.tipo === 'percentual' ? String(c.valorCartao) : paraCampo(c.valorCartao),
     emails: (c.emails ?? []).join('\n'),
+    pessoal: { celular: c.celular, cpf: c.cpf, parcelasMax: c.parcelasMax },
     concursoId: c.concursoId ?? '',
     ativo: c.ativo,
     motivo: '',
@@ -379,6 +383,7 @@ function entradaDe(f: FormCupom, confirmacao: CupomSalvarEntrada['confirmacao'])
     valeCartao: f.valeCartao,
     valorCartao: f.valeCartao && f.valorCartao.trim() ? descontoDoCampo(f.tipo, f.valorCartao) : null,
     emails: emails.length ? emails : null,
+    ...f.pessoal,
     concursoId: f.concursoId || null,
     ativo: f.ativo,
     motivo: f.motivo.trim(),

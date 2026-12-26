@@ -42,6 +42,16 @@ const BENEFICIOS = [
   'Até o dia da prova',
 ];
 
+/** "seu desconto vale até 30/12 às 20h" (horário de São Paulo). */
+function textoPrazo(validoAte: string): string {
+  const p = Object.fromEntries(
+    new Intl.DateTimeFormat('pt-BR', { timeZone: 'America/Sao_Paulo', day: '2-digit', month: '2-digit', hour: '2-digit', minute: '2-digit', hourCycle: 'h23' })
+      .formatToParts(new Date(validoAte))
+      .map((x) => [x.type, x.value]),
+  );
+  return `seu desconto vale até ${p.day}/${p.month} às ${p.hour}h${p.minute === '00' ? '' : p.minute}`;
+}
+
 type Estado = 'inicial' | 'gerando' | 'aguardando' | 'expirado' | 'erro' | 'pago';
 
 /**
@@ -238,7 +248,7 @@ export default function Pagamento() {
     const aba = window.open('', '_blank');
     setAbrindoCartao(true);
     try {
-      const r = await chamar('pagamentoCartao', { corpo: { concursoId: concursoPedido, cupom: cupomCartao.current, parcelas } });
+      const r = await chamar('pagamentoCartao', { corpo: { concursoId: concursoPedido, cupom: cupomCartao.current, parcelas: parcelasEscolhidas } });
       if (aba) {
         aba.opener = null;
         aba.location.href = r.url;
@@ -291,6 +301,9 @@ export default function Pagamento() {
   const cartaoAte = config.data?.cartaoAte ?? null;
   // O cupom que vale no cartão libera o cartão mesmo fora da campanha (pedido do dono em 09/12).
   const cartaoLiberado = !!cartaoAte || !!cupomInfo?.valeCartao;
+  // D96: o convite pessoal pode ter menos parcelas.
+  const maxParcelas = cupomInfo?.parcelasMax ?? PARCELAS_CARTAO_MAX;
+  const parcelasEscolhidas = Math.min(parcelas, maxParcelas);
 
   const precoRiscado =
     pix?.valorOriginalCentavos ??
@@ -363,12 +376,13 @@ export default function Pagamento() {
             <p className={s.rotulo}>ACESSO COMPLETO</p>
             {precoRiscado ? <p className={s.precoDe}>de {formatarReais(precoRiscado).replace(',00', '')}</p> : null}
             <p className={s.preco}>{valorAtual !== undefined ? formatarReais(valorAtual).replace(',00', '') : 'R$ …'}</p>
+            {cupomInfo?.validoAte ? <p className={s.precoSub}>{textoPrazo(cupomInfo.validoAte)}</p> : null}
             {promoAte ? <p className={s.precoSub}>preço promocional até {promoAte}</p> : null}
             <p className={s.precoSub}>
               {cupomInfo && !cupomInfo.valePix
-                ? 'em até 6x sem juros no cartão, com o seu cupom'
+                ? `em até ${maxParcelas}x sem juros no cartão, com o seu cupom`
                 : cartaoLiberado
-                  ? 'no Pix ou em até 6x sem juros no cartão'
+                  ? `no Pix ou em até ${maxParcelas}x sem juros no cartão`
                   : 'à vista no Pix · pagamento único'}
             </p>
           </div>
@@ -514,7 +528,7 @@ export default function Pagamento() {
           <h2 className={s.cartaoTitulo}>Prefere o cartão de crédito?</h2>
           <p className={s.cartaoTexto}>
             {/* CARTAO_ATE=9999-12-31 é o cartão sem prazo (pedido do dono em 06/12): não mostra data */}
-            Em até {PARCELAS_CARTAO_MAX}x sem juros
+            Em até {maxParcelas}x sem juros
             {cartaoAte && cartaoAte < '9999' && !cupomInfo?.valeCartao ? `, só até ${cartaoAte.split('-').reverse().join('/')}` : ''}.
           </p>
           <label className={s.cartaoRotulo} htmlFor="parcelas">
@@ -523,10 +537,10 @@ export default function Pagamento() {
           <select
             id="parcelas"
             className={s.cartaoParcelas}
-            value={parcelas}
+            value={parcelasEscolhidas}
             onChange={(e) => setParcelas(Number(e.target.value))}
           >
-            {Array.from({ length: PARCELAS_CARTAO_MAX }, (_, i) => i + 1).map((n) => (
+            {Array.from({ length: maxParcelas }, (_, i) => i + 1).map((n) => (
               <option key={n} value={n}>
                 {valorCartao
                   ? `${n}x de ${formatarReais(Math.ceil(valorCartao / n))}${n > 1 ? ' sem juros' : ''}`

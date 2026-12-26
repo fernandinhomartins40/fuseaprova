@@ -8,6 +8,7 @@ import { formatarReais } from '../formatacao.js';
 import { DESCONTO_MAXIMO_PERCENTUAL, normalizarCodigoCupom, PRECO_MAXIMO_CENTAVOS, PRECO_MINIMO_CENTAVOS } from '../precos.js';
 import { CampoEmail } from './auth.js';
 import { DataHora, Dia, Uuid } from './comum.js';
+import { PARCELAS_CARTAO_MAX } from './pagamento.js';
 import { MotivoObrigatorio, Reconfirmacao } from './superadmin.js';
 
 export const ZTipoCupom = z.enum(TIPOS_CUPOM);
@@ -164,6 +165,12 @@ const CupomBase = z.object({
   valorCartao: z.number().int('Use um número inteiro.').min(1, 'Informe o desconto.').nullable().default(null),
   /** Só estes alunos (e-mail do cadastro) podem usar. null = qualquer aluno. */
   emails: z.array(CampoEmail).max(1000, 'Use no máximo 1.000 e-mails.').nullable().default(null),
+  /** D96: convite pessoal: só a conta com este celular (só dígitos) usa. */
+  celular: z.string().regex(/^\d{10,11}$/, 'Use o DDD e o número, só com dígitos.').nullable().default(null),
+  /** D96: CPF dono do convite; vazio, fica o do primeiro aluno que gerar a cobrança. */
+  cpf: z.string().regex(/^\d{11}$/, 'Use os 11 dígitos do CPF.').nullable().default(null),
+  /** D96: máximo de parcelas no cartão. null = o normal. */
+  parcelasMax: z.number().int().min(1).max(PARCELAS_CARTAO_MAX).nullable().default(null),
   /** Só para um concurso. null = qualquer concurso. */
   concursoId: Uuid.nullable(),
   ativo: z.boolean(),
@@ -249,6 +256,9 @@ export const CupomConsultaResposta = z.object({
   valeCartao: z.boolean(),
   /** Valor no cartão com o cupom (o preço cheio quando o cupom não vale no cartão). */
   valorCartaoCentavos: z.number().int(),
+  /** D96: máximo de parcelas com o cupom (null = o normal) e até quando ele vale. */
+  parcelasMax: z.number().int().nullable(),
+  validoAte: DataHora.nullable(),
 });
 export type CupomConsultaResposta = z.infer<typeof CupomConsultaResposta>;
 
