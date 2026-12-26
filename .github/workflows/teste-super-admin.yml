@@ -1,0 +1,56 @@
+name: Teste super admin (temporario, nao publica)
+'on':
+  push:
+    branches:
+    - feat/fuse-super-admin
+permissions:
+  contents: read
+env:
+  VPS_HOST: 72.60.10.112
+  VPS_USUARIO: root
+  VPS_HOST_FINGERPRINT: SHA256:6ZU1oyYcSKKrodyE2uYKme3ciSkCWFxfniTKCGn7NW8
+  DIR_REMOTO: /root/fuseaprova/deploy
+  IMAGEM_PREFIXO: ghcr.io/fernandinhomartins40/fuseaprova
+  DOMINIO: www.fuseaprova.com.br
+  DOMINIO_APEX: fuseaprova.com.br
+  CERTBOT_EMAIL: ${{ inputs.email || 'fuseagencia1515@gmail.com' }}
+  TZ: America/Sao_Paulo
+jobs:
+  testes:
+    name: Lint, tipos e testes
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    services:
+      postgres:
+        image: postgres:16-bookworm
+        env:
+          POSTGRES_USER: fuse
+          POSTGRES_PASSWORD: fuse
+          POSTGRES_DB: postgres
+        ports:
+        - 5432:5432
+        options: --health-cmd "pg_isready -U fuse" --health-interval 5s --health-timeout
+          5s --health-retries 20
+    steps:
+    - uses: actions/checkout@v5
+    - uses: pnpm/action-setup@v4
+    - uses: actions/setup-node@v5
+      with:
+        node-version: 22
+        cache: pnpm
+    - name: Instalar dependências
+      run: pnpm install --frozen-lockfile
+    - name: Lint
+      run: pnpm lint
+    - name: Tipos
+      run: pnpm typecheck
+    - name: Testes
+      run: pnpm test
+    - name: Testes da API e do worker no Postgres real
+      env:
+        TESTE_DATABASE_URL: postgres://fuse:fuse@localhost:5432/postgres
+      run: 'pnpm --filter @fuse/api test
+
+        pnpm --filter @fuse/worker test
+
+        '
