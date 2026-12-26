@@ -41,7 +41,7 @@ describe('EditalPublico (D77)', () => {
     expect(campos).toEqual(expect.arrayContaining(['cargos', 'links', 'publicacao']));
   });
 
-  it('D93: a inscrição é a página da banca, nunca PDF nem site da prefeitura', () => {
+  it('D94: a inscrição é a página da banca, nunca PDF nem site da prefeitura', () => {
     const l = (titulo: string, url: string) => ({ titulo, url });
     const banca = l('Página do concurso na FURB', 'https://banca.example/concurso/1');
     const orgao = l('Concurso no site da Prefeitura de Exemplo', 'https://exemplo.example/c');
@@ -51,7 +51,7 @@ describe('EditalPublico (D77)', () => {
     expect(linksDeInscricao({ links: [pdf] })).toEqual([]);
   });
 
-  it('D93: todo concurso tem de 1 a 2 páginas de inscrição, específicas e em https', () => {
+  it('D94: todo concurso tem de 1 a 2 páginas de inscrição, específicas e em https', () => {
     for (const p of EDITAIS) {
       const links = linksDeInscricao(p.edital);
       expect([1, 2], p.slug).toContain(links.length);

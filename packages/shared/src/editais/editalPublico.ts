@@ -86,7 +86,7 @@ const RE_ARQUIVO = /\.pdf(\?|$)|[?&]download=|\/edital-n-[^/]*$/i;
 const RE_SITE_ORGAO = /\b(site|portal) d[ao] (prefeitura|c[âa]mara)\b/i;
 
 /**
- * D93: onde o candidato faz a inscrição oficial (a página do concurso na banca), tirado dos links do
+ * D94: onde o candidato faz a inscrição oficial (a página do concurso na banca), tirado dos links do
  * edital. Mais de um quando cada edital tem a sua página; sem página da banca, a do órgão.
  */
 export function linksDeInscricao(e: Pick<EditalPublico, 'links'>): EditalPublico['links'] {

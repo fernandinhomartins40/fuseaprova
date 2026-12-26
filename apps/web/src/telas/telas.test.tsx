@@ -501,7 +501,7 @@ ${paragrafo}`);
     v.unmount();
     abrir('/concursos/vila-modelo-pr-2026');
     expect(await screen.findByRole('heading', { name: 'Linha do tempo' })).toBeInTheDocument();
-    // D93: a inscrição oficial leva à página da banca.
+    // D94: a inscrição oficial leva à página da banca.
     const inscricao = screen.getByRole('heading', { name: 'Inscrição oficial' }).closest('section')!;
     expect(within(inscricao).getByRole('link')).toHaveAttribute(
       'href',

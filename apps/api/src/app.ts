@@ -65,6 +65,7 @@ import { rotasSuper } from './rotas/super/index.js';
 import { registrarDownload } from './servicos/apostilas.js';
 import { carregarSessao } from './servicos/sessoes.js';
 import { carregarChaveIa } from './servicos/chavesIa.js';
+import { enviarComprovante, enviarImagem } from './http/arquivosPainel.js';
 import { registrarFuseAdmin } from './http/fuseAdmin.js';
 import { registrarMcp } from './http/mcp.js';
 
@@ -262,17 +263,7 @@ export async function criarApp(opcoes: OpcoesApp): Promise<FastifyInstance> {
     if (!u) throw new ErroHttp('nao_autenticado');
     if (podeGerirConteudo(u.papel)) exigirConteudo(u);
     else if (!podeEstudar(u.papel)) throw new ErroHttp('proibido');
-    const nome = req.params.nome;
-    if (!/^[0-9a-f-]{36}\.(png|jpg|webp|gif)$/.test(nome)) throw new ErroHttp('nao_encontrado');
-    try {
-      const dados = await readFile(join(config.arquivosDir, 'uploads', nome));
-      const tipo = { png: 'image/png', jpg: 'image/jpeg', webp: 'image/webp', gif: 'image/gif' }[
-        nome.split('.').pop()!
-      ]!;
-      return reply.header('Cache-Control', 'private, max-age=86400').type(tipo).send(dados);
-    } catch {
-      throw new ErroHttp('nao_encontrado');
-    }
+    return enviarImagem(deps, reply, req.params.nome);
   });
 
   // D77: brasão do município, público (vitrine, página do concurso e faixa do concurso).
@@ -363,25 +354,7 @@ export async function criarApp(opcoes: OpcoesApp): Promise<FastifyInstance> {
   // D13: comprovantes da aprovação manual, só para o superadmin (com 2FA).
   app.get<{ Params: { nome: string } }>('/api/super/comprovantes/:nome', async (req, reply) => {
     exigirSuperadmin(req.usuario);
-    const nome = req.params.nome;
-    if (!/^[0-9a-f-]{36}\.(png|jpg|webp|pdf)$/.test(nome)) throw new ErroHttp('nao_encontrado');
-    try {
-      const dados = await readFile(join(config.arquivosDir, 'comprovantes', nome));
-      const ext = nome.split('.').pop()!;
-      const tipo = {
-        png: 'image/png',
-        jpg: 'image/jpeg',
-        webp: 'image/webp',
-        pdf: 'application/pdf',
-      }[ext]!;
-      return reply
-        .header('Cache-Control', 'private, no-store')
-        .header('Content-Disposition', `inline; filename="${nome}"`)
-        .type(tipo)
-        .send(dados);
-    } catch {
-      throw new ErroHttp('nao_encontrado');
-    }
+    return enviarComprovante(deps, reply, req.params.nome);
   });
 
   /* ------------------------------------------------- rotas do registro */

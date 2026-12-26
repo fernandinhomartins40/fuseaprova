@@ -239,7 +239,7 @@ export default function ConcursoPublico() {
   );
 }
 
-/** D93: o link da inscrição oficial, na banca, logo no alto da página. */
+/** D94: o link da inscrição oficial, na banca, logo no alto da página. */
 function InscricaoOficial({ c }: { c: ConcursoPublicoResposta }) {
   const links = linksDeInscricao(c.edital);
   if (!links.length) return null;
