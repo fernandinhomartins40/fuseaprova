@@ -53,7 +53,7 @@ describe('EditalPublico (D77)', () => {
 
   it('D94: todo concurso tem de 1 a 2 páginas de inscrição, específicas e em https', () => {
     for (const p of EDITAIS) {
-      const links = linksDeInscricao(p.edital);
+      const links = linksDeInscricao(p.edital!);
       expect([1, 2], p.slug).toContain(links.length);
       for (const { url } of links) expect(url, p.slug).toMatch(/^https:\/\//);
     }
