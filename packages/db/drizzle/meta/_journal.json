@@ -274,6 +274,13 @@
       "when": 1797656031267,
       "tag": "0038_preco_por_concurso",
       "breakpoints": true
+    },
+    {
+      "idx": 39,
+      "version": "7",
+      "when": 1798243200000,
+      "tag": "0039_indice_questao_recente",
+      "breakpoints": true
     }
   ]
 }

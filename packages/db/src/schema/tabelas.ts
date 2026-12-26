@@ -498,7 +498,8 @@ export const questoes = pgTable(
     index('questoes_hash_texto_idx').on(t.hashTexto),
     index('questoes_status_assunto_idx').on(t.status, t.assuntoId),
     // questoes_visivel_cobertura_idx (status, prova_origem_id) INCLUDE (...) fica só na migração 0036:
-    // o Drizzle não escreve INCLUDE. Idem questoes_assunto_cobertura_idx (status, assunto_id) INCLUDE (...), 0037.
+    // o Drizzle não escreve INCLUDE. Idem questoes_assunto_cobertura_idx (status, assunto_id) INCLUDE (...), 0037,
+    // e questoes_atualizado_idx (atualizado_em desc), 0039.
     index('questoes_areas_gin_idx').using('gin', t.areas),
     uniqueIndex('questoes_prova_numero_uq').on(t.provaOrigemId, t.numeroOrigem),
     check('questoes_dificuldade_ck', sql`${t.dificuldade} between 1 and 3`),
