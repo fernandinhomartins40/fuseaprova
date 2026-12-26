@@ -48,7 +48,7 @@ export default function ConcursoPublico() {
       <div className={s.pilha}>
         <CabecalhoConcurso c={c} />
         {e.aviso ? (
-          <section className={s.aviso} aria-labelledby="aviso-concurso">
+          <section className={s.avisoEdital} aria-labelledby="aviso-concurso">
             <h2 id="aviso-concurso" className={s.subtitulo}>
               {e.aviso.titulo}
             </h2>

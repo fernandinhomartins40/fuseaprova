@@ -174,11 +174,11 @@
 }
 
 /* D94: link da inscrição oficial */
-.aviso {
+.avisoEdital {
   padding: 14px 16px;
-  border: 2px solid var(--fa-orange);
+  border: 2px solid var(--fa-gold);
   border-radius: 14px;
-  background: var(--fa-orange-soft);
+  background: var(--fa-gold-soft);
 }
 .linksInscricao {
   display: grid;
