@@ -10,8 +10,8 @@ export const EDITAL_PUBLICO_SAO_JOSE_DOS_PINHAIS: EditalPublico = {
   "regime": "Estatutário, nos termos da Lei Complementar Municipal nº 02/2004 e da Lei Municipal nº 525/2004 (Estatuto dos Servidores).",
   "links": [
     {
-      "titulo": "Instituto AOCP (banca)",
-      "url": "https://www.institutoaocp.org.br/"
+      "titulo": "Inscrições abertas no Instituto AOCP",
+      "url": "https://www.institutoaocp.org.br/concursos/status/inscricoes-abertas"
     }
   ],
   "cronograma": [

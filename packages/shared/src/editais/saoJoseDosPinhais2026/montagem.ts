@@ -13,7 +13,7 @@ export const MONTAGEM_SAO_JOSE_DOS_PINHAIS_2026: MontagemConcurso = {
   uf: 'PR',
   ano: 2026,
   dataProva: '2027-04-04',
-  links: [{"titulo": "Instituto AOCP (banca)", "url": "https://www.institutoaocp.org.br/"}],
+  links: [{"titulo": "Inscrições abertas no Instituto AOCP", "url": "https://www.institutoaocp.org.br/concursos/status/inscricoes-abertas"}],
   cargos: CARGOS_SAO_JOSE_DOS_PINHAIS.map((c) =>
     montarCargo(c, PROVAS_SAO_JOSE_DOS_PINHAIS, COMUNS_SAO_JOSE_DOS_PINHAIS[COMUNS_DO_CARGO_SAO_JOSE_DOS_PINHAIS[c.codigo]!]!, ESPECIFICOS_SAO_JOSE_DOS_PINHAIS[c.codigo]!),
   ),

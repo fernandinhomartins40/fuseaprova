@@ -1924,7 +1924,10 @@ const EDITAL_MOCK = {
   orgao: 'Prefeitura Municipal de Vila Modelo',
   numero: 'Concurso Público nº 01/2026',
   banca: 'Banca Exemplo',
-  links: [{ titulo: 'Edital de abertura', url: 'https://exemplo.invalid/edital.pdf' }],
+  links: [
+    { titulo: 'Página do concurso na Banca Exemplo', url: 'https://exemplo.invalid/concurso/1' },
+    { titulo: 'Edital de abertura', url: 'https://exemplo.invalid/edital.pdf' },
+  ],
   cronograma: [{ inicio: '2026-11-29', texto: 'Prova objetiva' }],
   cargos: [
     {

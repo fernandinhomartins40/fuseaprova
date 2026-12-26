@@ -13,7 +13,7 @@ export const MONTAGEM_SAO_GONCALO_2026: MontagemConcurso = {
   uf: 'RJ',
   ano: 2026,
   dataProva: '2027-01-24',
-  links: [{ titulo: 'Página do concurso no Instituto Selecon', url: 'https://selecon.org.br/' }],
+  links: [{ titulo: 'Página do concurso no Instituto Selecon', url: 'https://selecon.selecao.net.br/informacoes/73/' }],
   cargos: CARGOS_SAO_GONCALO.map((c) =>
     montarCargo(
       c,

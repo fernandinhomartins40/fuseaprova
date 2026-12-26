@@ -13,7 +13,7 @@ export const MONTAGEM_LUCAS_DO_RIO_VERDE_2026: MontagemConcurso = {
   uf: 'MT',
   ano: 2026,
   dataProva: '2027-02-14',
-  links: [{"titulo": "Instituto Selecon (banca)", "url": "https://selecon.org.br/"}],
+  links: [{"titulo": "Página do concurso na Selecon", "url": "https://selecon-mt.selecao.net.br/informacoes/109/"}],
   cargos: CARGOS_LUCAS_DO_RIO_VERDE.map((c) =>
     montarCargo(c, PROVAS_LUCAS_DO_RIO_VERDE, COMUNS_LUCAS_DO_RIO_VERDE[COMUNS_DO_CARGO_LUCAS_DO_RIO_VERDE[c.codigo]!]!, ESPECIFICOS_LUCAS_DO_RIO_VERDE[c.codigo]!),
   ),

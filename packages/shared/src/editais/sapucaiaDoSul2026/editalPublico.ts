@@ -12,7 +12,7 @@ export const EDITAL_PUBLICO_SAPUCAIA_DO_SUL: EditalPublico = {
   "links": [
     {
       "titulo": "Página do concurso no INQC",
-      "url": "https://concursos.inqc.org.br/informacoes/12/"
+      "url": "https://ps-adm-785.selecao.net.br/informacoes/12/"
     }
   ],
   "cronograma": [

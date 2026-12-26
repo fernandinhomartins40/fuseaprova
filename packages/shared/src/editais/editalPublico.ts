@@ -81,6 +81,20 @@ export type CargoEdital = z.infer<typeof CargoEditalSchema>;
 export type MateriaEdital = z.infer<typeof MateriaEditalSchema>;
 export type FaseEdital = z.infer<typeof FaseEditalSchema>;
 
+/** Arquivo (edital, anexo, retificação) ou página de prefeitura: não é onde se faz a inscrição. */
+const RE_ARQUIVO = /\.pdf(\?|$)|[?&]download=|\/edital-n-[^/]*$/i;
+const RE_SITE_ORGAO = /\b(site|portal) d[ao] (prefeitura|c[âa]mara)\b/i;
+
+/**
+ * D93: onde o candidato faz a inscrição oficial (a página do concurso na banca), tirado dos links do
+ * edital. Mais de um quando cada edital tem a sua página; sem página da banca, a do órgão.
+ */
+export function linksDeInscricao(e: Pick<EditalPublico, 'links'>): EditalPublico['links'] {
+  const paginas = e.links.filter((l) => !RE_ARQUIVO.test(l.url));
+  const daBanca = paginas.filter((l) => !RE_SITE_ORGAO.test(l.titulo));
+  return daBanca.length ? daBanca : paginas;
+}
+
 /**
  * D77: o concurso está à venda agora? Só `vendendo` e até o fim do dia da prova (São Paulo).
  * Sem data de prova, vale a situação.

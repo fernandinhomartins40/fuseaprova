@@ -12,7 +12,7 @@ export const EDITAL_PUBLICO_SAO_GONCALO: EditalPublico = {
   links: [
     {
       titulo: 'Página do concurso no Instituto Selecon',
-      url: 'https://selecon.org.br/',
+      url: 'https://selecon.selecao.net.br/informacoes/73/',
     },
     {
       titulo: 'Edital nº 001/PMSG/2026 consolidado até a Retificação nº 03',

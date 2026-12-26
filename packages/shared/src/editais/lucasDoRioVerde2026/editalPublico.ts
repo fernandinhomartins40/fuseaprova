@@ -11,8 +11,8 @@ export const EDITAL_PUBLICO_LUCAS_DO_RIO_VERDE: EditalPublico = {
   "validade": "2 anos a contar da publicação da homologação do resultado final, prorrogável por igual período (item 13.2).",
   "links": [
     {
-      "titulo": "Instituto Selecon (banca)",
-      "url": "https://selecon.org.br/"
+      "titulo": "Página do concurso na Selecon",
+      "url": "https://selecon-mt.selecao.net.br/informacoes/109/"
     }
   ],
   "cronograma": [

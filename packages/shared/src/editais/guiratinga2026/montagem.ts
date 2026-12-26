@@ -13,7 +13,7 @@ export const MONTAGEM_GUIRATINGA_2026: MontagemConcurso = {
   uf: 'MT',
   ano: 2026,
   dataProva: '2027-02-14',
-  links: [{"titulo": "Instituto Selecon (banca)", "url": "https://selecon.org.br/"}],
+  links: [{"titulo": "Edital nº 001/2026 (Educação) na Selecon", "url": "https://selecon-mt.selecao.net.br/informacoes/107/"}, {"titulo": "Edital nº 002/2026 (Demais Secretarias) na Selecon", "url": "https://selecon-mt.selecao.net.br/informacoes/108/"}],
   cargos: CARGOS_GUIRATINGA.map((c) =>
     montarCargo(c, PROVAS_GUIRATINGA, COMUNS_GUIRATINGA[COMUNS_DO_CARGO_GUIRATINGA[c.codigo]!]!, ESPECIFICOS_GUIRATINGA[c.codigo]!),
   ),

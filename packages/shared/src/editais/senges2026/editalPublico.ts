@@ -11,6 +11,10 @@ export const EDITAL_PUBLICO_SENGES: EditalPublico = {
   "validade": "2 anos a partir da publicação da homologação do resultado final, prorrogável uma única vez por igual período (itens 1.4 e 23.11).",
   "links": [
     {
+      "titulo": "Site do Instituto UniFil (banca)",
+      "url": "https://www.institutounifil.com.br/"
+    },
+    {
       "titulo": "Concursos no portal da Prefeitura de Sengés",
       "url": "https://www.senges.pr.gov.br/portal/concursos/"
     },

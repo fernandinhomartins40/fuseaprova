@@ -1,7 +1,9 @@
 import { useQuery } from '@tanstack/react-query';
 import { useMemo, useState } from 'react';
 import { useNavigate, useParams } from 'react-router-dom';
-import type { MateriaEdital } from '@fuse/shared/editais';
+import { diaSP } from '@fuse/shared';
+import { linksDeInscricao, type MateriaEdital } from '@fuse/shared/editais';
+import type { ConcursoPublicoResposta } from '@fuse/shared/api';
 import { chamar, ErroApi, mensagemDeErro } from '../../api/cliente';
 import { useMe } from '../../api/consultas';
 import { Botao3D, CabecalhoVoltar, Campo, Carregando, Cartao, ErroTela, Pagina } from '../../ui';
@@ -45,6 +47,7 @@ export default function ConcursoPublico() {
       <CabecalhoVoltar para="/concursos" />
       <div className={s.pilha}>
         <CabecalhoConcurso c={c} />
+        <InscricaoOficial c={c} />
 
         <Cartao como="section">
           <h2 className={s.subtitulo}>Resumo</h2>
@@ -233,6 +236,47 @@ export default function ConcursoPublico() {
         </Cartao>
       </div>
     </Pagina>
+  );
+}
+
+/** D93: o link da inscrição oficial, na banca, logo no alto da página. */
+function InscricaoOficial({ c }: { c: ConcursoPublicoResposta }) {
+  const links = linksDeInscricao(c.edital);
+  if (!links.length) return null;
+  const prazo = c.inscricoes;
+  const aindaVaiAbrir = !!prazo && diaSP(new Date()) < prazo.inicio;
+  const aberta = !c.inscricoesEncerradas && !aindaVaiAbrir;
+  return (
+    <Cartao como="section">
+      <h2 className={s.subtitulo}>Inscrição oficial</h2>
+      <p className={s.texto}>
+        {c.inscricoesEncerradas
+          ? `As inscrições terminaram em ${dataBR(prazo!.fim)}. Acompanhe o concurso no site da banca.`
+          : aindaVaiAbrir
+            ? `As inscrições abrem em ${dataBR(prazo.inicio)} e vão até ${dataBR(prazo.fim)}.`
+            : prazo
+              ? `Inscrições abertas até ${dataBR(prazo.fim)}, no site da banca (${c.banca}).`
+              : `A inscrição é feita no site da banca (${c.banca}).`}
+      </p>
+      <div className={s.linksInscricao}>
+        {links.map((l) => (
+          <a
+            key={l.url}
+            className={aberta ? s.inscricao : s.grupo}
+            href={l.url}
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            {aberta ? 'Fazer a inscrição oficial' : 'Página oficial do concurso'}
+            {links.length > 1 ? <span className={s.qualEdital}>{l.titulo}</span> : null}
+            <span className="sr-only"> (abre em nova aba)</span>
+          </a>
+        ))}
+      </div>
+      <p className={s.ajuda}>
+        Estudar com a gente não inscreve você no concurso: a inscrição e a taxa são só com a banca.
+      </p>
+    </Cartao>
   );
 }
 

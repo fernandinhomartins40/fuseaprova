@@ -1,6 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import {
   EditalPublicoSchema,
+  linksDeInscricao,
   maiorSalario,
   totalDeVagas,
   vendaAberta,
@@ -8,7 +9,7 @@ import {
 } from './editalPublico.js';
 import { CARGOS_PALMITAL, DATAS_PALMITAL } from './palmital2026/cargos.js';
 import { EDITAL_PUBLICO_PALMITAL } from './palmital2026/editalPublico.js';
-import { pacoteDoConcurso } from './index.js';
+import { EDITAIS, pacoteDoConcurso } from './index.js';
 
 describe('EditalPublico (D77)', () => {
   it('o de Palmital passa no schema e repete os dados de hoje', () => {
@@ -38,6 +39,24 @@ describe('EditalPublico (D77)', () => {
     expect(r.success).toBe(false);
     const campos = r.success ? [] : r.error.issues.map((i) => i.path[0]);
     expect(campos).toEqual(expect.arrayContaining(['cargos', 'links', 'publicacao']));
+  });
+
+  it('D93: a inscrição é a página da banca, nunca PDF nem site da prefeitura', () => {
+    const l = (titulo: string, url: string) => ({ titulo, url });
+    const banca = l('Página do concurso na FURB', 'https://banca.example/concurso/1');
+    const orgao = l('Concurso no site da Prefeitura de Exemplo', 'https://exemplo.example/c');
+    const pdf = l('Edital', 'https://banca.example/edital.pdf');
+    expect(linksDeInscricao({ links: [orgao, pdf, banca] })).toEqual([banca]);
+    expect(linksDeInscricao({ links: [orgao, pdf] })).toEqual([orgao]);
+    expect(linksDeInscricao({ links: [pdf] })).toEqual([]);
+  });
+
+  it('D93: todo concurso tem de 1 a 2 páginas de inscrição, específicas e em https', () => {
+    for (const p of EDITAIS) {
+      const links = linksDeInscricao(p.edital);
+      expect([1, 2], p.slug).toContain(links.length);
+      for (const { url } of links) expect(url, p.slug).toMatch(/^https:\/\//);
+    }
   });
 
   it('venda aberta só com `vendendo` e até o fim do dia da prova em São Paulo', () => {

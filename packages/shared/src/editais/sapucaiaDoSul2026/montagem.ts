@@ -13,7 +13,7 @@ export const MONTAGEM_SAPUCAIA_DO_SUL_2026: MontagemConcurso = {
   uf: 'RS',
   ano: 2026,
   dataProva: '2027-02-28',
-  links: [{"titulo": "Página do concurso no INQC", "url": "https://concursos.inqc.org.br/informacoes/12/"}],
+  links: [{"titulo": "Página do concurso no INQC", "url": "https://ps-adm-785.selecao.net.br/informacoes/12/"}],
   cargos: CARGOS_SAPUCAIA_DO_SUL.map((c) =>
     montarCargo(c, PROVAS_SAPUCAIA_DO_SUL, COMUNS_SAPUCAIA_DO_SUL[COMUNS_DO_CARGO_SAPUCAIA_DO_SUL[c.codigo]!]!, ESPECIFICOS_SAPUCAIA_DO_SUL[c.codigo]!),
   ),
