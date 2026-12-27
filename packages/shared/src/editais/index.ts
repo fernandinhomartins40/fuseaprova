@@ -98,6 +98,7 @@ import { PACOTE_BALNEARIO_RINCAO_2026 } from './balnearioRincao2026/pacote.js';
 import { PACOTE_CAPAO_BONITO_DO_SUL_2026 } from './capaoBonitoDoSul2026/pacote.js';
 import { PACOTE_CAMARA_CUIABA_2026 } from './camaraCuiaba2026/pacote.js';
 import { PACOTE_PARAGUACU_2026 } from './paraguacu2026/pacote.js';
+import { PACOTE_UNIAO_2026 } from './uniao2026/pacote.js';
 
 export * from './biblioteca.js';
 export * from './pacote.js';
@@ -198,6 +199,7 @@ export const EDITAIS: readonly PacoteEdital[] = [
   PACOTE_CAPAO_BONITO_DO_SUL_2026,
   PACOTE_CAMARA_CUIABA_2026,
   PACOTE_PARAGUACU_2026,
+  PACOTE_UNIAO_2026,
 ].map(comBiblioteca);
 
 /** Pacote do concurso pelo `concursos.slug` (null = concurso ainda sem pacote). */

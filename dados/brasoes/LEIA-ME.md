@@ -128,3 +128,4 @@ A licença continua a do arquivo de origem (tabelas acima). As versões de baixa
 | parnaiba-pi.png | Parnaíba-PI | Escudo da logo oficial no site da Prefeitura; igual ao do edital nº 001/2026 | Símbolo oficial do município |
 | cuiaba-mt.png | Cuiabá-MT | Wikimedia Commons, "Brasão de Cuiabá.svg", convertido para PNG; igual ao da Gazeta Municipal | Domínio público |
 | paraguacu-mg.png | Paraguaçu-MG | Wikimedia Commons, "Brasão de Paraguaçu, MG.jpg", fundo retirado e ampliado; igual ao do edital nº 01/2026 | Domínio público |
+| uniao-pi.png | União-PI | Cabeçalho do edital nº 10/2026, fundo retirado | Símbolo oficial do município |

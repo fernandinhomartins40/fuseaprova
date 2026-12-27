@@ -372,6 +372,7 @@ export const CONCURSOS_COM_BIBLIOTECA: ReadonlySet<string> = new Set([
   'capao-bonito-do-sul-rs-2026',
   'camara-cuiaba-mt-2026',
   'paraguacu-mg-2026',
+  'uniao-pi-2026',
 ]);
 
 /** O pacote com os assuntos da biblioteca das profissões dos seus cargos (a regra do pacote vence). */

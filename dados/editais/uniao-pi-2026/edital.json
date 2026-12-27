@@ -1,0 +1,1082 @@
+{
+ "slug": "uniao-pi-2026",
+ "pasta": "uniao2026",
+ "constante": "UNIAO",
+ "municipio": "União",
+ "uf": "PI",
+ "ano": 2026,
+ "camara": false,
+ "banca": "Copese-UFPI",
+ "dataProva": "2027-04-25",
+ "cadastroReserva": true,
+ "orgao": "Prefeitura Municipal de União",
+ "numero": "Edital Municipal nº 10/2026 (SimPIAUÍ)",
+ "publicacao": "2026-12-23",
+ "regime": "Estatutário do Município de União.",
+ "validade": "24 (vinte e quatro) meses, contados da publicação da homologação do resultado final.",
+ "links": [
+  {
+   "titulo": "Página do concurso na COPESE/UFPI",
+   "url": "https://copese.ufpi.br/concursos/selecoes-integradas-de-municipios-do-piaui/"
+  }
+ ],
+ "cronograma": [
+  {
+   "inicio": "2026-12-09",
+   "texto": "Divulgação do Regulamento Geral do SimPIAUÍ"
+  },
+  {
+   "inicio": "2027-01-06",
+   "fim": "2027-01-30",
+   "texto": "Inscrições (das 14h de 06/01 às 23h59 de 30/01)"
+  },
+  {
+   "inicio": "2027-01-06",
+   "fim": "2027-01-15",
+   "texto": "Pedido de isenção da taxa"
+  },
+  {
+   "inicio": "2027-01-26",
+   "texto": "Resultado definitivo da isenção"
+  },
+  {
+   "inicio": "2027-02-01",
+   "texto": "Último dia para pagar a taxa"
+  },
+  {
+   "inicio": "2027-02-17",
+   "texto": "Relação definitiva de inscrições"
+  },
+  {
+   "inicio": "2027-04-05",
+   "texto": "Locais e horários de prova do 1º ciclo"
+  },
+  {
+   "inicio": "2027-04-12",
+   "texto": "Locais e horários de prova do 2º ciclo"
+  },
+  {
+   "inicio": "2027-04-18",
+   "texto": "Provas do 1º ciclo: agentes de saúde e de endemias, fiscais e técnicos (domingo)"
+  },
+  {
+   "inicio": "2027-04-20",
+   "texto": "Gabarito preliminar do 1º ciclo"
+  },
+  {
+   "inicio": "2027-04-25",
+   "texto": "Provas do 2º ciclo: professores e demais cargos de nível superior (domingo)"
+  },
+  {
+   "inicio": "2027-04-27",
+   "texto": "Gabarito preliminar do 2º ciclo"
+  },
+  {
+   "inicio": "2027-05-14",
+   "texto": "Gabaritos definitivos"
+  },
+  {
+   "inicio": "2027-05-18",
+   "texto": "Resultado preliminar da prova objetiva"
+  },
+  {
+   "inicio": "2027-05-25",
+   "texto": "Resultado definitivo da prova objetiva"
+  },
+  {
+   "inicio": "2027-07-30",
+   "texto": "Prazo para o resultado final"
+  }
+ ],
+ "inscricoes": {
+  "inicio": "2027-01-06",
+  "fim": "2027-01-30"
+ },
+ "provas": [
+  {
+   "nivel": "medio",
+   "materias": [
+    {
+     "nome": "Língua Portuguesa",
+     "questoes": 10,
+     "valor": 2,
+     "total": 20
+    },
+    {
+     "nome": "Conhecimentos Específicos",
+     "questoes": 30,
+     "valor": 2.67,
+     "total": 80
+    }
+   ]
+  },
+  {
+   "nivel": "saude",
+   "materias": [
+    {
+     "nome": "Língua Portuguesa",
+     "questoes": 10,
+     "valor": 1,
+     "total": 10
+    },
+    {
+     "nome": "SUS",
+     "questoes": 10,
+     "valor": 2,
+     "total": 20
+    },
+    {
+     "nome": "Conhecimentos Específicos",
+     "questoes": 20,
+     "valor": 3.5,
+     "total": 70
+    }
+   ]
+  },
+  {
+   "nivel": "superior",
+   "materias": [
+    {
+     "nome": "Língua Portuguesa",
+     "questoes": 10,
+     "valor": 1,
+     "total": 10
+    },
+    {
+     "nome": "SUS",
+     "questoes": 10,
+     "valor": 2,
+     "total": 20
+    },
+    {
+     "nome": "Conhecimentos Específicos",
+     "questoes": 30,
+     "valor": 2.33,
+     "total": 70
+    }
+   ]
+  },
+  {
+   "nivel": "engenharia",
+   "materias": [
+    {
+     "nome": "Língua Portuguesa",
+     "questoes": 10,
+     "valor": 2,
+     "total": 20
+    },
+    {
+     "nome": "Conhecimentos Específicos",
+     "questoes": 40,
+     "valor": 2,
+     "total": 80
+    }
+   ]
+  },
+  {
+   "nivel": "professor",
+   "materias": [
+    {
+     "nome": "Língua Portuguesa",
+     "questoes": 10,
+     "valor": 1,
+     "total": 10
+    },
+    {
+     "nome": "Legislação Educacional",
+     "questoes": 10,
+     "valor": 2,
+     "total": 20
+    },
+    {
+     "nome": "Conhecimentos Específicos",
+     "questoes": 30,
+     "valor": 2.33,
+     "total": 70
+    }
+   ]
+  }
+ ],
+ "notaMinima": "50% em cada parte da prova e 60 dos 100 pontos no total (Anexo III do Regulamento Geral).",
+ "retificacoes": [
+  {
+   "data": "2026-12-23",
+   "titulo": "Regulamento Geral, versão 32",
+   "resumo": "Regulamento Geral do SimPIAUÍ republicado com as retificações incorporadas até 23/12/2026."
+  }
+ ],
+ "cargos": [
+  {
+   "codigo": 1,
+   "nome": "Agente de Combate às Endemias (ACE) - Zona Urbana",
+   "nivel": "medio",
+   "vagas": 2,
+   "vagasTexto": "02 + 04 CR",
+   "salario": "R$ 3.242,00",
+   "carga": "40h semanais",
+   "taxa": "R$ 100,00",
+   "requisitos": [
+    "Ensino médio completo e curso de formação inicial com pelo menos 40 horas, concluído com aproveitamento.",
+    "Aprovação em concurso público."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 18/04/2027, das 13h às 17h. 40 questões (10 de Língua Portuguesa, 10 de SUS, 20 de Conhecimentos Específicos), com mínimo de 50% em cada parte."
+    }
+   ],
+   "area": "saude_medio",
+   "profissoes": [
+    "endemias"
+   ],
+   "especificos": "1. Legislação e regulamentação profissional do Agente Comunitário de Saúde: Lei nº 11.350/2006 e suas alterações, especialmente as Leis nº 13.595/2018 e nº 14.536/2023; atribuições, competências, direitos e deveres profissionais. 2. Legislação e regulamentação profissional do ACE: Lei nº 11.350/2006 e suas alterações, especialmente as Leis nº 13.595/2018 e nº 14.536/2023; atribuições, competências, direitos e deveres profissionais. 3. Política Nacional de Atenção Básica (PNAB): organização da Atenção Primária à Saúde, Estratégia Saúde da Família, territorialização, população adscrita, trabalho em equipe e coordenação do cuidado. 4. Território e processo de trabalho do ACS: cadastramento individual e domiciliar, diagnóstico territorial, identificação de vulnerabilidades, mapeamento de riscos e acompanhamento das famílias. 5. Visita domiciliar: planejamento, execução, registro, acompanhamento das condições de saúde, identificação de necessidades e encaminhamento dos usuários à equipe de saúde. 6. Promoção da saúde e prevenção de doenças e agravos: educação em saúde, mobilização comunitária, participação social, autocuidado e práticas de educação popular em saúde. 7. Atenção à saúde nos diferentes ciclos de vida: acompanhamento de gestantes, puérperas, recém-nascidos, crianças, adolescentes, adultos e pessoas idosas no território. 8. Vigilância em saúde no território: identificação de sinais e sintomas de doenças e agravos, busca ativa, notificação e comunicação de situações de risco à equipe de saúde. 9. Prevenção e controle de doenças transmissíveis e agravos de importância epidemiológica: tuberculose, hanseníase, arboviroses, infecções respiratórias, doenças imunopreveníveis e doenças crônicas não transmissíveis. 10. Sistemas de informação e registros na Atenção Primária à Saúde: cadastro, acompanhamento das famílias, registro das visitas domiciliares, produção das informações e utilização dos dados para o planejamento das ações de saúde. 11. Vigilância em Saúde: conceitos, organização, componentes e integração entre vigilância epidemiológica, sanitária, ambiental e saúde do trabalhador. 12. Vigilância ambiental em saúde: fatores ambientais determinantes e condicionantes da saúde, saneamento básico, qualidade da água, manejo de resíduos sólidos e identificação de riscos ambientais. 13. Vigilância em saúde na Atenção Primária: identificação de riscos e agravos, busca ativa, acompanhamento de doenças transmissíveis e crônicas, prevenção de agravos e articulação com a equipe de saúde. 14. Programa Mais Saúde com Agente: objetivos, diretrizes, formação técnica, qualificação profissional e integração entre Atenção Primária à Saúde e Vigilância em Saúde, conforme a Portaria GM/MS nº 2.304/2023.",
+   "prova": "saude"
+  },
+  {
+   "codigo": 2,
+   "nome": "Agente Comunitário de Saúde - Beira Rio",
+   "nivel": "medio",
+   "vagas": 1,
+   "vagasTexto": "01 + 02 CR",
+   "salario": "R$ 3.242,00",
+   "carga": "40h semanais",
+   "taxa": "R$ 100,00",
+   "requisitos": [
+    "Ensino médio completo e curso de formação inicial com pelo menos 40 horas, concluído com aproveitamento.",
+    "Residência na área da comunidade desde a publicação do edital, observadas as hipóteses da Lei Federal nº 11.350/2006.",
+    "Aprovação em concurso público."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 18/04/2027, das 13h às 17h. 40 questões (10 de Língua Portuguesa, 10 de SUS, 20 de Conhecimentos Específicos), com mínimo de 50% em cada parte."
+    }
+   ],
+   "area": "saude_medio",
+   "profissoes": [
+    "acs"
+   ],
+   "especificos": "1. Legislação e regulamentação profissional do Agente Comunitário de Saúde: Lei nº 11.350/2006 e suas alterações, especialmente as Leis nº 13.595/2018 e nº 14.536/2023; atribuições, competências, direitos e deveres profissionais. 2. Legislação e regulamentação profissional do ACE: Lei nº 11.350/2006 e suas alterações, especialmente as Leis nº 13.595/2018 e nº 14.536/2023; atribuições, competências, direitos e deveres profissionais. 3. Política Nacional de Atenção Básica (PNAB): organização da Atenção Primária à Saúde, Estratégia Saúde da Família, territorialização, população adscrita, trabalho em equipe e coordenação do cuidado. 4. Território e processo de trabalho do ACS: cadastramento individual e domiciliar, diagnóstico territorial, identificação de vulnerabilidades, mapeamento de riscos e acompanhamento das famílias. 5. Visita domiciliar: planejamento, execução, registro, acompanhamento das condições de saúde, identificação de necessidades e encaminhamento dos usuários à equipe de saúde. 6. Promoção da saúde e prevenção de doenças e agravos: educação em saúde, mobilização comunitária, participação social, autocuidado e práticas de educação popular em saúde. 7. Atenção à saúde nos diferentes ciclos de vida: acompanhamento de gestantes, puérperas, recém-nascidos, crianças, adolescentes, adultos e pessoas idosas no território. 8. Vigilância em saúde no território: identificação de sinais e sintomas de doenças e agravos, busca ativa, notificação e comunicação de situações de risco à equipe de saúde. 9. Prevenção e controle de doenças transmissíveis e agravos de importância epidemiológica: tuberculose, hanseníase, arboviroses, infecções respiratórias, doenças imunopreveníveis e doenças crônicas não transmissíveis. 10. Sistemas de informação e registros na Atenção Primária à Saúde: cadastro, acompanhamento das famílias, registro das visitas domiciliares, produção das informações e utilização dos dados para o planejamento das ações de saúde. 11. Vigilância em Saúde: conceitos, organização, componentes e integração entre vigilância epidemiológica, sanitária, ambiental e saúde do trabalhador. 12. Vigilância ambiental em saúde: fatores ambientais determinantes e condicionantes da saúde, saneamento básico, qualidade da água, manejo de resíduos sólidos e identificação de riscos ambientais. 13. Vigilância em saúde na Atenção Primária: identificação de riscos e agravos, busca ativa, acompanhamento de doenças transmissíveis e crônicas, prevenção de agravos e articulação com a equipe de saúde. 14. Programa Mais Saúde com Agente: objetivos, diretrizes, formação técnica, qualificação profissional e integração entre Atenção Primária à Saúde e Vigilância em Saúde, conforme a Portaria GM/MS nº 2.304/2023.",
+   "prova": "saude"
+  },
+  {
+   "codigo": 3,
+   "nome": "Agente Comunitário de Saúde - Vila Nova Conquista",
+   "nivel": "medio",
+   "vagas": 1,
+   "vagasTexto": "01 + 02 CR",
+   "salario": "R$ 3.242,00",
+   "carga": "40h semanais",
+   "taxa": "R$ 100,00",
+   "requisitos": [
+    "Ensino médio completo e curso de formação inicial com pelo menos 40 horas, concluído com aproveitamento.",
+    "Residência na área da comunidade desde a publicação do edital, observadas as hipóteses da Lei Federal nº 11.350/2006.",
+    "Aprovação em concurso público."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 18/04/2027, das 13h às 17h. 40 questões (10 de Língua Portuguesa, 10 de SUS, 20 de Conhecimentos Específicos), com mínimo de 50% em cada parte."
+    }
+   ],
+   "area": "saude_medio",
+   "profissoes": [
+    "acs"
+   ],
+   "especificos": "1. Legislação e regulamentação profissional do Agente Comunitário de Saúde: Lei nº 11.350/2006 e suas alterações, especialmente as Leis nº 13.595/2018 e nº 14.536/2023; atribuições, competências, direitos e deveres profissionais. 2. Legislação e regulamentação profissional do ACE: Lei nº 11.350/2006 e suas alterações, especialmente as Leis nº 13.595/2018 e nº 14.536/2023; atribuições, competências, direitos e deveres profissionais. 3. Política Nacional de Atenção Básica (PNAB): organização da Atenção Primária à Saúde, Estratégia Saúde da Família, territorialização, população adscrita, trabalho em equipe e coordenação do cuidado. 4. Território e processo de trabalho do ACS: cadastramento individual e domiciliar, diagnóstico territorial, identificação de vulnerabilidades, mapeamento de riscos e acompanhamento das famílias. 5. Visita domiciliar: planejamento, execução, registro, acompanhamento das condições de saúde, identificação de necessidades e encaminhamento dos usuários à equipe de saúde. 6. Promoção da saúde e prevenção de doenças e agravos: educação em saúde, mobilização comunitária, participação social, autocuidado e práticas de educação popular em saúde. 7. Atenção à saúde nos diferentes ciclos de vida: acompanhamento de gestantes, puérperas, recém-nascidos, crianças, adolescentes, adultos e pessoas idosas no território. 8. Vigilância em saúde no território: identificação de sinais e sintomas de doenças e agravos, busca ativa, notificação e comunicação de situações de risco à equipe de saúde. 9. Prevenção e controle de doenças transmissíveis e agravos de importância epidemiológica: tuberculose, hanseníase, arboviroses, infecções respiratórias, doenças imunopreveníveis e doenças crônicas não transmissíveis. 10. Sistemas de informação e registros na Atenção Primária à Saúde: cadastro, acompanhamento das famílias, registro das visitas domiciliares, produção das informações e utilização dos dados para o planejamento das ações de saúde. 11. Vigilância em Saúde: conceitos, organização, componentes e integração entre vigilância epidemiológica, sanitária, ambiental e saúde do trabalhador. 12. Vigilância ambiental em saúde: fatores ambientais determinantes e condicionantes da saúde, saneamento básico, qualidade da água, manejo de resíduos sólidos e identificação de riscos ambientais. 13. Vigilância em saúde na Atenção Primária: identificação de riscos e agravos, busca ativa, acompanhamento de doenças transmissíveis e crônicas, prevenção de agravos e articulação com a equipe de saúde. 14. Programa Mais Saúde com Agente: objetivos, diretrizes, formação técnica, qualificação profissional e integração entre Atenção Primária à Saúde e Vigilância em Saúde, conforme a Portaria GM/MS nº 2.304/2023.",
+   "prova": "saude"
+  },
+  {
+   "codigo": 4,
+   "nome": "Assistente Social",
+   "nivel": "superior",
+   "vagas": 4,
+   "vagasTexto": "04 + 08 CR",
+   "salario": "R$ 2.500,00",
+   "carga": "30h semanais",
+   "taxa": "R$ 140,00",
+   "requisitos": [
+    "Graduação em Serviço Social e registro no Conselho Regional de Serviço Social.",
+    "Aprovação em concurso público."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 25/04/2027, das 13h às 17h. 50 questões (10 de Língua Portuguesa, 10 de SUS, 30 de Conhecimentos Específicos), com mínimo de 50% em cada parte."
+    }
+   ],
+   "area": "social_juridico",
+   "profissoes": [
+    "servico_social"
+   ],
+   "especificos": "1. Fundamentos do Serviço Social. Fundamentos históricos, teórico-metodológicos e ético-políticos do Serviço Social. Projeto Ético-Político; Instrumentalidade do Serviço Social. Questão social e suas expressões na contemporaneidade. 2. Legislação profissional. Lei nº 8.662/1993 (Regulamentação da Profissão). Código de Ética Profissional do Assistente Social (Resolução CFESS nº 273/1993 e suas alterações). Competências e atribuições profissionais. 3. Seguridade Social, Políticas Públicas e Proteção Social. Seguridade Social no Brasil: fundamentos históricos, concepção, princípios e organização na Constituição Federal de 1988. Articulação entre saúde, previdência social e assistência social. Contrarreformas e desafios à universalização dos direitos sociais. Lei nº 8.742/1993 (Lei Orgânica da Assistência Social – LOAS). Política Nacional de Assistência Social (PNAS/2004). Sistema Único de Assistência Social (SUAS). Resolução CNAS nº 109/2009 (Tipificação Nacional dos Serviços Socioassistenciais). Lei nº 8.080/1990 e Lei nº 8.142/1990 (Sistema Único de Saúde – SUS). Lei nº 10.216/2001 (Lei da Reforma Psiquiátrica). Política Nacional de Saúde Mental. Rede de Atenção Psicossocial (RAPS). Atenção às pessoas com necessidades decorrentes do uso de álcool e outras drogas. Subsídios para a Atuação de Assistentes Sociais na Política de Educação (CFESS, 2013). Subsídios para o trabalho de assistentes sociais na Educação Básica pública a partir da Lei nº 13.935/2019. Trabalho interdisciplinar e intersetorial. Relação escola, família, comunidade e rede de proteção. Acesso, permanência e sucesso escolar. Atuação do assistente social na inclusão escolar e na articulação intersetorial. 4. Direitos, Diversidade e Proteção de Grupos Socialmente Vulnerabilizados. Lei nº 8.069/1990 (Estatuto da Criança e do Adolescente – ECA). Lei nº 11.340/2006 (Lei Maria da Penha). Lei nº 13.146/2015 (Lei Brasileira de Inclusão da Pessoa com Deficiência – LBI). Lei nº 10.741/2003 (Estatuto da Pessoa Idosa). Relações étnicoraciais e de gênero. Racismo estrutural e institucional. Machismo, homofobia, transfobia, xenofobia e capacitismo. Discriminação e estigmatização da população em situação de rua; Estratégias de enfrentamento das opressões no cotidiano profissional. Prevenção e enfrentamento da violência, da negligência, da evasão escolar e do bullying. Fortalecimento dos vínculos familiares e comunitários. 5. Planejamento, Pesquisa e Instrumentais Técnico-Operativos. Entrevista, acolhimento, escuta qualificada, estudo social, diagnóstico social, parecer social, laudo social, relatório social, visita domiciliar e institucional, acompanhamento social, trabalho com grupos. Planejamento, elaboração, execução, monitoramento e avaliação de programas, projetos e ações socioeducativas e socioassistenciais. Pesquisa social e sua aplicação no cotidiano institucional: metodologias de coleta de dados qualitativos e quantitativos na leitura da realidade local."
+  },
+  {
+   "codigo": 5,
+   "nome": "Bioquímico",
+   "nivel": "superior",
+   "vagas": 1,
+   "vagasTexto": "01 + 02 CR",
+   "salario": "R$ 2.500,00",
+   "carga": "40h semanais",
+   "taxa": "R$ 140,00",
+   "requisitos": [
+    "Graduação em Farmácia, Bioquímica ou Biomedicina, com habilitação para as atribuições do cargo e registro no conselho profissional.",
+    "Aprovação em concurso público."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 25/04/2027, das 13h às 17h. 50 questões (10 de Língua Portuguesa, 10 de SUS, 30 de Conhecimentos Específicos), com mínimo de 50% em cada parte."
+    }
+   ],
+   "area": "saude_superior",
+   "profissoes": [
+    "farmacia"
+   ],
+   "especificos": "1. Bioquímica clínica. Dosagens hormonais e de enzimas. Eletroforese de hemoglobina, lipoproteínas e proteínas. Equilíbrio ácido-base e eletrólitos. Propriedades da água. Radicais livres e estresse oxidativo. 2. Hematologia. Hemograma e testes hematológicos. Coagulação. Anemias. Grupos sanguíneos. Automação em hematologia. Leucemias e outras neoplasias hematológicas. 3. Imunologia. Imunidade inata e adquirida. Métodos imunológicos. Alergias e hipersensibilidade. Avaliação da função imune. Doenças autoimunes e autoanticorpos. Carcinogênese e marcadores tumorais. 4. Microbiologia. Microbiologia da água e dos alimentos: métodos de análise e parâmetros legais. Microbiologia médica: bacteriologia, virologia e micologia. 5. Urinálise e outros exames. Urinálise (EAS), bioquímica urinária, urocultura e teste de gravidez. 6. Fase pré-analítica e organização do laboratório. Escolha, coleta, identificação e conservação de amostras para diagnóstico. Preparo de vidraria, reagentes, soluções e meios de cultura. Biossegurança e controle de qualidade. 7. Equipamentos: princípios e fundamentos. Potenciômetros, autoclaves e fornos, microscópios, centrífugas, espectrofotômetros e leitores de ELISA, termocicladores, citômetros de fluxo, filtros, destiladores e purificação de água, cromatografia e eletroforese."
+  },
+  {
+   "codigo": 6,
+   "nome": "Enfermeiro",
+   "nivel": "superior",
+   "vagas": 6,
+   "vagasTexto": "06 + 12 CR",
+   "salario": "R$ 2.824,00",
+   "carga": "40h semanais",
+   "taxa": "R$ 140,00",
+   "requisitos": [
+    "Graduação em Enfermagem e registro no Conselho Regional de Enfermagem.",
+    "Aprovação em concurso público."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 25/04/2027, das 13h às 17h. 50 questões (10 de Língua Portuguesa, 10 de SUS, 30 de Conhecimentos Específicos), com mínimo de 50% em cada parte."
+    }
+   ],
+   "area": "saude_superior",
+   "profissoes": [
+    "enfermagem"
+   ],
+   "especificos": "Código de Ética dos Profissionais de Enfermagem; Lei orgânica de saúde a partir da Constituição de 1988; Vigilância Sanitária e Vigilância Ambiental; Administração dos serviços de enfermagem; Políticas públicas em saúde (criança, mulher, homem, idoso, trabalhador, imunização, reprodutiva e urgência); Teorias administrativas e enfermagem; Organização dos serviços de enfermagem; Estrutura e funcionamento dos serviços de enfermagem; Planejamento na administração e na assistência de enfermagem; Enfermagem e recursos humanos: recrutamento e seleção; Dimensionamento dos recursos humanos; Enfermagem na auditoria dos serviços e da assistência; Administração do processo de cuidar em enfermagem; Programas: DST e AIDS, hanseníase, pneumologia sanitária, hipertensão e diabetes; Processo de enfermagem: teoria e prática; consulta de enfermagem e medidas de higiene e de segurança nos serviços de enfermagem e para o trabalhador; Planejamento do ensino ao cliente com vistas ao autocuidado: promoção e prevenção da saúde; Acolhimento em saúde mental e matriciamento; Notificação de acidentes de trabalho e doenças ocupacionais, e riscos ocupacionais em saúde; Sistema Nacional de Vigilância Epidemiológica. SINAN, SIM, SINASC e demais sistemas de informação em saúde."
+  },
+  {
+   "codigo": 7,
+   "nome": "Engenheiro Ambiental",
+   "nivel": "superior",
+   "vagas": 1,
+   "vagasTexto": "01 + 02 CR",
+   "salario": "R$ 2.500,00",
+   "carga": "40h semanais",
+   "taxa": "R$ 140,00",
+   "requisitos": [
+    "Graduação em Engenharia Ambiental ou Engenharia Ambiental e Sanitária e registro ativo no CREA.",
+    "Aprovação em concurso público."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 25/04/2027, das 13h às 17h. 50 questões (10 de Língua Portuguesa, 40 de Conhecimentos Específicos), com mínimo de 50% em cada parte."
+    }
+   ],
+   "area": "administrativo",
+   "profissoes": [
+    "meio_ambiente"
+   ],
+   "especificos": "1. Ecologia e Ciências Ambientais: Ecologia geral. Ecossistemas brasileiros. Biomas brasileiros, com ênfase no Cerrado, na Caatinga e nas áreas de transição. Biodiversidade, conservação da natureza e serviços ecossistêmicos. Ciclos biogeoquímicos. Mudanças climáticas e seus impactos ambientais. Conservação e uso sustentável dos recursos naturais. 2. Gestão Ambiental: Conceitos, princípios e instrumentos de gestão ambiental. Política Nacional do Meio Ambiente e Sistema Nacional do Meio Ambiente (SISNAMA). Instrumentos de planejamento e gestão ambiental. Gestão ambiental pública e gestão ambiental municipal. Desenvolvimento sustentável. Agenda 2030 e Objetivos de Desenvolvimento Sustentável (ODS). Indicadores de sustentabilidade. Sistemas de gestão ambiental. Gestão de riscos ambientais. Planejamento e implementação de programas e projetos ambientais. 3. Direito Ambiental: Princípios do Direito Ambiental. Competências ambientais da União, dos Estados, do Distrito Federal e dos Municípios. Responsabilidade administrativa, civil e penal por danos ambientais. Poder de polícia ambiental. Processo administrativo ambiental. Infrações e sanções ambientais. Tutela jurídica do meio ambiente. Participação social e instrumentos de proteção ambiental. 4. Licenciamento Ambiental: Conceitos, objetivos, fundamentos e competências do licenciamento ambiental. Legislação geral do licenciamento ambiental. Licenciamento ambiental federal, estadual e municipal. Competências administrativas e cooperação entre os entes federativos. Modalidades, etapas e procedimentos do licenciamento ambiental. Licenças ambientais e autorizações ambientais. Licença Prévia (LP), Licença de Instalação (LI) e Licença de Operação (LO). Licenciamento ambiental simplificado e demais modalidades previstas na legislação vigente. Licença por Adesão e Compromisso (LAC), Licença Ambiental Única (LAU) e Licença Ambiental Especial (LAE). Estudos ambientais: Relatório Ambiental Simplificado (RAS), Plano de Controle Ambiental (PCA), Relatório de Controle Ambiental (RCA), Estudo de Impacto Ambiental (EIA) e Relatório de Impacto Ambiental (RIMA). Elaboração e análise de Termos de Referência (TR) para estudos ambientais. Avaliação de impactos ambientais. Condicionantes ambientais. Medidas mitigadoras, compensatórias e de recuperação ambiental. Monitoramento e fiscalização de empreendimentos licenciados. Renovação, suspensão, cancelamento e regularização de licenças ambientais. Análise técnica de processos de licenciamento ambiental. Autorizações para supressão de vegetação e intervenção em áreas protegidas. Participação pública e audiências públicas. Relação entre licenciamento ambiental, outorga de recursos hídricos e autorizações florestais. 5. Avaliação de Impactos Ambientais: Fundamentos e conceitos de avaliação de impactos ambientais. Diagnóstico e prognóstico ambiental. Métodos de identificação e avaliação de impactos ambientais. Indicadores ambientais. Avaliação de riscos ambientais. Auditoria ambiental. Monitoramento ambiental. Medidas de prevenção, mitigação e compensação de impactos. Recuperação de áreas degradadas. Projetos e Planos de Recuperação de Áreas Degradadas (PRAD). Passivos ambientais. 6. Recursos Hídricos: Política Nacional de Recursos Hídricos. Gestão integrada dos recursos hídricos. Bacias hidrográficas e planos de bacias hidrográficas. Sistema Nacional de Gerenciamento de Recursos Hídricos. Outorga de direito de uso dos recursos hídricos. Enquadramento dos corpos de água. Qualidade das águas superficiais e subterrâneas. Proteção de nascentes e mananciais. Áreas de Preservação Permanente (APP) relacionadas aos recursos hídricos. Monitoramento e controle da qualidade da água. Segurança de barragens e gestão de riscos associados. 7. Saneamento Ambiental: Abastecimento de água. Esgotamento sanitário. Manejo de águas pluviais e drenagem urbana. Limpeza urbana e manejo de resíduos sólidos. Tratamento de água e esgoto. Controle da poluição ambiental. Saneamento básico e saúde ambiental. Universalização dos serviços de saneamento básico. 8. Gestão de Resíduos Sólidos: Política Nacional de Resíduos Sólidos. Classificação e caracterização dos resíduos sólidos. Gerenciamento de resíduos sólidos urbanos. Planos de gerenciamento de resíduos sólidos. Coleta seletiva e segregação de resíduos. Logística reversa e responsabilidade compartilhada pelo ciclo de vida dos produtos. Economia circular. Reciclagem, reutilização e compostagem. Destinação ambientalmente adequada e disposição final de rejeitos. Resíduos perigosos. Resíduos da construção civil e resíduos de serviços de saúde. Gestão integrada de resíduos sólidos. 9. Controle da Poluição: Poluição atmosférica, hídrica e do solo. Poluição sonora e visual. Fontes de poluição e seus impactos ambientais. Padrões de qualidade ambiental. Monitoramento de emissões atmosféricas. Controle de efluentes líquidos. Prevenção e controle da poluição. Técnicas e tecnologias de controle ambiental. Monitoramento de parâmetros físico-químicos e biológicos. 10. Recursos Florestais e Biodiversidade: Código Florestal. Áreas de Preservação Permanente (APP). Reserva Legal. Cadastro Ambiental Rural (CAR). Supressão de vegetação nativa e autorização de manejo. Recuperação de áreas degradadas. Conservação da vegetação nativa. Sistema Nacional de Unidades de Conservação da Natureza (SNUC). Proteção da fauna e da flora. Espécies ameaçadas de extinção e espécies exóticas invasoras. Manejo e conservação da biodiversidade. 11. Educação Ambiental: Política Nacional de Educação Ambiental. Educação ambiental formal e não formal. Educação ambiental e sustentabilidade. Mobilização social. Participação comunitária na gestão ambiental. Programas, projetos e campanhas de educação ambiental. 12. Geotecnologias Aplicadas ao Meio Ambiente: Cartografia básica. Sistemas de Informações Geográficas (SIG). Sensoriamento remoto. Interpretação de imagens de satélite. Georreferenciamento aplicado ao planejamento ambiental. Aplicações de geotecnologias no monitoramento e fiscalização ambiental. 13. Fiscalização Ambiental: Fundamentos e procedimentos de fiscalização ambiental. Vistorias e inspeções ambientais. Poder de polícia administrativa ambiental. Autos de infração e notificações. Embargos e termos de apreensão. Infrações e sanções administrativas ambientais. Processo administrativo ambiental. Elaboração de laudos, pareceres técnicos e relatórios de vistoria. Acompanhamento de medidas corretivas e recuperação de danos ambientais. 14. Administração Pública: Administração Pública direta e indireta. Princípios constitucionais da Administração Pública. Ética no serviço público. Processo administrativo. Poderes e deveres da Administração Pública. Redação oficial. Elaboração de pareceres técnicos, laudos e relatórios administrativos. LEGISLAÇÃO AMBIENTAL - 1. Constituição Federal: Constituição Federal de 1988: artigos 23, 24, 30, 37 e 225. Competências administrativas e legislativas em matéria ambiental. Direito ao meio ambiente ecologicamente equilibrado. Responsabilidade do Poder Público e da coletividade pela proteção ambiental. 2. Legislação Federal: Lei nº 6.938/1981 – Política Nacional do Meio Ambiente. Decreto nº 99.274/1990 – regulamentação da Política Nacional do Meio Ambiente. Lei Complementar nº 140/2011 – cooperação entre os entes federativos nas ações administrativas de proteção ambiental. Lei nº 9.433/1997 – Política Nacional de Recursos Hídricos. Lei nº 9.984/2000 – criação da Agência Nacional de Águas e Saneamento Básico (ANA). Lei nº 9.605/1998 – Lei de Crimes Ambientais. Decreto nº 6.514/2008 – infrações e sanções administrativas ambientais. Lei nº 9.795/1999 – Política Nacional de Educação Ambiental. Decreto nº 4.281/2002 – regulamentação da Política Nacional de Educação Ambiental. Lei nº 9.985/2000 – Sistema Nacional de Unidades de Conservação da Natureza (SNUC). Decreto nº 4.340/2002 – regulamentação do SNUC. Lei nº 11.445/2007, com as alterações da Lei nº 14.026/2020 – diretrizes nacionais para o saneamento básico. Lei nº 12.305/2010 – Política Nacional de Resíduos Sólidos. Decreto nº 10.936/2022 – regulamentação da Política Nacional de Resíduos Sólidos. Lei nº 12.651/2012 – proteção da vegetação nativa (Código Florestal). Lei nº 12.334/2010, alterada pela Lei nº 14.066/2020 – Política Nacional de Segurança de Barragens. Lei nº 14.944/2024 – Política Nacional de Manejo Integrado do Fogo. Lei nº 14.260/2021 – incentivos à indústria da reciclagem. Lei nº 5.197/1967 – proteção à fauna. Normas Regulamentadoras do Ministério do Trabalho e Emprego nº 01, 06, 15, 16 e 17. 3. Legislação Federal de Licenciamento Ambiental: Lei nº 6.938/1981 – Política Nacional do Meio Ambiente, especialmente os dispositivos relativos ao licenciamento ambiental. Lei Complementar nº 140/2011 – competências administrativas dos entes federativos em matéria de licenciamento e fiscalização ambiental. Lei nº 15.190/2025 – Lei Geral do Licenciamento Ambiental, considerando seu texto atualizado, inclusive os dispositivos promulgados após a rejeição parcial dos vetos e demais alterações legislativas posteriores. Lei nº 15.300/2025 – Licenciamento Ambiental Especial (LAE) e alterações na legislação geral do licenciamento ambiental. Decreto nº 99.274/1990 – regulamentação da Política Nacional do Meio Ambiente. Modalidades, procedimentos, etapas e competências do licenciamento ambiental. Competências para o licenciamento ambiental federal, estadual e municipal. Tipologias de atividades e empreendimentos sujeitos ao licenciamento ambiental. Licenças ambientais, autorizações ambientais e procedimentos de regularização. Licença Prévia (LP), Licença de Instalação (LI) e Licença de Operação (LO). Licenciamento ambiental ordinário e simplificado. Licença por Adesão e Compromisso (LAC), Licença Ambiental Única (LAU) e Licença Ambiental Especial (LAE), nos termos da legislação aplicável. Estudos ambientais e avaliação de impactos ambientais. Estudos de Impacto Ambiental (EIA) e Relatórios de Impacto Ambiental (RIMA). Planos e programas de controle ambiental. Termos de Referência e documentação técnica. Condicionantes ambientais. Medidas preventivas, mitigadoras, compensatórias e de recuperação ambiental. Participação pública, transparência e audiências públicas. Renovação, suspensão, cancelamento e regularização de licenças ambientais. Fiscalização e monitoramento do cumprimento das condicionantes ambientais. Relação entre licenciamento ambiental, outorga de recursos hídricos e autorizações de supressão de vegetação. 4. Resoluções do Conselho Nacional do Meio Ambiente (CONAMA): Resolução CONAMA nº 001/1986 – critérios básicos e diretrizes gerais para a avaliação de impacto ambiental. Resolução CONAMA nº 009/1987 – realização de audiências públicas no processo de avaliação de impacto ambiental. Resolução CONAMA nº 237/1997 – procedimentos e critérios para o licenciamento ambiental, naquilo que permanecer vigente e compatível com a legislação superveniente. Resolução CONAMA nº 357/2005 – classificação dos corpos de água e diretrizes ambientais para seu enquadramento. Resolução CONAMA nº 430/2011 – condições e padrões de lançamento de efluentes. Resolução CONAMA nº 420/2009 – critérios e valores orientadores de qualidade do solo quanto à presença de substâncias químicas. Resolução CONAMA nº 307/2002 – gestão dos resíduos da construção civil. Resolução CONAMA nº 358/2005 – tratamento e disposição final dos resíduos dos serviços de saúde. Resolução CONAMA nº 382/2006 e nº 436/2011 – limites de emissão de poluentes atmosféricos por fontes fixas. Resolução CONAMA nº 506/2024 – padrões nacionais de qualidade do ar e diretrizes para sua aplicação. Demais normas aplicáveis ao licenciamento, à fiscalização, ao monitoramento, ao controle da poluição e à proteção ambiental, observadas suas alterações e vigência. 5. Legislação Ambiental do Estado do Piauí: Constituição do Estado do Piauí: disposições relativas à proteção do meio ambiente. Lei Estadual nº 4.854/1996 – Política Estadual do Meio Ambiente. Lei Estadual nº 5.165/2000 – Política Estadual de Recursos Hídricos e Sistema Estadual de Gerenciamento de Recursos Hídricos. Lei Estadual nº 5.178/2000 – Política Florestal do Estado do Piauí, com suas alterações posteriores, especialmente as Leis nº 5.202/2001 e nº 5.699/2007. Lei Estadual nº 6.947/2017 – diretrizes do licenciamento ambiental estadual e procedimentos para emissão de licenças, declarações e autorizações ambientais. Lei Estadual nº 4.797/1995 – criação da Secretaria do Meio Ambiente e dos Recursos Hídricos do Estado do Piauí, considerada sua evolução institucional e as alterações posteriores na estrutura administrativa estadual. Resolução CONSEMA nº 033/2020 – enquadramento dos empreendimentos e atividades sujeitos ao licenciamento ambiental no Estado do Piauí. Resolução CONSEMA nº 040/2021 – homologação e referendo, com alterações, da Resolução CONSEMA nº 033/2020. Resolução CONSEMA nº 046/2022 – alterações e acréscimos à Resolução CONSEMA nº 040/2021, com especial atenção à versão consolidada do enquadramento dos empreendimentos e atividades sujeitos ao licenciamento ambiental no Estado do Piauí e à identificação daqueles considerados de impacto local. Instruções Normativas SEMAR nº 05/2020 e nº 07/2021, com suas alterações posteriores, observada a vigência e a compatibilidade com a legislação superveniente. Resolução Conjunta CONSEMA/CERH nº 001/2020 – procedimentos relativos ao licenciamento, à regularização ambiental, à outorga de recursos hídricos e ao Plano de Segurança de Barragens para barragens de acumulação de água, no âmbito das competências estaduais. Legislação estadual referente à biodiversidade, à fiscalização ambiental, à proteção dos recursos naturais e ao controle da poluição. Competências e atribuições da Secretaria de Estado do Meio Ambiente e Recursos Hídricos (SEMARH/PI) e dos demais órgãos integrantes do sistema estadual de meio ambiente. Normas estaduais relativas ao licenciamento ambiental de impacto local e à cooperação entre o Estado e os Municípios. 6. Normas Gerais de Proteção e Gestão Ambiental: Princípios da prevenção, precaução, poluidor-pagador, usuário-pagador, desenvolvimento sustentável e participação social. Responsabilidade ambiental nas esferas civil, administrativa e penal. Poder de polícia ambiental e fiscalização. Gestão integrada dos recursos naturais. Proteção da biodiversidade e dos ecossistemas. Gestão de riscos e prevenção de danos ambientais. Recuperação de áreas degradadas e reparação de danos ambientais. Instrumentos de planejamento e controle ambiental.",
+   "prova": "engenharia"
+  },
+  {
+   "codigo": 8,
+   "nome": "Fiscal de Obras",
+   "nivel": "tecnico",
+   "vagas": 1,
+   "vagasTexto": "01 + 02 CR",
+   "salario": "R$ 1.621,00",
+   "carga": "40h semanais",
+   "taxa": "R$ 100,00",
+   "requisitos": [
+    "Ensino médio completo e curso técnico em Edificações.",
+    "Aprovação em concurso público."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 18/04/2027, das 13h às 17h. 40 questões (10 de Língua Portuguesa, 30 de Conhecimentos Específicos), com mínimo de 50% em cada parte."
+    }
+   ],
+   "area": "administrativo",
+   "profissoes": [
+    "fiscal_obras"
+   ],
+   "especificos": "1. Fiscalização municipal. Finalidades, poder de polícia administrativa e limites de atuação. Princípios da administração pública. Atendimento e orientação ao cidadão. Apuração de denúncias. Distinção entre fiscalização administrativa e fiscalização técnica de engenharia. Encaminhamento aos órgãos competentes. 2. Obras e documentação. Construção, ampliação, reforma, demolição e terraplenagem. Noções de licenciamento, projeto aprovado, conclusão de obras e garantias. Identificação de responsáveis e conferência básica entre documentação e obra. 3. Leitura básica de projetos. Plantas, cortes, fachadas e implantação. Escalas, cotas, níveis e símbolos. Identificação de ambientes, acessos e limites do lote. Medições simples, perímetros, áreas e croquis de vistoria. 4. Construção, segurança e acessibilidade. Principais elementos e etapas das obras. Tapumes, andaimes, escavações, materiais e resíduos. Reconhecimento de riscos aparentes, danos ao entorno e obstáculos à circulação. Barreiras de acessibilidade. Registro e encaminhamento para avaliação especializada. 5. Noções de urbanismo. Lote, quadra, gleba, divisa, loteamento e desmembramento. Conceitos de alinhamento, recuos, uso, ocupação e permeabilidade do solo. 6. Vistorias e procedimentos administrativos. Inspeções, relatórios, fotografias e organização de evidências. Distinção entre denúncia e fato constatado. Noções de notificação, auto de infração, multa, embargo e interdição. Acompanhamento de providências e reinspeção. Devido processo legal, contraditório e ampla defesa. 7. Legislação federal aplicada. Constituição Federal: art. 37, caput, e art. 5º, incisos XI, LIV e LV. Lei nº 6.766/1979: art. 2º, caput e §§ 1º, 2º, 4º e 5º. Lei nº 10.257/2001: arts. 1º e 2º. Lei nº 13.146/2015: conceitos de acessibilidade e barreiras em edificações e espaços públicos. 8. Conservação de imóveis e terrenos. Condições aparentes de imóveis, muros, fachadas e marquises. Imóveis abandonados. Acúmulo de resíduos, vegetação e água. Registro de situações que exijam limpeza, conservação ou avaliação técnica. 9. Passeios e espaços públicos. Conservação e utilização de passeios, praças, vias e logradouros. Ocupação por materiais, caçambas, equipamentos e instalações temporárias. Interferências na circulação. Sinalização, isolamento e conferência de autorizações. 10. Publicidade e higiene urbana. Placas, painéis, faixas e letreiros. Interferências na circulação e na visibilidade. Conferência documental. Entulho, resíduos, lançamento de águas e obstrução da drenagem. Registro e encaminhamento de ocorrências.",
+   "prova": "medio"
+  },
+  {
+   "codigo": 9,
+   "nome": "Fiscal de Tributos",
+   "nivel": "medio",
+   "vagas": 2,
+   "vagasTexto": "02 + 04 CR",
+   "salario": "R$ 1.621,00",
+   "carga": "40h semanais",
+   "taxa": "R$ 100,00",
+   "requisitos": [
+    "Ensino médio completo.",
+    "Aprovação em concurso público."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 18/04/2027, das 13h às 17h. 40 questões (10 de Língua Portuguesa, 30 de Conhecimentos Específicos), com mínimo de 50% em cada parte."
+    }
+   ],
+   "area": "administrativo",
+   "profissoes": [
+    "fiscal_tributos",
+    "contabilidade"
+   ],
+   "especificos": "1. Contabilidade Geral. 2. Patrimônio: ativo, passivo e patrimônio líquido. 3. Fatos contábeis e respectivas variações patrimoniais. 4. Escrituração contábil, débito, crédito e saldo. 5. Contas patrimoniais e de resultado, apuração de resultados. 6. Operações com mercadorias e tributação. 7. Demonstrações contábeis: balanço patrimonial, demonstração do resultado e demonstração do fluxo de caixa. 8. Contabilidade aplicada ao setor público. 9. Princípios Orçamentários. 10. Receita orçamentária: classificações e etapas da receita orçamentária, procedimentos contábeis referentes à receita orçamentária. 11. Despesa orçamentária: classificações, etapas da despesa orçamentária, créditos orçamentários iniciais e adicionais. 12. Procedimentos contábeis referentes à despesa orçamentária. 13. Elementos das demonstrações contábeis. 14. Ativo imobilizado e ativo intangível. 15. Plano de contas aplicado ao setor público – aspectos gerais do plano de contas aplicado ao setor público. 16. Contabilidade gerencial e custos. 17. Custos para tomada de decisão: custeamento variável e análise custo/volume/lucro, margem de contribuição e formação de preços."
+  },
+  {
+   "codigo": 10,
+   "nome": "Fisioterapeuta",
+   "nivel": "superior",
+   "vagas": 2,
+   "vagasTexto": "02 + 04 CR",
+   "salario": "R$ 2.500,00",
+   "carga": "30h semanais",
+   "taxa": "R$ 140,00",
+   "requisitos": [
+    "Graduação em Fisioterapia e registro no Conselho Regional de Fisioterapia e Terapia Ocupacional.",
+    "Aprovação em concurso público."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 25/04/2027, das 13h às 17h. 50 questões (10 de Língua Portuguesa, 10 de SUS, 30 de Conhecimentos Específicos), com mínimo de 50% em cada parte."
+    }
+   ],
+   "area": "saude_superior",
+   "profissoes": [
+    "fisioterapia"
+   ],
+   "especificos": "1. Avaliação fisioterapêutica e diagnóstico cinético-funcional: Semiologia fisioterapêutica; anamnese; inspeção e palpação; avaliação da dor; amplitude de movimento; força muscular; postura; equilíbrio; marcha; testes funcionais; avaliação da funcionalidade; diagnóstico fisioterapêutico; prognóstico; prescrição, reavaliação e alta; registro do diagnóstico e dos achados funcionais. 2. Cinesioterapia, cinesiologia e exercício terapêutico: Princípios do movimento humano; exercícios passivos, ativo-assistidos, ativos e resistidos; alongamento; fortalecimento; resistência muscular; mobilidade; flexibilidade; propriocepção; coordenação; equilíbrio; treino funcional; prescrição, progressão, precauções e contraindicações do exercício terapêutico. 3. Fisioterapia em Ortopedia e Traumatologia: Avaliação e reabilitação das principais disfunções musculoesqueléticas e traumato-ortopédicas; entorses, lesões musculares, tendinopatias, fraturas em fase de reabilitação, osteoartrite, alterações de ombro, joelho, quadril, tornozelo e pé; princípios de proteção, recuperação da mobilidade, força e função. 4. Fisioterapia nas disfunções da coluna vertebral: Avaliação e manejo conservador das principais disfunções da coluna; lombalgia, dor lombar crônica primária, lombociatalgia, cervicalgia, alterações posturais e limitações funcionais; educação, exercício terapêutico, atividade física, autocuidado, sinais de alerta e critérios de encaminhamento. 5. Fisioterapia em Reumatologia: Abordagem fisioterapêutica nas condições reumatológicas mais frequentes, com ênfase em osteoartrite e artrite reumatoide; dor, rigidez, mobilidade, força, fadiga, exercício terapêutico, proteção articular, educação e funcionalidade. 6. Fisioterapia Neurológica do adulto: Avaliação e reabilitação funcional do adulto com condições neurológicas, especialmente acidente vascular cerebral e doença de Parkinson; tônus, controle motor, mobilidade, transferências, equilíbrio, marcha, prevenção de quedas, aprendizagem motora, neuroplasticidade e participação funcional. 7. Fisioterapia aplicada à saúde da pessoa idosa: Alterações fisiológicas do envelhecimento; avaliação da capacidade funcional; mobilidade; marcha; equilíbrio; risco e prevenção de quedas; sarcopenia; fragilidade e vulnerabilidade clínico-funcional; prescrição de exercício; manutenção da autonomia e independência; cuidado domiciliar e multiprofissional. 8. Fisioterapia em Pediatria e desenvolvimento neuropsicomotor: Crescimento e desenvolvimento; marcos motores; vigilância do desenvolvimento; identificação de atrasos e alterações do desenvolvimento neuropsicomotor; avaliação funcional da criança; estimulação e intervenção fisioterapêutica; orientação à família e promoção da participação da criança. 9. Fisioterapia na Saúde da Mulher: Avaliação e abordagem fisioterapêutica do assoalho pélvico; prevenção e manejo conservador da incontinência urinária e de disfunções do assoalho pélvico; treinamento dos músculos do assoalho pélvico; orientações na gestação e no pós-parto; exercício e funcionalidade. 10. Fisioterapia respiratória ambulatorial e na Atenção Primária: Avaliação funcional respiratória; sinais e sintomas; dispneia; tolerância ao esforço; exercícios respiratórios; técnicas não invasivas de higiene brônquica quando indicadas; condicionamento e reabilitação pulmonar; educação, atividade física e autocuidado nas doenças respiratórias crônicas, especialmente DPOC, em ambiente ambulatorial e comunitário. 11. Eletrotermofototerapia e agentes físicos: Princípios físicos, efeitos fisiológicos, indicações, contraindicações, precauções, segurança e aplicação clínica de crioterapia, termoterapia superficial, ultrassom terapêutico, correntes elétricas terapêuticas (incluindo TENS e estimulação neuromuscular/FES) e fotobiomodulação, com foco em decisões clínicas seguras e baseadas em evidências. 12. Fisioterapia na Atenção Primária à Saúde e atuação multiprofissional: Princípios e diretrizes da APS; territorialização; promoção e prevenção; reabilitação no território; atendimento individual, coletivo e domiciliar; educação em saúde; trabalho interprofissional; apoio matricial; cuidado compartilhado; Projeto Terapêutico Singular; referência e contrarreferência; eMulti; coordenação do cuidado e articulação com a Rede de Atenção à Saúde."
+  },
+  {
+   "codigo": 11,
+   "nome": "Médico",
+   "nivel": "superior",
+   "vagas": 6,
+   "vagasTexto": "06 + 12 CR",
+   "salario": "R$ 2.824,00",
+   "carga": "40h semanais",
+   "taxa": "R$ 140,00",
+   "requisitos": [
+    "Graduação em Medicina e registro no Conselho Regional de Medicina.",
+    "Aprovação em concurso público."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 25/04/2027, das 13h às 17h. 50 questões (10 de Língua Portuguesa, 10 de SUS, 30 de Conhecimentos Específicos), com mínimo de 50% em cada parte."
+    }
+   ],
+   "area": "saude_superior",
+   "profissoes": [
+    "medicina"
+   ],
+   "especificos": "Medicina de Família e Comunidade: Princípios, competências e habilidades da Medicina de Família e Comunidade; Método Clínico Centrado na Pessoa; Prevenção quaternária; Abordagem familiar: Genograma e ecomapa; visita domiciliar. Princípios de cuidados paliativos: elegibilidade aos cuidados paliativos; questões ético-jurídicas em cuidados paliativos, identificação de sinais e sintomas que causam desconforto e/ou sofrimento para a pessoa cuidada e/ou familiares e cuidadores; comunicação de notícias difíceis ao paciente e/ou familiares e cuidadores; diretivas antecipadas de vontade (DAV). Epidemiologia, fisiopatologia, diagnóstico, clínica, tratamento e prevenção das doenças: Cardiovasculares: insuficiência cardíaca, insuficiência coronariana, arritmias cardíacas, tromboses venosas, hipertensão arterial sistêmica; Pulmonares: insuficiência respiratória aguda e crônica, asma, doença pulmonar obstrutiva crônica, pneumonia, tuberculose; Sistema digestivo: gastrite e ulcera péptica, colecistopatias, diarreia aguda e crônica, pancreatites, hepatites, insuficiência hepática, parasitoses intestinais, doenças intestinais inflamatórias; doença diverticular de cólon; Renais: insuficiência renal aguda e crônica, nefrolitíase, infecções urinárias; Metabólicas e Sistema endócrinos: hipovitaminoses, desnutrição, diabetes mellitus, hipo e hipertireoidismo, doenças da hipófise e da adrenal; Hematológicas: anemias hipocrômicas, macrocíticas e hemolíticas, anemia aplástica, leucopenia, distúrbios de coagulação, leucemias e linfomas; Reumatológicas: orteoartrose, gota, lúpus eritematoso sistêmico, artrite infecciosa, artrite reumatóide; Neurológicas: cefaleias, epilepsia, acidente vascular encefálico, meningites, neuropatias periféricas, encefalopatias; Psiquiátricas: alcoolismo, abstinência alcoólica, surtos psicóticos, ansiedade, pânico, depressão; Infecciosas e transmissíveis: sarampo, varicela, rubéola, poliomielite, difteria, tétano, coqueluche, raiva, hanseníase, infecções sexualmente transmissíveis/AIDS, doença de chagas, esquistossomose, leishmaniose, malária, estreptocócicas, estafilocócicas, doença meningocócica, infecção por anaeróbicos, toxoplasmose, arboviroses (dengue, Zika, Chicungunya); Dermatológicas: escabiose, pediculose, dermatofitose, eczema, dermatite de contato, onicomicose, infecção bacteriana; Imunológicas: edema, urticária, anafilaxia; Ginecológicas: doença inflamatória da pelve, leucorreias, intercorrência no ciclo gravídico-puerperal; Intoxicações exógenas: barbitúricos, entorpecentes. Atenção aos ciclos de vida: pré-natal, puerpério, puericultura, saúde do adolescente, saúde da mulher, saúde do homem e saúde da pessoa idosa."
+  },
+  {
+   "codigo": 12,
+   "nome": "Médico Veterinário",
+   "nivel": "superior",
+   "vagas": 1,
+   "vagasTexto": "01 + 02 CR",
+   "salario": "R$ 2.824,00",
+   "carga": "40h semanais",
+   "taxa": "R$ 140,00",
+   "requisitos": [
+    "Graduação em Medicina Veterinária e registro no Conselho Regional de Medicina Veterinária.",
+    "Aprovação em concurso público."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 25/04/2027, das 13h às 17h. 50 questões (10 de Língua Portuguesa, 40 de Conhecimentos Específicos), com mínimo de 50% em cada parte."
+    }
+   ],
+   "area": "saude_superior",
+   "profissoes": [
+    "veterinaria"
+   ],
+   "especificos": "Clínica Médico-Cirúrgica Veterinária Aplicada à Saúde Pública: Exame clínico, propedêutica, condutas terapêuticas, farmacologia, anestesiologia e analgesia aplicadas a cães e gatos em ações de controle sanitário e populacional. Técnicas e procedimentos cirúrgicos de esterilização (orquiectomia e ovariossalpingohisterectomia) em cães e gatos voltados a programas de controle populacional de animais domésticos e errantes. Cuidados pré, trans e pós-operatórios, biossegurança cirúrgica, prevenção e tratamento de complicações cirúrgicas, e condutas em urgências e emergências clínico-cirúrgicas. Manejo e Controle Populacional e de Vetores: Medidas de controle e manejo populacional de cães e gatos domésticos e errantes em áreas urbanas e rurais; bem-estar animal; controle e manejo da fauna sinantrópica, vetores e reservatórios de importância em saúde pública. Epidemiologia e Bioestatística Aplicadas: Conceitos fundamentais, indicadores de saúde e doença, métodos epidemiológicos e análise de risco aplicados à saúde pública e sanitária animal. Ações e Vigilância em Saúde: Vigilância Epidemiológica, Vigilância Sanitária, Vigilância Ambiental e Vigilância em Saúde Única (One Health). Zoonoses e Doenças Infectocontagiosas: Etiologia, patogenia, epidemiologia, prevenção, controle e profilaxia das principais zoonoses de interesse em saúde pública e doenças infectocontagiosas dos animais domésticos. Programas Oficiais de Sanidade Animal e Notificação: Doenças de notificação obrigatória e diretrizes técnicas dos programas sanitários oficiais de defesa sanitária animal. Semiologia e Diagnóstico Sanitário: Princípios de semiologia e diagnóstico clínico-diferencial voltados ao reconhecimento de zoonoses e doenças de notificação compulsória. Biossegurança: Noções fundamentais e aplicação de procedimentos de biossegurança em procedimentos cirúrgicos, ambulatoriais, ações de campo e fiscalização. Inspeção e Tecnologia de Produtos de Origem Animal: Procedimentos de inspeção industrial e sanitária em estabelecimentos de abate e processamento de carnes, leite, ovos, mel e seus derivados. Exames Ante Mortem e Post Mortem: Procedimentos padrão de inspeção ante e post mortem; critérios de julgamento e condenação de carcaças, órgãos e vísceras. Higiene e Higienização: Microbiologia, imunologia e parasitologia aplicadas à higiene dos alimentos; boas práticas de higienização de instalações, equipamentos e utensílios na cadeia agroindustrial. Segurança dos Alimentos e Doenças Transmitidas por Alimentos (DTA): Agravos à saúde provocados por alimentos (infecções, intoxicações e toxinfecções alimentares); patologia e toxicologia aplicadas à qualidade dos alimentos. Programas de Autocontrole e Qualidade: Boas Práticas de Fabricação (BPF), Procedimentos Padrão de Higiene Operacional (PPHO) e Análise de Perigos e Pontos Críticos de Controle (APPCC/HACCP). Fisiologia Pós-Morte e Bem-Estar Animal: Transformação do músculo em carne; fisiologia do estresse e Boas Práticas de Manejo (BPM) no transporte e manejo pré-abate. Procedimentos Analíticos e de Amostragem: Métodos oficiais de coleta, acondicionamento, conservação e remessa de amostras para análises microbiológicas e físico-químicas de produtos de origem animal e alimentos para animais. Legislação Sanitária Aplicada: Lei Federal nº 1.283/1950 e Lei Federal nº 7.889/1989 (Inspeção industrial e sanitária). Decreto Federal nº 9.013/2017 e suas alterações (RIISPOA). Sistema Unificado de Atenção à Sanidade Agropecuária (SUASA), Sistema Brasileiro de Inspeção de Produtos de Origem Animal (SISBI-POA) e Sistema de Inspeção Municipal (SIM). Normativos e legislações sanitárias estaduais (Piauí) e municipais aplicáveis à defesa e fiscalização agropecuária. Elaboração de Documentação Técnica Oficial: Procedimentos, estrutura e redação técnica na confecção de laudos técnicos, pareceres administrativos, atestados sanitários, relatórios de fiscalização, autos de infração, termos de apreensão, interdição e inutilização. Medicina Veterinária Legal e Deontologia: Responsabilidade civil, penal e administrativa decorrente da emissão de documentos oficiais e atos de fiscalização. Legislação do Exercício Profissional: Lei Federal nº 5.517/1968 e Decreto nº 64.704/1969. Código de Ética do Médico Veterinário (Resoluções vigentes do CFMV), sigilo profissional, infrações e processo ético-profissional.",
+   "prova": "engenharia"
+  },
+  {
+   "codigo": 13,
+   "nome": "Nutricionista",
+   "nivel": "superior",
+   "vagas": 2,
+   "vagasTexto": "02 + 04 CR",
+   "salario": "R$ 2.500,00",
+   "carga": "40h semanais",
+   "taxa": "R$ 140,00",
+   "requisitos": [
+    "Graduação em Nutrição e registro no Conselho Regional de Nutricionistas.",
+    "Aprovação em concurso público."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 25/04/2027, das 13h às 17h. 50 questões (10 de Língua Portuguesa, 10 de SUS, 30 de Conhecimentos Específicos), com mínimo de 50% em cada parte."
+    }
+   ],
+   "area": "saude_superior",
+   "profissoes": [
+    "nutricao"
+   ],
+   "especificos": "1. Programa Nacional de Alimentação Escolar (PNAE) e Nutrição Escolar: Fundamentos, objetivos e diretrizes da Lei nº 11.947/2009 e da Resolução CD/FNDE nº 6/2020 e suas atualizações, com destaque para a Resolução CD/FNDE nº 3/2025; Aplicação do Guia Alimentar para a População Brasileira e classificação dos alimentos pelo sistema NOVA (alimentos in natura ou minimamente processados, ingredientes culinários, processados e ultraprocessados); Teto orçamentário para aquisição de gêneros alimentícios: limite mínimo para alimentos in natura ou minimamente processados e teto máximo para alimentos processados e ultraprocessados (Regras de transição e teto vigente estipulados pela Resolução CD/FNDE nº 3/2025); Restrições e proibições de ultraprocessados na educação infantil e atendimento a estudantes com necessidades nutricionais especiais (diabetes, doença celíaca, intolerância à lactose, alergias alimentares); Recomendações relativas à rotulagem nutricional frontal (alertas da ANVISA para alto teor de açúcares adicionados, gorduras saturadas e sódio); Diretrizes de aquisição direta da agricultura familiar e do empreendedor familiar rural, aplicação do percentual mínimo legal, critérios de priorização de projetos e cotas destinadas às mulheres agricultoras e povos tradicionais; Papel do Nutricionista como Responsável Técnico (RT) e Quadro Técnico (QT) em âmbito escolar, segundo os parâmetros da Resolução CFN nº 600/2018. 2. Gestão de Unidades de Alimentação e Nutrição (UAN): Estruturação físicofuncional, leiaute, dimensionamento de equipamentos, insumos e recursos humanos em cozinhas e refeitórios escolares; Critérios nutricionais, sensoriais, sazonais e econômicos na montagem do cardápio (racionalidade e economicidade de custos); Fator de Correção (FC), Fator de Cocção (FCoc), Índice de Resto-Ingestão, controle de sobras e rendimento de preparações; Liderança, capacitação contínua para manipuladores de alimentos, ergonomia e segurança ocupacional em UAN. 3. Controle de Estoque, Bromatologia e Controle Higiênico-Sanitário: Boas Práticas para Serviços de Alimentação conforme a Resolução RDC nº 216/2004 (ANVISA) e legislações correlatas; Elaboração de Procedimentos Operacionais Padronizados (POPs), Manual de Boas Práticas e implantação do sistema de Análise de Perigos e Pontos Críticos de Controle (APPCC); Recebimento, inspeção de qualidade, condições de armazenamento (controle de temperatura, umidade, ventilação e empilhamento) e métodos de controle e rotatividade de estoque; Doenças Transmitidas por Alimentos (DTAs), agentes patogênicos, vias de contaminação e prevenção, métodos físicos e químicos de conservação, alterações físico-químicas e organolépticas durante o armazenamento, prépreparo e preparo dos alimentos. 4. Dietética e Dietoterapia: Digestão, absorção, transporte e metabolismo de macronutrientes (proteínas, carboidratos e lipídeos) e micronutrientes (vitaminas e minerais), densidade de nutrientes e valor biológico das proteínas no planejamento alimentar; Indicadores antropométricos e avaliação nutricional em escolares e adolescentes utilizando as curvas de crescimento da Organização Mundial da Saúde (OMS) e o Sistema de Vigilância Alimentar e Nutricional (SISVAN). Cálculo de recomendações nutricionais (DRIs) para fases do ciclo de vida. Prescrição e adaptação dietética para prevenir e tratar carências nutricionais (anemia, hipovitaminose A) e Doenças Crônicas Não Transmissíveis (DCNT). 5. Educação Alimentar e Nutricional (EAN): Marco de Referência de Educação Alimentar e Nutricional para as Políticas Públicas e estratégias de Promoção da Alimentação Adequada e Saudável (PAAS) no ambiente escolar; Planejamento, aplicação e avaliação de cursos, oficinas e atividades educativas voltadas a alunos, professores, famílias e manipuladores de alimentos."
+  },
+  {
+   "codigo": 14,
+   "nome": "Odontólogo",
+   "nivel": "superior",
+   "vagas": 4,
+   "vagasTexto": "04 + 08 CR",
+   "salario": "R$ 2.824,00",
+   "carga": "40h semanais",
+   "taxa": "R$ 140,00",
+   "requisitos": [
+    "Graduação em Odontologia e registro no Conselho Regional de Odontologia.",
+    "Aprovação em concurso público."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 25/04/2027, das 13h às 17h. 50 questões (10 de Língua Portuguesa, 10 de SUS, 30 de Conhecimentos Específicos), com mínimo de 50% em cada parte."
+    }
+   ],
+   "area": "saude_superior",
+   "profissoes": [
+    "odontologia"
+   ],
+   "especificos": "1. Aspectos éticos do exercício profissional. 2. Atribuições gerais e específicas do cirurgião-dentista na Estratégia Saúde da Família. 3. Diagnóstico Comunitário na Estratégia Saúde da Família: territorialização; instrumentos de diagnóstico familiar e estratificação de risco familiar. 4. Trabalho em equipe multidisciplinar no âmbito da Estratégia Saúde da Família. 5. Políticas públicas envolvidas no cuidado integral em saúde bucal: Política Nacional de Saúde Bucal (PSNB) - Brasil Sorridente; Política Nacional de Atenção Básica (PNAB); Política Nacional de Promoção da Saúde (PNPS); Política Nacional de Humanização (PNH) - Humaniza SUS; Política Nacional de Educação Permanente em Saúde; Programa Saúde na Escola (PSE). 6. Atenção e cuidado em Saúde Bucal para pessoas com condições especiais e em diversos ciclos de vida: pessoa com deficiência, gestante, puérpera, criança, adolescente, adulto, idoso. 7. Epidemiologia em Saúde Bucal Coletiva: Principais agravos e doenças bucais e suas formas de mensuração; Inquéritos epidemiológicos em saúde bucal realizados no Brasil. 8. Cárie dentária, periodontopatias, pulpopatias, oclusopatias, fissuras labiopalatais e câncer bucal: etiologia, prevenção, diagnóstico e tratamento. 9. Prevenção em Saúde Bucal: Controle químico e mecânico do biofilme dentário; Uso de fluoretos (meios individuais e coletivos); Mecanismo de ação dos fluoretos no controle da cárie dentária e toxicidade. 10. Promoção e Educação em Saúde Bucal. 11. Recuperação e reabilitação em saúde bucal, técnicas, instrumentais e materiais odontológicos utilizados: Dentística restauradora; Periodontia; Endodontia; Cirurgia oral menor; Prótese dentária; e Odontopediatria. 12. Urgências odontológicas. 13. Farmacologia e terapêutica em Odontologia: analgésicos, anti-inflamatórios, antibióticos, sedativos, interações medicamentosas. 14. Anestesiologia: Indicações e contraindicações dos anestésicos locais de uso odontológico; Técnicas de anestesia. 15. Radiologia em Odontologia: Diagnóstico por imagem; Propriedades e efeitos dos Raios-X; Radioproteção; Técnicas radiográficas. 16. Etiologia, diagnóstico e prevenção de doenças bacterianas, virais e fúngicas de interesse odontológico e/ou de repercussão na saúde bucal. 17. Controle de Infecção, Biossegurança e Gerenciamento de Resíduos na prática odontológica."
+  },
+  {
+   "codigo": 15,
+   "nome": "Professor Classe A - 1º ao 5º ano",
+   "nivel": "medio",
+   "vagas": 5,
+   "vagasTexto": "05 + 10 CR",
+   "salario": "R$ 5.130,63",
+   "carga": "40h semanais",
+   "taxa": "R$ 100,00",
+   "requisitos": [
+    "Ensino médio na modalidade Normal, com habilitação específica em Magistério, obtida em no mínimo três séries.",
+    "Aprovação em concurso público."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 25/04/2027, das 13h às 17h. 50 questões (10 de Língua Portuguesa, 10 de Legislação Educacional, 30 de Conhecimentos Específicos), com mínimo de 50% em cada parte."
+    },
+    {
+     "nome": "Prova de títulos",
+     "carater": "classificatório"
+    }
+   ],
+   "area": "educacao",
+   "profissoes": [
+    "professor"
+   ],
+   "especificos": "LÍNGUA PORTUGUESA 1. LEITURA E INTERPRETAÇÃO DE TEXTOS: Compreensão e interpretação de textos verbais e não verbais; identificação do tema, da ideia central e das ideias secundárias; inferências e pressupostos; intertextualidade; gêneros textuais e suas funções sociais; coesão e coerência textual; funções da linguagem. 2. FONOLOGIA E ORTOGRAFIA: Fonema e letra; encontros vocálicos e consonantais; dígrafos; divisão silábica; ortografia oficial; acentuação gráfica; emprego do hífen; uso de porquês, mal/mau, onde/aonde e outras expressões ortográficas. 3. MORFOLOGIA: Estrutura e formação das palavras; classes de palavras (substantivo, adjetivo, artigo, numeral, pronome, verbo, advérbio, preposição, conjunção e interjeição): flexão, emprego e sentido; emprego dos tempos e modos verbais; vozes verbais. 4. SINTAXE: Frase, oração e período; concordância nominal e verbal; crase; pontuação. 5. SEMÂNTICA E ESTILÍSTICA: Sinonímia, antonímia, homonímia, paronímia e polissemia; reescrita de frases e parágrafos com manutenção de sentido. MATEMÁTICA 1. NÚMEROS: Sistema de Numeração Decimal; Comparação e ordenação de números racionais na representação decimal e na fracionária; Porcentagem e representação fracionária; Situações problemas contextualizadas: operações fundamentais envolvendo números naturais e racionais; múltiplos e divisores; máximo divisor comum (MDC) e mínimo múltiplo comum (MMC). 2. ÁLGEBRA Padrões e regularidades; Sequências recursivas; Propriedades da igualdade e noção de equivalência. 3. GEOMETRIA: Localização e orientação espacial (ponto, reta e plano); Figuras geométricas planas: características, representações e ângulos; Figuras geométricas espaciais: reconhecimento, representações, planificações e características. 4. GRANDEZAS E MEDIDAS: Medidas de comprimento, área, massa, tempo, temperatura e capacidade envolvendo situações problemas do contexto social. 5. PROBABILIDADE E ESTATÍSTICA: probabilidade de eventos aleatórios e equiprováveis; Interpretação de dados em tabelas e gráficos.",
+   "prova": "professor"
+  },
+  {
+   "codigo": 16,
+   "nome": "Professor Classe A - Educação Infantil",
+   "nivel": "medio",
+   "vagas": 5,
+   "vagasTexto": "05 + 10 CR",
+   "salario": "R$ 5.130,63",
+   "carga": "40h semanais",
+   "taxa": "R$ 100,00",
+   "requisitos": [
+    "Ensino médio na modalidade Normal, com habilitação específica em Magistério, obtida em no mínimo três séries.",
+    "Aprovação em concurso público."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 25/04/2027, das 13h às 17h. 50 questões (10 de Língua Portuguesa, 10 de Legislação Educacional, 30 de Conhecimentos Específicos), com mínimo de 50% em cada parte."
+    },
+    {
+     "nome": "Prova de títulos",
+     "carater": "classificatório"
+    }
+   ],
+   "area": "educacao",
+   "profissoes": [
+    "professor"
+   ],
+   "especificos": "LÍNGUA PORTUGUESA 1. LEITURA E INTERPRETAÇÃO DE TEXTOS: Compreensão e interpretação de textos verbais e não verbais; identificação do tema, da ideia central e das ideias secundárias; inferências e pressupostos; intertextualidade; gêneros textuais e suas funções sociais; coesão e coerência textual; funções da linguagem. 2. FONOLOGIA E ORTOGRAFIA: Fonema e letra; encontros vocálicos e consonantais; dígrafos; divisão silábica; ortografia oficial; acentuação gráfica; emprego do hífen; uso de porquês, mal/mau, onde/aonde e outras expressões ortográficas. 3. MORFOLOGIA: Estrutura e formação das palavras; classes de palavras (substantivo, adjetivo, artigo, numeral, pronome, verbo, advérbio, preposição, conjunção e interjeição): flexão, emprego e sentido; emprego dos tempos e modos verbais; vozes verbais. 4. SINTAXE: Frase, oração e período; concordância nominal e verbal; crase; pontuação. 5. SEMÂNTICA E ESTILÍSTICA: Sinonímia, antonímia, homonímia, paronímia e polissemia; reescrita de frases e parágrafos com manutenção de sentido. MATEMÁTICA 1. NÚMEROS: Sistema de Numeração Decimal; Comparação e ordenação de números racionais na representação decimal e na fracionária; Porcentagem e representação fracionária; Situações problemas contextualizadas: operações fundamentais envolvendo números naturais e racionais; múltiplos e divisores; máximo divisor comum (MDC) e mínimo múltiplo comum (MMC). 2. ÁLGEBRA Padrões e regularidades; Sequências recursivas; Propriedades da igualdade e noção de equivalência. 3. GEOMETRIA: Localização e orientação espacial (ponto, reta e plano); Figuras geométricas planas: características, representações e ângulos; Figuras geométricas espaciais: reconhecimento, representações, planificações e características. 4. GRANDEZAS E MEDIDAS: Medidas de comprimento, área, massa, tempo, temperatura e capacidade envolvendo situações problemas do contexto social. 5. PROBABILIDADE E ESTATÍSTICA: probabilidade de eventos aleatórios e equiprováveis; Interpretação de dados em tabelas e gráficos.",
+   "prova": "professor"
+  },
+  {
+   "codigo": 17,
+   "nome": "Professor Classe B - 1º ao 5º ano",
+   "nivel": "superior",
+   "vagas": 30,
+   "vagasTexto": "30 + 60 CR",
+   "salario": "R$ 6.156,76",
+   "carga": "40h semanais",
+   "taxa": "R$ 140,00",
+   "requisitos": [
+    "Licenciatura plena em Pedagogia ou curso Normal Superior, com habilitação para a etapa de ensino.",
+    "Aprovação em concurso público."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 25/04/2027, das 13h às 17h. 50 questões (10 de Língua Portuguesa, 10 de Legislação Educacional, 30 de Conhecimentos Específicos), com mínimo de 50% em cada parte."
+    },
+    {
+     "nome": "Prova de títulos",
+     "carater": "classificatório"
+    }
+   ],
+   "area": "educacao",
+   "profissoes": [
+    "professor"
+   ],
+   "especificos": "LÍNGUA PORTUGUESA 1. LEITURA E INTERPRETAÇÃO DE TEXTOS: Compreensão e interpretação de textos verbais e não verbais; identificação do tema, da ideia central e das ideias secundárias; inferências e pressupostos; intertextualidade; gêneros textuais e suas funções sociais; coesão e coerência textual; funções da linguagem. 2. FONOLOGIA E ORTOGRAFIA: Fonema e letra; encontros vocálicos e consonantais; dígrafos; divisão silábica; ortografia oficial; acentuação gráfica; emprego do hífen; uso de porquês, mal/mau, onde/aonde e outras expressões ortográficas. 3. MORFOLOGIA: Estrutura e formação das palavras; classes de palavras (substantivo, adjetivo, artigo, numeral, pronome, verbo, advérbio, preposição, conjunção e interjeição): flexão, emprego e sentido; emprego dos tempos e modos verbais; vozes verbais. 4. SINTAXE: Frase, oração e período; concordância nominal e verbal; crase; pontuação. 5. SEMÂNTICA E ESTILÍSTICA: Sinonímia, antonímia, homonímia, paronímia e polissemia; reescrita de frases e parágrafos com manutenção de sentido. MATEMÁTICA 1. NÚMEROS: Sistema de Numeração Decimal; Comparação e ordenação de números racionais na representação decimal e na fracionária; Porcentagem e representação fracionária; Situações problemas contextualizadas: operações fundamentais envolvendo números naturais e racionais; múltiplos e divisores; máximo divisor comum (MDC) e mínimo múltiplo comum (MMC). 2. ÁLGEBRA Padrões e regularidades; Sequências recursivas; Propriedades da igualdade e noção de equivalência. 3. GEOMETRIA: Localização e orientação espacial (ponto, reta e plano); Figuras geométricas planas: características, representações e ângulos; Figuras geométricas espaciais: reconhecimento, representações, planificações e características. 4. GRANDEZAS E MEDIDAS: Medidas de comprimento, área, massa, tempo, temperatura e capacidade envolvendo situações problemas do contexto social. 5. PROBABILIDADE E ESTATÍSTICA: probabilidade de eventos aleatórios e equiprováveis; Interpretação de dados em tabelas e gráficos.",
+   "prova": "professor"
+  },
+  {
+   "codigo": 18,
+   "nome": "Professor Classe B - Artes (6º ao 9º ano)",
+   "nivel": "superior",
+   "vagas": 2,
+   "vagasTexto": "02 + 04 CR",
+   "salario": "R$ 6.156,76",
+   "carga": "40h semanais",
+   "taxa": "R$ 140,00",
+   "requisitos": [
+    "Licenciatura plena em Artes ou em Artes Visuais, Dança, Música ou Teatro.",
+    "Aprovação em concurso público."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 25/04/2027, das 13h às 17h. 50 questões (10 de Língua Portuguesa, 10 de Legislação Educacional, 30 de Conhecimentos Específicos), com mínimo de 50% em cada parte."
+    },
+    {
+     "nome": "Prova de títulos",
+     "carater": "classificatório"
+    }
+   ],
+   "area": "educacao",
+   "profissoes": [
+    "professor"
+   ],
+   "especificos": "1. FUNDAMENTOS, HISTÓRIA E LINGUAGENS DA ARTE: elementos básicos, materialidades e sintaxe das linguagens artísticas (Artes Visuais, Dança, Música, Teatro e Artes Integradas); concepções de Arte: a arte como linguagem, expressão, fruição estética e leitura de imagens; história das Artes Visuais, Dança, Música e Teatro (Mundo, Brasil e Piauí); o corpo na dança: expressão, técnicas e criação coreográfica; artes integradas, hibridez e processos de criação nas linguagens artísticas; gêneros, estilos, vanguardas e manifestações na arte brasileira; arte na atualidade: audiovisual, cultura digital, inovações e mídias tecnológicas; a cultura popular, o folclore e o patrimônio cultural material e imaterial no Brasil e no Piauí. 2. METODOLOGIA, DIDÁTICA E LEGISLAÇÃO NO ENSINO DA ARTE: história do ensino de arte no Brasil e suas tendências pedagógicas; metodologias do ensino de Arte: a Abordagem Triangular e as práticas contemporâneas; o processo de planejamento, registro e avaliação da aprendizagem em Arte; legislação e currículo: a Base Nacional Comum Curricular (BNCC) e o Currículo do Piauí no ensino de Arte; identidade, diversidade e inclusão: matrizes estéticas indígenas, africanas e quilombolas (Leis nº 10.639/03 e nº 11.645/08) aplicadas à Educação Básica; acessibilidade e educação inclusiva nas práticas artísticas escolares.",
+   "prova": "professor"
+  },
+  {
+   "codigo": 19,
+   "nome": "Professor Classe B - Ciências Naturais (6º ao 9º ano)",
+   "nivel": "superior",
+   "vagas": 2,
+   "vagasTexto": "02 + 04 CR",
+   "salario": "R$ 6.156,76",
+   "carga": "40h semanais",
+   "taxa": "R$ 140,00",
+   "requisitos": [
+    "Licenciatura plena em Ciências da Natureza, Física, Química ou Ciências Biológicas.",
+    "Aprovação em concurso público."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 25/04/2027, das 13h às 17h. 50 questões (10 de Língua Portuguesa, 10 de Legislação Educacional, 30 de Conhecimentos Específicos), com mínimo de 50% em cada parte."
+    },
+    {
+     "nome": "Prova de títulos",
+     "carater": "classificatório"
+    }
+   ],
+   "area": "educacao",
+   "profissoes": [
+    "professor"
+   ],
+   "especificos": "1. AMBIENTE E RECURSOS NATURAIS: Ar atmosférico: composição, propriedades, importância e poluição; água: propriedades, estados físicos, ciclo da água, usos, conservação e poluição; solo: formação, composição, importância, erosão, degradação e conservação; recursos naturais, sustentabilidade e uso racional dos recursos ambientais; problemas ambientais contemporâneos: mudanças climáticas, desmatamento, queimadas, poluição e perda da biodiversidade; resíduos sólidos, esgoto, saneamento básico e seus impactos sobre o ambiente e a saúde. 2. SERES VIVOS, BIODIVERSIDADE E EVOLUÇÃO: Características gerais, organização e classificação dos seres vivos; biodiversidade e relações entre os seres vivos e o ambiente; adaptação, evolução e seleção natural; vírus, bactérias, fungos, protistas, plantas e animais: características gerais e importância ecológica e econômica; reprodução e desenvolvimento dos seres vivos; ecossistemas, cadeias e teias alimentares, fluxo de energia e ciclos da matéria; relações ecológicas e dinâmica das populações; biomas brasileiros, conservação da biodiversidade e impactos das atividades humanas. 3. SER HUMANO E SAÚDE: Organização geral do corpo humano: células, tecidos, órgãos e sistemas; anatomia e fisiologia dos sistemas digestório, respiratório, circulatório, urinário, nervoso, endócrino, locomotor e imunológico; nutrição, alimentação saudável, higiene e qualidade de vida; reprodução humana, puberdade, adolescência e sexualidade; métodos contraceptivos e prevenção das infecções sexualmente transmissíveis; doenças infecciosas e parasitárias: agentes causadores, formas de transmissão, prevenção e controle; vacinação, imunização e saúde coletiva; saneamento básico e sua relação com a saúde. 4. CÉLULA, REPRODUÇÃO, GENÉTICA E EVOLUÇÃO: Organização e funcionamento das células procarióticas e eucarióticas; principais estruturas celulares e suas funções; fotossíntese e respiração celular; reprodução sexuada e assexuada e divisão celular; noções básicas de genética, hereditariedade, genes, cromossomos e DNA; variabilidade genética, mutações e evolução biológica; biotecnologia e suas aplicações no cotidiano. 5. MATÉRIA, ENERGIA E TRANSFORMAÇÕES: Matéria: propriedades, estados físicos e mudanças de estado; substâncias, misturas e métodos de separação; transformações físicas e químicas da matéria; noções de estrutura da matéria e elementos químicos; energia: formas, fontes e transformações; energia elétrica, térmica, luminosa, sonora e mecânica e suas aplicações; fontes renováveis e não renováveis de energia e consumo consciente. 6. TERRA E UNIVERSO: Sistema Solar, movimentos da Terra e da Lua e fenômenos associados; estrutura e dinâmica da Terra; rochas, minerais, relevo e formação do solo; atmosfera, tempo e clima; fenômenos naturais e sua relação com a dinâmica terrestre e atmosférica. 7. CIÊNCIA, TECNOLOGIA E SOCIEDADE: Ciência, Tecnologia, Sociedade e Ambiente (CTSA); aplicações do conhecimento científico e tecnológico no cotidiano; impactos sociais, ambientais e éticos da ciência e da tecnologia; divulgação científica, pensamento crítico e análise de informações científicas.",
+   "prova": "professor"
+  },
+  {
+   "codigo": 20,
+   "nome": "Professor Classe B - Educação Física (6º ao 9º ano)",
+   "nivel": "superior",
+   "vagas": 2,
+   "vagasTexto": "02 + 04 CR",
+   "salario": "R$ 6.156,76",
+   "carga": "40h semanais",
+   "taxa": "R$ 140,00",
+   "requisitos": [
+    "Licenciatura plena em Educação Física e registro no Conselho Regional de Educação Física.",
+    "Aprovação em concurso público."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 25/04/2027, das 13h às 17h. 50 questões (10 de Língua Portuguesa, 10 de Legislação Educacional, 30 de Conhecimentos Específicos), com mínimo de 50% em cada parte."
+    },
+    {
+     "nome": "Prova de títulos",
+     "carater": "classificatório"
+    }
+   ],
+   "area": "educacao",
+   "profissoes": [
+    "educacao_fisica"
+   ],
+   "especificos": "1. FUNDAMENTOS, METODOLOGIA E LEGISLAÇÃO NO ENSINO DA EDUCAÇÃO FÍSICA: fundamentos da Educação Física Escolar e da cultura corporal do movimento; BNCC e bases legais e curriculares da Educação Física na Educação Básica; metodologias do ensino da Educação Física e dos esportes; planejamento e avaliação das práticas pedagógicas; Educação Física, inclusão e diversidade no contexto escolar; competências socioemocionais, ética e cidadania por meio das práticas corporais. 2. CULTURA CORPORAL DO MOVIMENTO, DESENVOLVIMENTO E SAÚDE: manifestações da cultura corporal de movimento: jogos e brincadeiras, esportes, ginásticas, danças, lutas e práticas corporais de aventura; fundamentos do desenvolvimento e da aprendizagem motora na infância e adolescência; princípios do treinamento desportivo, capacidades físicas e motoras e fundamentos da avaliação física no contexto escolar; práticas corporais, promoção da saúde, qualidade de vida e estilos de vida ativos.",
+   "prova": "professor"
+  },
+  {
+   "codigo": 21,
+   "nome": "Professor Classe B - Educação Infantil",
+   "nivel": "superior",
+   "vagas": 40,
+   "vagasTexto": "40 + 80 CR",
+   "salario": "R$ 6.156,76",
+   "carga": "40h semanais",
+   "taxa": "R$ 140,00",
+   "requisitos": [
+    "Licenciatura plena em Pedagogia ou curso Normal Superior, com habilitação para a etapa de ensino.",
+    "Aprovação em concurso público."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 25/04/2027, das 13h às 17h. 50 questões (10 de Língua Portuguesa, 10 de Legislação Educacional, 30 de Conhecimentos Específicos), com mínimo de 50% em cada parte."
+    },
+    {
+     "nome": "Prova de títulos",
+     "carater": "classificatório"
+    }
+   ],
+   "area": "educacao",
+   "profissoes": [
+    "professor"
+   ],
+   "especificos": "LÍNGUA PORTUGUESA 1. LEITURA E INTERPRETAÇÃO DE TEXTOS: Compreensão e interpretação de textos verbais e não verbais; identificação do tema, da ideia central e das ideias secundárias; inferências e pressupostos; intertextualidade; gêneros textuais e suas funções sociais; coesão e coerência textual; funções da linguagem. 2. FONOLOGIA E ORTOGRAFIA: Fonema e letra; encontros vocálicos e consonantais; dígrafos; divisão silábica; ortografia oficial; acentuação gráfica; emprego do hífen; uso de porquês, mal/mau, onde/aonde e outras expressões ortográficas. 3. MORFOLOGIA: Estrutura e formação das palavras; classes de palavras (substantivo, adjetivo, artigo, numeral, pronome, verbo, advérbio, preposição, conjunção e interjeição): flexão, emprego e sentido; emprego dos tempos e modos verbais; vozes verbais. 4. SINTAXE: Frase, oração e período; concordância nominal e verbal; crase; pontuação. 5. SEMÂNTICA E ESTILÍSTICA: Sinonímia, antonímia, homonímia, paronímia e polissemia; reescrita de frases e parágrafos com manutenção de sentido. MATEMÁTICA 1. NÚMEROS: Sistema de Numeração Decimal; Comparação e ordenação de números racionais na representação decimal e na fracionária; Porcentagem e representação fracionária; Situações problemas contextualizadas: operações fundamentais envolvendo números naturais e racionais; múltiplos e divisores; máximo divisor comum (MDC) e mínimo múltiplo comum (MMC). 2. ÁLGEBRA Padrões e regularidades; Sequências recursivas; Propriedades da igualdade e noção de equivalência. 3. GEOMETRIA: Localização e orientação espacial (ponto, reta e plano); Figuras geométricas planas: características, representações e ângulos; Figuras geométricas espaciais: reconhecimento, representações, planificações e características. 4. GRANDEZAS E MEDIDAS: Medidas de comprimento, área, massa, tempo, temperatura e capacidade envolvendo situações problemas do contexto social. 5. PROBABILIDADE E ESTATÍSTICA: probabilidade de eventos aleatórios e equiprováveis; Interpretação de dados em tabelas e gráficos.",
+   "prova": "professor"
+  },
+  {
+   "codigo": 22,
+   "nome": "Professor Classe B - Geografia (6º ao 9º ano)",
+   "nivel": "superior",
+   "vagas": 2,
+   "vagasTexto": "02 + 04 CR",
+   "salario": "R$ 6.156,76",
+   "carga": "40h semanais",
+   "taxa": "R$ 140,00",
+   "requisitos": [
+    "Licenciatura plena em Geografia.",
+    "Aprovação em concurso público."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 25/04/2027, das 13h às 17h. 50 questões (10 de Língua Portuguesa, 10 de Legislação Educacional, 30 de Conhecimentos Específicos), com mínimo de 50% em cada parte."
+    },
+    {
+     "nome": "Prova de títulos",
+     "carater": "classificatório"
+    }
+   ],
+   "area": "educacao",
+   "profissoes": [
+    "professor"
+   ],
+   "especificos": "1. ENSINO DA GEOGRAFIA E EPISTEMOLOGIA DA CIÊNCIA GEOGRÁFICA: Concepções teórico-metodológicas e epistemológicas para o ensino da Geografia. A Base Nacional Comum Curricular (BNCC), as Práticas Pedagógicas Interdisciplinares e a construção do conhecimento geográfico escolar. Conceitos fundamentais da Geografia contemporânea e categorias de análise espacial: espaço geográfico, território, lugar, região, natureza e paisagem. As correntes do pensamento geográfico (Tradicional, Quantitativa, Crítica e Humanista/Cultural) e suas implicações na práxis docente. Mediação pedagógica, cotidiano e formação de conceitos geográficos. 2. FORMAS DE REPRESENTAÇÃO, CARTOGRAFIA ESCOLAR E GEOTECNOLOGIAS: Orientação e localização no espaço geográfico. Coordenadas geográficas, sistemas de referência, Geodésia básica e Sistema de Posicionamento Global (GPS). Movimentos da Terra e suas consequências geográficas. Fusos horários globais e do Brasil. Representações cartográficas, projeções cartográficas, escalas (gráfica e numérica), leitura e interpretação de mapas. Cartografia Temática e Semiologia Gráfica. Cartografia Escolar, Atlas Escolares, Cartografia Tátil e educação inclusiva. Sistemas de Informação Geográfica (SIG), Sensoriamento Remoto, Fotogrametria, Geoprocessamento e imagens de satélite. Geotecnologias, Tecnologias da Informação e Comunicação (TICs) e recursos digitais aplicados ao ensino de Geografia. 3. O SUJEITO E SEU LUGAR NO MUNDO: GEOPOLÍTICA, DIVERSIDADE E PROCESSOS MIGRATÓRIOS: A hegemonia europeia e norte-americana na economia, na política e na cultura mundial. A reorganização do sistema internacional e a nova ordem mundial geopolítica. Corporações e organismos internacionais (ONU, OMC, FMI, Banco Mundial). Dinâmicas de poder, fronteiras e conflitos contemporâneos. Processos migratórios e mobilidade espacial da população no mundo, no Brasil e no Piauí. Diversidade étnico-racial, cultural e de gênero; relações de poder e cidadania na produção do espaço. 4. MUNDO DO TRABALHO, REDES E DINÂMICA ECONÔMICA: Geografia Econômica: modos de produção, divisão internacional do trabalho (DIT) e formações socioespaciais. O processo de industrialização: do artesanato aos complexos industriais modernos, Fordismo, Toyotismo e Reestruturação Produtiva. Geografia da Indústria, Comércio e Serviços no Mundo, no Brasil e no Piauí. O setor terciário contemporâneo, a economia dos serviços e o mercado de trabalho. Redes geográficas, fluxos e articulação territorial. 5. CONEXÕES, ESCALAS E PRODUÇÃO DO ESPAÇO URBANO E RURAL: Integração mundial e interpretações da globalização e mundialização. Formação territorial do Brasil e do Nordeste. Dinâmica populacional e estrutura demográfica no Mundo, Brasil e Piauí. O processo de urbanização mundial, brasileira e piauiense: rede urbana, metropolização e o espaço intraurbano. O espaço rural e a produção agropecuária mundial, brasileira e no Piauí: agronegócio versus agricultura familiar/camponesa. A questão da terra: estrutura fundiária, reforma agrária, conflitos agrários e atores sociais no Brasil e no Piauí. 6. NATUREZA, AMBIENTES, DINÂMICAS FÍSICO-NATURAIS E QUALIDADE DE VIDA: Componentes físico-naturais da paisagem: Geologia (estrutura geológica, tectônica); Geomorfologia (formas, processo e evolução do relevo); Pedologia (fatores de formação, classificação, propriedades, e conservação e usos dos solos); Climatologia (tempo, clima, fatores e elementos climáticos, circulação atmosférica, massas de ar, tipos climáticos e clima urbano); Hidrografia (bacias hidrográficas e recursos hídricos, com ênfase na Bacia do Rio Parnaíba); Biogeografia (vegetação, biomas e biodiversidade, com destaque para a Caatinga, o Cerrado e as áreas de transição no Piauí). Domínios morfoclimáticos brasileiros. Diversidade e análise ambiental: conservação, degradação, geodiversidade e geoconservação. Conferências mundiais sobre meio ambiente, políticas de Educação Ambiental e gestão pública da sustentabilidade e cidadania.",
+   "prova": "professor"
+  },
+  {
+   "codigo": 23,
+   "nome": "Professor Classe B - História (6º ao 9º ano)",
+   "nivel": "superior",
+   "vagas": 2,
+   "vagasTexto": "02 + 04 CR",
+   "salario": "R$ 6.156,76",
+   "carga": "40h semanais",
+   "taxa": "R$ 140,00",
+   "requisitos": [
+    "Licenciatura plena em História.",
+    "Aprovação em concurso público."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 25/04/2027, das 13h às 17h. 50 questões (10 de Língua Portuguesa, 10 de Legislação Educacional, 30 de Conhecimentos Específicos), com mínimo de 50% em cada parte."
+    },
+    {
+     "nome": "Prova de títulos",
+     "carater": "classificatório"
+    }
+   ],
+   "area": "educacao",
+   "profissoes": [
+    "professor"
+   ],
+   "especificos": "1. FONTES HISTÓRICAS: Diferentes tipos e linguagens de fontes históricas; análise, interpretação e contextualização de documentos. 2. HISTÓRIA ANTIGA E MEDIEVAL: Primeiras sociedades humanas; modos de vida e processos de sedentarização; sociedades da Mesopotâmia e do Egito; hebreus, persas e fenícios; Grécia e Roma; cidadania, política, escravidão, cultura e religiosidade no mundo antigo; crise do Império Romano; formação do mundo medieval; feudalismo; cristianismos; Império Bizantino; sociedades islâmicas e expansão muçulmana; relações econômicas, políticas e culturais no mundo medieval. 3. HISTÓRIA MODERNA: Formação dos Estados modernos; Renascimento; reformas religiosas e Contrarreforma; absolutismo; mercantilismo; expansão marítima e comercial europeia; conquista e colonização das Américas; sistemas coloniais europeus; Revoluções Inglesas; Iluminismo; Revolução Industrial; Revolução Francesa e Império Napoleônico. 4. HISTÓRIA CONTEMPORÂNEA; Liberalismo, nacionalismos, socialismos, anarquismo e movimento operário; imperialismo e colonialismo; Primeira Guerra Mundial; Revolução Russa; crise de 1929; fascismo e nazismo; Segunda Guerra Mundial; Holocausto; Guerra Fria; revoluções e conflitos do século XX; descolonização da Ásia; globalização; conflitos políticos, étnicos e religiosos; movimentos sociais; direitos humanos; cidadania e desafios do mundo contemporâneo. 5. HISTÓRIA DA AMÉRICA: Povos originários das Américas; conquista, colonização e resistências; sistemas coloniais; Independência dos Estados Unidos; Revolução Haitiana; independências na América Latina; formação dos Estados nacionais latino-americanos; imperialismo e relações com os Estados Unidos; Revolução Mexicana; populismos; Revolução Cubana; ditaduras, movimentos sociais, resistências e processos de redemocratização na América Latina. 6. HISTÓRIA DA ÁFRICA: Diversidade histórica, social, política, econômica e cultural do continente africano; sociedades e civilizações africanas antigas; reinos e impérios africanos; formas de organização política e social; redes comerciais transaarianas; expansão islâmica; escravidão em sociedades africanas; tráfico atlântico e diáspora; colonialismo e imperialismo europeu; resistências africanas; movimentos de independência e descolonização; apartheid; formação dos Estados africanos contemporâneos; culturas, identidades e protagonismos africanos; relações históricas entre África, Brasil e mundo atlântico. 7. HISTÓRIA DO BRASIL: Povos indígenas antes e durante a colonização; conquista e ocupação portuguesa; administração, economia, sociedade e cultura na América portuguesa; escravização indígena e africana; tráfico atlântico; resistências, quilombos, revoltas e negociações; sociedade, cultura e religiosidade colonial; crise do sistema colonial; movimentos emancipacionistas; chegada da Corte portuguesa; Independência; Primeiro Reinado; Regências e revoltas regenciais; Segundo Reinado; escravidão, abolicionismo e pós-abolição; Guerra do Paraguai; crise do Império e Proclamação da República; Primeira República; coronelismo e movimentos sociais; Revolução de 1930 e Era Vargas; trabalhismo e industrialização; experiência democrática de 1945 a 1964; golpe de 1964 e ditadura civil-militar; resistências à ditadura; redemocratização; Constituição de 1988; Nova República; movimentos sociais; relações étnico-raciais; História e Cultura Afro-Brasileira; experiências e formas de organização da população negra; irmandades, associações, comunidades negras e quilombolas; religiosidades; festas e manifestações culturais; música, dança, literatura, oralidade, culinária e artes visuais; produção intelectual e artística negra; movimentos negros; racismo, lutas por direitos e políticas de igualdade racial; cidadania e democracia no Brasil contemporâneo. 8. HISTÓRIA DO PIAUÍ: Povos indígenas e ocupação colonial do território piauiense; conquista dos sertões, conflitos e resistências indígenas; pecuária, fazendas, trabalho escravizado e formação da sociedade colonial; administração colonial, adesão do Piauí à Independência e Batalha do Jenipapo; Balaiada, escravidão, abolição e pós-abolição; formação política e administrativa, transferência da capital para Teresina; economia, trabalho, cidade, cultura e sociedade nos séculos XIX e XX; movimentos sociais, ditadura e redemocratização no Piauí; expansão da fronteira agrícola (Cerrados/Sul do Piauí) e suas transformações econômicas, sociais, culturais e ambientais; comunidades indígenas, negras, rurais, quilombolas e tradicionais; memória, patrimônio e História do Piauí.",
+   "prova": "professor"
+  },
+  {
+   "codigo": 24,
+   "nome": "Professor Classe B - Língua Inglesa (6º ao 9º ano)",
+   "nivel": "superior",
+   "vagas": 2,
+   "vagasTexto": "02 + 04 CR",
+   "salario": "R$ 6.156,76",
+   "carga": "40h semanais",
+   "taxa": "R$ 140,00",
+   "requisitos": [
+    "Licenciatura plena em Letras, com habilitação em Língua Inglesa.",
+    "Aprovação em concurso público."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 25/04/2027, das 13h às 17h. 50 questões (10 de Língua Portuguesa, 10 de Legislação Educacional, 30 de Conhecimentos Específicos), com mínimo de 50% em cada parte."
+    },
+    {
+     "nome": "Prova de títulos",
+     "carater": "classificatório"
+    }
+   ],
+   "area": "educacao",
+   "profissoes": [
+    "professor"
+   ],
+   "especificos": "1. LEITURA, INTERPRETAÇÃO E GÊNEROS DISCURSIVOS: Compreensão e interpretação de textos em língua inglesa de diferentes gêneros discursivos, suportes e esferas de circulação; estratégias de leitura; identificação de informações explícitas e implícitas, finalidade, público, posicionamentos, argumentos e efeitos de sentido; gêneros orais, escritos, multimodais e digitais; coesão, coerência e organização textual; 2. CONHECIMENTOS LINGUÍSTICOS E GRAMATICAIS: vocabulário, semântica, morfologia, sintaxe e fonologia da língua inglesa aplicadas às práticas de linguagem dos anos finais do Ensino Fundamental; tempos e formas verbais, verbos modais, pronomes, determinantes, adjetivos, advérbios, comparativos, superlativos, quantificadores, preposições, conectores, orações relativas e condicionais; 3. PRÁTICAS DE LINGUAGEM E PERSPECTIVAS SOCIOCULTURAIS: oralidade, escrita e interação discursiva; inglês como língua franca; variação linguística, multiletramentos, letramento crítico e decolonialidade; 4. REFERENCIAIS CURRICULARES: competências e habilidades de Língua Inglesa previstas para o 6º ao 9º ano na Base Nacional Comum Curricular e no Currículo do Piauí; 5. FUNDAMENTOS TEÓRICO-METODOLÓGICOS E ORGANIZAÇÃO DO ENSINO: fundamentos teórico-metodológicos do ensino de Língua Inglesa; planejamento, avaliação, inclusão, tecnologias educacionais e contextualização do ensino às realidades urbana e rural.",
+   "prova": "professor"
+  },
+  {
+   "codigo": 25,
+   "nome": "Professor Classe B - Matemática (6º ao 9º ano)",
+   "nivel": "superior",
+   "vagas": 5,
+   "vagasTexto": "05 + 10 CR",
+   "salario": "R$ 6.156,76",
+   "carga": "40h semanais",
+   "taxa": "R$ 140,00",
+   "requisitos": [
+    "Licenciatura plena em Matemática.",
+    "Aprovação em concurso público."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 25/04/2027, das 13h às 17h. 50 questões (10 de Língua Portuguesa, 10 de Legislação Educacional, 30 de Conhecimentos Específicos), com mínimo de 50% em cada parte."
+    },
+    {
+     "nome": "Prova de títulos",
+     "carater": "classificatório"
+    }
+   ],
+   "area": "educacao",
+   "profissoes": [
+    "professor"
+   ],
+   "especificos": "Conjunto: dos números naturais, inteiros, racionais e reais; Função: afim, quadrática, modular, composta, injetora, sobrejetora, bijetora, inversa, crescente, decrescente, exponencial e logarítmica; Equação e Inequação: do primeiro e segundo graus, modular, exponencial e logarítmica; Trigonometria: ciclo trigonométrico, funções trigonométricas, equações e inequações trigonométricas; Progressões: aritmética e geométrica; matriz, determinantes, sistemas lineares, análise combinatória, binômio de Newton, probabilidade, números complexos, polinômios e equações algébricas; Geometria Plana: segmentos de reta, ângulos, triângulos, quadriláteros, polígonos, circunferência, teorema de Tales, semelhança de triângulos, triângulos retângulos, lei dos senos, lei dos cossenos, áreas de figuras planas; Geometria Espacial: pontos, retas, planos, paralelismo, perpendicularismo, poliedros, princípio de Cavalieri, áreas e volumes de sólidos geométricos (prisma, pirâmide, cilindro, cone, esfera e troncos); Geometria analítica plana: equações de reta, paralelismo, perpendicularismo, distância de um ponto a uma reta, ângulos entre reta, circunferência, elipse, parábola, hipérbole e problemas de tangência; Geometria analítica espacial: coordenadas cartesianas no espaço, distância entre dois pontos, equações vetorial da reta e do plano e equação geral do plano; Noções de cálculo: limites, derivadas, aplicações das derivadas, integrais (cálculo de área, integração por substituição e por partes); Tratamento da Informação: estatística descritiva, tabelas e gráficos, problema com dados apresentados em tabelas ou gráficos; Matemática comercial e financeira: razão, proporção, regra de três, juros simples e compostos, cálculo do montante, descontos simples, valor atual de um conjunto de capitais, sequência uniforme de pagamentos e montante de uma sequência uniforme de depósitos; Cálculos de probabilidade; Noções de história da matemática.",
+   "prova": "professor"
+  },
+  {
+   "codigo": 26,
+   "nome": "Professor Classe B - Língua Portuguesa (6º ao 9º ano)",
+   "nivel": "superior",
+   "vagas": 5,
+   "vagasTexto": "05 + 10 CR",
+   "salario": "R$ 6.156,76",
+   "carga": "40h semanais",
+   "taxa": "R$ 140,00",
+   "requisitos": [
+    "Licenciatura plena em Letras, com habilitação em Língua Portuguesa.",
+    "Aprovação em concurso público."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 25/04/2027, das 13h às 17h. 50 questões (10 de Língua Portuguesa, 10 de Legislação Educacional, 30 de Conhecimentos Específicos), com mínimo de 50% em cada parte."
+    },
+    {
+     "nome": "Prova de títulos",
+     "carater": "classificatório"
+    }
+   ],
+   "area": "educacao",
+   "profissoes": [
+    "professor"
+   ],
+   "especificos": "Linguagem, língua, sociedade e ensino Concepções de língua e linguagem; língua como sistema e como atividade sociointeracional; relações entre língua, sociedade, cultura e história; competência linguística, comunicativa e discursiva; oralidade e escrita; concepções contemporâneas de educação linguística e objetivos do ensino de Língua Portuguesa no Ensino Fundamental. Variação linguística, norma e diversidade Heterogeneidade e variação linguística; variedades do português brasileiro; normapadrão, normas cultas e variedades populares; adequação linguística; mudança linguística; prestígio, estigma e preconceito linguístico; relações entre variação, norma e ensino. Estrutura e funcionamento do português brasileiro Fonética e fonologia; morfologia; léxico; sintaxe; semântica e pragmática. Unidades e níveis de análise linguística; estrutura e formação das palavras; categorias gramaticais; constituintes e relações sintáticas; predicação e estrutura argumental; organização da oração e do período; significado, sentido, referência, inferência e relações entre língua e contexto. Fenômenos gramaticais considerados em suas dimensões estrutural, semântica, discursiva e variacional. Texto, discurso e gêneros Texto, textualidade e discurso; coesão, coerência, referenciação, progressão textual e intertextualidade; gêneros textuais/discursivos e práticas sociais de linguagem; condições de produção, circulação e recepção; enunciação, dialogismo, vozes do discurso, modalização e argumentação. Leitura e produção textual Concepções sociointeracionais de leitura e escrita; compreensão, interpretação e construção de sentidos; estratégias de leitura e inferenciação; produção textual como processo; planejamento, textualização, revisão e reescrita; argumentação; formação do leitor e do produtor crítico de textos. Letramentos, multiletramentos e multimodalidade Letramentos como práticas sociais; letramentos escolares, críticos e digitais; multiletramentos; multimodalidade e multissemiose; diversidade cultural e linguística; cultura digital e novas práticas de leitura, escrita e produção de sentidos. Gramática, análise linguística/semiótica e ensino Concepções de gramática; descrição e prescrição; gramática normativa, descritiva e internalizada; reflexão epilinguística e metalinguística; efeitos de sentido das escolhas linguísticas; ensino reflexivo da gramática e da norma-padrão; ortografia, pontuação, concordância, uso do acento grave e regência em contextos de uso; análise linguística/semiótica e práticas de linguagem na BNCC.",
+   "prova": "professor"
+  },
+  {
+   "codigo": 27,
+   "nome": "Psicólogo",
+   "nivel": "superior",
+   "vagas": 4,
+   "vagasTexto": "04 + 08 CR",
+   "salario": "R$ 2.500,00",
+   "carga": "40h semanais",
+   "taxa": "R$ 140,00",
+   "requisitos": [
+    "Graduação em Psicologia e registro no Conselho Regional de Psicologia.",
+    "Aprovação em concurso público."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 25/04/2027, das 13h às 17h. 50 questões (10 de Língua Portuguesa, 10 de SUS, 30 de Conhecimentos Específicos), com mínimo de 50% em cada parte."
+    }
+   ],
+   "area": "saude_superior",
+   "profissoes": [
+    "psicologia"
+   ],
+   "especificos": "1. Psicologia e políticas públicas: Inserção histórica da Psicologia nas políticas públicas brasileiras e compromisso social da profissão. Fundamentos da Psicologia Social, Comunitária e Institucional aplicados às políticas públicas. Relações entre subjetividade, sociedade, cultura e instituições. Processos psicossociais, desigualdades sociais, vulnerabilidade, exclusão e sofrimento psicossocial. Diversidade, relações étnico-raciais, gênero, direitos humanos e enfrentamento das discriminações. Estado, cidadania, direitos sociais e garantia de direitos. Territorialidade, participação social, intersetorialidade e atuação em redes de proteção social. 2. Métodos e práticas profissionais em Psicologia: Identificação e análise de demandas psicológicas e psicossociais. Acolhimento, escuta qualificada, entrevista, observação e avaliação psicológica e psicossocial. Intervenções individuais, familiares, grupais, comunitárias e institucionais. Diagnóstico psicossocial, metodologias participativas e trabalho interdisciplinar. Comunicação profissional oral e escrita, devolutiva de resultados e compartilhamento responsável de informações. Tomada de decisões fundamentadas em conhecimentos científicos, princípios éticos e características contextuais. Planejamento, acompanhamento e avaliação dos resultados das intervenções psicológicas. 3. Psicologia e gestão das políticas públicas: Planejamento, execução, monitoramento e avaliação de ações e serviços. Elaboração de projetos de intervenção psicossocial. Diagnóstico territorial, análise de demandas, indicadores e avaliação de resultados. Organização dos processos de trabalho, educação permanente, análise crítica das práticas profissionais e utilização de evidências científicas para o aprimoramento dos serviços. 4. Psicologia Escolar e Educacional: Fundamentos da Psicologia Escolar Crítica. Concepções e tendências contemporâneas em Psicologia da Educação. Práticas tradicionais, críticas e emergentes em Psicologia Escolar. Processos de escolarização e relações entre desenvolvimento, aprendizagem e contextos educativos. Medicalização e patologização das dificuldades escolares: princípios e práticas não medicalizantes. Prevenção e promoção da saúde no contexto escolar. Análise e intervenção diante das queixas escolares. Elaboração, execução, monitoramento e avaliação de projetos de intervenção em Psicologia Escolar. 5. Ética e regulamentação profissional: Lei nº 4.119/1962; Lei nº 5.766/1971; Código de Ética Profissional do Psicólogo (Resolução CFP nº 10/2005); Resolução CFP nº 01/2009 (registro documental); Resolução CFP nº 06/2019 (elaboração de documentos psicológicos); Resolução CFP nº 13/2022 (diretrizes e deveres para o exercício da psicoterapia); Resolução CFP nº 31/2022 (avaliação psicológica); Resolução CFP nº 09/2024 (exercício profissional mediado por tecnologias digitais). Sigilo profissional, responsabilidade técnica, proteção de dados pessoais e direitos dos usuários. 6. Legislação e fundamentos das políticas sociais: Constituição Federal de 1988: direitos e garantias fundamentais, direitos sociais e seguridade social. Lei nº 8.080/1990 (Lei Orgânica da Saúde); Lei nº 8.742/1993 (Lei Orgânica da Assistência Social); Lei nº 8.069/1990 (Estatuto da Criança e do Adolescente); Lei nº 10.216/2001 (proteção e direitos das pessoas com transtornos mentais); Lei nº 12.288/2010 (Estatuto da Igualdade Racial); Lei nº 13.146/2015 (Lei Brasileira de Inclusão da Pessoa com Deficiência); Lei nº 13.431/2017 (sistema de garantia de direitos da criança e do adolescente vítima ou testemunha de violência). Princípios, organização, participação social e articulação intersetorial das políticas públicas."
+  },
+  {
+   "codigo": 28,
+   "nome": "Técnico em Enfermagem",
+   "nivel": "tecnico",
+   "vagas": 12,
+   "vagasTexto": "12 + 24 CR",
+   "salario": "R$ 1.800,00",
+   "carga": "40h semanais",
+   "taxa": "R$ 100,00",
+   "requisitos": [
+    "Ensino médio completo, curso técnico em Enfermagem e registro no Conselho Regional de Enfermagem.",
+    "Aprovação em concurso público."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 18/04/2027, das 13h às 17h. 40 questões (10 de Língua Portuguesa, 10 de SUS, 20 de Conhecimentos Específicos), com mínimo de 50% em cada parte."
+    }
+   ],
+   "area": "saude_medio",
+   "profissoes": [
+    "tecnico_enfermagem"
+   ],
+   "especificos": "Fundamentos e técnicas básicas de Enfermagem: Higiene e conforto; organização da unidade e do leito; admissão, alta e transferência; posicionamento; alimentação; controle hídrico; sinais vitais (temperatura, pulso, respiração, pressão arterial; peso; altura; observação e interpretação básica dos resultados); oxigenoterapia; Nebulização/aerossolterapia; sondagem nasogástrica e cateterismo vesical. Registros e documentação de Enfermagem: Registro de enfermagem; evolução/anotações; prontuário e documentação da assistência. Administração de medicamentos: Preparo e administração segura de medicamentos; cálculo de dosagens; via intravenosa/venosa, intramuscular, subcutânea, ocular, nasal, retal e otológica. Biossegurança e prevenção de infecções: Biossegurança; precauções padrão; EPI; desinfecção e esterilização de materiais. Curativos; tipos de feridas; cicatrização e prevenção de lesão por pressão. Enfermagem clínico-cirúrgica: Assistência ao paciente clínico e cirúrgico; pré, trans e pós-operatório. Urgência, emergência e primeiros socorros: Suporte básico e avançado de vida (parada cardiorrespiratória). Saúde da mulher: Métodos contraceptivos. Saúde do adulto e doenças crônicas: Hipertensão arterial e diabetes mellitus. Saúde da pessoa idosa: prevenção de quedas e acidentes. Saúde mental: políticas públicas de atenção à saúde mental. Doenças transmissíveis: Tuberculose; hanseníase e dengue. Ética e legislação profissional: Código de Ética; Lei nº 7.498/1986 e Decreto nº 94.406/1987.",
+   "prova": "saude"
+  },
+  {
+   "codigo": 29,
+   "nome": "Técnico em Laboratório",
+   "nivel": "tecnico",
+   "vagas": 1,
+   "vagasTexto": "01 + 02 CR",
+   "salario": "R$ 1.800,00",
+   "carga": "40h semanais",
+   "taxa": "R$ 100,00",
+   "requisitos": [
+    "Ensino médio completo e curso técnico em Laboratório.",
+    "Aprovação em concurso público."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 18/04/2027, das 13h às 17h. 40 questões (10 de Língua Portuguesa, 10 de SUS, 20 de Conhecimentos Específicos), com mínimo de 50% em cada parte."
+    }
+   ],
+   "area": "saude_medio",
+   "profissoes": [
+    "farmacia_tecnico"
+   ],
+   "especificos": "Normas de biossegurança adotadas no laboratório de análises clínicas. Identificação e uso de equipamentos e vidraria. Higienização e conservação de equipamentos e materiais laboratoriais; procedimentos de limpeza, desinfecção, esterilização e técnicas de assepsia. Coleta, transporte, manipulação e armazenamento de amostras de sangue, soro, plasma, secreções, urina e fezes. Descarte de material biológico. Preparo de lâminas e colorações usuais em hematologia. Urinálise e fluidos corporais: coleta e preparo da amostra para o diagnóstico. Citologia clínica: preparo de corantes e lâminas, fixação e coloração. Bioquímica clínica: dosagens bioquímicas, métodos analíticos, princípios de funcionamento, utilização e manuseio dos principais equipamentos laboratoriais. Microbiologia clínica: métodos de coloração, meios de cultura, técnicas de semeadura, provas para identificação bacteriana e teste de sensibilidade a antimicrobianos. Imunologia: interação antígeno-anticorpo, reações de aglutinação, ensaio imunoenzimático (ELISA), técnicas de imunofluorescência. Parasitologia clínica: métodos do exame parasitológico de fezes para ovos, cistos e larvas. Controle de qualidade em análises clínicas. Microscopia básica: partes componentes do microscópio e seu manuseio.",
+   "prova": "saude"
+  },
+  {
+   "codigo": 30,
+   "nome": "Técnico em Saúde Bucal",
+   "nivel": "tecnico",
+   "vagas": 2,
+   "vagasTexto": "02 + 04 CR",
+   "salario": "R$ 1.800,00",
+   "carga": "40h semanais",
+   "taxa": "R$ 100,00",
+   "requisitos": [
+    "Ensino médio completo, curso técnico em Saúde Bucal e registro no Conselho Regional de Odontologia.",
+    "Aprovação em concurso público."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 18/04/2027, das 13h às 17h. 40 questões (10 de Língua Portuguesa, 10 de SUS, 20 de Conhecimentos Específicos), com mínimo de 50% em cada parte."
+    }
+   ],
+   "area": "saude_medio",
+   "profissoes": [
+    "saude_bucal"
+   ],
+   "especificos": "1. Biossegurança: Controle de infecção cruzada, assepsia, antissepsia, esterilização, limpeza de instrumentais e uso correto de EPIs. 2.Materiais e Equipamentos: Nomenclatura, manipulação de materiais odontológicos (gesso, resinas, alginatos) e conservação do equipo. 3. Rotina de Consultório: Preparo do paciente, instrumentação cirúrgica e clínica, revelação de filmes radiográficos e preenchimento de fichas/odontogramas. 4. Procedimentos Clínicos Supervisionados: Realização de profilaxia, aplicação tópica de flúor, remoção de suturas, inserção e condensação de materiais restauradores. 5. Anatomia e Patologia Bucal: Anatomia dental, estruturas de cabeça e pescoço, etiologia da cárie e da doença periodontal. 6. Radiologia Odontológica: Técnicas radiográficas intraorais e processamento de imagem. 7. Saúde Coletiva: Levantamentos epidemiológicos e ações educativas de promoção em saúde bucal. 8. Legislação Profissional: Atribuições legais baseadas na Lei nº 11.889/2008 e Código de Ética Odontológica.",
+   "prova": "saude"
+  }
+ ],
+ "comuns": {
+  "medio": {
+   "Língua Portuguesa": "Leitura, compreensão e interpretação de textos de diferentes gêneros, considerando tema, finalidade, informações explícitas e implícitas e sentidos produzidos no contexto. Gêneros e organização textual: reconhecimento das características e finalidades dos gêneros; organização das informações; coerência e progressão temática. Coesão e relações de sentido: emprego e compreensão de recursos de referenciação, repetição, substituição lexical, conectores e outros elementos responsáveis pela articulação e sequenciação do texto; sinonímia, antonímia, polissemia, denotação e conotação em contexto. Recursos linguísticos na construção dos sentidos: emprego contextual de palavras, formas verbais, pronomes, conectores, pontuação e outros recursos linguísticos, considerando os sentidos e as relações que estabelecem no texto. Variação e adequação linguística: variedades linguísticas, usos formais e informais da língua, relações entre oralidade e escrita, adequação à situação comunicativa, variedades prestigiadas e estigmatizadas e preconceito linguístico. Reescrita e convenções da escrita: paráfrase e reorganização de frases, períodos e pequenos textos; ortografia, acentuação, pontuação, concordância, uso do acento grave, regência e demais convenções da escrita, consideradas em situações contextualizadas de uso."
+  },
+  "saude": {
+   "Língua Portuguesa": "Leitura, compreensão e interpretação de textos de diferentes gêneros, considerando tema, finalidade, informações explícitas e implícitas e sentidos produzidos no contexto. Gêneros e organização textual: reconhecimento das características e finalidades dos gêneros; organização das informações; coerência e progressão temática. Coesão e relações de sentido: emprego e compreensão de recursos de referenciação, repetição, substituição lexical, conectores e outros elementos responsáveis pela articulação e sequenciação do texto; sinonímia, antonímia, polissemia, denotação e conotação em contexto. Recursos linguísticos na construção dos sentidos: emprego contextual de palavras, formas verbais, pronomes, conectores, pontuação e outros recursos linguísticos, considerando os sentidos e as relações que estabelecem no texto. Variação e adequação linguística: variedades linguísticas, usos formais e informais da língua, relações entre oralidade e escrita, adequação à situação comunicativa, variedades prestigiadas e estigmatizadas e preconceito linguístico. Reescrita e convenções da escrita: paráfrase e reorganização de frases, períodos e pequenos textos; ortografia, acentuação, pontuação, concordância, uso do acento grave, regência e demais convenções da escrita, consideradas em situações contextualizadas de uso.",
+   "SUS": "1. Bases conceituais, históricas e normativas do SUS. 2. Política Nacional de Atenção Básica (PNAB): organização da Atenção Primária à Saúde, Estratégia Saúde da Família e atribuições das equipes. 3. Política Nacional de Humanização (HumanizaSUS): acolhimento, atendimento humanizado e valorização das pessoas usuárias e profissionais. 4. Redes de Atenção à Saúde (RAS): organização, integração dos serviços, referência e contrarreferência. 5. Epidemiologia e Vigilância em Saúde: vigilância epidemiológica, sanitária, ambiental e saúde do trabalhador. 6. Planejamento e avaliação em saúde: bases normativas e técnicas. 7. Programa Nacional de Imunizações (PNI): princípios, organização e ações de imunização. 8. Direitos e deveres dos usuários do SUS: acesso, acolhimento, informação, privacidade e atendimento humanizado. 9.Política Nacional de Promoção da Saúde: promoção da saúde, prevenção de doenças e qualidade de vida. 10. Sistemas de Informação em Saúde: notificação compulsória, monitoramento e indicadores de saúde."
+  },
+  "superior": {
+   "Língua Portuguesa": "Leitura, compreensão e interpretação de textos de diferentes gêneros e esferas de circulação, considerando finalidade comunicativa, contexto, informações explícitas e implícitas, inferências, ponto de vista, argumentação e efeitos de sentido. Gêneros e organização textual: características, finalidades e formas de organização dos gêneros; sequências textuais; coerência, progressão temática e organização das informações. Coesão e construção dos sentidos: referenciação, repetição, substituição e variação lexical; conectores e demais recursos de articulação e sequenciação; relações lógicosemânticas entre palavras, enunciados e partes do texto. Recursos linguísticos e efeitos de sentido: emprego contextual de recursos lexicais, morfossintáticos, semânticos e de pontuação na construção da referenciação, da temporalidade, da modalização, da argumentação e dos sentidos do texto. Variação e adequação linguística: variedades linguísticas, níveis de formalidade, relações entre oralidade e escrita e adequação dos usos linguísticos ao gênero, ao contexto, à finalidade e aos interlocutores; variedades prestigiadas e estigmatizadas e preconceito linguístico. Reescrita, retextualização e convenções da escrita: paráfrase, substituição, reorganização e transformação de enunciados e textos, considerando manutenção ou alteração de sentidos, clareza, coerência, coesão, gênero e nível de formalidade; ortografia, acentuação, concordância, uso do acento grave, regência e demais convenções da escrita em situações contextualizadas de uso.",
+   "SUS": "1. Bases conceituais, históricas e normativas do SUS. 2. Política Nacional de Atenção Básica (PNAB): organização da Atenção Primária à Saúde, Estratégia Saúde da Família e atribuições das equipes. 3. Política Nacional de Humanização (HumanizaSUS): acolhimento, atendimento humanizado e valorização das pessoas usuárias e profissionais. 4. Redes de Atenção à Saúde (RAS): organização, integração dos serviços, referência e contrarreferência. 5. Epidemiologia e Vigilância em Saúde: vigilância epidemiológica, sanitária, ambiental e saúde do trabalhador. 6. Planejamento e avaliação em saúde: bases normativas e técnicas. 7. Programa Nacional de Imunizações (PNI): princípios, organização e ações de imunização. 8. Direitos e deveres dos usuários do SUS: acesso, acolhimento, informação, privacidade e atendimento humanizado. 9.Política Nacional de Promoção da Saúde: promoção da saúde, prevenção de doenças e qualidade de vida. 10. Sistemas de Informação em Saúde: notificação compulsória, monitoramento e indicadores de saúde."
+  },
+  "engenharia": {
+   "Língua Portuguesa": "Leitura, compreensão e interpretação de textos de diferentes gêneros e esferas de circulação, considerando finalidade comunicativa, contexto, informações explícitas e implícitas, inferências, ponto de vista, argumentação e efeitos de sentido. Gêneros e organização textual: características, finalidades e formas de organização dos gêneros; sequências textuais; coerência, progressão temática e organização das informações. Coesão e construção dos sentidos: referenciação, repetição, substituição e variação lexical; conectores e demais recursos de articulação e sequenciação; relações lógicosemânticas entre palavras, enunciados e partes do texto. Recursos linguísticos e efeitos de sentido: emprego contextual de recursos lexicais, morfossintáticos, semânticos e de pontuação na construção da referenciação, da temporalidade, da modalização, da argumentação e dos sentidos do texto. Variação e adequação linguística: variedades linguísticas, níveis de formalidade, relações entre oralidade e escrita e adequação dos usos linguísticos ao gênero, ao contexto, à finalidade e aos interlocutores; variedades prestigiadas e estigmatizadas e preconceito linguístico. Reescrita, retextualização e convenções da escrita: paráfrase, substituição, reorganização e transformação de enunciados e textos, considerando manutenção ou alteração de sentidos, clareza, coerência, coesão, gênero e nível de formalidade; ortografia, acentuação, concordância, uso do acento grave, regência e demais convenções da escrita em situações contextualizadas de uso."
+  },
+  "professor": {
+   "Língua Portuguesa": "Leitura, compreensão e interpretação de textos de diferentes gêneros e esferas de circulação, considerando finalidade comunicativa, contexto, informações explícitas e implícitas, inferências, ponto de vista, argumentação e efeitos de sentido. Gêneros e organização textual: características, finalidades e formas de organização dos gêneros; sequências textuais; coerência, progressão temática e organização das informações. Coesão e construção dos sentidos: referenciação, repetição, substituição e variação lexical; conectores e demais recursos de articulação e sequenciação; relações lógicosemânticas entre palavras, enunciados e partes do texto. Recursos linguísticos e efeitos de sentido: emprego contextual de recursos lexicais, morfossintáticos, semânticos e de pontuação na construção da referenciação, da temporalidade, da modalização, da argumentação e dos sentidos do texto. Variação e adequação linguística: variedades linguísticas, níveis de formalidade, relações entre oralidade e escrita e adequação dos usos linguísticos ao gênero, ao contexto, à finalidade e aos interlocutores; variedades prestigiadas e estigmatizadas e preconceito linguístico. Reescrita, retextualização e convenções da escrita: paráfrase, substituição, reorganização e transformação de enunciados e textos, considerando manutenção ou alteração de sentidos, clareza, coerência, coesão, gênero e nível de formalidade; ortografia, acentuação, concordância, uso do acento grave, regência e demais convenções da escrita em situações contextualizadas de uso.",
+   "Legislação Educacional": "1. LEI DE DIRETRIZES E BASES DA EDUCAÇÃO NACIONAL – LDB (LEI Nº 9.394, DE 20 DE DEZEMBRO DE 1996, E ALTERAÇÕES POSTERIORES): Princípios e fins da educação nacional; Direito à educação e dever de educar; Organização da educação nacional; Níveis e modalidades de educação e ensino; Profissionais da educação; Recursos financeiros da educação; 2. POLÍTICA NACIONAL DE EDUCAÇÃO ESPECIAL INCLUSIVA (PNEEI) E REDE NACIONAL DE EDUCAÇÃO ESPECIAL INCLUSIVA (RENEEI): Decreto nº 12.686, de 20 de outubro de 2025 – Institui a Política Nacional de Educação Especial Inclusiva e a Rede Nacional de Educação Especial Inclusiva; Decreto nº 12.773, de 8 de dezembro de 2025 – Altera o Decreto nº 12.686/2025; Portaria MEC nº 421, de 15 de maio de 2026, e alterações posteriores – Dispõe sobre a PNEEI e a RENEEI; 3. BASE NACIONAL COMUM CURRICULAR (BNCC): Conceito, natureza e finalidade; Marcos legais e normativos que embasam a BNCC; Fundamentos pedagógicos da BNCC; As dez competências gerais da Educação Básica; Estrutura da BNCC nas três etapas: Educação Infantil, Ensino Fundamental e Ensino Médio."
+  }
+ }
+}

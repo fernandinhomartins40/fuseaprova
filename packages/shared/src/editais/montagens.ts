@@ -95,6 +95,7 @@ import { MONTAGEM_BALNEARIO_RINCAO_2026 } from './balnearioRincao2026/montagem.j
 import { MONTAGEM_CAPAO_BONITO_DO_SUL_2026 } from './capaoBonitoDoSul2026/montagem.js';
 import { MONTAGEM_CAMARA_CUIABA_2026 } from './camaraCuiaba2026/montagem.js';
 import { MONTAGEM_PARAGUACU_2026 } from './paraguacu2026/montagem.js';
+import { MONTAGEM_UNIAO_2026 } from './uniao2026/montagem.js';
 
 export type { CargoDaMontagem, MontagemConcurso } from './montagem.js';
 
@@ -191,4 +192,5 @@ export const MONTAGENS: readonly MontagemConcurso[] = [
   MONTAGEM_CAPAO_BONITO_DO_SUL_2026,
   MONTAGEM_CAMARA_CUIABA_2026,
   MONTAGEM_PARAGUACU_2026,
+  MONTAGEM_UNIAO_2026,
 ];
