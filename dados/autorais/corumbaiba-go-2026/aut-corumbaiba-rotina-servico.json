@@ -1,0 +1,1555 @@
+{
+  "assunto": "aut-corumbaiba-rotina-servico",
+  "nome": "Segurança, organização e convivência no serviço",
+  "cargos": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "status": "rascunho",
+  "origem": "autoral",
+  "questoes": [
+    {
+      "enunciado": "A sigla EPI, muito usada nas normas de segurança, significa:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Equipamento de Proteção Individual."
+        },
+        {
+          "letra": "B",
+          "texto": "Equipe de Prevenção de Incêndios."
+        },
+        {
+          "letra": "C",
+          "texto": "Empresa de Prestação Industrial."
+        },
+        {
+          "letra": "D",
+          "texto": "Estudo de Perigos na Indústria."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "EPI é o equipamento usado por uma pessoa para se proteger dos riscos do trabalho, como luvas, botas e óculos.",
+      "aula": {
+        "titulo": "O que é EPI",
+        "texto": "**EPI** protege **uma pessoa**: luva, bota, capacete, óculos. O que protege **todos**, como o corrimão, é o **EPC**.",
+        "exemplos": []
+      },
+      "dica": "A letra I vem de individual.",
+      "dicaBolso": "EPI protege você.",
+      "fonte": "Norma Regulamentadora nº 6 (NR-6).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Assinale a opção que apresenta somente equipamentos de proteção individual:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Extintor, luvas e corrimão."
+        },
+        {
+          "letra": "B",
+          "texto": "Vassoura, botas e balde."
+        },
+        {
+          "letra": "C",
+          "texto": "Cone, placa e capacete."
+        },
+        {
+          "letra": "D",
+          "texto": "Luvas, botas e óculos."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "Luvas, botas e óculos são usados no corpo do trabalhador. Extintor, corrimão, cone e placa protegem o grupo, e vassoura e balde são materiais de serviço.",
+      "aula": {
+        "titulo": "Reconhecendo o EPI",
+        "texto": "Pergunte: **a pessoa veste ou usa no corpo?** Se sim, é EPI. Se protege **o local**, é proteção **coletiva**.",
+        "exemplos": []
+      },
+      "dica": "Procure o que se usa no corpo.",
+      "dicaBolso": "EPI se veste.",
+      "fonte": "Norma Regulamentadora nº 6 (NR-6).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "O cone de sinalização e a fita de isolamento colocados em volta de um buraco na rua são exemplos de proteção:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "individual."
+        },
+        {
+          "letra": "B",
+          "texto": "ambiental."
+        },
+        {
+          "letra": "C",
+          "texto": "coletiva."
+        },
+        {
+          "letra": "D",
+          "texto": "patrimonial."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "Eles protegem todos que passam pelo local, e não só um trabalhador. Por isso são equipamentos de proteção coletiva (EPC).",
+      "aula": {
+        "titulo": "Proteção coletiva",
+        "texto": "**EPC**: cone, fita, placa, grade, corrimão. Sempre que possível, a proteção **coletiva** vem **antes** da individual.",
+        "exemplos": []
+      },
+      "dica": "Quem ela protege?",
+      "dicaBolso": "Cone protege todos.",
+      "fonte": "NR-1 e NR-6 (medidas de proteção).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Um trabalhador percebe que sua bota de segurança está rasgada. Ele deve:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "continuar usando até o fim do ano."
+        },
+        {
+          "letra": "B",
+          "texto": "comunicar à chefia e pedir a troca."
+        },
+        {
+          "letra": "C",
+          "texto": "colar com fita e não falar nada."
+        },
+        {
+          "letra": "D",
+          "texto": "trabalhar de chinelo nesse dia."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O EPI danificado não protege. A NR-6 manda o trabalhador comunicar quando o equipamento ficar impróprio para o uso, e a organização deve substituí-lo.",
+      "aula": {
+        "titulo": "EPI com defeito",
+        "texto": "O trabalhador **usa, guarda, conserva e comunica** o defeito. O empregador **troca** de imediato.",
+        "exemplos": []
+      },
+      "dica": "Quem não sabe do defeito não troca.",
+      "dicaBolso": "Estragou, avise e troque.",
+      "fonte": "Norma Regulamentadora nº 6 (NR-6).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Quanto ao uso do EPI fornecido pelo empregador, o trabalhador deve:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "usá-lo só quando houver fiscalização no local."
+        },
+        {
+          "letra": "B",
+          "texto": "usá-lo durante a atividade para a qual ele é indicado."
+        },
+        {
+          "letra": "C",
+          "texto": "emprestá-lo e trabalhar sem ele quando preciso."
+        },
+        {
+          "letra": "D",
+          "texto": "levá-lo para usar em serviços particulares."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O uso é dever do trabalhador sempre que houver o risco. O equipamento é para a finalidade a que se destina, e não para serviço particular.",
+      "aula": {
+        "titulo": "Usar o EPI é dever",
+        "texto": "Use **sempre** que houver o risco, **do jeito certo** e só para a **finalidade** dele.",
+        "exemplos": []
+      },
+      "dica": "O risco não espera o fiscal.",
+      "dicaBolso": "Risco presente, EPI no corpo.",
+      "fonte": "Norma Regulamentadora nº 6 (NR-6).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Para levantar do chão uma caixa pesada, a postura correta é:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "dobrar a coluna e manter os joelhos retos."
+        },
+        {
+          "letra": "B",
+          "texto": "girar o tronco enquanto levanta a caixa."
+        },
+        {
+          "letra": "C",
+          "texto": "dobrar os joelhos e manter a coluna reta."
+        },
+        {
+          "letra": "D",
+          "texto": "levantar com os braços esticados, longe do corpo."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "Com os joelhos dobrados, a força vem das pernas e a coluna fica protegida. Curvar ou torcer o tronco com peso pode causar lesão.",
+      "aula": {
+        "titulo": "Como levantar peso",
+        "texto": "**Agache**, coluna **reta**, carga **perto do corpo** e força nas **pernas**. Peso demais: **peça ajuda** ou use carrinho.",
+        "exemplos": []
+      },
+      "dica": "A força deve vir das pernas.",
+      "dicaBolso": "Joelho dobra, coluna não.",
+      "fonte": "Norma Regulamentadora nº 17 (NR-17) e orientações de levantamento de cargas.",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Uma carga é pesada demais para uma pessoa só. O mais correto é:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "tentar erguer depressa, de uma vez só."
+        },
+        {
+          "letra": "B",
+          "texto": "arrastar a carga puxando com as costas."
+        },
+        {
+          "letra": "C",
+          "texto": "deixar a carga no meio da passagem."
+        },
+        {
+          "letra": "D",
+          "texto": "usar um carrinho ou pedir ajuda a um colega."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "Dividir o peso ou usar um meio de transporte evita lesões. Forçar o corpo machuca, e a carga na passagem pode causar queda.",
+      "aula": {
+        "titulo": "Carga pesada",
+        "texto": "Avalie o peso **antes**. Use **carrinho**, combine o movimento com o **colega** e deixe o caminho **livre**.",
+        "exemplos": []
+      },
+      "dica": "Não é prova de força.",
+      "dicaBolso": "Pesou, peça ajuda.",
+      "fonte": "Norma Regulamentadora nº 17 (NR-17) e orientações de levantamento de cargas.",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "O piso de um corredor acaba de ser lavado e está molhado. O servidor deve:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "colocar a placa de piso molhado."
+        },
+        {
+          "letra": "B",
+          "texto": "apagar a luz do corredor."
+        },
+        {
+          "letra": "C",
+          "texto": "passar cera sobre a água."
+        },
+        {
+          "letra": "D",
+          "texto": "deixar o balde na passagem."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "A placa avisa quem passa e previne quedas. Cera, pouca luz e objetos no caminho aumentam o risco.",
+      "aula": {
+        "titulo": "Piso molhado",
+        "texto": "**Sinalize antes** de molhar, lave **metade por vez** e só retire a placa com o piso **seco**.",
+        "exemplos": []
+      },
+      "dica": "As pessoas precisam ser avisadas.",
+      "dicaBolso": "Molhou, sinalize.",
+      "fonte": "Orientações de limpeza e uso de saneantes: Anvisa.",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Na limpeza, a mistura de água sanitária com outros produtos, como ácidos ou amoníaco:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "é perigosa, porque pode liberar gases tóxicos."
+        },
+        {
+          "letra": "B",
+          "texto": "é recomendada, porque limpa duas vezes mais."
+        },
+        {
+          "letra": "C",
+          "texto": "é segura, desde que a mistura seja colorida."
+        },
+        {
+          "letra": "D",
+          "texto": "é obrigatória na limpeza dos banheiros."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "A mistura pode soltar gases que irritam os olhos e os pulmões e intoxicam. Cada produto deve ser usado sozinho, como manda o rótulo.",
+      "aula": {
+        "titulo": "Nunca misture produtos",
+        "texto": "**Água sanitária** com ácido ou amoníaco solta **gás tóxico**. Use **um produto por vez**, com o local **ventilado**.",
+        "exemplos": []
+      },
+      "dica": "Pense no cheiro forte que se forma.",
+      "dicaBolso": "Produto não se mistura.",
+      "fonte": "Orientações de limpeza e uso de saneantes: Anvisa.",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Antes de usar um produto de limpeza que não conhece, o servidor deve:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "cheirar o produto bem de perto."
+        },
+        {
+          "letra": "B",
+          "texto": "provar uma pequena quantidade."
+        },
+        {
+          "letra": "C",
+          "texto": "usar o dobro para garantir."
+        },
+        {
+          "letra": "D",
+          "texto": "ler o rótulo e seguir as instruções."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "O rótulo informa a diluição, os cuidados e o que fazer em caso de acidente. Cheirar ou provar pode intoxicar.",
+      "aula": {
+        "titulo": "Leia o rótulo",
+        "texto": "No rótulo estão a **diluição**, os **cuidados**, a **validade** e os **primeiros socorros**.",
+        "exemplos": []
+      },
+      "dica": "A informação vem na embalagem.",
+      "dicaBolso": "Primeiro o rótulo, depois o uso.",
+      "fonte": "Orientações de limpeza e uso de saneantes: Anvisa.",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Guardar produto de limpeza em garrafa de refrigerante é errado porque:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "o produto fica mais caro."
+        },
+        {
+          "letra": "B",
+          "texto": "a garrafa ocupa mais espaço."
+        },
+        {
+          "letra": "C",
+          "texto": "alguém pode beber por engano."
+        },
+        {
+          "letra": "D",
+          "texto": "o produto perde a cor."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "Fora da embalagem original, o produto fica sem identificação e pode ser confundido com bebida, principalmente por crianças.",
+      "aula": {
+        "titulo": "Embalagem original",
+        "texto": "Mantenha o produto na **embalagem original**, com **rótulo**, em local **fechado** e longe de **alimentos e crianças**.",
+        "exemplos": []
+      },
+      "dica": "Pense em uma criança com sede.",
+      "dicaBolso": "Produto só na embalagem dele.",
+      "fonte": "Orientações de limpeza e uso de saneantes: Anvisa.",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Lavar as mãos com água e sabão é importante principalmente para:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "economizar o uso de luvas."
+        },
+        {
+          "letra": "B",
+          "texto": "evitar a transmissão de doenças."
+        },
+        {
+          "letra": "C",
+          "texto": "deixar as mãos mais macias."
+        },
+        {
+          "letra": "D",
+          "texto": "diminuir o tempo de serviço."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "A lavagem remove sujeira e microrganismos. Ela deve ser feita antes de comer, depois de usar o banheiro e ao terminar o serviço, mesmo com o uso de luvas.",
+      "aula": {
+        "titulo": "Mãos limpas",
+        "texto": "Lave **antes de comer**, **depois do banheiro**, após mexer com **lixo** e ao **tirar as luvas**.",
+        "exemplos": []
+      },
+      "dica": "Pense nos micróbios.",
+      "dicaBolso": "Mão limpa evita doença.",
+      "fonte": "Higienização das mãos: orientações da Anvisa.",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Ao recolher um saco de lixo com cacos de vidro, o trabalhador deve:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "apertar o saco contra o corpo para firmar."
+        },
+        {
+          "letra": "B",
+          "texto": "usar luvas e segurar o saco pela parte de cima."
+        },
+        {
+          "letra": "C",
+          "texto": "pôr a mão dentro para ajeitar os cacos."
+        },
+        {
+          "letra": "D",
+          "texto": "empurrar o conteúdo do saco com o pé."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "Segurar por cima e longe do corpo reduz o risco de corte. Comprimir, mexer dentro ou pisar no saco pode causar ferimento.",
+      "aula": {
+        "titulo": "Lixo com vidro",
+        "texto": "**Luva**, saco **longe do corpo**, pego **por cima**. Vidro deve ir **embalado e identificado**. Cortou-se: lave e **avise a chefia**.",
+        "exemplos": []
+      },
+      "dica": "O vidro pode furar o saco.",
+      "dicaBolso": "Saco longe do corpo.",
+      "fonte": "Orientações de segurança na coleta de resíduos e Norma Regulamentadora nº 6 (NR-6).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Na coleta seletiva, as cores azul, vermelha, verde e amarela indicam, nessa ordem:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "plástico, papel, metal e vidro."
+        },
+        {
+          "letra": "B",
+          "texto": "vidro, metal, papel e plástico."
+        },
+        {
+          "letra": "C",
+          "texto": "papel, plástico, vidro e metal."
+        },
+        {
+          "letra": "D",
+          "texto": "metal, vidro, plástico e papel."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "A Resolução CONAMA nº 275/2001 define azul para papel, vermelho para plástico, verde para vidro e amarelo para metal.",
+      "aula": {
+        "titulo": "Cores da coleta seletiva",
+        "texto": "**Azul**: papel. **Vermelho**: plástico. **Verde**: vidro. **Amarelo**: metal. **Marrom**: orgânico.",
+        "exemplos": []
+      },
+      "dica": "Muitas garrafas de vidro são verdes.",
+      "dicaBolso": "Azul papel, vermelho plástico.",
+      "fonte": "Resolução CONAMA nº 275/2001.",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Água parada em pneus, vasos e entulho deve ser eliminada porque serve de criadouro para o mosquito que transmite:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "a gripe."
+        },
+        {
+          "letra": "B",
+          "texto": "o tétano."
+        },
+        {
+          "letra": "C",
+          "texto": "a raiva."
+        },
+        {
+          "letra": "D",
+          "texto": "a dengue."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "O Aedes aegypti põe ovos em recipientes com água parada e transmite dengue, zika e chikungunya. As outras doenças têm transmissão diferente.",
+      "aula": {
+        "titulo": "Água parada",
+        "texto": "**Vire, tampe ou descarte** tudo que junta água. Faça a vistoria **toda semana**.",
+        "exemplos": []
+      },
+      "dica": "É o mosquito Aedes.",
+      "dicaBolso": "Sem água parada, sem dengue.",
+      "fonte": "Orientações do Ministério da Saúde sobre o Aedes aegypti.",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Ao terminar o serviço do dia, as ferramentas devem ser:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "limpas, conferidas e guardadas no lugar certo."
+        },
+        {
+          "letra": "B",
+          "texto": "deixadas no local, para o dia seguinte."
+        },
+        {
+          "letra": "C",
+          "texto": "guardadas sujas, para ganhar tempo."
+        },
+        {
+          "letra": "D",
+          "texto": "levadas para casa pelo servidor."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "Limpar e guardar conserva a ferramenta, evita perdas e acidentes. Ela é bem público e não deve ser levada para uso próprio.",
+      "aula": {
+        "titulo": "Fim do serviço",
+        "texto": "**Limpe, confira a quantidade, guarde** e avise sobre o que está **quebrado ou faltando**.",
+        "exemplos": []
+      },
+      "dica": "Amanhã alguém vai precisar delas.",
+      "dicaBolso": "Limpou, conferiu, guardou.",
+      "fonte": "Organização do trabalho e conservação de materiais (conteúdo consagrado).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "O cabo de uma enxada está solto. Antes de usá-la, o trabalhador deve:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "separar a ferramenta para conserto ou troca."
+        },
+        {
+          "letra": "B",
+          "texto": "usar com mais força para firmar o cabo."
+        },
+        {
+          "letra": "C",
+          "texto": "usar com cuidado até o cabo sair."
+        },
+        {
+          "letra": "D",
+          "texto": "entregá-la a um colega sem avisar."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "A lâmina pode se soltar e ferir quem está perto. Ferramenta com defeito sai de uso até ser consertada.",
+      "aula": {
+        "titulo": "Ferramenta com defeito",
+        "texto": "**Inspecione antes** de usar. Com cabo solto, trinca ou fio exposto, **separe, identifique e avise**.",
+        "exemplos": []
+      },
+      "dica": "A lâmina pode voar.",
+      "dicaBolso": "Defeito: fora de uso.",
+      "fonte": "Organização do trabalho e conservação de materiais (conteúdo consagrado).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Qual é a ferramenta mais adequada para cavar um buraco fundo e estreito, para fixar um poste de cerca?",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Ancinho."
+        },
+        {
+          "letra": "B",
+          "texto": "Colher de pedreiro."
+        },
+        {
+          "letra": "C",
+          "texto": "Vassourão."
+        },
+        {
+          "letra": "D",
+          "texto": "Cavadeira."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "A cavadeira abre buracos estreitos e fundos. O ancinho junta folhas, a colher de pedreiro aplica massa e o vassourão varre.",
+      "aula": {
+        "titulo": "Ferramenta certa",
+        "texto": "**Cavadeira**: furar o chão. **Enxada**: capinar. **Pá**: recolher material solto. **Ancinho (rastelo)**: juntar folhas.",
+        "exemplos": []
+      },
+      "dica": "O nome vem de cavar.",
+      "dicaBolso": "Cavar é com cavadeira.",
+      "fonte": "Organização do trabalho e conservação de materiais (conteúdo consagrado).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Para juntar folhas secas em um gramado, a ferramenta mais indicada é:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "a marreta."
+        },
+        {
+          "letra": "B",
+          "texto": "a picareta."
+        },
+        {
+          "letra": "C",
+          "texto": "o rastelo."
+        },
+        {
+          "letra": "D",
+          "texto": "o serrote."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "O rastelo, ou ancinho, tem dentes que juntam as folhas sem arrancar a grama. Marreta e picareta servem para quebrar, e o serrote, para cortar madeira.",
+      "aula": {
+        "titulo": "Uso do rastelo",
+        "texto": "O **rastelo** junta folhas e galhos finos. Guarde com os **dentes virados para baixo** ou para a parede.",
+        "exemplos": []
+      },
+      "dica": "Ela tem dentes compridos.",
+      "dicaBolso": "Folha se junta com rastelo.",
+      "fonte": "Organização do trabalho e conservação de materiais (conteúdo consagrado).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Para transportar areia e entulho por pequenas distâncias em uma obra, usa-se:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "a escada de abrir."
+        },
+        {
+          "letra": "B",
+          "texto": "o carrinho de mão."
+        },
+        {
+          "letra": "C",
+          "texto": "a mangueira."
+        },
+        {
+          "letra": "D",
+          "texto": "o nível de bolha."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O carrinho de mão leva material solto com menos esforço. A escada dá acesso à altura, a mangueira conduz água e o nível confere se algo está reto.",
+      "aula": {
+        "titulo": "Carrinho de mão",
+        "texto": "**Não encha demais**, distribua o peso para a **frente**, dobre os joelhos ao levantar e mantenha o **caminho livre**.",
+        "exemplos": []
+      },
+      "dica": "Ele tem uma roda e dois cabos.",
+      "dicaBolso": "Entulho vai no carrinho.",
+      "fonte": "Organização do trabalho e conservação de materiais (conteúdo consagrado).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "No serviço público, a hierarquia significa que:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "cada servidor faz somente aquilo que tiver vontade de fazer."
+        },
+        {
+          "letra": "B",
+          "texto": "existe uma ordem de chefia, com níveis de responsabilidade."
+        },
+        {
+          "letra": "C",
+          "texto": "o servidor mais velho manda em todos os outros servidores."
+        },
+        {
+          "letra": "D",
+          "texto": "ninguém precisa prestar contas do serviço que realizou."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "A hierarquia organiza quem orienta e quem executa. Ela depende do cargo ou da função, e não da idade ou da vontade de cada um.",
+      "aula": {
+        "titulo": "O que é hierarquia",
+        "texto": "**Hierarquia** é a organização em **níveis**. O chefe **orienta e coordena**; o servidor **cumpre as ordens legais** e presta contas.",
+        "exemplos": []
+      },
+      "dica": "Pense em uma escada de cargos.",
+      "dicaBolso": "Hierarquia é ordem de chefia.",
+      "fonte": "Relações de trabalho e atendimento no serviço público (conteúdo consagrado).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "O servidor recebe do chefe uma ordem claramente ilegal. Ele deve:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "cumprir a ordem e não contar a ninguém."
+        },
+        {
+          "letra": "B",
+          "texto": "cumprir a ordem só pela metade."
+        },
+        {
+          "letra": "C",
+          "texto": "não cumprir a ordem e comunicar o fato."
+        },
+        {
+          "letra": "D",
+          "texto": "abandonar o emprego no mesmo dia."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "O dever de obediência vale para as ordens legais. A ordem claramente ilegal não deve ser cumprida, e o fato deve ser levado à autoridade competente.",
+      "aula": {
+        "titulo": "Limite da obediência",
+        "texto": "Obedeça às ordens **legais**. A ordem **manifestamente ilegal** não se cumpre: **comunique** a quem pode apurar.",
+        "exemplos": []
+      },
+      "dica": "Obedecer tem limite: a lei.",
+      "dicaBolso": "Ordem ilegal não se cumpre.",
+      "fonte": "Constituição Federal, art. 37 (planalto.gov.br). Princípio da legalidade.",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Assinale a atitude que demonstra pontualidade:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Sair antes do fim do expediente."
+        },
+        {
+          "letra": "B",
+          "texto": "Avisar da falta uma semana depois."
+        },
+        {
+          "letra": "C",
+          "texto": "Fazer o serviço de outro setor."
+        },
+        {
+          "letra": "D",
+          "texto": "Chegar ao trabalho no horário marcado."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "Ser pontual é cumprir horários. Sair cedo e avisar tarde mostram o contrário, e fazer o serviço de outro setor não tem relação com horário.",
+      "aula": {
+        "titulo": "Pontualidade e assiduidade",
+        "texto": "**Pontualidade**: cumprir o **horário**. **Assiduidade**: **não faltar**. Vai se atrasar? **Avise antes**.",
+        "exemplos": []
+      },
+      "dica": "Olhe para o relógio.",
+      "dicaBolso": "Pontual cumpre a hora.",
+      "fonte": "Relações de trabalho e atendimento no serviço público (conteúdo consagrado).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "O servidor que comparece ao trabalho todos os dias, sem faltas injustificadas, demonstra:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "assiduidade."
+        },
+        {
+          "letra": "B",
+          "texto": "vaidade."
+        },
+        {
+          "letra": "C",
+          "texto": "omissão."
+        },
+        {
+          "letra": "D",
+          "texto": "autoritarismo."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "Assiduidade é a frequência regular ao trabalho. Omissão é deixar de fazer o que deve, e autoritarismo é abusar do mando.",
+      "aula": {
+        "titulo": "Assiduidade",
+        "texto": "**Assíduo** é quem **não falta**. **Pontual** é quem chega **na hora**. Uma pessoa pode ser uma coisa e não a outra.",
+        "exemplos": []
+      },
+      "dica": "Tem a ver com frequência.",
+      "dicaBolso": "Assíduo não falta.",
+      "fonte": "Relações de trabalho e atendimento no serviço público (conteúdo consagrado).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Dois colegas discordam sobre como dividir uma tarefa. A melhor atitude é:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "conversar com calma e buscar um acordo."
+        },
+        {
+          "letra": "B",
+          "texto": "gritar até o outro aceitar a sua ideia."
+        },
+        {
+          "letra": "C",
+          "texto": "parar de falar com o colega por um tempo."
+        },
+        {
+          "letra": "D",
+          "texto": "deixar a tarefa sem fazer naquele dia."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "O diálogo respeitoso resolve a maioria dos conflitos. Se não houver acordo, a chefia pode ajudar. Gritar ou se calar prejudica o serviço.",
+      "aula": {
+        "titulo": "Resolvendo conflitos",
+        "texto": "**Ouça, fale com calma** e trate do **problema**, não da pessoa. Sem acordo, procure a **chefia**.",
+        "exemplos": []
+      },
+      "dica": "Ouvir vem antes de falar.",
+      "dicaBolso": "Conversa resolve.",
+      "fonte": "Relações de trabalho e atendimento no serviço público (conteúdo consagrado).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Trabalhar em equipe significa:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "fazer sozinho todo o serviço para receber elogios."
+        },
+        {
+          "letra": "B",
+          "texto": "deixar a parte mais difícil sempre para o mais novo."
+        },
+        {
+          "letra": "C",
+          "texto": "cuidar da própria tarefa e esconder os erros do grupo."
+        },
+        {
+          "letra": "D",
+          "texto": "colaborar com os colegas para alcançar o mesmo objetivo."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "Na equipe, cada um faz sua parte e ajuda os demais. Isolamento, abuso com o novato e erro escondido prejudicam todos.",
+      "aula": {
+        "titulo": "Trabalho em equipe",
+        "texto": "**Combinar, dividir e ajudar.** O resultado é do grupo. Erro se **avisa cedo**, para corrigir logo.",
+        "exemplos": []
+      },
+      "dica": "O objetivo é comum.",
+      "dicaBolso": "Equipe é um por todos.",
+      "fonte": "Relações de trabalho e atendimento no serviço público (conteúdo consagrado).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Um morador faz uma pergunta sobre um serviço que o servidor não conhece. O correto é:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "inventar uma resposta para ele ir embora."
+        },
+        {
+          "letra": "B",
+          "texto": "dizer que isso não é problema seu."
+        },
+        {
+          "letra": "C",
+          "texto": "tratar com educação e indicar quem pode informar."
+        },
+        {
+          "letra": "D",
+          "texto": "fingir que não ouviu e continuar andando."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "O cidadão merece atenção e informação certa. Quem não sabe encaminha ao setor responsável, sem inventar nem ignorar.",
+      "aula": {
+        "titulo": "Atender bem",
+        "texto": "**Cumprimente, ouça, informe** o que sabe e **encaminhe** o que não sabe. **Nunca invente**.",
+        "exemplos": []
+      },
+      "dica": "Não saber não é problema; inventar é.",
+      "dicaBolso": "Não sabe? Encaminhe.",
+      "fonte": "Relações de trabalho e atendimento no serviço público (conteúdo consagrado).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Um servidor trata pior as pessoas pobres que procuram atendimento. Essa atitude fere o princípio da:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "publicidade."
+        },
+        {
+          "letra": "B",
+          "texto": "impessoalidade."
+        },
+        {
+          "letra": "C",
+          "texto": "economia."
+        },
+        {
+          "letra": "D",
+          "texto": "pontualidade."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "A impessoalidade exige tratamento igual, sem preferência nem perseguição. Publicidade trata da divulgação dos atos, e as outras opções não são o princípio ferido.",
+      "aula": {
+        "titulo": "Tratar todos igualmente",
+        "texto": "**Impessoalidade**: sem **favorecer** e sem **prejudicar**. São princípios do art. 37: **legalidade, impessoalidade, moralidade, publicidade e eficiência**.",
+        "exemplos": []
+      },
+      "dica": "O atendimento não depende de quem é a pessoa.",
+      "dicaBolso": "Todos têm o mesmo valor.",
+      "fonte": "Constituição Federal, art. 37 (planalto.gov.br).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "As iniciais dos cinco princípios da Administração Pública, no art. 37 da Constituição, formam a palavra LIMPE. A letra M corresponde à:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "motivação."
+        },
+        {
+          "letra": "B",
+          "texto": "moralidade."
+        },
+        {
+          "letra": "C",
+          "texto": "maioridade."
+        },
+        {
+          "letra": "D",
+          "texto": "modéstia."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "LIMPE reúne legalidade, impessoalidade, moralidade, publicidade e eficiência. A motivação é exigida dos atos, mas não está entre os cinco princípios do caput do art. 37.",
+      "aula": {
+        "titulo": "A palavra LIMPE",
+        "texto": "**L**egalidade, **I**mpessoalidade, **M**oralidade, **P**ublicidade, **E**ficiência.",
+        "exemplos": []
+      },
+      "dica": "É agir com honestidade.",
+      "dicaBolso": "LIMPE: M de moralidade.",
+      "fonte": "Constituição Federal, art. 37 (planalto.gov.br).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Usar o caminhão da prefeitura para fazer a mudança de um amigo é:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "certo, se for no fim de semana."
+        },
+        {
+          "letra": "B",
+          "texto": "certo, se o amigo pagar o combustível."
+        },
+        {
+          "letra": "C",
+          "texto": "errado, porque o bem é público."
+        },
+        {
+          "letra": "D",
+          "texto": "errado só se o caminhão estragar."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "Bem público só pode ser usado no serviço público. O dia, o pagamento do combustível ou a falta de dano não tornam o uso particular correto.",
+      "aula": {
+        "titulo": "Bem público",
+        "texto": "Veículo, ferramenta e material da prefeitura são de **todos**. O **uso particular** é proibido e pode gerar **punição**.",
+        "exemplos": []
+      },
+      "dica": "De quem é o caminhão?",
+      "dicaBolso": "O que é público não é meu.",
+      "fonte": "Constituição Federal, art. 37 (planalto.gov.br). Lei nº 8.429/1992, art. 9º.",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Um morador oferece dinheiro ao servidor para ter o entulho recolhido antes dos outros. O servidor deve:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "aceitar, porque o morador ofereceu por vontade própria."
+        },
+        {
+          "letra": "B",
+          "texto": "aceitar e dividir o dinheiro com os colegas de equipe."
+        },
+        {
+          "letra": "C",
+          "texto": "recusar o dinheiro, mas pedir um presente no lugar."
+        },
+        {
+          "letra": "D",
+          "texto": "recusar o dinheiro e seguir a ordem do serviço."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "O servidor já é pago pelo serviço público. Receber vantagem para favorecer alguém é ilegal, seja dinheiro ou presente.",
+      "aula": {
+        "titulo": "Vantagem indevida",
+        "texto": "**Não aceite** dinheiro nem presente em troca de favor. **Recuse e comunique** à chefia.",
+        "exemplos": []
+      },
+      "dica": "Presente também é vantagem.",
+      "dicaBolso": "Serviço público não se vende.",
+      "fonte": "Código Penal, art. 317, e Constituição Federal, art. 37 (planalto.gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "A organização do local de trabalho ajuda a:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "evitar acidentes e achar as coisas mais rápido."
+        },
+        {
+          "letra": "B",
+          "texto": "aumentar a quantidade de material perdido."
+        },
+        {
+          "letra": "C",
+          "texto": "fazer o serviço demorar mais do que o normal."
+        },
+        {
+          "letra": "D",
+          "texto": "dispensar o uso dos equipamentos de proteção."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "Com cada coisa em seu lugar, há menos tropeços e menos tempo perdido. A organização soma com o EPI, mas não o substitui.",
+      "aula": {
+        "titulo": "Lugar organizado",
+        "texto": "**Separe** o que usa, **guarde** no lugar, **limpe** e deixe a **passagem livre**.",
+        "exemplos": []
+      },
+      "dica": "Imagine procurar algo na bagunça.",
+      "dicaBolso": "Cada coisa em seu lugar.",
+      "fonte": "Organização do trabalho e conservação de materiais (conteúdo consagrado).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Durante o serviço, um colega sofre um corte com sangramento. A primeira medida é:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "pressionar o local com um pano limpo e pedir socorro."
+        },
+        {
+          "letra": "B",
+          "texto": "colocar café ou terra em cima do corte."
+        },
+        {
+          "letra": "C",
+          "texto": "deixar sangrar até o sangue parar sozinho."
+        },
+        {
+          "letra": "D",
+          "texto": "amarrar um arame bem apertado no braço."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "A compressão direta com pano limpo ajuda a parar o sangramento. Café e terra contaminam a ferida, e o arame corta e prende a circulação.",
+      "aula": {
+        "titulo": "Socorro em cortes",
+        "texto": "**Luva**, **pano limpo**, **pressão firme** e **192** se for grave. Depois, **registre** o acidente com a chefia.",
+        "exemplos": []
+      },
+      "dica": "Aperte com algo limpo.",
+      "dicaBolso": "Pano limpo e pressão.",
+      "fonte": "Primeiros socorros: Protocolos do SAMU 192 (Ministério da Saúde).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "O número de telefone do SAMU, para emergências de saúde, é:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "190."
+        },
+        {
+          "letra": "B",
+          "texto": "193."
+        },
+        {
+          "letra": "C",
+          "texto": "199."
+        },
+        {
+          "letra": "D",
+          "texto": "192."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "O SAMU atende pelo 192. O 190 é da Polícia Militar, o 193 do Corpo de Bombeiros e o 199 da Defesa Civil.",
+      "aula": {
+        "titulo": "Telefones de emergência",
+        "texto": "**190** Polícia Militar, **192** SAMU, **193** Bombeiros, **199** Defesa Civil.",
+        "exemplos": []
+      },
+      "dica": "Fica entre o da polícia e o dos bombeiros.",
+      "dicaBolso": "SAMU é 192.",
+      "fonte": "Serviços públicos de emergência (Anatel).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Em caso de incêndio, o Corpo de Bombeiros deve ser chamado pelo número:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "190."
+        },
+        {
+          "letra": "B",
+          "texto": "192."
+        },
+        {
+          "letra": "C",
+          "texto": "193."
+        },
+        {
+          "letra": "D",
+          "texto": "188."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "O 193 é dos Bombeiros. O 190 é da Polícia Militar, o 192 do SAMU e o 188 do Centro de Valorização da Vida (CVV).",
+      "aula": {
+        "titulo": "Chamando os Bombeiros",
+        "texto": "Ligue **193**, diga **o local, o que está pegando fogo e se há vítimas**. **Saia** do prédio pela **escada**.",
+        "exemplos": []
+      },
+      "dica": "É o último da sequência 190, 192, ...",
+      "dicaBolso": "Fogo: 193.",
+      "fonte": "Serviços públicos de emergência (Anatel).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Durante um incêndio em um prédio, para sair do local, deve-se usar:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "o elevador."
+        },
+        {
+          "letra": "B",
+          "texto": "a escada."
+        },
+        {
+          "letra": "C",
+          "texto": "a janela alta."
+        },
+        {
+          "letra": "D",
+          "texto": "o telhado."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O elevador pode parar e encher de fumaça. A saída segura é pela escada, com calma e abaixado se houver fumaça.",
+      "aula": {
+        "titulo": "Saída segura",
+        "texto": "**Escada**, nunca elevador. Com fumaça, ande **abaixado** e cubra o nariz. **Não volte** para buscar objetos.",
+        "exemplos": []
+      },
+      "dica": "O elevador pode ficar sem energia.",
+      "dicaBolso": "Fogo: desça pela escada.",
+      "fonte": "Orientações do Corpo de Bombeiros.",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Um trabalhador vai limpar uma calha a 4 metros de altura. Ele precisa de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "apenas um boné e um par de chinelos."
+        },
+        {
+          "letra": "B",
+          "texto": "treinamento e equipamento contra queda."
+        },
+        {
+          "letra": "C",
+          "texto": "somente a ajuda de alguém olhando."
+        },
+        {
+          "letra": "D",
+          "texto": "pressa, para ficar pouco tempo no alto."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "Acima de 2 metros, com risco de queda, vale a NR-35, que exige capacitação, análise de risco e sistema de proteção contra quedas.",
+      "aula": {
+        "titulo": "Trabalho em altura",
+        "texto": "Acima de **2 metros**: **treinamento**, **cinto** preso em ponto firme e área **isolada** embaixo.",
+        "exemplos": []
+      },
+      "dica": "Quatro metros já passam do limite da norma.",
+      "dicaBolso": "Subiu mais de 2 m, use cinto.",
+      "fonte": "Norma Regulamentadora nº 35 (NR-35).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Ao usar uma escada de mão, o trabalhador deve:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "subir de costas para ela, carregando peso."
+        },
+        {
+          "letra": "B",
+          "texto": "apoiá-la em cima de caixas para alcançar mais."
+        },
+        {
+          "letra": "C",
+          "texto": "apoiá-la em piso firme e subir de frente para ela."
+        },
+        {
+          "letra": "D",
+          "texto": "ficar de pé no último degrau, sem apoio."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "O apoio firme e a posição de frente evitam a queda. Caixas embaixo, peso nas mãos e o último degrau tiram o equilíbrio.",
+      "aula": {
+        "titulo": "Escada de mão",
+        "texto": "Piso **firme**, pés **antiderrapantes**, **três apoios** (duas mãos e um pé ou dois pés e uma mão) e de **frente** para ela.",
+        "exemplos": []
+      },
+      "dica": "O apoio vem primeiro.",
+      "dicaBolso": "Escada firme, corpo de frente.",
+      "fonte": "NR-35 e NR-18 (uso de escadas).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "No trabalho ao ar livre, sob sol forte, uma medida de proteção é:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "trabalhar sem camisa para sentir menos calor."
+        },
+        {
+          "letra": "B",
+          "texto": "evitar beber água para não parar o serviço."
+        },
+        {
+          "letra": "C",
+          "texto": "fazer o serviço pesado sempre ao meio-dia."
+        },
+        {
+          "letra": "D",
+          "texto": "usar chapéu e protetor solar e beber água."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "O chapéu e o protetor reduzem os danos do sol, e a água previne a desidratação. Tirar a camisa expõe a pele, e meio-dia é o pior horário.",
+      "aula": {
+        "titulo": "Trabalho ao sol",
+        "texto": "**Chapéu, manga longa, protetor solar, água** e pausas na **sombra**. Tontura e dor de cabeça são **alerta**.",
+        "exemplos": []
+      },
+      "dica": "Proteja a pele e hidrate o corpo.",
+      "dicaBolso": "Sol forte: cobrir e beber água.",
+      "fonte": "NR-21 (trabalho a céu aberto) e orientações do Ministério da Saúde.",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "O consumo de bebida alcoólica antes ou durante o trabalho é:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "proibido, porque causa acidentes e prejudica o serviço."
+        },
+        {
+          "letra": "B",
+          "texto": "permitido em pequena quantidade nos dias mais frios."
+        },
+        {
+          "letra": "C",
+          "texto": "permitido para quem não dirige os veículos do setor."
+        },
+        {
+          "letra": "D",
+          "texto": "proibido somente para quem trabalha dentro de escolas."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "O álcool reduz a atenção e o reflexo e põe em risco o trabalhador e os colegas. A regra vale em qualquer setor ou função.",
+      "aula": {
+        "titulo": "Álcool e trabalho",
+        "texto": "Com o reflexo mais lento, crescem as **quedas, cortes e atropelamentos**. Quem precisa de ajuda pode procurar o **CAPS AD**.",
+        "exemplos": []
+      },
+      "dica": "Vale para todos os setores.",
+      "dicaBolso": "Álcool e serviço não combinam.",
+      "fonte": "Prevenção de acidentes de trabalho (conteúdo consagrado).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Encontrar uma torneira pingando no prédio público e avisar o setor de manutenção é uma atitude de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "zelo pelo patrimônio e economia de água."
+        },
+        {
+          "letra": "B",
+          "texto": "desobediência às ordens da chefia direta."
+        },
+        {
+          "letra": "C",
+          "texto": "interferência errada no serviço do colega."
+        },
+        {
+          "letra": "D",
+          "texto": "perda de tempo, porque a água não é cara."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "Avisar sobre defeitos evita desperdício de água e de dinheiro público. É dever do servidor zelar pelos bens e pelo material.",
+      "aula": {
+        "titulo": "Zelo com o que é público",
+        "texto": "**Viu defeito, avise.** Feche torneiras, apague luzes e use só o material **necessário**.",
+        "exemplos": []
+      },
+      "dica": "Quem paga essa conta é a população.",
+      "dicaBolso": "Viu vazamento, avise.",
+      "fonte": "Organização do trabalho e conservação de materiais (conteúdo consagrado).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "No serviço de varrição de rua, o trabalhador deve usar colete refletivo para:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "proteger os ouvidos do ruído."
+        },
+        {
+          "letra": "B",
+          "texto": "evitar o contato com a poeira."
+        },
+        {
+          "letra": "C",
+          "texto": "carregar as ferramentas de mão."
+        },
+        {
+          "letra": "D",
+          "texto": "ser visto pelos motoristas."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "O colete refletivo destaca o trabalhador e previne atropelamentos. O ruído pede protetor auditivo, e a poeira, máscara.",
+      "aula": {
+        "titulo": "Ser visto na rua",
+        "texto": "**Colete refletivo** e **cones** antes do local. Varra **no sentido contrário** ao dos carros, para enxergá-los chegando.",
+        "exemplos": []
+      },
+      "dica": "Refletir é devolver a luz do farol.",
+      "dicaBolso": "Colete é para ser visto.",
+      "fonte": "Sinalização e segurança em vias públicas; Norma Regulamentadora nº 6 (NR-6).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Um buraco aberto na calçada durante uma obra deve ficar:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "coberto só com uma folha de papelão."
+        },
+        {
+          "letra": "B",
+          "texto": "aberto, sem aviso, até o fim da obra."
+        },
+        {
+          "letra": "C",
+          "texto": "cercado e sinalizado, também à noite."
+        },
+        {
+          "letra": "D",
+          "texto": "sinalizado somente quando houver chuva."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "A cerca e a sinalização visível, com luz à noite, evitam que alguém caia. Papelão esconde o buraco e não aguenta o peso.",
+      "aula": {
+        "titulo": "Buraco na via",
+        "texto": "**Cercar, sinalizar e iluminar**. Ofereça **passagem segura** aos pedestres e **feche** o buraco o quanto antes.",
+        "exemplos": []
+      },
+      "dica": "À noite o perigo aumenta.",
+      "dicaBolso": "Buraco: cerca e luz.",
+      "fonte": "Norma Regulamentadora nº 18 (NR-18) e segurança em vias públicas.",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "O preparo de argamassa e o corte de pisos soltam poeira. Para proteger a respiração, o trabalhador deve usar:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "um pano úmido na testa."
+        },
+        {
+          "letra": "B",
+          "texto": "máscara própria para poeira."
+        },
+        {
+          "letra": "C",
+          "texto": "protetor auricular."
+        },
+        {
+          "letra": "D",
+          "texto": "luvas de borracha."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "A máscara filtra a poeira, que pode causar doenças no pulmão. O protetor auricular é para ruído, e as luvas, para as mãos. Molhar a peça ao cortar também reduz o pó.",
+      "aula": {
+        "titulo": "Poeira na obra",
+        "texto": "Use **máscara PFF** adequada e, se possível, **corte com água**. Cimento também irrita a pele: use **luvas e botas**.",
+        "exemplos": []
+      },
+      "dica": "Qual parte do corpo precisa de proteção?",
+      "dicaBolso": "Poeira pede máscara.",
+      "fonte": "Norma Regulamentadora nº 6 (NR-6).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "O cimento deve ser guardado em local:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "úmido, para não endurecer."
+        },
+        {
+          "letra": "B",
+          "texto": "seco, coberto e sobre estrados."
+        },
+        {
+          "letra": "C",
+          "texto": "aberto, para receber chuva."
+        },
+        {
+          "letra": "D",
+          "texto": "direto no chão, junto à parede."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "A umidade endurece o cimento e o inutiliza. O estrado separa os sacos do chão, e a cobertura evita a chuva.",
+      "aula": {
+        "titulo": "Guardar o cimento",
+        "texto": "Sobre **estrado**, **longe da parede**, coberto, em pilhas de **até 10 sacos**. Use primeiro o **mais antigo**.",
+        "exemplos": []
+      },
+      "dica": "A água estraga o cimento.",
+      "dicaBolso": "Cimento longe da umidade.",
+      "fonte": "Armazenamento de materiais de construção (conteúdo técnico consagrado).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Na conferência do estoque, os materiais com data de validade mais próxima devem ser:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "guardados no fundo."
+        },
+        {
+          "letra": "B",
+          "texto": "usados por último."
+        },
+        {
+          "letra": "C",
+          "texto": "usados primeiro."
+        },
+        {
+          "letra": "D",
+          "texto": "jogados fora logo."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "Usar primeiro o que vence antes evita desperdício. Deixar no fundo faz o material vencer sem uso.",
+      "aula": {
+        "titulo": "Validade no estoque",
+        "texto": "**Vence primeiro, sai primeiro.** Coloque os mais próximos do vencimento **na frente**.",
+        "exemplos": []
+      },
+      "dica": "Evite que vença na prateleira.",
+      "dicaBolso": "Vence antes, usa antes.",
+      "fonte": "Organização do trabalho e conservação de materiais (conteúdo consagrado).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "O trabalhador percebe um fio elétrico descascado em uma máquina. Ele deve:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "usar a máquina com as mãos bem molhadas."
+        },
+        {
+          "letra": "B",
+          "texto": "segurar o fio longe do corpo e trabalhar."
+        },
+        {
+          "letra": "C",
+          "texto": "cobrir o fio com um pano e continuar."
+        },
+        {
+          "letra": "D",
+          "texto": "não usar a máquina e avisar o responsável."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "O fio descascado pode causar choque e incêndio. A máquina deve ser desligada, sinalizada e consertada por pessoa capacitada.",
+      "aula": {
+        "titulo": "Fio descascado",
+        "texto": "**Desligue, não toque, sinalize e avise.** O conserto é de trabalhador **autorizado**. Água aumenta o risco de **choque**.",
+        "exemplos": []
+      },
+      "dica": "O perigo é o choque.",
+      "dicaBolso": "Fio exposto: pare e avise.",
+      "fonte": "Norma Regulamentadora nº 10 (NR-10).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Se o trabalhador perceber uma situação de risco grave e iminente para sua vida, a NR-1 permite que ele:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "interrompa a atividade e comunique ao superior."
+        },
+        {
+          "letra": "B",
+          "texto": "continue o serviço até o fim do expediente."
+        },
+        {
+          "letra": "C",
+          "texto": "mande um colega fazer a tarefa no seu lugar."
+        },
+        {
+          "letra": "D",
+          "texto": "saia do local e não informe nada a ninguém."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "A NR-1 garante a interrupção do trabalho diante de risco grave e iminente, com comunicação imediata ao superior. Passar o risco ao colega não resolve.",
+      "aula": {
+        "titulo": "Direito de parar",
+        "texto": "Diante de **risco grave e iminente**, o trabalhador pode **parar** e deve **avisar logo** o superior.",
+        "exemplos": []
+      },
+      "dica": "A vida vem primeiro, e o chefe precisa saber.",
+      "dicaBolso": "Risco grave: pare e avise.",
+      "fonte": "Norma Regulamentadora nº 1 (NR-1).",
+      "dificuldade": 2
+    }
+  ]
+}
