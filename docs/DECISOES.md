@@ -984,3 +984,10 @@ A Apostila Certa (R$ 97) aceita, além do Pix, o cartão em 1 a 3 parcelas sem j
 - Destes, 11 ficaram desligados na revisão: os 8 de Músico, Técnico em Turismo, Intérprete de Libras e Zootecnista. Passavam só com questões administrativas ou de área vizinha; a banca quase não tem questão da profissão. Ficam 45 cargos abertos.
 - **Concurso novo:** depois da auditoria, conferir se a contagem "Profissão" é mesmo da profissão. Cargo ligado a `administrativo` ou a uma área vizinha por falta de opção passa sem merecer.
 - Autorais no estilo da banca podem abrir os cargos desligados.
+
+## D99: Gramado-RS no ar com 16 de 18 cargos (27/12/2026, autorizado pelo dono)
+
+- Concurso `gramado-rs-2026` (Consulplan, 18 cargos, 190 vagas, inscrições de 28/12/2026 a 28/01/2027, prova em 07/03/2027) com venda aberta. Preço pela D85: R$ 197 até 15/02/2027 e R$ 297 depois.
+- A auditoria aprovou os 18 cargos, mas "professor" junta todas as disciplinas. Na revisão da D98, Professor de Espanhol (14 questões da matéria) e Professor de Música (68) ficaram desligados.
+- História (180), Inglês (179) e Geografia (167) abriram: somam as 2.125 questões pedagógicas da banca.
+- A banca não tem questões das leis municipais de Gramado, que caem em Legislação. Falta escrever autorais.
