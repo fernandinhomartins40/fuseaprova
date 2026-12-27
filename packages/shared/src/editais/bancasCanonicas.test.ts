@@ -47,6 +47,7 @@ const NO_BANCO = [
   'Itame',
   'IDIB',
   'Fundação Aroeira',
+  'Igeduc',
 ].map(chaveBanca);
 
 describe('bancas dos pacotes de edital', () => {

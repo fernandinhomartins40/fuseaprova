@@ -87,6 +87,12 @@ import { MONTAGEM_CAMPO_LIMPO_DE_GOIAS_2026 } from './campoLimpoDeGoias2026/mont
 import { MONTAGEM_ITAITINGA_2026 } from './itaitinga2026/montagem.js';
 import { MONTAGEM_SOLONOPOLE_2026 } from './solonopole2026/montagem.js';
 import { MONTAGEM_SILVANIA_2026 } from './silvania2026/montagem.js';
+import { MONTAGEM_KALORE_2026 } from './kalore2026/montagem.js';
+import { MONTAGEM_GUARACIABA_2026 } from './guaraciaba2026/montagem.js';
+import { MONTAGEM_PARNAIBA_2026 } from './parnaiba2026/montagem.js';
+import { MONTAGEM_GLORIA_DO_GOITA_2026 } from './gloriaDoGoita2026/montagem.js';
+import { MONTAGEM_BALNEARIO_RINCAO_2026 } from './balnearioRincao2026/montagem.js';
+import { MONTAGEM_CAPAO_BONITO_DO_SUL_2026 } from './capaoBonitoDoSul2026/montagem.js';
 
 export type { CargoDaMontagem, MontagemConcurso } from './montagem.js';
 
@@ -175,4 +181,10 @@ export const MONTAGENS: readonly MontagemConcurso[] = [
   MONTAGEM_ITAITINGA_2026,
   MONTAGEM_SOLONOPOLE_2026,
   MONTAGEM_SILVANIA_2026,
+  MONTAGEM_KALORE_2026,
+  MONTAGEM_GUARACIABA_2026,
+  MONTAGEM_PARNAIBA_2026,
+  MONTAGEM_GLORIA_DO_GOITA_2026,
+  MONTAGEM_BALNEARIO_RINCAO_2026,
+  MONTAGEM_CAPAO_BONITO_DO_SUL_2026,
 ];

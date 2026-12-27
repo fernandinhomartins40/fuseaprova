@@ -90,6 +90,12 @@ import { PACOTE_CAMPO_LIMPO_DE_GOIAS_2026 } from './campoLimpoDeGoias2026/pacote
 import { PACOTE_ITAITINGA_2026 } from './itaitinga2026/pacote.js';
 import { PACOTE_SOLONOPOLE_2026 } from './solonopole2026/pacote.js';
 import { PACOTE_SILVANIA_2026 } from './silvania2026/pacote.js';
+import { PACOTE_KALORE_2026 } from './kalore2026/pacote.js';
+import { PACOTE_GUARACIABA_2026 } from './guaraciaba2026/pacote.js';
+import { PACOTE_PARNAIBA_2026 } from './parnaiba2026/pacote.js';
+import { PACOTE_GLORIA_DO_GOITA_2026 } from './gloriaDoGoita2026/pacote.js';
+import { PACOTE_BALNEARIO_RINCAO_2026 } from './balnearioRincao2026/pacote.js';
+import { PACOTE_CAPAO_BONITO_DO_SUL_2026 } from './capaoBonitoDoSul2026/pacote.js';
 
 export * from './biblioteca.js';
 export * from './pacote.js';
@@ -182,6 +188,12 @@ export const EDITAIS: readonly PacoteEdital[] = [
   PACOTE_ITAITINGA_2026,
   PACOTE_SOLONOPOLE_2026,
   PACOTE_SILVANIA_2026,
+  PACOTE_KALORE_2026,
+  PACOTE_GUARACIABA_2026,
+  PACOTE_PARNAIBA_2026,
+  PACOTE_GLORIA_DO_GOITA_2026,
+  PACOTE_BALNEARIO_RINCAO_2026,
+  PACOTE_CAPAO_BONITO_DO_SUL_2026,
 ].map(comBiblioteca);
 
 /** Pacote do concurso pelo `concursos.slug` (null = concurso ainda sem pacote). */

@@ -120,3 +120,9 @@ A licença continua a do arquivo de origem (tabelas acima). As versões de baixa
 | itaitinga-ce.png | Itaitinga-CE | Wikimedia Commons, "Brasão de Itaitinga, CE.png" (Márcio Moreira e Clistenes Uchôa); igual ao do edital nº 01/2026 | Domínio público |
 | solonopole-ce.png | Solonópole-CE | Wikimedia Commons, "Brasao Municipio de Solonopole.jpg" (Idemontierjunior), fundo retirado; igual ao do edital nº 01/2026 | CC BY-SA 4.0 |
 | silvania-go.png | Silvânia-GO | Cabeçalho do edital nº 01/2026, só o escudo | Símbolo oficial do município |
+| kalore-pr.png | Kaloré-PR | Wikimedia Commons, "Kaloré-PR brasão.png"; igual ao do edital nº 01.001/2026 | Domínio público |
+| guaraciaba-sc.png | Guaraciaba-SC | Wikimedia Commons, "Brasao guaraciaba.jpg", fundo retirado e ampliado | Domínio público |
+| gloria-do-goita-pe.png | Glória do Goitá-PE | Wikimedia Commons, "Brasão de Glória do Goitá, PE.png" (Associação Municipalista de Pernambuco), ampliado; igual ao da logo da Prefeitura | CC BY-SA 4.0 |
+| balneario-rincao-sc.png | Balneário Rincão-SC | Wikimedia Commons, "Brasão de Balneário Rincão - SC.jpg", fundo retirado e ampliado; igual ao do edital nº 01/2026 | Domínio público |
+| capao-bonito-do-sul-rs.png | Capão Bonito do Sul-RS | Site da Prefeitura (brasao-cbs512.png); igual ao do edital nº 01/2026 | Símbolo oficial do município |
+| parnaiba-pi.png | Parnaíba-PI | Escudo da logo oficial no site da Prefeitura; igual ao do edital nº 001/2026 | Símbolo oficial do município |

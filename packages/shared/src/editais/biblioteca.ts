@@ -364,6 +364,12 @@ export const CONCURSOS_COM_BIBLIOTECA: ReadonlySet<string> = new Set([
   'itaitinga-ce-2026',
   'solonopole-ce-2026',
   'silvania-go-2026',
+  'kalore-pr-2026',
+  'guaraciaba-sc-2026',
+  'parnaiba-pi-2026',
+  'gloria-do-goita-pe-2026',
+  'balneario-rincao-sc-2026',
+  'capao-bonito-do-sul-rs-2026',
 ]);
 
 /** O pacote com os assuntos da biblioteca das profissões dos seus cargos (a regra do pacote vence). */

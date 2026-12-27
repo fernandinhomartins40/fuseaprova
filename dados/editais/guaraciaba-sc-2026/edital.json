@@ -1,0 +1,282 @@
+{
+ "slug": "guaraciaba-sc-2026",
+ "pasta": "guaraciaba2026",
+ "constante": "GUARACIABA",
+ "municipio": "Guaraciaba",
+ "uf": "SC",
+ "ano": 2026,
+ "camara": false,
+ "banca": "AMEOSC",
+ "dataProva": "2027-02-07",
+ "cadastroReserva": true,
+ "orgao": "Prefeitura Municipal de Guaraciaba",
+ "numero": "Edital de Concurso Público nº 1/2026",
+ "publicacao": "2026-12-21",
+ "regime": "Estatutário (Lei Municipal nº 1.645/2001).",
+ "validade": "2 (dois) anos, contados da homologação do resultado final, prorrogável uma única vez, por igual período.",
+ "links": [
+  {
+   "titulo": "Página do concurso na AMEOSC",
+   "url": "https://ameosc.selecao.net.br/informacoes/2571/"
+  }
+ ],
+ "cronograma": [
+  {
+   "inicio": "2026-12-21",
+   "texto": "Publicação do edital"
+  },
+  {
+   "inicio": "2026-12-21",
+   "fim": "2027-01-19",
+   "texto": "Inscrições e envio dos títulos"
+  },
+  {
+   "inicio": "2026-12-21",
+   "fim": "2027-01-04",
+   "texto": "Pedido de isenção da taxa"
+  },
+  {
+   "inicio": "2027-01-13",
+   "texto": "Resultado definitivo dos pedidos de isenção"
+  },
+  {
+   "inicio": "2027-01-20",
+   "texto": "Último dia para pagar a taxa"
+  },
+  {
+   "inicio": "2027-01-27",
+   "texto": "Relação definitiva das inscrições"
+  },
+  {
+   "inicio": "2027-02-05",
+   "texto": "Resultado definitivo da prova de títulos"
+  },
+  {
+   "inicio": "2027-02-07",
+   "texto": "Prova objetiva (domingo), das 9h às 12h"
+  },
+  {
+   "inicio": "2027-02-09",
+   "fim": "2027-02-10",
+   "texto": "Recursos contra as questões e o gabarito"
+  },
+  {
+   "inicio": "2027-02-22",
+   "texto": "Gabarito definitivo"
+  },
+  {
+   "inicio": "2027-02-26",
+   "texto": "Resultado definitivo geral"
+  }
+ ],
+ "inscricoes": {
+  "inicio": "2026-12-21",
+  "fim": "2027-01-19"
+ },
+ "provas": [
+  {
+   "nivel": "superior",
+   "materias": [
+    {
+     "nome": "Conhecimentos Específicos",
+     "questoes": 20,
+     "valor": 0.35,
+     "total": 7.0
+    },
+    {
+     "nome": "Língua Portuguesa",
+     "questoes": 10,
+     "valor": 0.2,
+     "total": 2.0
+    },
+    {
+     "nome": "Conhecimentos Gerais",
+     "questoes": 5,
+     "valor": 0.2,
+     "total": 1.0
+    }
+   ]
+  },
+  {
+   "nivel": "titulos",
+   "materias": [
+    {
+     "nome": "Conhecimentos Específicos",
+     "questoes": 20,
+     "valor": 0.2,
+     "total": 4.0
+    },
+    {
+     "nome": "Língua Portuguesa",
+     "questoes": 10,
+     "valor": 0.2,
+     "total": 2.0
+    },
+    {
+     "nome": "Conhecimentos Gerais",
+     "questoes": 5,
+     "valor": 0.2,
+     "total": 1.0
+    }
+   ]
+  }
+ ],
+ "notaMinima": "7,00 pontos na prova objetiva; para Engenheiro Civil e Professor I, 5,00 dos 7,00 pontos.",
+ "retificacoes": [
+  {
+   "data": "2026-12-23",
+   "titulo": "Retificação nº 01",
+   "resumo": "Ajusta a tabela de títulos do cargo de Professor I (Educação Infantil), item 10.3."
+  }
+ ],
+ "cargos": [
+  {
+   "codigo": 1,
+   "nome": "Assistente Técnico Contábil",
+   "nivel": "superior",
+   "vagas": null,
+   "vagasTexto": "CR",
+   "salario": "R$ 4.872,46",
+   "carga": "40h semanais",
+   "taxa": "R$ 100,00",
+   "requisitos": [
+    "Ensino superior em Ciências Contábeis.",
+    "Aprovação em concurso público."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 07/02/2027, das 9h às 12h. 35 questões com 4 alternativas. Mínimo de 7,00 dos 10,00 pontos."
+    }
+   ],
+   "area": "administrativo",
+   "profissoes": [
+    "contabilidade"
+   ],
+   "especificos": "1) Contabilidade Aplicada ao Setor Público (CASP) e Normas Brasileiras de Contabilidade: 1.1 Conceito, objeto, campo de aplicação e princípios fundamentais da Contabilidade Pública; 1.2 Normas Brasileiras de Contabilidade Aplicadas ao Setor Público (NBC TSP - Estrutura Conceitual e normas vigentes editadas pelo CFC); 1.3 Manual de Contabilidade Aplicada ao Setor Público (MCASP - edição vigente da STN): Plano de Contas Aplicado ao Setor Público (PCASP), natureza das informações (patrimonial, orçamentária e de controle) e mecanismos de escrituração contábil; 1.4 Regimes contábeis: regime de competência para o enfoque patrimonial e regime misto para o enfoque orçamentário. 2) Orçamento Público e Execução Orçamentária e Financeira: 2.1 Princípios orçamentários e instrumentos de planejamento governamental (Plano Plurianual - PPA, Lei de Diretrizes Orçamentárias - LDO e Lei Orçamentária Anual - LOA); 2.2 Créditos adicionais: classificação (suplementares, especiais e extraordinários), fontes de recursos para abertura e alterações orçamentárias; 2.3 Receita pública: conceito, classificações (por categoria econômica, origem, espécie e fonte/destinação de recursos) e estágios (previsão, lançamento, arrecadação e recolhimento); 2.4 Despesa pública: conceito, classificações (institucional, funcional, programática e por natureza da despesa) e estágios (empenho, liquidação e pagamento); 2.5 Modalidades de empenho (ordinário, estimativo e global), subempenhos, anulação/estorno de empenho e emissão de ordens bancárias; 2.6 Restos a pagar (processados e não processados), despesas de exercícios anteriores (DEA), suprimento de fundos (regime de adiantamento) e receitas e despesas extraorçamentárias. 3) Escrituração Patrimonial, Tesouraria, Convênios e Prestação de Contas: 3.1 Contabilidade patrimonial: registro, mensuração, avaliação, reavaliação, depreciação, amortização e exaustão de bens móveis, imóveis e materiais permanentes em almoxarifado; 3.2 Controle patrimonial: incorporação, transferência, permuta, doação, inventário físico-financeiro e baixa de bens públicos; 3.3 Rotinas de tesouraria e controle bancário: conferência diária de extratos bancários, conciliações bancárias, boletins de caixa e termos de conferência de caixa; 3.4 Controle contábil e prestação de contas de convênios, contratos de repasse, subvenções e recursos vinculados. 4) Demonstrações Contábeis, Legislação Fiscal e Controle Interno/Externo: 4.1 Estrutura, elaboração e análise das Demonstrações Contábeis Aplicadas ao Setor Público (DCASP): Balanço Orçamentário, Balanço Financeiro, Balanço Patrimonial, Demonstração das Variações Patrimoniais (DVP), Demonstração dos Fluxos de Caixa (DFC) e balancetes de verificação; 4.2 Análise de balanços e índices contábeis públicos: quocientes orçamentários, financeiros e patrimoniais; 4.3 Lei Federal nº 4.320/1964 (Normas Gerais de Direito Financeiro) e Lei Complementar nº 101/2000 (Lei de Responsabilidade Fiscal - LRF): limites e demonstrativos da Despesa Total com Pessoal, Relatório Resumido da Execução Orçamentária (RREO) e Relatório de Gestão Fiscal (RGF); 4.4 Sistemas de controle interno e externo, guarda documental e alimentação de sistemas informatizados de prestação de contas aos Tribunais de Contas. 5) Observação: Nas questões da prova objetiva poderão ser utilizados dispositivos legais que, ainda que não estejam expressamente listados acima, guardem relação com o cargo, suas atribuições e conteúdo programático previsto."
+  },
+  {
+   "codigo": 2,
+   "nome": "Auditor Fiscal de Tributos",
+   "nivel": "superior",
+   "vagas": 1,
+   "vagasTexto": "01 + CR",
+   "salario": "R$ 7.984,73",
+   "carga": "40h semanais",
+   "taxa": "R$ 100,00",
+   "requisitos": [
+    "Ensino superior completo em Ciências Contábeis.",
+    "Aprovação em concurso público."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 07/02/2027, das 9h às 12h. 35 questões com 4 alternativas. Mínimo de 7,00 dos 10,00 pontos."
+    }
+   ],
+   "area": "administrativo",
+   "profissoes": [
+    "fiscal_tributos"
+   ],
+   "especificos": "1) Direito Tributário e Sistema Tributário Nacional: 1.1 Sistema Tributário Nacional na Constituição Federal de 1988: princípios constitucionais tributários, limitações ao poder de tributar e imunidades tributárias; 1.2 Competência tributária e repartição das receitas tributárias constitucionais e legais (FPM, ICMS, IPVA, ITR e critérios de apuração de índices de participação municipal); 1.3 Código Tributário Nacional (CTN - Lei Federal nº 5.172/1966): conceito e espécies de tributos (impostos, taxas, contribuição de melhoria, empréstimos compulsórios e contribuições especiais); 1.4 Legislação tributária: vigência, aplicação, interpretação e integração; 1.5 Obrigação tributária (principal e acessória), fato gerador, sujeição ativa e passiva, solidariedade, capacidade e domicílio tributário e responsabilidade tributária (por sucessão, de terceiros e por infrações); 1.6 Crédito tributário: constituição pelo lançamento (de ofício, por declaração e por homologação), revisão de lançamento e arbitramento; 1.7 Suspensão da exigibilidade, extinção (pagamento, compensação, transação, remissão, prescrição e decadência) e exclusão do crédito tributário (isenção e anistia); 1.8 Garantias e privilégios do crédito tributário e Dívida Ativa Tributária (Lei Federal nº 6.830/1980 - Lei de Execução Fiscal). 2) Tributos Municipais, Simples Nacional e Reforma Tributária (EC nº 132/2023 e LC nº 214/2025): 2.1 Imposto Sobre Serviços de Qualquer Natureza (ISSQN - Lei Complementar nº 116/2003 e alterações): fato gerador, lista de serviços, local da incidência, base de cálculo, alíquotas máximas e mínimas, retenção na fonte e tributação específica de construção civil, instituições financeiras e cartórios; 2.2 Imposto sobre a Propriedade Predial e Territorial Urbana (IPTU): fato gerador, base de cálculo (valor venal e planta genérica de valores), sujeito passivo, progressividade no tempo e extrafiscalidade; 2.3 Imposto sobre a Transmissão de Bens Imóveis (ITBI): fato gerador, incidência, não incidência constitucional, base de cálculo e momento da ocorrência; 2.4 Taxas municipais (pelo exercício do poder de polícia e pela prestação de serviços públicos) e Contribuição de Melhoria; 2.5 Regime Especial Unificado de Arrecadação de Tributos e Contribuições - Simples Nacional (Lei Complementar nº 123/2006 e Resoluções CGSN): abrangência, sublimites, regras de recolhimento do ISS, fiscalização integrada, SEFISC e exclusão do regime; 2.6 Reforma Tributária do Consumo (Emenda Constitucional nº 132/2023 e Lei Complementar nº 214/2025): regras de transição do ISS para o Imposto sobre Bens e Serviços (IBS), fato gerador, não cumulatividade plena, alíquota de referência, comitê gestor do IBS, fiscalização compartilhada e impacto nas receitas municipais; Código Tributário de Guaraciaba/SC. 3) Auditoria Fiscal, Contabilidade Tributária e Inteligência Fiscal: 3.1 Normas técnicas de auditoria fiscal e contábil: planejamento da ação fiscal, seleção de contribuintes, amostragem, papéis de trabalho e relatórios de auditoria; 3.2 Análise de demonstrações contábeis e livros fiscais/contábeis: Balanço Patrimonial, DRE, Livro Diário, Livro Razão, Livro Caixa, escrituração digital (SPED Contábil - ECD e SPED Fiscal - EFD), Nota Fiscal de Serviços Eletrônica (NFS-e) e declarações eletrônicas de instituições financeiras (DES-IF); 3.3 Técnicas de auditoria de receitas, passivos fictícios, omissão de receitas, suprimento de caixa, deduções indevidas, simulações e evasão fiscal; 3.4 Inteligência fiscal e cruzamento de bases de dados: integração cadastral, saneamento de cadastros imobiliários e mobiliários, malhas fiscais e indicadores de arrecadação. 4) Processo Administrativo Tributário, Poder de Polícia e Sigilo Fiscal: 4.1 Administração Tributária no CTN: fiscalização, diligências, vistorias in loco, intimações, autos de infração, termos de fiscalização e arbitramento; 4.2 Processo Administrativo Tributário (PAT): princípios, fases, impugnação, instrução probatória, pareceres técnicos, recursos administrativos, restituição e compensação tributária; 4.3 Sigilo fiscal (Art. 198 do CTN), compartilhamento legal de informações entre administrações tributárias, Lei Geral de Proteção de Dados Pessoais (LGPD - Lei Federal nº 13.709/2018) aplicada ao fisco e crimes contra a ordem tributária (Lei Federal nº 8.137/1990). 5) Observação: Nas questões da prova objetiva poderão ser utilizados dispositivos legais que, ainda que não estejam expressamente listados acima, guardem relação com o cargo, suas atribuições e conteúdo programático previsto."
+  },
+  {
+   "codigo": 3,
+   "nome": "Engenheiro Civil",
+   "nivel": "superior",
+   "vagas": 1,
+   "vagasTexto": "01 + CR",
+   "salario": "R$ 7.984,74",
+   "carga": "40h semanais",
+   "taxa": "R$ 100,00",
+   "requisitos": [
+    "Ensino superior em Engenharia Civil, com registro no órgão fiscalizador da categoria profissional.",
+    "Aprovação em concurso público."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 07/02/2027, das 9h às 12h. 35 questões com 4 alternativas. Mínimo de 5,00 dos 7,00 pontos."
+    },
+    {
+     "nome": "Prova de títulos",
+     "carater": "classificatório",
+     "detalhe": "Até 3,00 pontos. Envio dos documentos até 19/01/2027."
+    }
+   ],
+   "area": "administrativo",
+   "profissoes": [
+    "engenharia_civil"
+   ],
+   "especificos": "1) Planejamento, Projetos de Edificações e Infraestrutura Urbana/Rural: 1.1 Estudos de viabilidade técnica e econômica, estudos preliminares, anteprojetos, projetos básicos e projetos executivos; 1.2 Análise e compatibilização de projetos complementares: estruturais, arquitetônicos, instalações hidrossanitárias (água fria, esgoto sanitário e águas pluviais), instalações elétricas de baixa tensão e prevenção contra incêndio e pânico (PPCI); 1.3 Geotecnia e fundações: investigação do subsolo, sondagens SPT, mecânica dos solos, empuxos de terra, obras de contenção (muros de arrimo, cortinas atirantadas e gabiões), fundações superficiais (sapatas, radier, blocos) e fundações profundas (estacas e tubulões); 1.4 Engenharia estrutural: análise estrutural, dimensionamento e execução de estruturas em concreto armado, protendido, alvenaria estrutural, aço e madeira segundo as normas ABNT vigentes (NBR 6118, NBR 8800, entre outras); 1.5 Infraestrutura urbana e rural: projetos geométricos, terraplenagem, pavimentação asfáltica e intertravada, drenagem urbana (micro e macrodrenagem), sistemas de abastecimento de água, esgotamento sanitário, estradas vicinais e obras de arte correntes e especiais (pontes e bueiros). 2) Tecnologia das Construções, Manutenção Predial e Patologias: 2.1 Materiais de construção civil: propriedades, ensaios tecnológicos e controle de qualidade de agregados, cimentos, concretos, argamassas, aços e materiais cerâmicos; 2.2 Canteiro de obras e sistemas construtivos: locação de obras, topografia aplicada, fôrmas, escoramentos, concretagem, alvenarias, revestimentos e coberturas; 2.3 Patologia e recuperação das construções: diagnóstico, causas e terapia de fissuras, trincas, infiltrações, corrosão de armaduras, recalques de fundação e deterioração de pavimentos; 2.4 Manutenção preventiva e corretiva, conservação, reforma e acessibilidade em edificações e espaços públicos (ABNT NBR 9050). 3) Engenharia de Custos, Orçamentação e Planejamento Físico-Financeiro: 3.1 Levantamento quantitativo de serviços e elaboração de memoriais descritivos e especificações técnicas; 3.2 Composições de custos unitários, insumos, mão de obra, encargos sociais e tabelas referenciais de preços (SINAPI e SICRO); 3.3 Metodologia de cálculo de Benefícios e Despesas Indiretas (BDI) e BDI diferenciado para equipamentos; 3.4 Planejamento e controle de obras: cronograma físico-financeiro, diagrama de Gantt, rede PERT/CPM e curva ABC de serviços e insumos. 4) Licitações, Contratos, Fiscalização de Obras e Convênios (Lei nº 14.133/2021): 4.1 Nova Lei de Licitações e Contratos Administrativos (Lei Federal nº 14.133/2021) aplicada a obras e serviços de engenharia: Estudo Técnico Preliminar (ETP), Termo de Referência, regimes de execução (empreitada por preço unitário, preço global, contratação integrada e semi-integrada) e critérios de julgamento; 4.2 Análise técnica de propostas de licitantes, exequibilidade de preços e qualificação técnico-profissional e técnico-operacional; 4.3 Gestão e fiscalização de contratos de obras públicas: atribuições do fiscal e do gestor de contratos, diário de obras, medições de serviços, reajustes, repactuações, termos aditivos, glosas, sanções administrativas e recebimento provisório e definitivo; 4.4 Acompanhamento técnico de convênios, contratos de repasse e transferências voluntárias da União e Estados (Plataforma Transferegov.br), relatórios fotográficos e prestação de contas técnica. 5) Legislação Urbanística, Perícias, Segurança e Responsabilidade Profissional: 5.1 Parcelamento do solo urbano (Lei Federal nº 6.766/1979), Estatuto da Cidade (Lei Federal nº 10.257/2001), Código de Obras, Plano Diretor e análise técnica de projetos particulares para licenciamento e alvarás; 5.2 Legislação Municipal: Plano Diretor de Desenvolvimento Municipal de Guaraciaba/SC; 5.3 Engenharia de avaliações e perícias judiciais e extrajudiciais: metodologias da ABNT NBR 14653 (avaliação de imóveis urbanos e glebas), laudos periciais, vistorias cautelares de vizinhança e pareceres técnicos; 5.4 Segurança e saúde no trabalho na indústria da construção (NR-18) e trabalho em altura (NR-35); 5.5 Legislação profissional do Sistema CONFEA/CREA (Lei Federal nº 5.194/1966 e Lei Federal nº 6.496/1977), emissão de Anotação de Responsabilidade Técnica (ART) e Código de Ética Profissional. 6) Observação: Nas questões da prova objetiva poderão ser utilizados dispositivos legais que, ainda que não estejam expressamente listados acima, guardem relação com o cargo, suas atribuições e conteúdo programático previsto.",
+   "prova": "titulos"
+  },
+  {
+   "codigo": 4,
+   "nome": "Professor I (Educação Infantil)",
+   "nivel": "superior",
+   "vagas": null,
+   "vagasTexto": "CR",
+   "salario": "R$ 5.404,60",
+   "carga": "40h semanais",
+   "taxa": "R$ 100,00",
+   "requisitos": [
+    "Ensino superior em curso de licenciatura de graduação plena com habilitação específica para a área de atuação.",
+    "Aprovação em concurso público."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 07/02/2027, das 9h às 12h. 35 questões com 4 alternativas. Mínimo de 5,00 dos 7,00 pontos."
+    },
+    {
+     "nome": "Prova de títulos",
+     "carater": "classificatório",
+     "detalhe": "Até 3,00 pontos. Envio dos documentos até 19/01/2027."
+    }
+   ],
+   "area": "educacao",
+   "profissoes": [
+    "professor"
+   ],
+   "especificos": "1) Legislação Educacional, Políticas Públicas e Direitos da Infância: 1.1 Lei de Diretrizes e Bases da Educação Nacional (LDB - Lei Federal nº 9.394/1996 e alterações, com ênfase nos Arts. 12, 13, 14 e 29 a 31); 1.2 Estatuto da Criança e do Adolescente (ECA - Lei Federal nº 8.069/1990) e Marco Legal da Primeira Infância (Lei Federal nº 13.257/2016); 1.3 Diretrizes Curriculares Nacionais para a Educação Infantil (DCNEI - Resolução CNE/CEB nº 5/2009); 1.4 Base Nacional Comum Curricular (BNCC): concepções estruturantes, Direitos de Aprendizagem e Desenvolvimento (conviver, brincar, participar, explorar, expressar e conhecer-se) e Campos de Experiências na Educação Infantil; 1.5 Plano Nacional de Educação (PNE) e políticas de valorização e formação continuada dos profissionais da educação. 2) Concepções de Infância, Desenvolvimento Humano e Aprendizagem: 2.1 Concepções históricas, sociais e culturais de infância e criança como sujeito histórico e de direitos; 2.2 Teorias do desenvolvimento e da aprendizagem na primeira infância (Jean Piaget, Lev Vygotsky e Henri Wallon); 2.3 Aspectos do desenvolvimento integral de 0 a 5 anos: desenvolvimento físico-motor, cognitivo, afetivo, emocional, social e da linguagem; 2.4 A indissociabilidade entre o cuidar e o educar no cotidiano das instituições de Educação Infantil; 2.5 Processos de acolhimento, adaptação escolar, construção da identidade, autoimagem, autonomia e formação de vínculos afetivos. 3) Práticas Pedagógicas, Ludicidade e Múltiplas Linguagens na Educação Infantil: 3.1 Os eixos estruturantes das práticas pedagógicas: as interações e a brincadeira; 3.2 A importância do jogo simbólico, do brincar livre e dirigido e da ludicidade no desenvolvimento infantil; 3.3 Expressões e múltiplas linguagens da criança: linguagem oral e escrita emergente, literatura infantil, contação de histórias, artes visuais, música, movimento, dramatização e exploração da natureza; 3.4 Organização intencional dos tempos, rotinas diárias, espaços educativos, cantos temáticos, materiais estruturados e não estruturados; 3.5 Metodologia de projetos de investigação e interdisciplinaridade na Educação Infantil. 4) Planejamento Docente, Avaliação, Documentação Pedagógica e Gestão Escolar: 4.1 Planejamento educacional e docente: Projeto Político- Pedagógico (PPP), Regimento Escolar, planos de curso, planos de aula, sequências didáticas e cumprimento do calendário escolar e dias letivos; 4.2 Documentação pedagógica e avaliação na Educação Infantil: observação sistemática, escuta atenta, registros reflexivos, portfólios, relatórios descritivos de acompanhamento e escrituração escolar (sem caráter de promoção, retenção ou seleção); 4.3 Atendimento às diferenças individuais, estratégias de apoio pedagógico aos estudantes com dificuldades de aprendizagem e processos de transição da Educação Infantil para os Anos Iniciais do Ensino Fundamental; 4.4 Gestão democrática, colegiados escolares, conselhos de classe e articulação colaborativa com a família, a comunidade e os serviços de orientação educacional e supervisão escolar. 5) Educação Especial Inclusiva e Proteção no Ambiente Escolar: 5.1 Educação Especial na perspectiva inclusiva (Lei Brasileira de Inclusão - Lei Federal nº 13.146/2015) e articulação pedagógica com o Atendimento Educacional Especializado (AEE); 5.2 Identificação precoce de sinais de alerta no desenvolvimento infantil e encaminhamento aos setores especializados; 5.3 Prevenção de acidentes na primeira infância e noções de primeiros socorros em ambiente escolar conforme a Lei Lucas (Lei Federal nº 13.722/2018). 5) Observação: Nas questões da prova objetiva poderão ser utilizados dispositivos legais que, ainda que não estejam expressamente listados acima, guardem relação com o cargo, suas atribuições e conteúdo programático previsto.",
+   "prova": "titulos"
+  },
+  {
+   "codigo": 5,
+   "nome": "Psicólogo - SED (Secretaria de Educação)",
+   "nivel": "superior",
+   "vagas": 1,
+   "vagasTexto": "01 + CR",
+   "salario": "R$ 5.706,18",
+   "carga": "40h semanais",
+   "taxa": "R$ 100,00",
+   "requisitos": [
+    "Ensino superior em Psicologia.",
+    "Aprovação em concurso público."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 07/02/2027, das 9h às 12h. 35 questões com 4 alternativas. Mínimo de 7,00 dos 10,00 pontos."
+    }
+   ],
+   "area": "saude_superior",
+   "profissoes": [
+    "psicologia"
+   ],
+   "especificos": "1) Legislação Educacional, Marcos Normativos e Políticas Públicas de Proteção: 1.1 Lei Federal nº 13.935/2019 (Prestação de serviços de psicologia e de serviço social nas redes públicas de educação básica) e Referências Técnicas para Atuação de Psicólogas(os) na Educação Básica (CREPOP/CFP); 1.2 Lei de Diretrizes e Bases da Educação Nacional (LDB - Lei Federal nº 9.394/1996 e alterações); 1.3 Estatuto da Criança e do Adolescente (ECA - Lei Federal nº 8.069/1990) e o Sistema de Garantia de Direitos; 1.4 Lei Brasileira de Inclusão da Pessoa com Deficiência (Estatuto da Pessoa com Deficiência - Lei Federal nº 13.146/2015) e Política Nacional de Proteção dos Direitos da Pessoa com Transtorno do Espectro Autista (Lei Federal nº 12.764/2012 e Lei Federal nº 13.977/2020); 1.5 Política Nacional de Educação Especial na Perspectiva da Educação Inclusiva e diretrizes para atendimento a estudantes com altas habilidades/superdotação; 1.6 Legislação de prevenção e combate à intimidação sistemática (bullying) e ao cyberbullying (Lei Federal nº 13.185/2015 e Lei Federal nº 14.811/2024). 2) Psicologia do Desenvolvimento, da Aprendizagem e Psicopedagogia Escolar: 2.1 Teorias do desenvolvimento humano e da aprendizagem: abordagens psicogenética (Jean Piaget), histórico-cultural (Lev Vygotsky), psicobiológica (Henri Wallon), psicanalítica e cognitivo-comportamental aplicadas ao contexto educacional; 2.2 Processos psicológicos básicos envolvidos na aprendizagem: atenção, memória, percepção, linguagem, funções executivas, motivação e afetividade; 2.3 Dificuldades escolares, fracasso escolar, evasão, repetência e críticas aos processos de medicalização e patologização da educação; 2.4 Transtornos do neurodesenvolvimento e transtornos específicos da aprendizagem (TDAH, TEA, Dislexia, Disortografia, Discalculia e Deficiência Intelectual): identificação, avaliação funcional e estratégias de intervenção psicopedagógica. 3) Avaliação Psicológica, Instrumentos Diagnósticos e Documentos Técnicos: 3.1 Fundamentos da Avaliação Psicológica e Psicodiagnóstico no contexto escolar e sociofamiliar; 3.2 Técnicas e instrumentos de avaliação: entrevista clínica e anamnese, observação comportamental em ambiente natural e escolar, testes de inteligência, atenção, personalidade e desenvolvimento aprovados pelo SATEPSI/CFP; 3.3 Seleção e elaboração de materiais psicopedagógicos e psicológicos para estudo de caso; 3.4 Elaboração de documentos psicológicos conforme a Resolução CFP nº 06/2019 (declaração, atestado psicológico, relatório psicológico, relatório multiprofissional, laudo psicológico e parecer psicológico) e manutenção de prontuários psicológicos (Resolução CFP nº 01/2009 e alterações). 4) Intervenção Psicológica, Atuação Multiprofissional e Comunidade Escolar: 4.1 Modalidades de acolhimento, escuta qualificada, aconselhamento psicológico, orientação vocacional/profissional e intervenções individuais, familiares e grupais na comunidade escolar; 4.2 Trabalho interdisciplinar e colaborativo com professores, equipe gestora, orientação educacional, supervisão escolar, Atendimento Educacional Especializado (AEE) e participação em Conselhos de Classe; 4.3 Projetos preventivos e ações socioeducativas nas escolas: saúde mental infantojuvenil, prevenção ao suicídio e automutilação, prevenção ao uso abusivo de álcool e outras drogas, educação sexual e mediação de conflitos; 4.4 Articulação intersetorial entre a rede de ensino e as redes de Saúde (CAPS, UBS), Assistência Social (CRAS, CREAS) e Conselho Tutelar; 4.5 Código de Ética Profissional do Psicólogo (Resolução CFP nº 10/2005): princípios fundamentais, sigilo profissional, guarda de material técnico e limites éticos da atuação psicológica nas instituições de ensino. 5) Observação: Nas questões da prova objetiva poderão ser utilizados dispositivos legais que, ainda que não estejam expressamente listados acima, guardem relação com o cargo, suas atribuições e conteúdo programático previsto."
+  }
+ ],
+ "comuns": {
+  "superior": {
+   "Língua Portuguesa": "1) Análise e Interpretação de Texto: Estratégias de leitura e compreensão textual. Identificação de ideias principais, secundárias e implícitas. Inferência de informações. Tipos textuais: narrativo, descritivo, argumentativo, expositivo e injuntivo. Coerência e coesão textual. 2) Acentuação Tônica e Gráfica: Regras de acentuação gráfica: oxítonas, paroxítonas e proparoxítonas. Acentuação diferencial. 3) Análise Sintática: Termos essenciais da oração: sujeito e predicado. Termos integrantes da oração: complementos verbais (objeto direto e indireto), complemento nominal, agente da passiva. Termos acessórios da oração: adjunto adnominal, adjunto adverbial, aposto e vocativo. Orações coordenadas e subordinadas: substantivas, adjetivas e adverbiais. 4) Concordância Verbal e Nominal: Regras gerais de concordância verbal. Concordância nominal: regras de acordo com o gênero e número. Casos especiais de concordância. 5) Regência Verbal e Nominal: Regência verbal: complementos exigidos pelos verbos. Regência nominal: relações entre nomes e seus complementos. 6) Predicação Verbal: Tipos de predicado: nominal, verbal e verbo-nominal. Predicativo do sujeito e do objeto. 7) Crase: Regras de uso do acento indicativo de crase. Casos obrigatórios e facultativos. 8) Colocação Pronominal: Próclise, mesóclise e ênclise. Regras de colocação dos pronomes oblíquos átonos. 9) Pontuação Gráfica: Uso correto dos sinais de pontuação: ponto final, vírgula, ponto e vírgula, dois pontos, ponto de exclamação e ponto de interrogação. Emprego do travessão e das aspas. 10) Vícios de Linguagem: Ambiguidade, cacofonia, eco, barbarismo, solecismo, estrangeirismo, pleonasmo, redundância, arcaísmo, neologismo, entre outros. 11) Ortografia (Novo Acordo Ortográfico da Língua Portuguesa).",
+   "Conhecimentos Gerais": "1) Fundamentos e aspectos socioeconômicos, culturais, artísticos, históricos, políticos e geográficos do mundo, do Brasil, de Santa Catarina e do município. Atualidades nos assuntos atuais de diversas áreas, tais como: política, economia, sociedade, educação, esportes, tecnologia, segurança pública, saúde, justiça, relações internacionais, desenvolvimento sustentável, problemas e fenômenos ambientais, cidadania e direitos humanos do mundo, do Brasil, de Santa Catarina e do município. 2) Lei Orgânica do Município. 3) Estatuto dos Servidores Públicos do Município de Guaraciaba/SC."
+  }
+ }
+}

@@ -1,0 +1,201 @@
+{
+ "slug": "gloria-do-goita-pe-2026",
+ "pasta": "gloriaDoGoita2026",
+ "constante": "GLORIA_DO_GOITA",
+ "municipio": "Glória do Goitá",
+ "uf": "PE",
+ "ano": 2026,
+ "camara": false,
+ "banca": "Igeduc",
+ "dataProva": "2027-03-14",
+ "cadastroReserva": false,
+ "orgao": "Prefeitura Municipal de Glória do Goitá",
+ "numero": "Concurso Público nº 01/2026 (Guarda Municipal)",
+ "publicacao": "2026-12-02",
+ "regime": "Cargo efetivo (Lei Complementar Municipal nº 003/2023).",
+ "validade": "2 (dois) anos, prorrogável uma vez, por igual período.",
+ "links": [
+  {
+   "titulo": "Página do concurso no Igeduc",
+   "url": "https://igeduc.selecao.net.br/informacoes/187/"
+  }
+ ],
+ "nomeConcurso": "Concurso da Guarda Municipal de Glória do Goitá-PE 2026/27",
+ "cronograma": [
+  {
+   "inicio": "2026-12-02",
+   "texto": "Publicação do edital"
+  },
+  {
+   "inicio": "2026-12-02",
+   "fim": "2027-02-15",
+   "texto": "Inscrições (até 12h de 15/02)"
+  },
+  {
+   "inicio": "2027-02-15",
+   "texto": "Último dia para pagar a taxa"
+  },
+  {
+   "inicio": "2027-02-26",
+   "texto": "Cartão de confirmação com o local da prova"
+  },
+  {
+   "inicio": "2027-03-14",
+   "texto": "Prova objetiva (domingo)"
+  },
+  {
+   "inicio": "2027-03-15",
+   "fim": "2027-03-17",
+   "texto": "Recursos contra o gabarito preliminar"
+  },
+  {
+   "inicio": "2027-03-24",
+   "texto": "Gabarito definitivo e resultado preliminar"
+  },
+  {
+   "inicio": "2027-04-08",
+   "texto": "Resultado definitivo das provas objetivas"
+  },
+  {
+   "inicio": "2027-04-20",
+   "fim": "2027-04-27",
+   "texto": "Envio dos exames de saúde e dos documentos da investigação social"
+  },
+  {
+   "inicio": "2027-05-16",
+   "texto": "Teste de aptidão física"
+  },
+  {
+   "inicio": "2027-05-23",
+   "texto": "Avaliação psicológica"
+  },
+  {
+   "inicio": "2027-06-07",
+   "fim": "2027-08-07",
+   "texto": "Curso de formação"
+  },
+  {
+   "inicio": "2027-08-20",
+   "texto": "Resultado definitivo do concurso"
+  }
+ ],
+ "inscricoes": {
+  "inicio": "2026-12-02",
+  "fim": "2027-02-15"
+ },
+ "provas": [
+  {
+   "nivel": "medio",
+   "materias": [
+    {
+     "nome": "Língua Portuguesa",
+     "questoes": 5,
+     "valor": 1.5,
+     "total": 7.5
+    },
+    {
+     "nome": "Raciocínio Lógico",
+     "questoes": 5,
+     "valor": 1,
+     "total": 5
+    },
+    {
+     "nome": "Informática",
+     "questoes": 5,
+     "valor": 1.1,
+     "total": 5.5
+    },
+    {
+     "nome": "Conhecimentos Específicos: Legislação Extravagante",
+     "questoes": 20,
+     "valor": 2.5,
+     "total": 50.0
+    },
+    {
+     "nome": "Conhecimentos Específicos: Código Penal",
+     "questoes": 10,
+     "valor": 2.2,
+     "total": 22.0
+    },
+    {
+     "nome": "Conhecimentos Específicos: Direito Constitucional",
+     "questoes": 5,
+     "valor": 2,
+     "total": 10
+    }
+   ]
+  }
+ ],
+ "notaMinima": "50 dos 100 pontos da prova objetiva, sem zerar nenhuma disciplina (item 3.34.9).",
+ "retificacoes": [
+  {
+   "data": "2026-12-09",
+   "titulo": "Atualização do edital",
+   "resumo": "Ajustes pedidos pelo Tribunal de Contas de Pernambuco nos itens 3.27 e 11.5 e novos eventos no cronograma."
+  }
+ ],
+ "cargos": [
+  {
+   "codigo": 1,
+   "nome": "Guarda Municipal",
+   "nivel": "medio",
+   "vagas": 16,
+   "vagasTexto": "16 (10 ampla, 05 feminino, 01 PcD)",
+   "salario": "R$ 2.376,00",
+   "carga": "Plantão de 12x36h ou 24x72h",
+   "taxa": "R$ 160,00",
+   "requisitos": [
+    "Ensino médio completo.",
+    "Idade mínima de 18 anos.",
+    "CNH, no mínimo, nas categorias A e B.",
+    "Altura mínima de 1,60 m (homens) e 1,55 m (mulheres).",
+    "Aptidão física, mental e psicológica, idoneidade moral e demais requisitos do Anexo I do edital.",
+    "Aprovação em concurso público."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 14/03/2027, das 12h às 16h. 50 questões com 5 alternativas. Mínimo de 50 pontos, sem zerar nenhuma disciplina."
+    },
+    {
+     "nome": "Teste de aptidão física",
+     "carater": "eliminatório",
+     "detalhe": "Previsto para 16/05/2027."
+    },
+    {
+     "nome": "Avaliação psicológica",
+     "carater": "eliminatório",
+     "detalhe": "Prevista para 23/05/2027."
+    },
+    {
+     "nome": "Análise de exames de saúde",
+     "carater": "eliminatório",
+     "detalhe": "Envio de 20 a 27/04/2027."
+    },
+    {
+     "nome": "Investigação social",
+     "carater": "eliminatório",
+     "detalhe": "Envio dos documentos de 20 a 27/04/2027."
+    },
+    {
+     "nome": "Curso de formação",
+     "carater": "eliminatório",
+     "detalhe": "Previsto para 07/06 a 07/08/2027."
+    }
+   ],
+   "area": "social_juridico",
+   "profissoes": [
+    "guarda_municipal"
+   ],
+   "especificos": "Legislação Extravagante: 1. LEI Nº 7.716, DE 5 DE JANEIRO DE 1989 (Lei dos Crimes resultantes de Preconceito de Raça ou de Cor); 2. LEI Nº 8.069, DE 13 DE JULHO DE 1990 (Estatuto da Criança e do Adolescente, exclusivamente o Título VII - Dos Crimes e Das Infrações Administrativas); 3. LEI Nº 8.072, DE 25 DE JULHO DE 1990 (Lei dos Crimes Hediondos); 4. LEI Nº 9.455, DE 7 DE ABRIL DE 1997 (Lei de Tortura); 5. LEI Nº 9.605, DE 12 DE FEVEREIRO DE 1998 (Lei dos Crimes Ambientais); 6. LEI Nº 10.826, DE 22 DE DEZEMBRO DE 2003 (registro, posse e comercialização de armas de fogo e munição e Sistema Nacional de Armas – Sinarm); 7. LEI Nº 11.340, DE 7 DE AGOSTO DE 2006 (Lei Maria da Penha); 8. LEI Nº 11.343, DE 23 DE AGOSTO DE 2006 (Lei de Drogas); 9. LEI Nº 13.022, DE 8 DE AGOSTO DE 2014 (Estatuto Geral das Guardas Municipais); 10. LEI Nº 13.675, DE 11 DE JUNHO DE 2018 (SUSP); 11. LEI Nº 13.869, DE 5 DE SETEMBRO DE 2019 (Lei do Abuso de Autoridade) Código Penal: Decreto-Lei Nº 2.848, DE 7 DE DEZEMBRO DE 1940. Da Imputabilidade Penal. Da Periclitação da Vida e da Saúde. Das Lesões Corporais. Das Medidas de Segurança. Do Crime. Dos Crimes Contra a Administração Pública. Dos Crimes Contra a Dignidade Sexual. Dos Crimes Contra a Fé Pública. Dos Crimes Contra a Honra. Dos Crimes Contra a Liberdade Individual. Dos Crimes Contra a Paz Pública. Dos Crimes Contra a Propriedade Imaterial. Dos Crimes Contra a Vida. Dos Crimes Contra o Estado Democrático de Direito. Dos Crimes Contra o Patrimônio. Dos Crimes Contra o Sentimento Religioso e Contra o Respeito aos Mortos. Direito Constitucional: 1. Dos princípios fundamentais. 2. Direitos e garantias fundamentais: direitos e deveres individuais e coletivos; direito à vida, à liberdade, à igualdade, à segurança e à propriedade, direitos sociais, nacionalidade e direitos políticos; remédios constitucionais. 3. Organização do Estado: organização político-administrativa; repartição de competências; União, Estados Federados e Municípios; Administração Pública: disposições gerais; servidores públicos; dos militares dos Estados, do Distrito Federal e dos Territórios. 4. Organização dos Poderes: Poder Legislativo; Poder Executivo; Poder Judiciário. 5. Defesa do Estado e das instituições democráticas."
+  }
+ ],
+ "comuns": {
+  "medio": {
+   "Língua Portuguesa": "1. Compreensão e interpretação de textos. 2. Tipologias e gêneros Textuais. 3. Ortografia oficial. 4. Acentuação gráfica. 5. Emprego das classes de palavras. 6. Emprego do sinal indicativo de crase. 7. Sintaxe da oração e do período. 8. Mecanismos de coesão textual. 9. Pontuação. 10. Concordância nominal e verbal. 11. Regência nominal e verbal. 12. Colocação pronominal. 13. Significação das palavras. 14. Variação linguística.",
+   "Raciocínio Lógico": "1. Compreensão de estruturas lógicas: proposições e conectivos lógicos, quantificadores, falácias. 2. Lógica de argumentação: analogias, inferências, deduções, equivalência e implicação lógica, argumentos válidos e conclusões. 3. Diagramas lógicos. 4. Princípios da contagem, técnicas de contagem, princípio multiplicativo, permutações, arranjos, combinações e probabilidade.",
+   "Informática": "1. Conceito de internet e intranet. 2. Conceitos básicos e modos de utilização de tecnologias, ferramentas, aplicativos e procedimentos associados a internet/intranet. 3. Conceitos de proteção e segurança. 4. Procedimentos, aplicativos e dispositivos para armazenamento de dados e para realização de cópia de segurança (backup). 5.Conceitos de organização e gerenciamento de arquivos, pastas e programas, instalação de periféricos. 6. Ambientes operacionais: utilização básica do sistema operacional Windows (em português). 7. Utilização de ferramentas de texto, planilha e apresentação do pacote Microsoft Office em português (Word, Excel e PowerPoint)."
+  }
+ }
+}
