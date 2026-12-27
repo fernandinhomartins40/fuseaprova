@@ -253,7 +253,8 @@ function InscricaoOficial({ c }: { c: ConcursoPublicoResposta }) {
   if (!links.length) return null;
   const prazo = c.inscricoes;
   const aindaVaiAbrir = !!prazo && diaSP(new Date()) < prazo.inicio;
-  const aberta = !c.inscricoesEncerradas && !aindaVaiAbrir;
+  // Sem prazo (concurso suspenso, por exemplo) não há inscrição para fazer agora.
+  const aberta = !!prazo && !c.inscricoesEncerradas && !aindaVaiAbrir;
   return (
     <Cartao como="section">
       <h2 className={s.subtitulo}>Inscrição oficial</h2>
@@ -264,7 +265,7 @@ function InscricaoOficial({ c }: { c: ConcursoPublicoResposta }) {
             ? `As inscrições abrem em ${dataBR(prazo.inicio)} e vão até ${dataBR(prazo.fim)}.`
             : prazo
               ? `Inscrições abertas até ${dataBR(prazo.fim)}, no site da banca (${c.banca}).`
-              : `A inscrição é feita no site da banca (${c.banca}).`}
+              : `Sem período de inscrição definido no momento. Acompanhe o concurso no site da banca (${c.banca}).`}
       </p>
       <div className={s.linksInscricao}>
         {links.map((l) => (

@@ -511,6 +511,8 @@ ${paragrafo}`);
       'href',
       'https://exemplo.invalid/concurso/1',
     );
+    // Sem prazo de inscrição (suspenso), o botão não convida a se inscrever.
+    expect(within(inscricao).getByRole('link')).toHaveTextContent('Página oficial do concurso');
     await userEvent.type(screen.getByLabelText('Buscar cargo'), 'motor');
     expect(screen.getByText('Motorista')).toBeInTheDocument();
     expect(screen.queryByText('Enfermeiro')).not.toBeInTheDocument();
