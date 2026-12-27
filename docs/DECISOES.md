@@ -976,3 +976,11 @@ A Apostila Certa (R$ 97) aceita, além do Pix, o cartão em 1 a 3 parcelas sem j
 - `concursos` ganhou `cartao_centavos` e `cartao_parcelas`: preço cheio próprio no cartão e máximo de parcelas (até 10). Vazios, o cartão custa o mesmo que o Pix, em até 6x. Durante a promoção, o cartão acompanha o Pix.
 - Com preço maior no cartão, a tela não diz "sem juros".
 - A página inicial mostra o preço de Palmital, e não mais o geral. Os termos deixaram de dizer que o pagamento é só por Pix.
+
+## D98: Campina Grande-PB no ar, com revisão da profissão além da auditoria (27/12/2026, autorizado pelo dono)
+
+- Concurso `campina-grande-pb-2026` (Idecan, 80 cargos, 1.005 vagas, inscrições até 20/01/2027, provas em 20 e 21/02; Guarda e Trânsito em 28/02) com venda aberta. Preço pela D85: R$ 197 até 31/01/2027 e R$ 297 depois.
+- Entraram 6.629 questões da banca, 5.571 publicadas. A auditoria aprovou 56 cargos.
+- Destes, 11 ficaram desligados na revisão: os 8 de Músico, Técnico em Turismo, Intérprete de Libras e Zootecnista. Passavam só com questões administrativas ou de área vizinha; a banca quase não tem questão da profissão. Ficam 45 cargos abertos.
+- **Concurso novo:** depois da auditoria, conferir se a contagem "Profissão" é mesmo da profissão. Cargo ligado a `administrativo` ou a uma área vizinha por falta de opção passa sem merecer.
+- Autorais no estilo da banca podem abrir os cargos desligados.
