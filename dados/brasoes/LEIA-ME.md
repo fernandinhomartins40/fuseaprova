@@ -114,3 +114,4 @@ A licença continua a do arquivo de origem (tabelas acima). As versões de baixa
 | Arquivo | Município | Fonte | Licença |
 |---|---|---|---|
 | campina-grande-pb.png | Campina Grande-PB | Wikimedia Commons, "Campina Grande, PB - Brasão de Armas.svg" (autor: Município de Campina Grande), PNG de 960 px | Domínio público |
+| gramado-rs.png | Gramado-RS | Wikimedia Commons, "Brasao Gramado.png", reduzido para PNG de 960 px de altura; igual ao brasão do edital nº 01/2026 | Domínio público |

@@ -1,0 +1,866 @@
+{
+ "slug": "gramado-rs-2026",
+ "pasta": "gramado2026",
+ "constante": "GRAMADO",
+ "municipio": "Gramado",
+ "uf": "RS",
+ "ano": 2026,
+ "camara": false,
+ "banca": "Consulplan",
+ "dataProva": "2027-03-07",
+ "cadastroReserva": true,
+ "orgao": "Prefeitura Municipal de Gramado",
+ "numero": "Concurso Público, Edital nº 01/2026",
+ "publicacao": "2026-12-21",
+ "regime": "Estatutário (Regime Jurídico dos Servidores Públicos do Município de Gramado).",
+ "validade": "2 (dois) anos, contados da publicação da homologação, prorrogável uma única vez, por igual período.",
+ "links": [
+  {
+   "titulo": "Página do concurso no Instituto Consulplan",
+   "url": "https://www.institutoconsulplan.org.br/pref-gramado2026"
+  },
+  {
+   "titulo": "Edital nº 01/2026",
+   "url": "https://cdnsite.institutoconsulplan.org.br/concursos/1350/a02622b6e69f4c6295809e961614cdf6.pdf"
+  }
+ ],
+ "cronograma": [
+  {
+   "inicio": "2026-12-21",
+   "texto": "Publicação do edital"
+  },
+  {
+   "inicio": "2026-12-28",
+   "fim": "2027-01-28",
+   "texto": "Inscrições (das 16h de 28/12 às 16h de 28/01)"
+  },
+  {
+   "inicio": "2026-12-28",
+   "fim": "2026-12-30",
+   "texto": "Pedido de isenção da taxa (até as 16h de 30/12)"
+  },
+  {
+   "inicio": "2027-01-13",
+   "texto": "Resultado preliminar dos pedidos de isenção"
+  },
+  {
+   "inicio": "2027-01-27",
+   "texto": "Resultado definitivo dos pedidos de isenção"
+  },
+  {
+   "inicio": "2027-01-29",
+   "texto": "Último dia para pagar o boleto (reimpressão até as 20h) e para enviar os documentos de reserva de vagas e atendimento especial"
+  },
+  {
+   "inicio": "2027-02-26",
+   "texto": "Deferimento definitivo das inscrições"
+  },
+  {
+   "inicio": "2027-03-01",
+   "texto": "Locais de prova"
+  },
+  {
+   "inicio": "2027-03-07",
+   "texto": "Provas objetivas e discursivas (domingo): manhã ou tarde, conforme o cargo"
+  },
+  {
+   "inicio": "2027-03-08",
+   "texto": "Gabaritos preliminares"
+  }
+ ],
+ "inscricoes": {
+  "inicio": "2026-12-28",
+  "fim": "2027-01-28"
+ },
+ "provas": [
+  {
+   "nivel": "medio",
+   "materias": [
+    {
+     "nome": "Língua Portuguesa",
+     "questoes": 10,
+     "valor": 1,
+     "total": 10
+    },
+    {
+     "nome": "Raciocínio Lógico-Matemático",
+     "questoes": 5,
+     "valor": 1,
+     "total": 5
+    },
+    {
+     "nome": "Informática",
+     "questoes": 5,
+     "valor": 1,
+     "total": 5
+    },
+    {
+     "nome": "Legislação Educacional e Tópicos Especiais",
+     "questoes": 10,
+     "valor": 2,
+     "total": 20
+    },
+    {
+     "nome": "Conhecimentos Específicos (do Cargo)",
+     "questoes": 10,
+     "valor": 2,
+     "total": 20
+    }
+   ]
+  },
+  {
+   "nivel": "superior",
+   "materias": [
+    {
+     "nome": "Língua Portuguesa",
+     "questoes": 10,
+     "valor": 1,
+     "total": 10
+    },
+    {
+     "nome": "Raciocínio Lógico-Matemático",
+     "questoes": 5,
+     "valor": 1,
+     "total": 5
+    },
+    {
+     "nome": "Legislação Educacional e Tópicos Especiais",
+     "questoes": 5,
+     "valor": 1,
+     "total": 5
+    },
+    {
+     "nome": "Conhecimentos Específicos (Didático-Pedagógicos)",
+     "questoes": 10,
+     "valor": 2,
+     "total": 20
+    },
+    {
+     "nome": "Conhecimentos Específicos (do Cargo)",
+     "questoes": 10,
+     "valor": 2,
+     "total": 20
+    }
+   ]
+  }
+ ],
+ "notaMinima": "No mínimo 60% do total de pontos da prova objetiva (item 5.1.4). No nível superior, também 50% da prova discursiva (item 5.2.5).",
+ "retificacoes": [],
+ "cargos": [
+  {
+   "codigo": 1,
+   "nome": "Orientador Educacional",
+   "nivel": "superior",
+   "vagas": 6,
+   "vagasTexto": "06 + CR (4 ampla, 1 PcD, 1 pretos e pardos)",
+   "salario": "R$ 6.458,06",
+   "carga": "40h semanais",
+   "taxa": "R$ 190,00",
+   "requisitos": [
+    "Licenciatura Plena em Pedagogia com habilitação em Orientação Educacional OU Diploma de Licenciatura em qualquer área afim da educação, acrescido de Pós-Graduação (Especialização, Mestrado ou Doutorado), especificamente na área de Orientação Educacional com carga horária mínima de 360h."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 07/03/2027, de manhã (portões fecham às 8h)"
+    },
+    {
+     "nome": "Prova discursiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Uma dissertação de 20 a 30 linhas, no mesmo dia da prova objetiva; vale 20 pontos, com mínimo de 50%."
+    },
+    {
+     "nome": "Avaliação de títulos",
+     "carater": "classificatório",
+     "detalhe": "Até 5 pontos (item 7 do edital)."
+    },
+    {
+     "nome": "Avaliação psicológica",
+     "carater": "eliminatório",
+     "detalhe": "Em Gramado, em data de convocação futura (item 8 do edital)."
+    }
+   ],
+   "area": "educacao",
+   "profissoes": [
+    "gestao_escolar"
+   ],
+   "especificos": "Orientação Educacional: histórico, concepções, fundamentos legais e campo de atuação. O orientador educacional na gestão escolar e no trabalho coletivo da escola. Projeto Político-Pedagógico, Regimento Escolar e Conselho de Classe. Desenvolvimento humano na infância e na adolescência: aspectos cognitivos, afetivos, sociais e morais (Piaget, Vygotsky, Wallon, Erikson e Kohlberg). Teorias da aprendizagem. Dificuldades e transtornos de aprendizagem e do comportamento: identificação, acompanhamento e encaminhamentos. Competências socioemocionais e Projeto de Vida na BNCC. Mediação de conflitos, cultura de paz, práticas restaurativas e comunicação não violenta. Prevenção e enfrentamento do bullying, do cyberbullying e de outras formas de violência na escola. Uso de tecnologias e redes sociais por crianças e adolescentes; educação midiática. Frequência, infrequência e evasão escolar: Busca Ativa Escolar e Ficha de Comunicação do Aluno Infrequente (FICAI). Relação escola-família-comunidade; visitas domiciliares. Rede de proteção à criança e ao adolescente: Conselho Tutelar, CRAS, CREAS, saúde e assistência social. Escuta especializada e depoimento especial (Lei nº 13.431/2017). Educação inclusiva e articulação com o Atendimento Educacional Especializado. Orientação profissional e o mundo do trabalho. Diversidade, educação para as relações étnico-raciais e direitos humanos. Atendimento individual e em grupo: entrevista, observação e dinâmicas de grupo. Indicadores educacionais (aprovação, reprovação, abandono e distorção idade-ano) e avaliação institucional. Registros, relatórios, dossiês de acompanhamento e ética profissional."
+  },
+  {
+   "codigo": 2,
+   "nome": "Professor de Artes",
+   "nivel": "superior",
+   "vagas": 2,
+   "vagasTexto": "02 + CR",
+   "salario": "R$ 4.036,31",
+   "carga": "25h semanais",
+   "taxa": "R$ 190,00",
+   "requisitos": [
+    "Licenciatura Plena em Artes, Educação Artística, Artes Visuais, Música, Teatro, Artes Cênicas ou Dança."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 07/03/2027, de manhã (portões fecham às 8h)"
+    },
+    {
+     "nome": "Prova discursiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Uma dissertação de 20 a 30 linhas, no mesmo dia da prova objetiva; vale 20 pontos, com mínimo de 50%."
+    },
+    {
+     "nome": "Avaliação de títulos",
+     "carater": "classificatório",
+     "detalhe": "Até 5 pontos (item 7 do edital)."
+    },
+    {
+     "nome": "Avaliação psicológica",
+     "carater": "eliminatório",
+     "detalhe": "Em Gramado, em data de convocação futura (item 8 do edital)."
+    }
+   ],
+   "area": "educacao",
+   "profissoes": [
+    "professor"
+   ],
+   "especificos": "Arte: origens, funções, conceitos, definições e significados. O ensino da Arte no Brasil: história e novos pressupostos. História da Arte Mundial e Brasileira desde a pré-história até os dias atuais, movimentos artísticos; originalidade e continuidade. Elementos formais das Artes Visuais; da Dança; da Música e do Teatro. Metodologias e procedimentos pedagógicos, recursos materiais e objetivos do ensino do teatro na escola. Aplicação de tecnologias modernas na produção artística. Arte Educação e educação estética. Arte, Comunicação e Cultura. Perspectiva Decolonial no ensino de Arte. Arte indígena brasileira. Arte Africana e afro-brasileira. Manifestações artístico-culturais populares. As linguagens artísticas na atualidade. Materialidade e imaterialidade nas Artes. Aspectos estéticos, político-sociais das Artes. Fundamento e tendências pedagógicas do ensino de Arte no Brasil. Procedimentos pedagógicos em Artes Visuais, Dança, Música e Teatro: conteúdos, métodos e avaliação. Abordagens metodológicas do ensino da arte: Contextualização, reflexão e fazer artístico. Temas contemporâneos transversais (TCTs). Parâmetros Curriculares Nacionais: Arte (PCNs). Base Nacional Comum Curricular (BNCC). Arte como expressão. Arte como linguagem e arte como área de conhecimento. Arte e cultura no Rio Grande do Sul: manifestações artísticas e culturais da tradição gaúcha, das imigrações e da Serra Gaúcha."
+  },
+  {
+   "codigo": 3,
+   "nome": "Professor de Atendimento Educacional Especializado (AEE)",
+   "nivel": "superior",
+   "vagas": 8,
+   "vagasTexto": "08 + CR (6 ampla, 1 PcD, 1 pretos e pardos)",
+   "salario": "R$ 6.458,06",
+   "carga": "40h semanais",
+   "taxa": "R$ 190,00",
+   "requisitos": [
+    "Licenciatura Plena em Educação Especial OU Licenciatura Plena em outra área da Educação, acrescido de Certificado de Pós-Graduação (Especialização, Mestrado ou Doutorado) em Educação Especial ou Atendimento Educacional Especializado, com carga horária mínima de 360 horas."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 07/03/2027, à tarde (portões fecham às 14h30)"
+    },
+    {
+     "nome": "Prova discursiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Uma dissertação de 20 a 30 linhas, no mesmo dia da prova objetiva; vale 20 pontos, com mínimo de 50%."
+    },
+    {
+     "nome": "Avaliação de títulos",
+     "carater": "classificatório",
+     "detalhe": "Até 5 pontos (item 7 do edital)."
+    },
+    {
+     "nome": "Avaliação psicológica",
+     "carater": "eliminatório",
+     "detalhe": "Em Gramado, em data de convocação futura (item 8 do edital)."
+    }
+   ],
+   "area": "educacao",
+   "profissoes": [
+    "professor"
+   ],
+   "especificos": "Educação Especial na perspectiva da educação inclusiva: histórico, concepções e marcos legais e políticos. Política Nacional de Educação Especial na Perspectiva da Educação Inclusiva (MEC/2008). Decreto nº 12.686/2025 (Política Nacional de Educação Especial Inclusiva), com as alterações do Decreto nº 12.773/2025. Resolução CNE/CEB nº 4/2009 (Diretrizes Operacionais para o Atendimento Educacional Especializado na Educação Básica). Convenção sobre os Direitos das Pessoas com Deficiência (Decreto nº 6.949/2009). Lei nº 13.146/2015, Lei nº 12.764/2012 e Lei nº 14.254/2021. Público da Educação Especial: deficiências física, intelectual, auditiva, visual, surdocegueira e múltipla, Transtorno do Espectro Autista e altas habilidades/superdotação — características, barreiras e estratégias pedagógicas. Atendimento Educacional Especializado: objetivos, organização, caráter complementar e suplementar e sala de recursos multifuncionais. Estudo de caso, avaliação pedagógica e elaboração do Plano de Atendimento Educacional Especializado (PAEE). Ensino colaborativo e articulação com o professor da sala comum. Desenho Universal para a Aprendizagem (DUA), flexibilização e adequação curricular. Tecnologia assistiva e recursos de acessibilidade. Comunicação alternativa e aumentativa. Sistema Braille, Soroban, orientação e mobilidade. Libras e educação bilíngue de surdos (Lei nº 10.436/2002 e Decreto nº 5.626/2005). Enriquecimento curricular para altas habilidades/superdotação. Funções executivas, desenvolvimento cognitivo e aprendizagem. O profissional de apoio escolar: atribuições e orientação. Transições entre etapas e turmas. Relação com as famílias e trabalho intersetorial com saúde e assistência social. Registro, acompanhamento e relatórios pedagógicos."
+  },
+  {
+   "codigo": 4,
+   "nome": "Professor de Ciências",
+   "nivel": "superior",
+   "vagas": 2,
+   "vagasTexto": "02 + CR",
+   "salario": "R$ 4.036,31",
+   "carga": "25h semanais",
+   "taxa": "R$ 190,00",
+   "requisitos": [
+    "Licenciatura Plena em Ciências Biológicas."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 07/03/2027, à tarde (portões fecham às 14h30)"
+    },
+    {
+     "nome": "Prova discursiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Uma dissertação de 20 a 30 linhas, no mesmo dia da prova objetiva; vale 20 pontos, com mínimo de 50%."
+    },
+    {
+     "nome": "Avaliação de títulos",
+     "carater": "classificatório",
+     "detalhe": "Até 5 pontos (item 7 do edital)."
+    },
+    {
+     "nome": "Avaliação psicológica",
+     "carater": "eliminatório",
+     "detalhe": "Em Gramado, em data de convocação futura (item 8 do edital)."
+    }
+   ],
+   "area": "educacao",
+   "profissoes": [
+    "professor"
+   ],
+   "especificos": "Seres vivos: características gerais; semelhanças e diferenças. Constituição dos seres vivos: níveis de organização; células; tecidos; órgãos e, sistemas. Grandes grupos vegetais e animais: classificação; características básicas dos grandes reinos; e, representantes. Componentes de um ecossistema: cadeias e teias alimentares. Funções do organismo humano: nutrição (digestão; respiração; circulação; e, excreção); relação (locomoção e percepção sensorial; e, coordenação nervosa e hormonal); reprodução (reprodução vegetal e animal; e, reprodução humana -anatomia e fisiologia do aparelho reprodutor humano; gametogênese; gravidez e parto). Embriogênese. Puericultura. Controle da reprodução. Infecções Sexualmente Transmissíveis (IST). Drogas. Preservação da saúde: defesas do organismo: imunização. Doenças adquiridas não transmissíveis e doenças adquiridas e transmissíveis. Meios de preservação da saúde. Saneamento básico. Evolução: origem da vida; teoria e evidências da evolução; e, mecanismos de especiação. Matéria e energia: diversidade de materiais; propriedades da matéria; estados físicos da matéria e mudanças de estado; substâncias puras simples e compostas; misturas homogêneas e heterogêneas; métodos de separação. Estrutura atômica da matéria: constituição atômica da matéria; natureza elétrica da matéria; prótons e elétrons; elemento químico; formação de íons. Noções de física: mecânica - cinemática: movimento e causas; referencial; trajetória; posição; velocidade; e, aceleração. Movimento retilíneo uniforme. Movimento variado. Queda livre. Estatística e dinâmica: Leis de Newton; conservação de energia (trabalho de uma força constante; potência; trabalho e energia cinética; energia potencial gravitacional; energia potencial elástica; e, conservação da energia); e, gravitação universal. Construção da estrutura geral da área que favoreça a aprendizagem significativa do conhecimento historicamente acumulado. Formação da concepção de ciência; relações com tecnologia e sociedade. Relação de ensino-aprendizagem como relação entre sujeitos que estão envolvidos na construção de uma compreensão de fenômenos naturais e suas transformações; formação de atitudes; e, valores humanos. Procedimentos fundamentais que permitem investigação; comunicação; e, debate de fatos e ideias. Observação; experimentação; comparação; estabelecimento de relações entre fatos ou fenômenos e ideias; leitura e escrita de textos informativos. Organização de informações por meio de desenhos; tabelas; gráficos; esquemas e textos. Proposição de suposições. Confronto entre suposições. Confronto entre suposições e dados obtidos por investigação. Proposição e solução de problemas: procedimentos que possibilitam aprendizagem. Ensino de ciências: novas tecnologias da informação e comunicação. Parâmetros Curriculares Nacionais (PCN): competências e habilidades. Procedimentos didático-pedagógicos em ciências: conteúdos; métodos; e, avaliação."
+  },
+  {
+   "codigo": 5,
+   "nome": "Professor de Educação Física",
+   "nivel": "superior",
+   "vagas": 2,
+   "vagasTexto": "02 + CR",
+   "salario": "R$ 4.036,31",
+   "carga": "25h semanais",
+   "taxa": "R$ 190,00",
+   "requisitos": [
+    "Licenciatura Plena em Educação Física e registro no Conselho Regional de Educação Física."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 07/03/2027, à tarde (portões fecham às 14h30)"
+    },
+    {
+     "nome": "Prova discursiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Uma dissertação de 20 a 30 linhas, no mesmo dia da prova objetiva; vale 20 pontos, com mínimo de 50%."
+    },
+    {
+     "nome": "Avaliação de títulos",
+     "carater": "classificatório",
+     "detalhe": "Até 5 pontos (item 7 do edital)."
+    },
+    {
+     "nome": "Avaliação psicológica",
+     "carater": "eliminatório",
+     "detalhe": "Em Gramado, em data de convocação futura (item 8 do edital)."
+    }
+   ],
+   "area": "educacao",
+   "profissoes": [
+    "educacao_fisica"
+   ],
+   "especificos": "Legislação: Lei nº 9394/1996 - Base Nacional Curricular Comum - Educação Física, Parâmetros Curriculares Nacionais (PCN) - Educação Física, História da Educação Física Escolar; Métodos de Ensino e Sequência didática em Educação Física Escolar; Conceitos sobre a Cultura Corporal do Movimento; Iniciação Esportiva: Pedagogia do Esporte - o ensino de jogos coletivos para crianças; Jogos Cooperativos; Ensino das Lutas no Contexto Escolar; O Ensino da Ginástica no contexto escolar; O Ensino da Dança no contexto Escolar; Avaliação em Educação Física Escolar; Desenvolvimento Motor e Crescimento Humano; Educação Física Escolar Inclusiva e Educação Física Adaptada - diferenciação entre as duas propostas; Noções Básicas de Anatomia e Fisiologia e Noções Básicas de Primeiros Socorros; Organização de Eventos Esportivos: Festivais, Torneios e Campeonatos; Moralidade Infantil."
+  },
+  {
+   "codigo": 6,
+   "nome": "Professor de Educação Infantil",
+   "nivel": "superior",
+   "vagas": 30,
+   "vagasTexto": "30 + CR (24 ampla, 3 PcD, 3 pretos e pardos)",
+   "salario": "R$ 5.166,27",
+   "carga": "32h semanais",
+   "taxa": "R$ 190,00",
+   "requisitos": [
+    "Licenciatura Plena em Pedagogia ou Licenciatura Plena em outra área da Educação acrescida de habilitação específica para Educação Infantil."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 07/03/2027, de manhã (portões fecham às 8h)"
+    },
+    {
+     "nome": "Prova discursiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Uma dissertação de 20 a 30 linhas, no mesmo dia da prova objetiva; vale 20 pontos, com mínimo de 50%."
+    },
+    {
+     "nome": "Avaliação de títulos",
+     "carater": "classificatório",
+     "detalhe": "Até 5 pontos (item 7 do edital)."
+    },
+    {
+     "nome": "Avaliação psicológica",
+     "carater": "eliminatório",
+     "detalhe": "Em Gramado, em data de convocação futura (item 8 do edital)."
+    }
+   ],
+   "area": "educacao",
+   "profissoes": [
+    "professor"
+   ],
+   "especificos": "Parâmetros Curriculares Nacionais (PCN). Base Nacional Comum Curricular (BNCC). Referencial Curricular Nacional para a Educação Infantil (RCNEI). Direito à educação: legislação educacional brasileira. Bases legais e a oferta da educação infantil no país. História da educação infantil. Criança e infância: conceito de infância; tipos de famílias; e, suas historicidades. Visão histórica e crítica: principais concepções de infância; criança; e, educação infantil na contemporaneidade. Profissão docente: centralidade na educação de crianças pequenas em espaços coletivos de creche e pré-escola. Infância e práticas cotidianas: contribuição da psicologia; sociologia; e, antropologia. Conhecimentos da prática de ensino: processo e conteúdo de ensino-aprendizagem; organização do tempo e do espaço; atividades; conhecimento, avaliação e cotidiano escolar; e, projetos de trabalho. O cuidar e o educar. Organização de atividades diárias: sono; alimentação; higiene; primeiros-socorros; e, cuidados essenciais. Concepções de ludicidade: jogo; brinquedo; brincadeira; interações; e, linguagem no processo de aprendizagem e desenvolvimento da criança. Desenvolvimento da escrita; audição e leitura; métodos, técnicas; habilidades; e, instrumentos. Linguagem verbal e não verbal; aquisição da linguagem; relações entre escrita e oralidade. A criança e a sociedade letrada."
+  },
+  {
+   "codigo": 7,
+   "nome": "Professor de Espanhol",
+   "nivel": "superior",
+   "vagas": null,
+   "vagasTexto": "CR",
+   "salario": "R$ 4.036,31",
+   "carga": "25h semanais",
+   "taxa": "R$ 190,00",
+   "requisitos": [
+    "Diploma de curso superior acompanhado de certificado de curso de Licenciatura, Segunda Licenciatura ou Formação Pedagógica (R2) com habilitação específica para docência na Língua Espanhola, devidamente registrado."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 07/03/2027, de manhã (portões fecham às 8h)"
+    },
+    {
+     "nome": "Prova discursiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Uma dissertação de 20 a 30 linhas, no mesmo dia da prova objetiva; vale 20 pontos, com mínimo de 50%."
+    },
+    {
+     "nome": "Avaliação de títulos",
+     "carater": "classificatório",
+     "detalhe": "Até 5 pontos (item 7 do edital)."
+    },
+    {
+     "nome": "Avaliação psicológica",
+     "carater": "eliminatório",
+     "detalhe": "Em Gramado, em data de convocação futura (item 8 do edital)."
+    }
+   ],
+   "area": "educacao",
+   "profissoes": [
+    "professor"
+   ],
+   "especificos": "Compreensão e interpretação de textos de diferentes gêneros discursivos. Estratégias de leitura. Gramática da língua espanhola: ortografia e acentuação; artigos; substantivos e adjetivos (gênero e número); pronomes pessoais, possessivos, demonstrativos, indefinidos, relativos e interrogativos; numerais; verbos regulares e irregulares nos modos indicativo, subjuntivo e imperativo, em tempos simples e compostos; perífrases verbais; advérbios; preposições; conjunções; apócope; colocação pronominal. Heterogenéricos, heterossemânticos e heterotônicos. Falsos cognatos e expressões idiomáticas. Variação linguística e diversidade cultural do mundo hispânico. Ensino de língua espanhola: conceitos linguísticos; abordagens e metodologias (abordagem comunicativa, ensino por tarefas, sequências didáticas); competência comunicativa e intercultural; ensino da compreensão e da produção oral e escrita; o espanhol no contexto do Mercosul e as relações com os países vizinhos; uso de tecnologias digitais; planejamento, metodologia e avaliação da aprendizagem; documentos curriculares (BNCC e Referencial Curricular Gaúcho)."
+  },
+  {
+   "codigo": 8,
+   "nome": "Professor de Geografia",
+   "nivel": "superior",
+   "vagas": 2,
+   "vagasTexto": "02 + CR",
+   "salario": "R$ 4.036,31",
+   "carga": "25h semanais",
+   "taxa": "R$ 190,00",
+   "requisitos": [
+    "Licenciatura Plena em Geografia."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 07/03/2027, à tarde (portões fecham às 14h30)"
+    },
+    {
+     "nome": "Prova discursiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Uma dissertação de 20 a 30 linhas, no mesmo dia da prova objetiva; vale 20 pontos, com mínimo de 50%."
+    },
+    {
+     "nome": "Avaliação de títulos",
+     "carater": "classificatório",
+     "detalhe": "Até 5 pontos (item 7 do edital)."
+    },
+    {
+     "nome": "Avaliação psicológica",
+     "carater": "eliminatório",
+     "detalhe": "Em Gramado, em data de convocação futura (item 8 do edital)."
+    }
+   ],
+   "area": "educacao",
+   "profissoes": [
+    "professor"
+   ],
+   "especificos": "Introdução aos estudos geográficos. Ciência geográfica: objeto e evolução. Escola determinista; possibilista; quantitativa; crítica; e, cultural. Conceitos-chave: espaço; lugar; paisagem; território; região; redes. Escalas em geografia. Organização do espaço geográfico: sociedade e natureza. Geografia: formação do cidadão e construção de uma sociedade democrática. Cartografia: fuso horário; curvas de nível. Projeções. Mapa e gráfico: construção; interpretação; comparação; e, análise. Técnicas cartográficas. Coordenadas geográficas. Mapas e visões de mundo. Movimentos da Terra. Estações do ano: solstício e equinócio. Meio ambiente físico. Climatologia e meteorologia: elementos; fatores; classificação; e, relação com as atividades socioeconômicas. Clima urbano; tempo e clima. Climas do mundo e do Brasil. Geomorfologia: relevo; agentes formadores e modificadores; classificação; relevo brasileiro. Processos geomorfológicos e formas de relevo. Hidrografia: apresentação; distribuição; e, aproveitamento das diversas formas de água na Terra. Rede hidrográfica brasileira: bacias e aproveitamento. Biogeografia: biomas do mundo e do Brasil. Domínios de paisagens; fatores que influenciam na vegetação; exploração econômica; vegetação brasileira. Geologia. Planeta Terra: estrutura e dinâmica interna e externa; tectônica global e ocorrência de recursos minerais; estrutura geológica brasileira. Pedologia: formação; tipos; e, solos do Brasil. Geografia rural. Fatores geoecológicos que interferem na organização do espaço rural: clima, relevo e solos. Fatores jurídicos e sociais que interferem na organização do espaço rural: estrutura agrária; estrutura fundiária; e, relações de trabalho. Fatores econômicos que interferem na organização do espaço rural: crédito; comercialização; e, transporte. Economia rural e organização regional. Organização do espaço rural brasileiro. Crescimento econômico e desigualdades. Agricultura e meio ambiente: sustentabilidade x produtividade. Diversidade na organização do espaço rural. Modernização da agricultura: complexos agroindustriais; expansão da fronteira agrícola no Brasil; e, modelo agroexportador brasileiro. Agricultura; extrativismo; e, pecuária. Conceitos básicos: agricultura de subsistência; comercial; e; industrial; meios de produção. Evolução da agricultura; mercados de produção agrícola. Geografia da população: crescimento da população e qualidade de vida: indicadores; teorias demográficas; estrutura etária; estrutura por sexo; população economicamente ativa; etnias; mobilidade da população; política demográfica; distribuição da população; população brasileira. Contrastes populacionais no espaço mundial: distribuição espacial da população; no crescimento demográfico; e, distribuição de renda. Contraste norte-sul: desenvolvidos e subdesenvolvidos; estrutura da população em países ricos e pobres; políticas de controle de natalidade; indicadores socioeconômicos; desemprego e subemprego; consumo; e, religião. Geografia urbana: processo de urbanização da humanidade; cidade no espaço geográfico; posição, função; hierarquia; e, urbana; relações interurbanas; processo de metropolização; problemas ambientais urbanos. Processo de urbanização: países desenvolvidos e subdesenvolvidos; exclusão social; e, relação campo-cidade. Geografia da indústria: distribuição espacial das indústrias e fatores de localização; bens de produção industrial; composição setorial da indústria; tipos de indústrias; e, diferentes formas de industrialização no mundo. Divisão internacional do trabalho e industrialização. Geopolítica: regionalização do espaço mundial; sistemas socioeconômicos; velha e nova ordem mundial; relações internacionais; organizações político-territoriais; e, focos de tensão no mundo atual. Blocos econômicos de poder; conflito centro-periferia. Questão ambiental no mundo. Administração de áreas comuns (Antártica e oceanos) e interesses comuns (paz; segurança; desenvolvimento; e, meio ambiente); crises econômicas e sociais em países periféricos. Geografia do Brasil: Brasil no contexto da globalização. Processos de industrialização e urbanização. Papel do Estado e do capital estrangeiro; concentração espacial e financeira da atividade industrial. Fontes de energia. Redes urbanas e processo de metropolização. Espaço agrário: modernização brasileira e alterações na produção agrícola; estrutura fundiária; e, relações de trabalho. Dinâmica das fronteiras agrícolas. Transportes; fluxos; e, organização do espaço. Densidade das redes rodoviária e ferroviária. Política rodoviarista: transportes e integração nacional. População: crescimento demográfico; distribuição; estrutura; e, migrações internas. Espaço natural brasileiro: estrutura geológica e as riquezas minerais. Relevo e a ocupação humana. Paisagens naturais do Brasil. Modernização do país e o impacto sobre o meio ambiente. Contrastes e divisões regionais do Brasil. Políticas territoriais brasileiras. Ensino de geografia: novas tecnologias da informação e comunicação. Parâmetros Curriculares Nacionais (PCN): competências e habilidades. Procedimentos didático-pedagógicos em geografia: conteúdos; métodos; e, avaliação. Geografia do Rio Grande do Sul: relevo, clima, vegetação e hidrografia; aspectos populacionais e econômicos. Município de Gramado e Região das Hortênsias/Serra Gaúcha: aspectos geográficos, econômicos e turísticos."
+  },
+  {
+   "codigo": 9,
+   "nome": "Professor de História",
+   "nivel": "superior",
+   "vagas": 1,
+   "vagasTexto": "01 + CR",
+   "salario": "R$ 4.036,31",
+   "carga": "25h semanais",
+   "taxa": "R$ 190,00",
+   "requisitos": [
+    "Licenciatura Plena em História."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 07/03/2027, de manhã (portões fecham às 8h)"
+    },
+    {
+     "nome": "Prova discursiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Uma dissertação de 20 a 30 linhas, no mesmo dia da prova objetiva; vale 20 pontos, com mínimo de 50%."
+    },
+    {
+     "nome": "Avaliação de títulos",
+     "carater": "classificatório",
+     "detalhe": "Até 5 pontos (item 7 do edital)."
+    },
+    {
+     "nome": "Avaliação psicológica",
+     "carater": "eliminatório",
+     "detalhe": "Em Gramado, em data de convocação futura (item 8 do edital)."
+    }
+   ],
+   "area": "educacao",
+   "profissoes": [
+    "professor"
+   ],
+   "especificos": "Aspectos metodológicos; dinâmica historiográfica e sua influência no ensino da história. História como conhecimento humano. Concepções do pensamento histórico. Currículo: cultura; gênero; direitos humanos; meio ambiente; história local; e, diversidade étnico-racial no ensino de história. Formação do espaço social brasileiro e apropriação da terra. Apropriação da América pelos europeus; formação da sociedade brasileira; organização administrativa; organização econômica; formas de trabalho; sociedade colonial; expansão territorial e descobertas das minas. Influência de ideologias literais na história do Brasil e movimentos político-sociais no final do século XVIII. Transformações ocorridas na Europa no início do século XIX. Vinda da Corte portuguesa para o Brasil. Formação do espaço social brasileiro independente: colonização da América - sistemas coloniais e mercantilismo; movimentos da independência; organização do Estado brasileiro; movimentos populares; agitações político-sociais nas províncias; mudanças no panorama mundial; e, transformações socioeconômicas no Brasil. O Brasil no século XX. Segunda República e a crise mundial: uma experiência democrática no Brasil - deposição de Vargas e Era JK; Golpe de 1964; e, abertura democrática. Estado nacional brasileiro na América Latina. Estado brasileiro atual; Estados Nacionais na América Latina (semelhanças e diferenças); formação dos Estados nacionais liberais nos séculos XVIII e XIX nas Américas. Modernização dos Estados Republicanos na América Latina - Brasil; Argentina; México; Paraguai; Uruguai; e, Chile. Crise dos Estados republicanos na América Latina e suas manifestações. Novas relações econômicas e políticas - Globalização e Mercosul. Manifestações culturais na América Latina: ontem e hoje. Construção do Brasil contemporâneo na ordem internacional: transição do Feudalismo para o Capitalismo; potências europeias; e, disputa pelas regiões produtoras de matéria-prima; consolidação do Capitalismo monopolista nos EUA e crise mundial do liberalismo; e, conflitos entre as grandes potências. Consolidação do Capitalismo monopolista no Brasil; governos militares na América; e, processo de redemocratização desenvolvimento brasileiro na atualidade. Brasil no contexto do mundo atual. Questões relacionadas ao processo de ensino-aprendizagem. Novas abordagens teóricas e metodológicas no ensino de história. Ensino de história: novas tecnologias da informação e comunicação. Parâmetros Curriculares Nacionais (PCN): competências e habilidades. Procedimentos didático-pedagógicos em história: conteúdos; métodos; e, avaliação. História do Rio Grande do Sul: povos indígenas e Missões Jesuíticas; ocupação luso-espanhola e formação do território; Revolução Farroupilha; imigração alemã e italiana; Revolução Federalista; o Rio Grande do Sul na República. História de Gramado: formação, colonização e desenvolvimento turístico."
+  },
+  {
+   "codigo": 10,
+   "nome": "Professor de Inglês",
+   "nivel": "superior",
+   "vagas": 6,
+   "vagasTexto": "06 + CR (4 ampla, 1 PcD, 1 pretos e pardos)",
+   "salario": "R$ 4.036,31",
+   "carga": "25h semanais",
+   "taxa": "R$ 190,00",
+   "requisitos": [
+    "Diploma de curso superior acompanhado de certificado de curso de Licenciatura, Segunda Licenciatura ou Formação Pedagógica (R2) com habilitação específica para docência na Língua Inglesa, devidamente registrado."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 07/03/2027, de manhã (portões fecham às 8h)"
+    },
+    {
+     "nome": "Prova discursiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Uma dissertação de 20 a 30 linhas, no mesmo dia da prova objetiva; vale 20 pontos, com mínimo de 50%."
+    },
+    {
+     "nome": "Avaliação de títulos",
+     "carater": "classificatório",
+     "detalhe": "Até 5 pontos (item 7 do edital)."
+    },
+    {
+     "nome": "Avaliação psicológica",
+     "carater": "eliminatório",
+     "detalhe": "Em Gramado, em data de convocação futura (item 8 do edital)."
+    }
+   ],
+   "area": "educacao",
+   "profissoes": [
+    "professor"
+   ],
+   "especificos": "Língua Inglesa: leitura e compreensão de diversos gêneros textuais. Tendências pedagógicas: abordagem da linguagem sob novos enfoques. Linguagem e discurso: concepções teórico-metodológicas do ensino de inglês. Letramento e gêneros discursivos. Produção textual no processo de ensino-aprendizagem. Aspectos morfossintáticos e discursivos. Pluralidade cultural e variação linguística no contexto latinoamericano. Uso e domínio das estratégias de leitura (skimming; scanning; prediction; dentre outras): compreensão geral do texto. Reconhecimento de informações específicas. Inferência e predição. Palavras cognatas e falsos cognatos. Vocabulário: domínio de vocabulário compatível com a interpretação de texto dentro do conteúdo exigido. Aspectos linguísticos e gramaticais: conhecimento dos tempos e modos verbais. Verb to be. Regular-Irregular verbs (simple present and simple past). Present and past continuous. Present and past perfect. Present perfect continuous. Future tense: will; Going to - nas diversas formas (afirmativa; negativa; e, interrogativa). Imperative. Modals: can, could, should, must, have, may. Passive voice. Uso de preposições e conjunções. Formação e classe de palavras. Pronomes: personal pronouns (object pronouns e subject pronouns). Possessive pronouns. Possessive adjectives. Relative clauses: who-that-whichwhose-whom-where. Comparatives and superlatives Possessive case. Relação entre língua; cultura; e, sociedade. Tratamento da produção escrita como processo (revisão; correção; e, reescrita). Compreensão de textos de autores modernos e contemporâneos. Políticas linguísticas do ensino de inglês na escola básica. Documentos norteadores do ensino de inglês na educação básica. Formação do professor no contexto e prática docente: elaboração de material didático e avaliação do processo de ensino-aprendizagem. Comunicação oral e prática como letramento. Novas abordagens teóricas e metodológicas no ensino de Língua Inglesa. Novas tecnologias de comunicação e informação no ensino de Língua Inglesa. Aspectos avaliativos no ensino de Língua Inglesa. Competências e habilidades propostas pelos Parâmetros Curriculares Nacionais."
+  },
+  {
+   "codigo": 11,
+   "nome": "Professor de Matemática",
+   "nivel": "superior",
+   "vagas": 2,
+   "vagasTexto": "02 + CR",
+   "salario": "R$ 4.036,31",
+   "carga": "25h semanais",
+   "taxa": "R$ 190,00",
+   "requisitos": [
+    "Licenciatura Plena em Matemática."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 07/03/2027, de manhã (portões fecham às 8h)"
+    },
+    {
+     "nome": "Prova discursiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Uma dissertação de 20 a 30 linhas, no mesmo dia da prova objetiva; vale 20 pontos, com mínimo de 50%."
+    },
+    {
+     "nome": "Avaliação de títulos",
+     "carater": "classificatório",
+     "detalhe": "Até 5 pontos (item 7 do edital)."
+    },
+    {
+     "nome": "Avaliação psicológica",
+     "carater": "eliminatório",
+     "detalhe": "Em Gramado, em data de convocação futura (item 8 do edital)."
+    }
+   ],
+   "area": "educacao",
+   "profissoes": [
+    "professor"
+   ],
+   "especificos": "Números: números inteiros; divisibilidade; números racionais; números irracionais; e, reais. Funções: igualdade de funções; determinação do domínio de uma função. Função: injetiva, sobrejetiva e bijetiva. Função inversa. Composição de funções. Funções crescentes; decrescentes; pares; e, ímpares. Os zeros e o sinal de uma função. Funções lineares. Constantes do 1º e 2º graus; modulares; polinomiais; logarítmicas; e; exponenciais. Equações: desigualdades e inequações. Geometria: plana, espacial e analítica. Trigonometria: triângulo retângulo; estudo do seno; cosseno; e, tangente. Sequências: de Fibonacci e numéricas. Progressão aritmética e geométrica. Matrizes. Determinantes. Sistemas lineares. Análise combinatória. Binômio de Newton. Noções de estatística: medidas de tendência central. Medidas de dispersão distribuição de frequência. Gráficos. Tabelas. Matemática financeira. Proporção; porcentagem; juros e taxas de juros; juro exato e juro comercial; sistemas de capitalização; descontos simples; desconto racional; desconto bancário. Taxa efetiva e equivalência de capitais. Cálculo de probabilidade. Números complexos. Cálculo diferencial e integral das funções de uma variável. Noções de história da matemática. Avaliação e educação matemática: formas e instrumentos. Ensino de matemática: transposição didática. Uso de material concreto e aplicativos digitais. Tendências em educação matemática (resolução de problemas; modelagem; etnomatemática; história da matemática; e, mídias tecnológicas). Novas abordagens teóricas e metodológicas no ensino de Matemática. Novas tecnologias de comunicação e informação no ensino de Matemática. Competências e habilidades propostas pelos Parâmetros Curriculares Nacionais (PCN) do Ensino Fundamental para a Disciplina de Matemática."
+  },
+  {
+   "codigo": 12,
+   "nome": "Professor de Música",
+   "nivel": "superior",
+   "vagas": null,
+   "vagasTexto": "CR",
+   "salario": "R$ 4.036,31",
+   "carga": "25h semanais",
+   "taxa": "R$ 190,00",
+   "requisitos": [
+    "Licenciatura Plena em Música."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 07/03/2027, à tarde (portões fecham às 14h30)"
+    },
+    {
+     "nome": "Prova discursiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Uma dissertação de 20 a 30 linhas, no mesmo dia da prova objetiva; vale 20 pontos, com mínimo de 50%."
+    },
+    {
+     "nome": "Avaliação de títulos",
+     "carater": "classificatório",
+     "detalhe": "Até 5 pontos (item 7 do edital)."
+    },
+    {
+     "nome": "Avaliação psicológica",
+     "carater": "eliminatório",
+     "detalhe": "Em Gramado, em data de convocação futura (item 8 do edital)."
+    }
+   ],
+   "area": "educacao",
+   "profissoes": [
+    "professor"
+   ],
+   "especificos": "Parâmetros do som: altura, duração, intensidade e timbre. Elementos da linguagem musical: ritmo, melodia, harmonia, textura, forma e andamento. Teoria musical: notação tradicional e alternativa; claves; figuras rítmicas; compassos simples e compostos; escalas maiores e menores; intervalos; tonalidade; acordes e cifras. Percepção e apreciação musical. Canto coral e técnica vocal com crianças e adolescentes; cuidados com a voz infantil. Prática instrumental na escola: percussão, flauta doce e instrumentos harmônicos; construção de instrumentos com materiais alternativos. Criação, improvisação e composição. Paisagem sonora. História da música ocidental: períodos e principais compositores. Música brasileira: matrizes indígena, africana e europeia; música popular e folclórica; manifestações tradicionais. Música do Rio Grande do Sul e da Serra Gaúcha: tradição gaúcha e influências das imigrações italiana e alemã. Educação musical: métodos ativos (Dalcroze, Orff, Kodály, Willems e Suzuki), Villa-Lobos e o canto orfeônico e abordagens contemporâneas (Swanwick, Schafer, Paynter e Koellreutter). A música na BNCC (componente Arte). Lei nº 11.769/2008 e Lei nº 13.278/2016. Planejamento, metodologia e avaliação em educação musical. Música, inclusão e acessibilidade. Tecnologias digitais e música."
+  },
+  {
+   "codigo": 13,
+   "nome": "Professor de Português",
+   "nivel": "superior",
+   "vagas": 2,
+   "vagasTexto": "02 + CR",
+   "salario": "R$ 4.036,31",
+   "carga": "25h semanais",
+   "taxa": "R$ 190,00",
+   "requisitos": [
+    "Licenciatura Plena em Letras, com habilitação em Língua Portuguesa."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 07/03/2027, à tarde (portões fecham às 14h30)"
+    },
+    {
+     "nome": "Prova discursiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Uma dissertação de 20 a 30 linhas, no mesmo dia da prova objetiva; vale 20 pontos, com mínimo de 50%."
+    },
+    {
+     "nome": "Avaliação de títulos",
+     "carater": "classificatório",
+     "detalhe": "Até 5 pontos (item 7 do edital)."
+    },
+    {
+     "nome": "Avaliação psicológica",
+     "carater": "eliminatório",
+     "detalhe": "Em Gramado, em data de convocação futura (item 8 do edital)."
+    }
+   ],
+   "area": "educacao",
+   "profissoes": [
+    "professor"
+   ],
+   "especificos": "Novo acordo ortográfico. Norma culta e variação linguística. Acentuação gráfica. Ortografia. Elementos da comunicação. Funções de linguagem. Compreensão e interpretação de textos. Denotação e conotação. Figuras de linguagem. Coesão e coerência. Tipologia textual. Significação das palavras. Emprego das classes de palavras. Sintaxe da oração e do período. Pontuação. Concordância verbal e nominal. Regência verbal e nominal. Estudo da crase. Semântica e estilística. Literatura: a dimensão estética da linguagem; instâncias de produção e de legitimação da produção literária; pactos de leitura. Literatura e sua história: paradigmas estéticos e movimentos literários em língua portuguesa. Teatro e gênero dramático; romance; novela; conto. Gêneros narrativos: poema e gêneros líricos, intertextualidade e literatura. Ensino da Língua Portuguesa: novas tecnologias da informação e comunicação. Parâmetros Curriculares Nacionais (PCN): competências e habilidades. Procedimentos didático-pedagógicos em língua portuguesa: conteúdos; métodos; e, avaliação."
+  },
+  {
+   "codigo": 14,
+   "nome": "Professor de Séries Iniciais",
+   "nivel": "superior",
+   "vagas": 20,
+   "vagasTexto": "20 + CR (16 ampla, 2 PcD, 2 pretos e pardos)",
+   "salario": "R$ 4.036,31",
+   "carga": "25h semanais",
+   "taxa": "R$ 190,00",
+   "requisitos": [
+    "Licenciatura Plena em Pedagogia."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 07/03/2027, à tarde (portões fecham às 14h30)"
+    },
+    {
+     "nome": "Prova discursiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Uma dissertação de 20 a 30 linhas, no mesmo dia da prova objetiva; vale 20 pontos, com mínimo de 50%."
+    },
+    {
+     "nome": "Avaliação de títulos",
+     "carater": "classificatório",
+     "detalhe": "Até 5 pontos (item 7 do edital)."
+    },
+    {
+     "nome": "Avaliação psicológica",
+     "carater": "eliminatório",
+     "detalhe": "Em Gramado, em data de convocação futura (item 8 do edital)."
+    }
+   ],
+   "area": "educacao",
+   "profissoes": [
+    "professor"
+   ],
+   "especificos": "Parâmetros Curriculares Nacionais (PCN). Base Nacional Comum Curricular (BNCC). Construção do Projeto Político-Pedagógico (PPP) da escola: concepção; princípios; e, eixos norteadores. Conhecimentos da prática de ensino: processo e conteúdo de ensino-aprendizagem; organização do tempo e do espaço; atividades; conhecimento, avaliação e cotidiano escolar; e, projetos de trabalho. Interdisciplinaridade. Tendências pedagógicas; estratégias metodológicas; e, indicadores para a ação pedagógica em diferentes contextos educativos. Currículo e cultura: elementos da cultura escolar (saber escolar; método didático; fundamento das relações coletivas; e, trabalho docente). Direito à educação: legislação educacional brasileira. Profissão docente: centralidade na educação. Infância e práticas cotidianas: contribuição da psicologia; sociologia; e, antropologia. Socialização; interação; múltiplas linguagens; e, práticas sociais de educação. Concepções de ludicidade: jogo; brinquedo; brincadeira; interações; e, linguagem no processo de aprendizagem e desenvolvimento da criança. Desenvolvimento da escrita; audição e leitura; métodos, técnicas; habilidades; e, instrumentos. Linguagem verbal e não verbal; aquisição da linguagem; relações entre escrita e oralidade. A criança e a sociedade letrada. Ferreiro e Teberosky: psicogênese da língua escrita e suas hipóteses; construção da escrita. Educação matemática. Etnomatemática. Brasil e estado do Rio Grande do Sul: principais aspectos geográficos e econômicos. Município de Gramado: aspectos históricos, geográficos e econômicos. Espaço e tempo: localização, organização, representação."
+  },
+  {
+   "codigo": 15,
+   "nome": "Psicopedagogo",
+   "nivel": "superior",
+   "vagas": 1,
+   "vagasTexto": "01 + CR",
+   "salario": "R$ 6.458,06",
+   "carga": "40h semanais",
+   "taxa": "R$ 190,00",
+   "requisitos": [
+    "Graduação em Psicopedagogia, ou licenciaturas com pós-graduação, com carga horária mínima de 360 horas em psicopedagogia."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 07/03/2027, de manhã (portões fecham às 8h)"
+    },
+    {
+     "nome": "Prova discursiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Uma dissertação de 20 a 30 linhas, no mesmo dia da prova objetiva; vale 20 pontos, com mínimo de 50%."
+    },
+    {
+     "nome": "Avaliação de títulos",
+     "carater": "classificatório",
+     "detalhe": "Até 5 pontos (item 7 do edital)."
+    },
+    {
+     "nome": "Avaliação psicológica",
+     "carater": "eliminatório",
+     "detalhe": "Em Gramado, em data de convocação futura (item 8 do edital)."
+    }
+   ],
+   "area": "educacao",
+   "profissoes": [
+    "gestao_escolar"
+   ],
+   "especificos": "Psicopedagogia: histórico, objeto de estudo, campo de atuação e ética profissional. Psicopedagogia institucional e clínica: abordagens preventiva e terapêutica. Teorias da aprendizagem e do desenvolvimento: Piaget, Vygotsky, Wallon, Ausubel, Emilia Ferreiro, Sara Paín, Alicia Fernández e Jorge Visca (Epistemologia Convergente). Modalidades de aprendizagem e vínculos com a aprendizagem. Avaliação e diagnóstico psicopedagógico: anamnese, Entrevista Operativa Centrada na Aprendizagem (EOCA), provas operatórias piagetianas, técnicas projetivas psicopedagógicas, análise do material escolar, devolutiva e informe psicopedagógico. Intervenção psicopedagógica: jogos, recursos lúdicos e estratégias. Dificuldades e transtornos de aprendizagem: dislexia, disgrafia, disortografia, discalculia, TDAH, deficiência intelectual e Transtorno do Espectro Autista — sinais, identificação e encaminhamentos. Alfabetização e letramento; psicogênese da língua escrita; consciência fonológica. Construção do conhecimento matemático. Funções executivas, atenção e memória. Afetividade e aprendizagem. Família, escola e aprendizagem. Fracasso escolar. Diagnóstico institucional e assessoria às equipes escolares. Planos de acompanhamento, pareceres e relatórios. Educação inclusiva e articulação com o Atendimento Educacional Especializado. Identificação e encaminhamento de situações de violação de direitos (ECA). Trabalho multidisciplinar e intersetorial com saúde, assistência social e Conselho Tutelar. Formação continuada dos profissionais da educação."
+  },
+  {
+   "codigo": 16,
+   "nome": "Supervisor Pedagógico",
+   "nivel": "superior",
+   "vagas": 6,
+   "vagasTexto": "06 + CR (4 ampla, 1 PcD, 1 pretos e pardos)",
+   "salario": "R$ 6.458,06",
+   "carga": "40h semanais",
+   "taxa": "R$ 190,00",
+   "requisitos": [
+    "Licenciatura Plena em Pedagogia OU Diploma de Licenciatura em qualquer área afim da educação, acrescido de Pós-Graduação (Especialização, Mestrado ou Doutorado), nas áreas de Coordenação Pedagógica, Supervisão Escolar, Gestão Educacional ou Administração Escolar com carga horária mínima de 360h."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 07/03/2027, à tarde (portões fecham às 14h30)"
+    },
+    {
+     "nome": "Prova discursiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Uma dissertação de 20 a 30 linhas, no mesmo dia da prova objetiva; vale 20 pontos, com mínimo de 50%."
+    },
+    {
+     "nome": "Avaliação de títulos",
+     "carater": "classificatório",
+     "detalhe": "Até 5 pontos (item 7 do edital)."
+    },
+    {
+     "nome": "Avaliação psicológica",
+     "carater": "eliminatório",
+     "detalhe": "Em Gramado, em data de convocação futura (item 8 do edital)."
+    }
+   ],
+   "area": "educacao",
+   "profissoes": [
+    "gestao_escolar"
+   ],
+   "especificos": "Supervisão e coordenação pedagógica: histórico, concepções e atribuições. Gestão democrática e trabalho coletivo na escola. Projeto Político-Pedagógico, Regimento Escolar e Planos de Estudos: elaboração, implementação e avaliação. Currículo: concepções e teorias; Base Nacional Comum Curricular; Referencial Curricular Gaúcho; competências gerais; Temas Contemporâneos Transversais. Planejamento de ensino: planos de aula, sequências didáticas e projetos. Formação continuada em serviço; a escola como espaço de formação; reuniões pedagógicas. Avaliação da aprendizagem: diagnóstica, formativa e somativa; recuperação e recomposição das aprendizagens. Conselho de Classe. Avaliações externas e indicadores: SAEB, IDEB e Sistema de Avaliação do Rendimento Escolar do Rio Grande do Sul (SAERS); uso pedagógico dos resultados; avaliação da fluência leitora. Indicadores de fluxo: aprovação, reprovação, abandono e distorção idade-ano; correção de fluxo; Busca Ativa Escolar. Vida escolar: classificação, reclassificação, adaptação, aproveitamento de estudos, transferência e escrituração escolar (LDB, arts. 23 e 24). Alfabetização na idade certa: Compromisso Nacional Criança Alfabetizada. Educação inclusiva: articulação entre a sala comum e o Atendimento Educacional Especializado; flexibilização curricular. Metodologias ativas e tecnologias digitais na educação. Liderança, relações interpessoais, mediação de conflitos e comunicação na escola. Relação escola-família-comunidade."
+  },
+  {
+   "codigo": 17,
+   "nome": "Monitor de Educação",
+   "nivel": "medio",
+   "vagas": 50,
+   "vagasTexto": "50 + CR (40 ampla, 5 PcD, 5 pretos e pardos)",
+   "salario": "R$ 2.393,87",
+   "carga": "30h semanais",
+   "taxa": "R$ 90,00",
+   "requisitos": [
+    "Ensino Médio Completo, acrescido de curso de formação profissional específica na área de educação especial inclusiva, com carga horária mínima de 180 (cento e oitenta) horas."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 07/03/2027, à tarde (portões fecham às 14h30)"
+    },
+    {
+     "nome": "Avaliação psicológica",
+     "carater": "eliminatório",
+     "detalhe": "Em Gramado, em data de convocação futura (item 8 do edital)."
+    }
+   ],
+   "area": "educacao",
+   "profissoes": [
+    "apoio_escolar"
+   ],
+   "especificos": "O papel do monitor/profissional de apoio escolar na unidade educacional e sua atuação em parceria com professores, equipe pedagógica e famílias. Educação Infantil e Ensino Fundamental: rotina escolar, organização de tempos e espaços, acolhimento e adaptação. O cuidar e o educar como dimensões indissociáveis. Desenvolvimento infantil: aspectos físicos, motores, cognitivos, afetivos e sociais. Higiene pessoal e coletiva: troca de fraldas, banho, escovação, uso do sanitário e desfralde; promoção progressiva do autocuidado e da autonomia. Alimentação infantil: o momento das refeições, introdução alimentar, alergias e restrições alimentares, cuidados na oferta dos alimentos. Sono e repouso. Saúde na infância: noções de doenças comuns e transmissíveis, prevenção e cuidados básicos. Segurança e prevenção de acidentes no ambiente escolar; protocolos de vigilância e monitoramento de crianças em ambientes coletivos (salas, pátios, refeitórios, sanitários, entradas e saídas); noções de primeiros socorros (engasgo, quedas, ferimentos, convulsões e desmaios). O brincar, a ludicidade e as interações na infância; jogos e brincadeiras; acompanhamento no recreio, no pátio, no ginásio e em passeios. Confecção de materiais pedagógicos e recursos com sucata. Educação inclusiva: conceitos, princípios e público da Educação Especial; o profissional de apoio escolar na Lei nº 13.146/2015; deficiências física, intelectual, auditiva, visual e múltipla; Transtorno do Espectro Autista (TEA); TDAH e transtornos de aprendizagem; altas habilidades/superdotação. Apoio à locomoção, à mobilidade e às transferências de estudantes com deficiência física ou mobilidade reduzida; noções de tecnologia assistiva. Comunicação alternativa e aumentativa e apoio a estudantes não verbais. Manejo comportamental, mediação de conflitos e prevenção de crises. Atuação articulada com o professor regente e com o professor de Atendimento Educacional Especializado (AEE). Diretrizes do Atendimento Educacional Especializado: objetivos, público, organização e caráter complementar e suplementar; o apoio do monitor às estratégias definidas pelo professor do AEE. Relacionamento com as famílias; ética profissional, sigilo e postura no ambiente de trabalho. Proteção da criança: sinais de violência, maus-tratos e negligência; bullying; comunicação à direção e à rede de proteção. Registros de rotina: agendas, fichários, relatórios e ocorrências. Organização, limpeza e conservação dos espaços utilizados pelas crianças."
+  },
+  {
+   "codigo": 18,
+   "nome": "Monitor de Educação I",
+   "nivel": "medio",
+   "vagas": 50,
+   "vagasTexto": "50 + CR (40 ampla, 5 PcD, 5 pretos e pardos)",
+   "salario": "R$ 3.279,59",
+   "carga": "40h semanais",
+   "taxa": "R$ 90,00",
+   "requisitos": [
+    "Ensino Médio Completo, acrescido de curso de formação profissional específica na área de educação especial inclusiva, com carga horária mínima de 180 (cento e oitenta) horas."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 07/03/2027, de manhã (portões fecham às 8h)"
+    },
+    {
+     "nome": "Avaliação psicológica",
+     "carater": "eliminatório",
+     "detalhe": "Em Gramado, em data de convocação futura (item 8 do edital)."
+    }
+   ],
+   "area": "educacao",
+   "profissoes": [
+    "apoio_escolar"
+   ],
+   "especificos": "O papel do monitor/profissional de apoio escolar na unidade educacional e sua atuação em parceria com professores, equipe pedagógica e famílias. Educação Infantil e Ensino Fundamental: rotina escolar, organização de tempos e espaços, acolhimento e adaptação. O cuidar e o educar como dimensões indissociáveis. Desenvolvimento infantil: aspectos físicos, motores, cognitivos, afetivos e sociais. Higiene pessoal e coletiva: troca de fraldas, banho, escovação, uso do sanitário e desfralde; promoção progressiva do autocuidado e da autonomia. Alimentação infantil: o momento das refeições, introdução alimentar, alergias e restrições alimentares, cuidados na oferta dos alimentos. Sono e repouso. Saúde na infância: noções de doenças comuns e transmissíveis, prevenção e cuidados básicos. Segurança e prevenção de acidentes no ambiente escolar; protocolos de vigilância e monitoramento de crianças em ambientes coletivos (salas, pátios, refeitórios, sanitários, entradas e saídas); noções de primeiros socorros (engasgo, quedas, ferimentos, convulsões e desmaios). O brincar, a ludicidade e as interações na infância; jogos e brincadeiras; acompanhamento no recreio, no pátio, no ginásio e em passeios. Confecção de materiais pedagógicos e recursos com sucata. Educação inclusiva: conceitos, princípios e público da Educação Especial; o profissional de apoio escolar na Lei nº 13.146/2015; deficiências física, intelectual, auditiva, visual e múltipla; Transtorno do Espectro Autista (TEA); TDAH e transtornos de aprendizagem; altas habilidades/superdotação. Apoio à locomoção, à mobilidade e às transferências de estudantes com deficiência física ou mobilidade reduzida; noções de tecnologia assistiva. Comunicação alternativa e aumentativa e apoio a estudantes não verbais. Manejo comportamental, mediação de conflitos e prevenção de crises. Atuação articulada com o professor regente e com o professor de Atendimento Educacional Especializado (AEE). Diretrizes do Atendimento Educacional Especializado: objetivos, público, organização e caráter complementar e suplementar; o apoio do monitor às estratégias definidas pelo professor do AEE. Relacionamento com as famílias; ética profissional, sigilo e postura no ambiente de trabalho. Proteção da criança: sinais de violência, maus-tratos e negligência; bullying; comunicação à direção e à rede de proteção. Registros de rotina: agendas, fichários, relatórios e ocorrências. Organização, limpeza e conservação dos espaços utilizados pelas crianças. Transporte escolar: acompanhamento dos estudantes no embarque, no trajeto e no desembarque; entrega aos pais/responsáveis ou à equipe da escola; normas de segurança no transporte escolar (Código de Trânsito Brasileiro – Lei nº 9.503/1997, arts. 136 a 139); uso do cinto de segurança e dos dispositivos de retenção; conduta e disciplina no veículo; apoio ao condutor; procedimentos em caso de mal-estar, acidentes e intercorrências durante o percurso."
+  }
+ ],
+ "comuns": {
+  "medio": {
+   "Língua Portuguesa": "Fonologia: conceito; Encontros vocálicos; Dígrafos; Ortoépia; Divisão silábica; Prosódia; Acentuação; Ortografia. Morfologia: estrutura e formação das palavras; Classes de palavras. Sintaxe: termos da oração; Período composto; Conceito e classificação das orações; Concordância verbal e nominal; Regência verbal e nominal; Crase e pontuação. Semântica: a significação das palavras no texto. Interpretação de texto.",
+   "Raciocínio Lógico-Matemático": "Princípio da Regressão ou Reversão. Lógica dedutiva, argumentativa e quantitativa. Lógica matemática qualitativa. Sequências lógicas envolvendo números, letras e figuras. Regra de três simples e compostas. Razões especiais. Análise combinatória e probabilidade. Progressões aritmética e geométrica. Conjuntos: as relações de pertinência, inclusão e igualdade; Operações entre conjuntos, união, interseção e diferença. Geometria plana e espacial. Trigonometria. Conjuntos numéricos. Equações de 1º e 2º grau. Inequações de 1º e 2º grau. Funções de 1º e 2° grau. Geometria analítica. Matrizes determinantes e sistemas lineares. Polinômios.",
+   "Informática": "Noções de sistema operacional (ambiente Windows). Edição de textos, planilhas e apresentações (ambiente Microsoft Office - Microsoft 365). Redes de computadores: conceitos básicos, ferramentas, aplicativos e procedimentos de Internet e intranet. Programas de navegação (Microsoft Edge, Mozilla Firefox, Google Chrome). Sítios de busca e pesquisa na Internet. Redes sociais. Conceitos de organização e de gerenciamento de informações, arquivos, pastas e programas. Segurança da informação: noções de malware; aplicativos para segurança (antivírus, firewall, antispyware).",
+   "Legislação Educacional e Tópicos Especiais": "Constituição Federal de 1988: arts. 37 a 41 (Administração Pública e servidores públicos); arts. 205 a 214 (educação); art. 227 (direitos da criança e do adolescente). Lei Orgânica do Município de Gramado/RS. Lei Municipal nº 2.912/2011 (Regime Jurídico Único dos Servidores Públicos do Município de Gramado) e alterações. Lei Municipal nº 2.914/2011 (Plano de Carreira e Quadro de Cargos do Município de Gramado) e alterações. Lei nº 8.069/1990 (Estatuto da Criança e do Adolescente – ECA). Lei nº 9.394/1996 (Lei de Diretrizes e Bases da Educação Nacional – LDB): Títulos I a V. Lei nº 13.146/2015 (Lei Brasileira de Inclusão da Pessoa com Deficiência). Lei nº 12.764/2012 (Política Nacional de Proteção dos Direitos da Pessoa com Transtorno do Espectro Autista). Lei nº 14.254/2021 (acompanhamento integral para educandos com dislexia, TDAH ou outro transtorno de aprendizagem). Lei nº 13.257/2016 (Marco Legal da Primeira Infância). Lei nº 13.185/2015 (Programa de Combate à Intimidação Sistemática – Bullying). Lei nº 14.811/2024 (medidas de proteção à criança e ao adolescente contra a violência nos estabelecimentos educacionais). Lei nº 15.100/2025 (uso de aparelhos eletrônicos portáteis pessoais nos estabelecimentos de ensino). Base Nacional Comum Curricular (BNCC): Educação Infantil e Ensino Fundamental."
+  },
+  "superior": {
+   "Língua Portuguesa": "Compreensão e interpretação de textos; Denotação e conotação; Figuras; Coesão e coerência; Tipologia e gênero textual; Significação das palavras; Emprego das classes de palavras; Sintaxe da oração e do período; Pontuação; Concordância verbal e nominal; Regência verbal e nominal; Estudo da crase; Semântica e estilística.",
+   "Raciocínio Lógico-Matemático": "Princípio da Regressão ou Reversão. Lógica dedutiva, argumentativa e quantitativa. Lógica matemática qualitativa. Sequências lógicas envolvendo números, letras e figuras. Regra de três simples e compostas. Razões especiais. Análise combinatória e probabilidade. Progressões aritmética e geométrica. Conjuntos: as relações de pertinência, inclusão e igualdade; Operações entre conjuntos, união, interseção e diferença. Geometria plana e espacial. Trigonometria. Conjuntos numéricos. Equações de 1º e 2º grau. Inequações de 1º e 2º grau. Funções de 1º e 2° grau. Geometria analítica. Matrizes determinantes e sistemas lineares. Polinômios.",
+   "Legislação Educacional e Tópicos Especiais": "Constituição Federal de 1988: arts. 5º e 6º; arts. 37 a 41 (Administração Pública e servidores públicos); arts. 205 a 214 (educação); arts. 226 a 230 (família, criança, adolescente, jovem e pessoa idosa). Lei Orgânica do Município de Gramado/RS. Lei Municipal nº 2.912/2011 (Regime Jurídico Único dos Servidores Públicos do Município de Gramado) e alterações. Lei Municipal nº 4.200/2023 (Plano de Carreira do Magistério Público Municipal de Gramado) e alterações. Lei Municipal nº 2.927/2011 (Sistema Municipal de Ensino de Gramado). Lei Municipal nº 3.406/2015 (Plano Municipal de Educação de Gramado). Lei Municipal nº 3.494/2016 (Gestão Democrática do Ensino Público Municipal). Lei nº 9.394/1996 (Lei de Diretrizes e Bases da Educação Nacional – LDB). Lei nº 8.069/1990 (Estatuto da Criança e do Adolescente – ECA). Lei nº 15.388/2026 (Plano Nacional de Educação – PNE 2026-2036). Lei nº 14.113/2020 (Fundo de Manutenção e Desenvolvimento da Educação Básica e de Valorização dos Profissionais da Educação – Fundeb). Lei nº 11.947/2009 (Programa Nacional de Alimentação Escolar – PNAE). Lei nº 13.146/2015 (Lei Brasileira de Inclusão da Pessoa com Deficiência). Lei nº 12.764/2012 (Política Nacional de Proteção dos Direitos da Pessoa com Transtorno do Espectro Autista). Lei nº 14.254/2021 (acompanhamento integral para educandos com dislexia, TDAH ou outro transtorno de aprendizagem). Decreto nº 12.686/2025 (Política Nacional de Educação Especial Inclusiva), com as alterações do Decreto nº 12.773/2025. Lei nº 13.257/2016 (Marco Legal da Primeira Infância). Lei nº 13.185/2015 (Programa de Combate à Intimidação Sistemática – Bullying). Lei nº 14.811/2024 (medidas de proteção à criança e ao adolescente contra a violência nos estabelecimentos educacionais). Lei nº 15.100/2025 (uso de aparelhos eletrônicos portáteis pessoais nos estabelecimentos de ensino). Lei nº 14.533/2023 (Política Nacional de Educação Digital). Lei nº 10.639/2003 e Lei nº 11.645/2008 (obrigatoriedade da temática “História e Cultura Afro-Brasileira e Indígena”). Resolução CNE/CP nº 2/2017 (Base Nacional Comum Curricular – BNCC). Referencial Curricular Gaúcho (RCG).",
+   "Conhecimentos Específicos (Didático-Pedagógicos)": "Fundamentos da educação: conceitos e concepções pedagógicas, seus fins e papel na sociedade ocidental contemporânea. Principais aspectos históricos da educação brasileira. Aspectos legais e políticos da organização da educação brasileira: as Diretrizes Curriculares Nacionais e suas implicações na prática pedagógica; Estatuto da Criança e do Adolescente (ECA); LDB - Lei Federal nº 9.394/1996 e alterações; Parâmetros Curriculares Nacionais. Competências e habilidades propostas pela Base Nacional Comum Curricular (BNCC) da educação básica. Referencial Curricular Gaúcho (RCG) e documentos curriculares da Rede Municipal de Ensino de Gramado. Constituição Federal de 1988 - Cap. III. Educação, trabalho, formação profissional e as transformações da educação básica. Função histórica e social da escola: a escola como campo de relações (espaços de diferenças, contradições e conflitos) para o exercício e a formação da cidadania, difusão e construção do conhecimento. Organização do processo didático: currículo, planejamento, estratégias e metodologias, avaliação. Avaliação e registro do processo educacional na Educação Infantil. Avaliação como processo contínuo, investigativo e inclusivo. A avaliação externa, como compreender e utilizar os resultados de aprendizagem. Sistema de avaliação da educação básica - SAEB. Sistema de Avaliação do Rendimento Escolar do Rio Grande do Sul - SAERS. A importância da avaliação da fluência leitora. A didática como fundamento epistemológico do fazer docente. Currículo e cultura. Conteúdos curriculares e aprendizagem. Projetos de trabalho. Interdisciplinaridade e contextualização. Multiculturalismo. A escola e o Projeto Político-Pedagógico (PPP). O espaço da sala de aula como ambiente interativo. A atuação do professor mediador e a atuação do aluno como sujeito na construção do conhecimento. Planejamento e gestão educacional. Gestão da aprendizagem. Professor: formação e profissão. A pesquisa na prática docente. A educação em sua dimensão teórico-filosófica: filosofias tradicionais da educação e teorias educacionais contemporâneas. As concepções de aprendizagem-aluno-ensino-professor nas abordagens teóricas. Principais teorias e práticas na educação. Educação Integral, desenvolvimento do processo educativo considerando as diferentes dimensões do ser humano: intelectual, física, afetiva, social e cultural. Concepções de Educação Infantil: de infância e de criança. Psicologia do Desenvolvimento. A Construção do Conhecimento na infância e no Ensino Fundamental – anos iniciais. Pluralidade e diversidade cultural. Os processos de criação no brincar. Educar e Brincar. A leitura e a escrita na Educação Infantil e no Ensino Fundamental – anos iniciais. O Conhecimento Matemático das crianças e suas relações junto às experiências cotidianas. O Conhecimento do Mundo Físico e Natural no desenvolvimento humano da criança. As bases empíricas, metodológicas e epistemológicas das diversas teorias de aprendizagem. Educação para as relações étnico-raciais. Educação Antirracista. Contribuições de Piaget, Vygotsky e Wallon para a psicologia e a pedagogia. O desenvolvimento da moralidade infantil, em uma perspectiva construtivista. Psicologia do desenvolvimento: aspectos históricos e biopsicossociais. Temas Contemporâneos Transversais (TCTs): Meio Ambiente, Economia, Saúde, Cidadania e Civismo, Multiculturalismo, Ciência e Tecnologia, conforme previsto na BNCC. A teoria da psicogênese da língua escrita. A educação digital no Brasil, um olhar para as atualidades - Complemento à BNCC – Computação (Resolução CNE/CEB nº 1/2022). Educação inclusiva, conceitos, desafios e responsabilidades. Objetivos de Desenvolvimento Sustentável. Plano Nacional de Educação (PNE – Lei nº 15.388/2026). O Plano Nacional pela Primeira Infância (PNPI). Letramento digital e tecnologias digitais da informação e comunicação (TDIC) na prática pedagógica: plataformas e ambientes virtuais de aprendizagem, ferramentas e recursos digitais; uso ético, seguro e crítico das tecnologias digitais e da inteligência artificial na educação; cidadania digital. Avaliação diagnóstica, formativa e somativa: avaliação contínua e reguladora, instrumentos e critérios, devolutivas (feedback), autoavaliação e uso dos resultados para a diferenciação do ensino e a recomposição das aprendizagens. Metodologias ativas e protagonismo do estudante: aprendizagem baseada em projetos e em problemas, sala de aula invertida, ensino híbrido, rotação por estações, gamificação, cultura maker e aprendizagem colaborativa. Diferenciação pedagógica e Desenho Universal para a Aprendizagem (DUA). Mediação de conflitos e cultura de paz no ambiente escolar. Relação escola-família-comunidade.",
+   "Prova Discursiva": "A prova discursiva versará sobre atualidades, podendo abordar de forma múltipla ou individualizada temáticas sobre educação; desenvolvimento social; inclusão e diversidade; tecnologia, redes sociais; sociedade; meio ambiente e sustentabilidade; ética, cidadania e direitos humanos; trabalho, juventude e mundo contemporâneo; cultura e identidade."
+  }
+ }
+}
