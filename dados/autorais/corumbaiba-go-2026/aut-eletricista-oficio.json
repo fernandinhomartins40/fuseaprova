@@ -1,0 +1,1227 @@
+{
+  "assunto": "aut-eletricista-oficio",
+  "nome": "Eletricista: instalações, motores e NR-10",
+  "cargos": [
+    12
+  ],
+  "status": "rascunho",
+  "origem": "autoral",
+  "questoes": [
+    {
+      "enunciado": "A grandeza elétrica que representa a oposição à passagem da corrente em um condutor é a:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "resistência."
+        },
+        {
+          "letra": "B",
+          "texto": "potência."
+        },
+        {
+          "letra": "C",
+          "texto": "tensão."
+        },
+        {
+          "letra": "D",
+          "texto": "frequência."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "A resistência, medida em ohm, é a oposição à corrente. Tensão é a diferença de potencial, potência é a energia por tempo e frequência é o número de ciclos por segundo.",
+      "aula": {
+        "titulo": "As grandezas básicas",
+        "texto": "**Tensão** (volt) empurra, **corrente** (ampère) circula e **resistência** (ohm) se opõe. A **potência** (watt) mede o ritmo de consumo.",
+        "exemplos": []
+      },
+      "dica": "O próprio nome lembra \"resistir\".",
+      "dicaBolso": "Ohm mede a oposição.",
+      "fonte": "Eletricidade básica: Lei de Ohm e potência elétrica (conteúdo técnico consagrado)",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Um chuveiro de 5.500 W está ligado em 220 V. A corrente que ele consome é de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "20 A."
+        },
+        {
+          "letra": "B",
+          "texto": "32 A."
+        },
+        {
+          "letra": "C",
+          "texto": "40 A."
+        },
+        {
+          "letra": "D",
+          "texto": "25 A."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "Em carga resistiva, I = P ÷ U. Logo, 5.500 ÷ 220 = 25 A.",
+      "aula": {
+        "titulo": "Corrente a partir da potência",
+        "texto": "Use **P = U × I**. Para achar a corrente, divida a potência pela tensão: **I = P ÷ U**.",
+        "exemplos": []
+      },
+      "dica": "Divida watts por volts.",
+      "dicaBolso": "I = P ÷ U.",
+      "fonte": "Eletricidade básica: Lei de Ohm e potência elétrica (conteúdo técnico consagrado)",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Um resistor de 40 ohms é ligado a uma fonte de 120 V. A corrente no circuito é de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "4 A."
+        },
+        {
+          "letra": "B",
+          "texto": "80 A."
+        },
+        {
+          "letra": "C",
+          "texto": "3 A."
+        },
+        {
+          "letra": "D",
+          "texto": "4.800 A."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "Pela Lei de Ohm, I = U ÷ R = 120 ÷ 40 = 3 A.",
+      "aula": {
+        "titulo": "Lei de Ohm",
+        "texto": "**U = R × I**. Conhecendo dois valores, acha-se o terceiro: **I = U ÷ R**.",
+        "exemplos": []
+      },
+      "dica": "Tensão dividida pela resistência.",
+      "dicaBolso": "U = R × I.",
+      "fonte": "Lei de Ohm (conteúdo técnico consagrado).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Três resistores de 10, 20 e 30 ohms estão ligados em série. A resistência equivalente é de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "20 ohms."
+        },
+        {
+          "letra": "B",
+          "texto": "60 ohms."
+        },
+        {
+          "letra": "C",
+          "texto": "30 ohms."
+        },
+        {
+          "letra": "D",
+          "texto": "10 ohms."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "Em série, as resistências se somam: 10 + 20 + 30 = 60 ohms.",
+      "aula": {
+        "titulo": "Resistores em série",
+        "texto": "Na **série**, a corrente é a mesma em todos e as resistências se **somam**.",
+        "exemplos": []
+      },
+      "dica": "Um caminho só: some tudo.",
+      "dicaBolso": "Série soma.",
+      "fonte": "Eletricidade básica: Lei de Ohm e potência elétrica (conteúdo técnico consagrado)",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Dois resistores iguais, de 100 ohms cada, estão ligados em paralelo. A resistência equivalente do conjunto é de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "100 ohms."
+        },
+        {
+          "letra": "B",
+          "texto": "50 ohms."
+        },
+        {
+          "letra": "C",
+          "texto": "150 ohms."
+        },
+        {
+          "letra": "D",
+          "texto": "200 ohms."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "Com resistores iguais em paralelo, divide-se o valor pela quantidade: 100 ÷ 2 = 50 ohms. O valor de 200 ohms seria o da ligação em série.",
+      "aula": {
+        "titulo": "Resistores em paralelo",
+        "texto": "No **paralelo**, a tensão é a mesma e a resistência total é **menor que a menor** delas. Para iguais: **R ÷ n**.",
+        "exemplos": []
+      },
+      "dica": "No paralelo, o total diminui.",
+      "dicaBolso": "Paralelo de iguais: divide.",
+      "fonte": "Eletricidade básica: Lei de Ohm e potência elétrica (conteúdo técnico consagrado)",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "As tomadas de uma residência são ligadas em paralelo porque, nessa ligação:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "a mesma corrente passa por todos os aparelhos ligados nas tomadas."
+        },
+        {
+          "letra": "B",
+          "texto": "a tensão da rede se divide igualmente entre os aparelhos ligados."
+        },
+        {
+          "letra": "C",
+          "texto": "todos os aparelhos recebem a mesma tensão e funcionam de forma independente."
+        },
+        {
+          "letra": "D",
+          "texto": "o desligamento de um aparelho interrompe o funcionamento dos outros."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "No paralelo, cada aparelho recebe a tensão da rede e pode ser desligado sem afetar os outros. As demais afirmações descrevem a ligação em série.",
+      "aula": {
+        "titulo": "Por que usar paralelo",
+        "texto": "Em **paralelo**, a tensão é igual em todos os pontos e um aparelho não depende do outro. Em **série**, abrir um ponto apaga tudo.",
+        "exemplos": []
+      },
+      "dica": "Ao desligar a TV, a geladeira continua funcionando.",
+      "dicaBolso": "Paralelo: mesma tensão.",
+      "fonte": "Eletricidade básica: Lei de Ohm e potência elétrica (conteúdo técnico consagrado)",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Um equipamento de 2.000 W funciona 3 horas por dia, durante 30 dias. O consumo no período é de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "60 kWh."
+        },
+        {
+          "letra": "B",
+          "texto": "90 kWh."
+        },
+        {
+          "letra": "C",
+          "texto": "600 kWh."
+        },
+        {
+          "letra": "D",
+          "texto": "180 kWh."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "São 2 kW × 3 h × 30 dias = 180 kWh. É preciso converter 2.000 W em 2 kW antes de multiplicar.",
+      "aula": {
+        "titulo": "Cálculo do consumo",
+        "texto": "**Energia (kWh) = potência (kW) × horas**. Divida os watts por **1.000** primeiro.",
+        "exemplos": []
+      },
+      "dica": "Passe para quilowatts antes.",
+      "dicaBolso": "kW × horas = kWh.",
+      "fonte": "Eletricidade básica: Lei de Ohm e potência elétrica (conteúdo técnico consagrado)",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Em um sistema trifásico em estrela com tensão de 127 V entre fase e neutro, a tensão entre duas fases é de aproximadamente:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "220 V."
+        },
+        {
+          "letra": "B",
+          "texto": "127 V."
+        },
+        {
+          "letra": "C",
+          "texto": "254 V."
+        },
+        {
+          "letra": "D",
+          "texto": "380 V."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "A tensão entre fases é a tensão de fase multiplicada por raiz de 3: 127 × 1,73 = 220 V. O valor de 380 V corresponde a 220 V entre fase e neutro.",
+      "aula": {
+        "titulo": "Tensão de fase e de linha",
+        "texto": "Na estrela, **tensão de linha = tensão de fase × 1,73**. Os pares comuns são **127/220 V** e **220/380 V**.",
+        "exemplos": []
+      },
+      "dica": "Multiplique por 1,73.",
+      "dicaBolso": "127 vira 220; 220 vira 380.",
+      "fonte": "Sistemas trifásicos (conteúdo técnico consagrado).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Segundo a NBR 5410, quando a identificação é feita por cor, o condutor neutro deve ter isolação na cor:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "azul-clara."
+        },
+        {
+          "letra": "B",
+          "texto": "verde-amarela."
+        },
+        {
+          "letra": "C",
+          "texto": "vermelha."
+        },
+        {
+          "letra": "D",
+          "texto": "preta."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "A cor azul-clara é a do neutro. A combinação verde-amarela é exclusiva da proteção, e preto e vermelho costumam ser usados em fases.",
+      "aula": {
+        "titulo": "Cores dos condutores",
+        "texto": "**Azul-claro**: neutro. **Verde-amarelo** ou **verde**: proteção (terra). As fases usam outras cores, que não se confundam com essas.",
+        "exemplos": []
+      },
+      "dica": "Verde-amarelo é o terra.",
+      "dicaBolso": "Neutro azul-claro.",
+      "fonte": "ABNT NBR 5410 (Instalações elétricas de baixa tensão), identificação de componentes.",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Em uma instalação, a dupla coloração verde-amarela na isolação do cabo identifica o condutor:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "neutro."
+        },
+        {
+          "letra": "B",
+          "texto": "de retorno."
+        },
+        {
+          "letra": "C",
+          "texto": "de fase."
+        },
+        {
+          "letra": "D",
+          "texto": "de proteção."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "A dupla coloração verde-amarela é reservada ao condutor de proteção (PE), o fio terra. O neutro usa azul-claro.",
+      "aula": {
+        "titulo": "O condutor de proteção",
+        "texto": "O **PE** liga as massas dos equipamentos ao aterramento. Sua cor, **verde-amarela**, não pode ser usada em outra função.",
+        "exemplos": []
+      },
+      "dica": "É o que leva a corrente de falta para a terra.",
+      "dicaBolso": "Verde-amarelo é PE.",
+      "fonte": "ABNT NBR 5410 (Instalações elétricas de baixa tensão), identificação de componentes.",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Conforme a NBR 5410, as seções mínimas dos condutores de cobre isolados em circuitos de iluminação e de tomadas (força) em instalações fixas são, respectivamente:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "1,0 mm² e 1,5 mm²."
+        },
+        {
+          "letra": "B",
+          "texto": "2,5 mm² e 4,0 mm²."
+        },
+        {
+          "letra": "C",
+          "texto": "1,5 mm² e 2,5 mm²."
+        },
+        {
+          "letra": "D",
+          "texto": "2,5 mm² e 1,5 mm²."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "A norma fixa 1,5 mm² para iluminação e 2,5 mm² para circuitos de força, que incluem as tomadas de uso geral. O cálculo pode exigir seções maiores.",
+      "aula": {
+        "titulo": "Seções mínimas",
+        "texto": "Em cobre: **1,5 mm²** na iluminação e **2,5 mm²** na força. São mínimos: corrente e queda de tensão podem pedir **mais**.",
+        "exemplos": []
+      },
+      "dica": "Tomada pede cabo mais grosso que lâmpada.",
+      "dicaBolso": "Luz 1,5; tomada 2,5.",
+      "fonte": "ABNT NBR 5410 (Instalações elétricas de baixa tensão), seção mínima dos condutores.",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "O dispositivo que protege as pessoas contra choques, ao detectar a fuga de corrente para a terra, é o:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "dispositivo de proteção contra surtos (DPS)."
+        },
+        {
+          "letra": "B",
+          "texto": "dispositivo diferencial-residual (DR)."
+        },
+        {
+          "letra": "C",
+          "texto": "disjuntor termomagnético comum (DTM)."
+        },
+        {
+          "letra": "D",
+          "texto": "relé fotoelétrico de comando (fotocélula)."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O DR compara a corrente que vai com a que volta e desliga quando há diferença. O DPS age em surtos, o disjuntor em sobrecarga e curto-circuito, e o relé fotoelétrico comanda iluminação.",
+      "aula": {
+        "titulo": "Para que serve o DR",
+        "texto": "O **DR** percebe a **fuga de corrente**. Para proteção de pessoas, usa-se a sensibilidade de até **30 mA**.",
+        "exemplos": []
+      },
+      "dica": "Procure quem percebe a diferença entre ida e volta.",
+      "dicaBolso": "DR percebe fuga.",
+      "fonte": "ABNT NBR 5410 (Instalações elétricas de baixa tensão), proteção contra choques elétricos.",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "O DPS é instalado no quadro de distribuição com a finalidade principal de proteger a instalação contra:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "sobrecargas causadas pelo excesso de aparelhos ligados."
+        },
+        {
+          "letra": "B",
+          "texto": "sobretensões transitórias, como as causadas por raios."
+        },
+        {
+          "letra": "C",
+          "texto": "fugas de corrente pelo corpo de quem toca o equipamento."
+        },
+        {
+          "letra": "D",
+          "texto": "quedas de tensão por causa do comprimento dos cabos."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O DPS desvia para a terra os surtos de tensão, como os de descargas atmosféricas e manobras na rede. Sobrecarga é do disjuntor, fuga é do DR e queda de tensão se corrige no dimensionamento.",
+      "aula": {
+        "titulo": "O papel do DPS",
+        "texto": "**DPS**: surto. **DR**: fuga. **Disjuntor**: sobrecarga e curto-circuito. Um não substitui o outro.",
+        "exemplos": []
+      },
+      "dica": "O S da sigla vem de \"surtos\".",
+      "dicaBolso": "DPS contra surto.",
+      "fonte": "ABNT NBR 5410 (Instalações elétricas de baixa tensão), proteção contra sobretensões.",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "No disjuntor termomagnético, as partes térmica e magnética atuam, respectivamente, contra:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "curto-circuito e sobrecarga."
+        },
+        {
+          "letra": "B",
+          "texto": "fuga de corrente e surto."
+        },
+        {
+          "letra": "C",
+          "texto": "sobrecarga e curto-circuito."
+        },
+        {
+          "letra": "D",
+          "texto": "surto e fuga de corrente."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "O elemento térmico, bimetálico, reage devagar à sobrecarga. O magnético reage na hora à corrente muito alta do curto-circuito.",
+      "aula": {
+        "titulo": "Dois disparos em um disjuntor",
+        "texto": "**Térmico**: aquece com a **sobrecarga** e desarma após um tempo. **Magnético**: desarma de imediato no **curto-circuito**.",
+        "exemplos": []
+      },
+      "dica": "O calor demora; o ímã é rápido.",
+      "dicaBolso": "Térmico, sobrecarga; magnético, curto.",
+      "fonte": "Dispositivos de proteção (conteúdo técnico consagrado).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Um disjuntor de 20 A desarma sempre que vários aparelhos são ligados no mesmo circuito, feito com cabo de 2,5 mm². O procedimento correto é:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "trocar o disjuntor por um de 40 A, mantendo o cabo."
+        },
+        {
+          "letra": "B",
+          "texto": "ligar os aparelhos direto na rede, sem o disjuntor."
+        },
+        {
+          "letra": "C",
+          "texto": "travar a alavanca do disjuntor na posição ligada."
+        },
+        {
+          "letra": "D",
+          "texto": "avaliar as cargas e redistribuí-las em mais circuitos."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "O desarme mostra sobrecarga. Dividir as cargas resolve a causa. Pôr um disjuntor maior sem trocar o cabo deixa o condutor desprotegido e pode causar incêndio.",
+      "aula": {
+        "titulo": "Disjuntor protege o cabo",
+        "texto": "A corrente do disjuntor **não pode passar da capacidade do condutor**. Se desarma por carga, **divida os circuitos** ou refaça o dimensionamento.",
+        "exemplos": []
+      },
+      "dica": "Quem sofre com um disjuntor grande demais é o cabo.",
+      "dicaBolso": "Não aumente só o disjuntor.",
+      "fonte": "ABNT NBR 5410 (Instalações elétricas de baixa tensão), proteção contra sobrecorrentes.",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Na ligação correta de uma lâmpada comandada por interruptor simples, o interruptor deve interromper o condutor:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "fase."
+        },
+        {
+          "letra": "B",
+          "texto": "neutro."
+        },
+        {
+          "letra": "C",
+          "texto": "de proteção."
+        },
+        {
+          "letra": "D",
+          "texto": "de aterramento."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "Com o interruptor na fase, a lâmpada fica sem tensão quando desligada. Se ele cortar o neutro, o soquete continua energizado e há risco de choque na troca.",
+      "aula": {
+        "titulo": "Interruptor na fase",
+        "texto": "A **fase** vai ao interruptor, volta pelo **retorno** até a lâmpada, e o **neutro** vai direto à lâmpada.",
+        "exemplos": []
+      },
+      "dica": "Pense na segurança de quem troca a lâmpada.",
+      "dicaBolso": "Interruptor corta a fase.",
+      "fonte": "Instalações elétricas prediais (conteúdo técnico consagrado).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Para acender e apagar a mesma lâmpada a partir de dois pontos diferentes, como nas pontas de uma escada, devem ser usados:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "dois interruptores paralelos (three-way)."
+        },
+        {
+          "letra": "B",
+          "texto": "dois interruptores simples em série."
+        },
+        {
+          "letra": "C",
+          "texto": "um interruptor simples e um pulsador."
+        },
+        {
+          "letra": "D",
+          "texto": "um interruptor intermediário, sozinho."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "O comando de dois pontos usa dois interruptores paralelos. O intermediário só entra, entre os dois paralelos, quando há três ou mais pontos.",
+      "aula": {
+        "titulo": "Comando de vários pontos",
+        "texto": "**Dois pontos**: dois paralelos. **Três ou mais**: dois paralelos nas pontas e **intermediários** no meio.",
+        "exemplos": []
+      },
+      "dica": "São dois pontos, dois interruptores iguais.",
+      "dicaBolso": "Dois pontos, dois paralelos.",
+      "fonte": "Instalações elétricas prediais (conteúdo técnico consagrado).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Para medir a tensão de uma tomada com o multímetro, o eletricista deve:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "selecionar a escala de resistência e ligar as pontas nos dois terminais da tomada."
+        },
+        {
+          "letra": "B",
+          "texto": "selecionar a escala de corrente e ligar as pontas nos dois terminais da tomada."
+        },
+        {
+          "letra": "C",
+          "texto": "selecionar a escala de tensão contínua e ligar as pontas em série com a carga."
+        },
+        {
+          "letra": "D",
+          "texto": "selecionar a escala de tensão alternada e ligar as pontas em paralelo com os terminais."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "Tensão se mede em paralelo, e a rede é alternada. Usar as escalas de corrente ou resistência em um ponto energizado pode danificar o aparelho e causar acidente.",
+      "aula": {
+        "titulo": "Medindo tensão",
+        "texto": "**Voltímetro**: em **paralelo**. **Amperímetro**: em **série**. Confira a função e a escala **antes** de encostar as pontas.",
+        "exemplos": []
+      },
+      "dica": "A rede da concessionária é alternada.",
+      "dicaBolso": "Tensão se mede em paralelo.",
+      "fonte": "Instrumentos de medição elétrica (conteúdo técnico consagrado).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Ao usar o alicate amperímetro para medir a corrente de um circuito com fase e neutro, o eletricista deve envolver com a garra:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "os dois condutores juntos."
+        },
+        {
+          "letra": "B",
+          "texto": "o eletroduto com os cabos."
+        },
+        {
+          "letra": "C",
+          "texto": "apenas um dos condutores."
+        },
+        {
+          "letra": "D",
+          "texto": "os dois cabos e o terra."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "Com fase e neutro juntos, os campos magnéticos se anulam e a leitura fica próxima de zero. Por isso se mede um condutor de cada vez.",
+      "aula": {
+        "titulo": "Uso do alicate amperímetro",
+        "texto": "O alicate lê o **campo magnético** da corrente. Correntes iguais em sentidos opostos **se cancelam**: envolva **um só** condutor.",
+        "exemplos": []
+      },
+      "dica": "Ida e volta juntas se anulam.",
+      "dicaBolso": "Um cabo por vez na garra.",
+      "fonte": "Instrumentos de medição elétrica (conteúdo técnico consagrado).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "O teste de continuidade de um condutor com o multímetro deve ser feito com o circuito:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "em plena carga."
+        },
+        {
+          "letra": "B",
+          "texto": "desenergizado."
+        },
+        {
+          "letra": "C",
+          "texto": "ligado sem carga."
+        },
+        {
+          "letra": "D",
+          "texto": "em curto-circuito."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "Na função continuidade, o próprio aparelho fornece uma pequena tensão. Com o circuito energizado, a medição é falsa e pode queimar o multímetro e ferir o trabalhador.",
+      "aula": {
+        "titulo": "Teste de continuidade",
+        "texto": "A **continuidade** mostra se o condutor está inteiro. Antes, **desligue** e **confirme a ausência de tensão**.",
+        "exemplos": []
+      },
+      "dica": "O aparelho usa a própria bateria.",
+      "dicaBolso": "Continuidade só sem energia.",
+      "fonte": "Instrumentos de medição elétrica (conteúdo técnico consagrado).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Para inverter o sentido de rotação de um motor de indução trifásico, deve-se:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "trocar a posição do condutor de proteção pelo neutro."
+        },
+        {
+          "letra": "B",
+          "texto": "trocar entre si duas das três fases de alimentação."
+        },
+        {
+          "letra": "C",
+          "texto": "trocar entre si as três fases, mantendo a sequência."
+        },
+        {
+          "letra": "D",
+          "texto": "reduzir a tensão de alimentação do motor pela metade."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "A troca de duas fases inverte a sequência e, com ela, o campo girante. Deslocar as três mantendo a sequência não muda o sentido.",
+      "aula": {
+        "titulo": "Inversão de rotação",
+        "texto": "O sentido do motor trifásico segue a **sequência das fases**. Trocar **duas quaisquer** inverte o campo girante.",
+        "exemplos": []
+      },
+      "dica": "Basta mexer em dois cabos.",
+      "dicaBolso": "Troque duas fases.",
+      "fonte": "Máquinas elétricas: motores de indução (conteúdo técnico consagrado).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "A partida estrela-triângulo é usada em motores trifásicos com o objetivo de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "aumentar a velocidade nominal do motor."
+        },
+        {
+          "letra": "B",
+          "texto": "dispensar a proteção contra sobrecarga."
+        },
+        {
+          "letra": "C",
+          "texto": "reduzir a corrente de partida do motor."
+        },
+        {
+          "letra": "D",
+          "texto": "permitir a ligação em rede monofásica."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "Na estrela, cada enrolamento recebe tensão menor, e a corrente de linha cai para cerca de um terço da partida direta. O torque de partida também cai na mesma proporção.",
+      "aula": {
+        "titulo": "Partida estrela-triângulo",
+        "texto": "O motor parte em **estrela** e depois passa para **triângulo**. A corrente de partida cai a cerca de **1/3**, e o **torque também**.",
+        "exemplos": []
+      },
+      "dica": "O problema a resolver é o pico inicial.",
+      "dicaBolso": "Estrela-triângulo: partida mais leve.",
+      "fonte": "Máquinas elétricas: motores de indução (conteúdo técnico consagrado).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Um motor de indução de 4 polos é ligado em rede de 60 Hz. Sua velocidade síncrona é de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "900 rpm."
+        },
+        {
+          "letra": "B",
+          "texto": "1.200 rpm."
+        },
+        {
+          "letra": "C",
+          "texto": "3.600 rpm."
+        },
+        {
+          "letra": "D",
+          "texto": "1.800 rpm."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "A velocidade síncrona é 120 × f ÷ número de polos: 120 × 60 ÷ 4 = 1.800 rpm. Com 2 polos seriam 3.600 rpm e com 6 polos, 1.200 rpm.",
+      "aula": {
+        "titulo": "Velocidade síncrona",
+        "texto": "**n = 120 × f ÷ p**. Em 60 Hz: 2 polos, **3.600**; 4 polos, **1.800**; 6 polos, **1.200**; 8 polos, **900** rpm.",
+        "exemplos": []
+      },
+      "dica": "Quanto mais polos, mais devagar.",
+      "dicaBolso": "4 polos em 60 Hz: 1.800.",
+      "fonte": "Máquinas elétricas: motores de indução (conteúdo técnico consagrado).",
+      "dificuldade": 3
+    },
+    {
+      "enunciado": "Em um comando elétrico, a função do relé térmico associado ao contator é:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "proteger o motor contra sobrecarga."
+        },
+        {
+          "letra": "B",
+          "texto": "proteger o motor contra raios."
+        },
+        {
+          "letra": "C",
+          "texto": "aumentar o torque do motor."
+        },
+        {
+          "letra": "D",
+          "texto": "inverter a rotação do motor."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "O relé térmico monitora a corrente e abre o comando quando ela fica acima do ajustado por algum tempo. Contra curto-circuito usam-se fusíveis ou disjuntor.",
+      "aula": {
+        "titulo": "Relé térmico",
+        "texto": "O **contator** liga e desliga a carga. O **relé térmico** protege contra **sobrecarga**. **Fusível ou disjuntor** cuida do curto-circuito.",
+        "exemplos": []
+      },
+      "dica": "O motor forçado aquece.",
+      "dicaBolso": "Relé térmico: sobrecarga.",
+      "fonte": "Comandos elétricos (conteúdo técnico consagrado).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "No comando de um motor por botoeiras, o contato auxiliar do contator ligado em paralelo com o botão liga serve para:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "manter o contator ligado depois que o botão é solto."
+        },
+        {
+          "letra": "B",
+          "texto": "desligar o motor quando ocorre uma sobrecarga."
+        },
+        {
+          "letra": "C",
+          "texto": "impedir que o botão desliga atue sobre o circuito."
+        },
+        {
+          "letra": "D",
+          "texto": "reduzir a tensão aplicada na bobina do contator."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "É o contato de selo, ou retenção. Ele mantém a bobina alimentada após o pulso no botão liga, até que o botão desliga ou a proteção abra o circuito.",
+      "aula": {
+        "titulo": "Contato de selo",
+        "texto": "O **selo** é um contato **normalmente aberto** em paralelo com o botão liga. Ele fecha com o contator e **mantém** a bobina energizada.",
+        "exemplos": []
+      },
+      "dica": "O botão volta sozinho, mas o motor continua.",
+      "dicaBolso": "Selo mantém ligado.",
+      "fonte": "Comandos elétricos (conteúdo técnico consagrado).",
+      "dificuldade": 3
+    },
+    {
+      "enunciado": "Um motor trifásico zumbe, não consegue partir e aquece. Uma causa provável é:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "o aterramento da carcaça."
+        },
+        {
+          "letra": "B",
+          "texto": "a rede com três fases iguais."
+        },
+        {
+          "letra": "C",
+          "texto": "a partida sem carga no eixo."
+        },
+        {
+          "letra": "D",
+          "texto": "a falta de uma das fases."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "Sem uma fase, o motor não forma o campo girante de partida, zumbe e aquece rapidamente. Tensões equilibradas, aterramento e partida sem carga são condições normais ou favoráveis.",
+      "aula": {
+        "titulo": "Falta de fase",
+        "texto": "Motor que **zumbe e não gira**: meça a tensão nas **três fases** e confira fusíveis, contatos e conexões. **Desligue logo**, para não queimar.",
+        "exemplos": []
+      },
+      "dica": "Ele precisa das três para partir.",
+      "dicaBolso": "Zumbiu e não girou: cheque as fases.",
+      "fonte": "Máquinas elétricas: motores de indução (conteúdo técnico consagrado).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Na iluminação pública, o componente que liga a luminária ao anoitecer e a desliga ao amanhecer é o:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "relé térmico."
+        },
+        {
+          "letra": "B",
+          "texto": "reator eletrônico."
+        },
+        {
+          "letra": "C",
+          "texto": "relé fotoelétrico."
+        },
+        {
+          "letra": "D",
+          "texto": "ignitor da lâmpada."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "O relé fotoelétrico reage à luz do ambiente. O relé térmico protege motores, o reator limita a corrente da lâmpada de descarga e o ignitor dá o pulso de partida.",
+      "aula": {
+        "titulo": "Relé fotoelétrico",
+        "texto": "O **relé fotoelétrico** (fotocélula) comanda a luminária pela **luz natural**. Se a lâmpada fica acesa de dia, ele é um dos primeiros itens a verificar.",
+        "exemplos": []
+      },
+      "dica": "Procure o que \"enxerga\" a luz.",
+      "dicaBolso": "Fotoelétrico sente a luz.",
+      "fonte": "Iluminação pública (conteúdo técnico consagrado).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "De acordo com a NR-10, a primeira etapa da desenergização de uma instalação elétrica é:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "a instalação do aterramento temporário."
+        },
+        {
+          "letra": "B",
+          "texto": "o seccionamento."
+        },
+        {
+          "letra": "C",
+          "texto": "a constatação da ausência de tensão."
+        },
+        {
+          "letra": "D",
+          "texto": "a instalação da sinalização."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "A sequência começa pelo seccionamento, segue com o impedimento de reenergização e a constatação da ausência de tensão, e só depois vêm o aterramento temporário, a proteção dos elementos energizados e a sinalização.",
+      "aula": {
+        "titulo": "Sequência da desenergização",
+        "texto": "1) **seccionar**; 2) **impedir a reenergização**; 3) **constatar ausência de tensão**; 4) **aterrar** temporariamente; 5) **proteger** partes energizadas; 6) **sinalizar**.",
+        "exemplos": []
+      },
+      "dica": "Antes de tudo, é preciso cortar.",
+      "dicaBolso": "Seccionar, travar, testar, aterrar.",
+      "fonte": "Norma Regulamentadora nº 10 (NR-10), item 10.5.1.",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Um eletricista desligou o disjuntor de um circuito, travou-o e vai iniciar o reparo. Pela NR-10, o próximo passo é:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "iniciar o reparo imediatamente."
+        },
+        {
+          "letra": "B",
+          "texto": "constatar a ausência de tensão."
+        },
+        {
+          "letra": "C",
+          "texto": "remover o bloqueio do disjuntor."
+        },
+        {
+          "letra": "D",
+          "texto": "dispensar o uso de sinalização."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "Depois do seccionamento e do impedimento de reenergização, a norma exige constatar a ausência de tensão. Só então se faz o aterramento temporário e as demais etapas.",
+      "aula": {
+        "titulo": "Desligado não é desenergizado",
+        "texto": "Circuito apenas **desligado** ainda pode ter tensão, por erro ou retorno. **Teste** com instrumento adequado antes de tocar.",
+        "exemplos": []
+      },
+      "dica": "Desligou e travou: confie só no teste.",
+      "dicaBolso": "Travou, agora teste.",
+      "fonte": "Norma Regulamentadora nº 10 (NR-10), item 10.5.1.",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Segundo a NR-10, o trabalhador que comprova conclusão de curso específico na área elétrica, reconhecido pelo Sistema Oficial de Ensino, é considerado:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "habilitado."
+        },
+        {
+          "letra": "B",
+          "texto": "capacitado."
+        },
+        {
+          "letra": "C",
+          "texto": "qualificado."
+        },
+        {
+          "letra": "D",
+          "texto": "autorizado."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "Qualificado é quem concluiu o curso reconhecido. Habilitado é o qualificado com registro no conselho. Capacitado é treinado sob responsabilidade de profissional habilitado e autorizado. Autorizado é quem tem anuência formal da empresa.",
+      "aula": {
+        "titulo": "Quem é quem na NR-10",
+        "texto": "**Qualificado**: curso. **Habilitado**: curso e **registro no conselho**. **Capacitado**: treinado sob profissional habilitado e autorizado. **Autorizado**: **anuência formal da empresa**.",
+        "exemplos": []
+      },
+      "dica": "Aqui só se fala do curso.",
+      "dicaBolso": "Curso qualifica; registro habilita.",
+      "fonte": "Norma Regulamentadora nº 10 (NR-10), item 10.8.",
+      "dificuldade": 3
+    },
+    {
+      "enunciado": "Com base na NR-10, é considerada baixa tensão, em corrente alternada, a tensão entre fases ou entre fase e terra:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "acima de 24 V e até 380 V."
+        },
+        {
+          "letra": "B",
+          "texto": "acima de 127 V e até 600 V."
+        },
+        {
+          "letra": "C",
+          "texto": "acima de 220 V e até 13.800 V."
+        },
+        {
+          "letra": "D",
+          "texto": "acima de 50 V e até 1.000 V."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "O glossário da NR-10 define baixa tensão como superior a 50 V em corrente alternada e igual ou inferior a 1.000 V. Acima de 1.000 V já é alta tensão.",
+      "aula": {
+        "titulo": "Faixas de tensão",
+        "texto": "Em **corrente alternada**: até **50 V**, extrabaixa; de **50 a 1.000 V**, baixa; acima de **1.000 V**, alta tensão.",
+        "exemplos": []
+      },
+      "dica": "O limite de cima é um número redondo.",
+      "dicaBolso": "Baixa: de 50 a 1.000 V.",
+      "fonte": "Norma Regulamentadora nº 10 (NR-10), glossário.",
+      "dificuldade": 3
+    },
+    {
+      "enunciado": "Quanto às vestimentas e ao uso de objetos nos serviços em instalações elétricas, a NR-10:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "proíbe o uso de adornos pessoais nesses trabalhos."
+        },
+        {
+          "letra": "B",
+          "texto": "permite relógio metálico em serviço de baixa tensão."
+        },
+        {
+          "letra": "C",
+          "texto": "libera anéis e correntes quando há luva isolante."
+        },
+        {
+          "letra": "D",
+          "texto": "deixa o uso de adornos a critério do trabalhador."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "A norma veda o uso de adornos pessoais nos trabalhos com instalações elétricas ou em suas proximidades. Não há exceção por tensão ou por uso de luvas.",
+      "aula": {
+        "titulo": "Sem adornos no serviço",
+        "texto": "Anel, relógio, corrente e pulseira **conduzem eletricidade** e podem enroscar. A NR-10 **veda** o uso em serviço.",
+        "exemplos": []
+      },
+      "dica": "Metal no corpo é risco.",
+      "dicaBolso": "Adorno não entra no serviço.",
+      "fonte": "Norma Regulamentadora nº 10 (NR-10), item 10.2.9.3.",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "A respeito das luvas isolantes de borracha usadas em serviços elétricos, é correto afirmar que devem ser:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "inspecionadas antes do uso e adequadas à classe de tensão."
+        },
+        {
+          "letra": "B",
+          "texto": "usadas mesmo com pequenos furos, se a rede for de 127 V."
+        },
+        {
+          "letra": "C",
+          "texto": "substituídas por luvas de raspa em circuitos energizados."
+        },
+        {
+          "letra": "D",
+          "texto": "guardadas junto das ferramentas de corte, para uso rápido."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "Luva isolante deve corresponder à tensão do serviço e estar íntegra. Qualquer furo elimina a proteção, luva de raspa não isola, e o contato com ferramentas cortantes pode danificá-la.",
+      "aula": {
+        "titulo": "Cuidados com a luva isolante",
+        "texto": "Confira a **classe de tensão**, procure **furos** antes de cada uso e use a **luva de cobertura** por cima. Guarde longe de objetos cortantes.",
+        "exemplos": []
+      },
+      "dica": "Um furo já elimina a proteção.",
+      "dicaBolso": "Luva certa, inteira e testada.",
+      "fonte": "NR-6 e NR-10 (equipamentos de proteção individual).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Conforme a NR-35, considera-se trabalho em altura toda atividade com risco de queda executada acima do nível inferior em mais de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "1,00 m."
+        },
+        {
+          "letra": "B",
+          "texto": "3,00 m."
+        },
+        {
+          "letra": "C",
+          "texto": "5,00 m."
+        },
+        {
+          "letra": "D",
+          "texto": "2,00 m."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "A NR-35 define trabalho em altura como a atividade com diferença de nível acima de 2,00 m do nível inferior, em que haja risco de queda.",
+      "aula": {
+        "titulo": "O que é trabalho em altura",
+        "texto": "Acima de **2,00 m** e com **risco de queda**, valem as regras da NR-35: capacitação, análise de risco e sistema de proteção.",
+        "exemplos": []
+      },
+      "dica": "É pouco mais que a altura de uma porta.",
+      "dicaBolso": "NR-35: acima de 2 metros.",
+      "fonte": "Norma Regulamentadora nº 35 (NR-35), campo de aplicação.",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Ao encontrar um colega recebendo choque, preso a um cabo energizado, a primeira atitude deve ser:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "puxar o colega pela mão."
+        },
+        {
+          "letra": "B",
+          "texto": "jogar água sobre o cabo."
+        },
+        {
+          "letra": "C",
+          "texto": "desligar a energia do circuito."
+        },
+        {
+          "letra": "D",
+          "texto": "iniciar a massagem cardíaca."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "O socorrista não pode tocar na vítima energizada, sob risco de levar choque também. Primeiro se corta a energia. Depois se chama socorro e se avalia a necessidade de reanimação.",
+      "aula": {
+        "titulo": "Socorro no choque elétrico",
+        "texto": "**Corte a energia** antes de tocar na vítima. Depois acione o **SAMU (192)** e, se não houver respiração normal, inicie a **reanimação**.",
+        "exemplos": []
+      },
+      "dica": "Cuide para não virar a segunda vítima.",
+      "dicaBolso": "Primeiro, desligue.",
+      "fonte": "Primeiros socorros em acidentes elétricos: Ministério da Saúde e NR-10, item 10.12.",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Para combater um princípio de incêndio em quadro elétrico energizado, o extintor indicado é o de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "água pressurizada."
+        },
+        {
+          "letra": "B",
+          "texto": "gás carbônico (CO2)."
+        },
+        {
+          "letra": "C",
+          "texto": "espuma mecânica."
+        },
+        {
+          "letra": "D",
+          "texto": "água com aditivo."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "Equipamento energizado é fogo de classe C, que pede agente não condutor, como CO2 ou pó químico. Água e espuma conduzem eletricidade.",
+      "aula": {
+        "titulo": "Fogo de classe C",
+        "texto": "**Classe C** é o equipamento **energizado**. Use **CO2 ou pó**. Nunca água ou espuma enquanto houver energia.",
+        "exemplos": []
+      },
+      "dica": "O agente não pode conduzir eletricidade.",
+      "dicaBolso": "Energizado: CO2 ou pó.",
+      "fonte": "NR-23 e classes de incêndio (conteúdo técnico consagrado).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Uma emenda de cabos aquece e escurece a fita isolante. A causa mais provável é:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "tensão nula no circuito."
+        },
+        {
+          "letra": "B",
+          "texto": "mau contato na conexão."
+        },
+        {
+          "letra": "C",
+          "texto": "uso de cabo muito grosso."
+        },
+        {
+          "letra": "D",
+          "texto": "excesso de aterramento."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "Uma emenda frouxa ou oxidada tem resistência alta, e a passagem da corrente gera calor. É preciso refazer a conexão com o circuito desenergizado.",
+      "aula": {
+        "titulo": "Aquecimento em emendas",
+        "texto": "**Mau contato** aumenta a resistência e gera **calor**, com risco de incêndio. Refaça com emenda firme ou conector adequado e isole bem.",
+        "exemplos": []
+      },
+      "dica": "Conexão frouxa esquenta.",
+      "dicaBolso": "Emenda quente é mau contato.",
+      "fonte": "Manutenção de instalações elétricas (conteúdo técnico consagrado).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "O aterramento da carcaça metálica de um equipamento tem como finalidade:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "aumentar a tensão disponível para o funcionamento do equipamento."
+        },
+        {
+          "letra": "B",
+          "texto": "reduzir o consumo de energia registrado no medidor do prédio."
+        },
+        {
+          "letra": "C",
+          "texto": "oferecer caminho à corrente de falta e permitir a atuação da proteção."
+        },
+        {
+          "letra": "D",
+          "texto": "substituir o condutor neutro na alimentação dos aparelhos."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "Se uma fase tocar a carcaça, a corrente de falta segue pelo condutor de proteção e o dispositivo desliga o circuito. O terra não alimenta aparelhos nem reduz consumo.",
+      "aula": {
+        "titulo": "Para que serve o aterramento",
+        "texto": "O condutor de **proteção** evita que a carcaça fique com tensão perigosa e faz a **proteção atuar**. Nunca use o terra como **neutro**.",
+        "exemplos": []
+      },
+      "dica": "Pense na fase que encosta no metal.",
+      "dicaBolso": "Terra protege, não alimenta.",
+      "fonte": "ABNT NBR 5410 (Instalações elétricas de baixa tensão), proteção contra choques elétricos.",
+      "dificuldade": 2
+    }
+  ]
+}

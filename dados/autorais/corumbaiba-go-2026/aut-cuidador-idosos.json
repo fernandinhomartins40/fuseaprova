@@ -1,0 +1,1355 @@
+{
+  "assunto": "aut-cuidador-idosos",
+  "nome": "Cuidador de Idosos: cuidados, direitos e ILPI",
+  "cargos": [
+    20
+  ],
+  "status": "rascunho",
+  "origem": "autoral",
+  "questoes": [
+    {
+      "enunciado": "De acordo com o Estatuto da Pessoa Idosa, é considerada idosa a pessoa com idade igual ou superior a:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "60 anos."
+        },
+        {
+          "letra": "B",
+          "texto": "55 anos."
+        },
+        {
+          "letra": "C",
+          "texto": "65 anos."
+        },
+        {
+          "letra": "D",
+          "texto": "70 anos."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "O art. 1º fixa 60 anos. A idade de 65 anos aparece em direitos específicos, como a gratuidade no transporte coletivo urbano.",
+      "aula": {
+        "titulo": "Quem é pessoa idosa",
+        "texto": "**60 anos ou mais**: pessoa idosa. **65**: transporte urbano gratuito. **Mais de 80**: prioridade especial.",
+        "exemplos": []
+      },
+      "dica": "Cuidado para não confundir com a idade do transporte gratuito.",
+      "dicaBolso": "Idosa a partir dos 60.",
+      "fonte": "Lei nº 10.741/2003 (Estatuto da Pessoa Idosa), art. 1º (planalto.gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Entre as pessoas idosas, o Estatuto assegura prioridade especial às que têm mais de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "65 anos."
+        },
+        {
+          "letra": "B",
+          "texto": "70 anos."
+        },
+        {
+          "letra": "C",
+          "texto": "75 anos."
+        },
+        {
+          "letra": "D",
+          "texto": "80 anos."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "O art. 3º, § 2º, dá prioridade especial aos maiores de 80 anos, atendidos antes das demais pessoas idosas.",
+      "aula": {
+        "titulo": "Prioridade especial",
+        "texto": "Os **maiores de 80 anos** têm preferência **sobre as outras pessoas idosas**. Na saúde, a exceção é a emergência.",
+        "exemplos": []
+      },
+      "dica": "É a prioridade dentro da prioridade.",
+      "dicaBolso": "Mais de 80: primeiro da fila.",
+      "fonte": "Lei nº 10.741/2003 (Estatuto da Pessoa Idosa), art. 3º, § 2º (planalto.gov.br).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Segundo o Estatuto da Pessoa Idosa, assegurar com absoluta prioridade os direitos da pessoa idosa é obrigação:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "apenas dos filhos e dos netos que moram com a pessoa idosa."
+        },
+        {
+          "letra": "B",
+          "texto": "somente do poder público, por meio da assistência social."
+        },
+        {
+          "letra": "C",
+          "texto": "da família, da comunidade, da sociedade e do poder público."
+        },
+        {
+          "letra": "D",
+          "texto": "exclusiva do cuidador contratado pela família ou instituição."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "O art. 3º divide a obrigação entre família, comunidade, sociedade e poder público. Nenhum deles responde sozinho.",
+      "aula": {
+        "titulo": "Dever de todos",
+        "texto": "O art. 3º traz quatro responsáveis: **família, comunidade, sociedade e poder público**.",
+        "exemplos": []
+      },
+      "dica": "A lei não deixa a tarefa com um só.",
+      "dicaBolso": "Proteger o idoso é dever de todos.",
+      "fonte": "Lei nº 10.741/2003 (Estatuto da Pessoa Idosa), art. 3º (planalto.gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Uma cuidadora percebe manchas roxas repetidas e medo diante de um familiar, e suspeita de violência contra a pessoa idosa. A conduta correta é:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "aguardar uma prova definitiva antes de contar a alguém."
+        },
+        {
+          "letra": "B",
+          "texto": "comunicar a suspeita à equipe e aos órgãos de proteção."
+        },
+        {
+          "letra": "C",
+          "texto": "tratar o assunto somente com o familiar suspeito."
+        },
+        {
+          "letra": "D",
+          "texto": "pedir à pessoa idosa que esqueça o que aconteceu."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "A suspeita já basta para comunicar. O caso pode ser levado à autoridade policial, ao Ministério Público, aos Conselhos da Pessoa Idosa e ao Disque 100. Falar só com o suspeito aumenta o risco.",
+      "aula": {
+        "titulo": "Suspeita de violência",
+        "texto": "Não é preciso ter **certeza**. Comunique à **equipe, ao Conselho, ao Ministério Público, à polícia** ou ao **Disque 100**, e registre o que observou.",
+        "exemplos": []
+      },
+      "dica": "A lei fala em suspeita ou confirmação.",
+      "dicaBolso": "Suspeitou, comunique.",
+      "fonte": "Lei nº 10.741/2003 (Estatuto da Pessoa Idosa), arts. 6º e 19 (planalto.gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Deixar a pessoa idosa sem alimentação, higiene ou medicamentos necessários, por omissão de quem deveria cuidar, caracteriza:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "violência patrimonial."
+        },
+        {
+          "letra": "B",
+          "texto": "negligência."
+        },
+        {
+          "letra": "C",
+          "texto": "autonomia."
+        },
+        {
+          "letra": "D",
+          "texto": "violência sexual."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "Negligência é a omissão de cuidados devidos. A violência patrimonial envolve dinheiro e bens, e autonomia é a capacidade de decidir.",
+      "aula": {
+        "titulo": "Tipos de violência",
+        "texto": "**Física**: agressão. **Psicológica**: humilhação. **Patrimonial**: uso indevido de bens. **Negligência**: **omissão** de cuidado.",
+        "exemplos": []
+      },
+      "dica": "O problema é o que deixou de ser feito.",
+      "dicaBolso": "Omitir cuidado é negligência.",
+      "fonte": "Lei nº 10.741/2003 (Estatuto da Pessoa Idosa), art. 4º (planalto.gov.br). Envelhecimento e saúde da pessoa idosa, Cadernos de Atenção Básica nº 19 (Ministério da Saúde).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Um parente fica com o cartão do benefício da pessoa idosa e usa o dinheiro em proveito próprio, contra a vontade dela. Essa situação é um exemplo de violência:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "física ou corporal."
+        },
+        {
+          "letra": "B",
+          "texto": "por autonegligência."
+        },
+        {
+          "letra": "C",
+          "texto": "financeira ou patrimonial."
+        },
+        {
+          "letra": "D",
+          "texto": "sexual ou íntima."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "A apropriação da renda é violência financeira ou patrimonial. O Estatuto pune quem se apropria dos rendimentos da pessoa idosa, no art. 102.",
+      "aula": {
+        "titulo": "Violência patrimonial",
+        "texto": "Usar **renda, cartão ou bens** da pessoa idosa sem consentimento é **crime** previsto no Estatuto. O dinheiro é **dela**.",
+        "exemplos": []
+      },
+      "dica": "Observe o que foi tomado.",
+      "dicaBolso": "Dinheiro do idoso é do idoso.",
+      "fonte": "Lei nº 10.741/2003 (Estatuto da Pessoa Idosa), art. 102 (planalto.gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "A pessoa idosa internada em um hospital tem direito, segundo o Estatuto, a:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "acompanhante somente durante o horário de visita dos demais pacientes."
+        },
+        {
+          "letra": "B",
+          "texto": "acompanhante somente se tiver mais de 80 anos completos de idade."
+        },
+        {
+          "letra": "C",
+          "texto": "acompanhante apenas quando a família pagar uma taxa ao hospital."
+        },
+        {
+          "letra": "D",
+          "texto": "acompanhante, com condições adequadas para a permanência em tempo integral."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "O art. 16 garante o direito a acompanhante à pessoa idosa internada ou em observação, em tempo integral, segundo o critério médico. Não há exigência de 80 anos nem taxa.",
+      "aula": {
+        "titulo": "Direito a acompanhante",
+        "texto": "Vale para **internação e observação**. A impossibilidade deve ser **justificada por escrito** pelo profissional de saúde responsável.",
+        "exemplos": []
+      },
+      "dica": "O direito não se limita à visita.",
+      "dicaBolso": "Idoso internado tem acompanhante.",
+      "fonte": "Lei nº 10.741/2003 (Estatuto da Pessoa Idosa), art. 16 (planalto.gov.br).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "A pessoa idosa que está no domínio de suas faculdades mentais tem, em relação ao tratamento de saúde, o direito de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "optar pelo tratamento que considerar mais favorável."
+        },
+        {
+          "letra": "B",
+          "texto": "ter a escolha feita sempre pelo filho mais velho."
+        },
+        {
+          "letra": "C",
+          "texto": "aceitar a decisão do cuidador, mesmo discordando."
+        },
+        {
+          "letra": "D",
+          "texto": "ser informada só depois do início do tratamento."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "O art. 17 garante a opção à própria pessoa idosa capaz de decidir. Familiares e profissionais só decidem nas situações previstas na lei, como a impossibilidade de ela opinar.",
+      "aula": {
+        "titulo": "Quem decide é a pessoa",
+        "texto": "Idade **não tira** a capacidade de decidir. O cuidador **informa, apoia e respeita** a escolha.",
+        "exemplos": []
+      },
+      "dica": "Idade avançada não é incapacidade.",
+      "dicaBolso": "Lúcido decide por si.",
+      "fonte": "Lei nº 10.741/2003 (Estatuto da Pessoa Idosa), art. 17 (planalto.gov.br).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "A capacidade de decidir sobre a própria vida, segundo os próprios valores, e a capacidade de realizar tarefas sem ajuda são chamadas, respectivamente, de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "autonomia e independência."
+        },
+        {
+          "letra": "B",
+          "texto": "independência e autonomia."
+        },
+        {
+          "letra": "C",
+          "texto": "senilidade e senescência."
+        },
+        {
+          "letra": "D",
+          "texto": "dependência e tutela."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "Autonomia é decidir, e independência é executar. Uma pessoa pode precisar de ajuda para se vestir e, ainda assim, escolher a roupa.",
+      "aula": {
+        "titulo": "Autonomia e independência",
+        "texto": "**Autonomia**: **decidir**. **Independência**: **fazer sozinho**. Quem perde a segunda pode manter a primeira.",
+        "exemplos": []
+      },
+      "dica": "Uma está na cabeça; a outra, na ação.",
+      "dicaBolso": "Autonomia decide; independência faz.",
+      "fonte": "Envelhecimento e saúde da pessoa idosa, Cadernos de Atenção Básica nº 19 (Ministério da Saúde).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "O envelhecimento natural, com mudanças graduais que não são doença, é denominado:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "senilidade."
+        },
+        {
+          "letra": "B",
+          "texto": "demência."
+        },
+        {
+          "letra": "C",
+          "texto": "delirium."
+        },
+        {
+          "letra": "D",
+          "texto": "senescência."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "Senescência é o envelhecimento fisiológico. Senilidade é o envelhecimento acompanhado de doença, e demência e delirium são alterações patológicas.",
+      "aula": {
+        "titulo": "Senescência e senilidade",
+        "texto": "**Senescência**: mudanças **naturais**, como cabelos brancos. **Senilidade**: mudanças por **doença**.",
+        "exemplos": []
+      },
+      "dica": "Envelhecer não é adoecer.",
+      "dicaBolso": "Senescência é natural.",
+      "fonte": "Envelhecimento e saúde da pessoa idosa, Cadernos de Atenção Básica nº 19 (Ministério da Saúde).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Durante o banho, a pessoa idosa consegue lavar o rosto e os braços, mas de forma lenta. O cuidador deve:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "fazer todo o banho sozinho para terminar mais depressa."
+        },
+        {
+          "letra": "B",
+          "texto": "suspender o banho até que ela consiga fazer tudo sozinha."
+        },
+        {
+          "letra": "C",
+          "texto": "deixar que ela lave essas partes e ajudar no que não consegue."
+        },
+        {
+          "letra": "D",
+          "texto": "apressá-la, avisando que há outras tarefas para cumprir."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "Estimular o que ela consegue fazer preserva a independência e a autoestima. Fazer tudo por ela acelera a perda da capacidade.",
+      "aula": {
+        "titulo": "Ajudar sem substituir",
+        "texto": "O cuidador **faz com** a pessoa, não **por** ela. Dê tempo, incentive e **complete** só o que faltar.",
+        "exemplos": []
+      },
+      "dica": "Lento não é incapaz.",
+      "dicaBolso": "Ajude só no que falta.",
+      "fonte": "Guia Prático do Cuidador (Ministério da Saúde).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Antes do banho de chuveiro, uma medida que previne queimadura e queda é:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "encerar o piso do banheiro e retirar as barras de apoio."
+        },
+        {
+          "letra": "B",
+          "texto": "testar a temperatura da água e usar tapete antiderrapante."
+        },
+        {
+          "letra": "C",
+          "texto": "trancar a porta por dentro e deixar a pessoa sozinha."
+        },
+        {
+          "letra": "D",
+          "texto": "molhar o piso antes e usar chinelo de sola lisa."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "A sensibilidade ao calor pode estar reduzida, e o piso molhado é o principal risco. Cera, sola lisa e porta trancada aumentam o perigo e atrasam o socorro.",
+      "aula": {
+        "titulo": "Banho seguro",
+        "texto": "**Teste a água**, separe tudo antes, use **piso antiderrapante, barras** e **cadeira de banho** se preciso. Não deixe sozinha quem tem risco de queda.",
+        "exemplos": []
+      },
+      "dica": "São dois riscos: calor e escorregão.",
+      "dicaBolso": "Água testada, piso firme.",
+      "fonte": "Guia Prático do Cuidador (Ministério da Saúde).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Sobre a higiene da prótese dentária removível da pessoa idosa, é correto:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "deixá-la na boca o tempo todo, para não perder a adaptação."
+        },
+        {
+          "letra": "B",
+          "texto": "retirá-la e escová-la após as refeições e limpar também a boca."
+        },
+        {
+          "letra": "C",
+          "texto": "lavá-la com água fervente uma vez por semana, sem escova."
+        },
+        {
+          "letra": "D",
+          "texto": "limpar somente a prótese, pois a gengiva não junta resíduos."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "A prótese e a boca acumulam restos e microrganismos. A água fervente deforma o material, e o uso contínuo favorece lesões e infecções.",
+      "aula": {
+        "titulo": "Higiene da prótese",
+        "texto": "**Retire, escove e enxágue** a prótese; limpe **gengiva e língua**. Procure **feridas** e avise a equipe. Nada de água fervente.",
+        "exemplos": []
+      },
+      "dica": "A gengiva também precisa de limpeza.",
+      "dicaBolso": "Limpe a prótese e a boca.",
+      "fonte": "Guia Prático do Cuidador (Ministério da Saúde).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "A pessoa idosa pode se desidratar com facilidade porque:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "o corpo passa a armazenar mais água com a idade."
+        },
+        {
+          "letra": "B",
+          "texto": "a água deixa de ser absorvida depois dos 60 anos."
+        },
+        {
+          "letra": "C",
+          "texto": "a sensação de sede costuma diminuir com a idade."
+        },
+        {
+          "letra": "D",
+          "texto": "os rins passam a eliminar menos sal e mais potássio."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "Com menos sede e menor reserva de água, a pessoa esquece de beber. O cuidador deve oferecer líquidos várias vezes ao dia, respeitando as restrições médicas.",
+      "aula": {
+        "titulo": "Hidratação",
+        "texto": "**Ofereça** água mesmo sem pedido. Sinais de alerta: **boca seca, urina escura, sonolência e confusão**. Atenção a quem tem **restrição de líquidos**.",
+        "exemplos": []
+      },
+      "dica": "Ela pode não pedir água.",
+      "dicaBolso": "Não espere a sede.",
+      "fonte": "Envelhecimento e saúde da pessoa idosa, Cadernos de Atenção Básica nº 19 (Ministério da Saúde).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "A posição mais segura para alimentar uma pessoa idosa acamada que pode comer pela boca é:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "deitada de costas, sem travesseiro."
+        },
+        {
+          "letra": "B",
+          "texto": "deitada de bruços, com a cabeça virada."
+        },
+        {
+          "letra": "C",
+          "texto": "com a cabeça inclinada para trás."
+        },
+        {
+          "letra": "D",
+          "texto": "sentada ou com o tronco bem elevado."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "O tronco elevado facilita engolir e reduz o risco de engasgo e aspiração. Deitar ou inclinar a cabeça para trás abre caminho para o alimento chegar ao pulmão.",
+      "aula": {
+        "titulo": "Posição na refeição",
+        "texto": "Tronco **elevado**, porções **pequenas**, ritmo **calmo**. Depois, mantenha-a elevada por **cerca de 30 minutos**.",
+        "exemplos": []
+      },
+      "dica": "A gravidade deve ajudar a engolir.",
+      "dicaBolso": "Comer, só com o tronco alto.",
+      "fonte": "Guia Prático do Cuidador (Ministério da Saúde).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Durante as refeições, a pessoa idosa tosse com frequência, fica com voz molhada e demora a engolir. O cuidador deve:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "comunicar à equipe de saúde, pois pode haver dificuldade para engolir."
+        },
+        {
+          "letra": "B",
+          "texto": "oferecer líquidos em grande quantidade para empurrar os alimentos."
+        },
+        {
+          "letra": "C",
+          "texto": "manter tudo como está, porque isso é normal em qualquer idoso."
+        },
+        {
+          "letra": "D",
+          "texto": "suspender por conta própria toda a alimentação pela boca."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "São sinais de disfagia, que pode causar engasgo e pneumonia. A avaliação define a consistência segura dos alimentos. Empurrar com líquido aumenta o risco.",
+      "aula": {
+        "titulo": "Sinais de disfagia",
+        "texto": "**Tosse, engasgo, voz molhada e demora** ao engolir pedem avaliação. O **fonoaudiólogo** orienta a consistência e a postura.",
+        "exemplos": []
+      },
+      "dica": "Não é normal tossir em toda refeição.",
+      "dicaBolso": "Tossiu ao comer, avise.",
+      "fonte": "Envelhecimento e saúde da pessoa idosa, Cadernos de Atenção Básica nº 19 (Ministério da Saúde).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Para prevenir lesões por pressão em pessoa acamada, o cuidador deve:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "mudar a posição com regularidade e manter a pele limpa e seca."
+        },
+        {
+          "letra": "B",
+          "texto": "massagear com força as áreas avermelhadas sobre os ossos."
+        },
+        {
+          "letra": "C",
+          "texto": "arrastar a pessoa no lençol para mudar a posição dela."
+        },
+        {
+          "letra": "D",
+          "texto": "manter a pessoa sempre deitada de costas, para descansar."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "Alternar a posição alivia a pressão nos ossos. Massagear a área vermelha e arrastar o corpo lesionam ainda mais a pele.",
+      "aula": {
+        "titulo": "Prevenção de lesão por pressão",
+        "texto": "**Mude de posição** (em geral a cada **2 horas** no leito, ou como a equipe orientar), **levante** em vez de arrastar, e observe **calcanhares, quadril e região sacra**.",
+        "exemplos": []
+      },
+      "dica": "O inimigo é a pressão no mesmo ponto.",
+      "dicaBolso": "Virar, secar e observar.",
+      "fonte": "Guia Prático do Cuidador (Ministério da Saúde).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Uma área avermelhada na região sacra de pessoa acamada, que não desaparece quando a pressão é aliviada, é sinal de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "boa circulação no local."
+        },
+        {
+          "letra": "B",
+          "texto": "reação normal ao banho."
+        },
+        {
+          "letra": "C",
+          "texto": "cicatrização já completa."
+        },
+        {
+          "letra": "D",
+          "texto": "lesão por pressão em fase inicial."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "A vermelhidão que não some é o primeiro estágio da lesão. É hora de aliviar a pressão e avisar a equipe, antes que a pele se abra.",
+      "aula": {
+        "titulo": "O primeiro sinal na pele",
+        "texto": "Pele íntegra com **vermelhidão persistente** já é alerta. **Alivie a pressão**, não massageie e **comunique**.",
+        "exemplos": []
+      },
+      "dica": "Observe se a cor volta ao normal.",
+      "dicaBolso": "Vermelho que não some é alerta.",
+      "fonte": "Envelhecimento e saúde da pessoa idosa, Cadernos de Atenção Básica nº 19 (Ministério da Saúde).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Ao transferir a pessoa idosa da cama para a cadeira de rodas, o cuidador deve primeiro:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "soltar os freios para a cadeira se ajustar."
+        },
+        {
+          "letra": "B",
+          "texto": "puxar a pessoa pelos braços até ela levantar."
+        },
+        {
+          "letra": "C",
+          "texto": "travar as rodas e afastar os apoios dos pés."
+        },
+        {
+          "letra": "D",
+          "texto": "colocar a cadeira longe, para ela caminhar."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "Com a cadeira solta, a pessoa pode cair. Puxar pelos braços machuca o ombro, e a cadeira deve ficar próxima, do lado mais forte.",
+      "aula": {
+        "titulo": "Transferência segura",
+        "texto": "Cadeira **perto** e **travada**, apoios **afastados**, calçado firme. Explique o movimento e segure pelo **tronco**, dobrando os joelhos.",
+        "exemplos": []
+      },
+      "dica": "A cadeira não pode andar.",
+      "dicaBolso": "Trave antes de transferir.",
+      "fonte": "Guia Prático do Cuidador (Ministério da Saúde).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "A pessoa idosa que usa bengala por fraqueza na perna direita deve segurá-la, em geral:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "com a mão direita."
+        },
+        {
+          "letra": "B",
+          "texto": "com a mão esquerda."
+        },
+        {
+          "letra": "C",
+          "texto": "com as duas mãos."
+        },
+        {
+          "letra": "D",
+          "texto": "na mão da perna fraca."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "A bengala vai do lado oposto ao da perna comprometida e avança junto com ela, o que divide melhor o peso. A mão da perna fraca seria a direita.",
+      "aula": {
+        "titulo": "Uso da bengala",
+        "texto": "Bengala no **lado oposto** ao da perna fraca, com o punho na altura do **quadril** e ponteira de **borracha** em bom estado.",
+        "exemplos": []
+      },
+      "dica": "Fica do lado contrário ao problema.",
+      "dicaBolso": "Bengala no lado bom.",
+      "fonte": "Envelhecimento e saúde da pessoa idosa, Cadernos de Atenção Básica nº 19 (Ministério da Saúde).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Entre as medidas para prevenir quedas em casa, está correta:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "deixar fios no corredor, presos somente nas pontas."
+        },
+        {
+          "letra": "B",
+          "texto": "retirar tapetes soltos e iluminar o caminho até o banheiro."
+        },
+        {
+          "letra": "C",
+          "texto": "usar chinelos largos e abertos para dar mais conforto."
+        },
+        {
+          "letra": "D",
+          "texto": "apagar todas as luzes à noite para melhorar o sono."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "Tapete solto, fio, pouca luz e calçado largo são causas comuns de queda. A luz noturna ajuda quem se levanta para ir ao banheiro.",
+      "aula": {
+        "titulo": "Casa sem quedas",
+        "texto": "**Sem tapetes soltos e fios**, com **luz noturna**, **barras** no banheiro, calçado **fechado e antiderrapante**.",
+        "exemplos": []
+      },
+      "dica": "Pense no caminho à noite.",
+      "dicaBolso": "Caminho livre e iluminado.",
+      "fonte": "Envelhecimento e saúde da pessoa idosa, Cadernos de Atenção Básica nº 19 (Ministério da Saúde).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "A pessoa idosa cai, sente dor forte no quadril e não consegue mexer a perna. O cuidador deve:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "levantá-la depressa e ajudá-la a caminhar."
+        },
+        {
+          "letra": "B",
+          "texto": "puxar a perna dela para colocá-la no lugar."
+        },
+        {
+          "letra": "C",
+          "texto": "não movimentá-la e chamar o SAMU, pelo 192."
+        },
+        {
+          "letra": "D",
+          "texto": "oferecer comida e esperar a dor passar."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "Há suspeita de fratura. Movimentar pode agravar a lesão. Também não se deve dar alimento, porque ela pode precisar de cirurgia.",
+      "aula": {
+        "titulo": "Queda com suspeita de fratura",
+        "texto": "**Não levante**. Acalme, aqueça, **ligue 192** e observe a consciência e a respiração. **Nada pela boca**.",
+        "exemplos": []
+      },
+      "dica": "Mexer pode piorar.",
+      "dicaBolso": "Suspeita de fratura: não mexa.",
+      "fonte": "Protocolos do SAMU 192 e Guia Prático do Cuidador (Ministério da Saúde).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "A pessoa idosa engasga, mas consegue tossir com força e falar. A conduta inicial é:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "dar água para empurrar o alimento."
+        },
+        {
+          "letra": "B",
+          "texto": "pôr os dedos na garganta, às cegas."
+        },
+        {
+          "letra": "C",
+          "texto": "deitá-la de costas imediatamente."
+        },
+        {
+          "letra": "D",
+          "texto": "incentivar a tosse e observar."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "A tosse eficaz mostra que o ar passa e é a melhor forma de expulsar o alimento. Água e dedos às cegas podem empurrar o objeto e bloquear tudo.",
+      "aula": {
+        "titulo": "Engasgo leve",
+        "texto": "Tosse forte: **incentive e observe**. Se **não consegue tossir, falar ou respirar**, inicie as **manobras de desengasgo** e chame o **192**.",
+        "exemplos": []
+      },
+      "dica": "Se ela fala, o ar está passando.",
+      "dicaBolso": "Tosse forte: deixe tossir.",
+      "fonte": "Suporte básico de vida: Protocolos do SAMU 192 (Ministério da Saúde).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Durante uma crise convulsiva, o cuidador deve:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "proteger a cabeça e afastar objetos que possam ferir."
+        },
+        {
+          "letra": "B",
+          "texto": "colocar uma colher na boca para segurar a língua."
+        },
+        {
+          "letra": "C",
+          "texto": "segurar com força os braços e as pernas da pessoa."
+        },
+        {
+          "letra": "D",
+          "texto": "oferecer água e o remédio logo no início da crise."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "Não se coloca nada na boca nem se contém à força, pelo risco de fraturas e engasgo. Passada a crise, a pessoa deve ficar de lado, com o socorro acionado.",
+      "aula": {
+        "titulo": "Crise convulsiva",
+        "texto": "**Proteja a cabeça**, afaste objetos, **marque o tempo** e, ao cessar, coloque-a **de lado**. **Nada na boca**. Acione o **192**.",
+        "exemplos": []
+      },
+      "dica": "A língua não precisa ser segurada.",
+      "dicaBolso": "Convulsão: proteja e espere.",
+      "fonte": "Protocolos do SAMU 192 (Ministério da Saúde).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "A pessoa idosa acorda com a boca torta, fala enrolada e fraqueza em um dos braços. O cuidador deve:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "chamar o SAMU imediatamente e anotar o horário dos sintomas."
+        },
+        {
+          "letra": "B",
+          "texto": "esperar até o dia seguinte para ver se os sinais desaparecem."
+        },
+        {
+          "letra": "C",
+          "texto": "dar um comprimido para pressão e deixá-la dormir de novo."
+        },
+        {
+          "letra": "D",
+          "texto": "fazer massagem no braço fraco e oferecer um café bem forte."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "São sinais de acidente vascular cerebral (AVC). O tratamento depende do tempo, e o horário em que ela foi vista bem pela última vez orienta a equipe. Remédio por conta própria pode piorar o quadro.",
+      "aula": {
+        "titulo": "Sinais de AVC",
+        "texto": "**Sorriso torto, braço fraco, fala enrolada**: ligue **192**. Informe **quando foi vista bem pela última vez**. Nada pela boca.",
+        "exemplos": []
+      },
+      "dica": "Cada minuto conta.",
+      "dicaBolso": "Boca, braço, fala: 192.",
+      "fonte": "Linha de cuidado do AVC (Ministério da Saúde).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Uma pessoa idosa com diabetes, consciente e capaz de engolir, apresenta suor frio, tremor e confusão, e o aparelho mostra glicemia de 52 mg/dL. A medida inicial é:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "aplicar mais uma dose da insulina prescrita para o dia."
+        },
+        {
+          "letra": "B",
+          "texto": "deixá-la em jejum até a próxima refeição do dia."
+        },
+        {
+          "letra": "C",
+          "texto": "levá-la para caminhar até os sintomas passarem."
+        },
+        {
+          "letra": "D",
+          "texto": "oferecer algo com açúcar e avisar a equipe de saúde."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "O valor abaixo de 70 mg/dL indica hipoglicemia. Quem está consciente e engole bem deve receber açúcar de ação rápida. Insulina, jejum e exercício baixam ainda mais a glicose.",
+      "aula": {
+        "titulo": "Hipoglicemia",
+        "texto": "Abaixo de **70 mg/dL**: cerca de **15 g de açúcar**, repetir a medida em **15 minutos**. Se estiver **inconsciente**, **nada pela boca** e **192**.",
+        "exemplos": []
+      },
+      "dica": "O açúcar está baixo; a insulina baixa mais.",
+      "dicaBolso": "Tremor e suor frio: açúcar.",
+      "fonte": "Diretriz da Sociedade Brasileira de Diabetes e Ministério da Saúde.",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Em relação aos medicamentos da pessoa idosa, cabe ao cuidador:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "ajustar a dose quando achar que ela melhorou."
+        },
+        {
+          "letra": "B",
+          "texto": "indicar o remédio que funcionou com outra pessoa."
+        },
+        {
+          "letra": "C",
+          "texto": "seguir a prescrição, respeitando dose e horário."
+        },
+        {
+          "letra": "D",
+          "texto": "dobrar a dose seguinte se esquecer um horário."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "O cuidador apoia o uso do que foi prescrito. Alterar dose, indicar remédio ou dobrar para compensar pode intoxicar. Diante de esquecimento, consulta-se a equipe.",
+      "aula": {
+        "titulo": "O cuidador e os remédios",
+        "texto": "**Confira** nome, dose, horário e via. **Não mude, não indique, não compense**. Anote o que foi dado e **avise** reações.",
+        "exemplos": []
+      },
+      "dica": "Quem prescreve não é o cuidador.",
+      "dicaBolso": "Siga a receita, nada além.",
+      "fonte": "Guia Prático do Cuidador (Ministério da Saúde).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "A pessoa idosa tem dificuldade para engolir um comprimido. Antes de triturá-lo, o cuidador deve:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "triturar e misturar a toda a refeição, sem avisar ninguém."
+        },
+        {
+          "letra": "B",
+          "texto": "consultar a equipe, pois alguns comprimidos não podem ser triturados."
+        },
+        {
+          "letra": "C",
+          "texto": "dissolver o comprimido em leite quente, qualquer que seja."
+        },
+        {
+          "letra": "D",
+          "texto": "suspender o remédio até a data da próxima consulta médica."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "Comprimidos de liberação prolongada ou com revestimento perdem o efeito ou liberam a dose toda de uma vez se triturados. A equipe pode indicar outra apresentação.",
+      "aula": {
+        "titulo": "Triturar ou não",
+        "texto": "**Liberação prolongada** e **revestidos**: em geral **não triturar**. Pergunte ao **farmacêutico, médico ou enfermeiro**.",
+        "exemplos": []
+      },
+      "dica": "Nem todo comprimido é igual.",
+      "dicaBolso": "Antes de triturar, pergunte.",
+      "fonte": "Guia Prático do Cuidador (Ministério da Saúde).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "A doença de Alzheimer, em sua forma mais comum, costuma se manifestar no início por:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "esquecimento apenas de fatos da infância."
+        },
+        {
+          "letra": "B",
+          "texto": "dificuldade para lembrar fatos recentes."
+        },
+        {
+          "letra": "C",
+          "texto": "perda súbita da força em um lado do corpo."
+        },
+        {
+          "letra": "D",
+          "texto": "febre alta com dor intensa na nuca."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "A memória recente costuma ser a primeira afetada, enquanto lembranças antigas se mantêm por mais tempo. Fraqueza súbita sugere AVC, e febre com dor na nuca, infecção.",
+      "aula": {
+        "titulo": "Alzheimer no início",
+        "texto": "A doença evolui **aos poucos**: primeiro a **memória recente**, depois orientação, linguagem e atividades diárias.",
+        "exemplos": []
+      },
+      "dica": "Ela conta o passado, mas esquece o almoço.",
+      "dicaBolso": "Alzheimer: o recente some antes.",
+      "fonte": "Envelhecimento e saúde da pessoa idosa, Cadernos de Atenção Básica nº 19 (Ministério da Saúde).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Uma pessoa idosa com demência insiste, agitada, que precisa ir ao antigo trabalho. A abordagem mais adequada do cuidador é:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "discutir com firmeza até ela aceitar que está enganada."
+        },
+        {
+          "letra": "B",
+          "texto": "trancá-la no quarto até que a agitação passe por completo."
+        },
+        {
+          "letra": "C",
+          "texto": "acolher com calma e direcionar a atenção para outra atividade."
+        },
+        {
+          "letra": "D",
+          "texto": "ignorar o que ela diz e continuar o serviço da casa."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "O confronto aumenta a angústia e a agitação. Acolher o sentimento, falar com calma e mudar o foco costuma funcionar. Trancar é violência.",
+      "aula": {
+        "titulo": "Comunicação na demência",
+        "texto": "Frases **curtas**, tom **calmo**, contato visual. **Não discuta**: valide o sentimento e **redirecione**. Procure causas como dor, fome ou vontade de ir ao banheiro.",
+        "exemplos": []
+      },
+      "dica": "Ter razão não é o objetivo.",
+      "dicaBolso": "Acolher e redirecionar.",
+      "fonte": "Envelhecimento e saúde da pessoa idosa, Cadernos de Atenção Básica nº 19 (Ministério da Saúde).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Uma pessoa idosa que estava lúcida fica confusa e sonolenta de um dia para o outro. O cuidador deve entender essa mudança como:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "consequência normal da idade, sem importância."
+        },
+        {
+          "letra": "B",
+          "texto": "início de Alzheimer, que sempre começa de repente."
+        },
+        {
+          "letra": "C",
+          "texto": "falta de vontade de participar das atividades."
+        },
+        {
+          "letra": "D",
+          "texto": "sinal de alerta que exige avaliação de saúde rápida."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "A confusão de início súbito sugere delirium, causado muitas vezes por infecção, desidratação ou remédio. O Alzheimer evolui aos poucos, ao longo de meses e anos.",
+      "aula": {
+        "titulo": "Confusão súbita",
+        "texto": "**Delirium**: começa em **horas ou dias** e **oscila**. **Demência**: progride **lentamente**. Mudança repentina é **urgência**.",
+        "exemplos": []
+      },
+      "dica": "Repare na velocidade da mudança.",
+      "dicaBolso": "Confusão súbita: avalie já.",
+      "fonte": "Envelhecimento e saúde da pessoa idosa, Cadernos de Atenção Básica nº 19 (Ministério da Saúde).",
+      "dificuldade": 3
+    },
+    {
+      "enunciado": "Tristeza persistente, perda de interesse, isolamento e alteração do apetite por várias semanas, em pessoa idosa, devem ser entendidos como:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "possíveis sinais de depressão, que precisam de avaliação."
+        },
+        {
+          "letra": "B",
+          "texto": "reações esperadas em toda pessoa acima dos 60 anos."
+        },
+        {
+          "letra": "C",
+          "texto": "falta de fé e de esforço para reagir aos problemas."
+        },
+        {
+          "letra": "D",
+          "texto": "efeito passageiro que se resolve com menos visitas."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "Depressão não faz parte do envelhecimento normal e tem tratamento. Julgar ou reduzir o convívio só agrava o quadro.",
+      "aula": {
+        "titulo": "Depressão na pessoa idosa",
+        "texto": "Observe **duas semanas ou mais** de tristeza ou desinteresse, **sono e apetite** alterados. **Comunique** e estimule o convívio. Fala sobre morte exige ajuda **imediata**.",
+        "exemplos": []
+      },
+      "dica": "Envelhecer não é ficar triste.",
+      "dicaBolso": "Tristeza que dura pede ajuda.",
+      "fonte": "Envelhecimento e saúde da pessoa idosa, Cadernos de Atenção Básica nº 19 (Ministério da Saúde).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "A higiene das mãos do cuidador deve ser feita:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "antes e depois de cada contato com a pessoa cuidada."
+        },
+        {
+          "letra": "B",
+          "texto": "somente ao chegar ao trabalho e ao ir embora."
+        },
+        {
+          "letra": "C",
+          "texto": "apenas quando as mãos estiverem com sujeira visível."
+        },
+        {
+          "letra": "D",
+          "texto": "só nos dias em que não houver luvas disponíveis."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "A medida reduz a transmissão de microrganismos. O uso de luvas não dispensa lavar as mãos antes de calçar e depois de retirar.",
+      "aula": {
+        "titulo": "Mãos limpas",
+        "texto": "**Antes e depois** do contato, antes de alimentos e remédios, após fluidos e após **tirar as luvas**. Mãos visivelmente sujas pedem **água e sabão**.",
+        "exemplos": []
+      },
+      "dica": "Luva não substitui a lavagem.",
+      "dicaBolso": "Mãos: antes e depois.",
+      "fonte": "Higienização das mãos: orientações da Anvisa.",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "De acordo com a RDC Anvisa nº 502/2021, a Instituição de Longa Permanência para Idosos (ILPI) é destinada a:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "internação hospitalar de pessoas idosas com doenças agudas e graves."
+        },
+        {
+          "letra": "B",
+          "texto": "atendimento somente durante o dia, com volta para casa no fim da tarde."
+        },
+        {
+          "letra": "C",
+          "texto": "moradia de pessoas a partir de 80 anos que não tenham nenhum parente."
+        },
+        {
+          "letra": "D",
+          "texto": "domicílio coletivo de pessoas com 60 anos ou mais, com ou sem suporte familiar."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "A ILPI tem caráter residencial e garante liberdade, dignidade e cidadania. Não é hospital nem centro-dia, e a existência de família não impede a moradia.",
+      "aula": {
+        "titulo": "O que é uma ILPI",
+        "texto": "Instituição **governamental ou não**, de caráter **residencial**, para pessoas de **60 anos ou mais**, **com ou sem família**.",
+        "exemplos": []
+      },
+      "dica": "É moradia, não hospital.",
+      "dicaBolso": "ILPI é casa coletiva.",
+      "fonte": "RDC Anvisa nº 502/2021 (ILPI), definições.",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Pela RDC nº 502/2021, a pessoa idosa independente, mesmo que use equipamentos de autoajuda, como bengala ou óculos, tem grau de dependência:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "II."
+        },
+        {
+          "letra": "B",
+          "texto": "III."
+        },
+        {
+          "letra": "C",
+          "texto": "I."
+        },
+        {
+          "letra": "D",
+          "texto": "IV."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "O grau I abrange as pessoas independentes, ainda que usem equipamentos de autoajuda. O II envolve ajuda em até três atividades de autocuidado, e o III, em todas elas ou com comprometimento cognitivo. Não existe grau IV.",
+      "aula": {
+        "titulo": "Graus de dependência",
+        "texto": "**I**: independente, mesmo com equipamento. **II**: ajuda em **até três** atividades de autocuidado. **III**: ajuda em **todas** e/ou **comprometimento cognitivo**.",
+        "exemplos": []
+      },
+      "dica": "Usar bengala não tira a independência.",
+      "dicaBolso": "Grau I: independente.",
+      "fonte": "RDC Anvisa nº 502/2021 (ILPI), graus de dependência.",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Em uma ILPI, a pessoa idosa que precisa de ajuda em todas as atividades de autocuidado é classificada, pela RDC nº 502/2021, no grau de dependência:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "I."
+        },
+        {
+          "letra": "B",
+          "texto": "III."
+        },
+        {
+          "letra": "C",
+          "texto": "II."
+        },
+        {
+          "letra": "D",
+          "texto": "IV."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O grau III reúne quem precisa de assistência em todas as atividades de autocuidado para a vida diária e/ou tem comprometimento cognitivo. A norma só prevê três graus.",
+      "aula": {
+        "titulo": "O grau mais alto",
+        "texto": "São **três** graus. O **III** é o de maior dependência e exige **mais cuidadores** por morador.",
+        "exemplos": []
+      },
+      "dica": "É o último dos três graus.",
+      "dicaBolso": "Todas as atividades: grau III.",
+      "fonte": "RDC Anvisa nº 502/2021 (ILPI), graus de dependência.",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Para moradores com grau de dependência III, a RDC nº 502/2021 exige, por turno, um cuidador para cada:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "10 pessoas idosas, ou fração."
+        },
+        {
+          "letra": "B",
+          "texto": "6 pessoas idosas, ou fração."
+        },
+        {
+          "letra": "C",
+          "texto": "15 pessoas idosas, ou fração."
+        },
+        {
+          "letra": "D",
+          "texto": "20 pessoas idosas, ou fração."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "No grau III, é um cuidador para cada 6 por turno. No II, um para cada 10 por turno. No I, um para cada 20, com carga de 8 horas por dia.",
+      "aula": {
+        "titulo": "Quantos cuidadores",
+        "texto": "**Grau I: 1 para 20** (8 horas/dia). **Grau II: 1 para 10** por turno. **Grau III: 1 para 6** por turno.",
+        "exemplos": []
+      },
+      "dica": "Quanto maior a dependência, menor o grupo.",
+      "dicaBolso": "20, 10, 6.",
+      "fonte": "RDC Anvisa nº 502/2021 (ILPI), recursos humanos.",
+      "dificuldade": 3
+    },
+    {
+      "enunciado": "A Política Nacional de Saúde da Pessoa Idosa (Portaria nº 2.528/2006) tem como finalidade principal:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "transferir todas as pessoas idosas dependentes para as instituições asilares."
+        },
+        {
+          "letra": "B",
+          "texto": "substituir a atenção básica por atendimento somente em hospitais geriátricos."
+        },
+        {
+          "letra": "C",
+          "texto": "recuperar, manter e promover a autonomia e a independência da pessoa idosa."
+        },
+        {
+          "letra": "D",
+          "texto": "restringir o atendimento às pessoas idosas que não têm plano de saúde."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "A política busca manter a capacidade funcional, com medidas coletivas e individuais no SUS. Não prevê institucionalização geral nem exclui quem tem plano.",
+      "aula": {
+        "titulo": "A finalidade da política",
+        "texto": "Palavras-chave: **autonomia, independência e capacidade funcional**. O alvo é todo cidadão com **60 anos ou mais**.",
+        "exemplos": []
+      },
+      "dica": "Lembre das duas palavras que começam por \"auto\" e \"inde\".",
+      "dicaBolso": "PNSPI: autonomia e independência.",
+      "fonte": "Portaria GM/MS nº 2.528/2006, anexo, item 2 (hoje na Portaria de Consolidação nº 2/2017).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Um vizinho pergunta ao cuidador qual é a doença da pessoa idosa e que remédios ela toma. O cuidador deve:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "informar, pois o vizinho convive com a família há muitos anos."
+        },
+        {
+          "letra": "B",
+          "texto": "mostrar a receita, mas pedir que ele não conte para ninguém."
+        },
+        {
+          "letra": "C",
+          "texto": "publicar as informações em um grupo da rua, para evitar boatos."
+        },
+        {
+          "letra": "D",
+          "texto": "não informar, porque são dados pessoais protegidos por sigilo."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "Informações de saúde são dados pessoais sensíveis pela LGPD, e o cuidador tem dever de sigilo. Elas só se destinam à equipe e às pessoas autorizadas.",
+      "aula": {
+        "titulo": "Sigilo e LGPD",
+        "texto": "**Dado de saúde é sensível** (LGPD, art. 5º, II). Fale só com a **equipe e pessoas autorizadas**. Fotos também pedem **autorização**.",
+        "exemplos": []
+      },
+      "dica": "Convívio não é autorização.",
+      "dicaBolso": "Saúde do idoso é sigilo.",
+      "fonte": "Lei nº 13.709/2018 (LGPD), art. 5º, II, e art. 11 (planalto.gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "O registro diário feito pelo cuidador, com alimentação, sono, remédios e mudanças observadas, é importante porque:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "ajuda a equipe e a família a acompanhar o estado da pessoa."
+        },
+        {
+          "letra": "B",
+          "texto": "substitui as consultas médicas e de enfermagem previstas."
+        },
+        {
+          "letra": "C",
+          "texto": "libera o cuidador de comunicar as situações de urgência."
+        },
+        {
+          "letra": "D",
+          "texto": "serve só para comprovar o horário de trabalho do cuidador."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "As anotações permitem perceber mudanças e passar informações corretas. Não substituem a avaliação profissional nem a comunicação imediata de uma urgência.",
+      "aula": {
+        "titulo": "Anotar é cuidar",
+        "texto": "Registre **fatos, com data e hora**, sem opinião. Urgência se **comunica na hora** e depois se anota.",
+        "exemplos": []
+      },
+      "dica": "Quem chega depois precisa saber o que houve.",
+      "dicaBolso": "Anote fatos, dia e hora.",
+      "fonte": "Guia Prático do Cuidador (Ministério da Saúde).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "As atividades recreativas propostas à pessoa idosa devem:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "considerar os gostos, a história e a capacidade de cada uma."
+        },
+        {
+          "letra": "B",
+          "texto": "ser iguais para todas, para facilitar o trabalho da equipe."
+        },
+        {
+          "letra": "C",
+          "texto": "ser infantis, porque a pessoa idosa volta a ser criança."
+        },
+        {
+          "letra": "D",
+          "texto": "ser evitadas por quem usa cadeira de rodas ou andador."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "A atividade só tem sentido se respeitar interesses e limites. Tratar a pessoa como criança fere a dignidade, e quem tem limitação de movimento também participa, com adaptações.",
+      "aula": {
+        "titulo": "Lazer com sentido",
+        "texto": "Pergunte **do que ela gosta**. **Adapte**, não exclua. Música, jogos, conversa e caminhada estimulam **corpo, memória e convívio**.",
+        "exemplos": []
+      },
+      "dica": "Cada pessoa tem uma história.",
+      "dicaBolso": "Lazer respeita o gosto.",
+      "fonte": "Lei nº 10.741/2003 (Estatuto da Pessoa Idosa), arts. 20 e 21 (planalto.gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Sobre o Benefício de Prestação Continuada (BPC), é correto afirmar que é pago à pessoa idosa de baixa renda com idade a partir de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "60 anos, desde que tenha contribuído por quinze anos."
+        },
+        {
+          "letra": "B",
+          "texto": "65 anos, somente depois de se aposentar pelo INSS."
+        },
+        {
+          "letra": "C",
+          "texto": "70 anos, mesmo que receba uma pensão de valor alto."
+        },
+        {
+          "letra": "D",
+          "texto": "65 anos, mesmo que nunca tenha contribuído para o INSS."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "O BPC é benefício da assistência social, de um salário mínimo, para pessoa idosa com 65 anos ou mais ou pessoa com deficiência, conforme a renda da família. Não depende de contribuição.",
+      "aula": {
+        "titulo": "O que é o BPC",
+        "texto": "**BPC**: **1 salário mínimo**, **65 anos ou mais** ou pessoa com deficiência, **baixa renda**, **sem contribuição**. Não é aposentadoria: **não tem 13º**.",
+        "exemplos": []
+      },
+      "dica": "Ele vem da assistência, não da previdência.",
+      "dicaBolso": "BPC: 65 anos e baixa renda.",
+      "fonte": "Lei nº 8.742/1993 (LOAS), art. 20 (planalto.gov.br).",
+      "dificuldade": 2
+    }
+  ]
+}

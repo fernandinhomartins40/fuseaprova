@@ -1,0 +1,1163 @@
+{
+  "assunto": "aut-encanador-oficio",
+  "nome": "Encanador: água, esgoto e manutenção",
+  "cargos": [
+    13
+  ],
+  "status": "rascunho",
+  "origem": "autoral",
+  "questoes": [
+    {
+      "enunciado": "A válvula que permite a passagem da água em um só sentido, impedindo o retorno, é a válvula de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "retenção."
+        },
+        {
+          "letra": "B",
+          "texto": "descarga."
+        },
+        {
+          "letra": "C",
+          "texto": "gaveta."
+        },
+        {
+          "letra": "D",
+          "texto": "esfera."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "A válvula de retenção fecha sozinha quando a água tenta voltar. Gaveta e esfera apenas abrem ou fecham a passagem, e a de descarga serve à bacia sanitária.",
+      "aula": {
+        "titulo": "Válvula de retenção",
+        "texto": "Usada em **recalque de bombas** e onde o retorno é indesejado. O corpo traz uma **seta** com o sentido do fluxo.",
+        "exemplos": []
+      },
+      "dica": "Ela retém a volta.",
+      "dicaBolso": "Retenção: um só sentido.",
+      "fonte": "Instalações hidráulicas prediais (conteúdo técnico consagrado).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "A pressão causada pelo fechamento brusco de uma válvula, que provoca ruído e vibração na tubulação, é chamada de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "perda de carga."
+        },
+        {
+          "letra": "B",
+          "texto": "pressão estática."
+        },
+        {
+          "letra": "C",
+          "texto": "sifonamento."
+        },
+        {
+          "letra": "D",
+          "texto": "golpe de aríete."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "O golpe de aríete é a onda de pressão gerada quando a água em movimento para de repente. Perda de carga é a energia perdida por atrito, e pressão estática é a da água parada.",
+      "aula": {
+        "titulo": "Golpe de aríete",
+        "texto": "Ocorre no **fechamento rápido**. Reduz-se com **fechamento lento**, pressão controlada e tubos bem fixados.",
+        "exemplos": []
+      },
+      "dica": "É a pancada dentro do cano.",
+      "dicaBolso": "Fechou rápido, deu golpe.",
+      "fonte": "Instalações hidráulicas prediais (conteúdo técnico consagrado).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Um reservatório está com o nível da água 15 m acima de uma torneira. Com a água parada, a pressão nesse ponto é de aproximadamente:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "1,5 mca."
+        },
+        {
+          "letra": "B",
+          "texto": "30 mca."
+        },
+        {
+          "letra": "C",
+          "texto": "15 mca."
+        },
+        {
+          "letra": "D",
+          "texto": "150 mca."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "Com a água parada, cada metro de desnível corresponde a 1 metro de coluna de água. São 15 mca, cerca de 150 kPa ou 1,5 bar.",
+      "aula": {
+        "titulo": "Pressão estática",
+        "texto": "**1 m de desnível = 1 mca**. E **10 mca** equivalem a cerca de **100 kPa** ou **1 bar**. Só a altura conta, não o comprimento do cano.",
+        "exemplos": []
+      },
+      "dica": "Um metro de altura, um mca.",
+      "dicaBolso": "Altura dá pressão.",
+      "fonte": "Instalações hidráulicas prediais (conteúdo técnico consagrado).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Pela NBR 5626, a pressão estática máxima admitida nos pontos de utilização da instalação predial de água é de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "100 kPa (10 mca)."
+        },
+        {
+          "letra": "B",
+          "texto": "400 kPa (40 mca)."
+        },
+        {
+          "letra": "C",
+          "texto": "200 kPa (20 mca)."
+        },
+        {
+          "letra": "D",
+          "texto": "800 kPa (80 mca)."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "A norma limita a pressão estática a 400 kPa, cerca de 40 mca. Acima disso, usa-se válvula redutora de pressão ou reservatório intermediário.",
+      "aula": {
+        "titulo": "Limite de pressão",
+        "texto": "Acima de **400 kPa** crescem os vazamentos e o desgaste das peças. Em prédios altos, instala-se **válvula redutora de pressão**.",
+        "exemplos": []
+      },
+      "dica": "Corresponde a 40 metros de coluna.",
+      "dicaBolso": "Máximo de 40 mca parada.",
+      "fonte": "ABNT NBR 5626 (Sistemas prediais de água fria e água quente).",
+      "dificuldade": 3
+    },
+    {
+      "enunciado": "A instalação que tem a função de escoar a água do reservatório quando a boia falha e o nível sobe demais é o:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "barrilete."
+        },
+        {
+          "letra": "B",
+          "texto": "extravasor."
+        },
+        {
+          "letra": "C",
+          "texto": "ramal predial."
+        },
+        {
+          "letra": "D",
+          "texto": "sifão."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O extravasor, ou ladrão, conduz o excesso para um local visível e avisa do defeito da boia. Barrilete é a tubulação que sai do reservatório para as colunas.",
+      "aula": {
+        "titulo": "Extravasor do reservatório",
+        "texto": "O **extravasor (ladrão)** evita o transbordamento e serve de **aviso**. Fica acima do nível máximo e deve ter **tela** contra insetos.",
+        "exemplos": []
+      },
+      "dica": "É conhecido como ladrão.",
+      "dicaBolso": "Ladrão avisa que a boia falhou.",
+      "fonte": "ABNT NBR 5626 (Sistemas prediais de água fria e água quente).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "O dispositivo que controla a entrada de água no reservatório, fechando quando o nível desejado é atingido, é a:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "válvula de retenção."
+        },
+        {
+          "letra": "B",
+          "texto": "válvula de descarga."
+        },
+        {
+          "letra": "C",
+          "texto": "torneira de boia."
+        },
+        {
+          "letra": "D",
+          "texto": "caixa de passagem."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "A torneira de boia fecha conforme a água sobe. A retenção só impede o retorno da água, sem controlar o nível.",
+      "aula": {
+        "titulo": "Torneira de boia",
+        "texto": "O **flutuador** sobe com a água e fecha a entrada. Se a caixa não para de encher, verifique **vedante e regulagem** da boia.",
+        "exemplos": []
+      },
+      "dica": "O nome lembra o que flutua.",
+      "dicaBolso": "Boia controla o nível.",
+      "fonte": "Instalações hidráulicas prediais (conteúdo técnico consagrado).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Uma caixa-d’água retangular mede internamente 2 m de comprimento, 1,5 m de largura e 1 m de altura. Sua capacidade total é de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "300 litros."
+        },
+        {
+          "letra": "B",
+          "texto": "1.500 litros."
+        },
+        {
+          "letra": "C",
+          "texto": "4.500 litros."
+        },
+        {
+          "letra": "D",
+          "texto": "3.000 litros."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "O volume é 2 × 1,5 × 1 = 3 m³. Como 1 m³ tem 1.000 litros, são 3.000 litros.",
+      "aula": {
+        "titulo": "Volume e litros",
+        "texto": "**Volume = comprimento × largura × altura**. **1 m³ = 1.000 litros**.",
+        "exemplos": []
+      },
+      "dica": "Multiplique as três medidas e converta.",
+      "dicaBolso": "1 m³ são 1.000 L.",
+      "fonte": "Matemática aplicada: cálculo de volume.",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Na união de tubos de PVC soldável, a sequência correta de preparação é:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "cortar no esquadro, lixar, limpar, aplicar o adesivo e encaixar."
+        },
+        {
+          "letra": "B",
+          "texto": "cortar em ângulo, aplicar o adesivo, lixar e encaixar."
+        },
+        {
+          "letra": "C",
+          "texto": "aquecer a ponta no fogo, encaixar e aplicar o adesivo."
+        },
+        {
+          "letra": "D",
+          "texto": "encaixar as peças, aplicar o adesivo por fora e lixar."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "O corte reto e o lixamento preparam a superfície, a solução limpadora tira a gordura e o adesivo solda as partes. Aquecer o tubo no fogo deforma e enfraquece o PVC.",
+      "aula": {
+        "titulo": "Junta soldável de PVC",
+        "texto": "**Cortar reto, lixar, limpar, passar adesivo** na bolsa e na ponta, **encaixar** e retirar o excesso. Respeite o tempo de cura antes de pressurizar.",
+        "exemplos": []
+      },
+      "dica": "O adesivo é a penúltima etapa.",
+      "dicaBolso": "Corta, lixa, limpa, cola.",
+      "fonte": "Instalações hidráulicas prediais (conteúdo técnico consagrado).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "A fita veda-rosca deve ser aplicada na rosca:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "externa, no mesmo sentido do rosqueamento."
+        },
+        {
+          "letra": "B",
+          "texto": "externa, em sentido contrário ao da rosca."
+        },
+        {
+          "letra": "C",
+          "texto": "interna, no sentido contrário ao da rosca."
+        },
+        {
+          "letra": "D",
+          "texto": "interna, sobre uma camada de adesivo PVC."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "A fita vai na rosca macho e no sentido do aperto, para não se soltar ao rosquear. Adesivo de PVC é para junta soldável, não para rosca.",
+      "aula": {
+        "titulo": "Uso do veda-rosca",
+        "texto": "Aplique na **rosca macho**, no **sentido do aperto** (horário, olhando a ponta), com voltas esticadas e sobrepostas.",
+        "exemplos": []
+      },
+      "dica": "Se for ao contrário, ela se desenrola.",
+      "dicaBolso": "Fita no macho, no sentido do aperto.",
+      "fonte": "Instalações hidráulicas prediais (conteúdo técnico consagrado).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "O material cuja tubulação é unida por termofusão e pode conduzir água quente é o:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "PVC soldável comum."
+        },
+        {
+          "letra": "B",
+          "texto": "ferro galvanizado."
+        },
+        {
+          "letra": "C",
+          "texto": "concreto armado."
+        },
+        {
+          "letra": "D",
+          "texto": "PPR."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "Tubos e conexões de PPR são unidos por aquecimento com termofusor e aceitam água quente. O PVC comum é só para água fria e usa adesivo, e o ferro galvanizado usa rosca.",
+      "aula": {
+        "titulo": "Tubos para água quente",
+        "texto": "**PPR**: termofusão. **CPVC**: adesivo próprio. **Cobre**: solda. O **PVC comum** não deve levar água quente.",
+        "exemplos": []
+      },
+      "dica": "A sigla é de um polipropileno.",
+      "dicaBolso": "PPR se une com calor.",
+      "fonte": "Instalações hidráulicas prediais (conteúdo técnico consagrado).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "É correto afirmar que o tubo de PVC marrom soldável, usado em instalações prediais, é indicado para:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "água quente sob pressão."
+        },
+        {
+          "letra": "B",
+          "texto": "gás de cozinha encanado."
+        },
+        {
+          "letra": "C",
+          "texto": "água fria sob pressão."
+        },
+        {
+          "letra": "D",
+          "texto": "vapor de caldeiras."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "O PVC marrom é próprio para água fria. O calor reduz sua resistência, e para água quente usam-se CPVC, PPR ou cobre. Também não é próprio para vapor ou gás dentro da edificação.",
+      "aula": {
+        "titulo": "O uso do PVC marrom",
+        "texto": "**PVC marrom**: água **fria**. Para água **quente**, escolha **CPVC, PPR ou cobre**. O **PVC branco** é o do esgoto.",
+        "exemplos": []
+      },
+      "dica": "Ele não suporta calor.",
+      "dicaBolso": "Marrom é água fria.",
+      "fonte": "Instalações hidráulicas prediais (conteúdo técnico consagrado).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "O fecho hídrico do sifão, em aparelhos sanitários, tem a função de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "aumentar a pressão da água que chega ao aparelho."
+        },
+        {
+          "letra": "B",
+          "texto": "impedir a passagem de gases do esgoto para o ambiente."
+        },
+        {
+          "letra": "C",
+          "texto": "filtrar as impurezas da água fornecida ao prédio."
+        },
+        {
+          "letra": "D",
+          "texto": "aquecer a água antes de ela seguir para o esgoto."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "A camada de água que fica no sifão bloqueia os gases e o mau cheiro. Ele fica na saída do esgoto e não atua na água de abastecimento.",
+      "aula": {
+        "titulo": "Fecho hídrico",
+        "texto": "É a **camada de água** retida no desconector. Se ela evapora ou é sugada, **o cheiro volta**.",
+        "exemplos": []
+      },
+      "dica": "Pense no mau cheiro do ralo seco.",
+      "dicaBolso": "Água no sifão, sem cheiro.",
+      "fonte": "ABNT NBR 8160 (Sistemas prediais de esgoto sanitário).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Conforme a NBR 8160, a altura mínima do fecho hídrico dos desconectores é de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "10 mm."
+        },
+        {
+          "letra": "B",
+          "texto": "50 mm."
+        },
+        {
+          "letra": "C",
+          "texto": "20 mm."
+        },
+        {
+          "letra": "D",
+          "texto": "100 mm."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "A norma exige fecho hídrico com altura mínima de 0,05 m, ou 50 mm. Camadas menores se perdem com facilidade e deixam passar os gases.",
+      "aula": {
+        "titulo": "Altura do fecho hídrico",
+        "texto": "Todo **desconector** (sifão, caixa sifonada, bacia) precisa de pelo menos **5 cm** de água.",
+        "exemplos": []
+      },
+      "dica": "São cinco centímetros.",
+      "dicaBolso": "Fecho hídrico: 5 cm.",
+      "fonte": "ABNT NBR 8160 (Sistemas prediais de esgoto sanitário).",
+      "dificuldade": 3
+    },
+    {
+      "enunciado": "Pela NBR 8160, as declividades mínimas dos trechos horizontais de esgoto com diâmetro até 75 mm e a partir de 100 mm são, respectivamente:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "1% e 2%."
+        },
+        {
+          "letra": "B",
+          "texto": "3% e 2%."
+        },
+        {
+          "letra": "C",
+          "texto": "2% e 1%."
+        },
+        {
+          "letra": "D",
+          "texto": "5% e 3%."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "Tubos de diâmetro menor ou igual a 75 mm pedem no mínimo 2%, e os de 100 mm ou mais, 1%. O tubo menor precisa de mais caimento.",
+      "aula": {
+        "titulo": "Caimento do esgoto",
+        "texto": "**Até 75 mm: 2%** (2 cm por metro). **100 mm ou mais: 1%** (1 cm por metro).",
+        "exemplos": []
+      },
+      "dica": "O tubo mais fino precisa de mais caimento.",
+      "dicaBolso": "Fino 2%, grosso 1%.",
+      "fonte": "ABNT NBR 8160 (Sistemas prediais de esgoto sanitário).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Um trecho horizontal de esgoto tem 6 m de comprimento e declividade de 2%. O desnível entre as pontas deve ser de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "3 cm."
+        },
+        {
+          "letra": "B",
+          "texto": "6 cm."
+        },
+        {
+          "letra": "C",
+          "texto": "20 cm."
+        },
+        {
+          "letra": "D",
+          "texto": "12 cm."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "A declividade de 2% equivale a 2 cm por metro. Em 6 m, são 6 × 2 = 12 cm.",
+      "aula": {
+        "titulo": "Cálculo do caimento",
+        "texto": "**Desnível = comprimento × declividade**. Em 1 m, **1% = 1 cm**.",
+        "exemplos": []
+      },
+      "dica": "São 2 cm a cada metro.",
+      "dicaBolso": "1% é 1 cm por metro.",
+      "fonte": "NBR 8160 e cálculo de declividade.",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "O diâmetro nominal mínimo do ramal de descarga da bacia sanitária é de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "100 mm."
+        },
+        {
+          "letra": "B",
+          "texto": "40 mm."
+        },
+        {
+          "letra": "C",
+          "texto": "50 mm."
+        },
+        {
+          "letra": "D",
+          "texto": "75 mm."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "A NBR 8160 fixa DN 100 para a bacia sanitária. Lavatórios usam 40 mm, e tubos menores entupiriam com os sólidos.",
+      "aula": {
+        "titulo": "Diâmetros do esgoto",
+        "texto": "**Lavatório: 40 mm**. **Pia de cozinha residencial: 50 mm**. **Bacia sanitária: 100 mm**.",
+        "exemplos": []
+      },
+      "dica": "É o maior ramal do banheiro.",
+      "dicaBolso": "Vaso é 100.",
+      "fonte": "ABNT NBR 8160 (Sistemas prediais de esgoto sanitário).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "A tubulação de ventilação do sistema de esgoto serve para:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "conduzir os gases ao ar livre e proteger os fechos hídricos."
+        },
+        {
+          "letra": "B",
+          "texto": "levar o esgoto até a rede quando o coletor está entupido."
+        },
+        {
+          "letra": "C",
+          "texto": "aumentar a pressão da água nos pontos mais altos do prédio."
+        },
+        {
+          "letra": "D",
+          "texto": "escoar a água da chuva que cai sobre a cobertura do prédio."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "A ventilação equilibra a pressão no esgoto, evitando que a água dos sifões seja sugada, e leva os gases para fora. Ela não transporta esgoto nem água da chuva.",
+      "aula": {
+        "titulo": "Ventilação do esgoto",
+        "texto": "O tubo ventilador sobe **até acima da cobertura**. Sem ele, há **gorgolejo**, mau cheiro e **perda do fecho hídrico**.",
+        "exemplos": []
+      },
+      "dica": "Está ligada ao ar, não à água.",
+      "dicaBolso": "Ventilar protege o sifão.",
+      "fonte": "ABNT NBR 8160 (Sistemas prediais de esgoto sanitário).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Ao dar descarga no vaso, a água do ralo do banheiro borbulha e surge mau cheiro. Uma causa provável é:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "excesso de fecho hídrico no ralo."
+        },
+        {
+          "letra": "B",
+          "texto": "pressão alta na rede de água fria."
+        },
+        {
+          "letra": "C",
+          "texto": "reservatório com a boia travada."
+        },
+        {
+          "letra": "D",
+          "texto": "falha na ventilação do esgoto."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "Sem ventilação adequada, a descarga cria variação de pressão que suga a água do ralo, e os gases passam. Pressão da água fria e boia não afetam o esgoto.",
+      "aula": {
+        "titulo": "Ralo que borbulha",
+        "texto": "O **borbulhar** mostra ar puxado pelo sifão. Verifique o **tubo de ventilação** e possíveis **obstruções**.",
+        "exemplos": []
+      },
+      "dica": "O ar está entrando pelo lugar errado.",
+      "dicaBolso": "Borbulhou, falta ventilação.",
+      "fonte": "ABNT NBR 8160 (Sistemas prediais de esgoto sanitário).",
+      "dificuldade": 3
+    },
+    {
+      "enunciado": "O dispositivo instalado para reter gorduras do esgoto da pia de cozinha, evitando que cheguem à rede, é a:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "caixa de inspeção."
+        },
+        {
+          "letra": "B",
+          "texto": "caixa de descarga."
+        },
+        {
+          "letra": "C",
+          "texto": "caixa de gordura."
+        },
+        {
+          "letra": "D",
+          "texto": "caixa sifonada de piso."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "A caixa de gordura retém a camada que flutua e deve ser limpa com regularidade. A de inspeção serve para acesso e desobstrução da rede.",
+      "aula": {
+        "titulo": "Caixa de gordura",
+        "texto": "A gordura **flutua** e fica retida. A **limpeza periódica** evita entupimentos. O resíduo **não deve voltar** ao esgoto.",
+        "exemplos": []
+      },
+      "dica": "O nome diz o que ela guarda.",
+      "dicaBolso": "Pia de cozinha pede caixa de gordura.",
+      "fonte": "ABNT NBR 8160 (Sistemas prediais de esgoto sanitário).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "A caixa de inspeção é colocada na rede de esgoto principalmente para:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "armazenar a água potável destinada ao consumo do prédio."
+        },
+        {
+          "letra": "B",
+          "texto": "permitir o acesso à tubulação para limpeza e desobstrução."
+        },
+        {
+          "letra": "C",
+          "texto": "reduzir a pressão da água que vem da rede da rua."
+        },
+        {
+          "letra": "D",
+          "texto": "medir o volume de esgoto lançado pelo imóvel na rede."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "Ela fica em pontos como mudanças de direção e junções e permite inspecionar, limpar e desobstruir. Não guarda água nem mede vazão.",
+      "aula": {
+        "titulo": "Caixa de inspeção",
+        "texto": "Instalada em **mudanças de direção, de declividade e junções** de coletores enterrados. Deve ter **tampa acessível**.",
+        "exemplos": []
+      },
+      "dica": "Inspecionar é olhar por dentro.",
+      "dicaBolso": "Inspeção dá acesso.",
+      "fonte": "ABNT NBR 8160 (Sistemas prediais de esgoto sanitário).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "A respeito das águas pluviais em uma edificação, conforme a NBR 10844, é correto afirmar que:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "devem ser lançadas no ramal da bacia sanitária."
+        },
+        {
+          "letra": "B",
+          "texto": "não podem ser lançadas na rede de esgoto sanitário."
+        },
+        {
+          "letra": "C",
+          "texto": "devem passar pela caixa de gordura da cozinha."
+        },
+        {
+          "letra": "D",
+          "texto": "podem ser ligadas à tubulação de ventilação."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "As instalações pluviais se destinam só à água da chuva, sem ligação com o esgoto. A mistura sobrecarrega a rede e provoca retorno de esgoto nos imóveis.",
+      "aula": {
+        "titulo": "Chuva e esgoto separados",
+        "texto": "No Brasil, o sistema é **separador absoluto**: **chuva** numa rede, **esgoto** em outra.",
+        "exemplos": []
+      },
+      "dica": "São duas redes que não se misturam.",
+      "dicaBolso": "Chuva não vai para o esgoto.",
+      "fonte": "ABNT NBR 10844 (Instalações prediais de águas pluviais).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "A declividade mínima das calhas de beiral e platibanda, segundo a NBR 10844, deve ser uniforme e de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "0,1%."
+        },
+        {
+          "letra": "B",
+          "texto": "3%."
+        },
+        {
+          "letra": "C",
+          "texto": "0,5%."
+        },
+        {
+          "letra": "D",
+          "texto": "5%."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "A norma pede inclinação uniforme mínima de 0,5%, o que dá 5 mm por metro. Sem ela, a água empoça e acumula sujeira.",
+      "aula": {
+        "titulo": "Caimento da calha",
+        "texto": "**0,5% = 5 mm por metro**, em direção ao condutor vertical. Calha sem caimento **empoça** e pode virar criadouro de mosquito.",
+        "exemplos": []
+      },
+      "dica": "Equivale a 5 milímetros por metro.",
+      "dicaBolso": "Calha: 5 mm por metro.",
+      "fonte": "ABNT NBR 10844 (Instalações prediais de águas pluviais).",
+      "dificuldade": 3
+    },
+    {
+      "enunciado": "Com todas as torneiras fechadas e nenhum aparelho em uso, o hidrômetro continua girando. Isso indica:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "falta de água na rede pública de abastecimento."
+        },
+        {
+          "letra": "B",
+          "texto": "funcionamento normal do medidor de consumo."
+        },
+        {
+          "letra": "C",
+          "texto": "entupimento na tubulação de esgoto do imóvel."
+        },
+        {
+          "letra": "D",
+          "texto": "vazamento na instalação após o hidrômetro."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "O medidor só gira com passagem de água. Se nada está em uso, há perda na instalação interna. Fechar o registro do reservatório ajuda a descobrir em que trecho.",
+      "aula": {
+        "titulo": "Teste do hidrômetro",
+        "texto": "Feche todos os pontos e observe o medidor. Se girar, há **vazamento**. Isole trechos fechando **registros** para localizar.",
+        "exemplos": []
+      },
+      "dica": "Se gira, a água está indo para algum lugar.",
+      "dicaBolso": "Tudo fechado e gira: vazamento.",
+      "fonte": "Instalações hidráulicas prediais (conteúdo técnico consagrado).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Para verificar se há vazamento da caixa de descarga para dentro da bacia sanitária, um teste simples é:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "pingar corante na caixa e ver se a água da bacia muda de cor sem descarga."
+        },
+        {
+          "letra": "B",
+          "texto": "fechar o registro geral e observar se a água da caixa fica quente."
+        },
+        {
+          "letra": "C",
+          "texto": "medir a pressão da rede com a bacia desligada do ramal de esgoto."
+        },
+        {
+          "letra": "D",
+          "texto": "colocar areia no ralo do banheiro e acionar a descarga várias vezes."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "Se o corante aparece na bacia sem que a descarga tenha sido acionada, a vedação da caixa está com defeito. Os demais procedimentos não mostram esse vazamento.",
+      "aula": {
+        "titulo": "Vazamento na bacia",
+        "texto": "Espere cerca de **30 minutos** sem usar. Se a água da bacia **tingir**, troque o **vedante** da saída da caixa.",
+        "exemplos": []
+      },
+      "dica": "A cor mostra o caminho da água.",
+      "dicaBolso": "Corante denuncia o vazamento.",
+      "fonte": "Uso racional da água: orientações das companhias de saneamento.",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Uma torneira comum de pressão pinga mesmo bem fechada. O reparo inicial mais adequado é:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "fechar o registro e trocar o vedante (courinho)."
+        },
+        {
+          "letra": "B",
+          "texto": "trocar toda a tubulação de água do banheiro."
+        },
+        {
+          "letra": "C",
+          "texto": "apertar a torneira com chave, usando mais força."
+        },
+        {
+          "letra": "D",
+          "texto": "aumentar a pressão da água naquele ramal."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "O vedante gasto é a causa mais comum. Antes de desmontar, fecha-se o registro. Forçar o aperto estraga a sede da torneira.",
+      "aula": {
+        "titulo": "Torneira pingando",
+        "texto": "1) **feche o registro**; 2) desmonte; 3) **troque o vedante**; 4) confira a **sede**; 5) monte e teste.",
+        "exemplos": []
+      },
+      "dica": "É uma peça pequena e barata.",
+      "dicaBolso": "Pingou, troque o vedante.",
+      "fonte": "Instalações hidráulicas prediais (conteúdo técnico consagrado).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "O teste de estanqueidade de uma tubulação de água nova deve ser feito:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "depois do revestimento, com a tubulação vazia."
+        },
+        {
+          "letra": "B",
+          "texto": "depois da pintura, só com inspeção visual externa."
+        },
+        {
+          "letra": "C",
+          "texto": "antes da montagem, com os tubos ainda separados."
+        },
+        {
+          "letra": "D",
+          "texto": "antes de fechar as paredes, com a tubulação sob pressão."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "O ensaio mostra vazamentos enquanto os tubos estão visíveis e fáceis de reparar. Com paredes prontas, seria preciso quebrar o revestimento.",
+      "aula": {
+        "titulo": "Teste de estanqueidade",
+        "texto": "Encha a rede, **retire o ar**, aplique a **pressão de ensaio** e veja se há queda ou gotejamento **antes de cobrir** os tubos.",
+        "exemplos": []
+      },
+      "dica": "Melhor achar o defeito antes do azulejo.",
+      "dicaBolso": "Teste antes de fechar.",
+      "fonte": "ABNT NBR 5626 (Sistemas prediais de água fria e água quente).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "O registro mais indicado para ficar totalmente aberto ou totalmente fechado, cortando a água de um setor para manutenção, é o de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "pressão."
+        },
+        {
+          "letra": "B",
+          "texto": "boia."
+        },
+        {
+          "letra": "C",
+          "texto": "gaveta."
+        },
+        {
+          "letra": "D",
+          "texto": "descarga."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "O registro de gaveta serve para bloqueio e não para regular vazão. O de pressão é usado no chuveiro, onde se ajusta a quantidade de água.",
+      "aula": {
+        "titulo": "Gaveta ou pressão",
+        "texto": "**Gaveta**: abre ou fecha tudo, para **manutenção**. **Pressão**: **regula a vazão**, como no chuveiro.",
+        "exemplos": []
+      },
+      "dica": "O do chuveiro é o outro.",
+      "dicaBolso": "Gaveta bloqueia, pressão regula.",
+      "fonte": "Instalações hidráulicas prediais (conteúdo técnico consagrado).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "A chave mais apropriada para segurar e girar tubos de aço galvanizado durante o rosqueamento é a chave:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Phillips."
+        },
+        {
+          "letra": "B",
+          "texto": "de grifo."
+        },
+        {
+          "letra": "C",
+          "texto": "Allen."
+        },
+        {
+          "letra": "D",
+          "texto": "de fenda."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O grifo tem mordentes que prendem superfícies cilíndricas. As chaves Phillips, Allen e de fenda são para parafusos.",
+      "aula": {
+        "titulo": "Ferramentas do encanador",
+        "texto": "**Grifo**: tubos metálicos. **Tarraxa**: abre rosca. **Arco de serra ou corta-tubos**: corte. O grifo **marca** a peça: evite em metais cromados.",
+        "exemplos": []
+      },
+      "dica": "Ela morde o tubo.",
+      "dicaBolso": "Tubo se gira com grifo.",
+      "fonte": "Instalações hidráulicas prediais (conteúdo técnico consagrado).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "A ferramenta usada para abrir rosca externa em tubos é a:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "lima chata."
+        },
+        {
+          "letra": "B",
+          "texto": "tarraxa."
+        },
+        {
+          "letra": "C",
+          "texto": "talhadeira."
+        },
+        {
+          "letra": "D",
+          "texto": "chave inglesa."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "A tarraxa, com o cossinete do diâmetro certo, faz a rosca na ponta do tubo. A lima remove rebarbas, a talhadeira corta alvenaria e a chave inglesa aperta porcas.",
+      "aula": {
+        "titulo": "Abrir rosca no tubo",
+        "texto": "Prenda o tubo, encaixe a **tarraxa** no esquadro, gire aos poucos **voltando para soltar o cavaco** e retire as rebarbas.",
+        "exemplos": []
+      },
+      "dica": "Procure a que corta filetes.",
+      "dicaBolso": "Tarraxa faz rosca.",
+      "fonte": "Instalações hidráulicas prediais (conteúdo técnico consagrado).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Em um projeto hidráulico, a vista que mostra as tubulações em três dimensões, com alturas e conexões, é a:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "planta de situação."
+        },
+        {
+          "letra": "B",
+          "texto": "planta de cobertura."
+        },
+        {
+          "letra": "C",
+          "texto": "perspectiva isométrica."
+        },
+        {
+          "letra": "D",
+          "texto": "fachada principal."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "A isométrica permite ver alturas, desvios e conexões e ajuda a levantar os materiais. A planta de situação mostra o lote, e a fachada, o lado externo.",
+      "aula": {
+        "titulo": "O desenho isométrico",
+        "texto": "A **isométrica** mostra o caminho do tubo em **três dimensões**. Dela saem as **medidas** e a **lista de conexões**.",
+        "exemplos": []
+      },
+      "dica": "É o desenho com ângulos de 30 graus.",
+      "dicaBolso": "Isométrico mostra as alturas.",
+      "fonte": "Leitura de projetos hidráulicos (conteúdo técnico consagrado).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "O gás liquefeito de petróleo (GLP), quando vaza em um ambiente fechado, tende a:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "subir até o teto, por ser bem mais leve que o ar."
+        },
+        {
+          "letra": "B",
+          "texto": "dissolver-se na água dos ralos, sem risco de explosão."
+        },
+        {
+          "letra": "C",
+          "texto": "perder a capacidade de queimar ao se misturar ao ar."
+        },
+        {
+          "letra": "D",
+          "texto": "acumular-se junto ao piso, por ser mais pesado que o ar."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "O GLP é mais denso que o ar e se concentra nas partes baixas, como pisos, ralos e porões. A mistura com o ar é justamente o que pode explodir.",
+      "aula": {
+        "titulo": "Vazamento de GLP",
+        "texto": "**GLP** desce; o **gás natural** sobe. Ventile, **não acione interruptores**, feche o registro e afaste as pessoas.",
+        "exemplos": []
+      },
+      "dica": "Pense no gás de botijão perto do chão.",
+      "dicaBolso": "GLP desce.",
+      "fonte": "Propriedades do GLP: Corpo de Bombeiros e ANP.",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Para procurar vazamento em uma conexão de gás, o procedimento seguro é:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "aplicar espuma de água e sabão e observar bolhas."
+        },
+        {
+          "letra": "B",
+          "texto": "aproximar um fósforo aceso da conexão do botijão."
+        },
+        {
+          "letra": "C",
+          "texto": "ligar o interruptor de luz e procurar pelo cheiro."
+        },
+        {
+          "letra": "D",
+          "texto": "aquecer a conexão até que o vazamento apareça."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "As bolhas mostram o ponto do vazamento sem risco. Chama, faísca de interruptor e calor podem causar explosão.",
+      "aula": {
+        "titulo": "Teste com espuma",
+        "texto": "Use **água e sabão**. **Nunca fogo**. Formou bolha: feche o registro e refaça a conexão com **material próprio para gás**.",
+        "exemplos": []
+      },
+      "dica": "O teste não pode ter fonte de calor.",
+      "dicaBolso": "Espuma sim, fogo não.",
+      "fonte": "Orientações de segurança com GLP: Corpo de Bombeiros.",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "De acordo com a NR-18, a escavação com mais de 1,25 m de profundidade deve ter:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "proteção por talude ou escoramento e escada ou rampa de acesso."
+        },
+        {
+          "letra": "B",
+          "texto": "somente uma fita de sinalização em volta da área aberta."
+        },
+        {
+          "letra": "C",
+          "texto": "apenas um trabalhador por vez, sem outra proteção exigida."
+        },
+        {
+          "letra": "D",
+          "texto": "água no fundo da vala, para firmar as paredes laterais."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "O risco é o soterramento. A norma exige taludes ou escoramentos definidos em projeto, além de escadas ou rampas para a saída rápida. Sinalizar é necessário, mas não basta.",
+      "aula": {
+        "titulo": "Segurança em valas",
+        "texto": "Acima de **1,25 m**: **talude ou escoramento** e **escada ou rampa**. Deixe a terra retirada **longe da borda**.",
+        "exemplos": []
+      },
+      "dica": "O maior perigo é a parede ceder.",
+      "dicaBolso": "Vala funda pede escora e escada.",
+      "fonte": "Norma Regulamentadora nº 18 (NR-18), escavação.",
+      "dificuldade": 3
+    },
+    {
+      "enunciado": "Ao desentupir uma rede de esgoto, os equipamentos de proteção individual mais adequados são:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "luvas de algodão, sandálias e boné com proteção para a nuca."
+        },
+        {
+          "letra": "B",
+          "texto": "luvas isolantes de alta tensão e máscara de solda."
+        },
+        {
+          "letra": "C",
+          "texto": "protetor auricular e avental de raspa de couro."
+        },
+        {
+          "letra": "D",
+          "texto": "luvas impermeáveis, botas de borracha e proteção para os olhos."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "O esgoto traz risco biológico, e a pele, os pés e os olhos precisam de barreira impermeável. Algodão e sandália não protegem, e os demais itens são de outras atividades.",
+      "aula": {
+        "titulo": "EPI no serviço de esgoto",
+        "texto": "**Luva impermeável, bota de borracha e óculos** ou protetor facial. **Lave as mãos** ao final e mantenha a **vacina** em dia.",
+        "exemplos": []
+      },
+      "dica": "O risco vem do contato com o líquido.",
+      "dicaBolso": "Esgoto: nada pode encostar em você.",
+      "fonte": "Norma Regulamentadora nº 6 (NR-6).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Segundo a NR-6, o fornecimento do equipamento de proteção individual adequado ao risco e em perfeito estado é obrigação:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "do empregador, com desconto no salário."
+        },
+        {
+          "letra": "B",
+          "texto": "do trabalhador, ao assinar o contrato."
+        },
+        {
+          "letra": "C",
+          "texto": "do empregador, de forma gratuita."
+        },
+        {
+          "letra": "D",
+          "texto": "do sindicato que representa a categoria."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "A organização deve fornecer o EPI gratuitamente. Ao trabalhador cabe usá-lo, guardá-lo, conservá-lo e comunicar quando ficar impróprio.",
+      "aula": {
+        "titulo": "Quem fornece o EPI",
+        "texto": "**Empregador**: fornece de graça, orienta e exige o uso. **Trabalhador**: usa, guarda, conserva e **avisa** quando estragar.",
+        "exemplos": []
+      },
+      "dica": "O trabalhador não paga por ele.",
+      "dicaBolso": "EPI é de graça.",
+      "fonte": "Norma Regulamentadora nº 6 (NR-6), responsabilidades.",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Uma torneira perde 40 litros de água por dia. Em 30 dias, o desperdício será de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "0,12 m³."
+        },
+        {
+          "letra": "B",
+          "texto": "1,2 m³."
+        },
+        {
+          "letra": "C",
+          "texto": "12 m³."
+        },
+        {
+          "letra": "D",
+          "texto": "120 m³."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "São 40 × 30 = 1.200 litros. Dividindo por 1.000, chega-se a 1,2 m³.",
+      "aula": {
+        "titulo": "Desperdício em metros cúbicos",
+        "texto": "Multiplique os litros pelos dias e **divida por 1.000** para achar os **m³** cobrados na conta.",
+        "exemplos": []
+      },
+      "dica": "Ache os litros e depois converta.",
+      "dicaBolso": "1.000 litros são 1 m³.",
+      "fonte": "Matemática aplicada e uso racional da água.",
+      "dificuldade": 2
+    }
+  ]
+}
