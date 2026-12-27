@@ -21,19 +21,13 @@ export const EDITAL_PUBLICO_LAGOA_SANTA: EditalPublico = {
       "texto": "Publicação do edital"
     },
     {
-      "inicio": "2026-12-16",
-      "fim": "2027-01-18",
-      "texto": "Inscrições (das 9h de 16/12 às 16h de 18/1); pagamento até 19/1"
-    },
-    {
-      "inicio": "2027-02-21",
-      "texto": "Provas objetiva e de redação, em dois turnos (data provável)",
-      "provavel": true
+      "inicio": "2026-12-15",
+      "texto": "Concurso suspenso pelo Decreto Municipal nº 6.263, antes da abertura das inscrições; a prova estava prevista para 21/02/2027 e não há novas datas"
     }
   ],
-  "inscricoes": {
-    "inicio": "2026-12-16",
-    "fim": "2027-01-18"
+  "aviso": {
+    "titulo": "Concurso suspenso pela Prefeitura",
+    "texto": "O Decreto Municipal nº 6.263, de 15/12/2026, suspendeu temporariamente o concurso antes da abertura das inscrições, para revisar as vagas. Não há novas datas de inscrição nem de prova, e o edital pode mudar. O novo cronograma sairá no site da banca."
   },
   "cargos": [
     {
@@ -753,5 +747,12 @@ export const EDITAL_PUBLICO_LAGOA_SANTA: EditalPublico = {
     }
   ],
   "notaMinima": "No mínimo 60% do total de pontos da prova objetiva; na redação (professores), também 60% (Anexo III).",
-  "retificacoes": []
+  "retificacoes": [
+    {
+      "data": "2026-12-15",
+      "titulo": "Suspensão do concurso — Decreto Municipal nº 6.263/2026",
+      "resumo": "Concurso temporariamente suspenso para revisão do número e da distribuição das vagas. Inscrições (16/12 a 18/01) e prova (21/02/2027) ficam sem data.",
+      "url": "https://www.ibgpconcursos.com.br/concurso.jsp?cod=791"
+    }
+  ]
 };

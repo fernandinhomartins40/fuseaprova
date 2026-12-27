@@ -1,10 +1,10 @@
 # Prefeitura do Município de Sengés-PR: Concurso Público 001/2026, Edital de Abertura, Publicação nº 001/2026
 
-Conferido em 17/12/2026 nas fontes oficiais abaixo (município e UF conferidos no cabeçalho). Os dados do app estão em `edital.json`, conferido contra os PDFs; o pacote é gerado com `python -I -X utf8 dados/editais/gerar_pacote.py senges-pr-2026`.
+Conferido em 27/12/2026 nas fontes oficiais abaixo (município e UF conferidos no cabeçalho). Os dados do app estão em `edital.json`, conferido contra os PDFs; o pacote é gerado com `python -I -X utf8 dados/editais/gerar_pacote.py senges-pr-2026`.
 
 - **Banca:** UniFil
-- **Prova objetiva:** 17/01/2027
-- **Inscrições:** 23/11/2026 a 21/12/2026
+- **Prova objetiva:** 31/01/2027 (era 17/01; Publicação nº 007/2026)
+- **Inscrições:** 23/11/2026 a 08/01/2027 (reabertas em 23/12)
 - **Cargos:** 1; **vagas imediatas:** 13 + cadastro de reserva
 - **Regime:** Estatutário, conforme preâmbulo e Estatuto dos Servidores Públicos Municipais de Sengés.
 - **Nota mínima:** Obter 50.00 (cinquenta) pontos ou mais na prova objetiva e atingir a nota mínima por disciplina: Língua Portuguesa 3,30; Matemática 3,26; Conhecimentos Gerais 3,24; Conhecimentos Específicos 13,60, além de não ser eliminado por outros critérios do edital (item 10.4.1 e Tabela 03, mantida pela segunda retificação).

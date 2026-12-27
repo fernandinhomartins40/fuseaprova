@@ -6,7 +6,7 @@
   "uf": "PR",
   "ano": 2026,
   "banca": "UniFil",
-  "dataProva": "2027-01-17",
+  "dataProva": "2027-01-31",
   "cadastroReserva": true,
   "orgao": "Prefeitura do Município de Sengés",
   "numero": "Concurso Público 001/2026, Edital de Abertura, Publicação nº 001/2026",
@@ -37,6 +37,10 @@
     {
       "titulo": "Terceira retificação",
       "url": "https://www.senges.pr.gov.br/portal/concursos.php?download=1&id=869"
+    },
+    {
+      "titulo": "Edital de reabertura (Publicação nº 007/2026)",
+      "url": "https://www.senges.pr.gov.br/portal/concursos.php?download=1&id=872"
     }
   ],
   "cronograma": [
@@ -45,185 +49,152 @@
       "texto": "Publicação do edital de abertura."
     },
     {
-      "inicio": "2026-11-19",
-      "fim": "2026-11-23",
-      "texto": "Impugnação do edital de abertura."
+      "inicio": "2026-12-23",
+      "texto": "Publicação do edital de reabertura das inscrições."
     },
     {
-      "inicio": "2026-11-23",
-      "fim": "2026-11-27",
-      "texto": "Solicitação de isenção da taxa de inscrição."
+      "inicio": "2026-12-23",
+      "fim": "2026-12-24",
+      "texto": "Impugnação do edital de reabertura."
     },
     {
-      "inicio": "2026-11-23",
-      "fim": "2026-11-27",
-      "texto": "Protocolo dos documentos para isenção da taxa de inscrição."
+      "inicio": "2026-12-23",
+      "fim": "2026-12-25",
+      "texto": "Solicitação de isenção da taxa de inscrição e protocolo dos documentos."
     },
     {
-      "inicio": "2026-12-08",
+      "inicio": "2026-12-31",
       "texto": "Publicação do resultado dos pedidos de isenção."
     },
     {
-      "inicio": "2026-12-09",
-      "fim": "2026-12-11",
+      "inicio": "2027-01-04",
+      "fim": "2027-01-06",
       "texto": "Recursos contra o indeferimento da isenção da taxa."
     },
     {
-      "inicio": "2026-12-18",
+      "inicio": "2027-01-08",
       "texto": "Respostas aos recursos e publicação das isenções homologadas."
     },
     {
       "inicio": "2026-11-23",
-      "fim": "2026-12-21",
-      "texto": "Inscrições, das 08h do primeiro dia às 23h59min do último dia, horário de Brasília."
+      "fim": "2027-01-08",
+      "texto": "Inscrições (reabertas de 23/12 às 15h de 08/01, horário de Brasília)."
     },
     {
-      "inicio": "2026-11-23",
-      "fim": "2026-12-22",
+      "inicio": "2026-12-23",
+      "fim": "2027-01-08",
       "texto": "Pagamento da taxa de inscrição."
     },
     {
-      "inicio": "2026-11-23",
-      "fim": "2026-12-22",
+      "inicio": "2026-12-23",
+      "fim": "2027-01-08",
       "texto": "Envio de certidão de lactante, laudo médico PCD e documentos de condição especial."
     },
     {
-      "inicio": "2026-12-28",
+      "inicio": "2027-01-12",
       "texto": "Publicação das inscrições deferidas."
     },
     {
-      "inicio": "2026-12-29",
-      "fim": "2026-12-31",
+      "inicio": "2027-01-13",
+      "fim": "2027-01-15",
       "texto": "Recursos contra as inscrições indeferidas."
     },
     {
-      "inicio": "2027-01-07",
-      "texto": "Respostas aos recursos e publicação das inscrições homologadas após recursos."
+      "inicio": "2027-01-20",
+      "texto": "Inscrições homologadas após recursos e locais da prova objetiva."
     },
     {
-      "inicio": "2027-01-07",
-      "texto": "Publicação dos locais da prova objetiva."
-    },
-    {
-      "inicio": "2027-01-17",
+      "inicio": "2027-01-31",
       "texto": "Aplicação da prova objetiva, em data provável."
     },
     {
-      "inicio": "2027-01-18",
+      "inicio": "2027-02-01",
       "texto": "Publicação do gabarito preliminar e dos cadernos de provas."
     },
     {
-      "inicio": "2027-01-19",
-      "fim": "2027-01-21",
+      "inicio": "2027-02-02",
+      "fim": "2027-02-04",
       "texto": "Recursos contra o gabarito preliminar."
     },
     {
-      "inicio": "2027-02-15",
-      "texto": "Respostas aos recursos e publicação do gabarito após recursos."
+      "inicio": "2027-03-02",
+      "texto": "Gabarito após recursos e resultado preliminar da prova objetiva."
     },
     {
-      "inicio": "2027-02-15",
-      "texto": "Publicação do resultado preliminar da prova objetiva."
-    },
-    {
-      "inicio": "2027-02-16",
-      "fim": "2027-02-18",
+      "inicio": "2027-03-03",
+      "fim": "2027-03-05",
       "texto": "Recursos contra o resultado preliminar da prova objetiva."
     },
     {
-      "inicio": "2027-02-25",
-      "texto": "Respostas aos recursos, resultado final da prova objetiva e convocação para o TAF."
+      "inicio": "2027-03-12",
+      "texto": "Resultado final da prova objetiva e convocação para a entrevista de heteroidentificação."
     },
     {
-      "inicio": "2027-03-07",
-      "texto": "Aplicação do teste de aptidão física, em data provável."
-    },
-    {
-      "inicio": "2027-03-16",
-      "texto": "Publicação do resultado preliminar do TAF."
-    },
-    {
-      "inicio": "2027-03-17",
-      "fim": "2027-03-19",
-      "texto": "Recursos contra o resultado preliminar do TAF."
+      "inicio": "2027-03-21",
+      "texto": "Entrevista de heteroidentificação."
     },
     {
       "inicio": "2027-03-25",
+      "texto": "Resultado da heteroidentificação."
+    },
+    {
+      "inicio": "2027-03-29",
+      "fim": "2027-03-31",
+      "texto": "Recursos contra o resultado da heteroidentificação."
+    },
+    {
+      "inicio": "2027-04-07",
+      "texto": "Resultado final e convocação para o TAF."
+    },
+    {
+      "inicio": "2027-04-18",
+      "texto": "Aplicação do teste de aptidão física, em data provável."
+    },
+    {
+      "inicio": "2027-04-23",
+      "texto": "Publicação do resultado preliminar do TAF."
+    },
+    {
+      "inicio": "2027-04-26",
+      "fim": "2027-04-28",
+      "texto": "Recursos contra o resultado preliminar do TAF."
+    },
+    {
+      "inicio": "2027-05-03",
       "texto": "Resultado final do TAF e convocação para exame antropométrico e avaliação psicológica."
     },
     {
-      "inicio": "2027-04-04",
-      "texto": "Aplicação do exame antropométrico e da avaliação psicológica, em data provável."
+      "inicio": "2027-05-09",
+      "texto": "Exame antropométrico e avaliação psicológica, em data provável."
     },
     {
-      "inicio": "2027-05-04",
-      "texto": "Publicação do resultado preliminar do exame antropométrico e da avaliação psicológica."
+      "inicio": "2027-06-04",
+      "texto": "Resultado preliminar do exame antropométrico e da avaliação psicológica."
     },
     {
-      "inicio": "2027-05-05",
-      "fim": "2027-05-07",
-      "texto": "Recursos contra o resultado preliminar do exame antropométrico e solicitação de entrevista devolutiva da avaliação psicológica."
+      "inicio": "2027-07-16",
+      "texto": "Resultado final do exame antropométrico e da avaliação psicológica."
     },
     {
-      "inicio": "2027-05-12",
-      "texto": "Publicação da convocação para entrevista devolutiva."
-    },
-    {
-      "inicio": "2027-05-16",
-      "texto": "Entrevista devolutiva da avaliação psicológica."
-    },
-    {
-      "inicio": "2027-05-17",
-      "fim": "2027-05-19",
-      "texto": "Recursos contra a entrevista devolutiva."
-    },
-    {
-      "inicio": "2027-05-26",
-      "texto": "Resultado final do exame antropométrico e da avaliação psicológica e convocação para entrega das certidões e avaliação médica, odontológica e toxicológica."
-    },
-    {
-      "inicio": "2027-06-06",
+      "inicio": "2027-07-25",
       "texto": "Avaliação médica, odontológica e toxicológica e entrega das certidões."
     },
     {
-      "inicio": "2027-06-15",
-      "texto": "Publicação do resultado preliminar da avaliação dos exames médicos, odontológicos e toxicológicos."
+      "inicio": "2027-08-09",
+      "texto": "Resultado final da avaliação médica e convocação para investigação social."
     },
     {
-      "inicio": "2027-06-16",
-      "fim": "2027-06-18",
-      "texto": "Recursos contra o resultado da avaliação médica, odontológica e toxicológica."
+      "inicio": "2027-08-27",
+      "texto": "Resultado final da investigação social e classificação preliminar."
     },
     {
-      "inicio": "2027-06-24",
-      "texto": "Respostas aos recursos, resultado final e convocação para investigação social."
-    },
-    {
-      "inicio": "2027-07-02",
-      "texto": "Publicação do resultado preliminar da investigação social."
-    },
-    {
-      "inicio": "2027-07-05",
-      "fim": "2027-07-07",
-      "texto": "Recursos contra a investigação social."
-    },
-    {
-      "inicio": "2027-07-13",
-      "texto": "Publicação do resultado final da investigação social e da classificação preliminar."
-    },
-    {
-      "inicio": "2027-07-14",
-      "fim": "2027-07-16",
-      "texto": "Recursos contra a classificação preliminar."
-    },
-    {
-      "inicio": "2027-07-22",
-      "texto": "Respostas aos recursos contra a classificação preliminar, classificação final e homologação."
+      "inicio": "2027-09-08",
+      "texto": "Classificação final e homologação."
     }
   ],
   "inscricoes": {
     "inicio": "2026-11-23",
-    "fim": "2026-12-21"
+    "fim": "2027-01-08"
   },
   "provas": [
     {
@@ -275,6 +246,12 @@
       "titulo": "Terceira Retificação do Edital de Abertura — Publicação nº 005/2026",
       "resumo": "Detalha a avaliação de dobras cutâneas e o IMC, e restabelece a pontuação do TAF só para aptidão: 9 de 15 pontos, sem nenhum zero.",
       "url": "https://www.senges.pr.gov.br/portal/concursos.php?download=1&id=869"
+    },
+    {
+      "data": "2026-12-23",
+      "titulo": "Edital de reabertura — Publicação nº 007/2026",
+      "resumo": "Inscrições reabertas até as 15h de 08/01/2027. A prova objetiva passou de 17/01 para 31/01/2027, e as etapas seguintes foram remarcadas. Vagas e conteúdo da prova continuam iguais.",
+      "url": "https://www.senges.pr.gov.br/portal/concursos.php?download=1&id=872"
     }
   ],
   "cargos": [

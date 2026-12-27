@@ -1,10 +1,10 @@
 # Município de Vitória das Missões-RS: Concurso Público nº 01/2026, Edital nº 01/2026
 
-Conferido em 18/12/2026 nas fontes oficiais abaixo (município e UF conferidos no cabeçalho). Os dados do app estão em `edital.json`, conferido contra os PDFs; o pacote é gerado com `python -I -X utf8 dados/editais/gerar_pacote.py vitoria-das-missoes-rs-2026`.
+Conferido em 27/12/2026 nas fontes oficiais abaixo (município e UF conferidos no cabeçalho). Os dados do app estão em `edital.json`, conferido contra os PDFs; o pacote é gerado com `python -I -X utf8 dados/editais/gerar_pacote.py vitoria-das-missoes-rs-2026`.
 
 - **Banca:** Objetiva
 - **Prova objetiva:** 28/02/2027
-- **Inscrições:** 15/12/2026 a 30/12/2026
+- **Inscrições:** 15/12/2026 a 08/01/2027 (Edital nº 01-B)
 - **Cargos:** 19; **vagas imediatas:** 24 + cadastro de reserva
 - **Regime:** Estatutário (preâmbulo do edital).
 - **Nota mínima:** Ter 60% ou mais na nota final da prova objetiva, sem zerar nenhuma disciplina (item 6.2.2).

@@ -12,7 +12,7 @@ export const MONTAGEM_SENGES_2026: MontagemConcurso = {
   municipio: "Sengés",
   uf: 'PR',
   ano: 2026,
-  dataProva: '2027-01-17',
+  dataProva: '2027-01-31',
   links: [{"titulo": "Página do concurso no Instituto UniFil", "url": "https://main.institutounifil.com.br/concurso/198"}, {"titulo": "Concursos no portal da Prefeitura de Sengés", "url": "https://www.senges.pr.gov.br/portal/concursos/"}],
   cargos: CARGOS_SENGES.map((c) =>
     montarCargo(c, PROVAS_SENGES, COMUNS_SENGES[COMUNS_DO_CARGO_SENGES[c.codigo]!]!, ESPECIFICOS_SENGES[c.codigo]!),

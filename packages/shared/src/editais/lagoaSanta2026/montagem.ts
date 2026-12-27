@@ -12,7 +12,7 @@ export const MONTAGEM_LAGOA_SANTA_2026: MontagemConcurso = {
   municipio: "Lagoa Santa",
   uf: 'MG',
   ano: 2026,
-  dataProva: '2027-02-21',
+  dataProva: null,
   links: [{"titulo": "Página do concurso no IBGP", "url": "https://www.ibgpconcursos.com.br/concurso.jsp?cod=791"}],
   cargos: CARGOS_LAGOA_SANTA.map((c) =>
     montarCargo(c, PROVAS_LAGOA_SANTA, COMUNS_LAGOA_SANTA[COMUNS_DO_CARGO_LAGOA_SANTA[c.codigo]!]!, ESPECIFICOS_LAGOA_SANTA[c.codigo]!),

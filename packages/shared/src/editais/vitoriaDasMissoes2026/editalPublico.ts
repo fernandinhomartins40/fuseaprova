@@ -26,12 +26,16 @@ export const EDITAL_PUBLICO_VITORIA_DAS_MISSOES: EditalPublico = {
     },
     {
       "inicio": "2026-12-15",
-      "fim": "2026-12-30",
-      "texto": "Inscrições (das 13h de 15/12 às 13h de 30/12) e pagamento do boleto até 30/12"
+      "fim": "2027-01-08",
+      "texto": "Inscrições (das 13h de 15/12 às 13h de 08/01, prorrogadas pelo Edital nº 01-B) e pagamento do boleto até 08/01"
     },
     {
       "inicio": "2026-12-16",
       "texto": "Edital 01-A: correção da Microárea 02 do ACS no Anexo II"
+    },
+    {
+      "inicio": "2026-12-23",
+      "texto": "Edital 01-B: inscrições prorrogadas e fim do limite de idade para professor"
     },
     {
       "inicio": "2027-01-26",
@@ -73,7 +77,7 @@ export const EDITAL_PUBLICO_VITORIA_DAS_MISSOES: EditalPublico = {
   ],
   "inscricoes": {
     "inicio": "2026-12-15",
-    "fim": "2026-12-30"
+    "fim": "2027-01-08"
   },
   "cargos": [
     {
@@ -621,7 +625,7 @@ export const EDITAL_PUBLICO_VITORIA_DAS_MISSOES: EditalPublico = {
       "carga": "20 horas semanais",
       "taxa": "R$ 180,00",
       "requisitos": [
-        "Ter, no máximo, 55 anos completos, e ter concluído Licenciatura Plena específica para a disciplina de Língua Portuguesa ou formação superior em área correspondente e complementação pedagógica, nos termos do Artigo 63 da LDB e demais legislação vigente"
+        "Ter concluído Licenciatura Plena específica para a disciplina de Língua Portuguesa ou formação superior em área correspondente e complementação pedagógica, nos termos do Artigo 63 da LDB e demais legislação vigente"
       ],
       "vagas": "CR",
       "fases": [
@@ -666,7 +670,7 @@ export const EDITAL_PUBLICO_VITORIA_DAS_MISSOES: EditalPublico = {
       "carga": "20 horas semanais",
       "taxa": "R$ 180,00",
       "requisitos": [
-        "Ter, no máximo, 55 anos completos, e ter concluído Licenciatura Plena específica para a disciplina de Matemática ou formação superior em área correspondente e complementação pedagógica, nos termos do Artigo 63 da LDB e demais legislação vigente"
+        "Ter concluído Licenciatura Plena específica para a disciplina de Matemática ou formação superior em área correspondente e complementação pedagógica, nos termos do Artigo 63 da LDB e demais legislação vigente"
       ],
       "vagas": "01 + CR",
       "fases": [
@@ -711,7 +715,7 @@ export const EDITAL_PUBLICO_VITORIA_DAS_MISSOES: EditalPublico = {
       "carga": "20 horas semanais",
       "taxa": "R$ 180,00",
       "requisitos": [
-        "Ter, no máximo, 55 anos completos, e ter concluído Curso Normal Superior, Licenciatura Plena ou de Pedagogia, com habilitação para as Séries Iniciais do Ensino Fundamental"
+        "Ter concluído Curso Normal Superior, Licenciatura Plena ou de Pedagogia, com habilitação para as Séries Iniciais do Ensino Fundamental"
       ],
       "vagas": "03 + CR",
       "fases": [
@@ -879,6 +883,12 @@ export const EDITAL_PUBLICO_VITORIA_DAS_MISSOES: EditalPublico = {
       "data": "2026-12-16",
       "titulo": "Edital nº 01-A/2026",
       "resumo": "Corrige o demonstrativo da Microárea 02 do Agente Comunitário de Saúde no Anexo II. Quem já pagou a inscrição para essa microárea e não quiser seguir pode pedir devolução até 12h de 24/12/2026."
+    },
+    {
+      "data": "2026-12-23",
+      "titulo": "Edital nº 01-B/2026",
+      "resumo": "Inscrições prorrogadas até as 13h de 08/01/2027, com pagamento até o mesmo dia; quem já tem boleto com vencimento em 30/12 precisa emitir a 2ª via para pagar depois. Sai o limite de 55 anos para os cargos de Professor. As demais datas não mudam.",
+      "url": "https://anexos-r2.selecao.net.br/uploads/361/concursos/2636/anexos/0cfbea46-4be5-4c19-9a20-b45361f8785e.pdf"
     }
   ]
 };

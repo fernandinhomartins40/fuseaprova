@@ -1,10 +1,10 @@
 # Município de Lagoa Santa-MG: Concurso Público, Edital nº 01/2026
 
-Conferido em 18/12/2026 nas fontes oficiais abaixo (município e UF conferidos no cabeçalho). Os dados do app estão em `edital.json`, conferido contra os PDFs; o pacote é gerado com `python -I -X utf8 dados/editais/gerar_pacote.py lagoa-santa-mg-2026`.
+Conferido em 27/12/2026 nas fontes oficiais abaixo (município e UF conferidos no cabeçalho). Os dados do app estão em `edital.json`, conferido contra os PDFs; o pacote é gerado com `python -I -X utf8 dados/editais/gerar_pacote.py lagoa-santa-mg-2026`.
 
 - **Banca:** IBGP
-- **Prova objetiva:** 21/02/2027
-- **Inscrições:** 16/12/2026 a 18/01/2027
+- **Prova objetiva:** sem data; concurso suspenso pelo Decreto Municipal nº 6.263, de 15/12/2026 (seria em 21/02/2027)
+- **Inscrições:** suspensas antes de abrir (seriam de 16/12/2026 a 18/01/2027)
 - **Cargos:** 34; **vagas imediatas:** 79 + cadastro de reserva
 - **Regime:** Estatutário.
 - **Nota mínima:** No mínimo 60% do total de pontos da prova objetiva; na redação (professores), também 60% (Anexo III).

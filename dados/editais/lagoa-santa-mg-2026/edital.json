@@ -7,7 +7,7 @@
   "ano": 2026,
   "camara": false,
   "banca": "IBGP",
-  "dataProva": "2027-02-21",
+  "dataProva": null,
   "cadastroReserva": true,
   "orgao": "Município de Lagoa Santa",
   "numero": "Concurso Público, Edital nº 01/2026",
@@ -26,20 +26,10 @@
       "texto": "Publicação do edital"
     },
     {
-      "inicio": "2026-12-16",
-      "fim": "2027-01-18",
-      "texto": "Inscrições (das 9h de 16/12 às 16h de 18/1); pagamento até 19/1"
-    },
-    {
-      "inicio": "2027-02-21",
-      "texto": "Provas objetiva e de redação, em dois turnos (data provável)",
-      "provavel": true
+      "inicio": "2026-12-15",
+      "texto": "Concurso suspenso pelo Decreto Municipal nº 6.263, antes da abertura das inscrições; a prova estava prevista para 21/02/2027 e não há novas datas"
     }
   ],
-  "inscricoes": {
-    "inicio": "2026-12-16",
-    "fim": "2027-01-18"
-  },
   "provas": [
     {
       "nivel": "fundamental",
@@ -130,7 +120,14 @@
     }
   ],
   "notaMinima": "No mínimo 60% do total de pontos da prova objetiva; na redação (professores), também 60% (Anexo III).",
-  "retificacoes": [],
+  "retificacoes": [
+    {
+      "data": "2026-12-15",
+      "titulo": "Suspensão do concurso — Decreto Municipal nº 6.263/2026",
+      "resumo": "Concurso temporariamente suspenso para revisão do número e da distribuição das vagas. Inscrições (16/12 a 18/01) e prova (21/02/2027) ficam sem data.",
+      "url": "https://www.ibgpconcursos.com.br/concurso.jsp?cod=791"
+    }
+  ],
   "cargos": [
     {
       "codigo": 201,
@@ -1058,5 +1055,9 @@
       "Conhecimentos Gerais": "Cultura Geral: Fatos Políticos econômicos e sociais do Município, do Estado, do Brasil e do mundo ocorridos nos últimos 05 (cinco) anos, divulgados na mídia nacional e internacional. Humanidades: movimentos artísticos, culturais e sociais do Município, do Estado, do Brasil e do mundo. Conhecimentos Gerais e Atualidades: aspectos geográficos, históricos, físicos, econômicos, sociais, políticos e estatísticos do Município, do Estado, do Brasil e do mundo. Noções de cidadania. Símbolos nacionais, estaduais e municipais. Atualidades nos assuntos relacionados com economia, ecologia, história, política, meio ambiente, justiça, segurança pública, saúde, cultura, educação, religião, qualidade de vida, esportes, turismo, georreferenciamento, inovações tecnológicas e científicas do Município, do Estado, do Brasil e do mundo. Questões da realidade, econômica, cultural, história, geográfica e socioambiental do Município, do Estado, do Brasil e do mundo. Notícias em Geral: Site da Prefeitura de Lagoa Santa. EDITAL Nº 01/2026",
       "Legislação": "Conhecimento da legislação municipal no que se refere ao Estatuto dos Servidores Públicos do Município de Lagoa Santa (Lei Municipal nº 3.242/2012), Lei Orgânica do Município de Lagoa Santa. Plano de cargos e vencimentos da Prefeitura Municipal de Lagoa Santa/MG (Lei Municipal nº 3.241/2012). Conhecimento da Lei Brasileira de Inclusão da Pessoa com Deficiência (Estatuto da Pessoa com Deficiência). Constituição da República Federativa do Brasil - Noções de Direito Constitucional: Constituição Brasileira: Título I - Dos Princípios Fundamentais. Título II - Dos Direitos e Garantias Fundamentais: do art. 5º ao art. 13. Título III Da Organização do Estado: Capítulo IV - Dos Municípios - art. 29, 29-A, 30, 31 e Capítulo VII - Da Administração Pública - art. 37, 38 e 39. Lei de Licitações e Contratos Administrativos (Lei Federal nº 14.133/2021). Legislações de Acesso à Informação (Decreto Estadual nº 45.969/2012 e Lei Federal nº 12.527/2011)."
     }
+  },
+  "aviso": {
+    "titulo": "Concurso suspenso pela Prefeitura",
+    "texto": "O Decreto Municipal nº 6.263, de 15/12/2026, suspendeu temporariamente o concurso antes da abertura das inscrições, para revisar as vagas. Não há novas datas de inscrição nem de prova, e o edital pode mudar. O novo cronograma sairá no site da banca."
   }
 }
