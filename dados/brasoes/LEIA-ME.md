@@ -115,3 +115,5 @@ A licença continua a do arquivo de origem (tabelas acima). As versões de baixa
 |---|---|---|---|
 | campina-grande-pb.png | Campina Grande-PB | Wikimedia Commons, "Campina Grande, PB - Brasão de Armas.svg" (autor: Município de Campina Grande), PNG de 960 px | Domínio público |
 | gramado-rs.png | Gramado-RS | Wikimedia Commons, "Brasao Gramado.png", reduzido para PNG de 960 px de altura; igual ao brasão do edital nº 01/2026 | Domínio público |
+| corumbaiba-go.png | Corumbaíba-GO | Wikimedia Commons, "Brasão Corumbaíba Goiás.png" | Domínio público |
+| campo-limpo-de-goias-go.png | Campo Limpo de Goiás-GO | Cabeçalho do edital nº 01/2026, igual ao do site da Prefeitura | Símbolo oficial do município |

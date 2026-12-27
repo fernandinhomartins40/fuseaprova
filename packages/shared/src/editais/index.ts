@@ -85,6 +85,8 @@ import { comBiblioteca } from './biblioteca.js';
 import { PACOTE_CASCAVEL_2026 } from './cascavel2026/pacote.js';
 import { PACOTE_CAMPINA_GRANDE_2026 } from './campinaGrande2026/pacote.js';
 import { PACOTE_GRAMADO_2026 } from './gramado2026/pacote.js';
+import { PACOTE_CORUMBAIBA_2026 } from './corumbaiba2026/pacote.js';
+import { PACOTE_CAMPO_LIMPO_DE_GOIAS_2026 } from './campoLimpoDeGoias2026/pacote.js';
 
 export * from './biblioteca.js';
 export * from './pacote.js';
@@ -172,6 +174,8 @@ export const EDITAIS: readonly PacoteEdital[] = [
   PACOTE_CASCAVEL_2026,
   PACOTE_CAMPINA_GRANDE_2026,
   PACOTE_GRAMADO_2026,
+  PACOTE_CORUMBAIBA_2026,
+  PACOTE_CAMPO_LIMPO_DE_GOIAS_2026,
 ].map(comBiblioteca);
 
 /** Pacote do concurso pelo `concursos.slug` (null = concurso ainda sem pacote). */

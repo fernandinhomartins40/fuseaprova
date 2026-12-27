@@ -44,6 +44,7 @@ const NO_BANCO = [
   'Cebraspe',
   // 27/12/2026: comprada na Quest; o pacote de questões entra antes de o concurso abrir
   'Idecan',
+  'Itame',
 ].map(chaveBanca);
 
 describe('bancas dos pacotes de edital', () => {
