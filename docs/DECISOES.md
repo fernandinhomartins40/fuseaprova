@@ -1002,10 +1002,39 @@ A Apostila Certa (R$ 97) aceita, além do Pix, o cartão em 1 a 3 parcelas sem j
 ## D101: Corumbaíba-GO e Campo Limpo de Goiás-GO no ar (27/12/2026, pedido do dono)
 
 - Banca Itame, 4 alternativas. 10.697 questões gravadas, 8.501 publicadas. Palmital conferido igual antes e depois.
-- `corumbaiba-go-2026`: 45 cargos, 209 vagas, inscrições de 04 a 26/01/2027, prova em 07/03/2027. R$ 197 até 15/02/2027 e R$ 297 depois.
+- `corumbaiba-go-2026`: 45 cargos, 209 vagas, venda em 30 cargos, inscrições de 04 a 26/01/2027, prova em 07/03/2027. R$ 197 até 15/02/2027 e R$ 297 depois.
 - `campo-limpo-de-goias-go-2026`: 21 cargos, 105 vagas, inscrições até 21/01/2027, prova em 14/03/2027. Venda em 18 cargos. R$ 197 até 22/02/2027 e R$ 297 depois.
 - Autorais de Corumbaíba: Eletricista (38), Encanador (36), Cuidador de Idosos (42) e um bloco de rotina e segurança (48) para os nove cargos da prova de alfabetizado, que têm o mesmo conteúdo no edital.
 - Revisão da D98 em Corumbaíba: ficam desligados Biomédico (só questões de farmácia), Soldador (só de mecânico) e os professores de Ciências, História, Letras e Matemática (o edital cobra a matéria, e as questões são pedagógicas).
 - Eletricista e Encanador continuam abaixo de 200 questões, mesmo com as autorais.
 - **Leis municipais:** sem autorais. Os portais oficiais recusam leitura automática (403/406) e o único texto achado, a LC 006/2008 de Campo Limpo, não tem como ser confirmado como vigente.
 - `tituloDoConcurso` agora diz "Prefeitura e Câmara" quando o edital é dos dois órgãos.
+
+## D102: mais 14 concursos no ar (27/12/2026, pedido do dono)
+
+R$ 197 até a data da tabela e R$ 297 depois (D85). Palmital conferido igual antes e depois.
+
+| Concurso | Banca | Cargos abertos | Prova | R$ 197 até |
+|---|---|---|---|---|
+| `itaitinga-ce-2026` | IDIB | 19 de 52 | 21/03/2027 | 01/03/2027 |
+| `solonopole-ce-2026` | IDIB | 21 de 43 | 04/04/2027 | 15/03/2027 |
+| `silvania-go-2026` | Fundação Aroeira | 27 de 64 | 04/04/2027 | 15/03/2027 |
+| `guaraciaba-sc-2026` | AMEOSC | 5 de 5 | 07/02/2027 | 18/01/2027 |
+| `balneario-rincao-sc-2026` | Legalle | 11 de 15 | 13/02/2027 | 24/01/2027 |
+| `capao-bonito-do-sul-rs-2026` | Legalle | 19 de 27 | 14/02/2027 | 25/01/2027 |
+| `camara-cuiaba-mt-2026` | Selecon | 7 de 11 | 21/02/2027 | 01/02/2027 |
+| `nova-mamore-ro-2026` | IBGP | 23 de 28 | 21/02/2027 | 01/02/2027 |
+| `kalore-pr-2026` | Univida | 34 de 53 | 28/02/2027 | 08/02/2027 |
+| `paraguacu-mg-2026` | IBDO | 5 de 23 | 28/02/2027 | 08/02/2027 |
+| `gloria-do-goita-pe-2026` | Igeduc | 1 de 1 | 14/03/2027 | 22/02/2027 |
+| `parnaiba-pi-2026` | Igeduc | 1 de 1 | 11/04/2027 | 22/03/2027 |
+| `uniao-pi-2026` | Copese-UFPI | 13 de 30 | 25/04/2027 | 29/03/2027 |
+| `periquito-mg-2026` | IBGP | 30 de 36 | 25/04/2027 | 05/04/2027 |
+
+- Revisão da D98: professor de matéria específica só abre se a banca tiver a matéria (perto de 200 questões). Por isso Português e Matemática abriram em Itaitinga e Solonópole (IDIB: 1.376 e 339), e só Português em Silvânia (Aroeira: 581).
+- Também ficam desligados Bioquímico e Biomédico (só farmácia), Soldador e Borracheiro (só mecânico), Agente de Trânsito e Defesa Civil (só administrativo) e Segurança do Trabalho ligada a Engenharia Civil.
+- **Paraguaçu:** os cargos de nível fundamental só têm Português e Raciocínio Lógico, e a IBDO tem 129 questões das duas. Ficam desligados, mesmo aprovados pela auditoria.
+- **Câmara de Cuiabá:** o edital dá 15 questões para várias disciplinas juntas. O campo `divisao` do `edital.json` guarda a divisão usada só no simulado do app (nossa, em partes quase iguais); a página mostra o que está no edital.
+- **Nova Mamoré:** cargo com várias escolas virou um só, com as vagas somadas e os códigos nos requisitos.
+- **Periquito:** as inscrições só abrem em 01/03/2027.
+- **União** é uma das cerca de 30 cidades do SimPIAUÍ (COPESE/UFPI), que têm o mesmo regulamento e os mesmos cadernos de prova. O gerador de União serve de base para as outras.

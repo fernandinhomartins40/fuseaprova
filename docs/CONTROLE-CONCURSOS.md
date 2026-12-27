@@ -25,8 +25,21 @@ Situação: ✅ pesquisado · ⚠️ pesquisado, mas sem concurso novo confirmad
 | 96 | ✅ Cascavel-PR, Prefeitura | FAFIPA | 01/01 a 31/01 | 28/02/2027 | 28 cargos, 10 vagas + CR; no ar desde 24/12 (D90) |
 | 97 | ✅ Campina Grande-PB, Prefeitura | Idecan | 22/12 a 20/01 | 20/02/2027 (Guarda e Trânsito 28/02) | 80 cargos, 1.005 vagas; no ar desde 27/12 com 48 cargos (D98, D100) |
 | 98 | ✅ Gramado-RS, Prefeitura | Consulplan | 28/12 a 28/01 | 07/03/2027 | 18 cargos, 190 vagas; no ar desde 27/12 com os 18 cargos (D99, D100) |
-| 99 | ✅ Corumbaíba-GO, Prefeitura | Itame | 04/01 a 26/01 | 07/03/2027 | 45 cargos, 209 vagas; no ar desde 27/12 com 27 cargos (D101) |
+| 99 | ✅ Corumbaíba-GO, Prefeitura | Itame | 04/01 a 26/01 | 07/03/2027 | 45 cargos, 209 vagas; no ar desde 27/12 com 30 cargos (D101) |
 | 100 | ✅ Campo Limpo de Goiás-GO, Prefeitura e Câmara | Itame | 21/12 a 21/01 | 14/03/2027 | 21 cargos, 105 vagas; no ar desde 27/12 com 18 cargos (D101) |
+| 101 | ✅ Itaitinga-CE, Prefeitura | IDIB | 24/12 a 25/01 | 21/03/2027 | 52 cargos, 328 vagas; no ar desde 27/12 com 19 (D102) |
+| 102 | ✅ Solonópole-CE, Prefeitura | IDIB | 23/12 a 25/01 | 04/04/2027 | 43 cargos, 191 vagas; no ar desde 27/12 com 21 (D102) |
+| 103 | ✅ Silvânia-GO, Prefeitura | Fundação Aroeira | 10/02 a 04/03 | 04/04/2027 | 64 cargos, 260 vagas; no ar desde 27/12 com 27 (D102) |
+| 104 | ✅ Guaraciaba-SC, Prefeitura | AMEOSC | 21/12 a 19/01 | 07/02/2027 | 5 cargos, 3 vagas; no ar desde 27/12 com 5 (D102) |
+| 105 | ✅ Balneário Rincão-SC, Prefeitura | Legalle | 22/12 a 20/01 | 13/02/2027 | 15 cargos, 15 vagas; no ar desde 27/12 com 11 (D102) |
+| 106 | ✅ Capão Bonito do Sul-RS, Prefeitura | Legalle | 23/12 a 21/01 | 14/02/2027 | 27 cargos, 28 vagas; no ar desde 27/12 com 19 (D102) |
+| 107 | ✅ Cuiabá-MT, Câmara | Selecon | 28/12 a 20/01 | 21/02/2027 | 11 cargos, 26 vagas; no ar desde 27/12 com 7 (D102) |
+| 108 | ✅ Kaloré-PR, Prefeitura | Univida | 30/12 a 01/02 | 28/02/2027 | 53 cargos, 69 vagas; no ar desde 27/12 com 34 (D102) |
+| 109 | ✅ Paraguaçu-MG, Prefeitura | IBDO | 28/12 a 27/01 | 28/02/2027 | 23 cargos, 100 vagas; no ar desde 27/12 com 5 (D102) |
+| 110 | ✅ Glória do Goitá-PE, Guarda Municipal | Igeduc | 02/12 a 15/02 | 14/03/2027 | 1 cargos, 16 vagas; no ar desde 27/12 com 1 (D102) |
+| 111 | ✅ Parnaíba-PI, Guarda Municipal | Igeduc | 30/11 a 01/03 | 11/04/2027 | 1 cargos, 25 vagas; no ar desde 27/12 com 1 (D102) |
+| 112 | ✅ União-PI, Prefeitura | Copese-UFPI | 06/01 a 30/01 | 25/04/2027 | 30 cargos, 155 vagas; no ar desde 27/12 com 13 (D102) |
+| 113 | ✅ Periquito-MG, Prefeitura | IBGP | 01/03 a 30/03 | 25/04/2027 | 36 cargos, 160 vagas; no ar desde 27/12 com 30 (D102) |
 | 11 | ✅ Pinhão-PR, Câmara | Instituto OMNI | 27/11 a 28/12 | 17/01/2027 | datas de site de notícias, conferir no edital |
 
 ## 2. Prefeituras e câmaras da segunda leva (51) — FOCO ATUAL
@@ -116,7 +129,7 @@ As datas e bancas vêm das notícias do PCI Concursos e de buscas, lidas em 16/1
 | 89 | ✅ Itaperuna-RJ, Câmara | Instituto Ação | 04/01 a 05/02 | 21/03/2027 | 8 vagas; banca fora da Quest |
 | 90 | ⚠️ Serra Alta-SC, Prefeitura | Instituto Frank Duarte | 14/12 a 03/01 | não achada | 14 vagas; banca fora da Quest |
 | 91 | ⚠️ Sousa-PB, Professores | não achada | 18/12 a 14/01 | não achada | 45 vagas |
-| 92 | ⚠️ Nova Mamoré-RO, Prefeitura e Câmara | não achada | 14/12 a 15/01 | não achada | 87 vagas |
+| 92 | ✅ Nova Mamoré-RO, Prefeitura e Câmara | IBGP | 14/12 a 21/01 | 21/02/2027 | 28 cargos, 87 vagas; no ar desde 27/12 com 23 (D102) |
 | 93 | ✅ SES-DF | Cebraspe | 17/02 a 09/03 | 02/05/2027 | 322 vagas + 2.057 CR |
 | 94 | ✅ TRT-MT (23ª Região) | FCC | 11/01 a 12/02 | 16/05/2027 | CR em 9 cargos |
 | 95 | ✅ Fernando Prestes-SP | Fênix | 15/12 a 21/12 | 10/01/2027 | sem tempo hábil |
