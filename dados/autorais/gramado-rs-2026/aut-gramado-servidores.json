@@ -1,0 +1,777 @@
+{
+  "assunto": "aut-gramado-servidores",
+  "nome": "Regime Jurídico e Lei Orgânica de Gramado",
+  "cargos": "todos",
+  "status": "rascunho",
+  "origem": "autoral",
+  "questoes": [
+    {
+      "enunciado": "De acordo com o Regime Jurídico Único dos Servidores de Gramado, a investidura em cargo público de provimento efetivo depende de aprovação prévia em:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "concurso público de provas ou de provas e títulos."
+        },
+        {
+          "letra": "B",
+          "texto": "processo seletivo simplificado, com análise de currículo."
+        },
+        {
+          "letra": "C",
+          "texto": "concurso público exclusivamente de títulos."
+        },
+        {
+          "letra": "D",
+          "texto": "entrevista e avaliação da chefia imediata."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "O art. 4º repete a regra do art. 37, II, da Constituição: concurso de provas ou de provas e títulos. Não existe concurso só de títulos. A exceção são os cargos em comissão, de livre nomeação e exoneração.",
+      "aula": {
+        "titulo": "Entrada no serviço público",
+        "texto": "Cargo **efetivo**: concurso de **provas** ou de **provas e títulos**. Cargo em **comissão**: livre nomeação e exoneração.",
+        "exemplos": []
+      },
+      "dica": "Título sozinho não basta.",
+      "dicaBolso": "Efetivo entra por concurso.",
+      "fonte": "Lei Municipal nº 2.912/2011 de Gramado, art. 4º, com a redação da Lei Complementar nº 7/2025 (Câmara Municipal de Gramado).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "A lei que cria determinado cargo em Gramado prevê prova de capacidade física no concurso. Conforme o Regime Jurídico Único do Município, essa etapa é:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "proibida, pois o concurso só admite prova objetiva e prova de títulos."
+        },
+        {
+          "letra": "B",
+          "texto": "permitida em qualquer concurso, ainda que sem previsão em lei."
+        },
+        {
+          "letra": "C",
+          "texto": "obrigatória em todos os concursos para cargos efetivos do Município."
+        },
+        {
+          "letra": "D",
+          "texto": "permitida, conforme a natureza do cargo e com previsão na lei que o cria."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "O art. 4º, § 1º, admite outras etapas, eliminatórias ou classificatórias, desde que haja previsão na lei que cria o cargo e relação com sua natureza e complexidade.",
+      "aula": {
+        "titulo": "Outras etapas do concurso",
+        "texto": "Além das provas, pode haver **avaliação psicológica**, **capacidade física** e **prova prática**. Condições: **natureza do cargo** e **previsão na lei que o cria**.",
+        "exemplos": []
+      },
+      "dica": "O edital sozinho não cria a etapa.",
+      "dicaBolso": "Etapa extra precisa de lei.",
+      "fonte": "Lei Municipal nº 2.912/2011 de Gramado, art. 4º, § 1º, com a redação da Lei Complementar nº 7/2025 (Câmara Municipal de Gramado).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "A avaliação psicológica nos concursos do Município de Gramado, quando exigida, tem o objetivo de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "medir os conhecimentos específicos do candidato e atribuir pontos para a classificação."
+        },
+        {
+          "letra": "B",
+          "texto": "diagnosticar doenças e encaminhar o candidato para tratamento na rede municipal de saúde."
+        },
+        {
+          "letra": "C",
+          "texto": "aferir a compatibilidade do perfil psicológico do candidato com as atribuições do cargo."
+        },
+        {
+          "letra": "D",
+          "texto": "verificar a vida pregressa do candidato por meio de entrevistas com familiares e vizinhos."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "O art. 4º, § 2º, manda avaliar a compatibilidade entre perfil e atribuições, por profissionais habilitados e com critérios objetivos previstos no edital. Não é diagnóstico nem prova de conhecimento.",
+      "aula": {
+        "titulo": "Avaliação psicológica",
+        "texto": "Três pontos: **profissional habilitado**, **critérios objetivos no edital** e foco na **compatibilidade entre perfil e cargo**.",
+        "exemplos": []
+      },
+      "dica": "A pergunta é se a pessoa combina com a função.",
+      "dicaBolso": "Perfil x atribuições do cargo.",
+      "fonte": "Lei Municipal nº 2.912/2011 de Gramado, art. 4º, § 2º, com a redação da Lei Complementar nº 7/2025 (Câmara Municipal de Gramado).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "No Município de Gramado, os cargos de provimento em comissão somente poderão ser criados para atender encargos de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "docência, saúde e segurança."
+        },
+        {
+          "letra": "B",
+          "texto": "direção, chefia e assessoramento."
+        },
+        {
+          "letra": "C",
+          "texto": "limpeza, vigilância e portaria."
+        },
+        {
+          "letra": "D",
+          "texto": "fiscalização, arrecadação e tributação."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 4º, § 5º, segue o art. 37, V, da Constituição: comissão serve só para direção, chefia e assessoramento. Atividades técnicas e permanentes pedem cargo efetivo.",
+      "aula": {
+        "titulo": "Para que serve o cargo em comissão",
+        "texto": "Cargo em comissão: só **direção, chefia e assessoramento**. Atividade rotineira é de servidor **efetivo**.",
+        "exemplos": []
+      },
+      "dica": "São funções de confiança.",
+      "dicaBolso": "Comissão: DCA.",
+      "fonte": "Lei Municipal nº 2.912/2011 de Gramado, art. 4º, § 5º, com a redação da Lei Complementar nº 7/2025 (Câmara Municipal de Gramado).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Os servidores do quadro geral do Município de Gramado têm direito anualmente a férias, sem prejuízo da remuneração, de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "20 dias."
+        },
+        {
+          "letra": "B",
+          "texto": "30 dias."
+        },
+        {
+          "letra": "C",
+          "texto": "45 dias."
+        },
+        {
+          "letra": "D",
+          "texto": "60 dias."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 94 garante 30 dias ao quadro geral, do qual fazem parte os monitores de educação. Os 45 dias são dos cargos da carreira do magistério, pelo art. 99.",
+      "aula": {
+        "titulo": "Férias do quadro geral",
+        "texto": "**Quadro geral** (inclusive monitores): **30 dias**. **Magistério**: **45 dias**.",
+        "exemplos": []
+      },
+      "dica": "É a regra comum aos trabalhadores.",
+      "dicaBolso": "Geral 30, magistério 45.",
+      "fonte": "Lei Municipal nº 2.912/2011 de Gramado, art. 94, com a redação do Projeto de Lei Complementar nº 1/2023, aprovado em 21/06/2023 (Câmara Municipal de Gramado).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "A escolha do período para concessão das férias do servidor do quadro geral de Gramado:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "é do servidor, que comunica a data à chefia com trinta dias de antecedência."
+        },
+        {
+          "letra": "B",
+          "texto": "é do sindicato da categoria, em assembleia realizada no mês de dezembro."
+        },
+        {
+          "letra": "C",
+          "texto": "é da Administração Pública, que pode optar pelo que julgar mais adequado."
+        },
+        {
+          "letra": "D",
+          "texto": "é da Câmara Municipal, por meio de resolução publicada a cada ano."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "O art. 94, § 1º, faculta à Administração optar pelo período mais adequado. A mesma regra vale para o magistério, no art. 99, § 2º.",
+      "aula": {
+        "titulo": "Quem marca as férias",
+        "texto": "O direito é do servidor, mas a **escolha do período** é da **Administração**, conforme o interesse do serviço.",
+        "exemplos": []
+      },
+      "dica": "O interesse do serviço vem primeiro.",
+      "dicaBolso": "Administração marca as férias.",
+      "fonte": "Lei Municipal nº 2.912/2011 de Gramado, art. 94, § 1º, com a redação do Projeto de Lei Complementar nº 1/2023, aprovado em 21/06/2023 (Câmara Municipal de Gramado).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Um professor efetivo de Gramado está no período de recesso escolar. Sobre a possibilidade de ser convocado para suas atividades, o Regime Jurídico Único prevê que a Administração:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "não poderá convocá-lo em nenhuma hipótese."
+        },
+        {
+          "letra": "B",
+          "texto": "poderá convocá-lo livremente, sem justificativa."
+        },
+        {
+          "letra": "C",
+          "texto": "só poderá convocá-lo com autorização judicial."
+        },
+        {
+          "letra": "D",
+          "texto": "poderá convocá-lo, desde que comprove a necessidade."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "O art. 99, § 3º, permite a convocação no recesso, com comprovação da necessidade. O recesso é diferente das férias: o servidor continua à disposição.",
+      "aula": {
+        "titulo": "Recesso não é férias",
+        "texto": "No **recesso**, o professor pode ser **convocado**, se houver **necessidade comprovada**.",
+        "exemplos": []
+      },
+      "dica": "Há uma condição para a convocação.",
+      "dicaBolso": "Recesso: convoca com motivo.",
+      "fonte": "Lei Municipal nº 2.912/2011 de Gramado, art. 99, § 3º, com a redação do Projeto de Lei Complementar nº 1/2023, aprovado em 21/06/2023 (Câmara Municipal de Gramado).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Uma professora em exercício da docência em Gramado começou a trabalhar em agosto e, no primeiro dia útil de janeiro, ainda não havia completado o período aquisitivo. Nesse caso, ela gozará férias proporcionais, para cada mês trabalhado ou fração superior a 14 dias, de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "3,75 dias."
+        },
+        {
+          "letra": "B",
+          "texto": "2,5 dias."
+        },
+        {
+          "letra": "C",
+          "texto": "3 dias."
+        },
+        {
+          "letra": "D",
+          "texto": "4,5 dias."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "O art. 99, § 5º, fixa 3,75 dias por mês, que é a divisão de 45 dias por 12 meses. Para o quadro geral, a mesma conta com 30 dias daria 2,5.",
+      "aula": {
+        "titulo": "Férias proporcionais do magistério",
+        "texto": "A conta é simples: **45 ÷ 12 = 3,75** dias por mês. Fração **acima de 14 dias** conta como mês.",
+        "exemplos": []
+      },
+      "dica": "Divida as férias anuais do magistério por doze.",
+      "dicaBolso": "45 ÷ 12 = 3,75.",
+      "fonte": "Lei Municipal nº 2.912/2011 de Gramado, art. 99, § 5º, com a redação do Projeto de Lei Complementar nº 1/2023, aprovado em 21/06/2023 (Câmara Municipal de Gramado).",
+      "dificuldade": 3
+    },
+    {
+      "enunciado": "Um professor de Gramado trabalhou cinco meses antes do primeiro dia útil de janeiro. Pela regra das férias proporcionais do magistério, ele terá direito a:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "18,75 dias."
+        },
+        {
+          "letra": "B",
+          "texto": "12,5 dias."
+        },
+        {
+          "letra": "C",
+          "texto": "15 dias."
+        },
+        {
+          "letra": "D",
+          "texto": "22,5 dias."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "São 3,75 dias por mês: 5 x 3,75 = 18,75. O resultado 12,5 usaria a conta de quem tem 30 dias de férias por ano.",
+      "aula": {
+        "titulo": "Calculando as férias proporcionais",
+        "texto": "Multiplique os **meses trabalhados** por **3,75**. Exemplo: 4 meses dão 15 dias; 8 meses dão 30 dias.",
+        "exemplos": []
+      },
+      "dica": "Multiplique os meses pelo valor mensal do magistério.",
+      "dicaBolso": "Meses x 3,75.",
+      "fonte": "Lei Municipal nº 2.912/2011 de Gramado, art. 99, § 5º, com a redação do Projeto de Lei Complementar nº 1/2023, aprovado em 21/06/2023 (Câmara Municipal de Gramado).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Quanto à licença para desempenho de mandato em sindicato representativo da categoria, o servidor de Gramado tem direito a ela:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "sem remuneração, com contagem de tempo."
+        },
+        {
+          "letra": "B",
+          "texto": "com metade da remuneração do cargo."
+        },
+        {
+          "letra": "C",
+          "texto": "somente após dez anos de serviço."
+        },
+        {
+          "letra": "D",
+          "texto": "sem prejuízo da remuneração."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "O art. 109, com a redação de 2024, assegura a licença sem prejuízo da remuneração para mandato em confederação, federação, sindicato e associação de servidores públicos.",
+      "aula": {
+        "titulo": "Mandato classista",
+        "texto": "Mandato em **confederação, federação, sindicato ou associação de servidores**: licença **com a remuneração**.",
+        "exemplos": []
+      },
+      "dica": "O servidor não perde o salário.",
+      "dicaBolso": "Mandato classista: licença remunerada.",
+      "fonte": "Lei Municipal nº 2.912/2011 de Gramado, art. 109, com a redação da Lei Complementar nº 1/2024 (Câmara Municipal de Gramado).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "As contratações temporárias por excepcional interesse público, previstas no Regime Jurídico Único de Gramado, terão vigência de até:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "6 meses."
+        },
+        {
+          "letra": "B",
+          "texto": "1 ano."
+        },
+        {
+          "letra": "C",
+          "texto": "2 anos."
+        },
+        {
+          "letra": "D",
+          "texto": "5 anos."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "O art. 228, na redação de 2023, permite contratos de até 2 anos. São exceções ao concurso, para necessidades passageiras, como substituir professor afastado.",
+      "aula": {
+        "titulo": "Contrato temporário",
+        "texto": "Prazo: **até 2 anos**. Motivo: **necessidade temporária de excepcional interesse público**.",
+        "exemplos": []
+      },
+      "dica": "É o mesmo prazo inicial de validade de muitos concursos.",
+      "dicaBolso": "Temporário: até 2 anos.",
+      "fonte": "Lei Municipal nº 2.912/2011 de Gramado, art. 228, com a redação do Projeto de Lei Complementar nº 1/2023, aprovado em 21/06/2023 (Câmara Municipal de Gramado).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Havendo concurso vigente, as contratações temporárias do Município de Gramado deverão respeitar:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "a ordem de idade dos inscritos."
+        },
+        {
+          "letra": "B",
+          "texto": "o banco de aprovados."
+        },
+        {
+          "letra": "C",
+          "texto": "a indicação do sindicato."
+        },
+        {
+          "letra": "D",
+          "texto": "o sorteio entre os interessados."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 227, § 1º, manda respeitar o banco de aprovados em concurso vigente em todas as contratações temporárias.",
+      "aula": {
+        "titulo": "Aprovado tem prioridade",
+        "texto": "Precisa contratar temporário e há **concurso vigente**? Primeiro se respeita o **banco de aprovados**.",
+        "exemplos": []
+      },
+      "dica": "Quem já passou não pode ser ignorado.",
+      "dicaBolso": "Há concurso? Chame do banco.",
+      "fonte": "Lei Municipal nº 2.912/2011 de Gramado, art. 227, § 1º, com a redação do Projeto de Lei Complementar nº 1/2023, aprovado em 21/06/2023 (Câmara Municipal de Gramado).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "São hipóteses de contratação temporária previstas no Regime Jurídico Único de Gramado, EXCETO:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "substituir profissional do magistério temporariamente afastado."
+        },
+        {
+          "letra": "B",
+          "texto": "preencher de forma definitiva cargo efetivo vago."
+        },
+        {
+          "letra": "C",
+          "texto": "substituir servidor afastado para mandato em sindicato da categoria."
+        },
+        {
+          "letra": "D",
+          "texto": "atender situação excepcional definida em lei específica."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "Cargo efetivo vago se preenche por concurso. As demais hipóteses estão no art. 227, VII, VIII e X. O inciso X, da licença para mandato classista, foi incluído em 2025.",
+      "aula": {
+        "titulo": "Quando cabe contrato temporário",
+        "texto": "Cabe para **substituir** professor afastado, servidor em **mandato classista** e em **situações excepcionais** definidas em lei. Necessidade **permanente** pede **concurso**.",
+        "exemplos": []
+      },
+      "dica": "Uma delas não é temporária.",
+      "dicaBolso": "Permanente é concurso.",
+      "fonte": "Lei Municipal nº 2.912/2011 de Gramado, art. 227, VII, VIII e X, com a redação da Lei Complementar nº 6/2025 (Câmara Municipal de Gramado).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Terminado o contrato temporário com o Município de Gramado, a recontratação da mesma pessoa é vedada antes de decorridos:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "15 dias."
+        },
+        {
+          "letra": "B",
+          "texto": "90 dias."
+        },
+        {
+          "letra": "C",
+          "texto": "45 dias."
+        },
+        {
+          "letra": "D",
+          "texto": "180 dias."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "O art. 229, na redação aprovada em abril de 2025, exige 45 dias do término do contrato anterior. O mesmo artigo proíbe o desvio de função do contratado, sob pena de nulidade.",
+      "aula": {
+        "titulo": "Intervalo entre contratos",
+        "texto": "Recontratar a mesma pessoa: só depois de **45 dias**. **Desvio de função** do contratado também é proibido.",
+        "exemplos": []
+      },
+      "dica": "É um mês e meio.",
+      "dicaBolso": "Novo contrato? Espere 45 dias.",
+      "fonte": "Lei Municipal nº 2.912/2011 de Gramado, art. 229, com a redação do Projeto de Lei Complementar nº 1/2025, aprovado em 15/04/2025 (Câmara Municipal de Gramado).",
+      "dificuldade": 3
+    },
+    {
+      "enunciado": "Quanto à previdência, o pessoal contratado temporariamente pelo Município de Gramado é inscrito:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "no regime próprio dos servidores efetivos."
+        },
+        {
+          "letra": "B",
+          "texto": "em plano privado escolhido pelo contratado."
+        },
+        {
+          "letra": "C",
+          "texto": "no regime dos militares do Estado."
+        },
+        {
+          "letra": "D",
+          "texto": "no regime geral de previdência social."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "O art. 230, III, manda inscrever o contratado no regime geral, o do INSS. O regime próprio é reservado aos servidores titulares de cargo efetivo.",
+      "aula": {
+        "titulo": "Previdência do contratado",
+        "texto": "**Efetivo**: regime próprio. **Contratado temporário**: **regime geral (INSS)**.",
+        "exemplos": []
+      },
+      "dica": "É o mesmo regime da iniciativa privada.",
+      "dicaBolso": "Temporário vai para o INSS.",
+      "fonte": "Lei Municipal nº 2.912/2011 de Gramado, art. 230, III, com a redação do Projeto de Lei Complementar nº 1/2023, aprovado em 21/06/2023 (Câmara Municipal de Gramado).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "A servidora comprovadamente gestante contratada temporariamente pelo Município de Gramado terá estabilidade provisória, a contar da data do parto, de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "5 meses."
+        },
+        {
+          "letra": "B",
+          "texto": "3 meses."
+        },
+        {
+          "letra": "C",
+          "texto": "6 meses."
+        },
+        {
+          "letra": "D",
+          "texto": "12 meses."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "O art. 230, § 1º, garante 5 meses contados da data do parto. O prazo é o mesmo do art. 10, II, b, do Ato das Disposições Constitucionais Transitórias.",
+      "aula": {
+        "titulo": "Estabilidade da gestante",
+        "texto": "Contratada temporária **gestante**: estabilidade provisória de **5 meses após o parto**.",
+        "exemplos": []
+      },
+      "dica": "É o prazo que a Constituição usa para as demais trabalhadoras.",
+      "dicaBolso": "Parto + 5 meses.",
+      "fonte": "Lei Municipal nº 2.912/2011 de Gramado, art. 230, § 1º, com a redação do Projeto de Lei Complementar nº 1/2023, aprovado em 21/06/2023 (Câmara Municipal de Gramado).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "A partir da Lei Complementar nº 13/2026, a licença-paternidade dos servidores de Gramado passou a ser, sem prejuízo da remuneração, de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "20 dias consecutivos."
+        },
+        {
+          "letra": "B",
+          "texto": "5 dias consecutivos."
+        },
+        {
+          "letra": "C",
+          "texto": "15 dias úteis."
+        },
+        {
+          "letra": "D",
+          "texto": "30 dias consecutivos."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "O art. 208, na redação da Lei Complementar nº 13/2026, prevê 20 dias consecutivos para estatutários e empregados públicos concursados. Os 5 dias são o mínimo da regra constitucional transitória.",
+      "aula": {
+        "titulo": "Licença-paternidade",
+        "texto": "**20 dias consecutivos**, com remuneração. Contam do **nascimento**, do trânsito em julgado da **adoção** ou da **guarda** para adoção.",
+        "exemplos": []
+      },
+      "dica": "É bem mais que os cinco dias tradicionais.",
+      "dicaBolso": "Paternidade em Gramado: 20 dias.",
+      "fonte": "Lei Municipal nº 2.912/2011 de Gramado, art. 208, com a redação da Lei Complementar nº 13/2026 (Câmara Municipal de Gramado).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Um servidor estatutário de Gramado obteve a guarda judicial de uma criança para fins de adoção. Quanto à licença-paternidade, ele:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "não terá direito, pois a licença exige filho biológico."
+        },
+        {
+          "letra": "B",
+          "texto": "terá direito a 5 dias, contados do pedido de adoção."
+        },
+        {
+          "letra": "C",
+          "texto": "terá direito somente após completar o estágio probatório."
+        },
+        {
+          "letra": "D",
+          "texto": "terá direito a 20 dias, contados da concessão da guarda."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "O art. 208 conta a licença a partir do nascimento, do trânsito em julgado da adoção ou da concessão da guarda para adoção. A lei não separa filho biológico de adotivo.",
+      "aula": {
+        "titulo": "Paternidade na adoção",
+        "texto": "A adoção gera o **mesmo direito**: **20 dias**, a partir da **guarda judicial para adoção** ou da **sentença transitada em julgado**.",
+        "exemplos": []
+      },
+      "dica": "A Constituição proíbe tratar filhos de modo diferente.",
+      "dicaBolso": "Adoção também dá 20 dias.",
+      "fonte": "Lei Municipal nº 2.912/2011 de Gramado, art. 208, com a redação da Lei Complementar nº 13/2026 (Câmara Municipal de Gramado).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "No Município de Gramado, o direito à prorrogação da licença-maternidade foi estendido às empregadas públicas concursadas regidas pela CLT. Com a prorrogação, a licença chega a:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "120 dias."
+        },
+        {
+          "letra": "B",
+          "texto": "150 dias."
+        },
+        {
+          "letra": "C",
+          "texto": "180 dias."
+        },
+        {
+          "letra": "D",
+          "texto": "240 dias."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "O art. 206, § 6º, incluído em 2026, estende a prorrogação para 180 dias às celetistas concursadas, com o Município pagando a diferença que a previdência não cobre. Os 120 dias são o prazo sem prorrogação.",
+      "aula": {
+        "titulo": "Licença-maternidade prorrogada",
+        "texto": "Sem prorrogação: **120 dias**. Com prorrogação: **180 dias**, agora também para as **celetistas concursadas** de Gramado.",
+        "exemplos": []
+      },
+      "dica": "São seis meses.",
+      "dicaBolso": "Maternidade prorrogada: 180.",
+      "fonte": "Lei Municipal nº 2.912/2011 de Gramado, art. 206, § 6º, com a redação da Lei Complementar nº 13/2026 (Câmara Municipal de Gramado).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "A Emenda à Lei Orgânica nº 1/2025 acrescentou novas competências ao Município de Gramado. Entre elas, está:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "legislar sobre direito penal e processual no território municipal."
+        },
+        {
+          "letra": "B",
+          "texto": "incentivar e regulamentar o desenvolvimento de cidades inteligentes."
+        },
+        {
+          "letra": "C",
+          "texto": "emitir moeda digital para circulação no comércio turístico."
+        },
+        {
+          "letra": "D",
+          "texto": "organizar e manter a polícia militar no perímetro urbano."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 6º ganhou três incisos: defesa civil, cidades inteligentes e governo digital. Direito penal e moeda são da União, e a polícia militar é do Estado.",
+      "aula": {
+        "titulo": "Novas competências do Município",
+        "texto": "Três novidades no **art. 6º** da Lei Orgânica: **defesa civil** (XXX), **cidades inteligentes** (XXXI) e **governo digital** (XXXII).",
+        "exemplos": []
+      },
+      "dica": "Tem a ver com tecnologia na gestão pública.",
+      "dicaBolso": "Defesa civil, cidade inteligente, governo digital.",
+      "fonte": "Lei Orgânica do Município de Gramado, art. 6º, XXXI, com a redação da Emenda nº 1/2025 (Câmara Municipal de Gramado).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Segundo a Lei Orgânica de Gramado, o sistema municipal de defesa civil tem a finalidade de prestar amparo à população em situações de desastres, abrangendo:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "apenas o socorro imediato durante a ocorrência do desastre."
+        },
+        {
+          "letra": "B",
+          "texto": "desde a iminência até a recuperação das áreas afetadas."
+        },
+        {
+          "letra": "C",
+          "texto": "somente a reconstrução das moradias após o desastre."
+        },
+        {
+          "letra": "D",
+          "texto": "exclusivamente as ações de prevenção feitas nas escolas."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 6º, XXX, cobre o ciclo inteiro: da iminência, quando o desastre está para acontecer, até a recuperação das áreas afetadas.",
+      "aula": {
+        "titulo": "Defesa civil na Lei Orgânica",
+        "texto": "A atuação vai **do antes ao depois**: **iminência, resposta e recuperação**.",
+        "exemplos": []
+      },
+      "dica": "A lei cobre o ciclo completo.",
+      "dicaBolso": "Da iminência à recuperação.",
+      "fonte": "Lei Orgânica do Município de Gramado, art. 6º, XXX, com a redação da Emenda nº 1/2025 (Câmara Municipal de Gramado).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "De acordo com a Lei Orgânica de Gramado, na redação vigente, a publicidade de todos os atos normativos e administrativos do Município se faz, de modo oficial e exclusivo, por meio:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "de jornal impresso de circulação regional."
+        },
+        {
+          "letra": "B",
+          "texto": "do mural instalado na entrada da Prefeitura."
+        },
+        {
+          "letra": "C",
+          "texto": "do Diário Oficial Eletrônico do Município."
+        },
+        {
+          "letra": "D",
+          "texto": "do Diário Oficial do Estado do Rio Grande do Sul."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "O art. 84 passou a prever o Diário Oficial Eletrônico, instituído por lei específica, como canal oficial e exclusivo. A redação anterior falava em imprensa oficial.",
+      "aula": {
+        "titulo": "Publicação dos atos",
+        "texto": "Ato do Município de Gramado: publicado no **Diário Oficial Eletrônico**, canal **oficial e exclusivo**.",
+        "exemplos": []
+      },
+      "dica": "É digital e do próprio Município.",
+      "dicaBolso": "Ato oficial: Diário Eletrônico.",
+      "fonte": "Lei Orgânica do Município de Gramado, art. 84, com a redação da Emenda nº 1/2025 (Câmara Municipal de Gramado).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "A Emenda à Lei Orgânica nº 1/2025 incluiu entre as competências do Prefeito de Gramado a de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "julgar as contas da Câmara Municipal."
+        },
+        {
+          "letra": "B",
+          "texto": "promulgar emendas à Lei Orgânica."
+        },
+        {
+          "letra": "C",
+          "texto": "decretar intervenção no Estado."
+        },
+        {
+          "letra": "D",
+          "texto": "declarar luto oficial municipal."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "O art. 60, XXIV, dá ao Prefeito a declaração de luto oficial. Emendas à Lei Orgânica são promulgadas pela Mesa Diretora da Câmara, como ocorreu com a própria Emenda nº 1/2025.",
+      "aula": {
+        "titulo": "Competência do Prefeito",
+        "texto": "Novo inciso do **art. 60**: o **Prefeito** declara **luto oficial municipal**. **Emenda à Lei Orgânica** é promulgada pela **Mesa da Câmara**.",
+        "exemplos": []
+      },
+      "dica": "É um ato simbólico do chefe do Executivo.",
+      "dicaBolso": "Luto oficial: Prefeito.",
+      "fonte": "Lei Orgânica do Município de Gramado, art. 60, XXIV, com a redação da Emenda nº 1/2025 (Câmara Municipal de Gramado).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Conforme a Lei Orgânica de Gramado, os bens móveis e imóveis municipais devem ser cadastrados e identificados no:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "sistema de gestão patrimonial."
+        },
+        {
+          "letra": "B",
+          "texto": "livro tombo manuscrito."
+        },
+        {
+          "letra": "C",
+          "texto": "cartório de registro de títulos."
+        },
+        {
+          "letra": "D",
+          "texto": "portal do Governo Federal."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "O art. 103 passou a citar o sistema de gestão patrimonial, sob responsabilidade do titular da secretaria ou do setor a que os bens pertencem. A mudança substituiu o antigo livro tombo.",
+      "aula": {
+        "titulo": "Controle do patrimônio",
+        "texto": "Bens móveis: **numerados**. Imóveis: **cadastrados**. Tudo no **sistema de gestão patrimonial**, sob a guarda do titular da secretaria ou do setor.",
+        "exemplos": []
+      },
+      "dica": "O papel deu lugar à informática.",
+      "dicaBolso": "Patrimônio: sistema, não livro.",
+      "fonte": "Lei Orgânica do Município de Gramado, art. 103, com a redação da Emenda nº 1/2025 (Câmara Municipal de Gramado).",
+      "dificuldade": 2
+    }
+  ]
+}

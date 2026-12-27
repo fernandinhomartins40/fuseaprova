@@ -1,0 +1,1931 @@
+{
+  "assunto": "aut-espanhol-docencia",
+  "nome": "Espanhol: língua, cultura e ensino",
+  "cargos": [
+    7
+  ],
+  "status": "rascunho",
+  "origem": "autoral",
+  "questoes": [
+    {
+      "enunciado": "Lee el texto.\n\n\"Cada mañana, antes de abrir la librería, doña Elvira barría la vereda y saludaba a los chicos que iban a la escuela. Casi ninguno entraba. Un día puso en la puerta un cartel: SE PRESTAN CUENTOS, SE DEVUELVEN SONRISAS. Desde entonces, la vereda nunca volvió a estar vacía.\"\n\n(Texto elaborado para esta cuestión.)\n\nSegún el texto, la vereda dejó de estar vacía porque:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "doña Elvira empezó a prestar cuentos a los chicos."
+        },
+        {
+          "letra": "B",
+          "texto": "la escuela se mudó al lado de la librería."
+        },
+        {
+          "letra": "C",
+          "texto": "los chicos pasaron a barrer la vereda."
+        },
+        {
+          "letra": "D",
+          "texto": "doña Elvira bajó el precio de los libros."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "O cartaz anuncia o empréstimo de contos (\"se prestan cuentos\"), e \"desde entonces\" liga esse fato ao movimento na calçada. O texto não fala de preço nem de mudança da escola.",
+      "aula": {
+        "titulo": "Relação de causa no texto",
+        "texto": "Procure os **marcadores de tempo e causa**: *un día*, *desde entonces*, *por eso*. Eles mostram **o que mudou e por quê**.",
+        "exemplos": []
+      },
+      "dica": "Observe o que diz o cartaz.",
+      "dicaBolso": "Desde entonces = a partir dali.",
+      "fonte": "Texto autoral; vocabulário conferido no DLE (dle.rae.es).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Lee el texto.\n\n\"Cada mañana, antes de abrir la librería, doña Elvira barría la vereda y saludaba a los chicos que iban a la escuela. Casi ninguno entraba. Un día puso en la puerta un cartel: SE PRESTAN CUENTOS, SE DEVUELVEN SONRISAS. Desde entonces, la vereda nunca volvió a estar vacía.\"\n\n(Texto elaborado para esta cuestión.)\n\nEn el texto, la palabra \"vereda\" puede ser sustituida, sin cambio de sentido, por:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "sendero."
+        },
+        {
+          "letra": "B",
+          "texto": "calzada."
+        },
+        {
+          "letra": "C",
+          "texto": "vitrina."
+        },
+        {
+          "letra": "D",
+          "texto": "acera."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "Em vários países da América do Sul, *vereda* é a calçada de pedestres, chamada *acera* na Espanha. *Calzada*, em espanhol, é a pista dos veículos: um falso cognato para brasileiros.",
+      "aula": {
+        "titulo": "Vereda, acera, calzada",
+        "texto": "***Vereda*** (Cone Sul) = ***acera*** (Espanha) = calçada. ***Calzada*** = pista onde passam os carros.",
+        "exemplos": []
+      },
+      "dica": "Cuidado: uma das opções parece português, mas engana.",
+      "dicaBolso": "Calzada é a rua, não a calçada.",
+      "fonte": "Real Academia Española; ASALE. Diccionario de la lengua española (dle.rae.es).",
+      "dificuldade": 3
+    },
+    {
+      "enunciado": "Lee el texto.\n\n\"El mate no se toma con prisa. Quien ceba decide el ritmo, y la ronda decide la conversación. En el sur de Brasil, en Uruguay, en Paraguay y en Argentina, la bebida cambia de nombre, de temperatura y de recipiente, pero no de sentido: compartir. Por eso, cuando alguien dice 'gracias' al devolver el mate, no está siendo solo cortés; está avisando que ya no quiere más.\"\n\n(Texto elaborado para esta cuestión.)\n\nDe acuerdo con el texto, decir \"gracias\" al devolver el mate significa que la persona:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "quiere que le sirvan otro."
+        },
+        {
+          "letra": "B",
+          "texto": "no conoce la costumbre."
+        },
+        {
+          "letra": "C",
+          "texto": "no desea seguir tomando."
+        },
+        {
+          "letra": "D",
+          "texto": "está apurada para irse."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "O final do texto explica: quem diz \"gracias\" avisa que \"ya no quiere más\". É um exemplo de como o sentido depende da cultura, e não só da gramática.",
+      "aula": {
+        "titulo": "Sentido e cultura",
+        "texto": "Um mesmo *gracias* muda de sentido conforme o **contexto cultural**. Isso é **competência intercultural**.",
+        "exemplos": []
+      },
+      "dica": "A resposta está na última frase.",
+      "dicaBolso": "Gracias en la ronda: ya no quiero más.",
+      "fonte": "Texto autoral; vocabulário conferido no DLE (dle.rae.es).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Lee el texto.\n\n\"El mate no se toma con prisa. Quien ceba decide el ritmo, y la ronda decide la conversación. En el sur de Brasil, en Uruguay, en Paraguay y en Argentina, la bebida cambia de nombre, de temperatura y de recipiente, pero no de sentido: compartir. Por eso, cuando alguien dice 'gracias' al devolver el mate, no está siendo solo cortés; está avisando que ya no quiere más.\"\n\n(Texto elaborado para esta cuestión.)\n\nEl conector \"por eso\", en la última oración, expresa:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "oposición."
+        },
+        {
+          "letra": "B",
+          "texto": "consecuencia."
+        },
+        {
+          "letra": "C",
+          "texto": "condición."
+        },
+        {
+          "letra": "D",
+          "texto": "finalidad."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "*Por eso* introduz a consequência do que foi dito antes: como o mate é partilha, dizer \"gracias\" tem um valor próprio. Oposição usa *pero* ou *sin embargo*; condição, *si*; finalidade, *para que*.",
+      "aula": {
+        "titulo": "Conectores",
+        "texto": "**Consequência**: por eso, así que, por lo tanto. **Oposição**: pero, sin embargo, no obstante. **Causa**: porque, ya que, puesto que.",
+        "exemplos": []
+      },
+      "dica": "Equivale a \"por isso\".",
+      "dicaBolso": "Por eso: consecuencia.",
+      "fonte": "Real Academia Española; ASALE. Nueva gramática de la lengua española (rae.es).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Al leer rápidamente un folleto turístico solo para encontrar el horario de apertura de un museo, el estudiante utiliza la estrategia de lectura conocida como:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "lectura intensiva."
+        },
+        {
+          "letra": "B",
+          "texto": "lectura selectiva (scanning)."
+        },
+        {
+          "letra": "C",
+          "texto": "lectura en voz alta."
+        },
+        {
+          "letra": "D",
+          "texto": "lectura extensiva."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "Na leitura seletiva, busca-se uma informação pontual. Para captar a ideia geral, usa-se o *skimming*. A leitura intensiva examina o texto em detalhe.",
+      "aula": {
+        "titulo": "Estratégias de leitura",
+        "texto": "***Scanning***: achar **um dado**. ***Skimming***: pegar a **ideia geral**. **Intensiva**: analisar em detalhe. **Extensiva**: ler muito, por prazer.",
+        "exemplos": []
+      },
+      "dica": "O objetivo é um único dado.",
+      "dicaBolso": "Scanning: caça ao dado.",
+      "fonte": "Ensino de línguas: Marco Común Europeo de Referencia para las Lenguas (Instituto Cervantes, cvc.cervantes.es).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Marca la opción en la que todas las palabras están correctamente acentuadas.",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "arbol, cancion, lápiz, musica"
+        },
+        {
+          "letra": "B",
+          "texto": "árbol, canción, lapíz, música"
+        },
+        {
+          "letra": "C",
+          "texto": "árbol, canción, lápiz, música"
+        },
+        {
+          "letra": "D",
+          "texto": "arból, canción, lápiz, música"
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "*Árbol* e *lápiz* são graves (llanas) terminadas em consoante diferente de n e s. *Canción* é aguda terminada em n. *Música* é esdrúxula, sempre acentuada.",
+      "aula": {
+        "titulo": "Regras gerais de acentuação",
+        "texto": "**Agudas**: til se terminam em **vogal, n, s**. **Llanas**: til se **não** terminam em vogal, n, s. **Esdrújulas**: **sempre**.",
+        "exemplos": []
+      },
+      "dica": "Separe as sílabas e ache a tônica.",
+      "dicaBolso": "Agudas con n, s, vocal; llanas al revés.",
+      "fonte": "Real Academia Española; ASALE. Ortografía de la lengua española, 2010 (rae.es).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Las palabras \"teléfono\", \"régimen\" y \"rápido\" llevan tilde porque son:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "agudas."
+        },
+        {
+          "letra": "B",
+          "texto": "llanas."
+        },
+        {
+          "letra": "C",
+          "texto": "sobresdrújulas."
+        },
+        {
+          "letra": "D",
+          "texto": "esdrújulas."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "As três têm a antepenúltima sílaba tônica e, por isso, sempre levam til. Atenção: em português \"regime\" é paroxítona; em espanhol, *régimen* é esdrúxula, com plural *regímenes*.",
+      "aula": {
+        "titulo": "Esdrújulas",
+        "texto": "Tônica na **antepenúltima**: *te-**lé**-fo-no*, ***ré**-gi-men*, ***rá**-pi-do*. **Todas** levam til.",
+        "exemplos": []
+      },
+      "dica": "Conte as sílabas de trás para a frente.",
+      "dicaBolso": "Esdrújula: siempre con tilde.",
+      "fonte": "Real Academia Española; ASALE. Ortografía de la lengua española, 2010 (rae.es).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Señala la oración en la que la tilde diacrítica está usada correctamente.",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Él dijo que tú no sabes nada de mí."
+        },
+        {
+          "letra": "B",
+          "texto": "El dijo que tú no sabes nada de mi."
+        },
+        {
+          "letra": "C",
+          "texto": "Él dijo que tu no sabes nada de mí."
+        },
+        {
+          "letra": "D",
+          "texto": "Él dijo que tú no sabes nada de mi."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "*Él*, *tú* e *mí* são pronomes pessoais e levam til. Sem til, *el* é artigo, *tu* e *mi* são possessivos.",
+      "aula": {
+        "titulo": "Tilde diacrítica",
+        "texto": "**él / el**, **tú / tu**, **mí / mi**, **sí / si**, **sé / se**, **té / te**, **dé / de**, **más / mas**. Com til: em geral pronome ou verbo.",
+        "exemplos": []
+      },
+      "dica": "Pergunte se é pronome pessoal ou possessivo.",
+      "dicaBolso": "Pronombre con tilde, posesivo sin tilde.",
+      "fonte": "Real Academia Española; ASALE. Ortografía de la lengua española, 2010 (rae.es).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Según la Ortografía de la lengua española de 2010, la palabra que NO debe llevar tilde es:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "guion."
+        },
+        {
+          "letra": "B",
+          "texto": "país."
+        },
+        {
+          "letra": "C",
+          "texto": "maíz."
+        },
+        {
+          "letra": "D",
+          "texto": "baúl."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "Para efeitos ortográficos, *guion* é monossílabo com ditongo e se escreve sem til desde 2010. *País*, *maíz* e *baúl* têm hiato com vogal fechada tônica e exigem til.",
+      "aula": {
+        "titulo": "Mudanças de 2010",
+        "texto": "Sem til: ***guion, truhan, fie, liais***. O advérbio ***solo*** e os demonstrativos também dispensam o til. **Hiato** com i ou u tônicos leva til: ***país, baúl***.",
+        "exemplos": []
+      },
+      "dica": "Uma delas é tratada como monossílabo.",
+      "dicaBolso": "Guion, sin tilde.",
+      "fonte": "Real Academia Española; ASALE. Ortografía de la lengua española, 2010 (rae.es).",
+      "dificuldade": 3
+    },
+    {
+      "enunciado": "Completa correctamente: \"____ agua de este río está fría y ____ árboles dan sombra.\"",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "La / los"
+        },
+        {
+          "letra": "B",
+          "texto": "El / las"
+        },
+        {
+          "letra": "C",
+          "texto": "Lo / los"
+        },
+        {
+          "letra": "D",
+          "texto": "El / los"
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "*Agua* é feminina, mas usa *el* no singular por começar com a tônica. O adjetivo segue feminino: *fría*. *Árbol* é masculino, ao contrário do português \"árvore\".",
+      "aula": {
+        "titulo": "El agua fría",
+        "texto": "Substantivo **feminino** iniciado por **a tônica** usa ***el*** no singular: ***el agua fría***, ***el aula nueva***. No plural: ***las aguas***.",
+        "exemplos": []
+      },
+      "dica": "Olhe o adjetivo \"fría\" e a vogal inicial.",
+      "dicaBolso": "El agua, las aguas, siempre fría.",
+      "fonte": "Real Academia Española; ASALE. Nueva gramática de la lengua española (rae.es).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "En la oración \"Lo importante es participar\", el artículo neutro \"lo\" acompaña a:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "un sustantivo masculino."
+        },
+        {
+          "letra": "B",
+          "texto": "un pronombre personal."
+        },
+        {
+          "letra": "C",
+          "texto": "un adjetivo sustantivado."
+        },
+        {
+          "letra": "D",
+          "texto": "un verbo en infinitivo."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "*Lo* substantiva o adjetivo *importante*. Ele nunca acompanha substantivo: diz-se *el libro*, e não \"lo libro\", erro comum entre brasileiros.",
+      "aula": {
+        "titulo": "O artigo neutro lo",
+        "texto": "***Lo*** + **adjetivo, particípio ou oração**: *lo bueno, lo dicho, lo que quieras*. ***El*** + **substantivo masculino**: *el coche*.",
+        "exemplos": []
+      },
+      "dica": "Que classe é \"importante\"?",
+      "dicaBolso": "Lo nunca va con sustantivo.",
+      "fonte": "Real Academia Española; ASALE. Nueva gramática de la lengua española (rae.es).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Indica la alternativa en la que el plural está formado correctamente.",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "la luz, las luzes"
+        },
+        {
+          "letra": "B",
+          "texto": "el lápiz, los lápices"
+        },
+        {
+          "letra": "C",
+          "texto": "el lunes, los luneses"
+        },
+        {
+          "letra": "D",
+          "texto": "el examen, los examens"
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "Palavras terminadas em z trocam por c: *lápices*, *luces*. *Lunes* não varia: *los lunes*. *Examen* faz *exámenes*, com til.",
+      "aula": {
+        "titulo": "Formação do plural",
+        "texto": "**Vogal + s**. **Consoante + es**. **z → ces**. Terminadas em **s átona** não mudam: *el lunes, los lunes*.",
+        "exemplos": []
+      },
+      "dica": "O que acontece com a letra z?",
+      "dicaBolso": "Z cambia a c en el plural.",
+      "fonte": "Real Academia Española; ASALE. Nueva gramática de la lengua española (rae.es).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Las palabras \"viaje\", \"leche\" y \"nariz\", al compararse con el portugués, ejemplifican respectivamente sustantivos de género:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "femenino, masculino y masculino."
+        },
+        {
+          "letra": "B",
+          "texto": "masculino, femenino y femenino."
+        },
+        {
+          "letra": "C",
+          "texto": "masculino, masculino y femenino."
+        },
+        {
+          "letra": "D",
+          "texto": "femenino, femenino y masculino."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "Diz-se *el viaje*, *la leche*, *la nariz*. Em português é \"a viagem\", \"o leite\", \"o nariz\". São heterogenéricos: gênero diferente nas duas línguas.",
+      "aula": {
+        "titulo": "Heterogenéricos",
+        "texto": "***El*** viaje, puente, árbol, color, dolor. ***La*** leche, sal, sangre, nariz, miel. Terminadas em **-aje** são **masculinas**.",
+        "exemplos": []
+      },
+      "dica": "Em todas, o gênero é o contrário do português.",
+      "dicaBolso": "El viaje, la leche, la nariz.",
+      "fonte": "FANJUL, Adrián (org.). Gramática y práctica de español para brasileños.",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Los términos \"academia\", \"cerebro\" y \"policía\", cuya sílaba tónica difiere de la del portugués, son ejemplos de palabras:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "heterogenéricas."
+        },
+        {
+          "letra": "B",
+          "texto": "heterosemánticas."
+        },
+        {
+          "letra": "C",
+          "texto": "heterotónicas."
+        },
+        {
+          "letra": "D",
+          "texto": "homónimas."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "Heterotônicas mudam a sílaba tônica: *aca**de**mia*, *ce**re**bro*, *poli**cí**a*. Heterogenéricas mudam o gênero, e heterossemânticas mudam o significado.",
+      "aula": {
+        "titulo": "Três tipos de hetero",
+        "texto": "**Heterogenérico**: gênero. **Heterotônico**: tônica. **Heterossemântico**: sentido (falso amigo).",
+        "exemplos": []
+      },
+      "dica": "O prefixo vem junto da palavra \"tónica\".",
+      "dicaBolso": "Tónica cambia: heterotónica.",
+      "fonte": "FANJUL, Adrián (org.). Gramática y práctica de español para brasileños.",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "En la oración \"La directora quedó embarazada y pidió una licencia\", la palabra \"embarazada\" significa, en portugués:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "envergonhada."
+        },
+        {
+          "letra": "B",
+          "texto": "atrapalhada."
+        },
+        {
+          "letra": "C",
+          "texto": "cansada."
+        },
+        {
+          "letra": "D",
+          "texto": "grávida."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "*Embarazada* é grávida. Envergonhada se diz *avergonzada*. É um dos heterossemânticos mais conhecidos.",
+      "aula": {
+        "titulo": "Falsos cognatos",
+        "texto": "***Embarazada***: grávida. ***Exquisito***: delicioso. ***Apellido***: sobrenome. ***Largo***: comprido. ***Oficina***: escritório. ***Taller***: oficina.",
+        "exemplos": []
+      },
+      "dica": "O motivo da licença ajuda.",
+      "dicaBolso": "Embarazada espera un bebé.",
+      "fonte": "Real Academia Española; ASALE. Diccionario de la lengua española (dle.rae.es).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Lee: \"El postre estaba exquisito y el camarero nos trajo dos vasos.\" Las palabras destacadas en el contexto, \"exquisito\" y \"vasos\", equivalen en portugués a:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "delicioso e copos."
+        },
+        {
+          "letra": "B",
+          "texto": "esquisito e vasos."
+        },
+        {
+          "letra": "C",
+          "texto": "delicioso e vasos."
+        },
+        {
+          "letra": "D",
+          "texto": "esquisito e copos."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "*Exquisito* é delicioso, e *vaso* é copo. O vaso de flores é *florero* ou *maceta*, e \"esquisito\" é *raro*. *Copa* é a taça.",
+      "aula": {
+        "titulo": "Falsos amigos à mesa",
+        "texto": "***Vaso***: copo. ***Copa***: taça. ***Exquisito***: delicioso. ***Raro***: esquisito. ***Cubiertos***: talheres.",
+        "exemplos": []
+      },
+      "dica": "A cena é em um restaurante.",
+      "dicaBolso": "Exquisito es muy rico.",
+      "fonte": "Real Academia Española; ASALE. Diccionario de la lengua española (dle.rae.es).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Un estudiante brasileño dice: \"Mi apellido es Juca, pero mi nombre es João.\" El error se debe a que \"apellido\", en español, significa:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "sobrenome."
+        },
+        {
+          "letra": "B",
+          "texto": "apelido."
+        },
+        {
+          "letra": "C",
+          "texto": "assinatura."
+        },
+        {
+          "letra": "D",
+          "texto": "nome completo."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "Apelido, em espanhol, é *apodo* ou *mote*. *Apellido* é o sobrenome, como *Silva* ou *García*.",
+      "aula": {
+        "titulo": "Apellido e apodo",
+        "texto": "***Nombre*** + ***apellidos***: nome e sobrenomes. ***Apodo***: apelido.",
+        "exemplos": []
+      },
+      "dica": "Aparece em todo formulário, ao lado de \"nombre\".",
+      "dicaBolso": "Apellido: García; apodo: Pepe.",
+      "fonte": "Real Academia Española; ASALE. Diccionario de la lengua española (dle.rae.es).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "La expresión idiomática \"meter la pata\" se usa cuando alguien:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "corre para llegar a tiempo."
+        },
+        {
+          "letra": "B",
+          "texto": "entra en un lugar sin permiso."
+        },
+        {
+          "letra": "C",
+          "texto": "ayuda a otro sin que se lo pidan."
+        },
+        {
+          "letra": "D",
+          "texto": "comete una indiscreción o un error."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "*Meter la pata* equivale a \"dar uma mancada\", \"pisar na bola\". O sentido não se deduz palavra por palavra, por isso se ensina em contexto.",
+      "aula": {
+        "titulo": "Expressões idiomáticas",
+        "texto": "***Meter la pata***: dar mancada. ***Echar una mano***: ajudar. ***Tomar el pelo***: zombar. ***Estar en las nubes***: estar distraído.",
+        "exemplos": []
+      },
+      "dica": "Não tem nada a ver com animais.",
+      "dicaBolso": "Metí la pata = me equivoqué.",
+      "fonte": "Real Academia Española; ASALE. Diccionario de la lengua española (dle.rae.es).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "En \"¿Me echas una mano con la mudanza?\", la persona está:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "ofreciendo dinero."
+        },
+        {
+          "letra": "B",
+          "texto": "despidiéndose."
+        },
+        {
+          "letra": "C",
+          "texto": "pidiendo ayuda."
+        },
+        {
+          "letra": "D",
+          "texto": "quejándose del ruido."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "*Echar una mano* é ajudar. O verbo *echar* aparece em muitas expressões: *echar de menos* (sentir falta), *echar a perder* (estragar).",
+      "aula": {
+        "titulo": "O verbo echar",
+        "texto": "***Echar una mano***: ajudar. ***Echar de menos***: sentir saudade. ***Echar a perder***: estragar. ***Echar la siesta***: tirar um cochilo.",
+        "exemplos": []
+      },
+      "dica": "Em português também se dá uma \"mão\".",
+      "dicaBolso": "Echar una mano = ayudar.",
+      "fonte": "Real Academia Española; ASALE. Diccionario de la lengua española (dle.rae.es).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Completa con la forma adecuada: \"Fue un ____ día: llegamos en ____ lugar en el concurso.\"",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "grande / primero"
+        },
+        {
+          "letra": "B",
+          "texto": "gran / primer"
+        },
+        {
+          "letra": "C",
+          "texto": "gran / primero"
+        },
+        {
+          "letra": "D",
+          "texto": "grande / primer"
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "*Grande* perde a sílaba final antes de substantivo singular de qualquer gênero. *Primero* perde o -o antes de substantivo masculino singular.",
+      "aula": {
+        "titulo": "Apócope",
+        "texto": "**Antes de masculino singular**: *buen, mal, algún, ningún, primer, tercer*. ***Gran***: antes de **masculino ou feminino** singular. ***Cien***: antes de substantivo.",
+        "exemplos": []
+      },
+      "dica": "As duas palavras estão antes do substantivo.",
+      "dicaBolso": "Gran día, primer lugar.",
+      "fonte": "Real Academia Española; ASALE. Nueva gramática de la lengua española (rae.es).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Señala la oración en la que la apócope está usada INCORRECTAMENTE.",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "No hay ningún problema con la reserva."
+        },
+        {
+          "letra": "B",
+          "texto": "Vivo en la primer casa de la calle."
+        },
+        {
+          "letra": "C",
+          "texto": "Compré cien cuadernos para la escuela."
+        },
+        {
+          "letra": "D",
+          "texto": "Es una gran profesora de español."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "*Primer* só vale antes de masculino singular: *el primer piso*, mas *la primera casa*. *Gran* serve para os dois gêneros, e *cien* vale antes de qualquer substantivo.",
+      "aula": {
+        "titulo": "Primer ou primera",
+        "texto": "***Primer*** e ***tercer***: só com **masculino**. Feminino: ***primera, tercera***. ***Gran*** não faz distinção de gênero.",
+        "exemplos": []
+      },
+      "dica": "\"Casa\" é palavra feminina.",
+      "dicaBolso": "Primer piso, primera casa.",
+      "fonte": "Real Academia Española; ASALE. Nueva gramática de la lengua española (rae.es).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "La forma correcta de escribir con letras el número 527 en \"527 personas\" es:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "quinientos veintisiete."
+        },
+        {
+          "letra": "B",
+          "texto": "cincocientas veintisiete."
+        },
+        {
+          "letra": "C",
+          "texto": "quinientas veintisiete."
+        },
+        {
+          "letra": "D",
+          "texto": "quinientas veinte y siete."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "As centenas concordam em gênero: *quinientas personas*. De 16 a 29 os numerais se escrevem em uma só palavra: *veintisiete*. A partir de 31, usa-se *y*: *treinta y uno*.",
+      "aula": {
+        "titulo": "Numerais",
+        "texto": "**Uma palavra** até 29: *dieciséis, veintidós*. **Com y** de 31 a 99. Irregulares: ***quinientos, setecientos, novecientos***.",
+        "exemplos": []
+      },
+      "dica": "Pessoas é feminino, e 27 é uma palavra só.",
+      "dicaBolso": "Quinientas personas, veintisiete.",
+      "fonte": "Real Academia Española; ASALE. Nueva gramática de la lengua española (rae.es).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "En \"Le di el libro a Marta\", al sustituir también \"el libro\" por un pronombre, la oración correcta es:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Le lo di."
+        },
+        {
+          "letra": "B",
+          "texto": "Lo le di."
+        },
+        {
+          "letra": "C",
+          "texto": "Se le di."
+        },
+        {
+          "letra": "D",
+          "texto": "Se lo di."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "Quando os pronomes de complemento indireto e direto de 3ª pessoa se juntam, *le* vira *se*: *se lo di*. A ordem é sempre indireto antes do direto.",
+      "aula": {
+        "titulo": "Le + lo = se lo",
+        "texto": "***Le/les*** + ***lo/la/los/las*** → ***se*** + *lo/la/los/las*. Ordem: **indireto + direto**.",
+        "exemplos": []
+      },
+      "dica": "O primeiro pronome muda de forma.",
+      "dicaBolso": "Nunca \"le lo\": siempre \"se lo\".",
+      "fonte": "Real Academia Española; ASALE. Nueva gramática de la lengua española (rae.es).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Marca la alternativa en la que la colocación pronominal está de acuerdo con la norma.",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Quiero decirte la verdad."
+        },
+        {
+          "letra": "B",
+          "texto": "Quiero te decir la verdad."
+        },
+        {
+          "letra": "C",
+          "texto": "Dime no la verdad."
+        },
+        {
+          "letra": "D",
+          "texto": "Me diga la verdad, por favor."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "Com infinitivo, gerúndio e imperativo afirmativo, o pronome vai depois e unido ao verbo: *decirte, diciéndote, dime*. Também se aceita *Te quiero decir*. No imperativo afirmativo de *usted*: *dígame*.",
+      "aula": {
+        "titulo": "Colocação dos pronomes",
+        "texto": "**Unido ao fim**: infinitivo, gerúndio, imperativo **afirmativo**. **Antes e separado**: verbos conjugados e imperativo **negativo** (*no me digas*).",
+        "exemplos": []
+      },
+      "dica": "Com infinitivo, o pronome gruda no final.",
+      "dicaBolso": "Decirte, diciéndote, dime; no me digas.",
+      "fonte": "Real Academia Española; ASALE. Nueva gramática de la lengua española (rae.es).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "En gran parte de Argentina, de Uruguay y de otras regiones de América, el pronombre \"vos\" se usa en el trato informal. La forma verbal que le corresponde en presente, en el español rioplatense, es:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "vos tenés."
+        },
+        {
+          "letra": "B",
+          "texto": "vos tienes."
+        },
+        {
+          "letra": "C",
+          "texto": "vos tenéis."
+        },
+        {
+          "letra": "D",
+          "texto": "vos tiene."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "No voseo rio-platense, o presente é *tenés, querés, podés, sos*. *Tienes* é de *tú*, e *tenéis*, de *vosotros*, usado na maior parte da Espanha.",
+      "aula": {
+        "titulo": "Voseo",
+        "texto": "**Tú tienes** / **vos tenés** / **usted tiene**. Imperativo de vos: ***vení, decí, tené***. O verbo ser: ***vos sos***.",
+        "exemplos": []
+      },
+      "dica": "A sílaba forte vai para o final.",
+      "dicaBolso": "Vos tenés, vos sos.",
+      "fonte": "Real Academia Española; ASALE. Nueva gramática de la lengua española (rae.es).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Para dirigirse a un grupo de personas en situación informal, la forma habitual en todos los países hispanoamericanos es:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "vosotros."
+        },
+        {
+          "letra": "B",
+          "texto": "vos."
+        },
+        {
+          "letra": "C",
+          "texto": "vuestra merced."
+        },
+        {
+          "letra": "D",
+          "texto": "ustedes."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "Na América, *ustedes* serve para o trato formal e para o informal. *Vosotros* é usado na maior parte da Espanha para o plural informal.",
+      "aula": {
+        "titulo": "Ustedes ou vosotros",
+        "texto": "**América**: *ustedes* para todos. **Espanha** (maior parte): *vosotros* informal, *ustedes* formal.",
+        "exemplos": []
+      },
+      "dica": "Vale para o formal e para o informal.",
+      "dicaBolso": "En América, siempre ustedes.",
+      "fonte": "Real Academia Española; ASALE. Nueva gramática de la lengua española (rae.es).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Completa: \"Este abrigo es mío; ____ está en el armario.\" (Hablas con un amigo, de tú.)",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "el tu"
+        },
+        {
+          "letra": "B",
+          "texto": "tu"
+        },
+        {
+          "letra": "C",
+          "texto": "el tuyo"
+        },
+        {
+          "letra": "D",
+          "texto": "el suyo de ti"
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "O pronome possessivo que substitui o substantivo é tônico e leva artigo: *el tuyo*. *Tu* é átono e exige substantivo: *tu abrigo*.",
+      "aula": {
+        "titulo": "Possessivos",
+        "texto": "**Átonos** (antes do substantivo): *mi, tu, su*. **Tônicos** (sozinhos ou depois): *mío, tuyo, suyo*. Nunca se diz \"el mi libro\".",
+        "exemplos": []
+      },
+      "dica": "O substantivo não se repete.",
+      "dicaBolso": "Tu abrigo; el tuyo.",
+      "fonte": "Real Academia Española; ASALE. Nueva gramática de la lengua española (rae.es).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "En \"Aquellos libros son de la biblioteca, estos son míos\", los demostrativos indican, respectivamente:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "proximidad y distancia en relación con el hablante."
+        },
+        {
+          "letra": "B",
+          "texto": "distancia y proximidad en relación con el hablante."
+        },
+        {
+          "letra": "C",
+          "texto": "proximidad en relación con quien escucha, en ambos casos."
+        },
+        {
+          "letra": "D",
+          "texto": "posesión y cantidad, sin relación con el espacio."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "*Este* marca o que está perto de quem fala, *ese*, uma distância média ou perto do ouvinte, e *aquel*, o que está longe dos dois.",
+      "aula": {
+        "titulo": "Demonstrativos",
+        "texto": "***Este*** aqui · ***ese*** aí · ***aquel*** lá. Neutros: ***esto, eso, aquello***, sem substantivo e sem til.",
+        "exemplos": []
+      },
+      "dica": "O primeiro grupo está longe.",
+      "dicaBolso": "Este, ese, aquel: cada vez más lejos.",
+      "fonte": "Real Academia Española; ASALE. Nueva gramática de la lengua española (rae.es).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Elige el relativo que completa la oración: \"La escritora ____ novelas leímos vendrá a la escuela.\"",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "que"
+        },
+        {
+          "letra": "B",
+          "texto": "cuyas"
+        },
+        {
+          "letra": "C",
+          "texto": "cuya"
+        },
+        {
+          "letra": "D",
+          "texto": "quienes"
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "*Cuyo* expressa posse e concorda com a coisa possuída: *cuyas novelas*. Não concorda com o possuidor nem leva artigo depois.",
+      "aula": {
+        "titulo": "Cuyo",
+        "texto": "***Cuyo, cuya, cuyos, cuyas***: concordam com **o que vem depois**. *El niño cuya madre...*",
+        "exemplos": []
+      },
+      "dica": "Concorde com \"novelas\".",
+      "dicaBolso": "Cuyo mira hacia adelante.",
+      "fonte": "Real Academia Española; ASALE. Nueva gramática de la lengua española (rae.es).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Indica la oración interrogativa correctamente escrita.",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Cuantos alumnos hay en el aula?"
+        },
+        {
+          "letra": "B",
+          "texto": "¿Cuantos alumnos hay en el aula?"
+        },
+        {
+          "letra": "C",
+          "texto": "¿Cuántos alumnos hay en el aula?"
+        },
+        {
+          "letra": "D",
+          "texto": "¿Cuántos alumnos han en el aula?"
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "A pergunta abre com *¿* e o interrogativo leva til: *cuántos*. O verbo *haber* impessoal, no presente, é *hay*, no singular e no plural.",
+      "aula": {
+        "titulo": "Perguntar em espanhol",
+        "texto": "Sinais **¿ ?** no início e no fim. Com til: ***qué, quién, cuál, cómo, cuándo, dónde, cuánto***. Existência: ***hay***, invariável.",
+        "exemplos": []
+      },
+      "dica": "São três cuidados: sinal, til e verbo.",
+      "dicaBolso": "¿Cuántos hay?",
+      "fonte": "Real Academia Española; ASALE. Ortografía de la lengua española, 2010 (rae.es).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Completa con el pretérito indefinido (perfecto simple): \"Ayer nosotros ____ una película y mi hermano ____ temprano.\"",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "veímos / dormió"
+        },
+        {
+          "letra": "B",
+          "texto": "vimos / dormió"
+        },
+        {
+          "letra": "C",
+          "texto": "viamos / durmió"
+        },
+        {
+          "letra": "D",
+          "texto": "vimos / durmió"
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "*Ver* faz *vimos*, sem til. *Dormir* troca o por u nas terceiras pessoas: *durmió, durmieron*.",
+      "aula": {
+        "titulo": "Pretérito indefinido",
+        "texto": "Verbos em **-ir** com mudança: ***durmió, pidió, sintió*** (só na 3ª pessoa). ***Vi, viste, vio, vimos***: sem til.",
+        "exemplos": []
+      },
+      "dica": "Só a terceira pessoa muda a vogal.",
+      "dicaBolso": "Dormí, pero durmió.",
+      "fonte": "Real Academia Española; ASALE. Nueva gramática de la lengua española (rae.es).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "La forma verbal destacada en \"Cuando era niño, JUGABA en la plaza todos los días\" está en:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "pretérito imperfecto de indicativo."
+        },
+        {
+          "letra": "B",
+          "texto": "pretérito indefinido de indicativo."
+        },
+        {
+          "letra": "C",
+          "texto": "pretérito imperfecto de subjuntivo."
+        },
+        {
+          "letra": "D",
+          "texto": "condicional simple de indicativo."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "O imperfeito expressa hábito no passado: *jugaba todos los días*. O indefinido (*jugué*) marcaria uma ação concluída e pontual.",
+      "aula": {
+        "titulo": "Imperfecto e indefinido",
+        "texto": "**Imperfecto**: hábito, descrição, cenário. **Indefinido**: fato concluído. *Jugaba todos los días, pero ayer no jugué.*",
+        "exemplos": []
+      },
+      "dica": "\"Todos los días\" dá a pista do hábito.",
+      "dicaBolso": "Costumbre: imperfecto.",
+      "fonte": "Real Academia Española; ASALE. Nueva gramática de la lengua española (rae.es).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "En el español de gran parte de España, para hablar de algo ocurrido hoy, lo habitual es decir:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Esta mañana he desayunado tarde."
+        },
+        {
+          "letra": "B",
+          "texto": "Esta mañana había desayunado tarde."
+        },
+        {
+          "letra": "C",
+          "texto": "Esta mañana desayunaba tarde."
+        },
+        {
+          "letra": "D",
+          "texto": "Esta mañana habré desayunado tarde."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "O *pretérito perfecto compuesto* liga o fato a um período ainda não terminado (*hoy, esta mañana*). Em grande parte da América, prefere-se o indefinido: *desayuné*.",
+      "aula": {
+        "titulo": "He desayunado ou desayuné",
+        "texto": "**Espanha**: *hoy he comido*. **América**: *hoy comí*. As duas são corretas: é **variação**, e não erro.",
+        "exemplos": []
+      },
+      "dica": "O dia ainda não acabou.",
+      "dicaBolso": "Hoy he comido / hoy comí.",
+      "fonte": "Real Academia Española; ASALE. Nueva gramática de la lengua española (rae.es).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Completa correctamente: \"Ojalá ____ buen tiempo mañana.\"",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "hace"
+        },
+        {
+          "letra": "B",
+          "texto": "hará"
+        },
+        {
+          "letra": "C",
+          "texto": "haz"
+        },
+        {
+          "letra": "D",
+          "texto": "haga"
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "*Ojalá* exige subjuntivo: *haga*. *Hace* é indicativo, *hará* é futuro e *haz* é imperativo de *tú*.",
+      "aula": {
+        "titulo": "Ojalá e o subjuntivo",
+        "texto": "***Ojalá*** + **subjuntivo**, sempre: *ojalá venga, ojalá pudiera*. Expressa desejo.",
+        "exemplos": []
+      },
+      "dica": "É um desejo, não um fato.",
+      "dicaBolso": "Ojalá pide subjuntivo.",
+      "fonte": "Real Academia Española; ASALE. Nueva gramática de la lengua española (rae.es).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Señala la oración en la que el modo verbal está usado correctamente.",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Cuando llegarás a casa, llámame."
+        },
+        {
+          "letra": "B",
+          "texto": "Cuando llegues a casa, me llamabas."
+        },
+        {
+          "letra": "C",
+          "texto": "Cuando llegues a casa, llámame."
+        },
+        {
+          "letra": "D",
+          "texto": "Quiero que vienes a mi casa."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "Com ideia de futuro, *cuando* pede presente do subjuntivo: *cuando llegues*. Em português usa-se o futuro do subjuntivo (\"quando chegares\"), o que explica o erro frequente. *Quiero que* pede *vengas*.",
+      "aula": {
+        "titulo": "Cuando + futuro",
+        "texto": "**Português**: quando eu **chegar**. **Espanhol**: *cuando **llegue***. O futuro do subjuntivo quase não se usa em espanhol atual.",
+        "exemplos": []
+      },
+      "dica": "Não se usa futuro depois de \"cuando\".",
+      "dicaBolso": "Cuando llegue, no \"cuando llegaré\".",
+      "fonte": "FANJUL, Adrián (org.). Gramática y práctica de español para brasileños.",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "La oración condicional correcta para expresar una hipótesis poco probable en el presente es:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Si tendría tiempo, viajaría más."
+        },
+        {
+          "letra": "B",
+          "texto": "Si tuviera tiempo, viajaría más."
+        },
+        {
+          "letra": "C",
+          "texto": "Si tengo tiempo, viajaba más."
+        },
+        {
+          "letra": "D",
+          "texto": "Si tuviera tiempo, viajaré más."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "A hipótese irreal usa imperfeito do subjuntivo na condição e condicional no resultado. Condicional depois de *si* (\"si tendría\") foge da norma culta.",
+      "aula": {
+        "titulo": "Orações com si",
+        "texto": "**Real**: *si tengo, viajo/viajaré*. **Improvável**: *si tuviera, viajaría*. **Impossível no passado**: *si hubiera tenido, habría viajado*.",
+        "exemplos": []
+      },
+      "dica": "Depois de \"si\" não vai condicional.",
+      "dicaBolso": "Si tuviera, viajaría.",
+      "fonte": "Real Academia Española; ASALE. Nueva gramática de la lengua española (rae.es).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "El imperativo afirmativo de \"tú\" de los verbos decir, poner y salir es, respectivamente:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "dice, pone, sale."
+        },
+        {
+          "letra": "B",
+          "texto": "di, pon, sal."
+        },
+        {
+          "letra": "C",
+          "texto": "digas, pongas, salgas."
+        },
+        {
+          "letra": "D",
+          "texto": "decí, poné, salí."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "São irregulares: *di, pon, sal*, além de *haz, ten, ven, ve, sé*. As formas *decí, poné, salí* são de *vos*, e *digas, pongas, salgas* servem ao negativo: *no digas*.",
+      "aula": {
+        "titulo": "Imperativos irregulares",
+        "texto": "Oito de *tú*: ***di, haz, ve, pon, sal, sé, ten, ven***.",
+        "exemplos": []
+      },
+      "dica": "São monossílabos.",
+      "dicaBolso": "Di, haz, ve, pon, sal, sé, ten, ven.",
+      "fonte": "Real Academia Española; ASALE. Nueva gramática de la lengua española (rae.es).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "La perífrasis verbal en \"El tren está a punto de salir\" indica que la acción:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "ya terminó."
+        },
+        {
+          "letra": "B",
+          "texto": "se repite siempre."
+        },
+        {
+          "letra": "C",
+          "texto": "es inminente."
+        },
+        {
+          "letra": "D",
+          "texto": "es obligatoria."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "*Estar a punto de* + infinitivo indica iminência. Obrigação se expressa com *tener que* ou *deber*; repetição, com *volver a* ou *soler*; término, com *acabar de*.",
+      "aula": {
+        "titulo": "Perífrases",
+        "texto": "***Ir a***: futuro. ***Acabar de***: passado recente. ***Volver a***: repetição. ***Tener que***: obrigação. ***Soler***: hábito.",
+        "exemplos": []
+      },
+      "dica": "Falta muito pouco.",
+      "dicaBolso": "A punto de: ya casi.",
+      "fonte": "Real Academia Española; ASALE. Nueva gramática de la lengua española (rae.es).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "La oración \"Acabo de hablar con la directora\" equivale a:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Dejé de hablar con la directora."
+        },
+        {
+          "letra": "B",
+          "texto": "Voy a terminar de hablar con la directora."
+        },
+        {
+          "letra": "C",
+          "texto": "Vuelvo a hablar con la directora."
+        },
+        {
+          "letra": "D",
+          "texto": "Hablé con la directora hace muy poco."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "*Acabar de* + infinitivo expressa passado imediato. *Dejar de* indica interrupção, e *volver a*, repetição.",
+      "aula": {
+        "titulo": "Acabar de",
+        "texto": "***Acabo de llegar*** = cheguei **agora há pouco**. Compare: ***dejar de*** (parar) e ***volver a*** (de novo).",
+        "exemplos": []
+      },
+      "dica": "É um passado bem recente.",
+      "dicaBolso": "Acabo de = hace un momento.",
+      "fonte": "Real Academia Española; ASALE. Nueva gramática de la lengua española (rae.es).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Elige la oración en la que la perífrasis con \"ir\" sigue la norma del español.",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Voy a estudiar español esta noche."
+        },
+        {
+          "letra": "B",
+          "texto": "Voy estudiar español esta noche."
+        },
+        {
+          "letra": "C",
+          "texto": "Vou a estudiar español esta noche."
+        },
+        {
+          "letra": "D",
+          "texto": "Voy de estudiar español esta noche."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "Em espanhol, a perífrase de futuro exige a preposição *a*: *ir a* + infinitivo. Omitir o *a* é interferência do português (\"vou estudar\").",
+      "aula": {
+        "titulo": "Ir a + infinitivo",
+        "texto": "**Português**: vou estudar. **Espanhol**: *voy **a** estudiar*. A preposição é **obrigatória**.",
+        "exemplos": []
+      },
+      "dica": "Falta uma palavrinha nas erradas.",
+      "dicaBolso": "Voy A estudiar.",
+      "fonte": "FANJUL, Adrián (org.). Gramática y práctica de español para brasileños.",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Completa: \"A nosotros ____ las canciones de Mercedes Sosa.\"",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "nos gustan"
+        },
+        {
+          "letra": "B",
+          "texto": "nos gusta"
+        },
+        {
+          "letra": "C",
+          "texto": "gustamos"
+        },
+        {
+          "letra": "D",
+          "texto": "nos gustamos de"
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "*Gustar* concorda com o que agrada: *las canciones* é plural, logo *gustan*. O pronome indica a quem agrada: *nos*. Não se usa a preposição *de*.",
+      "aula": {
+        "titulo": "O verbo gustar",
+        "texto": "***Me, te, le, nos, os, les*** + ***gusta*** (singular ou infinitivo) / ***gustan*** (plural). Igual: *encantar, doler, interesar*.",
+        "exemplos": []
+      },
+      "dica": "O verbo concorda com \"canciones\".",
+      "dicaBolso": "Me gusta el té, me gustan los libros.",
+      "fonte": "Real Academia Española; ASALE. Nueva gramática de la lengua española (rae.es).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Completa con las preposiciones adecuadas: \"Vamos ____ la escuela ____ autobús y visitamos ____ la directora.\"",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "para / de / a"
+        },
+        {
+          "letra": "B",
+          "texto": "a / en / sin preposición"
+        },
+        {
+          "letra": "C",
+          "texto": "en / con / a"
+        },
+        {
+          "letra": "D",
+          "texto": "a / en / a"
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "Destino usa *a*, meio de transporte usa *en* e o complemento direto de pessoa leva *a*: *visitamos a la directora*.",
+      "aula": {
+        "titulo": "Preposições a e en",
+        "texto": "***Ir a***: destino. ***En*** *autobús, en tren*: transporte (mas ***a*** *pie*, ***a*** *caballo*). ***A*** **personal**: *veo **a** Ana*.",
+        "exemplos": []
+      },
+      "dica": "O terceiro complemento é uma pessoa.",
+      "dicaBolso": "Voy a, en bus, veo a Ana.",
+      "fonte": "Real Academia Española; ASALE. Nueva gramática de la lengua española (rae.es).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "En \"Estudia mucho, pero duerme muy poco\", las palabras \"mucho\" y \"muy\" se diferencian porque \"muy\" se usa antes de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "sustantivos y verbos."
+        },
+        {
+          "letra": "B",
+          "texto": "verbos y pronombres."
+        },
+        {
+          "letra": "C",
+          "texto": "adjetivos y adverbios."
+        },
+        {
+          "letra": "D",
+          "texto": "sustantivos y artículos."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "*Muy* modifica adjetivo ou advérbio: *muy alto, muy bien*. *Mucho* acompanha verbos e substantivos: *trabaja mucho, mucha gente*. Exceções: *mucho mejor, mucho más*.",
+      "aula": {
+        "titulo": "Muy ou mucho",
+        "texto": "***Muy*** + adjetivo/advérbio. **Verbo** + ***mucho***. ***Mucho/a/os/as*** + substantivo. Sempre ***mucho*** com *mejor, peor, mayor, menor, más, menos*.",
+        "exemplos": []
+      },
+      "dica": "Veja o que vem depois de cada uma.",
+      "dicaBolso": "Muy bien, mucho mejor.",
+      "fonte": "Real Academia Española; ASALE. Nueva gramática de la lengua española (rae.es).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Señala la oración en la que \"sino\" está usado correctamente.",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "No es médico, pero profesor."
+        },
+        {
+          "letra": "B",
+          "texto": "No es médico, sino profesor."
+        },
+        {
+          "letra": "C",
+          "texto": "No es médico, si no profesor."
+        },
+        {
+          "letra": "D",
+          "texto": "Es médico, sino profesor."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "*Sino* corrige uma negação anterior: *no A, sino B*. *Pero* acrescenta ressalva sem substituir. *Si no*, separado, é condição: *si no vienes, me voy*.",
+      "aula": {
+        "titulo": "Sino, pero, si no",
+        "texto": "***Sino***: depois de **negação**, para corrigir. ***Pero***: ressalva. ***Si no***: \"se não\".",
+        "exemplos": []
+      },
+      "dica": "Uma ideia é trocada por outra depois do \"no\".",
+      "dicaBolso": "No A, sino B.",
+      "fonte": "Real Academia Española; ASALE. Nueva gramática de la lengua española (rae.es).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "En la oración \"Aunque llueva, iremos al partido\", la conjunción \"aunque\" expresa:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "causa."
+        },
+        {
+          "letra": "B",
+          "texto": "concesión."
+        },
+        {
+          "letra": "C",
+          "texto": "comparación."
+        },
+        {
+          "letra": "D",
+          "texto": "finalidad."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "*Aunque* introduz um obstáculo que não impede a ação. Com subjuntivo (*llueva*), a chuva é possível; com indicativo (*llueve*), é fato.",
+      "aula": {
+        "titulo": "Aunque",
+        "texto": "***Aunque*** + **indicativo**: fato real. ***Aunque*** + **subjuntivo**: possibilidade. Equivale a \"embora\" ou \"ainda que\".",
+        "exemplos": []
+      },
+      "dica": "A chuva não impede a ida.",
+      "dicaBolso": "Aunque: hay obstáculo, pero sigo.",
+      "fonte": "Real Academia Española; ASALE. Nueva gramática de la lengua española (rae.es).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "La conjunción \"y\" cambia a \"e\" en la opción:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "agua e hielo"
+        },
+        {
+          "letra": "B",
+          "texto": "flores e yerba"
+        },
+        {
+          "letra": "C",
+          "texto": "padres e hijos"
+        },
+        {
+          "letra": "D",
+          "texto": "leones e hienas"
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "Usa-se *e* antes de som /i/: *padres e hijos*. Não se usa antes de ditongo iniciado por esse som: *agua y hielo*, *leones y hienas*, *flores y yerba*.",
+      "aula": {
+        "titulo": "Y e e, o e u",
+        "texto": "***Y → e*** antes de **i- ou hi-**: *geografía e historia*. **Não** muda antes de **hie-, ye-**: *agua y hielo*. ***O → u*** antes de **o- ou ho-**: *siete u ocho*.",
+        "exemplos": []
+      },
+      "dica": "O som seguinte é a vogal i pura.",
+      "dicaBolso": "E hijos, pero y hielo.",
+      "fonte": "Real Academia Española; ASALE. Ortografía de la lengua española, 2010 (rae.es).",
+      "dificuldade": 3
+    },
+    {
+      "enunciado": "Las palabras \"autobús\", \"colectivo\", \"guagua\" y \"camión\", usadas en distintos países para nombrar el transporte público, son ejemplo de variación:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "histórica (diacrónica)."
+        },
+        {
+          "letra": "B",
+          "texto": "de situación (diafásica)."
+        },
+        {
+          "letra": "C",
+          "texto": "social (diastrática)."
+        },
+        {
+          "letra": "D",
+          "texto": "geográfica (diatópica)."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "A mesma realidade recebe nomes diferentes conforme o lugar: *guagua* no Caribe e nas Canárias, *colectivo* na Argentina, *camión* no México. É variação diatópica.",
+      "aula": {
+        "titulo": "Variação linguística",
+        "texto": "**Diatópica**: lugar. **Diastrática**: grupo social. **Diafásica**: situação. **Diacrónica**: tempo.",
+        "exemplos": []
+      },
+      "dica": "O que muda é o país.",
+      "dicaBolso": "Topos: lugar.",
+      "fonte": "Real Academia Española; ASALE. Nueva gramática de la lengua española (rae.es).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "El fenómeno por el que, en la mayor parte de Hispanoamérica, \"casa\" y \"caza\" se pronuncian igual se denomina:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "seseo."
+        },
+        {
+          "letra": "B",
+          "texto": "ceceo."
+        },
+        {
+          "letra": "C",
+          "texto": "yeísmo."
+        },
+        {
+          "letra": "D",
+          "texto": "voseo."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "No seseo, as letras c (antes de e, i) e z soam como s. É a pronúncia geral da América, das Canárias e de parte da Andaluzia. O yeísmo iguala ll e y, e o voseo é o uso de *vos*.",
+      "aula": {
+        "titulo": "Seseo e yeísmo",
+        "texto": "***Seseo***: *casa = caza*. ***Yeísmo***: *pollo = poyo*. ***Voseo***: uso de *vos*. Nenhum deles é erro.",
+        "exemplos": []
+      },
+      "dica": "As duas palavras soam com s.",
+      "dicaBolso": "Seseo: todo suena a s.",
+      "fonte": "Real Academia Española; ASALE. Ortografía de la lengua española, 2010 (rae.es).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Un profesor presenta solo la variedad de Madrid y corrige como error las formas \"computadora\", \"carro\" y \"ustedes\" en trato informal. Esa conducta es inadecuada porque:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "ignora el carácter pluricéntrico del español, que tiene varias normas cultas."
+        },
+        {
+          "letra": "B",
+          "texto": "el español de América es la única variedad reconocida por las academias."
+        },
+        {
+          "letra": "C",
+          "texto": "la variedad de Madrid no se considera una norma culta de la lengua."
+        },
+        {
+          "letra": "D",
+          "texto": "el vocabulario no debe trabajarse en clases de lengua extranjera."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "O espanhol é pluricêntrico: há normas cultas em vários países, todas legítimas. O professor pode ter a sua variedade, mas deve expor os alunos à diversidade.",
+      "aula": {
+        "titulo": "Língua pluricêntrica",
+        "texto": "Não existe \"o espanhol certo\" de um só país. **Escolha uma variedade para falar** e **mostre as outras** em textos, músicas e vídeos.",
+        "exemplos": []
+      },
+      "dica": "São mais de vinte países, com várias normas.",
+      "dicaBolso": "Muchas normas, un solo idioma.",
+      "fonte": "Real Academia Española; ASALE. Nueva gramática de la lengua española (rae.es).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Los países que firmaron el Tratado de Asunción, en 1991, y crearon el Mercosur son:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Argentina, Brasil, Chile y Uruguay."
+        },
+        {
+          "letra": "B",
+          "texto": "Bolivia, Brasil, Paraguay y Perú."
+        },
+        {
+          "letra": "C",
+          "texto": "Argentina, Brasil, Uruguay y Venezuela."
+        },
+        {
+          "letra": "D",
+          "texto": "Argentina, Brasil, Paraguay y Uruguay."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "O Tratado de Assunção, de 26 de março de 1991, foi assinado pelos quatro fundadores. O espanhol, o português e o guarani são línguas do bloco.",
+      "aula": {
+        "titulo": "Mercosul",
+        "texto": "**1991**, **Tratado de Assunção**: **Argentina, Brasil, Paraguai e Uruguai**. Idiomas: **espanhol, português e guarani**.",
+        "exemplos": []
+      },
+      "dica": "A cidade do tratado é a capital de um deles.",
+      "dicaBolso": "Los cuatro del 91.",
+      "fonte": "Tratado de Asunción, 26/03/1991 (mercosur.int).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "En la región fronteriza del Rio Grande do Sul con Uruguay, el contacto entre las dos lenguas en la vida cotidiana es un recurso para la clase de español porque permite:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "mostrar que las mezclas entre lenguas son errores que deben castigarse."
+        },
+        {
+          "letra": "B",
+          "texto": "sustituir la enseñanza del español por la enseñanza del portuñol."
+        },
+        {
+          "letra": "C",
+          "texto": "tratar la lengua en uso, la integración y el respeto a las identidades locales."
+        },
+        {
+          "letra": "D",
+          "texto": "demostrar que no hace falta estudiar español cerca de la frontera."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "O contato fronteiriço é tema rico para falar de variação, identidade e integração. Reconhecer o portunhol como prática social não significa deixar de ensinar o espanhol.",
+      "aula": {
+        "titulo": "Fronteira e ensino",
+        "texto": "Use **placas, rádio, feiras e entrevistas** da fronteira. Tema: **línguas em contato**, sem preconceito e sem abandonar o ensino da norma.",
+        "exemplos": []
+      },
+      "dica": "O contato é ponto de partida, não problema.",
+      "dicaBolso": "La frontera también enseña.",
+      "fonte": "Ensino de línguas: Marco Común Europeo de Referencia para las Lenguas (Instituto Cervantes, cvc.cervantes.es).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "En el enfoque comunicativo para la enseñanza de español, la gramática:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "es el contenido central y se memoriza antes de cualquier práctica oral."
+        },
+        {
+          "letra": "B",
+          "texto": "está al servicio de la comunicación y se trabaja en situaciones de uso."
+        },
+        {
+          "letra": "C",
+          "texto": "queda totalmente excluida, pues perjudica la fluidez del estudiante."
+        },
+        {
+          "letra": "D",
+          "texto": "se estudia en portugués, mediante la traducción de frases aisladas."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O enfoque comunicativo não elimina a gramática: ela serve para fazer coisas com a língua. Memorizar regras e traduzir frases isoladas são marcas do método gramática-tradução.",
+      "aula": {
+        "titulo": "Enfoque comunicativo",
+        "texto": "**Comunicar** é o objetivo. A **gramática** entra **quando é necessária** para pedir, contar, opinar, convidar.",
+        "exemplos": []
+      },
+      "dica": "Não é nem o centro nem é proibida.",
+      "dicaBolso": "Gramática para comunicar.",
+      "fonte": "Ensino de línguas: Marco Común Europeo de Referencia para las Lenguas (Instituto Cervantes, cvc.cervantes.es).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "En la clase, los alumnos deben planificar un viaje a Montevideo con un presupuesto fijo: buscan precios, eligen el alojamiento y presentan el plan en español. Esta propuesta corresponde a:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "el método audiolingual."
+        },
+        {
+          "letra": "B",
+          "texto": "la enseñanza por tareas."
+        },
+        {
+          "letra": "C",
+          "texto": "el método gramática y traducción."
+        },
+        {
+          "letra": "D",
+          "texto": "la respuesta física total."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "No ensino por tarefas, o aluno usa a língua para chegar a um resultado concreto, próximo da vida real. O audiolingual se apoia em repetição de estruturas, e a resposta física total, em comandos corporais.",
+      "aula": {
+        "titulo": "Ensino por tarefas",
+        "texto": "**Tarefa** = objetivo real + **resultado concreto** (plano, cartaz, decisão). A língua é o **meio** para chegar lá.",
+        "exemplos": []
+      },
+      "dica": "Há um produto final que não é gramatical.",
+      "dicaBolso": "Tarea: hacer algo con la lengua.",
+      "fonte": "Ensino de línguas: Marco Común Europeo de Referencia para las Lenguas (Instituto Cervantes, cvc.cervantes.es).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Una secuencia didáctica bien organizada para trabajar el género \"receta\" en español presenta el siguiente orden:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "producción final, corrección con nota, lectura de modelos y lista de vocabulario."
+        },
+        {
+          "letra": "B",
+          "texto": "lista de verbos, prueba escrita, copia de una receta y traducción al portugués."
+        },
+        {
+          "letra": "C",
+          "texto": "lectura de modelos, análisis de la forma y del vocabulario, producción y revisión."
+        },
+        {
+          "letra": "D",
+          "texto": "revisión, producción, lectura en voz alta y memorización de una receta modelo."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "A sequência parte do contato com o gênero, passa pela análise de seus recursos, como o imperativo e as medidas, e chega à produção com revisão. Avaliar antes de ensinar o gênero não ajuda.",
+      "aula": {
+        "titulo": "Sequência didática",
+        "texto": "**Ler** o gênero → **analisar** → **produzir** → **revisar** e **circular** (livro de receitas, vídeo).",
+        "exemplos": []
+      },
+      "dica": "Primeiro se conhece o gênero, depois se escreve.",
+      "dicaBolso": "Leer, analizar, producir, revisar.",
+      "fonte": "DOLZ, Joaquim; SCHNEUWLY, Bernard. Gêneros orais e escritos na escola.",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "La competencia que permite al estudiante comprender y respetar otras culturas, comparándolas con la propia sin estereotipos, es la competencia:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "gramatical."
+        },
+        {
+          "letra": "B",
+          "texto": "fonológica."
+        },
+        {
+          "letra": "C",
+          "texto": "ortográfica."
+        },
+        {
+          "letra": "D",
+          "texto": "intercultural."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "A competência intercultural vai além de saber datas e comidas típicas: envolve atitude de abertura, comparação e questionamento de estereótipos.",
+      "aula": {
+        "titulo": "Competência intercultural",
+        "texto": "Evite reduzir a cultura a **\"sombrero e tango\"**. Compare **costumes, valores e modos de dizer** dos dois lados.",
+        "exemplos": []
+      },
+      "dica": "O prefixo indica relação entre culturas.",
+      "dicaBolso": "Comparar sin estereotipos.",
+      "fonte": "Ensino de línguas: Marco Común Europeo de Referencia para las Lenguas (Instituto Cervantes, cvc.cervantes.es).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Antes de poner un audio en español para principiantes, el profesor muestra imágenes, adelanta algunas palabras y pregunta qué creen los alumnos que van a oír. Estas acciones sirven para:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "activar conocimientos previos y crear hipótesis sobre el audio."
+        },
+        {
+          "letra": "B",
+          "texto": "evaluar con nota la pronunciación de los alumnos."
+        },
+        {
+          "letra": "C",
+          "texto": "sustituir la audición por la lectura de la transcripción."
+        },
+        {
+          "letra": "D",
+          "texto": "evitar que los alumnos escuchen palabras desconocidas."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "A etapa de pré-escuta prepara o aluno: ele antecipa o tema e o vocabulário e escuta com um objetivo. Depois vêm a escuta orientada e a pós-escuta.",
+      "aula": {
+        "titulo": "Trabalhar a compreensão oral",
+        "texto": "**Antes**: imagens, hipóteses. **Durante**: tarefa clara, primeiro o geral e depois o detalhe. **Depois**: conversar, produzir.",
+        "exemplos": []
+      },
+      "dica": "A atividade acontece antes do áudio.",
+      "dicaBolso": "Antes, durante y después.",
+      "fonte": "Ensino de línguas: Marco Común Europeo de Referencia para las Lenguas (Instituto Cervantes, cvc.cervantes.es).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Durante una conversación en grupo, un alumno se equivoca en un verbo, pero logra comunicarse. La actitud más coherente con el enfoque comunicativo es:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "tomar nota del error y tratarlo después, sin interrumpir la conversación."
+        },
+        {
+          "letra": "B",
+          "texto": "interrumpir de inmediato y exigir que repita la oración completa."
+        },
+        {
+          "letra": "C",
+          "texto": "pedir que hable en portugués hasta dominar la conjugación."
+        },
+        {
+          "letra": "D",
+          "texto": "quitar puntos y pasar el turno a otro compañero del grupo."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "Em atividade de fluência, interromper a cada erro inibe a fala. O professor anota os erros frequentes e os retoma no fim. O erro é parte do processo e mostra o que falta ensinar.",
+      "aula": {
+        "titulo": "O tratamento do erro",
+        "texto": "**Fluência**: não interrompa, **anote e retome**. **Precisão**: corrija na hora. O erro é **informação**, não castigo.",
+        "exemplos": []
+      },
+      "dica": "O objetivo da atividade era conversar.",
+      "dicaBolso": "Primero comunicar, luego corregir.",
+      "fonte": "Ensino de línguas: Marco Común Europeo de Referencia para las Lenguas (Instituto Cervantes, cvc.cervantes.es).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "La cercanía entre el portugués y el español ofrece ventajas al estudiante brasileño, pero también puede llevar a la fosilización de errores. Una estrategia adecuada para evitarlo es:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "dejar que el alumno deduzca todo, ya que las lenguas son iguales."
+        },
+        {
+          "letra": "B",
+          "texto": "prohibir cualquier mención al portugués durante todo el curso."
+        },
+        {
+          "letra": "C",
+          "texto": "enseñar solo vocabulario idéntico en las dos lenguas."
+        },
+        {
+          "letra": "D",
+          "texto": "comparar las dos lenguas y trabajar los contrastes en contexto."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "A proximidade facilita a compreensão, mas esconde diferenças. A reflexão contrastiva, em textos e situações, mostra onde as línguas se separam, como nos heterossemânticos e em *gustar*.",
+      "aula": {
+        "titulo": "Línguas próximas",
+        "texto": "Proximidade ajuda a **entender**, mas atrapalha a **produzir**. Compare: *gustar*, pronomes, *ir a*, falsos amigos.",
+        "exemplos": []
+      },
+      "dica": "Use a semelhança, mas mostre as diferenças.",
+      "dicaBolso": "Contrastar evita el portuñol.",
+      "fonte": "FANJUL, Adrián (org.). Gramática y práctica de español para brasileños.",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Un docente propone que los alumnos graben un pódcast en español sobre la inmigración en su ciudad y lo intercambien con una escuela de Argentina. En esa propuesta, la tecnología se usa para:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "reemplazar al profesor en la explicación de los contenidos."
+        },
+        {
+          "letra": "B",
+          "texto": "reproducir ejercicios de repetición sin objetivo comunicativo."
+        },
+        {
+          "letra": "C",
+          "texto": "producir y hacer circular textos orales con interlocutores reales."
+        },
+        {
+          "letra": "D",
+          "texto": "evitar que los alumnos hablen en español delante de otras personas."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "O podcast dá destinatário e propósito reais à fala, integra pesquisa, roteiro e oralidade e aproxima culturas. A tecnologia é meio, não fim.",
+      "aula": {
+        "titulo": "Tecnologia com propósito",
+        "texto": "Pergunta-chave: **para quem** o aluno está falando? **Interlocutor real** muda a qualidade da produção.",
+        "exemplos": []
+      },
+      "dica": "Do outro lado há gente que vai ouvir.",
+      "dicaBolso": "Tecnología con interlocutor real.",
+      "fonte": "Ensino de línguas: Marco Común Europeo de Referencia para las Lenguas (Instituto Cervantes, cvc.cervantes.es).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "En la evaluación formativa del aprendizaje de español, el instrumento más coherente es:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "la prueba final única, con preguntas de conjugación verbal."
+        },
+        {
+          "letra": "B",
+          "texto": "el portafolio con producciones del alumno, comentarios y reescritura."
+        },
+        {
+          "letra": "C",
+          "texto": "el dictado semanal, con descuento por cada palabra equivocada."
+        },
+        {
+          "letra": "D",
+          "texto": "la traducción de un texto literario, sin consulta y con tiempo fijo."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "A avaliação formativa acompanha o processo e devolve orientação para melhorar. O portfólio mostra a evolução e inclui revisão. Prova única mede só um momento.",
+      "aula": {
+        "titulo": "Avaliação formativa",
+        "texto": "**Formativa**: durante, com **devolutiva**. **Somativa**: no fim, com resultado. O **portfólio** registra o avanço em compreensão e produção.",
+        "exemplos": []
+      },
+      "dica": "Permite rever e melhorar.",
+      "dicaBolso": "Evaluar para aprender.",
+      "fonte": "Ensino de línguas: Marco Común Europeo de Referencia para las Lenguas (Instituto Cervantes, cvc.cervantes.es).",
+      "dificuldade": 1
+    }
+  ]
+}

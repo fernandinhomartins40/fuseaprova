@@ -3,13 +3,14 @@ import { porCodigo } from '../montagem.js';
 import type { PacoteEdital } from '../pacote.js';
 import { CARGOS_GRAMADO } from './cargos.js';
 import { EDITAL_PUBLICO_GRAMADO } from './editalPublico.js';
+import { ASSUNTOS_AUTORAIS_GRAMADO } from './autorais.js';
 
 export const PACOTE_GRAMADO_2026: PacoteEdital = {
   slug: 'gramado-rs-2026',
   cargos: CARGOS_GRAMADO,
   areaDoCargo: porCodigo(CARGOS_GRAMADO, 'area'),
   profissoesDoCargo: porCodigo(CARGOS_GRAMADO, 'profissoes'),
-  assuntosAutorais: {},
+  assuntosAutorais: ASSUNTOS_AUTORAIS_GRAMADO,
   unidadeLeisLocais: {
     prefixo: 'gramado-',
     chave: 'trilha:leis-gramado',

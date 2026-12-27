@@ -1,0 +1,666 @@
+{
+  "assunto": "aut-gramado-sistema-ensino",
+  "nome": "Sistema Municipal de Ensino e PME de Gramado",
+  "cargos": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16
+  ],
+  "status": "rascunho",
+  "origem": "autoral",
+  "questoes": [
+    {
+      "enunciado": "Na redação dada pela Lei nº 4.442/2025, o Sistema Municipal de Ensino de Gramado foi instituído com o objetivo de desenvolver a educação escolar por meio de órgãos municipais de educação e de instituições de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "educação infantil criadas e mantidas pela iniciativa privada."
+        },
+        {
+          "letra": "B",
+          "texto": "ensino médio criadas e mantidas pela rede estadual."
+        },
+        {
+          "letra": "C",
+          "texto": "ensino superior criadas e mantidas pela União."
+        },
+        {
+          "letra": "D",
+          "texto": "ensino fundamental criadas e mantidas pela iniciativa privada."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "O art. 1º inclui no sistema municipal as instituições privadas de educação infantil. É a mesma lógica do art. 18 da LDB. Escolas privadas de ensino fundamental ficam no sistema estadual.",
+      "aula": {
+        "titulo": "Quem faz parte do sistema",
+        "texto": "Fazem parte: **órgãos municipais de educação**, a rede municipal e as **escolas privadas de educação infantil**.",
+        "exemplos": []
+      },
+      "dica": "É a etapa que atende crianças de até 5 anos.",
+      "dicaBolso": "Infantil privada é do sistema municipal.",
+      "fonte": "Lei Municipal nº 2.927/2011 de Gramado, art. 1º, com a redação da Lei nº 4.442/2025 (Câmara Municipal de Gramado).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "No Sistema Municipal de Ensino de Gramado, a educação infantil é ofertada com atendimento gratuito em creche e pré-escola, sendo obrigatória a partir dos:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "2 anos de idade."
+        },
+        {
+          "letra": "B",
+          "texto": "3 anos de idade."
+        },
+        {
+          "letra": "C",
+          "texto": "6 anos de idade."
+        },
+        {
+          "letra": "D",
+          "texto": "4 anos de idade."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "O art. 3º, I, repete a regra nacional: a matrícula é obrigatória a partir dos 4 anos, na pré-escola. A creche é direito da criança, mas não é obrigatória para a família.",
+      "aula": {
+        "titulo": "Idade obrigatória",
+        "texto": "**Creche** (até 3 anos): direito, sem obrigação de matrícula. **Pré-escola** (4 e 5 anos): **obrigatória**.",
+        "exemplos": []
+      },
+      "dica": "É quando começa a pré-escola.",
+      "dicaBolso": "Fez 4, matrícula obrigatória.",
+      "fonte": "Lei Municipal nº 2.927/2011 de Gramado, art. 3º, I, com a redação da Lei nº 4.442/2025 (Câmara Municipal de Gramado).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Conforme a lei do Sistema Municipal de Ensino de Gramado, a educação escolar abrange a educação básica obrigatória e gratuita dos:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "0 aos 14 anos de idade."
+        },
+        {
+          "letra": "B",
+          "texto": "4 aos 14 anos de idade."
+        },
+        {
+          "letra": "C",
+          "texto": "4 aos 17 anos de idade."
+        },
+        {
+          "letra": "D",
+          "texto": "6 aos 18 anos de idade."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "O art. 19 traz a faixa dos 4 aos 17 anos, a mesma do art. 208, I, da Constituição, e assegura a oferta a quem não teve acesso na idade recomendada.",
+      "aula": {
+        "titulo": "Faixa da educação obrigatória",
+        "texto": "Educação básica obrigatória e gratuita: **4 aos 17 anos**, garantida também a quem não estudou na idade recomendada.",
+        "exemplos": []
+      },
+      "dica": "Começa na pré-escola.",
+      "dicaBolso": "Dos 4 aos 17.",
+      "fonte": "Lei Municipal nº 2.927/2011 de Gramado, art. 19, com a redação da Lei nº 4.442/2025 (Câmara Municipal de Gramado).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "O acesso à educação infantil na rede municipal de Gramado se dá por meio de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "sorteio público realizado em cada escola no mês de janeiro."
+        },
+        {
+          "letra": "B",
+          "texto": "inscrição e encaminhamento na central única de vagas."
+        },
+        {
+          "letra": "C",
+          "texto": "prova de classificação aplicada pela Secretaria da Educação."
+        },
+        {
+          "letra": "D",
+          "texto": "matrícula direta na escola, por ordem de chegada dos pais."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 23, I, determina que o acesso ocorra por inscrição e encaminhamento na central única de vagas, conforme legislação própria.",
+      "aula": {
+        "titulo": "Central única de vagas",
+        "texto": "As famílias se inscrevem na **central única de vagas**, que faz o encaminhamento. A escola não distribui vaga por conta própria.",
+        "exemplos": []
+      },
+      "dica": "A organização é centralizada.",
+      "dicaBolso": "Vaga na infantil: central única.",
+      "fonte": "Lei Municipal nº 2.927/2011 de Gramado, art. 23, I, com a redação da Lei nº 4.442/2025 (Câmara Municipal de Gramado).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Quanto à frequência na educação infantil, a lei do Sistema Municipal de Ensino de Gramado exige, na pré-escola, o mínimo de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "50% do total de horas."
+        },
+        {
+          "letra": "B",
+          "texto": "60% do total de horas."
+        },
+        {
+          "letra": "C",
+          "texto": "75% do total de horas."
+        },
+        {
+          "letra": "D",
+          "texto": "80% do total de horas."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 23, V, fixa 60% para a educação pré-escolar, igual ao art. 31 da LDB. Os 75% são exigidos para a aprovação no ensino fundamental e no médio.",
+      "aula": {
+        "titulo": "Frequência mínima",
+        "texto": "**Pré-escola: 60%**. **Fundamental e médio: 75%** (LDB, art. 24). São números parecidos, em etapas diferentes.",
+        "exemplos": []
+      },
+      "dica": "É menor que a exigida no ensino fundamental.",
+      "dicaBolso": "Pré 60, fundamental 75.",
+      "fonte": "Lei Municipal nº 2.927/2011 de Gramado, art. 23, V, com a redação da Lei nº 4.442/2025 (Câmara Municipal de Gramado).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "A avaliação na educação infantil da rede de Gramado é feita mediante acompanhamento e registro do desenvolvimento das crianças:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "com o objetivo de promoção apenas para o acesso ao ensino fundamental."
+        },
+        {
+          "letra": "B",
+          "texto": "com atribuição de notas bimestrais a partir dos quatro anos de idade."
+        },
+        {
+          "letra": "C",
+          "texto": "sem o objetivo de promoção, mesmo para o acesso ao ensino fundamental."
+        },
+        {
+          "letra": "D",
+          "texto": "com retenção da criança que não alcançar os objetivos de aprendizagem."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "O art. 23, II, segue a LDB: acompanhar e registrar, sem promover nem reter. A criança chega ao ensino fundamental pela idade, e não por nota.",
+      "aula": {
+        "titulo": "Avaliar sem promover",
+        "texto": "Na educação infantil, avaliar é **observar e registrar**. **Não há nota, prova de promoção nem retenção**.",
+        "exemplos": []
+      },
+      "dica": "Ninguém repete a educação infantil.",
+      "dicaBolso": "Infantil: registra, não reprova.",
+      "fonte": "Lei Municipal nº 2.927/2011 de Gramado, art. 23, II, com a redação da Lei nº 4.442/2025 (Câmara Municipal de Gramado).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Na educação infantil do Sistema Municipal de Ensino de Gramado, o atendimento diário à criança será de, no mínimo:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "4 horas no tempo parcial e 10 horas no tempo integral."
+        },
+        {
+          "letra": "B",
+          "texto": "5 horas no tempo parcial e 8 horas no tempo integral."
+        },
+        {
+          "letra": "C",
+          "texto": "3 horas no tempo parcial e 6 horas no tempo integral."
+        },
+        {
+          "letra": "D",
+          "texto": "4 horas no tempo parcial e 7 horas no tempo integral."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "O art. 23, IV, fixa 4 horas para o turno parcial e 7 para o integral. O inciso III completa com 800 horas anuais em, no mínimo, 200 dias.",
+      "aula": {
+        "titulo": "Tempos da educação infantil",
+        "texto": "**Parcial: 4 h**. **Integral: 7 h**. **Ano: 800 h em 200 dias**.",
+        "exemplos": []
+      },
+      "dica": "Oitocentas horas divididas por duzentos dias.",
+      "dicaBolso": "Parcial 4, integral 7.",
+      "fonte": "Lei Municipal nº 2.927/2011 de Gramado, art. 23, III e IV, com a redação da Lei nº 4.442/2025 (Câmara Municipal de Gramado).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Quando a escola municipal de Gramado precisar distribuir as 800 horas letivas em menos de 200 dias, por peculiaridades locais, inclusive climáticas e econômicas, será necessária:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "autorização da Secretaria Municipal de Educação."
+        },
+        {
+          "letra": "B",
+          "texto": "aprovação de lei específica pela Câmara de Vereadores."
+        },
+        {
+          "letra": "C",
+          "texto": "decisão do diretor, comunicada aos pais por escrito."
+        },
+        {
+          "letra": "D",
+          "texto": "homologação do Conselho Nacional de Educação."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "O art. 26, alínea b, admite essa distribuição somente mediante autorização da Secretaria Municipal de Educação. A escola não decide sozinha.",
+      "aula": {
+        "titulo": "Menos de 200 dias letivos",
+        "texto": "Regra: **800 horas em 200 dias**. Exceção por clima ou economia local: só com **autorização da Secretaria Municipal de Educação**.",
+        "exemplos": []
+      },
+      "dica": "A decisão é do órgão gestor da rede.",
+      "dicaBolso": "Menos dias? Só com aval da Secretaria.",
+      "fonte": "Lei Municipal nº 2.927/2011 de Gramado, art. 26, b, com a redação da Lei nº 4.442/2025 (Câmara Municipal de Gramado).",
+      "dificuldade": 3
+    },
+    {
+      "enunciado": "O processo de escolha de diretores e vice-diretores das escolas municipais de Gramado, segundo a lei do Sistema Municipal de Ensino, ocorre por:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "consulta à comunidade escolar, por voto, entre candidatos previamente certificados."
+        },
+        {
+          "letra": "B",
+          "texto": "nomeação direta do Secretário da Educação, sem participação da comunidade escolar."
+        },
+        {
+          "letra": "C",
+          "texto": "concurso público de provas e títulos específico para a função de gestor escolar."
+        },
+        {
+          "letra": "D",
+          "texto": "sorteio entre os professores efetivos com mais de dez anos de serviço na escola."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "O art. 16 prevê processo democrático de consulta, com voto de toda a comunidade escolar, entre candidatos certificados por critérios técnicos de mérito e desempenho.",
+      "aula": {
+        "titulo": "Escolha dos diretores",
+        "texto": "**Certificação técnica** primeiro, **voto da comunidade** depois. A regulamentação vem por **decreto**, e as etapas, por **edital**.",
+        "exemplos": []
+      },
+      "dica": "Une mérito e participação.",
+      "dicaBolso": "Certificado + voto da comunidade.",
+      "fonte": "Lei Municipal nº 2.927/2011 de Gramado, art. 16, com a redação da Lei nº 4.442/2025 (Câmara Municipal de Gramado).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Em uma escola municipal de Gramado, a comunidade escolar indicou, por votação, um nome para a direção. Conforme a Lei nº 2.927/2011, na redação vigente, a indicação:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "obriga o Prefeito a nomear o mais votado no prazo de trinta dias."
+        },
+        {
+          "letra": "B",
+          "texto": "depende de confirmação do Conselho Tutelar para produzir efeitos."
+        },
+        {
+          "letra": "C",
+          "texto": "garante ao indicado mandato de quatro anos, vedada a exoneração."
+        },
+        {
+          "letra": "D",
+          "texto": "não limita a escolha do Prefeito, que decide sobre a nomeação e a exoneração."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "O art. 16, parágrafo único, preserva o poder de decisão do chefe do Executivo sobre nomear e exonerar diretor e vice-diretor. A consulta orienta, mas não obriga.",
+      "aula": {
+        "titulo": "O peso da votação",
+        "texto": "A comunidade **indica**; o **Prefeito decide**. A direção é função de livre nomeação e exoneração.",
+        "exemplos": []
+      },
+      "dica": "Quem assina a nomeação mantém a palavra final.",
+      "dicaBolso": "Comunidade indica, Prefeito nomeia.",
+      "fonte": "Lei Municipal nº 2.927/2011 de Gramado, art. 16, parágrafo único, com a redação da Lei nº 4.442/2025 (Câmara Municipal de Gramado).",
+      "dificuldade": 3
+    },
+    {
+      "enunciado": "Entre as incumbências das instituições de ensino do sistema municipal de Gramado, está notificar os órgãos da Rede de Proteção à Criança sobre:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "as notas baixas obtidas pelos estudantes ao fim de cada trimestre."
+        },
+        {
+          "letra": "B",
+          "texto": "a mudança de endereço das famílias atendidas pela escola."
+        },
+        {
+          "letra": "C",
+          "texto": "a infrequência e as demais situações de vulnerabilidade ou risco."
+        },
+        {
+          "letra": "D",
+          "texto": "a ausência dos pais nas reuniões e nas festas da escola."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "O art. 6º, VIII, manda notificar a infrequência e outras situações de vulnerabilidade ou risco. O ECA também obriga a escola a comunicar faltas repetidas e suspeita de maus-tratos.",
+      "aula": {
+        "titulo": "Escola e Rede de Proteção",
+        "texto": "A escola é parte da **Rede de Proteção**: percebeu **infrequência, vulnerabilidade ou risco**, deve **notificar**.",
+        "exemplos": []
+      },
+      "dica": "Pense no que ameaça o direito da criança.",
+      "dicaBolso": "Faltou demais ou há risco: notifique.",
+      "fonte": "Lei Municipal nº 2.927/2011 de Gramado, art. 6º, VIII, com a redação da Lei nº 4.442/2025 (Câmara Municipal de Gramado).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "São incumbências das instituições de educação e de ensino do sistema municipal de Gramado, EXCETO:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "elaborar e executar a proposta pedagógica da escola."
+        },
+        {
+          "letra": "B",
+          "texto": "fixar por conta própria as normas gerais da educação nacional."
+        },
+        {
+          "letra": "C",
+          "texto": "garantir o cumprimento do plano de trabalho de cada docente."
+        },
+        {
+          "letra": "D",
+          "texto": "prover meios para a recomposição de aprendizagens dos estudantes."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "As normas gerais da educação nacional cabem à União. As demais estão no art. 6º, incisos I, IV e V. A recomposição de aprendizagens substituiu a antiga ideia de recuperação de alunos de menor rendimento.",
+      "aula": {
+        "titulo": "Incumbências da escola",
+        "texto": "A escola **elabora a proposta pedagógica**, **administra pessoal e recursos**, **cumpre os dias letivos**, **recompõe aprendizagens** e **se articula com as famílias**.",
+        "exemplos": []
+      },
+      "dica": "Uma delas é tarefa da União.",
+      "dicaBolso": "Escola faz proposta; União faz norma geral.",
+      "fonte": "Lei Municipal nº 2.927/2011 de Gramado, art. 6º, com a redação da Lei nº 4.442/2025 (Câmara Municipal de Gramado).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "A proposta pedagógica das escolas do sistema municipal de Gramado será elaborada e executada de acordo com as orientações:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "do Conselho Tutelar."
+        },
+        {
+          "letra": "B",
+          "texto": "da Secretaria da Educação."
+        },
+        {
+          "letra": "C",
+          "texto": "da Câmara de Vereadores."
+        },
+        {
+          "letra": "D",
+          "texto": "do Ministério Público."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 6º, I, vincula a proposta pedagógica às orientações da Secretaria da Educação. A autonomia da escola se exerce dentro das normas do sistema.",
+      "aula": {
+        "titulo": "Proposta pedagógica",
+        "texto": "Cada escola **elabora e executa** a sua proposta, seguindo as **orientações da Secretaria da Educação** e as normas do sistema.",
+        "exemplos": []
+      },
+      "dica": "É o órgão gestor da rede.",
+      "dicaBolso": "Proposta da escola, orientação da Secretaria.",
+      "fonte": "Lei Municipal nº 2.927/2011 de Gramado, art. 6º, I, com a redação da Lei nº 4.442/2025 (Câmara Municipal de Gramado).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Segundo a lei do Sistema Municipal de Ensino de Gramado, a Educação Especial é:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "etapa da educação básica que substitui o ensino fundamental para alunos com deficiência."
+        },
+        {
+          "letra": "B",
+          "texto": "serviço da área da saúde, prestado em clínicas conveniadas com o Município."
+        },
+        {
+          "letra": "C",
+          "texto": "modalidade transversal, ofertada na rede regular, em todos os níveis, etapas e modalidades."
+        },
+        {
+          "letra": "D",
+          "texto": "modalidade restrita aos anos iniciais do ensino fundamental e à educação infantil."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "O art. 31 define a Educação Especial como modalidade transversal, na perspectiva da educação inclusiva. Ela acompanha o aluno em todas as etapas e não substitui a escola comum.",
+      "aula": {
+        "titulo": "Educação Especial",
+        "texto": "**Transversal** = atravessa todas as etapas. É ofertada **na rede regular**, de forma **articulada** com o ensino comum.",
+        "exemplos": []
+      },
+      "dica": "Ela acompanha o aluno em qualquer etapa.",
+      "dicaBolso": "Especial atravessa, não substitui.",
+      "fonte": "Lei Municipal nº 2.927/2011 de Gramado, art. 31, com a redação da Lei nº 4.442/2025 (Câmara Municipal de Gramado).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "No sistema de Gramado, o Atendimento Educacional Especializado (AEE) será prestado em:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "turmas separadas, formadas apenas por alunos com deficiência."
+        },
+        {
+          "letra": "B",
+          "texto": "unidades de saúde, no horário de aula do estudante."
+        },
+        {
+          "letra": "C",
+          "texto": "residência do estudante, por professores particulares."
+        },
+        {
+          "letra": "D",
+          "texto": "salas de recursos multifuncionais ou outros espaços pedagógicos apropriados."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "O art. 31, § 1º, indica as salas de recursos multifuncionais ou outros espaços pedagógicos apropriados, sempre em articulação com o ensino regular.",
+      "aula": {
+        "titulo": "Onde acontece o AEE",
+        "texto": "O **AEE** ocorre em **sala de recursos multifuncionais** ou em outro espaço pedagógico apropriado. Ele **complementa**, não troca a turma comum.",
+        "exemplos": []
+      },
+      "dica": "É dentro da escola, em sala equipada.",
+      "dicaBolso": "AEE: sala de recursos.",
+      "fonte": "Lei Municipal nº 2.927/2011 de Gramado, art. 31, § 1º, com a redação da Lei nº 4.442/2025 (Câmara Municipal de Gramado).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "A Presidência do Conselho Municipal de Educação de Gramado, quando exercida por servidor efetivo, deverá ter portaria que preveja carga horária mínima, exclusiva para a função, de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "25 horas."
+        },
+        {
+          "letra": "B",
+          "texto": "10 horas."
+        },
+        {
+          "letra": "C",
+          "texto": "20 horas."
+        },
+        {
+          "letra": "D",
+          "texto": "40 horas."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "O art. 12, parágrafo único, incluído em 2025, garante no mínimo 25 horas exclusivas, sem prejuízo da avaliação de desempenho do servidor.",
+      "aula": {
+        "titulo": "Presidência do CME",
+        "texto": "Servidor efetivo que preside o **Conselho Municipal de Educação**: portaria com **no mínimo 25 h exclusivas**.",
+        "exemplos": []
+      },
+      "dica": "É a mesma jornada do professor do ensino fundamental.",
+      "dicaBolso": "Presidir o CME: 25 horas.",
+      "fonte": "Lei Municipal nº 2.927/2011 de Gramado, art. 12, parágrafo único, com a redação da Lei nº 4.442/2025 (Câmara Municipal de Gramado).",
+      "dificuldade": 3
+    },
+    {
+      "enunciado": "Entre os objetivos do ensino fundamental previstos na lei do sistema de Gramado, está o de desenvolver a capacidade de aprender, tendo como meios básicos o pleno domínio:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "da leitura, da escrita e do cálculo."
+        },
+        {
+          "letra": "B",
+          "texto": "da informática, do inglês e das artes."
+        },
+        {
+          "letra": "C",
+          "texto": "da oratória, da ética e do civismo."
+        },
+        {
+          "letra": "D",
+          "texto": "da memorização, da cópia e do ditado."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "O art. 24, II, repete o objetivo do art. 32, I, da LDB: leitura, escrita e cálculo como meios básicos para aprender. O uso crítico da tecnologia aparece em outro inciso.",
+      "aula": {
+        "titulo": "Meios básicos para aprender",
+        "texto": "Base do ensino fundamental: **ler, escrever e calcular**. São meios para continuar aprendendo.",
+        "exemplos": []
+      },
+      "dica": "São as três habilidades mais básicas.",
+      "dicaBolso": "Ler, escrever, calcular.",
+      "fonte": "Lei Municipal nº 2.927/2011 de Gramado, art. 24, II, com a redação da Lei nº 4.442/2025 (Câmara Municipal de Gramado).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "O Plano Municipal de Educação de Gramado foi aprovado pela Lei nº 3.406/2015. Em dezembro de 2026, a Câmara aprovou a prorrogação de sua vigência até:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "31 de dezembro de 2026."
+        },
+        {
+          "letra": "B",
+          "texto": "31 de dezembro de 2027."
+        },
+        {
+          "letra": "C",
+          "texto": "14 de abril de 2036."
+        },
+        {
+          "letra": "D",
+          "texto": "31 de julho de 2027."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "O Projeto de Lei nº 81/2026, aprovado em 23/12/2026, prorroga o PME até 31 de julho de 2027. Se o novo plano municipal for aprovado antes, a vigência do atual termina antecipadamente.",
+      "aula": {
+        "titulo": "Vigência do PME",
+        "texto": "PME de Gramado: **Lei nº 3.406/2015**, dez anos, prorrogado até **31/07/2027** ou até sair o novo plano, o que vier antes.",
+        "exemplos": []
+      },
+      "dica": "É no meio do ano seguinte.",
+      "dicaBolso": "PME até 31 de julho de 2027.",
+      "fonte": "Lei Municipal nº 3.406/2015 de Gramado e autógrafo do Projeto de Lei nº 81/2026 (Câmara Municipal de Gramado).",
+      "dificuldade": 3
+    },
+    {
+      "enunciado": "Durante a prorrogação do Plano Municipal de Educação de Gramado, o monitoramento e a avaliação contínuos de suas metas e estratégias cabem:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "ao Tribunal de Contas do Estado."
+        },
+        {
+          "letra": "B",
+          "texto": "à Câmara Municipal de Vereadores."
+        },
+        {
+          "letra": "C",
+          "texto": "à Secretaria Municipal da Educação."
+        },
+        {
+          "letra": "D",
+          "texto": "ao Ministério da Educação."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "O art. 2º do projeto aprovado em 23/12/2026 dá à Secretaria Municipal da Educação a tarefa de monitorar e avaliar continuamente as metas, para que sejam cumpridas.",
+      "aula": {
+        "titulo": "Quem acompanha as metas",
+        "texto": "No período extra do PME, a **Secretaria Municipal da Educação** faz **monitoramento e avaliação contínuos**.",
+        "exemplos": []
+      },
+      "dica": "É o órgão gestor da rede municipal.",
+      "dicaBolso": "Metas do PME: Secretaria monitora.",
+      "fonte": "Lei Municipal nº 3.406/2015 de Gramado e autógrafo do Projeto de Lei nº 81/2026 (Câmara Municipal de Gramado).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Analise as afirmativas sobre o Sistema Municipal de Ensino de Gramado.\n\nI. O ensino fundamental é obrigatório e gratuito, inclusive para quem não teve acesso na idade sugerida.\n\nII. O atendimento educacional especializado é gratuito e ocorre na perspectiva da educação inclusiva.\n\nIII. A matrícula sem escolarização anterior é vedada em qualquer ano do ensino fundamental.\n\nEstá correto o que se afirma em",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "I e III, apenas."
+        },
+        {
+          "letra": "B",
+          "texto": "I e II, apenas."
+        },
+        {
+          "letra": "C",
+          "texto": "II e III, apenas."
+        },
+        {
+          "letra": "D",
+          "texto": "I, II e III."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "As duas primeiras estão no art. 3º, II e III. A terceira é falsa: o art. 26, alínea c, permite a matrícula independentemente de escolarização anterior, mediante avaliação da escola, salvo no ano inicial.",
+      "aula": {
+        "titulo": "Acesso ao ensino fundamental",
+        "texto": "Aluno sem histórico escolar pode entrar no ano adequado: a escola **avalia** o desenvolvimento e respeita a **faixa etária mínima**. A exceção é o **ano inicial**.",
+        "exemplos": []
+      },
+      "dica": "Quem nunca frequentou a escola não pode ficar de fora.",
+      "dicaBolso": "Sem histórico? A escola avalia e classifica.",
+      "fonte": "Lei Municipal nº 2.927/2011 de Gramado, arts. 3º, II e III, e 26, c, com a redação da Lei nº 4.442/2025 (Câmara Municipal de Gramado).",
+      "dificuldade": 3
+    }
+  ]
+}

@@ -1,0 +1,1995 @@
+{
+  "assunto": "aut-musica-educacao",
+  "nome": "Música: teoria, história e educação musical",
+  "cargos": [
+    12
+  ],
+  "status": "rascunho",
+  "origem": "autoral",
+  "questoes": [
+    {
+      "enunciado": "Em uma brincadeira, a professora toca duas notas no xilofone, e as crianças ficam na ponta dos pés quando o som é agudo e agachadas quando é grave. O parâmetro do som trabalhado é:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "a altura."
+        },
+        {
+          "letra": "B",
+          "texto": "a intensidade."
+        },
+        {
+          "letra": "C",
+          "texto": "a duração."
+        },
+        {
+          "letra": "D",
+          "texto": "o timbre."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "Agudo e grave dizem respeito à altura, que depende da frequência da vibração. Forte e fraco são intensidade, longo e curto são duração, e o timbre identifica a fonte sonora.",
+      "aula": {
+        "titulo": "Altura do som",
+        "texto": "**Altura**: grave ou agudo. **Intensidade**: forte ou fraco. **Duração**: longo ou curto. **Timbre**: quem produz o som.",
+        "exemplos": []
+      },
+      "dica": "No dia a dia, \"falar alto\" engana: aqui é outra coisa.",
+      "dicaBolso": "Altura não é volume.",
+      "fonte": "Teoria musical: MED, Bohumil. Teoria da Música.",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "De olhos vendados, os alunos descobrem se o som vem de um violão, de uma flauta ou de um tambor, mesmo quando a mesma nota é tocada. O parâmetro que permite essa identificação é:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "a altura."
+        },
+        {
+          "letra": "B",
+          "texto": "a duração."
+        },
+        {
+          "letra": "C",
+          "texto": "a intensidade."
+        },
+        {
+          "letra": "D",
+          "texto": "o timbre."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "O timbre é a qualidade que distingue fontes sonoras, mesmo com altura, duração e intensidade iguais. Ele resulta, sobretudo, da combinação dos harmônicos.",
+      "aula": {
+        "titulo": "Timbre",
+        "texto": "O **timbre** é a \"cor\" do som: por ele reconhecemos **a voz de um amigo** ou **um instrumento** sem ver.",
+        "exemplos": []
+      },
+      "dica": "É o que faz reconhecer uma voz ao telefone.",
+      "dicaBolso": "Timbre: identidade do som.",
+      "fonte": "Teoria musical: MED, Bohumil. Teoria da Música.",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "A altura de um som, na física da música, está relacionada à:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "amplitude das vibrações."
+        },
+        {
+          "letra": "B",
+          "texto": "forma do instrumento."
+        },
+        {
+          "letra": "C",
+          "texto": "frequência das vibrações."
+        },
+        {
+          "letra": "D",
+          "texto": "distância do ouvinte."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "Quanto maior a frequência, mais agudo o som. A amplitude está ligada à intensidade, isto é, ao volume.",
+      "aula": {
+        "titulo": "Som e física",
+        "texto": "**Frequência → altura**. **Amplitude → intensidade**. A nota lá de referência tem 440 Hz.",
+        "exemplos": []
+      },
+      "dica": "Mede-se em hertz.",
+      "dicaBolso": "Frequência alta, som agudo.",
+      "fonte": "Teoria musical: MED, Bohumil. Teoria da Música.",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "A organização de sons sucessivos, com alturas e durações diferentes, formando uma linha com sentido musical, é denominada:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "harmonia."
+        },
+        {
+          "letra": "B",
+          "texto": "melodia."
+        },
+        {
+          "letra": "C",
+          "texto": "textura."
+        },
+        {
+          "letra": "D",
+          "texto": "andamento."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "Melodia é a sucessão de sons. Harmonia trata dos sons simultâneos e de seus encadeamentos. Textura é a relação entre as vozes, e andamento é a velocidade do pulso.",
+      "aula": {
+        "titulo": "Melodia e harmonia",
+        "texto": "**Melodia**: sons **um depois do outro**. **Harmonia**: sons **ao mesmo tempo**. **Ritmo**: organização das durações.",
+        "exemplos": []
+      },
+      "dica": "É a parte que se assobia.",
+      "dicaBolso": "Melodia é horizontal; harmonia é vertical.",
+      "fonte": "Teoria musical: MED, Bohumil. Teoria da Música.",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Um coro canta uma melodia principal, acompanhada por acordes tocados ao violão. A textura musical desse trecho é:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "monofônica."
+        },
+        {
+          "letra": "B",
+          "texto": "homofônica."
+        },
+        {
+          "letra": "C",
+          "texto": "polifônica."
+        },
+        {
+          "letra": "D",
+          "texto": "heterofônica."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "Na homofonia, há uma melodia principal com acompanhamento. Na monofonia, há uma só linha. Na polifonia, várias linhas independentes têm a mesma importância.",
+      "aula": {
+        "titulo": "Tipos de textura",
+        "texto": "**Monofonia**: uma linha só. **Homofonia**: melodia + acompanhamento. **Polifonia**: várias melodias independentes.",
+        "exemplos": []
+      },
+      "dica": "Uma voz manda, as outras acompanham.",
+      "dicaBolso": "Melodia com acordes: homofonia.",
+      "fonte": "Teoria musical: MED, Bohumil. Teoria da Música.",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Ao cantar \"Frère Jacques\" em cânone, com os grupos entrando em momentos diferentes com a mesma melodia, a turma produz uma textura:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "homofônica."
+        },
+        {
+          "letra": "B",
+          "texto": "monofônica."
+        },
+        {
+          "letra": "C",
+          "texto": "polifônica."
+        },
+        {
+          "letra": "D",
+          "texto": "homorrítmica."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "No cânone, a mesma melodia se sobrepõe com entradas defasadas, e as vozes são independentes: é polifonia imitativa. É um bom começo para o canto a mais de uma voz.",
+      "aula": {
+        "titulo": "Cânone",
+        "texto": "O **cânone** é a forma mais acessível de **polifonia** na escola: a turma aprende **uma** melodia e já canta a várias vozes.",
+        "exemplos": []
+      },
+      "dica": "As vozes não andam juntas.",
+      "dicaBolso": "Cânone: a mesma melodia, em tempos diferentes.",
+      "fonte": "Teoria musical: MED, Bohumil. Teoria da Música.",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Uma canção apresenta uma estrofe, depois um refrão, outra estrofe e novamente o mesmo refrão, sempre com novas estrofes entre eles. A forma musical que se baseia no retorno de uma seção principal entre partes diferentes (ABACA) é:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "a forma binária."
+        },
+        {
+          "letra": "B",
+          "texto": "o tema com variações."
+        },
+        {
+          "letra": "C",
+          "texto": "a fuga."
+        },
+        {
+          "letra": "D",
+          "texto": "o rondó."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "No rondó, a seção A volta entre seções contrastantes. A forma binária tem duas partes (AB), e o tema com variações transforma uma mesma ideia.",
+      "aula": {
+        "titulo": "Forma musical",
+        "texto": "**AB**: binária. **ABA**: ternária. **ABACA**: rondó. **A A1 A2...**: tema com variações.",
+        "exemplos": []
+      },
+      "dica": "Uma parte sempre volta.",
+      "dicaBolso": "Rondó: o A sempre volta.",
+      "fonte": "Teoria musical: MED, Bohumil. Teoria da Música.",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "A indicação \"Allegro\", no início de uma partitura, refere-se:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "ao andamento."
+        },
+        {
+          "letra": "B",
+          "texto": "à dinâmica."
+        },
+        {
+          "letra": "C",
+          "texto": "à tonalidade."
+        },
+        {
+          "letra": "D",
+          "texto": "ao compasso."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "Allegro indica andamento rápido. A dinâmica usa sinais como p e f, a tonalidade aparece na armadura de clave e o compasso, na fração do início da pauta.",
+      "aula": {
+        "titulo": "Andamentos",
+        "texto": "Do lento ao rápido: **Largo, Adagio, Andante, Moderato, Allegro, Presto**.",
+        "exemplos": []
+      },
+      "dica": "Diz a velocidade do pulso.",
+      "dicaBolso": "Allegro: rápido.",
+      "fonte": "Teoria musical: MED, Bohumil. Teoria da Música.",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Na partitura, os sinais p, mf e ff orientam o intérprete quanto à:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "intensidade."
+        },
+        {
+          "letra": "B",
+          "texto": "duração."
+        },
+        {
+          "letra": "C",
+          "texto": "altura."
+        },
+        {
+          "letra": "D",
+          "texto": "articulação."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "São sinais de dinâmica: piano (suave), mezzo forte (meio forte) e fortissimo (muito forte). A articulação usa sinais como o ponto de staccato e a ligadura.",
+      "aula": {
+        "titulo": "Dinâmica",
+        "texto": "**pp, p, mp, mf, f, ff**: do muito suave ao muito forte. **Crescendo**: aumenta aos poucos. **Diminuendo**: diminui.",
+        "exemplos": []
+      },
+      "dica": "Piano, aqui, não é o instrumento.",
+      "dicaBolso": "p suave, f forte.",
+      "fonte": "Teoria musical: MED, Bohumil. Teoria da Música.",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Sobre as claves usadas na notação tradicional, assinale a afirmativa correta.",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A clave de sol na segunda linha é própria para o registro do contrabaixo."
+        },
+        {
+          "letra": "B",
+          "texto": "A clave de dó dá nome à nota escrita sempre no primeiro espaço."
+        },
+        {
+          "letra": "C",
+          "texto": "A clave serve para indicar a velocidade com que a música é tocada."
+        },
+        {
+          "letra": "D",
+          "texto": "A clave de fá na quarta linha é própria para o registro de sons graves."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "A clave de fá na quarta linha atende às regiões graves, como a mão esquerda do piano e o contrabaixo. A clave de sol atende aos sons médios e agudos. A de dó dá nome à linha em que se apoia.",
+      "aula": {
+        "titulo": "As claves",
+        "texto": "**Sol** (2ª linha): agudos. **Fá** (4ª linha): graves. **Dó** (3ª ou 4ª linha): médios, como a viola.",
+        "exemplos": []
+      },
+      "dica": "Associe a clave ao registro do instrumento.",
+      "dicaBolso": "Sol agudo, fá grave.",
+      "fonte": "Teoria musical: MED, Bohumil. Teoria da Música.",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Considerando a relação de valores entre as figuras rítmicas, uma semibreve equivale a:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "duas semínimas."
+        },
+        {
+          "letra": "B",
+          "texto": "quatro mínimas."
+        },
+        {
+          "letra": "C",
+          "texto": "quatro semínimas."
+        },
+        {
+          "letra": "D",
+          "texto": "quatro colcheias."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "Cada figura vale o dobro da seguinte: 1 semibreve = 2 mínimas = 4 semínimas = 8 colcheias.",
+      "aula": {
+        "titulo": "Proporção das figuras",
+        "texto": "**Semibreve** 1 → **mínima** 2 → **semínima** 4 → **colcheia** 8 → **semicolcheia** 16.",
+        "exemplos": []
+      },
+      "dica": "Divida por dois duas vezes.",
+      "dicaBolso": "1, 2, 4, 8, 16.",
+      "fonte": "Teoria musical: MED, Bohumil. Teoria da Música.",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Em um compasso 4/4, uma mínima pontuada ocupa:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "dois tempos."
+        },
+        {
+          "letra": "B",
+          "texto": "três tempos."
+        },
+        {
+          "letra": "C",
+          "texto": "dois tempos e meio."
+        },
+        {
+          "letra": "D",
+          "texto": "quatro tempos."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "No 4/4, a semínima vale 1 tempo e a mínima, 2. O ponto acrescenta metade do valor da figura: 2 + 1 = 3.",
+      "aula": {
+        "titulo": "Ponto de aumento",
+        "texto": "O **ponto** soma **metade** do valor da figura. Mínima pontuada: 2 + 1 = **3**. Semínima pontuada: 1 + ½ = **1 e ½**.",
+        "exemplos": []
+      },
+      "dica": "Some metade do valor.",
+      "dicaBolso": "Ponto: mais metade.",
+      "fonte": "Teoria musical: MED, Bohumil. Teoria da Música.",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Em um compasso 3/4, o número 3 e o número 4 indicam, respectivamente:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "três compassos por frase e quatro frases por música."
+        },
+        {
+          "letra": "B",
+          "texto": "três tempos por compasso e a semínima como unidade de tempo."
+        },
+        {
+          "letra": "C",
+          "texto": "três notas por tempo e a mínima como unidade de tempo."
+        },
+        {
+          "letra": "D",
+          "texto": "três vozes simultâneas e quatro tempos por compasso."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "No compasso simples, o número de cima mostra quantos tempos há e o de baixo, a figura que vale um tempo: o 4 representa a semínima.",
+      "aula": {
+        "titulo": "Lendo a fórmula de compasso",
+        "texto": "Em cima: **quantos tempos**. Embaixo: **qual figura** (2 = mínima, 4 = semínima, 8 = colcheia).",
+        "exemplos": []
+      },
+      "dica": "É o compasso da valsa.",
+      "dicaBolso": "3/4: três semínimas, valsa.",
+      "fonte": "Teoria musical: MED, Bohumil. Teoria da Música.",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "O compasso 6/8 é classificado como:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "ternário simples."
+        },
+        {
+          "letra": "B",
+          "texto": "binário simples."
+        },
+        {
+          "letra": "C",
+          "texto": "binário composto."
+        },
+        {
+          "letra": "D",
+          "texto": "quaternário composto."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "No 6/8 há dois tempos, cada um com a semínima pontuada, dividida em três colcheias. Dois tempos com divisão ternária formam um binário composto. O 12/8 é o quaternário composto.",
+      "aula": {
+        "titulo": "Compassos compostos",
+        "texto": "Divida o número de cima por **3**: 6/8 → **2** tempos; 9/8 → **3**; 12/8 → **4**. A subdivisão é **ternária**.",
+        "exemplos": []
+      },
+      "dica": "Divida seis por três.",
+      "dicaBolso": "6/8: dois tempos de três.",
+      "fonte": "Teoria musical: MED, Bohumil. Teoria da Música.",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Um professor pede que as crianças do 2º ano desenhem linhas que sobem e descem, pontos e manchas para registrar os sons que ouviram, sem usar a pauta. Essa atividade utiliza:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "notação tradicional em clave de sol."
+        },
+        {
+          "letra": "B",
+          "texto": "tablatura para instrumento de cordas."
+        },
+        {
+          "letra": "C",
+          "texto": "cifragem de acordes maiores e menores."
+        },
+        {
+          "letra": "D",
+          "texto": "notação alternativa, ou não convencional."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "Desenhos, gráficos e símbolos criados pela turma são notação não convencional. A BNCC prevê esse registro nos anos iniciais, junto com o reconhecimento da notação convencional.",
+      "aula": {
+        "titulo": "Notação alternativa",
+        "texto": "Antes da pauta, a criança registra o som com **linhas, pontos, cores e desenhos**. Isso prepara a leitura: ela entende que **o som pode ser escrito**.",
+        "exemplos": []
+      },
+      "dica": "A turma inventou os próprios sinais.",
+      "dicaBolso": "Registro criado pela turma: não convencional.",
+      "fonte": "BNCC, Arte, habilidade EF15AR16 (MEC, 2018).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "A sequência de intervalos que forma a escala maior natural é (T = tom; S = semitom):",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "T, T, S, T, T, T, S."
+        },
+        {
+          "letra": "B",
+          "texto": "T, S, T, T, S, T, T."
+        },
+        {
+          "letra": "C",
+          "texto": "T, T, T, S, T, T, S."
+        },
+        {
+          "letra": "D",
+          "texto": "S, T, T, T, S, T, T."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "Na escala maior, os semitons estão entre o III e o IV graus e entre o VII e o VIII. A sequência T, S, T, T, S, T, T é da menor natural.",
+      "aula": {
+        "titulo": "Escala maior",
+        "texto": "**Maior**: T T S T T T S. **Menor natural**: T S T T S T T. Em dó maior, os semitons são **mi-fá** e **si-dó**.",
+        "exemplos": []
+      },
+      "dica": "Toque as teclas brancas de dó a dó.",
+      "dicaBolso": "Semitons no 3-4 e no 7-8.",
+      "fonte": "Teoria musical: MED, Bohumil. Teoria da Música.",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "A escala relativa menor de dó maior é a de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "lá menor."
+        },
+        {
+          "letra": "B",
+          "texto": "mi menor."
+        },
+        {
+          "letra": "C",
+          "texto": "dó menor."
+        },
+        {
+          "letra": "D",
+          "texto": "ré menor."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "A relativa menor começa no sexto grau da escala maior e usa a mesma armadura de clave. O sexto grau de dó maior é lá. Dó menor é a homônima, com outra armadura.",
+      "aula": {
+        "titulo": "Escalas relativas",
+        "texto": "**Relativas**: mesma armadura, tônicas diferentes (dó maior e lá menor). **Homônimas**: mesma tônica, armaduras diferentes.",
+        "exemplos": []
+      },
+      "dica": "Conte seis notas a partir de dó.",
+      "dicaBolso": "Relativa menor: sexto grau.",
+      "fonte": "Teoria musical: MED, Bohumil. Teoria da Música.",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "A armadura de clave com um único sustenido, o fá sustenido, indica a tonalidade maior de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "ré."
+        },
+        {
+          "letra": "B",
+          "texto": "fá."
+        },
+        {
+          "letra": "C",
+          "texto": "dó."
+        },
+        {
+          "letra": "D",
+          "texto": "sol."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "Com um sustenido, a tonalidade maior é sol. Fá maior tem um bemol, dó maior não tem alterações e ré maior tem dois sustenidos.",
+      "aula": {
+        "titulo": "Armadura com sustenidos",
+        "texto": "Truque: a tonalidade maior está **meio tom acima do último sustenido**. Último = fá#, meio tom acima = **sol**.",
+        "exemplos": []
+      },
+      "dica": "Suba meio tom do sustenido.",
+      "dicaBolso": "Um sustenido: sol maior.",
+      "fonte": "Teoria musical: MED, Bohumil. Teoria da Música.",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "O intervalo entre as notas dó e sol, em sentido ascendente, é classificado como:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "quarta justa."
+        },
+        {
+          "letra": "B",
+          "texto": "quinta diminuta."
+        },
+        {
+          "letra": "C",
+          "texto": "quinta justa."
+        },
+        {
+          "letra": "D",
+          "texto": "sexta menor."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "Contam-se as notas: dó, ré, mi, fá, sol, isto é, cinco. São três tons e um semitom, o que forma a quinta justa.",
+      "aula": {
+        "titulo": "Classificando intervalos",
+        "texto": "Primeiro **conte as notas** (número). Depois **conte tons e semitons** (qualidade). **Justos**: 1ª, 4ª, 5ª e 8ª.",
+        "exemplos": []
+      },
+      "dica": "Conte dó como a primeira nota.",
+      "dicaBolso": "Dó-sol: quinta justa.",
+      "fonte": "Teoria musical: MED, Bohumil. Teoria da Música.",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "A diferença entre a tríade maior e a tríade menor de mesma fundamental está na:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "quinta."
+        },
+        {
+          "letra": "B",
+          "texto": "terça."
+        },
+        {
+          "letra": "C",
+          "texto": "fundamental."
+        },
+        {
+          "letra": "D",
+          "texto": "oitava."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "As duas têm a mesma fundamental e a quinta justa. O que muda é a terça: maior no acorde maior e menor no acorde menor. Em dó: mi natural ou mi bemol.",
+      "aula": {
+        "titulo": "Acordes maior e menor",
+        "texto": "**Dó maior**: dó, mi, sol. **Dó menor**: dó, mi bemol, sol. Só a **terça** desce meio tom.",
+        "exemplos": []
+      },
+      "dica": "É a nota do meio.",
+      "dicaBolso": "A terça decide.",
+      "fonte": "Teoria musical: MED, Bohumil. Teoria da Música.",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Na leitura de cifras, a sequência C, Am, F, G corresponde aos acordes de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "dó maior, lá maior, fá menor e sol menor."
+        },
+        {
+          "letra": "B",
+          "texto": "dó maior, lá menor, fá maior e sol maior."
+        },
+        {
+          "letra": "C",
+          "texto": "ré maior, si menor, sol maior e lá maior."
+        },
+        {
+          "letra": "D",
+          "texto": "dó menor, lá menor, fá maior e ré maior."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "Nas cifras, C é dó, D ré, E mi, F fá, G sol, A lá e B si. A letra maiúscula sozinha indica acorde maior, e o m minúsculo, menor.",
+      "aula": {
+        "titulo": "Cifras",
+        "texto": "**A** lá, **B** si, **C** dó, **D** ré, **E** mi, **F** fá, **G** sol. Com **m**: menor. Com **7**: sétima.",
+        "exemplos": []
+      },
+      "dica": "A contagem das letras começa em lá.",
+      "dicaBolso": "A é lá, C é dó.",
+      "fonte": "Teoria musical: MED, Bohumil. Teoria da Música.",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Na tonalidade de dó maior, o acorde que exerce a função de dominante, gerando tensão que pede resolução na tônica, é:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "fá maior."
+        },
+        {
+          "letra": "B",
+          "texto": "lá menor."
+        },
+        {
+          "letra": "C",
+          "texto": "sol maior."
+        },
+        {
+          "letra": "D",
+          "texto": "ré menor."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "A dominante é o V grau: sol, si, ré. A nota si é a sensível e puxa para o dó. Fá maior é a subdominante (IV grau).",
+      "aula": {
+        "titulo": "Funções harmônicas",
+        "texto": "**I tônica**: repouso. **IV subdominante**: afastamento. **V dominante**: tensão. Muitas canções usam só esses três.",
+        "exemplos": []
+      },
+      "dica": "Quinto grau.",
+      "dicaBolso": "Dominante tensiona, tônica resolve.",
+      "fonte": "Teoria musical: MED, Bohumil. Teoria da Música.",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Uma professora quer que a apreciação musical vá além de \"ouvir por ouvir\". A proposta mais coerente com esse objetivo é:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "deixar a música tocar ao fundo enquanto a turma copia o texto da lousa."
+        },
+        {
+          "letra": "B",
+          "texto": "pedir que os alunos decorem a biografia do compositor antes da audição."
+        },
+        {
+          "letra": "C",
+          "texto": "aplicar prova escrita sobre datas logo depois da primeira audição."
+        },
+        {
+          "letra": "D",
+          "texto": "ouvir o trecho mais de uma vez, com perguntas sobre instrumentos, caráter e forma."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "Apreciar é escutar com atenção e intenção: perceber elementos, comparar e conversar sobre o que se ouviu. Música de fundo não desenvolve a escuta ativa.",
+      "aula": {
+        "titulo": "Escuta ativa",
+        "texto": "Boa apreciação: **trecho curto**, **repetido**, com **perguntas** e uma **resposta** (gesto, desenho, fala). Ouvir é também fazer música.",
+        "exemplos": []
+      },
+      "dica": "A escuta precisa de um foco.",
+      "dicaBolso": "Repetir, perguntar, conversar.",
+      "fonte": "Educação musical na escola: PENNA, Maura. Música(s) e seu ensino.",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Sobre a voz infantil no canto coral escolar, a conduta adequada do regente é:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "escolher tonalidades confortáveis e evitar que as crianças cantem gritando."
+        },
+        {
+          "letra": "B",
+          "texto": "exigir volume forte desde o início para desenvolver a potência da voz."
+        },
+        {
+          "letra": "C",
+          "texto": "usar a tessitura grave do adulto para facilitar a imitação pelas crianças."
+        },
+        {
+          "letra": "D",
+          "texto": "dispensar o aquecimento, pois a voz da criança não sofre desgaste."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "A voz infantil é mais aguda e delicada. Cantar em tessitura confortável, com aquecimento e sem gritar previne esforço e rouquidão. A voz grave do adulto costuma levar as crianças a uma região inadequada.",
+      "aula": {
+        "titulo": "Cuidados com a voz infantil",
+        "texto": "**Tessitura confortável**, **aquecimento curto**, **água**, **postura** e **som leve**. Rouquidão que persiste pede encaminhamento.",
+        "exemplos": []
+      },
+      "dica": "Gritar não é cantar forte.",
+      "dicaBolso": "Cantar leve, sem gritar.",
+      "fonte": "Voz e canto coral: MATHIAS, Nelson. Coral, um canto apaixonante.",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Durante a adolescência, um aluno do coral passa a ter falhas na emissão e perde notas agudas que antes alcançava. O professor deve entender que se trata, em geral:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "da muda vocal, adaptando a parte cantada à nova extensão do aluno."
+        },
+        {
+          "letra": "B",
+          "texto": "de falta de estudo, mantendo a mesma parte até o aluno voltar a alcançar as notas."
+        },
+        {
+          "letra": "C",
+          "texto": "de desafinação definitiva, retirando o aluno das atividades de canto."
+        },
+        {
+          "letra": "D",
+          "texto": "de doença grave, proibindo o aluno de falar durante todo o semestre."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "A muda vocal decorre do crescimento da laringe e é mais perceptível nos meninos. O professor adapta a extensão e mantém o aluno cantando, sem esforço nem exposição.",
+      "aula": {
+        "titulo": "Muda vocal",
+        "texto": "Na **muda vocal**, a voz fica instável e mais grave. **Não se afasta o aluno**: adapta-se a **extensão** e evita-se o esforço.",
+        "exemplos": []
+      },
+      "dica": "O corpo está crescendo, e a laringe também.",
+      "dicaBolso": "Mudou a voz? Adapte a parte.",
+      "fonte": "Voz e canto coral: MATHIAS, Nelson. Coral, um canto apaixonante.",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "No canto, a respiração mais indicada, por dar apoio e controle à saída do ar, é a:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "clavicular."
+        },
+        {
+          "letra": "B",
+          "texto": "apenas nasal curta."
+        },
+        {
+          "letra": "C",
+          "texto": "com os ombros elevados."
+        },
+        {
+          "letra": "D",
+          "texto": "costodiafragmática."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "A respiração costodiafragmática expande as costelas e a região abdominal e permite controlar o ar. A clavicular eleva os ombros, traz pouco ar e gera tensão.",
+      "aula": {
+        "titulo": "Respiração para cantar",
+        "texto": "Peça para a criança **encher a região da cintura**, sem **subir os ombros**. Brincadeiras como soprar vela ou imitar pneu esvaziando ajudam.",
+        "exemplos": []
+      },
+      "dica": "Os ombros ficam quietos.",
+      "dicaBolso": "Expande embaixo, ombro parado.",
+      "fonte": "Voz e canto coral: MATHIAS, Nelson. Coral, um canto apaixonante.",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Na iniciação com flauta doce soprano em turmas do ensino fundamental, um procedimento adequado é:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "começar pelas notas mais graves, que exigem fechar todos os furos com as duas mãos."
+        },
+        {
+          "letra": "B",
+          "texto": "pedir sopro forte desde o início, para que o som fique mais afinado e cheio."
+        },
+        {
+          "letra": "C",
+          "texto": "começar com poucas notas da mão esquerda, com sopro suave e articulação \"tu\"."
+        },
+        {
+          "letra": "D",
+          "texto": "ensinar toda a leitura da pauta antes de permitir o contato com o instrumento."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "As notas si, lá e sol usam só a mão esquerda e são mais fáceis. O sopro forte desafina e faz o som \"apitar\". A prática vem junto com a leitura, e não depois dela.",
+      "aula": {
+        "titulo": "Primeiros passos na flauta doce",
+        "texto": "Ordem comum: **si, lá, sol** (mão esquerda), depois as graves. **Sopro leve** e articulação com a língua: **\"tu\"**.",
+        "exemplos": []
+      },
+      "dica": "Menos furos fechados, menos dificuldade.",
+      "dicaBolso": "Si, lá, sol e sopro leve.",
+      "fonte": "Educação musical: MATEIRO, Teresa; ILARI, Beatriz (org.). Pedagogias em Educação Musical.",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Um grupo de alunos construiu chocalhos com garrafas e grãos, tambores com latas e um instrumento de cordas com elásticos e uma caixa. Os três são, respectivamente, dos tipos:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "membranofone, idiofone e aerofone."
+        },
+        {
+          "letra": "B",
+          "texto": "idiofone, membranofone e cordofone."
+        },
+        {
+          "letra": "C",
+          "texto": "aerofone, membranofone e cordofone."
+        },
+        {
+          "letra": "D",
+          "texto": "idiofone, cordofone e membranofone."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "No idiofone, o próprio corpo vibra (chocalho). No membranofone, vibra uma pele ou membrana (tambor). No cordofone, vibra a corda. No aerofone, o ar.",
+      "aula": {
+        "titulo": "Classificação dos instrumentos",
+        "texto": "Pergunte **o que vibra**: o corpo → **idiofone**; a pele → **membranofone**; a corda → **cordofone**; o ar → **aerofone**.",
+        "exemplos": []
+      },
+      "dica": "O nome diz o que vibra.",
+      "dicaBolso": "Corpo, pele, corda, ar.",
+      "fonte": "Classificação de Hornbostel e Sachs (1914).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "A construção de instrumentos com materiais alternativos nas aulas de música tem como principal valor pedagógico:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "substituir definitivamente os instrumentos convencionais por razões de economia."
+        },
+        {
+          "letra": "B",
+          "texto": "levar o aluno a investigar como o som é produzido e a usar o instrumento para criar."
+        },
+        {
+          "letra": "C",
+          "texto": "produzir objetos decorativos para as datas comemorativas do calendário escolar."
+        },
+        {
+          "letra": "D",
+          "texto": "garantir a afinação precisa necessária para a formação de instrumentistas."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "Construir envolve pesquisar materiais, testar timbres e alturas e depois tocar e criar. Se o objeto vai só para o mural, perde-se o sentido musical da atividade.",
+      "aula": {
+        "titulo": "Construir para fazer música",
+        "texto": "O ciclo completo: **explorar → construir → tocar → criar**. O instrumento pronto é o **começo**, não o fim.",
+        "exemplos": []
+      },
+      "dica": "O objeto só ganha sentido quando soa.",
+      "dicaBolso": "Construiu? Agora toque e crie.",
+      "fonte": "Educação musical na escola: PENNA, Maura. Música(s) e seu ensino.",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "O professor propõe que a turma crie, em grupos, uma peça de um minuto só com sons do corpo, registre a ideia em desenho e apresente aos colegas. A atividade integra:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "solfejo, ditado e leitura à primeira vista."
+        },
+        {
+          "letra": "B",
+          "texto": "apreciação passiva e cópia de partitura."
+        },
+        {
+          "letra": "C",
+          "texto": "criação, registro e execução musical."
+        },
+        {
+          "letra": "D",
+          "texto": "harmonia tradicional e contraponto."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "Os alunos compõem, registram com notação própria e executam. A BNCC valoriza essa articulação entre criar, registrar e apresentar, sem exigir teoria prévia.",
+      "aula": {
+        "titulo": "Compor na escola",
+        "texto": "Para criar, bastam **um limite claro** (tempo, material sonoro) e **liberdade para decidir**. Compor não exige saber ler pauta.",
+        "exemplos": []
+      },
+      "dica": "Os alunos inventam, desenham e tocam.",
+      "dicaBolso": "Limite claro, criação livre.",
+      "fonte": "Base Nacional Comum Curricular (BNCC), componente Arte, unidade temática Música (MEC, 2018).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "O conceito de \"paisagem sonora\", que convida a ouvir e a estudar o conjunto de sons de um ambiente, foi desenvolvido pelo educador e compositor canadense:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Carl Orff."
+        },
+        {
+          "letra": "B",
+          "texto": "Keith Swanwick."
+        },
+        {
+          "letra": "C",
+          "texto": "John Paynter."
+        },
+        {
+          "letra": "D",
+          "texto": "Murray Schafer."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "Murray Schafer criou o termo soundscape e propôs a \"limpeza de ouvidos\". Orff era alemão, e Swanwick e Paynter, ingleses.",
+      "aula": {
+        "titulo": "Paisagem sonora",
+        "texto": "**Schafer** (canadense): **paisagem sonora**, **limpeza de ouvidos** e **ecologia sonora**. Livros: *A afinação do mundo* e *O ouvido pensante*.",
+        "exemplos": []
+      },
+      "dica": "É o autor de \"O ouvido pensante\".",
+      "dicaBolso": "Paisagem sonora: Schafer.",
+      "fonte": "SCHAFER, R. Murray. A afinação do mundo; O ouvido pensante.",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "No estudo da paisagem sonora de uma cidade, o som do sino de uma igreja histórica, reconhecido e valorizado pela comunidade como algo próprio do lugar, é chamado por Schafer de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "marca sonora."
+        },
+        {
+          "letra": "B",
+          "texto": "som fundamental."
+        },
+        {
+          "letra": "C",
+          "texto": "ruído branco."
+        },
+        {
+          "letra": "D",
+          "texto": "poluição sonora."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "A marca sonora é um som único, com valor para a comunidade. O som fundamental é o que está sempre ao fundo, como o vento ou o tráfego. O sinal é o som que se destaca e chama atenção.",
+      "aula": {
+        "titulo": "Três tipos de som na paisagem",
+        "texto": "**Som fundamental**: pano de fundo. **Sinal**: chama a atenção. **Marca sonora**: identifica a comunidade, como um marco.",
+        "exemplos": []
+      },
+      "dica": "É como um ponto turístico, só que sonoro.",
+      "dicaBolso": "Sino da cidade: marca sonora.",
+      "fonte": "SCHAFER, R. Murray. A afinação do mundo; O ouvido pensante.",
+      "dificuldade": 3
+    },
+    {
+      "enunciado": "Ao propor um \"passeio sonoro\" no entorno da escola, em que os alunos caminham em silêncio e anotam os sons ouvidos, o professor busca principalmente:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "desenvolver a escuta atenta e crítica do ambiente."
+        },
+        {
+          "letra": "B",
+          "texto": "treinar a leitura de notas na clave de sol."
+        },
+        {
+          "letra": "C",
+          "texto": "ensinar a afinação dos instrumentos de corda."
+        },
+        {
+          "letra": "D",
+          "texto": "medir o ruído em decibéis para multar os vizinhos."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "O passeio sonoro é uma prática de Schafer para despertar a escuta e pensar sobre a qualidade do ambiente acústico. Depois, os sons anotados podem virar matéria para criação.",
+      "aula": {
+        "titulo": "Passeio sonoro",
+        "texto": "Caminhar **em silêncio**, **ouvir**, **anotar**, **comparar** e **criar** com o que se ouviu.",
+        "exemplos": []
+      },
+      "dica": "O instrumento principal é o ouvido.",
+      "dicaBolso": "Passeio sonoro: limpar os ouvidos.",
+      "fonte": "SCHAFER, R. Murray. A afinação do mundo; O ouvido pensante.",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "O canto gregoriano, praticado na Igreja medieval, caracteriza-se por ser:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "polifônico, em italiano e acompanhado por orquestra."
+        },
+        {
+          "letra": "B",
+          "texto": "homofônico, em alemão e acompanhado por órgão."
+        },
+        {
+          "letra": "C",
+          "texto": "instrumental, dançante e baseado em compasso ternário."
+        },
+        {
+          "letra": "D",
+          "texto": "monofônico, em latim e sem acompanhamento instrumental."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "O gregoriano é uma linha melódica única, de ritmo livre, com textos litúrgicos em latim, cantado a cappella.",
+      "aula": {
+        "titulo": "Canto gregoriano",
+        "texto": "Uma só melodia (**monofonia**), **latim**, **ritmo livre**, **sem instrumentos**. Período: **Idade Média**.",
+        "exemplos": []
+      },
+      "dica": "Todos cantam a mesma linha.",
+      "dicaBolso": "Gregoriano: uma voz só, em latim.",
+      "fonte": "História da música: GROUT, Donald; PALISCA, Claude. História da Música Ocidental.",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "O baixo contínuo, o contraste entre solista e grupo e o nascimento da ópera são características do período:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Renascentista."
+        },
+        {
+          "letra": "B",
+          "texto": "Clássico."
+        },
+        {
+          "letra": "C",
+          "texto": "Barroco."
+        },
+        {
+          "letra": "D",
+          "texto": "Romântico."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "O Barroco vai, em geral, de 1600 a 1750, com Monteverdi, Vivaldi, Bach e Händel. A ópera surge na virada para o século XVII, e o baixo contínuo é sua marca.",
+      "aula": {
+        "titulo": "Música barroca",
+        "texto": "**Barroco (1600 a 1750)**: ópera, concerto, **baixo contínuo**, ornamentos. Nomes: **Vivaldi, Bach, Händel**.",
+        "exemplos": []
+      },
+      "dica": "É o tempo de Bach e Vivaldi.",
+      "dicaBolso": "Baixo contínuo: Barroco.",
+      "fonte": "História da música: GROUT, Donald; PALISCA, Claude. História da Música Ocidental.",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Associe os compositores aos períodos em que são geralmente situados e assinale a relação correta.",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Mozart: Barroco; Chopin: Classicismo; Vivaldi: Romantismo."
+        },
+        {
+          "letra": "B",
+          "texto": "Mozart: Classicismo; Chopin: Romantismo; Vivaldi: Barroco."
+        },
+        {
+          "letra": "C",
+          "texto": "Mozart: Romantismo; Chopin: Barroco; Vivaldi: Classicismo."
+        },
+        {
+          "letra": "D",
+          "texto": "Mozart: Classicismo; Chopin: Barroco; Vivaldi: Renascença."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "Vivaldi (1678 a 1741) é barroco, Mozart (1756 a 1791) é clássico e Chopin (1810 a 1849) é romântico.",
+      "aula": {
+        "titulo": "Linha do tempo",
+        "texto": "**Palestrina** (Renascença) → **Vivaldi, Bach** (Barroco) → **Haydn, Mozart** (Classicismo) → **Chopin, Schumann** (Romantismo) → **Debussy, Stravinsky** (século XX).",
+        "exemplos": []
+      },
+      "dica": "Siga a ordem do nascimento.",
+      "dicaBolso": "Vivaldi, Mozart, Chopin.",
+      "fonte": "História da música: GROUT, Donald; PALISCA, Claude. História da Música Ocidental.",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "O Romantismo musical, no século XIX, tem entre suas características:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "o equilíbrio formal, a clareza e a orquestra reduzida dos salões da corte."
+        },
+        {
+          "letra": "B",
+          "texto": "a expressão da subjetividade, o nacionalismo e a ampliação da orquestra."
+        },
+        {
+          "letra": "C",
+          "texto": "a monofonia, o ritmo livre e o uso exclusivo de textos religiosos."
+        },
+        {
+          "letra": "D",
+          "texto": "o abandono da tonalidade e o uso da série de doze sons."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O romântico valoriza o sentimento individual, a cultura nacional e orquestras maiores. O equilíbrio é clássico, a monofonia é medieval e o dodecafonismo é do século XX.",
+      "aula": {
+        "titulo": "Romantismo",
+        "texto": "Palavras-chave: **emoção**, **virtuosismo**, **nacionalismo**, **grande orquestra**, **peças curtas para piano** e **canção**.",
+        "exemplos": []
+      },
+      "dica": "O sentimento está no centro.",
+      "dicaBolso": "Romantismo: eu, nação e orquestra grande.",
+      "fonte": "História da música: GROUT, Donald; PALISCA, Claude. História da Música Ocidental.",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "O dodecafonismo, técnica de composição do século XX que usa as doze notas da escala cromática em série, sem centro tonal, foi criado por:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Claude Debussy."
+        },
+        {
+          "letra": "B",
+          "texto": "Igor Stravinsky."
+        },
+        {
+          "letra": "C",
+          "texto": "Arnold Schoenberg."
+        },
+        {
+          "letra": "D",
+          "texto": "Béla Bartók."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "Schoenberg organizou a técnica dos doze sons nos anos 1920. No Brasil, ela foi divulgada por Hans-Joachim Koellreutter, com o grupo Música Viva.",
+      "aula": {
+        "titulo": "Dodecafonismo",
+        "texto": "**Schoenberg**: série de **12 sons**, sem tônica. **Koellreutter** trouxe a técnica ao Brasil.",
+        "exemplos": []
+      },
+      "dica": "O nome vem do grego: doze sons.",
+      "dicaBolso": "Doze sons: Schoenberg.",
+      "fonte": "História da música: GROUT, Donald; PALISCA, Claude. História da Música Ocidental.",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Sobre a formação da música brasileira, é correto afirmar que:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "resulta apenas da herança portuguesa, sem influência de outros povos."
+        },
+        {
+          "letra": "B",
+          "texto": "surgiu no século XX, com o rádio, sem relação com tradições anteriores."
+        },
+        {
+          "letra": "C",
+          "texto": "manteve cada matriz isolada, sem trocas entre os diferentes povos."
+        },
+        {
+          "letra": "D",
+          "texto": "resulta do encontro, muitas vezes desigual, de matrizes indígenas, africanas e europeias."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "Cantos e maracás indígenas, ritmos e tambores africanos, e a harmonia e os instrumentos europeus se misturaram em um processo marcado pela colonização e pela escravidão.",
+      "aula": {
+        "titulo": "Três matrizes",
+        "texto": "**Indígena**: maracá, flautas, canto ritual. **Africana**: percussão, síncope, canto responsorial. **Europeia**: harmonia tonal, violão, danças de salão.",
+        "exemplos": []
+      },
+      "dica": "Pense em três origens que se misturam.",
+      "dicaBolso": "Indígena + africana + europeia.",
+      "fonte": "História da música brasileira: TINHORÃO, José Ramos. História Social da Música Popular Brasileira.",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Nas rodas de jongo, de samba e de capoeira, é comum um solista cantar um verso e o grupo responder. Essa prática, de forte herança africana, chama-se:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "canto responsorial."
+        },
+        {
+          "letra": "B",
+          "texto": "canto gregoriano."
+        },
+        {
+          "letra": "C",
+          "texto": "canto orfeônico."
+        },
+        {
+          "letra": "D",
+          "texto": "bel canto."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "No canto responsorial há pergunta e resposta entre solista e coro. É ótimo recurso para a sala de aula, pois integra a turma com pouca exigência técnica.",
+      "aula": {
+        "titulo": "Pergunta e resposta",
+        "texto": "O **solista chama**, o **coro responde**. Está no **jongo**, na **capoeira**, no **samba de roda** e em cantos de trabalho.",
+        "exemplos": []
+      },
+      "dica": "O grupo responde ao puxador.",
+      "dicaBolso": "Chamada e resposta: responsorial.",
+      "fonte": "IPHAN. Dossiês Jongo no Sudeste e Samba de Roda do Recôncavo Baiano.",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "O choro, gênero urbano surgido no Rio de Janeiro no século XIX, tem como formação instrumental característica o \"regional\", composto basicamente por:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "flauta, violões, cavaquinho e pandeiro."
+        },
+        {
+          "letra": "B",
+          "texto": "guitarra elétrica, baixo, teclado e bateria."
+        },
+        {
+          "letra": "C",
+          "texto": "sanfona, zabumba e triângulo."
+        },
+        {
+          "letra": "D",
+          "texto": "trompetes, trombones, tuba e caixa."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "O regional de choro reúne instrumento solista, violões, cavaquinho e pandeiro. Sanfona, zabumba e triângulo formam o trio de forró.",
+      "aula": {
+        "titulo": "Choro",
+        "texto": "**Choro**: Rio, século XIX; nomes como **Pixinguinha** e **Chiquinha Gonzaga**. **Forró**: sanfona, zabumba e triângulo.",
+        "exemplos": []
+      },
+      "dica": "Um dos instrumentos é bem pequeno, de quatro cordas.",
+      "dicaBolso": "Choro: flauta, violões, cavaquinho, pandeiro.",
+      "fonte": "IPHAN. Registro do Choro como Patrimônio Cultural do Brasil (2024).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "O bugio, gênero musical surgido no Rio Grande do Sul e ligado à região dos Campos de Cima da Serra, tem como característica:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "o canto a várias vozes em dialeto, trazido por imigrantes do norte da Itália."
+        },
+        {
+          "letra": "B",
+          "texto": "a execução por banda de metais, em compasso ternário, nas festas de Kerb."
+        },
+        {
+          "letra": "C",
+          "texto": "o desafio cantado em décimas, sem instrumento, nas rodas de galpão."
+        },
+        {
+          "letra": "D",
+          "texto": "a imitação do ronco do animal de mesmo nome pelo jogo de foles da gaita."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "O bugio nasceu no Estado, e o fole da gaita imita o ronco do macaco bugio. O canto em talian é da imigração italiana, e as bandas de Kerb, da alemã.",
+      "aula": {
+        "titulo": "O bugio",
+        "texto": "Muitos ritmos gaúchos vieram de fora, mas o **bugio** é tido como **criação do Rio Grande do Sul**. O **jogo de foles** faz o ronco.",
+        "exemplos": []
+      },
+      "dica": "O som do instrumento lembra um animal.",
+      "dicaBolso": "Bugio: o fole ronca.",
+      "fonte": "Cultura gaúcha: Fundação Instituto Gaúcho de Tradição e Folclore (IGTF).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Na tradição musical do Rio Grande do Sul, o instrumento conhecido como \"gaita\" corresponde:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "à gaita de boca, somente."
+        },
+        {
+          "letra": "B",
+          "texto": "à flauta de taquara."
+        },
+        {
+          "letra": "C",
+          "texto": "ao acordeão."
+        },
+        {
+          "letra": "D",
+          "texto": "ao violino rústico."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "No Estado, gaita é o nome comum do acordeão, com destaque para a gaita-ponto, de botões. Em outras regiões, ele é chamado de sanfona.",
+      "aula": {
+        "titulo": "Gaita gaúcha",
+        "texto": "**Gaita** (RS) = **acordeão** = **sanfona** (Nordeste). A **gaita-ponto** tem botões no lugar das teclas.",
+        "exemplos": []
+      },
+      "dica": "Em outras regiões, é a sanfona.",
+      "dicaBolso": "Gaita gaúcha: acordeão.",
+      "fonte": "Cultura gaúcha: Fundação Instituto Gaúcho de Tradição e Folclore (IGTF).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Vaneira, chamamé, milonga e chimarrita são exemplos de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "danças de roda exclusivas do litoral do Nordeste brasileiro."
+        },
+        {
+          "letra": "B",
+          "texto": "gêneros presentes na música regional do Rio Grande do Sul."
+        },
+        {
+          "letra": "C",
+          "texto": "cantos rituais dos povos indígenas da região amazônica."
+        },
+        {
+          "letra": "D",
+          "texto": "instrumentos de percussão usados nos blocos de carnaval."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "São gêneros e danças do repertório gaúcho. Vários têm origem ou parentesco fora do Estado: a chimarrita é açoriana, e o chamamé e a milonga ligam o RS à região do Prata.",
+      "aula": {
+        "titulo": "Gêneros gaúchos",
+        "texto": "**Chimarrita**: Açores. **Milonga e chamamé**: região do Prata. **Vaneira**: descende da habanera. **Bugio**: criação do RS.",
+        "exemplos": []
+      },
+      "dica": "São tocados nos bailes dos CTGs.",
+      "dicaBolso": "Vaneira, chamamé, milonga: Sul.",
+      "fonte": "Cultura gaúcha: Fundação Instituto Gaúcho de Tradição e Folclore (IGTF).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Em um projeto sobre as imigrações na Serra Gaúcha, o professor pretende trabalhar o cancioneiro trazido pelos imigrantes italianos. Um repertório coerente com essa proposta é:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "valsas para banda tocadas nas festas de Kerb."
+        },
+        {
+          "letra": "B",
+          "texto": "canções em talian cantadas em coro, como \"Mérica, Mérica\"."
+        },
+        {
+          "letra": "C",
+          "texto": "pontos de jongo acompanhados por tambores."
+        },
+        {
+          "letra": "D",
+          "texto": "cantos de trabalho dos seringueiros da Amazônia."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "\"Mérica, Mérica\" narra a travessia e a chegada dos imigrantes italianos e é cantada em coro nas festas da região. O Kerb é festa de origem alemã.",
+      "aula": {
+        "titulo": "Herança italiana",
+        "texto": "Canto **em coro**, em **talian**, em festas e filós. **Alemães**: corais, **bandinhas** e **Kerb**. As duas heranças marcam a Serra Gaúcha.",
+        "exemplos": []
+      },
+      "dica": "A letra fala de quem veio para a América.",
+      "dicaBolso": "Italianos: talian e \"Mérica, Mérica\".",
+      "fonte": "Cultura gaúcha: Fundação Instituto Gaúcho de Tradição e Folclore (IGTF).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Entre as contribuições da imigração alemã para a vida musical do Rio Grande do Sul, destacam-se:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "o canto em talian e os serões chamados de filós."
+        },
+        {
+          "letra": "B",
+          "texto": "as rodas de jongo e a umbigada."
+        },
+        {
+          "letra": "C",
+          "texto": "as sociedades de canto e as bandas que animam o Kerb."
+        },
+        {
+          "letra": "D",
+          "texto": "os cantos de aboio e a embolada."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "As sociedades de canto coral e as bandas ligadas ao Kerb são marcas alemãs. O filó é o serão dos imigrantes italianos, com canto, comida e conversa.",
+      "aula": {
+        "titulo": "Herança alemã",
+        "texto": "**Alemães**: sociedades de canto, corais, bandinhas e **Kerb**. **Italianos**: **filó** e canto em talian.",
+        "exemplos": []
+      },
+      "dica": "O Kerb é a festa da comunidade.",
+      "dicaBolso": "Alemães: coral, banda e Kerb.",
+      "fonte": "Cultura gaúcha: Fundação Instituto Gaúcho de Tradição e Folclore (IGTF).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "O método criado por Émile Jaques-Dalcroze, que parte do movimento corporal para desenvolver a percepção musical, é conhecido como:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "manossolfa."
+        },
+        {
+          "letra": "B",
+          "texto": "educação do talento."
+        },
+        {
+          "letra": "C",
+          "texto": "limpeza de ouvidos."
+        },
+        {
+          "letra": "D",
+          "texto": "rítmica (euritmia)."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "Dalcroze propôs vivenciar o ritmo com o corpo inteiro antes da teoria. O manossolfa é associado a Kodály, a educação do talento a Suzuki e a limpeza de ouvidos a Schafer.",
+      "aula": {
+        "titulo": "Dalcroze",
+        "texto": "**Dalcroze**: o **corpo** é o primeiro instrumento. Andar, parar, balançar e reagir à música desenvolvem a escuta.",
+        "exemplos": []
+      },
+      "dica": "O aluno aprende se movendo.",
+      "dicaBolso": "Dalcroze: corpo em movimento.",
+      "fonte": "Educação musical: MATEIRO, Teresa; ILARI, Beatriz (org.). Pedagogias em Educação Musical.",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Uma professora ensina canções folclóricas, usa o canto como base e associa cada nota a um gesto da mão. Essa prática se aproxima da proposta de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Zoltán Kodály."
+        },
+        {
+          "letra": "B",
+          "texto": "Shinichi Suzuki."
+        },
+        {
+          "letra": "C",
+          "texto": "Edgar Willems."
+        },
+        {
+          "letra": "D",
+          "texto": "John Paynter."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "Kodály valorizou a voz, o folclore nacional e o manossolfa, os sinais manuais para as alturas, dentro da leitura com dó móvel.",
+      "aula": {
+        "titulo": "Kodály",
+        "texto": "**Kodály** (Hungria): **voz**, **canção folclórica**, **manossolfa** e **dó móvel**. \"A música pertence a todos.\"",
+        "exemplos": []
+      },
+      "dica": "É o educador húngaro.",
+      "dicaBolso": "Kodály: canto, folclore e gestos.",
+      "fonte": "Educação musical: MATEIRO, Teresa; ILARI, Beatriz (org.). Pedagogias em Educação Musical.",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Instrumentos de placas, como xilofones e metalofones com barras removíveis, percussão corporal, ostinatos e escala pentatônica são recursos típicos da abordagem de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Carl Orff."
+        },
+        {
+          "letra": "B",
+          "texto": "Émile Jaques-Dalcroze."
+        },
+        {
+          "letra": "C",
+          "texto": "Shinichi Suzuki."
+        },
+        {
+          "letra": "D",
+          "texto": "Murray Schafer."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "Orff integra fala, movimento e instrumentos de fácil execução. A pentatônica permite improvisar sem choques fortes, e retirar barras do instrumento facilita o acerto.",
+      "aula": {
+        "titulo": "Orff",
+        "texto": "**Orff**: **fala + movimento + instrumento**. **Ostinato** e **pentatônica** permitem improvisar em grupo desde o começo.",
+        "exemplos": []
+      },
+      "dica": "É o autor de \"Carmina Burana\".",
+      "dicaBolso": "Orff: placas, ostinato, pentatônica.",
+      "fonte": "Educação musical: MATEIRO, Teresa; ILARI, Beatriz (org.). Pedagogias em Educação Musical.",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "O método Suzuki, também chamado de \"educação do talento\", baseia-se na ideia de que a criança aprende música:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "somente se tiver talento de nascença, identificado por testes antes dos seis anos."
+        },
+        {
+          "letra": "B",
+          "texto": "primeiro pela leitura da partitura e só depois pelo contato com o instrumento."
+        },
+        {
+          "letra": "C",
+          "texto": "por meio da criação livre, sem repertório definido e sem a presença de adultos."
+        },
+        {
+          "letra": "D",
+          "texto": "como aprende a língua materna: por escuta, imitação, repetição e apoio da família."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "Para Suzuki, talento se desenvolve com ambiente adequado. A criança ouve muito, imita e repete, com a família por perto, e a leitura vem mais tarde.",
+      "aula": {
+        "titulo": "Suzuki",
+        "texto": "**Suzuki**: aprender música como se aprende a **falar**. Escuta diária, imitação, repetição e **família presente**. Leitura **depois**.",
+        "exemplos": []
+      },
+      "dica": "Ninguém aprende a falar lendo.",
+      "dicaBolso": "Suzuki: língua materna.",
+      "fonte": "Educação musical: MATEIRO, Teresa; ILARI, Beatriz (org.). Pedagogias em Educação Musical.",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "O educador Edgar Willems relacionou os elementos da música a dimensões do ser humano. Em sua proposta, o ritmo, a melodia e a harmonia ligam-se, respectivamente:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "à vida mental, à vida social e à vida afetiva."
+        },
+        {
+          "letra": "B",
+          "texto": "à vida social, à vida fisiológica e à vida mental."
+        },
+        {
+          "letra": "C",
+          "texto": "à vida fisiológica, à vida afetiva e à vida mental."
+        },
+        {
+          "letra": "D",
+          "texto": "à vida afetiva, à vida mental e à vida fisiológica."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "Para Willems, o ritmo é corporal, a melodia toca a afetividade e a harmonia exige a inteligência. O desenvolvimento auditivo é o centro de sua proposta.",
+      "aula": {
+        "titulo": "Willems",
+        "texto": "**Ritmo → corpo**. **Melodia → afeto**. **Harmonia → mente**. Willems dá grande valor à **audição**.",
+        "exemplos": []
+      },
+      "dica": "Comece pelo corpo.",
+      "dicaBolso": "Corpo, coração, cabeça.",
+      "fonte": "Educação musical: MATEIRO, Teresa; ILARI, Beatriz (org.). Pedagogias em Educação Musical.",
+      "dificuldade": 3
+    },
+    {
+      "enunciado": "Heitor Villa-Lobos teve papel central na educação musical brasileira ao implantar, a partir da década de 1930, nas escolas públicas:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "a musicoterapia."
+        },
+        {
+          "letra": "B",
+          "texto": "o canto orfeônico."
+        },
+        {
+          "letra": "C",
+          "texto": "o ensino coletivo de violino."
+        },
+        {
+          "letra": "D",
+          "texto": "a música eletroacústica."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "Villa-Lobos dirigiu o ensino de canto orfeônico, com foco no canto coletivo, na disciplina e no civismo, no contexto do governo Vargas. O repertório aproveitava temas do folclore.",
+      "aula": {
+        "titulo": "Canto orfeônico",
+        "texto": "**Villa-Lobos**, anos **1930**: canto **coletivo** nas escolas, com **folclore**, **disciplina** e **civismo**. Marcou época, mas é criticado pelo uso político.",
+        "exemplos": []
+      },
+      "dica": "Era cantado por multidões de estudantes.",
+      "dicaBolso": "Villa-Lobos: canto orfeônico.",
+      "fonte": "História da educação musical: FONTERRADA, Marisa. De tramas e fios.",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Keith Swanwick propõe o modelo conhecido no Brasil como (T)EC(L)A. Nele, as atividades centrais da educação musical são:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "técnica, literatura e solfejo."
+        },
+        {
+          "letra": "B",
+          "texto": "execução, composição e apreciação."
+        },
+        {
+          "letra": "C",
+          "texto": "escuta, cópia e avaliação."
+        },
+        {
+          "letra": "D",
+          "texto": "teoria, canto e ditado."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "No modelo C(L)A(S)P, composição, apreciação e execução são centrais. Técnica e literatura ficam entre parênteses, porque apoiam as outras três.",
+      "aula": {
+        "titulo": "O modelo de Swanwick",
+        "texto": "**E**xecução, **C**omposição, **A**preciação: o centro. **(T)**écnica e **(L)**iteratura: apoio.",
+        "exemplos": []
+      },
+      "dica": "O que está entre parênteses é apoio.",
+      "dicaBolso": "ECA no centro, T e L de apoio.",
+      "fonte": "SWANWICK, Keith. Ensinando música musicalmente.",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "O músico alemão que se radicou no Brasil, liderou o grupo Música Viva e defendeu a improvisação e o diálogo como base do ensino musical é:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Carl Orff."
+        },
+        {
+          "letra": "B",
+          "texto": "Edgar Willems."
+        },
+        {
+          "letra": "C",
+          "texto": "Hans-Joachim Koellreutter."
+        },
+        {
+          "letra": "D",
+          "texto": "Émile Jaques-Dalcroze."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "Koellreutter chegou ao Brasil em 1937, criou o movimento Música Viva e propôs um ensino em que o professor aprende do aluno o que ensinar, com improvisação e debate.",
+      "aula": {
+        "titulo": "Koellreutter",
+        "texto": "**Koellreutter**: **improvisação**, **questionamento** e música como meio de **formação humana**. Também difundiu o dodecafonismo no Brasil.",
+        "exemplos": []
+      },
+      "dica": "O único da lista que viveu e ensinou no Brasil.",
+      "dicaBolso": "Koellreutter: improvisar e questionar.",
+      "fonte": "BRITO, Teca Alencar de. Koellreutter educador.",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "John Paynter defendeu que a sala de aula funcione como uma oficina em que os alunos exploram sons e compõem. Sua proposta valoriza, sobretudo:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "a memorização de peças do repertório clássico europeu."
+        },
+        {
+          "letra": "B",
+          "texto": "o treino técnico individual em instrumentos de orquestra."
+        },
+        {
+          "letra": "C",
+          "texto": "o ensino da teoria musical antes de qualquer prática."
+        },
+        {
+          "letra": "D",
+          "texto": "a composição e a experimentação com materiais sonoros."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "Paynter coloca a criação no centro: explorar sons, inclusive os da música contemporânea, organizar ideias e ouvir o resultado.",
+      "aula": {
+        "titulo": "Paynter e a oficina",
+        "texto": "**Paynter**: o aluno é **compositor**. A aula é **oficina**: explorar, organizar, apresentar e ouvir.",
+        "exemplos": []
+      },
+      "dica": "O aluno faz música com os sons que descobre.",
+      "dicaBolso": "Paynter: compor desde o começo.",
+      "fonte": "Educação musical: MATEIRO, Teresa; ILARI, Beatriz (org.). Pedagogias em Educação Musical.",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "A Lei nº 13.278/2016 alterou a LDB para estabelecer que são linguagens que constituem o componente curricular do ensino da arte:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "as artes visuais, a dança, a música e o teatro."
+        },
+        {
+          "letra": "B",
+          "texto": "a música, o cinema, a literatura e a dança."
+        },
+        {
+          "letra": "C",
+          "texto": "o desenho, a pintura, a música e o folclore."
+        },
+        {
+          "letra": "D",
+          "texto": "as artes visuais, a música e a educação física."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "A Lei nº 13.278/2016 deu nova redação ao art. 26, § 6º, da LDB. Antes, a Lei nº 11.769/2008 citava só a música como conteúdo obrigatório, mas não exclusivo.",
+      "aula": {
+        "titulo": "As quatro linguagens",
+        "texto": "LDB, art. 26, § 6º: **artes visuais, dança, música e teatro**. A lei deu **cinco anos** para os sistemas de ensino se adequarem.",
+        "exemplos": []
+      },
+      "dica": "São quatro linguagens.",
+      "dicaBolso": "Visuais, dança, música, teatro.",
+      "fonte": "Lei nº 13.278/2016 e Lei nº 9.394/1996, art. 26, § 6º (planalto.gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "A Lei nº 11.769/2008 representou um marco para o ensino de música por ter estabelecido, em sua redação original, que a música seria:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "conteúdo obrigatório, mas não exclusivo, do componente ensino da arte."
+        },
+        {
+          "letra": "B",
+          "texto": "disciplina autônoma, com carga horária própria de duas aulas por semana."
+        },
+        {
+          "letra": "C",
+          "texto": "atividade facultativa, oferecida no contraturno por professores voluntários."
+        },
+        {
+          "letra": "D",
+          "texto": "conteúdo exclusivo do ensino da arte, em lugar das artes visuais."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "A lei não criou disciplina separada: incluiu a música como conteúdo obrigatório dentro do ensino da arte. Em 2016, a LDB passou a citar as quatro linguagens.",
+      "aula": {
+        "titulo": "A lei de 2008",
+        "texto": "**2008**: música **obrigatória, mas não exclusiva**. **2016**: artes visuais, dança, música e teatro. Nenhuma das duas criou uma disciplina isolada.",
+        "exemplos": []
+      },
+      "dica": "Obrigatória, porém sem afastar as outras artes.",
+      "dicaBolso": "Obrigatória, não exclusiva.",
+      "fonte": "Lei nº 11.769/2008 (planalto.gov.br).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Na BNCC, a música nos anos iniciais do ensino fundamental prevê explorar fontes sonoras diversas. De acordo com a habilidade EF15AR15, isso inclui os sons:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "apenas dos instrumentos da orquestra sinfônica."
+        },
+        {
+          "letra": "B",
+          "texto": "somente da voz, em canções do repertório erudito."
+        },
+        {
+          "letra": "C",
+          "texto": "exclusivamente de programas de edição de áudio."
+        },
+        {
+          "letra": "D",
+          "texto": "do próprio corpo, da natureza e de objetos cotidianos."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "A habilidade cita palmas, voz e percussão corporal, sons da natureza e de objetos, reconhecendo elementos da música e características dos instrumentos.",
+      "aula": {
+        "titulo": "Fontes sonoras na BNCC",
+        "texto": "EF15AR15: explorar o **corpo** (palmas, voz), a **natureza** e os **objetos cotidianos**. Não é preciso ter instrumentos caros para começar.",
+        "exemplos": []
+      },
+      "dica": "Uma dessas fontes todo aluno já traz consigo.",
+      "dicaBolso": "Corpo, natureza, objetos.",
+      "fonte": "BNCC, Arte, habilidade EF15AR15 (MEC, 2018).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "A BNCC propõe que a abordagem das linguagens artísticas articule seis dimensões do conhecimento, sem hierarquia entre elas. São elas:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "técnica, história, teoria, prática, memória e avaliação."
+        },
+        {
+          "letra": "B",
+          "texto": "ritmo, melodia, harmonia, timbre, forma e textura."
+        },
+        {
+          "letra": "C",
+          "texto": "criação, crítica, estesia, expressão, fruição e reflexão."
+        },
+        {
+          "letra": "D",
+          "texto": "leitura, escrita, oralidade, escuta, análise e produção."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "As seis dimensões valem para artes visuais, dança, música e teatro. Estesia é a experiência sensível do corpo, e fruição, o prazer e a abertura diante da obra.",
+      "aula": {
+        "titulo": "Seis dimensões da Arte",
+        "texto": "**Criação, crítica, estesia, expressão, fruição, reflexão.** Não há ordem nem hierarquia: atravessam-se na prática.",
+        "exemplos": []
+      },
+      "dica": "Uma delas é a estesia.",
+      "dicaBolso": "C, C, E, E, F, R.",
+      "fonte": "Base Nacional Comum Curricular (BNCC), componente Arte, unidade temática Música (MEC, 2018).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Em uma turma com níveis muito diferentes de experiência musical, a avaliação mais coerente com os objetivos da educação básica é:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "classificatória, com nota só para quem tocar a peça final sem nenhum erro."
+        },
+        {
+          "letra": "B",
+          "texto": "processual, observando o percurso de cada aluno ao criar, executar e apreciar."
+        },
+        {
+          "letra": "C",
+          "texto": "comparativa, tomando como padrão o aluno que já estuda em conservatório."
+        },
+        {
+          "letra": "D",
+          "texto": "dispensável, pois em música não há aprendizagem que se possa observar."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "A educação básica não busca formar instrumentistas. Avalia-se o percurso, com registros, gravações e autoavaliação, a partir de critérios conhecidos pela turma.",
+      "aula": {
+        "titulo": "Avaliar em música",
+        "texto": "Use **registros** (gravação, portfólio), **critérios claros** e **autoavaliação**. Compare o aluno **com ele mesmo**.",
+        "exemplos": []
+      },
+      "dica": "Importa o quanto cada um avançou.",
+      "dicaBolso": "Avalie o percurso, não o virtuose.",
+      "fonte": "Educação musical na escola: PENNA, Maura. Música(s) e seu ensino.",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Uma turma recebe um aluno surdo. Para garantir sua participação nas aulas de música, o professor deve:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "dispensá-lo das aulas, já que a música depende da audição."
+        },
+        {
+          "letra": "B",
+          "texto": "explorar vibrações, percussão, movimento e pistas visuais junto com toda a turma."
+        },
+        {
+          "letra": "C",
+          "texto": "pedir que ele apenas segure as partituras dos colegas durante a aula."
+        },
+        {
+          "letra": "D",
+          "texto": "aumentar o volume das caixas de som ao máximo para que ele ouça."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "A pessoa surda percebe a música por vibração, ritmo corporal e visão. Dispensar o aluno é excluir. A Lei nº 13.146/2015 garante educação inclusiva em todos os níveis.",
+      "aula": {
+        "titulo": "Música e surdez",
+        "texto": "**Vibração** (tambor, piso de madeira, balão nas mãos), **movimento**, **regência visual** e **Libras** permitem ao aluno surdo fazer música com a turma.",
+        "exemplos": []
+      },
+      "dica": "O som também se sente e se vê.",
+      "dicaBolso": "Música também se sente no corpo.",
+      "fonte": "Lei nº 13.146/2015, arts. 27 e 28 (planalto.gov.br); LOURO, Viviane. Educação musical e deficiência.",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Os alunos gravam sons da escola no celular do professor e os organizam em um programa de edição de áudio, criando uma peça. Quanto ao uso da tecnologia, essa atividade:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "afasta a turma da música, que só existe com instrumentos acústicos."
+        },
+        {
+          "letra": "B",
+          "texto": "deve ser evitada, pois a BNCC proíbe recursos digitais em Arte."
+        },
+        {
+          "letra": "C",
+          "texto": "amplia as possibilidades de criação e de registro, como prevê a BNCC."
+        },
+        {
+          "letra": "D",
+          "texto": "serve apenas para o ensino médio técnico em produção musical."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "A BNCC prevê registro em áudio e audiovisual e o uso de recursos tecnológicos na criação artística. A intenção pedagógica e o papel ativo do aluno fazem a diferença.",
+      "aula": {
+        "titulo": "Tecnologia para criar",
+        "texto": "Gravar, cortar, repetir e combinar sons é **compor**. A tecnologia é **meio**, e o aluno segue no papel de **autor**.",
+        "exemplos": []
+      },
+      "dica": "Editar sons também é organizar música.",
+      "dicaBolso": "Gravar e editar também é compor.",
+      "fonte": "Base Nacional Comum Curricular (BNCC), componente Arte, unidade temática Música (MEC, 2018).",
+      "dificuldade": 1
+    }
+  ]
+}

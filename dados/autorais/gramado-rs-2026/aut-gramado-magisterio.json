@@ -1,0 +1,1018 @@
+{
+  "assunto": "aut-gramado-magisterio",
+  "nome": "Plano de Carreira do Magistério de Gramado (Lei 4.200/2023)",
+  "cargos": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16
+  ],
+  "status": "rascunho",
+  "origem": "autoral",
+  "questoes": [
+    {
+      "enunciado": "Segundo a Lei Municipal nº 4.200/2023, que trata do Plano de Carreira do Magistério de Gramado, a carreira é estruturada em:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "três classes fixas e, no máximo, cinco níveis de habilitação."
+        },
+        {
+          "letra": "B",
+          "texto": "cinco classes fixas e, no máximo, três níveis de habilitação."
+        },
+        {
+          "letra": "C",
+          "texto": "seis classes móveis e quatro níveis de habilitação."
+        },
+        {
+          "letra": "D",
+          "texto": "dez faixas de promoção, designadas de A até J."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "O art. 6º prevê três classes fixas e até cinco níveis, conforme a titulação do profissional. As classes A, B e C só guardam a posição de quem já estava na linha de promoção extinta.",
+      "aula": {
+        "titulo": "Estrutura da carreira",
+        "texto": "São **3 classes fixas** (A, B e C) e **no máximo 5 níveis**. **Nível** olha para a titulação. **Classe** é a antiga linha de promoção, já extinta.",
+        "exemplos": []
+      },
+      "dica": "O número de classes é menor que o de níveis.",
+      "dicaBolso": "3 classes fixas, até 5 níveis.",
+      "fonte": "Lei Municipal nº 4.200/2023 de Gramado, art. 6º (Câmara Municipal de Gramado).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "No Plano de Carreira do Magistério de Gramado, o elemento que corresponde à titulação e à habilitação do profissional, independentemente do local de atuação, é denominado:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "classe."
+        },
+        {
+          "letra": "B",
+          "texto": "cargo."
+        },
+        {
+          "letra": "C",
+          "texto": "padrão."
+        },
+        {
+          "letra": "D",
+          "texto": "nível."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "O art. 6º, § 2º, liga o nível à titulação e à habilitação. Classe é a linha de promoção extinta, e cargo é o lugar na organização do serviço público, com atribuições e denominação próprias.",
+      "aula": {
+        "titulo": "Cargo, nível e classe",
+        "texto": "**Cargo**: lugar no serviço público com atribuições próprias. **Nível**: titulação e habilitação. **Classe**: linha de promoção que foi extinta.",
+        "exemplos": []
+      },
+      "dica": "Pense no que muda quando o professor conclui um mestrado.",
+      "dicaBolso": "Estudou mais, subiu de nível.",
+      "fonte": "Lei Municipal nº 4.200/2023 de Gramado, art. 6º, §§ 1º a 3º (Câmara Municipal de Gramado).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Joana foi nomeada professora do quadro efetivo de Gramado em 2025, já com o título de mestre. De acordo com a Lei nº 4.200/2023, ela será enquadrada:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "no nível correspondente ao mestrado, desde a posse."
+        },
+        {
+          "letra": "B",
+          "texto": "na classe A, com progressão automática para a classe B."
+        },
+        {
+          "letra": "C",
+          "texto": "no primeiro nível, independentemente de sua formação."
+        },
+        {
+          "letra": "D",
+          "texto": "no segundo nível, por ter formação acima da exigida."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "Pelo art. 7º, parágrafo único, quem ingressa após a publicação da lei não é enquadrado em classe e começa no primeiro nível, seja qual for a formação. O mestrado poderá ser usado depois, cumpridos os requisitos.",
+      "aula": {
+        "titulo": "Ingresso na carreira",
+        "texto": "Quem entra agora: **não tem classe** e começa **no primeiro nível**, mesmo com pós, mestrado ou doutorado. A mudança de nível só pode ser pedida mais tarde.",
+        "exemplos": []
+      },
+      "dica": "O título não faz pular etapa na entrada.",
+      "dicaBolso": "Entrou agora? Nível I, sem classe.",
+      "fonte": "Lei Municipal nº 4.200/2023 de Gramado, art. 7º, parágrafo único (Câmara Municipal de Gramado).",
+      "dificuldade": 3
+    },
+    {
+      "enunciado": "Sobre a mudança do Nível I para os demais níveis, a Lei nº 4.200/2023 de Gramado estabelece que ela poderá ser requerida somente após:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "três anos de efetivo exercício e aprovação definitiva no estágio probatório, com média de 94 pontos."
+        },
+        {
+          "letra": "B",
+          "texto": "um ano de efetivo exercício e dois boletins do estágio probatório com média mínima de 70 pontos."
+        },
+        {
+          "letra": "C",
+          "texto": "dois anos de efetivo exercício e quatro boletins de desempenho com média mínima de 80 pontos."
+        },
+        {
+          "letra": "D",
+          "texto": "seis meses de efetivo exercício e um boletim do estágio probatório com média mínima de 60 pontos."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 8º, § 1º, exige 1 ano de efetivo exercício e 2 boletins concluídos do estágio probatório, com média mínima de 70. Os 94 pontos aparecem em outra regra, a da promoção por desempenho.",
+      "aula": {
+        "titulo": "Quando pedir a mudança de nível",
+        "texto": "Para sair do **Nível I**: **1 ano** de efetivo exercício + **2 boletins** do estágio probatório + média mínima de **70 pontos**.",
+        "exemplos": []
+      },
+      "dica": "Os números vão em ordem: 1, 2 e 70.",
+      "dicaBolso": "1 ano, 2 boletins, média 70.",
+      "fonte": "Lei Municipal nº 4.200/2023 de Gramado, art. 8º, § 1º (Câmara Municipal de Gramado).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "O percentual pela mudança de nível na carreira do magistério de Gramado, calculado sobre o vencimento base em que o profissional se encontra, é de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "5%"
+        },
+        {
+          "letra": "B",
+          "texto": "10%"
+        },
+        {
+          "letra": "C",
+          "texto": "20%"
+        },
+        {
+          "letra": "D",
+          "texto": "75%"
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 8º, § 3º, fixa 10% pela mudança de nível. Os 5% são da promoção por desempenho, os 75% são o limite dessa promoção e os 20% são da gratificação de unidocência.",
+      "aula": {
+        "titulo": "Percentuais da carreira",
+        "texto": "Quatro percentuais para não confundir: **10%** mudança de nível; **5%** cada promoção por desempenho; **75%** teto das promoções; **20%** unidocência.",
+        "exemplos": []
+      },
+      "dica": "É o dobro do percentual da promoção por desempenho.",
+      "dicaBolso": "Nível 10, promoção 5, teto 75, unidocência 20.",
+      "fonte": "Lei Municipal nº 4.200/2023 de Gramado, art. 8º, § 3º (Câmara Municipal de Gramado).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Na carreira do magistério de Gramado, a mudança de nível vigorará a partir:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "do primeiro dia útil do ano seguinte à conclusão do curso, sem necessidade de pedido."
+        },
+        {
+          "letra": "B",
+          "texto": "da data de conclusão do curso, com pagamento retroativo dos valores devidos."
+        },
+        {
+          "letra": "C",
+          "texto": "do mês subsequente àquele em que o interessado apresentar o certificado, mediante requerimento."
+        },
+        {
+          "letra": "D",
+          "texto": "do mês de março seguinte, junto com a revisão geral anual dos vencimentos."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "O art. 8º, § 2º, manda contar do mês seguinte à apresentação do certificado autenticado, com requerimento protocolado. Não é automático nem retroage à conclusão do curso. Março é o mês da revisão geral anual.",
+      "aula": {
+        "titulo": "Efeitos da mudança de nível",
+        "texto": "O profissional **protocola o requerimento** com o certificado. O efeito começa no **mês seguinte** ao da apresentação.",
+        "exemplos": []
+      },
+      "dica": "Depende de pedido, e o efeito vem logo depois dele.",
+      "dicaBolso": "Protocolou em maio, vale em junho.",
+      "fonte": "Lei Municipal nº 4.200/2023 de Gramado, art. 8º, § 2º (Câmara Municipal de Gramado).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Um supervisor pedagógico apresentou, na posse, o certificado de pós-graduação que lhe dava o requisito do cargo. Depois, tentou usar o mesmo certificado para progredir de nível. De acordo com a Lei nº 4.200/2023, o pedido deve ser:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "aceito, desde que ele tenha sido aprovado no estágio probatório com média acima de 70."
+        },
+        {
+          "letra": "B",
+          "texto": "aceito, pois todo título na área da Educação gera direito à mudança de nível."
+        },
+        {
+          "letra": "C",
+          "texto": "negado, pois supervisores pedagógicos não têm progressão de nível na carreira."
+        },
+        {
+          "letra": "D",
+          "texto": "negado, pois o certificado usado para o requisito do cargo não serve para a progressão."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "O art. 8º, § 4º, proíbe usar na progressão o certificado apresentado na posse para preencher o requisito do cargo. O supervisor tem níveis, sim: do P I ao P IV.",
+      "aula": {
+        "titulo": "O mesmo certificado não vale duas vezes",
+        "texto": "O título que **abriu a porta do cargo** não pode ser reaproveitado para **subir de nível**. É preciso apresentar outro.",
+        "exemplos": []
+      },
+      "dica": "Um documento, um uso.",
+      "dicaBolso": "Título da posse não faz subir de nível.",
+      "fonte": "Lei Municipal nº 4.200/2023 de Gramado, art. 8º, § 4º (Câmara Municipal de Gramado).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "A promoção por desempenho dos profissionais do magistério de Gramado ocorre a cada:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "dois anos, com avaliação permanente de desempenho."
+        },
+        {
+          "letra": "B",
+          "texto": "um ano, com avaliação da comunidade escolar."
+        },
+        {
+          "letra": "C",
+          "texto": "três anos, ao fim do estágio probatório."
+        },
+        {
+          "letra": "D",
+          "texto": "cinco anos, conforme o tempo de serviço."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "O art. 10 prevê a promoção a cada 2 anos, condicionada ao processo de avaliação permanente de desempenho, segundo critérios da Comissão Permanente de Gestão da Qualidade (CPGQ).",
+      "aula": {
+        "titulo": "Promoção por desempenho",
+        "texto": "Intervalo: **2 anos**. Quem coordena: **CPGQ**. A avaliação é anual, com levantamentos a cada seis meses.",
+        "exemplos": []
+      },
+      "dica": "É um biênio.",
+      "dicaBolso": "Promoção: de 2 em 2 anos.",
+      "fonte": "Lei Municipal nº 4.200/2023 de Gramado, art. 10 (Câmara Municipal de Gramado).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Terá direito à promoção por desempenho o profissional do magistério de Gramado que obtiver, na média das duas avaliações do período aquisitivo:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "de 94 a 100 pontos."
+        },
+        {
+          "letra": "B",
+          "texto": "de 60 a 100 pontos."
+        },
+        {
+          "letra": "C",
+          "texto": "de 70 a 100 pontos."
+        },
+        {
+          "letra": "D",
+          "texto": "de 85 a 100 pontos."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "O art. 10, parágrafo único, exige de 94 a 100 pontos na média das duas avaliações, após relatório e parecer da CPGQ. A média 70 vale para pedir a mudança de nível, durante o estágio probatório.",
+      "aula": {
+        "titulo": "Pontuação para a promoção",
+        "texto": "**94 a 100** pontos na média das **2 avaliações**, com relatório e parecer da **CPGQ**.",
+        "exemplos": []
+      },
+      "dica": "A régua é alta: passa de 90.",
+      "dicaBolso": "Promoção pede 94; mudança de nível pede 70.",
+      "fonte": "Lei Municipal nº 4.200/2023 de Gramado, art. 10, parágrafo único (Câmara Municipal de Gramado).",
+      "dificuldade": 3
+    },
+    {
+      "enunciado": "A cada promoção por desempenho, o profissional do magistério de Gramado terá direito a um percentual do vencimento básico, observado um limite total. Esse percentual e esse limite são, respectivamente:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "5% e 50%."
+        },
+        {
+          "letra": "B",
+          "texto": "10% e 75%."
+        },
+        {
+          "letra": "C",
+          "texto": "10% e 100%."
+        },
+        {
+          "letra": "D",
+          "texto": "5% e 75%."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "O art. 11 garante 5% do vencimento básico por promoção, até o máximo de 75%. O percentual de 10% é o da mudança de nível.",
+      "aula": {
+        "titulo": "Valor de cada promoção",
+        "texto": "Cada promoção vale **5%** do vencimento básico, e a soma para em **75%**.",
+        "exemplos": []
+      },
+      "dica": "Quinze promoções esgotam o limite.",
+      "dicaBolso": "5 em 5 até 75.",
+      "fonte": "Lei Municipal nº 4.200/2023 de Gramado, art. 11 (Câmara Municipal de Gramado).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Quanto à avaliação de desempenho do profissional do magistério de Gramado, assinale a afirmativa correta.",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "É bienal e realizada somente pelo diretor da unidade escolar em que o servidor atua."
+        },
+        {
+          "letra": "B",
+          "texto": "É semestral e realizada pelos pais dos alunos, por meio do Conselho Escolar."
+        },
+        {
+          "letra": "C",
+          "texto": "É anual e paritária, feita pelas chefias e pelo próprio servidor, em autoavaliação."
+        },
+        {
+          "letra": "D",
+          "texto": "É trienal e sigilosa, conduzida por empresa externa contratada pelo Município."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "O art. 12, § 1º, prevê avaliação anual, com levantamentos a cada seis meses, feita de forma paritária: chefia imediata, chefia mediata e autoavaliação do servidor estável, sob coordenação da CPGQ.",
+      "aula": {
+        "titulo": "Como funciona a avaliação",
+        "texto": "A avaliação é **anual**, com levantamentos **a cada seis meses**, e **paritária**: chefias + autoavaliação. A **CPGQ** coordena.",
+        "exemplos": []
+      },
+      "dica": "O servidor também participa da própria nota.",
+      "dicaBolso": "Avaliação anual, chefia e servidor juntos.",
+      "fonte": "Lei Municipal nº 4.200/2023 de Gramado, art. 12, § 1º (Câmara Municipal de Gramado).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Um professor de Ensino Fundamental e uma professora de Educação Infantil, ambos do quadro efetivo de Gramado, cumprem jornada semanal, respectivamente, de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "20 e 40 horas."
+        },
+        {
+          "letra": "B",
+          "texto": "25 e 32 horas."
+        },
+        {
+          "letra": "C",
+          "texto": "25 e 40 horas."
+        },
+        {
+          "letra": "D",
+          "texto": "32 e 25 horas."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 15 fixa 25 horas para o professor do Ensino Fundamental e 32 horas para o de Educação Infantil. Supervisor, orientador, professor de AEE e psicopedagogo cumprem 40 horas.",
+      "aula": {
+        "titulo": "Jornadas do magistério",
+        "texto": "**25 h**: Ensino Fundamental. **32 h**: Educação Infantil. **40 h**: supervisor, orientador, AEE e psicopedagogo.",
+        "exemplos": []
+      },
+      "dica": "A Educação Infantil tem a jornada do meio.",
+      "dicaBolso": "25, 32, 40.",
+      "fonte": "Lei Municipal nº 4.200/2023 de Gramado, art. 15 (Câmara Municipal de Gramado).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "De acordo com o Plano de Carreira do Magistério de Gramado, cumprem jornada de 40 horas semanais os titulares dos cargos de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Professor de Educação Infantil, Professor de AEE, Supervisor e Orientador Educacional."
+        },
+        {
+          "letra": "B",
+          "texto": "Supervisor Pedagógico, Orientador Educacional, Professor de AEE e Psicopedagogo."
+        },
+        {
+          "letra": "C",
+          "texto": "Professor de Ensino Fundamental, Psicopedagogo, Supervisor e Orientador Educacional."
+        },
+        {
+          "letra": "D",
+          "texto": "Professor de Educação Infantil, Professor de Ensino Fundamental e Psicopedagogo."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 15 reserva as 40 horas aos quatro cargos de apoio pedagógico e de atendimento especializado. O professor de Educação Infantil tem 32 horas e o de Ensino Fundamental, 25.",
+      "aula": {
+        "titulo": "Quem trabalha 40 horas",
+        "texto": "Os quatro cargos de **40 horas** são: **supervisor, orientador, AEE e psicopedagogo**. Os professores regentes têm jornadas menores.",
+        "exemplos": []
+      },
+      "dica": "Procure a lista sem professor regente de turma.",
+      "dicaBolso": "Apoio e AEE: 40 horas.",
+      "fonte": "Lei Municipal nº 4.200/2023 de Gramado, art. 15 (Câmara Municipal de Gramado).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "A jornada dos profissionais do magistério de Gramado inclui horas destinadas à preparação e à avaliação do trabalho didático, às reuniões pedagógicas e ao aperfeiçoamento. Essas horas atividades correspondem a, no mínimo:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "1/4 da carga horária semanal."
+        },
+        {
+          "letra": "B",
+          "texto": "1/5 da carga horária semanal."
+        },
+        {
+          "letra": "C",
+          "texto": "1/3 da carga horária semanal."
+        },
+        {
+          "letra": "D",
+          "texto": "1/2 da carga horária semanal."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "O art. 15, § 1º, garante no mínimo 1/3 da carga horária para a hora atividade. Os outros 2/3 são de trabalho direto com os educandos, como diz o art. 5º, II.",
+      "aula": {
+        "titulo": "Hora atividade",
+        "texto": "**2/3** com os alunos e **1/3** de **hora atividade**: planejar, avaliar, reunir, atender famílias e estudar.",
+        "exemplos": []
+      },
+      "dica": "O restante, com alunos, são dois terços.",
+      "dicaBolso": "Um terço para planejar.",
+      "fonte": "Lei Municipal nº 4.200/2023 de Gramado, arts. 5º, II, e 15, § 1º (Câmara Municipal de Gramado).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "O titular de cargo do magistério de Gramado poderá assumir carga horária em regime suplementar ou complementar (desdobramento), desde que não exceda a:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "44 horas semanais de trabalho."
+        },
+        {
+          "letra": "B",
+          "texto": "50 horas semanais de trabalho."
+        },
+        {
+          "letra": "C",
+          "texto": "60 horas semanais de trabalho."
+        },
+        {
+          "letra": "D",
+          "texto": "40 horas semanais de trabalho."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "O art. 16 limita o desdobramento a 40 horas semanais. Ele serve, por exemplo, para substituir um colega em impedimento legal, respeitado o banco de concursados.",
+      "aula": {
+        "titulo": "Desdobramento",
+        "texto": "O professor pode ampliar a jornada em regime **suplementar** (substituição) ou **complementar** (necessidade de ensino), até **40 horas** por semana.",
+        "exemplos": []
+      },
+      "dica": "É a mesma jornada do supervisor.",
+      "dicaBolso": "Desdobrou? No máximo 40.",
+      "fonte": "Lei Municipal nº 4.200/2023 de Gramado, art. 16 (Câmara Municipal de Gramado).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Para substituir temporariamente um profissional do magistério em seus impedimentos legais, a Lei nº 4.200/2023 de Gramado prevê a convocação para desdobramento em regime:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "suplementar."
+        },
+        {
+          "letra": "B",
+          "texto": "complementar."
+        },
+        {
+          "letra": "C",
+          "texto": "de plantão."
+        },
+        {
+          "letra": "D",
+          "texto": "de sobreaviso."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "O art. 16, § 1º, I, usa o regime suplementar para a substituição temporária. O complementar, do inciso II, atende à necessidade de ensino em função docente.",
+      "aula": {
+        "titulo": "Suplementar ou complementar",
+        "texto": "**Suplementar** supre a falta de alguém: substituição. **Complementar** completa a rede quando falta professor para a função docente.",
+        "exemplos": []
+      },
+      "dica": "Pense em quem supre a ausência do colega.",
+      "dicaBolso": "Suplementar supre; complementar completa.",
+      "fonte": "Lei Municipal nº 4.200/2023 de Gramado, art. 16, § 1º, I e II (Câmara Municipal de Gramado).",
+      "dificuldade": 3
+    },
+    {
+      "enunciado": "A Lei nº 4.200/2023 de Gramado garante aos profissionais do magistério a aplicação da Revisão Geral Anual no mês de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "março."
+        },
+        {
+          "letra": "B",
+          "texto": "janeiro."
+        },
+        {
+          "letra": "C",
+          "texto": "maio."
+        },
+        {
+          "letra": "D",
+          "texto": "outubro."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "O art. 18 fixa o mês de março de cada ano, nos termos do art. 37, X, da Constituição Federal. Se o vencimento ficar abaixo do piso nacional, será adequado a ele como complementação.",
+      "aula": {
+        "titulo": "Revisão anual e piso",
+        "texto": "A revisão geral sai em **março**. Se o vencimento não alcançar o **piso nacional** (Lei nº 11.738/2008), o Município complementa.",
+        "exemplos": []
+      },
+      "dica": "É no primeiro trimestre, mas não na virada do ano.",
+      "dicaBolso": "Março: mês da revisão.",
+      "fonte": "Lei Municipal nº 4.200/2023 de Gramado, art. 18 (Câmara Municipal de Gramado).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Quanto às férias do titular de cargo da carreira do magistério de Gramado, assinale a afirmativa correta.",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "São de 30 dias por ano, divididos em três períodos de dez dias definidos pela direção da escola."
+        },
+        {
+          "letra": "B",
+          "texto": "São de 60 dias por ano, todos no mês de janeiro e no mês de julho, sem fracionamento."
+        },
+        {
+          "letra": "C",
+          "texto": "São de 45 dias por ano, vedada a concessão durante os recessos previstos no calendário escolar."
+        },
+        {
+          "letra": "D",
+          "texto": "São de 45 dias por ano, com no mínimo 30 consecutivos entre janeiro e fevereiro para quem atua em escola."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "O art. 20 garante 45 dias. Quem está em unidade escolar tem férias coletivas de no mínimo 30 dias seguidos em janeiro e/ou fevereiro, e o saldo sai conforme a escola. Os 30 dias anuais são a regra do quadro geral.",
+      "aula": {
+        "titulo": "Férias do magistério",
+        "texto": "**45 dias** por ano; em escola, **30 seguidos** em janeiro e/ou fevereiro. Quem está na docência ainda tem **15 dias** de recesso.",
+        "exemplos": []
+      },
+      "dica": "O magistério tem 15 dias a mais que o quadro geral.",
+      "dicaBolso": "Magistério 45, quadro geral 30.",
+      "fonte": "Lei Municipal nº 4.200/2023 de Gramado, art. 20 e § 1º (Câmara Municipal de Gramado).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Além das férias, os profissionais do magistério de Gramado em exercício da docência nas instituições de ensino têm direito a descanso anual referente ao recesso escolar, conforme o calendário, de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "10 dias."
+        },
+        {
+          "letra": "B",
+          "texto": "20 dias."
+        },
+        {
+          "letra": "C",
+          "texto": "15 dias."
+        },
+        {
+          "letra": "D",
+          "texto": "30 dias."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "O art. 20, § 4º, acrescenta quinze dias anuais de recesso aos 45 de férias. Quem está em área administrativa com cargo em comissão ou função gratificada não goza desse recesso.",
+      "aula": {
+        "titulo": "Recesso escolar",
+        "texto": "Docência: **45 dias de férias + 15 de recesso**. Em área administrativa com CC ou FG: só os 45 dias.",
+        "exemplos": []
+      },
+      "dica": "Somando com as férias, chega a 60.",
+      "dicaBolso": "45 + 15 na escola.",
+      "fonte": "Lei Municipal nº 4.200/2023 de Gramado, art. 20, §§ 3º e 4º (Câmara Municipal de Gramado).",
+      "dificuldade": 3
+    },
+    {
+      "enunciado": "Cedência, segundo a Lei nº 4.200/2023 de Gramado, é o ato pelo qual o titular de cargo da carreira do magistério:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "troca de unidade escolar dentro da rede municipal, a pedido ou por necessidade do ensino."
+        },
+        {
+          "letra": "B",
+          "texto": "é colocado à disposição de entidade ou órgão não integrante do Sistema Municipal de Ensino."
+        },
+        {
+          "letra": "C",
+          "texto": "afasta-se sem remuneração para tratar de assuntos de interesse particular, por prazo certo."
+        },
+        {
+          "letra": "D",
+          "texto": "passa a exercer a função de diretor ou de vice-diretor em outra escola da rede municipal."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 21 define cedência como colocar o servidor à disposição de entidade ou órgão público de fora do Sistema Municipal de Ensino. Trocar de escola na rede é alteração de designação.",
+      "aula": {
+        "titulo": "Cedência",
+        "texto": "**Cedência**: vai trabalhar em órgão **de fora** do Sistema Municipal de Ensino. **Alteração de designação**: muda de escola **dentro** da rede.",
+        "exemplos": []
+      },
+      "dica": "O servidor sai do sistema de ensino.",
+      "dicaBolso": "Cedido = emprestado para fora.",
+      "fonte": "Lei Municipal nº 4.200/2023 de Gramado, art. 21 (Câmara Municipal de Gramado).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "As funções de Diretor e de Vice-Diretor das escolas municipais de Gramado são:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "cargos efetivos providos por concurso público específico de provas e títulos para gestão escolar."
+        },
+        {
+          "letra": "B",
+          "texto": "funções gratificadas ocupadas por profissionais do magistério, designados pelo Prefeito mediante lista tríplice."
+        },
+        {
+          "letra": "C",
+          "texto": "cargos em comissão ocupados por qualquer pessoa com curso superior, de livre escolha do Secretário."
+        },
+        {
+          "letra": "D",
+          "texto": "funções honoríficas sem gratificação, exercidas em rodízio anual entre os professores da escola."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 22 trata as funções como gratificadas (FG), exercidas por profissionais do magistério e designadas pelo chefe do Executivo a partir de lista tríplice. O art. 6º, § 8º, exige ainda processo democrático e critérios técnicos.",
+      "aula": {
+        "titulo": "Direção de escola",
+        "texto": "Direção e vice-direção são **funções gratificadas (FG)**. Caminho: **processo democrático + critérios técnicos → lista tríplice → designação pelo Prefeito**.",
+        "exemplos": []
+      },
+      "dica": "Não há concurso para diretor.",
+      "dicaBolso": "Diretor: FG, lista tríplice, Prefeito.",
+      "fonte": "Lei Municipal nº 4.200/2023 de Gramado, arts. 6º, § 8º, e 22 (Câmara Municipal de Gramado).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Os diretores das escolas municipais de Gramado são classificados, para fins de gratificação, segundo:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "o tempo de serviço no cargo."
+        },
+        {
+          "letra": "B",
+          "texto": "a nota da escola no Ideb."
+        },
+        {
+          "letra": "C",
+          "texto": "o número de alunos matriculados."
+        },
+        {
+          "letra": "D",
+          "texto": "a titulação do diretor."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "O art. 23, I, classifica os diretores pelo número de alunos matriculados. A exceção são os diretores de escolas rurais e de educação especial, com regra própria.",
+      "aula": {
+        "titulo": "Classificação dos diretores",
+        "texto": "A gratificação varia com o **tamanho da escola**, medido pelos **alunos matriculados**. **Escola rural** tem valor fixo, sem essa classificação.",
+        "exemplos": []
+      },
+      "dica": "Tem a ver com o porte da escola.",
+      "dicaBolso": "Mais alunos, maior a FG.",
+      "fonte": "Lei Municipal nº 4.200/2023 de Gramado, art. 23, I (Câmara Municipal de Gramado).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "A gratificação de unidocência prevista na Lei nº 4.200/2023 de Gramado é devida ao profissional que:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "atende sozinho a turma de Educação Infantil em escola da área central do Município."
+        },
+        {
+          "letra": "B",
+          "texto": "exerce a direção de escola rural com classes multisseriadas do Ensino Fundamental."
+        },
+        {
+          "letra": "C",
+          "texto": "leciona dois componentes curriculares nos anos finais do Ensino Fundamental."
+        },
+        {
+          "letra": "D",
+          "texto": "atua em escola municipal da zona rural, na docência de classes multisseriadas do Ensino Fundamental."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "O art. 25 exige as três condições: docência, escola na zona rural e classe multisseriada do Ensino Fundamental. O parágrafo único exclui expressamente quem está na direção.",
+      "aula": {
+        "titulo": "Gratificação de unidocência",
+        "texto": "**Quem recebe**: docente de **classe multisseriada**, na **zona rural**, no Ensino Fundamental. **Quanto**: **20%** do vencimento. **Quem não recebe**: diretor.",
+        "exemplos": []
+      },
+      "dica": "Um só professor com várias séries na mesma sala.",
+      "dicaBolso": "Rural + multisseriada + docência = 20%.",
+      "fonte": "Lei Municipal nº 4.200/2023 de Gramado, art. 25 (Câmara Municipal de Gramado).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "O percentual da gratificação de unidocência, calculado sobre o vencimento do cargo do profissional do magistério de Gramado, é de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "20%"
+        },
+        {
+          "letra": "B",
+          "texto": "10%"
+        },
+        {
+          "letra": "C",
+          "texto": "15%"
+        },
+        {
+          "letra": "D",
+          "texto": "40%"
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "O art. 25 fixa 20% sobre o vencimento do cargo. O percentual de 40% aparece em outra regra: a função gratificada do vice-diretor corresponde a 40% da do diretor.",
+      "aula": {
+        "titulo": "Unidocência: valor",
+        "texto": "Unidocência: **20%** do vencimento. Não confunda com os **40%** da FG do vice-diretor em relação à do diretor.",
+        "exemplos": []
+      },
+      "dica": "É o dobro do percentual da mudança de nível.",
+      "dicaBolso": "Unidocência vale 20%.",
+      "fonte": "Lei Municipal nº 4.200/2023 de Gramado, arts. 24, § 1º, e 25 (Câmara Municipal de Gramado).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Após a alteração feita pela Lei nº 4.470/2025, o recrutamento para os cargos de Profissional do Magistério de Gramado se faz mediante concurso público que compreende:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "provas, títulos e avaliação psicológica, esta de caráter eliminatório."
+        },
+        {
+          "letra": "B",
+          "texto": "provas, títulos e avaliação psicológica, esta de caráter classificatório."
+        },
+        {
+          "letra": "C",
+          "texto": "provas e títulos, dispensada qualquer avaliação psicológica."
+        },
+        {
+          "letra": "D",
+          "texto": "provas, entrevista e aula prática, todas de caráter eliminatório."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "A Lei nº 4.470/2025 mudou o art. 26 e incluiu a avaliação psicológica, de caráter eliminatório. Antes, a lei falava só em provas e títulos.",
+      "aula": {
+        "titulo": "Concurso do magistério",
+        "texto": "Desde a **Lei nº 4.470/2025**, são três partes: **provas, títulos e avaliação psicológica**. A psicológica **elimina**, não dá pontos.",
+        "exemplos": []
+      },
+      "dica": "A avaliação psicológica não soma nota.",
+      "dicaBolso": "Psicológica: elimina, não classifica.",
+      "fonte": "Lei Municipal nº 4.200/2023 de Gramado, art. 26, com a redação da Lei nº 4.470/2025 (Câmara Municipal de Gramado).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Havendo mais de um profissional do magistério interessado na mesma vaga aberta, a Lei nº 4.200/2023 de Gramado dá preferência na mudança de designação ao professor que tiver:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "a maior idade entre os interessados na vaga."
+        },
+        {
+          "letra": "B",
+          "texto": "o maior tempo de serviço no magistério público em geral."
+        },
+        {
+          "letra": "C",
+          "texto": "a residência mais próxima da escola onde há vaga."
+        },
+        {
+          "letra": "D",
+          "texto": "o melhor desempenho na avaliação do último biênio da CPGQ."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "O art. 26, § 4º, usa primeiro a avaliação do último biênio da CPGQ. O tempo na rede municipal de Gramado é o primeiro desempate, e o tempo no magistério público em geral é o segundo.",
+      "aula": {
+        "titulo": "Disputa por vaga na rede",
+        "texto": "Ordem: **1)** melhor desempenho no último biênio da CPGQ; **2)** desempate: tempo no magistério **da rede de Gramado**; **3)** tempo no magistério público em geral.",
+        "exemplos": []
+      },
+      "dica": "Mérito vem antes de tempo.",
+      "dicaBolso": "Desempenho, tempo na rede, tempo geral.",
+      "fonte": "Lei Municipal nº 4.200/2023 de Gramado, art. 26, § 4º (Câmara Municipal de Gramado).",
+      "dificuldade": 3
+    },
+    {
+      "enunciado": "Analise as afirmativas sobre as funções gratificadas (FG) no magistério de Gramado, conforme a Lei nº 4.200/2023.\n\nI. São de livre nomeação e exoneração.\n\nII. São privativas de servidores efetivos.\n\nIII. O valor recebido é incorporado à remuneração quando o servidor deixa a função.\n\nEstá correto o que se afirma em",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "I e III, apenas."
+        },
+        {
+          "letra": "B",
+          "texto": "II e III, apenas."
+        },
+        {
+          "letra": "C",
+          "texto": "I e II, apenas."
+        },
+        {
+          "letra": "D",
+          "texto": "I, II e III."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "O art. 32, § 2º, diz que as FG são de livre nomeação e exoneração e privativas de efetivos. A terceira é falsa: o § 7º manda o servidor voltar à remuneração do cargo de origem e veda qualquer incorporação.",
+      "aula": {
+        "titulo": "Função gratificada",
+        "texto": "FG: **livre nomeação e exoneração**, só para **efetivos**. Saiu da função, **perde o valor**: não há incorporação.",
+        "exemplos": []
+      },
+      "dica": "O que se ganha com a função fica com a função.",
+      "dicaBolso": "FG não incorpora.",
+      "fonte": "Lei Municipal nº 4.200/2023 de Gramado, art. 32, §§ 2º e 7º (Câmara Municipal de Gramado).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Sobre a aplicação do Regime Jurídico Único aos profissionais do magistério de Gramado, a Lei nº 4.200/2023 dispõe que:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "não se aplica, pois a categoria segue somente o seu plano de carreira."
+        },
+        {
+          "letra": "B",
+          "texto": "é o mesmo dos demais servidores, observadas as disposições específicas da categoria."
+        },
+        {
+          "letra": "C",
+          "texto": "aplica-se apenas aos profissionais que exercem função de direção."
+        },
+        {
+          "letra": "D",
+          "texto": "foi substituído pela CLT para os professores nomeados após 2023."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 2º mantém para o magistério o mesmo regime jurídico dos demais servidores, com as regras próprias do plano. Por isso, o edital cobra as duas leis: a 2.912/2011 e a 4.200/2023.",
+      "aula": {
+        "titulo": "Regime jurídico do magistério",
+        "texto": "Vale o **Regime Jurídico Único (Lei nº 2.912/2011)** para todos. A **Lei nº 4.200/2023** traz o que é específico do magistério.",
+        "exemplos": []
+      },
+      "dica": "As duas leis andam juntas.",
+      "dicaBolso": "Regra geral 2.912; regra própria 4.200.",
+      "fonte": "Lei Municipal nº 4.200/2023 de Gramado, art. 2º (Câmara Municipal de Gramado).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Conforme a Lei nº 4.200/2023, incluem-se entre as funções de magistério, além da docência, as atividades de suporte técnico pedagógico direto à docência. NÃO se enquadra nessas funções:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "a direção de escola da rede municipal."
+        },
+        {
+          "letra": "B",
+          "texto": "a condução do transporte escolar municipal."
+        },
+        {
+          "letra": "C",
+          "texto": "a supervisão pedagógica nas escolas."
+        },
+        {
+          "letra": "D",
+          "texto": "a orientação educacional dos alunos."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 3º, IV, cita direção, vice-direção, AEE, supervisão pedagógica, orientação educacional e psicopedagogia. O transporte escolar é atividade de apoio, feita por servidores do quadro geral.",
+      "aula": {
+        "titulo": "Funções de magistério",
+        "texto": "**Docência** + **suporte pedagógico**: direção, vice-direção, AEE, supervisão, orientação e psicopedagogia.",
+        "exemplos": []
+      },
+      "dica": "Qual delas não é trabalho pedagógico?",
+      "dicaBolso": "Magistério: ensinar e dar suporte pedagógico.",
+      "fonte": "Lei Municipal nº 4.200/2023 de Gramado, art. 3º, IV (Câmara Municipal de Gramado).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "A Lei nº 4.482/2025 incluiu regras sobre mudanças nos requisitos de provimento dos cargos do magistério de Gramado. De acordo com elas, novas exigências de escolaridade ou habilitação:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "aplicam-se a todos os servidores, que têm dois anos para se adequar, sob pena de exoneração."
+        },
+        {
+          "letra": "B",
+          "texto": "aplicam-se apenas aos servidores em estágio probatório na data de publicação da nova lei."
+        },
+        {
+          "letra": "C",
+          "texto": "aplicam-se só aos concursos seguintes e aos novos provimentos, sem atingir quem já está no cargo."
+        },
+        {
+          "letra": "D",
+          "texto": "aplicam-se aos servidores estáveis somente quando pedirem promoção por desempenho."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "O art. 35, §§ 1º e 2º, protege quem já foi investido: a exigência nova vale para concursos subsequentes, pelo princípio da irretroatividade. É proibido cobrar nova titulação para manter o cargo.",
+      "aula": {
+        "titulo": "Requisito novo não retroage",
+        "texto": "Mudou o requisito? Vale **daqui para a frente**: concursos e provimentos novos. Quem já é efetivo tem **direito adquirido** a permanecer na carreira.",
+        "exemplos": []
+      },
+      "dica": "Pense no princípio da irretroatividade.",
+      "dicaBolso": "Regra nova, concurso novo.",
+      "fonte": "Lei Municipal nº 4.200/2023 de Gramado, art. 35, §§ 1º e 2º, incluídos pela Lei nº 4.482/2025 (Câmara Municipal de Gramado).",
+      "dificuldade": 3
+    },
+    {
+      "enunciado": "De acordo com a Lei nº 4.200/2023, na redação vigente, o supervisor pedagógico de Gramado exerce a supervisão no processo didático em seu tríplice aspecto, que compreende:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "ensino, pesquisa e extensão."
+        },
+        {
+          "letra": "B",
+          "texto": "matrícula, frequência e rendimento."
+        },
+        {
+          "letra": "C",
+          "texto": "orientação, disciplina e recreação."
+        },
+        {
+          "letra": "D",
+          "texto": "planejamento, acompanhamento e avaliação."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "O art. 4º, III, descreve o tríplice aspecto do processo didático: planejamento, acompanhamento e avaliação. Ensino, pesquisa e extensão formam o tripé das universidades.",
+      "aula": {
+        "titulo": "O papel do supervisor",
+        "texto": "O **supervisor** cuida do processo didático: **planejar, acompanhar e avaliar**. O **orientador** cuida da formação geral do aluno: orientar, aconselhar e encaminhar.",
+        "exemplos": []
+      },
+      "dica": "É a sequência natural do trabalho do professor.",
+      "dicaBolso": "Supervisor: planeja, acompanha, avalia.",
+      "fonte": "Lei Municipal nº 4.200/2023 de Gramado, art. 4º, III (Câmara Municipal de Gramado).",
+      "dificuldade": 1
+    }
+  ]
+}

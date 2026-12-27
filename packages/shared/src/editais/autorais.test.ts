@@ -5,7 +5,7 @@ import { fileURLToPath } from 'node:url';
 import { describe, expect, it } from 'vitest';
 import { BIBLIOTECA } from './biblioteca.js';
 import { EDITAIS } from './index.js';
-import { arquivoAutoralDo } from './pacote.js';
+import { arquivoAutoralDo, QuestaoAutoralArquivo } from './pacote.js';
 
 const DADOS = fileURLToPath(new URL('../../../../dados/autorais/', import.meta.url));
 const comPasta = EDITAIS.filter((p) => existsSync(join(DADOS, p.slug)));
@@ -33,7 +33,29 @@ describe.each(comPasta.map((p) => [p.slug, p] as const))('autorais de %s (D82)',
     expect(f).toBe(`${a.assunto}.json`);
     if (a.cargos !== 'todos') for (const c of a.cargos) expect(codigos, f).toContain(c);
     expect(new Set(a.questoes.map((q) => q.enunciado)).size).toBe(a.questoes.length);
+    // Uma prova só tem um número de alternativas: 4 ou 5 no arquivo inteiro.
+    expect(new Set(a.questoes.map((q) => q.alternativas.length)).size).toBe(1);
     for (const q of a.questoes)
-      expect(new Set(q.alternativas.map((x) => x.texto)).size, q.enunciado).toBe(5);
+      expect(new Set(q.alternativas.map((x) => x.texto)).size, q.enunciado).toBe(
+        q.alternativas.length,
+      );
+  });
+});
+
+describe('alternativas da questão autoral', () => {
+  const questao = (n: number, gabarito: string) => ({
+    enunciado: 'Enunciado',
+    alternativas: ['um', 'dois', 'três', 'quatro', 'cinco', 'seis'].slice(0, n),
+    gabarito,
+    explicacao: 'Explicação',
+    fonte: 'Lei',
+  });
+
+  it('aceita 4 ou 5, com o gabarito entre elas', () => {
+    expect(QuestaoAutoralArquivo.safeParse(questao(4, 'D')).success).toBe(true);
+    expect(QuestaoAutoralArquivo.safeParse(questao(5, 'E')).success).toBe(true);
+    expect(QuestaoAutoralArquivo.safeParse(questao(4, 'E')).success).toBe(false);
+    expect(QuestaoAutoralArquivo.safeParse(questao(3, 'A')).success).toBe(false);
+    expect(QuestaoAutoralArquivo.safeParse(questao(6, 'A')).success).toBe(false);
   });
 });

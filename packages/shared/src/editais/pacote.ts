@@ -201,31 +201,40 @@ export function areasDoAssuntoAutoralNo(p: PacoteEdital, a: AssuntoAutoral): Are
 const LETRAS_ALT = ['A', 'B', 'C', 'D', 'E'] as const;
 const texto = z.string().trim().min(1);
 
-/** Questão de um arquivo autoral. As alternativas vêm como 5 textos ou como {letra, texto}. */
-export const QuestaoAutoralArquivo = z.object({
-  enunciado: texto,
-  textoApoio: texto.nullable().optional(),
-  alternativas: z
-    .union([
-      z.array(Alternativa).length(5),
-      z
-        .array(texto)
-        .length(5)
-        .transform((l) => l.map((t, i) => ({ letra: LETRAS_ALT[i]!, texto: t }))),
-    ])
-    .refine(
-      (l) => l.map((a) => a.letra).join('') === 'ABCDE',
-      'As alternativas devem ser A, B, C, D e E, em ordem.',
-    ),
-  gabarito: ZLetra,
-  explicacao: texto,
-  aula: AulaQuestao.nullable().optional(),
-  /** Lei e artigo de onde saiu a questão. Nunca uma prova real. */
-  fonte: texto,
-  dica: texto.nullable().optional(),
-  dicaBolso: texto.nullable().optional(),
-  dificuldade: z.union([z.literal(1), z.literal(2), z.literal(3)]).optional(),
-});
+/**
+ * Questão de um arquivo autoral. As alternativas vêm como textos ou como {letra, texto}: 5, ou 4
+ * (A a D) quando a banca do concurso cobra assim, como a Consulplan.
+ */
+export const QuestaoAutoralArquivo = z
+  .object({
+    enunciado: texto,
+    textoApoio: texto.nullable().optional(),
+    alternativas: z
+      .union([
+        z.array(Alternativa).min(4).max(5),
+        z
+          .array(texto)
+          .min(4)
+          .max(5)
+          .transform((l) => l.map((t, i) => ({ letra: LETRAS_ALT[i]!, texto: t }))),
+      ])
+      .refine(
+        (l) => l.every((a, i) => a.letra === LETRAS_ALT[i]),
+        'As alternativas devem ser A, B, C, D (e E, se houver), em ordem.',
+      ),
+    gabarito: ZLetra,
+    explicacao: texto,
+    aula: AulaQuestao.nullable().optional(),
+    /** Lei e artigo de onde saiu a questão. Nunca uma prova real. */
+    fonte: texto,
+    dica: texto.nullable().optional(),
+    dicaBolso: texto.nullable().optional(),
+    dificuldade: z.union([z.literal(1), z.literal(2), z.literal(3)]).optional(),
+  })
+  .refine((q) => q.alternativas.some((a) => a.letra === q.gabarito), {
+    path: ['gabarito'],
+    message: 'O gabarito não está entre as alternativas.',
+  });
 export type QuestaoAutoralArquivo = z.output<typeof QuestaoAutoralArquivo>;
 
 /** Arquivo `dados/autorais/<concurso>/<assunto>.json` de um concurso. */
