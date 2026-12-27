@@ -59,13 +59,18 @@ describe('EditalPublico (D77)', () => {
     expect(e.aviso?.titulo).toBe('Prova suspensa pela Justiça');
     expect(e.inscricoes?.fim).toBe('2026-12-23');
     expect(e.cronograma.every((x) => x.inicio < '2027-01-01')).toBe(true);
-    expect(vendaAberta({ venda: 'vendendo', dataProva: m.dataProva }, new Date('2027-03-01'))).toBe(true);
+    expect(vendaAberta({ venda: 'vendendo', dataProva: m.dataProva }, new Date('2027-03-01'))).toBe(
+      true,
+    );
   });
 
-  it('D94: todo concurso tem de 1 a 2 páginas de inscrição, específicas e em https', () => {
+  it('D94: todo concurso tem de 1 a 2 páginas de inscrição (uma por edital em Campina Grande), específicas e em https', () => {
     for (const p of EDITAIS) {
       const links = linksDeInscricao(p.edital!);
-      expect([1, 2], p.slug).toContain(links.length);
+      // Campina Grande: geral, Guarda e Trânsito são três editais, cada um com a sua página de inscrição.
+      const maximo = p.slug === 'campina-grande-pb-2026' ? 3 : 2;
+      expect(links.length, p.slug).toBeGreaterThanOrEqual(1);
+      expect(links.length, p.slug).toBeLessThanOrEqual(maximo);
       for (const { url } of links) expect(url, p.slug).toMatch(/^https:\/\//);
     }
   });
