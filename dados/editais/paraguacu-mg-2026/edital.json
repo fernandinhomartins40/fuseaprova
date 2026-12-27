@@ -1,0 +1,894 @@
+{
+ "slug": "paraguacu-mg-2026",
+ "pasta": "paraguacu2026",
+ "constante": "PARAGUACU",
+ "municipio": "Paraguaçu",
+ "uf": "MG",
+ "ano": 2026,
+ "camara": false,
+ "banca": "IBDO",
+ "dataProva": "2027-02-28",
+ "cadastroReserva": true,
+ "orgao": "Prefeitura Municipal de Paraguaçu",
+ "numero": "Concurso Público nº 01/2026",
+ "publicacao": "2026-10-06",
+ "regime": "Regime Jurídico dos Servidores Públicos do Município (Lei Municipal nº 562/1972).",
+ "validade": "2 (dois) anos, contados da homologação do resultado final, prorrogável uma única vez, por igual período.",
+ "links": [
+  {
+   "titulo": "Página do concurso no IBDO Projetos",
+   "url": "https://concursos.ibdoprojetos.org.br/informacoes/109/"
+  }
+ ],
+ "cronograma": [
+  {
+   "inicio": "2026-10-06",
+   "texto": "Publicação do edital"
+  },
+  {
+   "inicio": "2026-12-28",
+   "fim": "2027-01-27",
+   "texto": "Inscrições (das 9h de 28/12 às 23h59 de 27/01)"
+  },
+  {
+   "inicio": "2026-12-28",
+   "fim": "2026-12-30",
+   "texto": "Pedido de isenção da taxa"
+  },
+  {
+   "inicio": "2027-01-12",
+   "texto": "Resultado dos pedidos de isenção"
+  },
+  {
+   "inicio": "2027-01-28",
+   "texto": "Último dia para pagar o boleto"
+  },
+  {
+   "inicio": "2027-02-23",
+   "texto": "Locais e horários de prova"
+  },
+  {
+   "inicio": "2027-02-28",
+   "texto": "Prova objetiva (domingo)"
+  },
+  {
+   "inicio": "2027-03-02",
+   "texto": "Gabarito preliminar"
+  },
+  {
+   "inicio": "2027-03-03",
+   "fim": "2027-03-05",
+   "texto": "Recursos contra o gabarito"
+  },
+  {
+   "inicio": "2027-03-22",
+   "texto": "Gabarito final e resultado preliminar"
+  },
+  {
+   "inicio": "2027-04-11",
+   "texto": "Teste de aptidão física (Guarda Civil Municipal)"
+  },
+  {
+   "inicio": "2027-05-23",
+   "texto": "Avaliação psicológica (Guarda Civil Municipal)"
+  },
+  {
+   "inicio": "2027-06-22",
+   "texto": "Resultado final"
+  }
+ ],
+ "inscricoes": {
+  "inicio": "2026-12-28",
+  "fim": "2027-01-27"
+ },
+ "provas": [
+  {
+   "nivel": "incompleto",
+   "materias": [
+    {
+     "nome": "Língua Portuguesa",
+     "questoes": 10,
+     "valor": 3,
+     "total": 30
+    },
+    {
+     "nome": "Raciocínio Lógico-Matemático",
+     "questoes": 10,
+     "valor": 3,
+     "total": 30
+    }
+   ]
+  },
+  {
+   "nivel": "fundamental",
+   "materias": [
+    {
+     "nome": "Língua Portuguesa",
+     "questoes": 10,
+     "valor": 3,
+     "total": 30
+    },
+    {
+     "nome": "Raciocínio Lógico-Matemático",
+     "questoes": 10,
+     "valor": 3,
+     "total": 30
+    }
+   ]
+  },
+  {
+   "nivel": "medio",
+   "materias": [
+    {
+     "nome": "Língua Portuguesa",
+     "questoes": 10,
+     "valor": 2,
+     "total": 20
+    },
+    {
+     "nome": "Legislação",
+     "questoes": 10,
+     "valor": 2,
+     "total": 20
+    },
+    {
+     "nome": "Informática",
+     "questoes": 5,
+     "valor": 2,
+     "total": 10
+    },
+    {
+     "nome": "Raciocínio Lógico-Matemático",
+     "questoes": 5,
+     "valor": 2,
+     "total": 10
+    },
+    {
+     "nome": "Conhecimentos Específicos",
+     "questoes": 10,
+     "valor": 2,
+     "total": 20
+    }
+   ]
+  },
+  {
+   "nivel": "tecnico",
+   "materias": [
+    {
+     "nome": "Língua Portuguesa",
+     "questoes": 10,
+     "valor": 2,
+     "total": 20
+    },
+    {
+     "nome": "Legislação",
+     "questoes": 10,
+     "valor": 2,
+     "total": 20
+    },
+    {
+     "nome": "Informática",
+     "questoes": 5,
+     "valor": 2,
+     "total": 10
+    },
+    {
+     "nome": "Raciocínio Lógico-Matemático",
+     "questoes": 5,
+     "valor": 2,
+     "total": 10
+    },
+    {
+     "nome": "Conhecimentos Específicos",
+     "questoes": 10,
+     "valor": 2,
+     "total": 20
+    }
+   ]
+  },
+  {
+   "nivel": "superior",
+   "materias": [
+    {
+     "nome": "Língua Portuguesa",
+     "questoes": 10,
+     "valor": 2,
+     "total": 20
+    },
+    {
+     "nome": "Legislação",
+     "questoes": 10,
+     "valor": 2,
+     "total": 20
+    },
+    {
+     "nome": "Informática",
+     "questoes": 5,
+     "valor": 2,
+     "total": 10
+    },
+    {
+     "nome": "Raciocínio Lógico-Matemático",
+     "questoes": 5,
+     "valor": 2,
+     "total": 10
+    },
+    {
+     "nome": "Conhecimentos Específicos",
+     "questoes": 10,
+     "valor": 2,
+     "total": 20
+    }
+   ]
+  }
+ ],
+ "notaMinima": "50% da pontuação total da prova objetiva (item 7.2.2).",
+ "retificacoes": [
+  {
+   "data": "2026-10-26",
+   "titulo": "Retificação nº 1",
+   "resumo": "Muda o período de inscrições para 28/12/2026 a 27/01/2027 e os prazos de isenção e pagamento."
+  }
+ ],
+ "cargos": [
+  {
+   "codigo": 100,
+   "nome": "Auxiliar Cozinheira",
+   "nivel": "fundamental",
+   "vagas": 1,
+   "vagasTexto": "01 + CR",
+   "salario": "R$ 1.638,83",
+   "carga": "40h semanais",
+   "taxa": "R$ 80,00",
+   "requisitos": [
+    "Ensino Fundamental incompleto (alfabetizado).",
+    "Aprovação em concurso público."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 28/02/2027. 20 questões com 4 alternativas."
+    }
+   ],
+   "area": "operacional",
+   "profissoes": [
+    "merenda"
+   ],
+   "especificos": "Este cargo não tem prova de conhecimentos específicos: são 10 questões de Língua Portuguesa e 10 de Raciocínio Lógico-Matemático.",
+   "prova": "incompleto"
+  },
+  {
+   "codigo": 101,
+   "nome": "Auxiliar de Saúde Bucal",
+   "nivel": "fundamental",
+   "vagas": 3,
+   "vagasTexto": "03 + CR",
+   "salario": "R$ 1.638,83",
+   "carga": "30h semanais",
+   "taxa": "R$ 80,00",
+   "requisitos": [
+    "Ensino Fundamental incompleto (alfabetizado) e registro no CRO.",
+    "Aprovação em concurso público."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 28/02/2027. 20 questões com 4 alternativas."
+    }
+   ],
+   "area": "saude_medio",
+   "profissoes": [
+    "saude_bucal"
+   ],
+   "especificos": "Este cargo não tem prova de conhecimentos específicos: são 10 questões de Língua Portuguesa e 10 de Raciocínio Lógico-Matemático.",
+   "prova": "incompleto"
+  },
+  {
+   "codigo": 102,
+   "nome": "Barqueiro MAF Nível 2",
+   "nivel": "fundamental",
+   "vagas": 3,
+   "vagasTexto": "03 + CR",
+   "salario": "R$ 1.807,25",
+   "carga": "44h semanais",
+   "taxa": "R$ 80,00",
+   "requisitos": [
+    "Ensino Fundamental incompleto (alfabetizado).",
+    "Aprovação em concurso público."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 28/02/2027. 20 questões com 4 alternativas."
+    }
+   ],
+   "area": "operacional",
+   "profissoes": [
+    "motorista"
+   ],
+   "especificos": "Este cargo não tem prova de conhecimentos específicos: são 10 questões de Língua Portuguesa e 10 de Raciocínio Lógico-Matemático.",
+   "prova": "incompleto"
+  },
+  {
+   "codigo": 103,
+   "nome": "Cozinheira",
+   "nivel": "fundamental",
+   "vagas": 1,
+   "vagasTexto": "01 + CR",
+   "salario": "R$ 1.807,25",
+   "carga": "40h semanais",
+   "taxa": "R$ 80,00",
+   "requisitos": [
+    "Ensino Fundamental incompleto (alfabetizado).",
+    "Aprovação em concurso público."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 28/02/2027. 20 questões com 4 alternativas."
+    }
+   ],
+   "area": "operacional",
+   "profissoes": [
+    "merenda"
+   ],
+   "especificos": "Este cargo não tem prova de conhecimentos específicos: são 10 questões de Língua Portuguesa e 10 de Raciocínio Lógico-Matemático.",
+   "prova": "incompleto"
+  },
+  {
+   "codigo": 104,
+   "nome": "Monitor de Transporte Escolar",
+   "nivel": "fundamental",
+   "vagas": 15,
+   "vagasTexto": "15 + CR",
+   "salario": "R$ 1.638,83",
+   "carga": "44h semanais",
+   "taxa": "R$ 80,00",
+   "requisitos": [
+    "Ensino Fundamental incompleto (alfabetizado).",
+    "Aprovação em concurso público."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 28/02/2027. 20 questões com 4 alternativas."
+    }
+   ],
+   "area": "educacao",
+   "profissoes": [
+    "apoio_escolar"
+   ],
+   "especificos": "Este cargo não tem prova de conhecimentos específicos: são 10 questões de Língua Portuguesa e 10 de Raciocínio Lógico-Matemático.",
+   "prova": "incompleto"
+  },
+  {
+   "codigo": 105,
+   "nome": "Motorista",
+   "nivel": "fundamental",
+   "vagas": 4,
+   "vagasTexto": "04 + CR",
+   "salario": "R$ 2.011,92",
+   "carga": "44h semanais",
+   "taxa": "R$ 80,00",
+   "requisitos": [
+    "Ensino Fundamental incompleto (alfabetizado) e CNH D.",
+    "Aprovação em concurso público."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 28/02/2027. 20 questões com 4 alternativas."
+    }
+   ],
+   "area": "operacional",
+   "profissoes": [
+    "motorista"
+   ],
+   "especificos": "Este cargo não tem prova de conhecimentos específicos: são 10 questões de Língua Portuguesa e 10 de Raciocínio Lógico-Matemático.",
+   "prova": "incompleto"
+  },
+  {
+   "codigo": 106,
+   "nome": "Operador de Máquinas Leves",
+   "nivel": "fundamental",
+   "vagas": 2,
+   "vagasTexto": "02 + CR",
+   "salario": "R$ 2.418,91",
+   "carga": "44h semanais",
+   "taxa": "R$ 80,00",
+   "requisitos": [
+    "Ensino Fundamental incompleto (alfabetizado) e, no mínimo, CNH C.",
+    "Aprovação em concurso público."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 28/02/2027. 20 questões com 4 alternativas."
+    }
+   ],
+   "area": "operacional",
+   "profissoes": [
+    "operador_maquinas"
+   ],
+   "especificos": "Este cargo não tem prova de conhecimentos específicos: são 10 questões de Língua Portuguesa e 10 de Raciocínio Lógico-Matemático.",
+   "prova": "incompleto"
+  },
+  {
+   "codigo": 107,
+   "nome": "Operador de Máquinas Pesadas",
+   "nivel": "fundamental",
+   "vagas": 2,
+   "vagasTexto": "02 + CR",
+   "salario": "R$ 2.680,83",
+   "carga": "44h semanais",
+   "taxa": "R$ 80,00",
+   "requisitos": [
+    "Ensino Fundamental incompleto (alfabetizado) e, no mínimo, CNH D.",
+    "Aprovação em concurso público."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 28/02/2027. 20 questões com 4 alternativas."
+    }
+   ],
+   "area": "operacional",
+   "profissoes": [
+    "operador_maquinas"
+   ],
+   "especificos": "Este cargo não tem prova de conhecimentos específicos: são 10 questões de Língua Portuguesa e 10 de Raciocínio Lógico-Matemático.",
+   "prova": "incompleto"
+  },
+  {
+   "codigo": 108,
+   "nome": "Servente Contínuo",
+   "nivel": "fundamental",
+   "vagas": 5,
+   "vagasTexto": "05 + CR",
+   "salario": "R$ 1.638,83",
+   "carga": "30h semanais",
+   "taxa": "R$ 80,00",
+   "requisitos": [
+    "Ensino Fundamental incompleto (alfabetizado).",
+    "Aprovação em concurso público."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 28/02/2027. 20 questões com 4 alternativas."
+    }
+   ],
+   "area": "operacional",
+   "profissoes": [
+    "servicos_gerais"
+   ],
+   "especificos": "Este cargo não tem prova de conhecimentos específicos: são 10 questões de Língua Portuguesa e 10 de Raciocínio Lógico-Matemático.",
+   "prova": "incompleto"
+  },
+  {
+   "codigo": 109,
+   "nome": "Auxiliar de Educador",
+   "nivel": "fundamental",
+   "vagas": 5,
+   "vagasTexto": "05 + CR",
+   "salario": "R$ 1.638,83",
+   "carga": "12x36 horas",
+   "taxa": "R$ 80,00",
+   "requisitos": [
+    "Ensino Fundamental completo.",
+    "Aprovação em concurso público."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 28/02/2027. 20 questões com 4 alternativas."
+    }
+   ],
+   "area": "social_juridico",
+   "profissoes": [
+    "educador_social"
+   ],
+   "especificos": "Este cargo não tem prova de conhecimentos específicos: são 10 questões de Língua Portuguesa e 10 de Raciocínio Lógico-Matemático."
+  },
+  {
+   "codigo": 110,
+   "nome": "Educador",
+   "nivel": "medio",
+   "vagas": 5,
+   "vagasTexto": "05 + CR",
+   "salario": "R$ 2.680,83",
+   "carga": "12x36 horas",
+   "taxa": "R$ 80,00",
+   "requisitos": [
+    "Ensino Médio completo.",
+    "Aprovação em concurso público."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 28/02/2027. 40 questões com 4 alternativas."
+    }
+   ],
+   "area": "social_juridico",
+   "profissoes": [
+    "educador_social"
+   ],
+   "especificos": "Dimensão sobre trabalho de atendimento ao público. Mediação de conflitos nas escolas. Controle da movimentação dos alunos. Colaboração de atividades extraclasse. Princípios da administração pública. Noções básicas de ética e cidadania. Cuidados básicos de enfermagem com a criança e o adolescente. Aspectos psicológicos da criança e do adolescente. Noções de primeiros socorros. Lei Federal nº 8069/1990 - Estatuto da Criança e do Adolescente atualizado. Leis que alteram a Lei Federal nº 8069/1990 atualizadas. Pareceres do Conselho Nacional de Educação/ Câmara de Educação Básica - CNE/CEB. Decretos, Leis e Resoluções que tratam de Educação Especial e Inclusão. Noções de Informática. Ética profissional."
+  },
+  {
+   "codigo": 111,
+   "nome": "Guarda Civil Municipal",
+   "nivel": "medio",
+   "vagas": 10,
+   "vagasTexto": "10 + CR",
+   "salario": "R$ 2.680,83",
+   "carga": "12x36 horas",
+   "taxa": "R$ 80,00",
+   "requisitos": [
+    "Ensino Médio completo.",
+    "Aprovação em concurso público."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 28/02/2027. 40 questões com 4 alternativas."
+    },
+    {
+     "nome": "Teste de aptidão física",
+     "carater": "eliminatório",
+     "detalhe": "Previsto para 11/04/2027."
+    },
+    {
+     "nome": "Investigação social",
+     "carater": "eliminatório",
+     "detalhe": "Envio dos documentos de 05 a 07/05/2027."
+    },
+    {
+     "nome": "Avaliação psicológica",
+     "carater": "eliminatório",
+     "detalhe": "Prevista para 23/05/2027."
+    },
+    {
+     "nome": "Avaliação clínica",
+     "carater": "eliminatório",
+     "detalhe": "Prevista para 04 a 10/06/2027."
+    },
+    {
+     "nome": "Curso de formação",
+     "carater": "eliminatório"
+    }
+   ],
+   "area": "social_juridico",
+   "profissoes": [
+    "guarda_municipal"
+   ],
+   "especificos": "DIREITO ADMINISTRATIVO: Estado, Governo e Administração Pública: conceitos, elementos, poderes, natureza, fins e princípios. Direito Administrativo: conceito, fontes e princípios. Ato Administrativo: Conceito, requisitos, atributos, classificação e espécies; Invalidação, anulação e revogação; Prescrição. DIREITO CONSTITUCIONAL E DIREITOS HUMANOS: Dos Princípios Fundamentais (Art. 1o ao 4o da CRFB/88). Dos Direitos e Garantias Fundamentais (Art. 5o ao 11 da CRFB/88). Dos Direitos Políticos (Art. 14 ao 16 da CRFB/88). Da Organização do Estado (Art. 18 a 31; Art. 37 a 41 da CRFB/88). Da Segurança Pública (Art. 144 da CRFB/88). Da Política Urbana (Art. 182 e 183 da CRFB/88). Da Família, da Criança, do Adolescente, do Jovem e do Idoso (Art. 226 ao 230 da CRFB/88). Direitos Humanos: conceito, características, categorias e gerações. DIREITO PENAL E PROCESSO PENAL: Dos Crimes (Art. 13 ao 25 do Código Penal). Dos Crimes contra a Pessoa e contra o Patrimônio (Art. 121 ao 183 do Código Penal). Dos Crimes Contra a Dignidade Sexual (Art. 213 ao 218-C do Código Penal). Dos Crimes Contra a Fé Pública (Art. 289 ao 311 do Código Penal). Dos Crimes contra a Administração Pública (Art. 312 ao 337-A do Código Penal). Do Inquérito Policial (Art. 4o ao 23 do Código de Processo Penal). Da Prova: Disposições Gerais (Art. 155 ao 157 do Código de Processo Penal). Da Prova: Do Exame de Corpo de Delito, Da Cadeia de Custódia e das Perícias (Art. 158 ao 184 do Código de Processo Penal). Da Prova: Da Busca e Apreensão (Art. 240 ao 250 do Código de Processo Penal). Da Prisão, Das Medidas Cautelares e Da Liberdade Provisória: Disposições Gerais e da Prisão em Flagrante (Art. 282 ao 310 do Código de Processo Penal). LEGISLAÇÃO ESPECÍFICA: Lei no 11.343/2006 (Lei de Drogas). Lei no 7.716/1989 (Crimes resultantes de preconceitos de raça ou de cor) e suas alterações. Lei no 8.069/1990 (Estatuto da Criança e do Adolescente) e suas alterações. Lei no 9.605/1998 (Crimes contra o Meio Ambiente) e suas alterações. Lei no 9.503/1997 (Código de Trânsito Brasileiro) e suas alterações. Lei no 10.826/2003 (Estatuto do Desarmamento) e suas alterações. Lei no 11.340/2006 (Lei Maria da Penha – Violência doméstica e familiar contra a mulher) e suas alterações. Lei no 13.869/2019 (Lei do Abuso de Autoridade) e suas alterações.Lei Federal n° 13.022/14 - (Estatuto Geral das Guardas) e suas alterações e Lei Federal n° 13.675/18 – (Sistema Único de Segurança Pública {SUSP} e Política Nacional de Segurança Pública e Defesa Social (PNSPDS)."
+  },
+  {
+   "codigo": 112,
+   "nome": "Técnico de Enfermagem",
+   "nivel": "tecnico",
+   "vagas": 2,
+   "vagasTexto": "02 + CR",
+   "salario": "R$ 2.483,17",
+   "carga": "30h semanais",
+   "taxa": "R$ 80,00",
+   "requisitos": [
+    "Ensino Médio profissionalizante, ou Ensino Médio completo com curso complementar de Técnico de Enfermagem, e registro no COREN.",
+    "Aprovação em concurso público."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 28/02/2027. 40 questões com 4 alternativas."
+    }
+   ],
+   "area": "saude_medio",
+   "profissoes": [
+    "tecnico_enfermagem"
+   ],
+   "especificos": "Noções de epidemiologia, cadeia epidemiológica, vigilância epidemiológica, indicadores de saúde, atenção primária em saúde. Assistência de enfermagem na prevenção e controle de doenças infecto-parasitárias, crônico-degenerativas e processo de reabilitação. Programa Nacional de Imunização. Programa de Assistência à Saúde da Mulher, Criança e do Trabalhador. Ética e legislação profissional. Noções de Farmacologia. Admissão, alta, óbito. Assistência de enfermagem ao exame físico. Enfermagem nos exames complementares. Fundamentos de Enfermagem: Preparo, encaminhamento, posicionamento e mobilização de pacientes para a realização de exames, cirurgias e outros procedimentos. Verificação de sinais vitais, balanço hídrico, altura e peso corporal. Cálculo e administração de medicamentos. Necessidades nutricionais. Realização de cuidados gerais básicos nos pacientes (higiene corporal, alimentação, mudanças de decúbito, curativos simples, retirada de pontos, bandagens, transporte de pacientes em macas e cadeiras de rodas, lavagem intestinal). Realização de cuidados específicos (instalação de nebulizador e cateter de oxigênio, aplicação de gelo e calor, lavagem gástrica, clister). Registro de enfermagem. Coleta de amostras para exame laboratorial. SUS: Legislação básica do SUS 8080/90 e 8142/90. NOAS – Norma Operacional de Assistência à Saúde. Política Nacional de Saúde do Idoso (Portaria 1395/MG-10/12/99. Política de Saúde da Pessoa Portadora de Deficiência (Portaria 1060 GM/05/07/02). Programas: Saúde da Família, saúde da mulher, saúde da criança, saúde bucal, hipertensão, diabetes, tuberculose, hanseníase, saúde mental (Portaria GM 399/2006). Lei nº 7.498/86 - Dispõe sobre a regulamentação do exercício da Enfermagem e dá outras providências; Decreto nº 94.406/87 - Regulamenta a Lei nº 7.498, de 25 de junho de 1986, que dispõe sobre o exercício da Enfermagem, e dá outras providências. Código de Ética."
+  },
+  {
+   "codigo": 113,
+   "nome": "Técnico de Enfermagem (ESF)",
+   "nivel": "tecnico",
+   "vagas": 19,
+   "vagasTexto": "19 + CR",
+   "salario": "R$ 3.364,37",
+   "carga": "40h semanais",
+   "taxa": "R$ 80,00",
+   "requisitos": [
+    "Ensino Médio profissionalizante, ou Ensino Médio completo com curso complementar de Técnico de Enfermagem, e registro no COREN.",
+    "Aprovação em concurso público."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 28/02/2027. 40 questões com 4 alternativas."
+    }
+   ],
+   "area": "saude_medio",
+   "profissoes": [
+    "tecnico_enfermagem"
+   ],
+   "especificos": "Noções de epidemiologia, cadeia epidemiológica, vigilância epidemiológica, indicadores de saúde, atenção primária em saúde. Assistência de enfermagem na prevenção e controle de doenças infecto-parasitárias, crônico-degenerativas e processo de reabilitação. Programa Nacional de Imunização. Programa de Assistência à Saúde da Mulher, Criança e do Trabalhador. Ética e legislação profissional. Noções de Farmacologia. Admissão, alta, óbito. Assistência de enfermagem ao exame físico. Enfermagem nos exames complementares. Fundamentos de Enfermagem: Preparo, encaminhamento, posicionamento e mobilização de pacientes para a realização de exames, cirurgias e outros procedimentos. Verificação de sinais vitais, balanço hídrico, altura e peso corporal. Cálculo e administração de medicamentos. Necessidades nutricionais. Realização de cuidados gerais básicos nos pacientes (higiene corporal, alimentação, mudanças de decúbito, curativos simples, retirada de pontos, bandagens, transporte de pacientes em macas e cadeiras de rodas, lavagem intestinal). Realização de cuidados específicos (instalação de nebulizador e cateter de oxigênio, aplicação de gelo e calor, lavagem gástrica, clister). Registro de enfermagem. Coleta de amostras para exame laboratorial. SUS: Legislação básica do SUS 8080/90 e 8142/90. NOAS – Norma Operacional de Assistência à Saúde. Política Nacional de Saúde do Idoso (Portaria 1395/MG-10/12/99. Política de Saúde da Pessoa Portadora de Deficiência (Portaria 1060 GM/05/07/02). Programas: Saúde da Família, saúde da mulher, saúde da criança, saúde bucal, hipertensão, diabetes, tuberculose, hanseníase, saúde mental (Portaria GM 399/2006). Lei nº 7.498/86 - Dispõe sobre a regulamentação do exercício da Enfermagem e dá outras providências; Decreto nº 94.406/87 - Regulamenta a Lei nº 7.498, de 25 de junho de 1986, que dispõe sobre o exercício da Enfermagem, e dá outras providências. Código de Ética."
+  },
+  {
+   "codigo": 114,
+   "nome": "Terapeuta Ocupacional",
+   "nivel": "superior",
+   "vagas": 1,
+   "vagasTexto": "01 + CR",
+   "salario": "R$ 3.391,22",
+   "carga": "20h semanais",
+   "taxa": "R$ 150,00",
+   "requisitos": [
+    "Ensino Superior completo e registro no conselho de classe.",
+    "Aprovação em concurso público."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 28/02/2027. 40 questões com 4 alternativas."
+    }
+   ],
+   "area": "saude_superior",
+   "profissoes": [
+    "terapia_ocupacional"
+   ],
+   "especificos": "Terapia Ocupacional: Fundamentos e princípios da ocupação terapêutica; Evolução histórica da ocupação, como forma de tratamento; Papel do terapeuta ocupacional na equipe de saúde. Os modelos teóricos utilizados na prática da terapia ocupacional. Atuação da terapia ocupacional: Na paralisia cerebral: definições, transtornos, avaliação, tratamento e trabalho de equipe; Na área neuropediátrica: habilidades motoras gerais, desenvolvimento normal e patológico, aspectos motores perspectivos e cognitivos. Nas afecções traumato-ortopédica, reumatológica e neurológica: tratamento, órtese, prótese e adaptações; no contexto hospitalar. Na saúde do trabalhador; Nos processos socioeducacionais e de inclusão; na gerontologia. Terapia ocupacional e saúde mental: perspectiva histórica, fundamentos teóricos para a prática; Terapia ocupacional e saúde pública: atenção primária, abordagens comunitárias e territoriais. Terapia Ocupacional e Inclusão Social: inclusão de pessoas com deficiência por meio da terapia ocupacional; terapia ocupacional e inclusão escolar; acesso aos direitos das pessoas com deficiência. Intervenções Grupais e Comunidade: Dinâmica de grupos em terapia ocupacional; Atividades ocupacionais em grupos; Participação da comunidade no processo terapêutico. Código de Ética Profissional. Deficiência (PNAISPD) e Rede de Cuidados à Pessoa com Deficiência (RCPD) no âmbito do SUS."
+  },
+  {
+   "codigo": 115,
+   "nome": "Enfermeiro (ESF)",
+   "nivel": "superior",
+   "vagas": 8,
+   "vagasTexto": "08 + CR",
+   "salario": "R$ 6.480,69",
+   "carga": "40h semanais",
+   "taxa": "R$ 150,00",
+   "requisitos": [
+    "Ensino Superior completo e registro no COREN.",
+    "Aprovação em concurso público."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 28/02/2027. 40 questões com 4 alternativas."
+    }
+   ],
+   "area": "saude_superior",
+   "profissoes": [
+    "enfermagem"
+   ],
+   "especificos": "Administração em Enfermagem de Saúde Pública na Estratégia de Saúde da Família - PSF. Técnicas Básicas de Enfermagem. Assistência de Enfermagem na Atenção Integral à Mulher no Ciclo Grávido - Puerperal. Assistência de Enfermagem na Atenção Integral à Criança. Crescimento e desenvolvimento. Controle das infecções respiratórias agudas. Controle das doenças diarréicas e prevenção a acidentes e intoxicações. Vacinação. Anticoncepção. Aspectos imunológicos e operacionais. Vacinas utilizadas: conservação, programa e avaliação. Participação do Enfermeiro no Controle das Doenças Infecciosas e Parasitárias Prevalentes em Nosso Meio. Eutanásia. Gerenciamento dos Recursos Físicos e Ambientais - Prevenção e controle de infecção hospitalar; processo de qualidade da assistência e auditoria em enfermagem. Código de Ética dos Profissionais de Enfermagem.Código de Ética dos Profissionais de Enfermagem. LEI Nº 7.498/86 Estratégia Saúde da Família. Territorialização. Cadastro, vínculo, acolhimento e cuidado familiar. Ações educativas e coletivas."
+  },
+  {
+   "codigo": 116,
+   "nome": "Farmacêutico",
+   "nivel": "superior",
+   "vagas": 1,
+   "vagasTexto": "01 + CR",
+   "salario": "R$ 3.391,22",
+   "carga": "20h semanais",
+   "taxa": "R$ 150,00",
+   "requisitos": [
+    "Ensino Superior completo e registro no CRF.",
+    "Aprovação em concurso público."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 28/02/2027. 40 questões com 4 alternativas."
+    }
+   ],
+   "area": "saude_superior",
+   "profissoes": [
+    "farmacia"
+   ],
+   "especificos": "Farmacologia: Farmacocinética: Absorção, distribuição e eliminação de fármacos. Farmacodinâmica: Mecanismos de ação de fármacos. Princípios básicos da toxicologia: Tratamento de intoxicações. Fármacos que atuam no sistema nervoso autônomo e sistema nervoso central. Autacóides. Fármacos utilizados no sistema urinário, cardiovascular, gastrointestinal, respiratório, reprodutor e hematopoiético. Quimioterapia: antimicrobiana, antineoplásica, antiviral e antiparasitária. Vitaminas e Medicamentos utilizados na dermatologia. Atenção e Assistência Farmacêutica: Controle de infecções hospitalares; uso racional de antibióticos terapêuticos e profiláticos, técnicas de esterilização e desinfecção. Estrutura organizacional e funções da farmácia hospitalar: seleção, aquisição, armazenamento, manipulação, distribuição e informações sobre medicamentos. Estudo de utilização de medicamentos. Noções de epidemiologia: desenhos de estudos e aplicações. Componente Estratégico na Assistência Farmacêutica. Programa Nacional de Segurança do Paciente. Conciliação Medicamentosa. Adesão à Terapia Medicamentosa. Monitoramento e Avaliação da Assistência Farmacêutica. Farmacovigilância. Legislação Farmacêutica: Regulamento técnico sobre substâncias e medicamentos sujeitos a controle especial. Relação Nacional de Medicamentos Essenciais. Formas de aquisição de Medicamentos, Central de Abastecimento Farmacêutico, Assistência e Atenção Farmacêutica, Farmacoepidemiologia. Relação Nacional de Medicamentos Essenciais - RENAME e suas atualizações. Vigilância Sanitária. Medicamento genérico, utilização de nomes genéricos em produtos farmacêuticos. Noções sobre atenção farmacêutica. Higiene e boas práticas no laboratório: biossegurança; riscos gerais. Descarte de substâncias químicas e biológicas. Princípios de lavagem e esterilização de material. Vidrarias e equipamentos utilizados no laboratório: pesagem; volumetria; conversões de unidades; abreviaturas e símbolos. Métodos Bioanalíticos para análise de Fármacos no organismo. Estabilidade de medicamentos. Biofarmacotécnica. Cálculos farmacotécnicos. Farmacopeia. Aspectos físico-químicos e obtenção de formas farmacêuticas sólidas, líquidas e semi-sólidas. Preparações estéreis. Novos sistemas farmacêuticos. Código de Ética Farmacêutica."
+  },
+  {
+   "codigo": 117,
+   "nome": "Médico (ESF)",
+   "nivel": "superior",
+   "vagas": 9,
+   "vagasTexto": "09 + CR",
+   "salario": "R$ 20.128,27",
+   "carga": "40h semanais",
+   "taxa": "R$ 150,00",
+   "requisitos": [
+    "Ensino Superior completo e registro no CRM.",
+    "Aprovação em concurso público."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 28/02/2027. 40 questões com 4 alternativas."
+    }
+   ],
+   "area": "saude_superior",
+   "profissoes": [
+    "medicina"
+   ],
+   "especificos": "Sistema Único de Saúde. Diretrizes e bases da implantação do SUS. Anatomia e Fisiologia Humana. Epidemiologia, fisiopatologia, diagnóstico, clínica tratamento e prevenção das doenças cardiovasculares: insuficiência cardíaca, insuficiência coronariana, arritmias cardíacas, tromboses venosas, hipertensão arterial, choque; pulmonares: insuficiência respiratória aguda e crônica, asma, doença pulmonar obstrutiva crônica, pneumonia, tuberculose, tromboembolismo pulmonar; sistema digestivo: neoplasias, gastrite e ulcera péptica, colecistopatias, diarreia aguda e crônica, pancreatites, hepatites, insuficiência hepática, parasitoses intestinais, doenças intestinais inflamatórias, doença diverticular de cólon; renais: insuficiência renal aguda e crônica, glomerulonefrites, distúrbios hidroeletrolíticos e do sistema ácido-base, nefrolitíase, infecções urinárias; metabólicas e sistema endócrinos: hipovitaminoses, desnutrição, diabetes mellitus, hipo e hipertiroidismo, doenças da hipófise e da adrenal; hematológicos: anemias hipocrônicas, macrocíticas e hemolíticas, anemia aplastica, leucopenia, púrpuras, distúrbios de coagulação, leucemias e linfomas, acidentes de transfusão; reumatológicas: orteoartrose, gota, lúpus eritematoso sistêmico, artrite infecciosa, doenças do colágeno; neurológicas: coma, cefaleias, epilepsia, acidente vascular cerebral, meningites, neuropatias periféricas, encefalopatias; psiquiátricas: alcoolismo, abstinência alcoólica, surtos psicóticos, pânico, depressão; infecciosas e transmissíveis: sarampo, varicela, rubéola, poliomelite, difteria, tétano, coqueluche, raiva, febre tifoide, hanseníase, doenças sexualmente transmissíveis, AIDS, doença de chagas, esquistossomose, leischmaniose, malária, tracoma, estreptocócicas, estafilocócicas, doença meningocócica, infecção por anaeróbicos, toxoplasmose, viroses; dermatológicas :escabiose, pediculose, dermatofitose, eczema, dermatite de contato, onicomicose, infecção bacteriana; imunológicas: doença do soro, edema, urticária, anafiloxia; ginecológicas: doença inflamatória da pelve, leucorreias, intercorrência no ciclo gravídico puerperal; intoxicações exógenas: barbitúricos, entorpecentes. Conhecimento da legislação e normas clínicas que norteiam as transferências inter hospitalares. Código de Ética médica. Ergonomia e melhoria das condições de trabalho. Ética Profissional. Estratégia Saúde da Família. Territorialização. Cadastro, vínculo, acolhimento e cuidado familiar. Ações educativas e coletivas."
+  },
+  {
+   "codigo": 118,
+   "nome": "Médico Psiquiatra",
+   "nivel": "superior",
+   "vagas": 1,
+   "vagasTexto": "01 + CR",
+   "salario": "R$ 5.849,89",
+   "carga": "20h semanais",
+   "taxa": "R$ 150,00",
+   "requisitos": [
+    "Ensino Superior completo e registro no CRM, com especialização em Psiquiatria.",
+    "Aprovação em concurso público."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 28/02/2027. 40 questões com 4 alternativas."
+    }
+   ],
+   "area": "saude_superior",
+   "profissoes": [
+    "medicina"
+   ],
+   "especificos": "Sistema Único de Saúde. Diretrizes e bases da implantação do SUS. Anatomia e Fisiologia Humana. Epidemiologia, fisiopatologia, diagnóstico, clínica tratamento e prevenção das doenças cardiovasculares: insuficiência cardíaca, insuficiência coronariana, arritmias cardíacas, tromboses venosas, hipertensão arterial, choque; pulmonares: insuficiência respiratória aguda e crônica, asma, doença pulmonar obstrutiva crônica, pneumonia, tuberculose, tromboembolismo pulmonar; sistema digestivo: neoplasias, gastrite e ulcera péptica, colecistopatias, diarreia aguda e crônica, pancreatites, hepatites, insuficiência hepática, parasitoses intestinais, doenças intestinais inflamatórias, doença diverticular de cólon; renais: insuficiência renal aguda e crônica, glomerulonefrites, distúrbios hidroeletrolíticos e do sistema ácido-base, nefrolitíase, infecções urinárias; metabólicas e sistema endócrinos: hipovitaminoses, desnutrição, diabetes mellitus, hipo e hipertiroidismo, doenças da hipófise e da adrenal; hematológicos: anemias hipocrônicas, macrocíticas e hemolíticas, anemia aplastica, leucopenia, púrpuras, distúrbios de coagulação, leucemias e linfomas, acidentes de transfusão; reumatológicas: orteoartrose, gota, lúpus eritematoso sistêmico, artrite infecciosa, doenças do colágeno; neurológicas: coma, cefaleias, epilepsia, acidente vascular cerebral, meningites, neuropatias periféricas, encefalopatias; psiquiátricas: alcoolismo, abstinência alcoólica, surtos psicóticos, pânico, depressão; infecciosas e transmissíveis: sarampo, varicela, rubéola, poliomelite, difteria, tétano, coqueluche, raiva, febre tifóide, hanseníase, doenças sexualmente transmissíveis, AIDS, doença de chagas, esquistossomose, leischmaniose, malária, tracoma, estreptocócicas, estafilocócicas, doença meningocócica, infecção por anaeróbicos, toxoplasmose, viroses; dermatológicas :escabiose, pediculose, dermatofitose, eczema, dermatite de contato, onicomicose, infecção bacteriana; imunológicas: doença do soro, edema, urticária, anafiloxia; ginecológicas: doença inflamatória da pelve, leucorreias, intercorrência no ciclo gravídico puerperal; intoxicações exógenas: barbitúricos, entorpecentes. Conhecimento da legislação e normas clínicas que norteiam as transferências inter hospitalares. Código de Ética médica. Ergonomia e melhoria das condições de trabalho. Ética Profissional."
+  },
+  {
+   "codigo": 119,
+   "nome": "Médico Regulador",
+   "nivel": "superior",
+   "vagas": 1,
+   "vagasTexto": "01 + CR",
+   "salario": "R$ 5.849,89",
+   "carga": "20h semanais",
+   "taxa": "R$ 150,00",
+   "requisitos": [
+    "Ensino Superior completo e registro no CRM.",
+    "Aprovação em concurso público."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 28/02/2027. 40 questões com 4 alternativas."
+    }
+   ],
+   "area": "saude_superior",
+   "profissoes": [
+    "medicina"
+   ],
+   "especificos": "Sistema Único de Saúde. Diretrizes e bases da implantação do SUS. Anatomia e Fisiologia Humana. Epidemiologia, fisiopatologia, diagnóstico, clínica tratamento e prevenção das doenças cardiovasculares: insuficiência cardíaca, insuficiência coronariana, arritmias cardíacas, tromboses venosas, hipertensão arterial, choque; pulmonares: insuficiência respiratória aguda e crônica, asma, doença pulmonar obstrutiva crônica, pneumonia, tuberculose, tromboembolismo pulmonar; sistema digestivo: neoplasias, gastrite e ulcera péptica, colecistopatias, diarreia aguda e crônica, pancreatites, hepatites, insuficiência hepática, parasitoses intestinais, doenças intestinais inflamatórias, doença diverticular de cólon; renais: insuficiência renal aguda e crônica, glomerulonefrites, distúrbios hidroeletrolíticos e do sistema ácido-base, nefrolitíase, infecções urinárias; metabólicas e sistema endócrinos: hipovitaminoses, desnutrição, diabetes mellitus, hipo e hipertiroidismo, doenças da hipófise e da adrenal; hematológicos: anemias hipocrônicas, macrocíticas e hemolíticas, anemia aplastica, leucopenia, púrpuras, distúrbios de coagulação, leucemias e linfomas, acidentes de transfusão; reumatológicas: orteoartrose, gota, lúpus eritematoso sistêmico, artrite infecciosa, doenças do colágeno; neurológicas: coma, cefaleias, epilepsia, acidente vascular cerebral, meningites, neuropatias periféricas, encefalopatias; psiquiátricas: alcoolismo, abstinência alcoólica, surtos psicóticos, pânico, depressão; infecciosas e transmissíveis: sarampo, varicela, rubéola, poliomelite, difteria, tétano, coqueluche, raiva, febre tifóide, hanseníase, doenças sexualmente transmissíveis, AIDS, doença de chagas, esquistossomose, leischmaniose, malária, tracoma, estreptocócicas, estafilocócicas, doença meningocócica, infecção por anaeróbicos, toxoplasmose, viroses; dermatológicas :escabiose, pediculose, dermatofitose, eczema, dermatite de contato, onicomicose, infecção bacteriana; imunológicas: doença do soro, edema, urticária, anafiloxia; ginecológicas: doença inflamatória da pelve, leucorreias, intercorrência no ciclo gravídico puerperal; intoxicações exógenas: barbitúricos, entorpecentes. Conhecimento da legislação e normas clínicas que norteiam as transferências inter hospitalares. Código de Ética médica. Ergonomia e melhoria das condições de trabalho. Ética Profissional."
+  },
+  {
+   "codigo": 120,
+   "nome": "Médico Veterinário",
+   "nivel": "superior",
+   "vagas": null,
+   "vagasTexto": "CR",
+   "salario": "R$ 3.391,22",
+   "carga": "20h semanais",
+   "taxa": "R$ 150,00",
+   "requisitos": [
+    "Ensino Superior completo e registro no CRMV.",
+    "Aprovação em concurso público."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 28/02/2027. 40 questões com 4 alternativas."
+    }
+   ],
+   "area": "saude_superior",
+   "profissoes": [
+    "veterinaria"
+   ],
+   "especificos": "Medicina Veterinária na Saúde Pública. História natural das doenças e níveis de prevenção. Saneamento: importância do solo, da água e do ar na saúde do homem e dos animais.Epidemiologia e profilaxia: epidemiologia geral (definições, conceitos e agentes etiológicos). Medidas epidemiológicas (Identificação de problemas e determinação de prioridades. Fontes de infecções e veículos de propagação. Zoonoses: epidemiologia e profilaxia das zoonoses de contágio direto e indireto (raiva, carbúnculo, hidatidose, brucelose, tuberculose, teníase, triquinose, tétano, ancilostomose, estrongilose, encefalomielite, leishmaniose, doenças de chagas, Schistosomose, peste, tifo murino e febre amarela silvestre. Formas de imunidade (soros e vacinas). Inspeção de carne, leite e derivados (legislação). Manipulação e conservação dos alimentos: conservação pelo dessecamento, pela salga e pela salmoura. Conservação pelo frio (armazenamento e alterações físico-químicas). Resíduos químicos de carne. Controle de qualidade de pescado, congelado, curado e semi conservado. Processos tecnológicos e controle de qualidade dos alimentos. Características dos locais de produção, manipulação, armazenamento e comercialização dos alimentos e produtos de origem animal. Manipulação e acondicionamento do leite e seus derivados. Técnicas de coleta de material para exames histopatológicos, microbiológicos e toxicológicos. Deontologia Veterinária. Código de ética."
+  },
+  {
+   "codigo": 121,
+   "nome": "Assistente Social",
+   "nivel": "superior",
+   "vagas": null,
+   "vagasTexto": "CR",
+   "salario": "R$ 3.391,22",
+   "carga": "30h semanais",
+   "taxa": "R$ 150,00",
+   "requisitos": [
+    "Ensino Superior completo e registro no conselho de classe.",
+    "Aprovação em concurso público."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 28/02/2027. 40 questões com 4 alternativas."
+    }
+   ],
+   "area": "social_juridico",
+   "profissoes": [
+    "servico_social"
+   ],
+   "especificos": "O papel do Assistente Social. A prática do Serviço Social: referência teórica e prática. O Serviço Social e a interdisciplinaridade. Políticas de gestão de Assistência Social: planejamento, plano, programa, projetos, trabalho com comunidades, atendimento familiar e individual. Instrumental Técnico do Assistente Social (entrevistas individuais, abordagens em grupos, relatórios sociais, laudos técnicos e parecer técnico-social, visitas domiciliares etc.) O Serviço Social junto ao Conselho Tutelar e instituições de ensino. Gestão social das Políticas Públicas: elaboração, implementação, monitoramento e avaliação de programas e projetos sociais. A importância da pesquisa no processo de intervenção do Serviço Social. Conselhos e Conferências. Sistema Único de Saúde (SUS). Lei Orgânica da Assistência Social (LOAS). Sistema Único de Assistência Social (SUAS). Estatuto da Criança e Adolescente (ECA). A Política Nacional do Idoso – Lei Federal nº 10.741 de 01/10/2003 – Estatuto do Idoso. Políticas Públicas de Assistência Social. Lei Federal nº 8.662 de 7 de junho de 1993, e suas respectivas alterações. A Ética aplicada à ação profissional na política de Saúde. Parâmetros para atuação de Assistentes Sociais na Política de Assistência Social. Ética Profissional."
+  },
+  {
+   "codigo": 122,
+   "nome": "Nutricionista",
+   "nivel": "superior",
+   "vagas": 2,
+   "vagasTexto": "02 + CR",
+   "salario": "R$ 3.391,22",
+   "carga": "30h semanais",
+   "taxa": "R$ 150,00",
+   "requisitos": [
+    "Ensino Superior completo e registro no CRN.",
+    "Aprovação em concurso público."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 28/02/2027. 40 questões com 4 alternativas."
+    }
+   ],
+   "area": "saude_superior",
+   "profissoes": [
+    "nutricao"
+   ],
+   "especificos": "Lei Federal nº 8.234/1991 (Regulamenta a profissão de Nutricionista e determina outras providências); Resolução CFN nº 599/2018 (Dispõe sobre o Código de Ética e de conduta do Nutricionista); Resolução CFN nº 600/2018 (Definição das áreas de atuação do nutricionista e suas atribuições, indica parâmetros numéricos mínimos de referência, por área de atuação, para a efetividade dos serviços prestados à sociedade). Resolução ANVISA RDC nº 216/2004: Regulamento Técnico de Boas Práticas para Serviços de Alimentação; Programa Nacional de Alimentação do Escolar (PNAE) e do Trabalhador (PAT). Promoção da saúde e prevenção de doenças. Epidemiologia Nutricional: Transição epidemiológica, nutricional e alimentar no Brasil. Amamentação e alimentação complementar no primeiro ano de vida. Diagnóstico, tratamento e prevenção da obesidade e carências nutricionais na infância e adolescência. Política Nacional de Atenção Hospitalar (Portaria nº 3.390, de 30 de dezembro de 2013). Política Nacional de Atenção Básica (Portaria nº 2.436, de 21 de setembro de 2017). Constituição Federal de 1988 Artigos de 196 a 200."
+  }
+ ],
+ "comuns": {
+  "incompleto": {
+   "Língua Portuguesa": "Compreensão de texto. Reescrita de passagens do texto. Ortografia: emprego de letras, divisão silábica, acentuação. Classes das palavras e suas flexões. Verbos: conjugação, emprego dos tempos, modos e vozes verbais. Concordâncias: nominal e verbal. Regências: nominal e verbal. Colocação dos pronomes. Emprego dos sinais de pontuação. Semântica: sinonímia, antonímia, homonímia. Coletivos. Processos sintáticos: subordinação e coordenação. Pontuação.",
+   "Raciocínio Lógico-Matemático": "Números naturais, números inteiros, números racionais: quatro operações fundamentais (adição, subtração, divisão e multiplicação) em problemas envolvendo situações da vida prática, regra de três simples, porcentagem, grandezas proporcionais."
+  },
+  "fundamental": {
+   "Língua Portuguesa": "Compreensão de texto. Reescrita de passagens do texto. Ortografia: emprego de letras, divisão silábica, acentuação. Classes das palavras e suas flexões. Verbos: conjugação, emprego dos tempos, modos e vozes verbais. Concordâncias: nominal e verbal. Regências: nominal e verbal. Colocação dos pronomes. Emprego dos sinais de pontuação. Semântica: sinonímia, antonímia, homonímia. Coletivos. Processos sintáticos: subordinação e coordenação. Pontuação.",
+   "Raciocínio Lógico-Matemático": "Sistema de numeração. Conjuntos numéricos: números naturais, inteiros e racionais. Números racionais: frações, representação decimal de um racional. Números reais: adição, subtração, multiplicação, divisão, Porcentagem. Regra de três simples. Gráficos e tabelas (tratamento de informações). Medidas de comprimento. Problemas. Localizar objetos em representações do espaço. Identificar figuras geométricas e suas propriedades. Reconhecer transformações no plano. Aplicar relações e propriedades. Utilizar sistemas de medidas. Medir grandezas. Estimar e comparar grandezas. Conhecer e utilizar números. Realizar e aplicar operações. Ler, utilizar e interpretar informações apresentadas em tabelas e gráficos."
+  },
+  "medio": {
+   "Língua Portuguesa": "Leitura e interpretação de texto. Variações linguísticas. Funções da linguagem. Tipos e gêneros de texto. Coesão e coerência textuais. Ortografia (atualizada conforme as regras do novo Acordo Ortográfico): emprego de letras; uso de maiúsculas e minúsculas; acentuação tônica e gráfica; pontuação. Fonologia/ fonética: letra/fonema; encontros vocálicos, consonantais e dígrafos. Morfologia: elementos mórficos e processos de formação de palavras; classes de palavras. Sintaxe: termos das orações; orações coordenadas e subordinadas; concordância nominal e verbal; regência nominal e verbal; crase. Pontuação. Semântica: denotação, conotação; sinonímia, antonímia, homonímia e paronímia; polissemia e ambiguidade. Figuras de linguagem.",
+   "Legislação": "Lei 562 de 30 de novembro de 1972 - Estatuto dos Servidores Municipais (Regime Jurídico dos Servidores Públicos do Município de Paraguaçu) e Lei Orgânica do Município de Paraguaçu - MG.",
+   "Informática": "Hardware: Dispositivos de Armazenamento, Memórias e Periféricos. Sistemas Operacionais Windows/Linux: conceito de pastas, diretórios, arquivos e atalhos, área de trabalho, área de transferência, manipulação de arquivos e pastas, uso dos menus, programas e aplicativos, interação com o conjunto de aplicativos. Editor de Textos: estrutura básica dos documentos, edição e formatação de textos, cabeçalhos, parágrafos, fontes, colunas, marcadores simbólicos e numéricos, tabelas, impressão, controle de quebras e numeração de páginas, legendas, índices, inserção de objetos, campos predefinidos, caixas de texto. Planilhas Eletrônicas: estrutura básica das planilhas, conceitos de células, linhas, colunas, pastas e gráficos, elaboração de tabelas e gráficos, uso de fórmulas, funções e macros, impressão, inserção de objetos, campos predefinidos, controle de quebras e numeração de páginas, obtenção de dados externos, classificação de dados. Correio Eletrônico - uso de correio eletrônico, preparo e envio de mensagens, anexação de arquivos. Ferramentas de Comunicações e Reuniões On-line: Microsoft Teams, Google Meet, Zoom, Skype, Google Hangout. Internet: Intranet, Extranet, Protocolo e Serviço, Sítios de Busca e Pesquisa na internet, nuvem e redes sociais. Navegadores - Mozilla Firefox/Google Chrome – Internet: Navegação Internet, conceitos de URL, links, sites, busca e impressão de páginas. Redes sociais. Tecnologia da informação e segurança de dados. Segurança da Informação: Princípios de Segurança, Confidencialidade e Assinatura digital, Procedimentos de Segurança e Backup, Ferramentas de Segurança (antivírus e firewalls), Malwares, Ataques. Extensão e Arquivos.",
+   "Raciocínio Lógico-Matemático": "Sistema de numeração. Conjuntos numéricos: números naturais, inteiros e racionais. Números racionais: frações, representação decimal de um racional. Números reais: adição, subtração, multiplicação, divisão, Porcentagem. Regra de três simples. Gráficos e tabelas (tratamento de informações). Medidas de comprimento. Problemas. Localizar objetos em representações do espaço. Identificar figuras geométricas e suas propriedades. Reconhecer transformações no plano. Aplicar relações e propriedades. Utilizar sistemas de medidas. Medir grandezas. Estimar e comparar grandezas. Conhecer e utilizar números. Realizar e aplicar operações. Ler, utilizar e interpretar informações apresentadas em tabelas e gráficos."
+  },
+  "tecnico": {
+   "Língua Portuguesa": "Leitura e interpretação de texto. Variações linguísticas. Funções da linguagem. Tipos e gêneros de texto. Coesão e coerência textuais. Ortografia (atualizada conforme as regras do novo Acordo Ortográfico): emprego de letras; uso de maiúsculas e minúsculas; acentuação tônica e gráfica; pontuação. Fonologia/ fonética: letra/fonema; encontros vocálicos, consonantais e dígrafos. Morfologia: elementos mórficos e processos de formação de palavras; classes de palavras. Sintaxe: termos das orações; orações coordenadas e subordinadas; concordância nominal e verbal; regência nominal e verbal; crase. Pontuação. Semântica: denotação, conotação; sinonímia, antonímia, homonímia e paronímia; polissemia e ambiguidade. Figuras de linguagem.",
+   "Legislação": "Lei 562 de 30 de novembro de 1972 - Estatuto dos Servidores Municipais (Regime Jurídico dos Servidores Públicos do Município de Paraguaçu) e Lei Orgânica do Município de Paraguaçu - MG.",
+   "Informática": "Hardware: Dispositivos de Armazenamento, Memórias e Periféricos. Sistemas Operacionais Windows/Linux: conceito de pastas, diretórios, arquivos e atalhos, área de trabalho, área de transferência, manipulação de arquivos e pastas, uso dos menus, programas e aplicativos, interação com o conjunto de aplicativos. Editor de Textos: estrutura básica dos documentos, edição e formatação de textos, cabeçalhos, parágrafos, fontes, colunas, marcadores simbólicos e numéricos, tabelas, impressão, controle de quebras e numeração de páginas, legendas, índices, inserção de objetos, campos predefinidos, caixas de texto. Planilhas Eletrônicas: estrutura básica das planilhas, conceitos de células, linhas, colunas, pastas e gráficos, elaboração de tabelas e gráficos, uso de fórmulas, funções e macros, impressão, inserção de objetos, campos predefinidos, controle de quebras e numeração de páginas, obtenção de dados externos, classificação de dados. Correio Eletrônico - uso de correio eletrônico, preparo e envio de mensagens, anexação de arquivos. Ferramentas de Comunicações e Reuniões On-line: Microsoft Teams, Google Meet, Zoom, Skype, Google Hangout. Internet: Intranet, Extranet, Protocolo e Serviço, Sítios de Busca e Pesquisa na internet, nuvem e redes sociais. Navegadores - Mozilla Firefox/Google Chrome – Internet: Navegação Internet, conceitos de URL, links, sites, busca e impressão de páginas. Redes sociais. Tecnologia da informação e segurança de dados. Segurança da Informação: Princípios de Segurança, Confidencialidade e Assinatura digital, Procedimentos de Segurança e Backup, Ferramentas de Segurança (antivírus e firewalls), Malwares, Ataques. Extensão e Arquivos.",
+   "Raciocínio Lógico-Matemático": "Sistema de numeração. Conjuntos numéricos: números naturais, inteiros e racionais. Números racionais: frações, representação decimal de um racional. Números reais: adição, subtração, multiplicação, divisão, Porcentagem. Regra de três simples. Gráficos e tabelas (tratamento de informações). Medidas de comprimento. Problemas. Localizar objetos em representações do espaço. Identificar figuras geométricas e suas propriedades. Reconhecer transformações no plano. Aplicar relações e propriedades. Utilizar sistemas de medidas. Medir grandezas. Estimar e comparar grandezas. Conhecer e utilizar números. Realizar e aplicar operações. Ler, utilizar e interpretar informações apresentadas em tabelas e gráficos."
+  },
+  "superior": {
+   "Língua Portuguesa": "Compreensão, interpretação e reescritura de textos, com domínio das relações morfossintáticas, semânticas e discursivas. A Comunicação: linguagem, texto e discurso; o texto, contexto e a construção dos sentidos; Coesão e coerência textuais; Intertextualidade. Ortografia: emprego das letras e acentuação gráfica. Classes de palavras e suas flexões. Processo de formação de palavras. Verbos: conjugação, emprego dos tempos, modos e vozes verbais. Concordâncias nominal e verbal. Regências nominal e verbal. Emprego do acento indicativo da crase. Colocação dos pronomes. Emprego dos sinais de pontuação. Semântica: sinonímia, antonímia, homonímia, paronímia, polissemia e figuras de linguagem. Coletivos. Funções sintáticas de termos e de orações. Processos sintáticos: subordinação e coordenação.",
+   "Legislação": "Lei 562 de 30 de novembro de 1972 - Estatuto dos Servidores Municipais (Regime Jurídico dos Servidores Públicos do Município de Paraguaçu) e Lei Orgânica do Município de Paraguaçu - MG.",
+   "Informática": "Hardware: Dispositivos de Armazenamento, Memórias e Periféricos. Sistemas Operacionais Windows/Linux: conceito de pastas, diretórios, arquivos e atalhos, área de trabalho, área de transferência, manipulação de arquivos e pastas, uso dos menus, programas e aplicativos, interação com o conjunto de aplicativos. Editor de Textos: estrutura básica dos documentos, edição e formatação de textos, cabeçalhos, parágrafos, fontes, colunas, marcadores simbólicos e numéricos, tabelas, impressão, controle de quebras e numeração de páginas, legendas, índices, inserção de objetos, campos predefinidos, caixas de texto. Planilhas Eletrônicas: estrutura básica das planilhas, conceitos de células, linhas, colunas, pastas e gráficos, elaboração de tabelas e gráficos, uso de fórmulas, funções e macros, impressão, inserção de objetos, campos predefinidos, controle de quebras e numeração de páginas, obtenção de dados externos, classificação de dados. Correio Eletrônico - uso de correio eletrônico, preparo e envio de mensagens, anexação de arquivos. Ferramentas de Comunicações e Reuniões On-line: Microsoft Teams, Google Meet, Zoom, Skype, Google Hangout. Internet: Intranet, Extranet, Protocolo e Serviço, Sítios de Busca e Pesquisa na internet, nuvem e redes sociais. Navegadores - Mozilla Firefox/Google Chrome – Internet: Navegação Internet, conceitos de URL, links, sites, busca e impressão de páginas. Redes sociais. Tecnologia da informação e segurança de dados. Segurança da Informação: Princípios de Segurança, Confidencialidade e Assinatura digital, Procedimentos de Segurança e Backup, Ferramentas de Segurança (antivírus e firewalls), Malwares, Ataques. Extensão e Arquivos.",
+   "Raciocínio Lógico-Matemático": "Sistema de numeração. Conjuntos numéricos: números naturais, inteiros e racionais. Números racionais: frações, representação decimal de um racional. Números reais: adição, subtração, multiplicação, divisão, Porcentagem. Regra de três simples. Gráficos e tabelas (tratamento de informações). Medidas de comprimento. Problemas. Localizar objetos em representações do espaço. Identificar figuras geométricas e suas propriedades. Reconhecer transformações no plano. Aplicar relações e propriedades. Utilizar sistemas de medidas. Medir grandezas. Estimar e comparar grandezas. Conhecer e utilizar números. Realizar e aplicar operações. Ler, utilizar e interpretar informações apresentadas em tabelas e gráficos."
+  }
+ }
+}

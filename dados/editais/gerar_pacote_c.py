@@ -79,6 +79,8 @@ def gerar(slug: str) -> None:
     pasta = EDITAIS / d['pasta']
     pasta.mkdir(exist_ok=True)
     niveis = {p['nivel']: p['materias'] for p in d['provas']}
+    # `divisao`: matérias só para o app, quando o edital dá um total para várias disciplinas juntas (Cuiabá).
+    divisao = {p['nivel']: p.pop('divisao', p['materias']) for p in d['provas']}
     cidade = d['municipio']
     pref = re.sub(r'[^a-z0-9]+', '-', sem_acento(cidade)).strip('-')
     orgao_curto = d.get('orgaoCurto') or f"{'Câmara' if d.get('camara') else 'Prefeitura'} de {cidade}-{d['uf']}"
@@ -99,7 +101,7 @@ def gerar(slug: str) -> None:
         else:
             prova = c.get('prova', c['nivel'])
             assert prova in niveis, (c['nome'], prova)
-            provas_app.setdefault(prova, blocos(niveis[prova]))
+            provas_app.setdefault(prova, blocos(divisao[prova]))
         cargos_app.append({
             'codigo': c['codigo'], 'nome': c['nome'], 'area': c['area'], 'profissoes': c['profissoes'],
             'escolaridade': c['nivel'], 'vagas': c['vagas'], 'prova': prova,

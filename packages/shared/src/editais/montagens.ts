@@ -93,6 +93,8 @@ import { MONTAGEM_PARNAIBA_2026 } from './parnaiba2026/montagem.js';
 import { MONTAGEM_GLORIA_DO_GOITA_2026 } from './gloriaDoGoita2026/montagem.js';
 import { MONTAGEM_BALNEARIO_RINCAO_2026 } from './balnearioRincao2026/montagem.js';
 import { MONTAGEM_CAPAO_BONITO_DO_SUL_2026 } from './capaoBonitoDoSul2026/montagem.js';
+import { MONTAGEM_CAMARA_CUIABA_2026 } from './camaraCuiaba2026/montagem.js';
+import { MONTAGEM_PARAGUACU_2026 } from './paraguacu2026/montagem.js';
 
 export type { CargoDaMontagem, MontagemConcurso } from './montagem.js';
 
@@ -187,4 +189,6 @@ export const MONTAGENS: readonly MontagemConcurso[] = [
   MONTAGEM_GLORIA_DO_GOITA_2026,
   MONTAGEM_BALNEARIO_RINCAO_2026,
   MONTAGEM_CAPAO_BONITO_DO_SUL_2026,
+  MONTAGEM_CAMARA_CUIABA_2026,
+  MONTAGEM_PARAGUACU_2026,
 ];
