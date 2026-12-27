@@ -87,6 +87,9 @@ import { PACOTE_CAMPINA_GRANDE_2026 } from './campinaGrande2026/pacote.js';
 import { PACOTE_GRAMADO_2026 } from './gramado2026/pacote.js';
 import { PACOTE_CORUMBAIBA_2026 } from './corumbaiba2026/pacote.js';
 import { PACOTE_CAMPO_LIMPO_DE_GOIAS_2026 } from './campoLimpoDeGoias2026/pacote.js';
+import { PACOTE_ITAITINGA_2026 } from './itaitinga2026/pacote.js';
+import { PACOTE_SOLONOPOLE_2026 } from './solonopole2026/pacote.js';
+import { PACOTE_SILVANIA_2026 } from './silvania2026/pacote.js';
 
 export * from './biblioteca.js';
 export * from './pacote.js';
@@ -176,6 +179,9 @@ export const EDITAIS: readonly PacoteEdital[] = [
   PACOTE_GRAMADO_2026,
   PACOTE_CORUMBAIBA_2026,
   PACOTE_CAMPO_LIMPO_DE_GOIAS_2026,
+  PACOTE_ITAITINGA_2026,
+  PACOTE_SOLONOPOLE_2026,
+  PACOTE_SILVANIA_2026,
 ].map(comBiblioteca);
 
 /** Pacote do concurso pelo `concursos.slug` (null = concurso ainda sem pacote). */

@@ -117,3 +117,6 @@ A licença continua a do arquivo de origem (tabelas acima). As versões de baixa
 | gramado-rs.png | Gramado-RS | Wikimedia Commons, "Brasao Gramado.png", reduzido para PNG de 960 px de altura; igual ao brasão do edital nº 01/2026 | Domínio público |
 | corumbaiba-go.png | Corumbaíba-GO | Wikimedia Commons, "Brasão Corumbaíba Goiás.png" | Domínio público |
 | campo-limpo-de-goias-go.png | Campo Limpo de Goiás-GO | Cabeçalho do edital nº 01/2026, igual ao do site da Prefeitura | Símbolo oficial do município |
+| itaitinga-ce.png | Itaitinga-CE | Wikimedia Commons, "Brasão de Itaitinga, CE.png" (Márcio Moreira e Clistenes Uchôa); igual ao do edital nº 01/2026 | Domínio público |
+| solonopole-ce.png | Solonópole-CE | Wikimedia Commons, "Brasao Municipio de Solonopole.jpg" (Idemontierjunior), fundo retirado; igual ao do edital nº 01/2026 | CC BY-SA 4.0 |
+| silvania-go.png | Silvânia-GO | Cabeçalho do edital nº 01/2026, só o escudo | Símbolo oficial do município |

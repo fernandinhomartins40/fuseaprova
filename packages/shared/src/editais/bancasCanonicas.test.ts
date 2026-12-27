@@ -45,6 +45,8 @@ const NO_BANCO = [
   // 27/12/2026: comprada na Quest; o pacote de questões entra antes de o concurso abrir
   'Idecan',
   'Itame',
+  'IDIB',
+  'Fundação Aroeira',
 ].map(chaveBanca);
 
 describe('bancas dos pacotes de edital', () => {

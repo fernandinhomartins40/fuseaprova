@@ -84,6 +84,9 @@ import { MONTAGEM_CAMPINA_GRANDE_2026 } from './campinaGrande2026/montagem.js';
 import { MONTAGEM_GRAMADO_2026 } from './gramado2026/montagem.js';
 import { MONTAGEM_CORUMBAIBA_2026 } from './corumbaiba2026/montagem.js';
 import { MONTAGEM_CAMPO_LIMPO_DE_GOIAS_2026 } from './campoLimpoDeGoias2026/montagem.js';
+import { MONTAGEM_ITAITINGA_2026 } from './itaitinga2026/montagem.js';
+import { MONTAGEM_SOLONOPOLE_2026 } from './solonopole2026/montagem.js';
+import { MONTAGEM_SILVANIA_2026 } from './silvania2026/montagem.js';
 
 export type { CargoDaMontagem, MontagemConcurso } from './montagem.js';
 
@@ -169,4 +172,7 @@ export const MONTAGENS: readonly MontagemConcurso[] = [
   MONTAGEM_GRAMADO_2026,
   MONTAGEM_CORUMBAIBA_2026,
   MONTAGEM_CAMPO_LIMPO_DE_GOIAS_2026,
+  MONTAGEM_ITAITINGA_2026,
+  MONTAGEM_SOLONOPOLE_2026,
+  MONTAGEM_SILVANIA_2026,
 ];

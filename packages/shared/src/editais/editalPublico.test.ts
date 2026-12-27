@@ -64,11 +64,12 @@ describe('EditalPublico (D77)', () => {
     );
   });
 
-  it('D94: todo concurso tem de 1 a 2 páginas de inscrição (uma por edital em Campina Grande), específicas e em https', () => {
+  it('D94: todo concurso tem de 1 a 2 páginas de inscrição (uma por edital em Campina Grande e Itaitinga), específicas e em https', () => {
     for (const p of EDITAIS) {
       const links = linksDeInscricao(p.edital!);
       // Campina Grande: geral, Guarda e Trânsito são três editais, cada um com a sua página de inscrição.
-      const maximo = p.slug === 'campina-grande-pb-2026' ? 3 : 2;
+      // Itaitinga: idem, com os editais 01, 02 e 03.
+      const maximo = ['campina-grande-pb-2026', 'itaitinga-ce-2026'].includes(p.slug) ? 3 : 2;
       expect(links.length, p.slug).toBeGreaterThanOrEqual(1);
       expect(links.length, p.slug).toBeLessThanOrEqual(maximo);
       for (const { url } of links) expect(url, p.slug).toMatch(/^https:\/\//);
