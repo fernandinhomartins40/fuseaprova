@@ -969,3 +969,10 @@ A Apostila Certa (R$ 97) aceita, além do Pix, o cartão em 1 a 3 parcelas sem j
 - O cupom ganhou `celular`, `cpf` e `parcelas_max`. Cada pessoa tem o seu código, com 1 uso. Quem já tem cadastro: vale só no CPF dele. Quem não tem: a conta precisa ter o WhatsApp convidado, e a primeira cobrança prende o convite ao CPF.
 - O Pix gerado antes do fim do prazo segue pagável até vencer (24 h).
 - Lembretes pelo painel de campanhas, que para de escrever a quem comprar (evento `compra`), pagar por fora (evento `parar`), responder ou pedir para sair.
+
+## D97: Palmital a R$ 247 no Pix ou R$ 297 em até 10x (26/12/2026, decisão do dono)
+
+- Substitui a D88 (Palmital em R$ 197 até a prova). Os R$ 197 valem até 03/01/2027; em 04/01 o preço vira sozinho.
+- `concursos` ganhou `cartao_centavos` e `cartao_parcelas`: preço cheio próprio no cartão e máximo de parcelas (até 10). Vazios, o cartão custa o mesmo que o Pix, em até 6x. Durante a promoção, o cartão acompanha o Pix.
+- Com preço maior no cartão, a tela não diz "sem juros".
+- A página inicial mostra o preço de Palmital, e não mais o geral. Os termos deixaram de dizer que o pagamento é só por Pix.

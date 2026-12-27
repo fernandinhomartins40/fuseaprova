@@ -58,6 +58,8 @@ async function itensPrecoConcurso(db: Db, config: Config, lista: Concurso[], ago
     precoDeCentavos: c.precoDeCentavos,
     promoCentavos: c.promoCentavos,
     promoAte: c.promoAte,
+    cartaoCentavos: c.cartaoCentavos,
+    cartaoParcelas: c.cartaoParcelas,
     vigente: precoVigenteConcurso({ global: valores, concurso: c, agora }),
     grupoUrl: grupoDoConcurso(c.links),
     pixPendentes: Number(pend.find((p) => p.id === c.id)?.n ?? 0),
@@ -237,7 +239,7 @@ export function rotasSuperPrecos(r: Registrador): void {
     const cobrancasCanceladas = await sincronizarPixPendentes(deps, agora, { concursoId: c.id });
     await auditarSuper(ctx, 'concurso.preco', `concurso:${c.id}`, {
       motivo,
-      antes: { precoCentavos: c.precoCentavos, precoDeCentavos: c.precoDeCentavos, promoCentavos: c.promoCentavos, promoAte: c.promoAte },
+      antes: { precoCentavos: c.precoCentavos, precoDeCentavos: c.precoDeCentavos, promoCentavos: c.promoCentavos, promoAte: c.promoAte, cartaoCentavos: c.cartaoCentavos, cartaoParcelas: c.cartaoParcelas },
       depois: { ...valores },
       detalhes: { slug: c.slug, cobrancasCanceladas },
     });

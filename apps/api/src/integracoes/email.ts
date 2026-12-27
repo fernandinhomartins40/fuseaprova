@@ -105,7 +105,7 @@ const ARREPENDIMENTO = 'Você tem 7 dias para desistir da compra com reembolso i
 /** D43: como o pedido foi pago, para o recibo (null = Pix). */
 export function formaDePagamento(parcelas: number | null): string {
   if (!parcelas) return 'Pix, pagamento único';
-  return parcelas > 1 ? `Cartão de crédito em ${parcelas}x sem juros` : 'Cartão de crédito, à vista';
+  return parcelas > 1 ? `Cartão de crédito em ${parcelas}x` : 'Cartão de crédito, à vista';
 }
 
 export function emailBoasVindas(d: {

@@ -1969,6 +1969,8 @@ function vitrineMock() {
     precoCentavos: 39700,
     precoDeCentavos: null,
     promoAte: null,
+    cartaoCentavos: 39700,
+    parcelasMax: 6,
     grupoUrl: null,
   };
 }
@@ -1985,6 +1987,8 @@ function meusConcursos() {
     comDesconto,
     precoDeCentavos: null,
     promoAte: null,
+    cartaoCentavos: preco,
+    parcelasMax: 6,
     titulo: `Concurso da Prefeitura de ${c.municipio} – ${c.uf}`,
     brasaoUrl: null,
     venda: 'vendendo' as const,

@@ -168,7 +168,7 @@ describe('MCP: preço e grupo pelo slug (D85)', () => {
       })
     ).json().result;
     expect(definir.isError, definir.content[0].text).toBe(false);
-    expect(JSON.parse(definir.content[0].text).item.vigente).toEqual({ centavos: 19700, deCentavos: 39700, promoAte: '2026-12-31' });
+    expect(JSON.parse(definir.content[0].text).item.vigente).toMatchObject({ centavos: 19700, deCentavos: 39700, promoAte: '2026-12-31' });
 
     const url = 'https://chat.whatsapp.com/AbCdEf1234567890XyZ';
     const grupo = (await rpc(k.token, 'tools/call', { name: 'superConcursoGrupoSalvar', arguments: { params: { slug: SLUG }, corpo: { url, motivo: 'Grupo criado pelo dono' } } })).json().result;

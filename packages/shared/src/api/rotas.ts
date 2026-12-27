@@ -290,7 +290,7 @@ export const ROTAS = {
     metodo: 'POST',
     caminho: '/pagamento/cartao',
     guarda: 'aluno',
-    descricao: 'D43: cobrança no cartão em até 6x sem juros (página do Asaas); só até a data de CARTAO_ATE.',
+    descricao: 'D43: cobrança no cartão até o máximo de parcelas do concurso (página do Asaas); só até a data de CARTAO_ATE.',
     corpo: pag.CartaoEntrada,
     resposta: pag.CartaoResposta,
     limite: { max: 10, janelaMs: HORA, por: 'usuario' },
@@ -2149,7 +2149,7 @@ export const ROTAS = {
     caminho: '/super/concursos-precos/:slug',
     guarda: 'superadmin',
     descricao:
-      'D85: define o preço de um concurso pelo slug (centavos; null = volta ao global). promoCentavos + promoAte (AAAA-MM-DD) dão a promoção até o fim desse dia; depois volta sozinha ao cheio. Cancela no Asaas os Pix pendentes do concurso com valor antigo.',
+      'D85: define o preço de um concurso pelo slug (centavos; null = volta ao global). promoCentavos + promoAte (AAAA-MM-DD) dão a promoção até o fim desse dia; depois volta sozinha ao cheio. cartaoCentavos e cartaoParcelas (até 10) dão outro preço cheio no cartão. Cancela no Asaas os Pix pendentes do concurso com valor antigo.',
     params: pub.SlugParams,
     corpo: pr.PrecoConcursoSalvarEntrada,
     resposta: pr.PrecoConcursoSalvarResposta,

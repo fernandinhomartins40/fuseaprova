@@ -128,7 +128,8 @@ const NOMES_VENDA: Record<PrecoConcursoItem['venda'], string> = {
 function textoVigente(c: PrecoConcursoItem): string {
   const v = c.vigente;
   const ate = v.promoAte ? ` até ${v.promoAte.slice(8, 10)}/${v.promoAte.slice(5, 7)}` : '';
-  return `${formatarReais(v.centavos)}${ate}${v.deCentavos ? ` (de ${formatarReais(v.deCentavos)})` : ''}`;
+  const cartao = v.cartaoCentavos > v.centavos ? ` no Pix, ${formatarReais(v.cartaoCentavos)} em até ${v.parcelasMax}x no cartão` : '';
+  return `${formatarReais(v.centavos)}${ate}${v.deCentavos ? ` (de ${formatarReais(v.deCentavos)})` : ''}${cartao}`;
 }
 
 function PrecosConcursos() {
@@ -214,6 +215,8 @@ function EditorPrecoConcurso({ concurso, aoFechar }: { concurso: PrecoConcursoIt
     de: paraCampo(concurso.precoDeCentavos),
     promo: paraCampo(concurso.promoCentavos),
     promoAte: concurso.promoAte ?? '',
+    cartao: paraCampo(concurso.cartaoCentavos),
+    parcelas: concurso.cartaoParcelas ? String(concurso.cartaoParcelas) : '',
     motivo: '',
   });
   const recon = useReconfirmacao();
@@ -227,6 +230,8 @@ function EditorPrecoConcurso({ concurso, aoFechar }: { concurso: PrecoConcursoIt
           precoDeCentavos: centavos(f.de),
           promoCentavos: centavos(f.promo),
           promoAte: f.promoAte || null,
+          cartaoCentavos: centavos(f.cartao),
+          cartaoParcelas: f.parcelas.trim() ? Number(f.parcelas) : null,
           motivo: f.motivo.trim(),
           confirmacao: recon.confirmacao ?? {},
         },
@@ -289,6 +294,22 @@ function EditorPrecoConcurso({ concurso, aoFechar }: { concurso: PrecoConcursoIt
             onChange={(e) => setF({ ...f, promoAte: e.target.value })}
             erro={erros.promoAte}
             ajuda="Vale até 23:59 deste dia (horário de Brasília) e depois volta sozinha ao preço cheio."
+          />
+          <CampoTexto
+            rotulo="Preço cheio no cartão (R$, opcional)"
+            inputMode="decimal"
+            value={f.cartao}
+            onChange={(e) => setF({ ...f, cartao: e.target.value })}
+            erro={invalido(f.cartao) ?? erros.cartaoCentavos}
+            ajuda="Vazio: o mesmo do Pix. Na promoção, o cartão acompanha o Pix."
+          />
+          <CampoTexto
+            rotulo="Máximo de parcelas (opcional)"
+            inputMode="numeric"
+            value={f.parcelas}
+            onChange={(e) => setF({ ...f, parcelas: e.target.value })}
+            erro={erros.cartaoParcelas}
+            ajuda="Até 10. Vazio: 6x."
           />
           <CampoArea rotulo="Motivo da alteração (fica na auditoria)" rows={2} maxLength={500} value={f.motivo} onChange={(e) => setF({ ...f, motivo: e.target.value })} erro={erros.motivo} />
           {recon.campo}

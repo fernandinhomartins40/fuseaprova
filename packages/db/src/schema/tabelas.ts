@@ -178,6 +178,9 @@ export const concursos = pgTable('concursos', {
   /** D85: preço da promoção, que vale até o fim de `promo_ate` (São Paulo) e volta sozinha ao cheio. */
   promoCentavos: integer('promo_centavos'),
   promoAte: dia('promo_ate'),
+  /** D97: preço cheio no cartão e máximo de parcelas (null = o mesmo do Pix, em até 6x). Não valem na promoção. */
+  cartaoCentavos: integer('cartao_centavos'),
+  cartaoParcelas: smallint('cartao_parcelas'),
   criadoEm: criadoEm(),
   atualizadoEm: atualizadoEm(),
 });

@@ -38,6 +38,9 @@ export function descreverCupom(cupom: RegraCupom, formatar: (centavos: number) =
   return cupom.tipo === 'percentual' ? `${cupom.valor}% de desconto` : `${formatar(cupom.valor)} de desconto`;
 }
 
+/** Parcelas do cartão quando o concurso não define outra quantidade (D43). */
+export const PARCELAS_CARTAO_PADRAO = 6;
+
 /* -------------------------------------------- preço próprio por concurso (D85) */
 
 /** Colunas de preço de `concursos`. Tudo null = vale o preço global (D23), como sempre foi. */
@@ -49,6 +52,10 @@ export interface PrecoProprioConcurso {
   promoCentavos: number | null;
   /** AAAA-MM-DD: a promoção vale até o fim desse dia em São Paulo e depois volta sozinha ao cheio. */
   promoAte: string | null;
+  /** D97: preço cheio no cartão. null = o mesmo do Pix. */
+  cartaoCentavos?: number | null;
+  /** D97: máximo de parcelas do preço cheio. null = PARCELAS_CARTAO_PADRAO. */
+  cartaoParcelas?: number | null;
 }
 
 export interface PrecoVigente {
@@ -57,6 +64,9 @@ export interface PrecoVigente {
   deCentavos: number | null;
   /** Último dia da promoção que vale agora; null sem promoção. */
   promoAte: string | null;
+  /** D97: preço no cartão (igual a `centavos` na promoção ou sem preço próprio no cartão). */
+  cartaoCentavos: number;
+  parcelasMax: number;
 }
 
 /** Preço que um concurso cobra agora de quem compra o 1º concurso. */
@@ -70,7 +80,13 @@ export function precoVigenteConcurso(o: {
   const naPromo = c.promoCentavos !== null && c.promoAte !== null && diaSP(o.agora) <= c.promoAte;
   const centavos = naPromo ? (c.promoCentavos ?? cheio) : cheio;
   const de = c.precoDeCentavos ?? (naPromo ? cheio : c.precoCentavos === null ? global.precoDeCentavos : null);
-  return { centavos, deCentavos: de !== null && de > centavos ? de : null, promoAte: naPromo ? c.promoAte : null };
+  return {
+    centavos,
+    deCentavos: de !== null && de > centavos ? de : null,
+    promoAte: naPromo ? c.promoAte : null,
+    cartaoCentavos: naPromo ? centavos : (c.cartaoCentavos ?? centavos),
+    parcelasMax: naPromo ? PARCELAS_CARTAO_PADRAO : (c.cartaoParcelas ?? PARCELAS_CARTAO_PADRAO),
+  };
 }
 
 /**
@@ -78,11 +94,11 @@ export function precoVigenteConcurso(o: {
  * adicional (global) e o vigente do concurso; o cupom vem por cima, depois.
  */
 export function precoParaAluno(
-  vigente: Pick<PrecoVigente, 'centavos'>,
+  vigente: Pick<PrecoVigente, 'centavos' | 'cartaoCentavos' | 'parcelasMax'>,
   adicionalCentavos: number,
   jaPagouOutro: boolean,
-): { centavos: number; comDesconto: boolean } {
+): { centavos: number; comDesconto: boolean; cartaoCentavos: number; parcelasMax: number } {
   return jaPagouOutro && adicionalCentavos <= vigente.centavos
-    ? { centavos: adicionalCentavos, comDesconto: true }
-    : { centavos: vigente.centavos, comDesconto: false };
+    ? { centavos: adicionalCentavos, comDesconto: true, cartaoCentavos: adicionalCentavos, parcelasMax: PARCELAS_CARTAO_PADRAO }
+    : { centavos: vigente.centavos, comDesconto: false, cartaoCentavos: vigente.cartaoCentavos, parcelasMax: vigente.parcelasMax };
 }

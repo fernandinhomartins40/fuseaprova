@@ -319,6 +319,7 @@ function PrecoConcurso({ c }: { c: Parameters<typeof textoPreco>[0] }) {
     <p className={s.preco}>
       {t.de ? <del className={s.precoDe}>{t.de}</del> : null} <strong>{t.preco}</strong>
       {t.ate ? ` até ${t.ate}` : ''}
+      {t.cartao ? ` no Pix ou ${t.cartao}` : ''}
     </p>
   );
 }

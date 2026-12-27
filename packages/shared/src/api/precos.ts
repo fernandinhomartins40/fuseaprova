@@ -75,6 +75,10 @@ const PrecoConcursoBase = z.object({
   promoCentavos: Centavos.nullable(),
   /** AAAA-MM-DD: a promoção vale até 23:59 desse dia (São Paulo) e depois volta sozinha ao cheio. */
   promoAte: Dia.nullable(),
+  /** D97: preço cheio no cartão. null = o mesmo do Pix. Não vale durante a promoção. */
+  cartaoCentavos: Centavos.nullable().default(null),
+  /** D97: máximo de parcelas do preço cheio. null = 6. */
+  cartaoParcelas: z.number().int().min(1).max(PARCELAS_CARTAO_MAX, `O máximo é ${PARCELAS_CARTAO_MAX}x.`).nullable().default(null),
 });
 
 function regraPrecoConcurso(
@@ -110,7 +114,7 @@ export const PrecoConcursoItem = PrecoConcursoBase.extend({
   nome: z.string(),
   venda: z.enum(VENDAS_CONCURSO),
   /** O que o 1º concurso paga agora (com a promoção, se valer). */
-  vigente: z.object({ centavos: z.number().int(), deCentavos: z.number().int().nullable(), promoAte: Dia.nullable() }),
+  vigente: z.object({ centavos: z.number().int(), deCentavos: z.number().int().nullable(), promoAte: Dia.nullable(), cartaoCentavos: z.number().int(), parcelasMax: z.number().int() }),
   /** Link do grupo de estudos do WhatsApp (o link de `concursos.links` em chat.whatsapp.com). */
   grupoUrl: z.string().nullable(),
   /** Pix ainda não pagos deste concurso (refeitos se o valor deles mudar). */

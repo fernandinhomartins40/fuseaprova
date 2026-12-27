@@ -22,6 +22,7 @@ import {
   NOMES_AREA,
   NOMES_STATUS_CONCURSO,
   type Dia,
+  PARCELAS_CARTAO_PADRAO,
   precoParaAluno,
   precoVigenteConcurso,
 } from '@fuse/shared';
@@ -37,7 +38,7 @@ import { vendaAberta, vendaEfetiva } from '@fuse/shared/editais';
 import type { Deps, Usuario } from '../contexto.js';
 import { falha } from '../http/erros.js';
 import type { Db } from '../util.js';
-import { lerPrecos, precoBase } from './precos.js';
+import { lerPrecos, precoBase, type PrecoBase } from './precos.js';
 import { tituloDoConcurso, urlDoBrasao } from './vitrine.js';
 import { concursoDoUsuario, modoEdital, siglaConcurso, type Cargo, type Concurso } from './usuario.js';
 
@@ -72,7 +73,7 @@ export async function precoDoConcurso(
   usuarioId: string,
   concursoId: string,
   agora: Date,
-): Promise<{ centavos: number; comDesconto: boolean }> {
+): Promise<PrecoBase> {
   // D23/D85: os valores são os vigentes (do concurso ou, sem preço próprio, os globais).
   return precoBase(deps, db, usuarioId, concursoId, agora);
 }
@@ -246,7 +247,7 @@ export async function guardarCargoNoConcurso(
 
 /* ----------------------------------------------------------- listas e ações */
 
-type PrecoResumo = { centavos: number; comDesconto: boolean; deCentavos: number | null; promoAte: string | null };
+type PrecoResumo = { centavos: number; comDesconto: boolean; deCentavos: number | null; promoAte: string | null; cartaoCentavos: number; parcelasMax: number };
 
 function resumo(c: Concurso, agora: Date, preco: PrecoResumo): ConcursoResumo {
   return {
@@ -266,6 +267,8 @@ function resumo(c: Concurso, agora: Date, preco: PrecoResumo): ConcursoResumo {
     comDesconto: preco.comDesconto,
     precoDeCentavos: preco.deCentavos,
     promoAte: preco.promoAte,
+    cartaoCentavos: preco.cartaoCentavos,
+    parcelasMax: preco.parcelasMax,
     titulo: tituloDoConcurso(c),
     brasaoUrl: urlDoBrasao(c.brasao),
     venda: vendaEfetiva(c, agora),
@@ -301,7 +304,7 @@ export async function montarMeusConcursos(deps: Deps, u: Usuario, agora: Date): 
   return {
     ativoId: ativo?.id ?? null,
     seguidos: linhas.map(({ l, c, cargoNome }) => ({
-      ...resumo(c, agora, l.acesso ? { centavos: 0, comDesconto: false, deCentavos: null, promoAte: null } : precoPara(c)),
+      ...resumo(c, agora, l.acesso ? { centavos: 0, comDesconto: false, deCentavos: null, promoAte: null, cartaoCentavos: 0, parcelasMax: PARCELAS_CARTAO_PADRAO } : precoPara(c)),
       cargo: l.cargoId && cargoNome ? { id: l.cargoId, nome: cargoNome } : null,
       acesso: l.acesso,
       // D33/D77: validade do acesso, para "Meus concursos".

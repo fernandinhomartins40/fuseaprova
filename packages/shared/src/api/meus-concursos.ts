@@ -31,6 +31,9 @@ export const ConcursoResumo = z.object({
   precoDeCentavos: z.number().int().nullable(),
   /** D85: último dia da promoção do concurso ou null. */
   promoAte: Dia.nullable(),
+  /** D97: preço no cartão e máximo de parcelas de agora. */
+  cartaoCentavos: z.number().int(),
+  parcelasMax: z.number().int(),
   /** D77: "Concurso da Prefeitura de X – UF". */
   titulo: z.string(),
   /** D77: brasão do município (sempre com o aviso de curso independente). */

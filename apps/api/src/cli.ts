@@ -58,7 +58,7 @@
  *
  * D85:
  *   pnpm --filter @fuse/api cli concurso:precos <arquivo.json> --motivo "..." [--confirmar]
- *     Aplica o preço de vários concursos: [{ slug, precoCentavos, precoDeCentavos, promoCentavos, promoAte }].
+ *     Aplica o preço de vários concursos: [{ slug, precoCentavos, precoDeCentavos, promoCentavos, promoAte, cartaoCentavos, cartaoParcelas }].
  *     Mesma validação e auditoria do /super. Concurso com Pix pendente é pulado (mude pelo /super).
  */
 import { existsSync, readdirSync, readFileSync } from 'node:fs';

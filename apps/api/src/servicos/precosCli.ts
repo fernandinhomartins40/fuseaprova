@@ -65,7 +65,7 @@ export async function aplicarPrecosConcursos(
       `concurso:${c.id}`,
       {
         motivo: opcoes.motivo,
-        antes: { precoCentavos: c.precoCentavos, precoDeCentavos: c.precoDeCentavos, promoCentavos: c.promoCentavos, promoAte: c.promoAte },
+        antes: { precoCentavos: c.precoCentavos, precoDeCentavos: c.precoDeCentavos, promoCentavos: c.promoCentavos, promoAte: c.promoAte, cartaoCentavos: c.cartaoCentavos, cartaoParcelas: c.cartaoParcelas },
         depois: { ...valores },
         detalhes: { slug: c.slug, via: 'cli concurso:precos' },
       },

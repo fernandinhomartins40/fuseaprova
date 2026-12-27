@@ -280,6 +280,16 @@ export interface PrecoPedido {
   /** Preço de concurso adicional (quem já pagou outro). */
   comDesconto: boolean;
   cupom: Cupom | null;
+  /** D97: máximo de parcelas no cartão (do cupom ou do concurso). */
+  parcelasMax: number;
+}
+
+/** O que o aluno paga, sem cupom, no Pix (`centavos`) e no cartão (D97). */
+export interface PrecoBase {
+  centavos: number;
+  comDesconto: boolean;
+  cartaoCentavos: number;
+  parcelasMax: number;
 }
 
 /** Sem preço próprio (D85): vale o global. */
@@ -295,7 +305,7 @@ export async function precoBase(
   usuarioId: string,
   concursoId: string,
   agora: Date,
-): Promise<{ centavos: number; comDesconto: boolean }> {
+): Promise<PrecoBase> {
   const { valores } = await lerPrecos(db, deps.config);
   const [c] = await db
     .select({
@@ -303,6 +313,8 @@ export async function precoBase(
       precoDeCentavos: concursos.precoDeCentavos,
       promoCentavos: concursos.promoCentavos,
       promoAte: concursos.promoAte,
+      cartaoCentavos: concursos.cartaoCentavos,
+      cartaoParcelas: concursos.cartaoParcelas,
     })
     .from(concursos)
     .where(eq(concursos.id, concursoId));
@@ -323,11 +335,12 @@ export async function precoBase(
   return precoParaAluno(vigente, valores.precoAdicionalCentavos, !!outro);
 }
 
-export function precoComCupom(base: { centavos: number; comDesconto: boolean }, cupom: Cupom | null, forma: FormaCupom = 'pix'): PrecoPedido {
-  if (!cupom) return { ...base, originalCentavos: null, cupom: null };
+export function precoComCupom(base: PrecoBase, cupom: Cupom | null, forma: FormaCupom = 'pix'): PrecoPedido {
+  const cheio = forma === 'cartao' ? base.cartaoCentavos : base.centavos;
+  if (!cupom) return { centavos: cheio, originalCentavos: null, comDesconto: base.comDesconto, cupom: null, parcelasMax: base.parcelasMax };
   const regra = forma === 'cartao' && cupom.valorCartao !== null ? { tipo: cupom.tipo, valor: cupom.valorCartao } : cupom;
-  const { centavos, descontoCentavos } = aplicarCupom(base.centavos, regra);
-  return { centavos, originalCentavos: descontoCentavos ? base.centavos : null, comDesconto: base.comDesconto, cupom };
+  const { centavos, descontoCentavos } = aplicarCupom(cheio, regra);
+  return { centavos, originalCentavos: descontoCentavos ? cheio : null, comDesconto: base.comDesconto, cupom, parcelasMax: cupom.parcelasMax ?? base.parcelasMax };
 }
 
 export function descricaoCupom(cupom: Cupom): string {

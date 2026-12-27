@@ -229,7 +229,7 @@ async function clienteAsaasDo(deps: Deps, u: UsuarioCompleto): Promise<string> {
   return c.id;
 }
 
-/** D43: o cartão em até 6x está à venda hoje (até o dia CARTAO_ATE, em São Paulo)? */
+/** D43: o cartão está à venda hoje (até o dia CARTAO_ATE, em São Paulo)? */
 export function cartaoDisponivel(config: Deps['config'], agora: Date): boolean {
   return !!config.cartaoAte && diaSP(agora) <= config.cartaoAte;
 }
@@ -237,7 +237,7 @@ export function cartaoDisponivel(config: Deps['config'], agora: Date): boolean {
 const TEXTO_CARTAO_ERRO = 'Não foi possível abrir o pagamento no cartão agora. Tente de novo em alguns minutos ou pague com Pix.';
 
 /**
- * POST /pagamento/cartao (D43): cartão em 1 a 6 parcelas, sem juros para o aluno (a taxa do Asaas
+ * POST /pagamento/cartao (D43): cartão até o máximo de parcelas do concurso (a taxa do Asaas
  * fica com o dono). O aluno digita o cartão na página do Asaas; o webhook libera como no Pix.
  * Reaproveita o cartão pendente com o mesmo valor, cupom e parcelas; senão cria outro e remove o antigo.
  */
@@ -256,8 +256,8 @@ export async function gerarCartao(
   const { db, asaas } = deps;
   const resultado = await umPorAluno(usuario.id, async () => {
     const { u, concurso, cupom, preco } = await dadosDaCompra(deps, usuario.id, agora, concursoIdPedido, cupomCodigo, 'cartao');
-    if (cupom?.parcelasMax && parcelas > cupom.parcelasMax) {
-      throw falha('validacao', `Com este cupom, o cartão vai até ${cupom.parcelasMax}x.`, { parcelas: `Até ${cupom.parcelasMax}x.` });
+    if (parcelas > preco.parcelasMax) {
+      throw falha('validacao', `O cartão vai até ${preco.parcelasMax}x.`, { parcelas: `Até ${preco.parcelasMax}x.` });
     }
     const [pendente] = await db
       .select()
@@ -355,7 +355,7 @@ export async function consultarCupom(
   const cupom = await cupomValido(db, codigo, concurso.id, agora, usuario.id);
   const base = await precoDoConcurso(deps, db, usuario.id, concurso.id, agora);
   const pix = cupom.valePix ? precoComCupom(base, cupom, 'pix').centavos : base.centavos;
-  const cartao = cupom.valeCartao ? precoComCupom(base, cupom, 'cartao').centavos : base.centavos;
+  const cartao = cupom.valeCartao ? precoComCupom(base, cupom, 'cartao').centavos : base.cartaoCentavos;
   return {
     codigo: cupom.codigo,
     descricao: descricaoCupom(cupom),

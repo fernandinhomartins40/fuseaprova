@@ -64,19 +64,19 @@ describe('precoVigenteConcurso (D85)', () => {
   const madrugada20 = new Date('2026-12-20T03:00:00Z');
 
   it('sem nada próprio vale o global, com o riscado global (Palmital igual)', () => {
-    expect(precoVigenteConcurso({ global, concurso: nulo, agora: noite19 })).toEqual({ centavos: 19700, deCentavos: 39700, promoAte: null });
+    expect(precoVigenteConcurso({ global, concurso: nulo, agora: noite19 })).toEqual({ centavos: 19700, deCentavos: 39700, promoAte: null, cartaoCentavos: 19700, parcelasMax: 6 });
     expect(precoVigenteConcurso({ global: { precoCentavos: 19700, precoDeCentavos: null }, concurso: nulo, agora: noite19 }).deCentavos).toBeNull();
   });
 
   it('preço próprio sem riscado não herda o riscado global', () => {
-    expect(precoVigenteConcurso({ global, concurso: { ...nulo, precoCentavos: 29700 }, agora: noite19 })).toEqual({ centavos: 29700, deCentavos: null, promoAte: null });
+    expect(precoVigenteConcurso({ global, concurso: { ...nulo, precoCentavos: 29700 }, agora: noite19 })).toEqual({ centavos: 29700, deCentavos: null, promoAte: null, cartaoCentavos: 29700, parcelasMax: 6 });
     expect(precoVigenteConcurso({ global, concurso: { ...nulo, precoCentavos: 29700, precoDeCentavos: 49700 }, agora: noite19 }).deCentavos).toBe(49700);
   });
 
   it('promoção vale até o fim do dia em São Paulo e volta sozinha ao cheio', () => {
     const c = { ...nulo, precoCentavos: 29700, promoCentavos: 19700, promoAte: '2026-12-19' };
-    expect(precoVigenteConcurso({ global, concurso: c, agora: noite19 })).toEqual({ centavos: 19700, deCentavos: 29700, promoAte: '2026-12-19' });
-    expect(precoVigenteConcurso({ global, concurso: c, agora: madrugada20 })).toEqual({ centavos: 29700, deCentavos: null, promoAte: null });
+    expect(precoVigenteConcurso({ global, concurso: c, agora: noite19 })).toEqual({ centavos: 19700, deCentavos: 29700, promoAte: '2026-12-19', cartaoCentavos: 19700, parcelasMax: 6 });
+    expect(precoVigenteConcurso({ global, concurso: c, agora: madrugada20 })).toEqual({ centavos: 29700, deCentavos: null, promoAte: null, cartaoCentavos: 29700, parcelasMax: 6 });
     expect(precoVigenteConcurso({ global, concurso: { ...c, precoDeCentavos: 39700 }, agora: noite19 }).deCentavos).toBe(39700);
   });
 
@@ -86,13 +86,24 @@ describe('precoVigenteConcurso (D85)', () => {
   });
 });
 
+describe('preço próprio no cartão (D97)', () => {
+  const global = { precoCentavos: 19700, precoDeCentavos: null };
+  const c = { precoCentavos: 24700, precoDeCentavos: null, promoCentavos: 19700, promoAte: '2027-01-03', cartaoCentavos: 29700, cartaoParcelas: 10 };
+
+  it('só entra depois da promoção', () => {
+    expect(precoVigenteConcurso({ global, concurso: c, agora: new Date('2027-01-04T02:59:59Z') })).toMatchObject({ centavos: 19700, cartaoCentavos: 19700, parcelasMax: 6 });
+    expect(precoVigenteConcurso({ global, concurso: c, agora: new Date('2027-01-04T03:00:00Z') })).toMatchObject({ centavos: 24700, cartaoCentavos: 29700, parcelasMax: 10 });
+  });
+});
+
 describe('precoParaAluno (D85)', () => {
+  const v = (centavos: number) => ({ centavos, cartaoCentavos: centavos + 5000, parcelasMax: 10 });
   it('1º concurso paga o vigente', () => {
-    expect(precoParaAluno({ centavos: 29700 }, 19700, false)).toEqual({ centavos: 29700, comDesconto: false });
+    expect(precoParaAluno(v(29700), 19700, false)).toEqual({ centavos: 29700, comDesconto: false, cartaoCentavos: 34700, parcelasMax: 10 });
   });
   it('adicional paga o menor entre o adicional e o vigente', () => {
-    expect(precoParaAluno({ centavos: 29700 }, 19700, true)).toEqual({ centavos: 19700, comDesconto: true });
-    expect(precoParaAluno({ centavos: 19700 }, 19700, true)).toEqual({ centavos: 19700, comDesconto: true });
-    expect(precoParaAluno({ centavos: 9700 }, 19700, true)).toEqual({ centavos: 9700, comDesconto: false });
+    expect(precoParaAluno(v(29700), 19700, true)).toEqual({ centavos: 19700, comDesconto: true, cartaoCentavos: 19700, parcelasMax: 6 });
+    expect(precoParaAluno(v(19700), 19700, true)).toMatchObject({ centavos: 19700, comDesconto: true });
+    expect(precoParaAluno(v(9700), 19700, true)).toMatchObject({ centavos: 9700, comDesconto: false });
   });
 });

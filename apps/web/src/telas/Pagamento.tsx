@@ -5,6 +5,7 @@ import {
   AVISO_EDITAL,
   formatarCronometro,
   formatarReais,
+  PARCELAS_CARTAO_PADRAO,
   RODAPE_LEGAL,
   TEXTO_PIX_ERRO,
   TEXTO_PIX_EXPIRADO,
@@ -91,7 +92,7 @@ export default function Pagamento() {
   const cupom = useRef<string | undefined>(undefined);
   const cupomCartao = useRef<string | undefined>(undefined);
   // D43: cartão em até 6x (página do Asaas), só até `cartaoAte`.
-  const [parcelas, setParcelas] = useState(PARCELAS_CARTAO_MAX);
+  const [parcelas, setParcelas] = useState<number>(PARCELAS_CARTAO_MAX);
   const [abrindoCartao, setAbrindoCartao] = useState(false);
   const [cartaoAberto, setCartaoAberto] = useState(false);
   // D77: o Pix e o cartão só aparecem depois de o aluno conferir o concurso que está comprando.
@@ -297,12 +298,15 @@ export default function Pagamento() {
     pix?.valorCentavos ??
     (cupomInfo ? (cupomInfo.valePix ? cupomInfo.valorCentavos : cupomInfo.valorCartaoCentavos) : undefined) ??
     referencia?.preco;
-  const valorCartao = cupomInfo ? cupomInfo.valorCartaoCentavos : valorAtual;
+  const valorCartao = cupomInfo ? cupomInfo.valorCartaoCentavos : (precoAlvo?.cartaoCentavos ?? valorAtual);
   const cartaoAte = config.data?.cartaoAte ?? null;
   // O cupom que vale no cartão libera o cartão mesmo fora da campanha (pedido do dono em 09/12).
   const cartaoLiberado = !!cartaoAte || !!cupomInfo?.valeCartao;
-  // D96: o convite pessoal pode ter menos parcelas.
-  const maxParcelas = cupomInfo?.parcelasMax ?? PARCELAS_CARTAO_MAX;
+  // D96/D97: o máximo de parcelas é o do convite pessoal ou o do concurso.
+  const maxParcelas = cupomInfo?.parcelasMax ?? precoAlvo?.parcelasMax ?? PARCELAS_CARTAO_PADRAO;
+  // D97: com preço maior no cartão, não se diz "sem juros".
+  const cartaoMaisCaro = valorCartao !== undefined && valorAtual !== undefined && valorCartao > valorAtual && cupomInfo?.valePix !== false;
+  const semJuros = cartaoMaisCaro ? '' : ' sem juros';
   const parcelasEscolhidas = Math.min(parcelas, maxParcelas);
 
   const precoRiscado =
@@ -382,7 +386,9 @@ export default function Pagamento() {
               {cupomInfo && !cupomInfo.valePix
                 ? `em até ${maxParcelas}x sem juros no cartão, com o seu cupom`
                 : cartaoLiberado
-                  ? `no Pix ou em até ${maxParcelas}x sem juros no cartão`
+                  ? cartaoMaisCaro
+                    ? `no Pix, ou ${formatarReais(valorCartao).replace(',00', '')} em até ${maxParcelas}x no cartão`
+                    : `no Pix ou em até ${maxParcelas}x sem juros no cartão`
                   : 'à vista no Pix · pagamento único'}
             </p>
           </div>
@@ -528,7 +534,7 @@ export default function Pagamento() {
           <h2 className={s.cartaoTitulo}>Prefere o cartão de crédito?</h2>
           <p className={s.cartaoTexto}>
             {/* CARTAO_ATE=9999-12-31 é o cartão sem prazo (pedido do dono em 06/12): não mostra data */}
-            Em até {maxParcelas}x sem juros
+            {cartaoMaisCaro ? `${formatarReais(valorCartao)} em` : 'Em'} até {maxParcelas}x{semJuros}
             {cartaoAte && cartaoAte < '9999' && !cupomInfo?.valeCartao ? `, só até ${cartaoAte.split('-').reverse().join('/')}` : ''}.
           </p>
           <label className={s.cartaoRotulo} htmlFor="parcelas">
@@ -543,8 +549,8 @@ export default function Pagamento() {
             {Array.from({ length: maxParcelas }, (_, i) => i + 1).map((n) => (
               <option key={n} value={n}>
                 {valorCartao
-                  ? `${n}x de ${formatarReais(Math.ceil(valorCartao / n))}${n > 1 ? ' sem juros' : ''}`
-                  : `${n}x${n > 1 ? ' sem juros' : ''}`}
+                  ? `${n}x de ${formatarReais(Math.ceil(valorCartao / n))}${n > 1 ? semJuros : ''}`
+                  : `${n}x${n > 1 ? semJuros : ''}`}
               </option>
             ))}
           </select>

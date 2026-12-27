@@ -116,6 +116,8 @@ function itemDaVitrine(
     precoCentavos: preco.centavos,
     precoDeCentavos: preco.deCentavos,
     promoAte: preco.promoAte,
+    cartaoCentavos: preco.cartaoCentavos,
+    parcelasMax: preco.parcelasMax,
     grupoUrl: grupoDoConcurso(c.links),
   };
 }

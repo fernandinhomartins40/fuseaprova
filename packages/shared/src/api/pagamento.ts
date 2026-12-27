@@ -35,11 +35,11 @@ export const PixResposta = z.object({
 });
 export type PixResposta = z.infer<typeof PixResposta>;
 
-/** D43: parcelas do cartão, sem juros para o aluno (a taxa do Asaas fica com o dono). */
-export const PARCELAS_CARTAO_MAX = 6;
+/** D43/D97: teto absoluto de parcelas; cada concurso tem o seu (padrão: PARCELAS_CARTAO_PADRAO). */
+export const PARCELAS_CARTAO_MAX = 10;
 
 /**
- * POST /pagamento/cartao (D43): cobrança no cartão em 1 a 6 parcelas. O cartão é digitado na
+ * POST /pagamento/cartao (D43): cobrança no cartão, até o máximo de parcelas do concurso. O cartão é digitado na
  * página do Asaas (`url`); o acesso libera pelo mesmo webhook do Pix.
  */
 export const CartaoEntrada = z.object({

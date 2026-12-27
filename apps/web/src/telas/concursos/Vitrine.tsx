@@ -49,6 +49,7 @@ export default function Vitrine() {
                       {c.venda === 'vendendo' ? (
                         <Chip variante="acerto">
                           {textoPreco(c).preco}
+                          {textoPreco(c).cartao ? ' no Pix' : ''}
                           {textoPreco(c).ate ? ` até ${textoPreco(c).ate}` : ''}
                         </Chip>
                       ) : null}

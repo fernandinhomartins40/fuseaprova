@@ -31,19 +31,21 @@ export function textoCargos(
   return `${n} ${nome} ${n === 1 ? 'disponível' : 'disponíveis'}`;
 }
 
-/** "R$ 197" e, na promoção, "até 21/12" (D85). */
+/** "R$ 197" e, na promoção, "até 21/12" (D85); `cartao` só quando o preço no cartão é outro (D97). */
 export function textoPreco(
-  c: Pick<ConcursoVitrine, 'precoCentavos' | 'precoDeCentavos' | 'promoAte'>,
+  c: Pick<ConcursoVitrine, 'precoCentavos' | 'precoDeCentavos' | 'promoAte' | 'cartaoCentavos' | 'parcelasMax'>,
 ): {
   preco: string;
   de: string | null;
   ate: string | null;
+  cartao: string | null;
 } {
   const reais = (n: number) => formatarReais(n).replace(',00', '');
   return {
     preco: reais(c.precoCentavos),
     de: c.precoDeCentavos ? reais(c.precoDeCentavos) : null,
     ate: c.promoAte ? dataBR(c.promoAte).slice(0, 5) : null,
+    cartao: c.cartaoCentavos > c.precoCentavos ? `${reais(c.cartaoCentavos)} em até ${c.parcelasMax}x no cartão` : null,
   };
 }
 

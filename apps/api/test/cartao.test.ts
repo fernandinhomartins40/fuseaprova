@@ -78,7 +78,7 @@ describe('cartão em até 6x (D43)', () => {
     expect(pixDepois.status).toBe('vencido');
     expect(t.asaas.removidas).toContain(pixDepois.asaasPaymentId);
     await t.app.deps.aguardarTarefas();
-    expect(t.mailer.enviados.at(-1)!.html).toContain('Cartão de crédito em 6x sem juros');
+    expect(t.mailer.enviados.at(-1)!.html).toContain('Cartão de crédito em 6x');
   });
 
   it('parcela abaixo do valor certo não libera', async () => {

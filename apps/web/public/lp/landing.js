@@ -94,10 +94,28 @@
   const lista = document.getElementById('lista-abertos');
   const dataBR = (d) => (d ? d.split('-').reverse().join('/') : null);
   const el = (tag, classe, texto) => { const e = document.createElement(tag); if (classe) e.className = classe; if (texto) e.textContent = texto; return e; };
+  // preço vigente (D85/D97): o do concurso de Palmital, com o do cartão quando é outro
+  let precoDoConcurso = false;
+  const reais = (c) => (c % 100 ? (c / 100).toFixed(2).replace('.', ',') : String(c / 100)).replace(/\B(?=(\d{3})+(?!\d))/g, '.');
+  function mostrarPreco(c) {
+    if (typeof c.precoCentavos !== 'number') return;
+    document.querySelectorAll('.js-preco').forEach((el) => { el.textContent = reais(c.precoCentavos); });
+    document.querySelectorAll('.js-preco-de').forEach((el) => {
+      const temDe = c.precoDeCentavos && c.precoDeCentavos > c.precoCentavos;
+      el.style.display = temDe ? '' : 'none';
+      if (temDe) el.textContent = 'R$ ' + reais(c.precoDeCentavos);
+    });
+    document.querySelectorAll('.js-cartao').forEach((el) => {
+      el.textContent = c.cartaoCentavos > c.precoCentavos ? ' ou R$ ' + reais(c.cartaoCentavos) + ' em até ' + c.parcelasMax + 'x no cartão' : '';
+    });
+  }
+
   if (lista) fetch('/api/publico/concursos', { headers: { accept: 'application/json' } })
     .then((r) => (r.ok ? r.json() : null))
     .then((r) => {
       if (!r || !Array.isArray(r.concursos) || !r.concursos.length) return;
+      const palmital = r.concursos.find((c) => c.slug === 'palmital-pr-2026' && c.venda === 'vendendo');
+      if (palmital) { precoDoConcurso = true; mostrarPreco(palmital); }
       // primeiro os que estão vendendo, depois os em preparação; em cada grupo, a prova mais próxima antes
       const ordem = (c) => [c.venda === 'vendendo' ? 0 : 1, c.dataProva || '9999-12-31'];
       const ordenados = [...r.concursos].sort((x, y) => {
@@ -146,17 +164,9 @@
     atualizarSetas();
   }
 
-  // preços vigentes (D23: o superadmin muda pelo painel); sem resposta, fica o texto do HTML
-  const reais = (c) => (c % 100 ? (c / 100).toFixed(2).replace('.', ',') : String(c / 100)).replace(/\B(?=(\d{3})+(?!\d))/g, '.');
+  // sem a lista de concursos, vale o preço geral; sem resposta nenhuma, fica o texto do HTML
   fetch('/api/config/publica', { headers: { accept: 'application/json' } })
     .then((r) => (r.ok ? r.json() : null))
-    .then((c) => {
-      if (!c || typeof c.precoCentavos !== 'number') return;
-      document.querySelectorAll('.js-preco').forEach((el) => { el.textContent = reais(c.precoCentavos); });
-      document.querySelectorAll('.js-preco-de').forEach((el) => {
-        if (c.precoDeCentavos && c.precoDeCentavos > c.precoCentavos) el.textContent = 'R$ ' + reais(c.precoDeCentavos);
-        else el.remove();
-      });
-    })
+    .then((c) => { if (c && !precoDoConcurso) mostrarPreco(c); })
     .catch(() => {});
 })();

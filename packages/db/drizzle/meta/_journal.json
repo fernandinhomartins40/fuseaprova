@@ -288,6 +288,13 @@
       "when": 1798329600000,
       "tag": "0040_cupom_pessoal",
       "breakpoints": true
+    },
+    {
+      "idx": 41,
+      "version": "7",
+      "when": 1798333200000,
+      "tag": "0041_preco_no_cartao",
+      "breakpoints": true
     }
   ]
 }

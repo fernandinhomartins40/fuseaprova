@@ -93,15 +93,17 @@ export function Termos() {
         ) : (
           <>
             <p>
+              Cada concurso tem o seu preço, mostrado na página dele, e o valor no cartão pode ser
+              maior que no Pix.{' '}
               {precos ? (
                 <>
-                  Hoje o primeiro concurso custa {formatarReais(precos.precoCentavos)} e cada
-                  concurso adicional custa {formatarReais(precos.precoAdicionalCentavos)}.{' '}
+                  Para quem já é aluno, um concurso adicional custa no máximo{' '}
+                  {formatarReais(precos.precoAdicionalCentavos)}.{' '}
                 </>
               ) : null}
               <strong>Vale o valor mostrado na tela de pagamento no momento da compra</strong>, já
-              com o cupom de desconto, se houver. O pagamento é à vista e só por Pix, processado
-              pelo Asaas (instituição de pagamento). O acesso é liberado automaticamente quando o
+              com o cupom de desconto, se houver. O pagamento é único, por Pix ou cartão de
+              crédito, processado pelo Asaas (instituição de pagamento). O acesso é liberado automaticamente quando o
               Asaas confirma o pagamento. Não há mensalidade nem renovação automática.
             </p>
             <p>

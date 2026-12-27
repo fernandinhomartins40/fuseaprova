@@ -96,6 +96,9 @@ export const ConcursoVitrine = z.object({
   precoDeCentavos: z.number().int().nullable(),
   /** D85: último dia da promoção ("R$ X até DD/MM") ou null. */
   promoAte: Dia.nullable(),
+  /** D97: preço no cartão e máximo de parcelas de agora. */
+  cartaoCentavos: z.number().int(),
+  parcelasMax: z.number().int(),
   /** D85: link do grupo de estudos do WhatsApp (grátis) ou null. */
   grupoUrl: z.string().nullable(),
 });
