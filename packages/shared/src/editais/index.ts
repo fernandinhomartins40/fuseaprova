@@ -99,6 +99,8 @@ import { PACOTE_CAPAO_BONITO_DO_SUL_2026 } from './capaoBonitoDoSul2026/pacote.j
 import { PACOTE_CAMARA_CUIABA_2026 } from './camaraCuiaba2026/pacote.js';
 import { PACOTE_PARAGUACU_2026 } from './paraguacu2026/pacote.js';
 import { PACOTE_UNIAO_2026 } from './uniao2026/pacote.js';
+import { PACOTE_NOVA_MAMORE_2026 } from './novaMamore2026/pacote.js';
+import { PACOTE_PERIQUITO_2026 } from './periquito2026/pacote.js';
 
 export * from './biblioteca.js';
 export * from './pacote.js';
@@ -200,6 +202,8 @@ export const EDITAIS: readonly PacoteEdital[] = [
   PACOTE_CAMARA_CUIABA_2026,
   PACOTE_PARAGUACU_2026,
   PACOTE_UNIAO_2026,
+  PACOTE_NOVA_MAMORE_2026,
+  PACOTE_PERIQUITO_2026,
 ].map(comBiblioteca);
 
 /** Pacote do concurso pelo `concursos.slug` (null = concurso ainda sem pacote). */

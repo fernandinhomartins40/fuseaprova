@@ -96,6 +96,8 @@ import { MONTAGEM_CAPAO_BONITO_DO_SUL_2026 } from './capaoBonitoDoSul2026/montag
 import { MONTAGEM_CAMARA_CUIABA_2026 } from './camaraCuiaba2026/montagem.js';
 import { MONTAGEM_PARAGUACU_2026 } from './paraguacu2026/montagem.js';
 import { MONTAGEM_UNIAO_2026 } from './uniao2026/montagem.js';
+import { MONTAGEM_NOVA_MAMORE_2026 } from './novaMamore2026/montagem.js';
+import { MONTAGEM_PERIQUITO_2026 } from './periquito2026/montagem.js';
 
 export type { CargoDaMontagem, MontagemConcurso } from './montagem.js';
 
@@ -193,4 +195,6 @@ export const MONTAGENS: readonly MontagemConcurso[] = [
   MONTAGEM_CAMARA_CUIABA_2026,
   MONTAGEM_PARAGUACU_2026,
   MONTAGEM_UNIAO_2026,
+  MONTAGEM_NOVA_MAMORE_2026,
+  MONTAGEM_PERIQUITO_2026,
 ];

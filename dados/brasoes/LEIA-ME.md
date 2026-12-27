@@ -129,3 +129,5 @@ A licença continua a do arquivo de origem (tabelas acima). As versões de baixa
 | cuiaba-mt.png | Cuiabá-MT | Wikimedia Commons, "Brasão de Cuiabá.svg", convertido para PNG; igual ao da Gazeta Municipal | Domínio público |
 | paraguacu-mg.png | Paraguaçu-MG | Wikimedia Commons, "Brasão de Paraguaçu, MG.jpg", fundo retirado e ampliado; igual ao do edital nº 01/2026 | Domínio público |
 | uniao-pi.png | União-PI | Cabeçalho do edital nº 10/2026, fundo retirado | Símbolo oficial do município |
+| nova-mamore-ro.png | Nova Mamoré-RO | Cabeçalho do edital nº 01/2026, ampliado | Símbolo oficial do município |
+| periquito-mg.png | Periquito-MG | Cabeçalho do edital nº 01/2026, fundo retirado e ampliado | Símbolo oficial do município |
