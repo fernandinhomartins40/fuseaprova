@@ -357,6 +357,7 @@ export const CONCURSOS_COM_BIBLIOTECA: ReadonlySet<string> = new Set([
   'itu-sp-2026',
   'claudio-mg-2026',
   'cascavel-pr-2026',
+  'campina-grande-pb-2026',
 ]);
 
 /** O pacote com os assuntos da biblioteca das profissões dos seus cargos (a regra do pacote vence). */

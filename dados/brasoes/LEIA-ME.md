@@ -108,3 +108,9 @@ A licença continua a do arquivo de origem (tabelas acima). As versões de baixa
 | Arquivo | Município | Fonte | Licença |
 |---|---|---|---|
 | cascavel-pr.png | Cascavel-PR | Wikimedia Commons, "Brasão de Cascavel (PR).svg" (autor: Prefeitura de Cascavel), PNG de 960 px | Domínio público |
+
+## 27/12/2026
+
+| Arquivo | Município | Fonte | Licença |
+|---|---|---|---|
+| campina-grande-pb.png | Campina Grande-PB | Wikimedia Commons, "Campina Grande, PB - Brasão de Armas.svg" (autor: Município de Campina Grande), PNG de 960 px | Domínio público |
