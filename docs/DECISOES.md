@@ -991,3 +991,21 @@ A Apostila Certa (R$ 97) aceita, além do Pix, o cartão em 1 a 3 parcelas sem j
 - A auditoria aprovou os 18 cargos, mas "professor" junta todas as disciplinas. Na revisão da D98, Professor de Espanhol (14 questões da matéria) e Professor de Música (68) ficaram desligados.
 - História (180), Inglês (179) e Geografia (167) abriram: somam as 2.125 questões pedagógicas da banca.
 - A banca não tem questões das leis municipais de Gramado, que caem em Legislação. Falta escrever autorais.
+
+## D100: autorais de Gramado e biblioteca nos concursos novos (27/12/2026, pedido do dono)
+
+- 211 autorais no estilo Consulplan (`dados/autorais/gramado-rs-2026/`): leis de Gramado (89), Espanhol (60) e Música (62). Com elas, Professor de Espanhol e Professor de Música abriram: Gramado tem os 18 cargos no ar.
+- O formato autoral aceita 4 ou 5 alternativas, conforme a banca. O arquivo inteiro usa o mesmo número.
+- **Concurso novo precisa de `autorais:biblioteca`** (D86) depois de montar: estar em `CONCURSOS_COM_BIBLIOTECA` não basta. Faltava em Campina Grande e em Gramado. Na VPS: `/srv/quest-privado/ligar_bib.sh <slug>...`.
+- Com a biblioteca, Campina Grande abriu mais 3 cargos (Administrador e Inspetor Sanitário nas habilitações Arquiteto e Engenharia de Produção): 48 de 80. Continuam desligados os da revisão da D98 e o Condutor de Veículo de Urgência II, porque o edital cobra clínica de emergência e o banco só tem trânsito e primeiros socorros.
+
+## D101: Corumbaíba-GO e Campo Limpo de Goiás-GO no ar (27/12/2026, pedido do dono)
+
+- Banca Itame, 4 alternativas. 10.697 questões gravadas, 8.501 publicadas. Palmital conferido igual antes e depois.
+- `corumbaiba-go-2026`: 45 cargos, 209 vagas, inscrições de 04 a 26/01/2027, prova em 07/03/2027. R$ 197 até 15/02/2027 e R$ 297 depois.
+- `campo-limpo-de-goias-go-2026`: 21 cargos, 105 vagas, inscrições até 21/01/2027, prova em 14/03/2027. Venda em 18 cargos. R$ 197 até 22/02/2027 e R$ 297 depois.
+- Autorais de Corumbaíba: Eletricista (38), Encanador (36), Cuidador de Idosos (42) e um bloco de rotina e segurança (48) para os nove cargos da prova de alfabetizado, que têm o mesmo conteúdo no edital.
+- Revisão da D98 em Corumbaíba: ficam desligados Biomédico (só questões de farmácia), Soldador (só de mecânico) e os professores de Ciências, História, Letras e Matemática (o edital cobra a matéria, e as questões são pedagógicas).
+- Eletricista e Encanador continuam abaixo de 200 questões, mesmo com as autorais.
+- **Leis municipais:** sem autorais. Os portais oficiais recusam leitura automática (403/406) e o único texto achado, a LC 006/2008 de Campo Limpo, não tem como ser confirmado como vigente.
+- `tituloDoConcurso` agora diz "Prefeitura e Câmara" quando o edital é dos dois órgãos.

@@ -61,6 +61,9 @@ describe('título do concurso', () => {
       'Concurso da Prefeitura de Exemplo – SC',
     );
     expect(de('Câmara Municipal de Exemplo', 'x')).toBe('Concurso da Câmara de Exemplo – SC');
+    expect(de('Prefeitura e Câmara Municipal de Exemplo', 'x')).toBe(
+      'Concurso da Prefeitura e Câmara de Exemplo – SC',
+    );
     expect(
       de('Defensoria Pública do Distrito Federal', 'Concurso da Defensoria Pública do DF 2026/27'),
     ).toBe('Concurso da Defensoria Pública do DF');

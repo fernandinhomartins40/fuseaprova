@@ -47,8 +47,13 @@ export const urlDoBrasao = (brasao: string | null): string | null =>
  */
 export function tituloDoConcurso(c: Pick<Concurso, 'orgao' | 'nome' | 'municipio' | 'uf'>): string {
   const camara = /c[aâ]mara/i.test(c.orgao);
+  const orgao = !camara
+    ? 'Prefeitura'
+    : /prefeitura/i.test(c.orgao)
+      ? 'Prefeitura e Câmara'
+      : 'Câmara';
   if (!camara && RE_OUTRO_ORGAO.test(c.orgao)) return c.nome.replace(/\s+20\d\d(\/\d+)?$/, '');
-  return `Concurso da ${camara ? 'Câmara' : 'Prefeitura'} de ${c.municipio} – ${c.uf}`;
+  return `Concurso da ${orgao} de ${c.municipio} – ${c.uf}`;
 }
 
 /** O edital público do concurso: o do banco (corrigido no /super) ou o do pacote do edital. */

@@ -23,8 +23,10 @@ Situação: ✅ pesquisado · ⚠️ pesquisado, mas sem concurso novo confirmad
 | 9 | ✅ Lucas do Rio Verde-MT, Prefeitura | Selecon | 16/12 a 20/01 | 14/02/2027 | 19 cargos, só cadastro de reserva |
 | 10 | ✅ Paraíso-SP, Prefeitura | GL Consultoria | 15 a 29/12 | 17/01/2027 | 54 cargos |
 | 96 | ✅ Cascavel-PR, Prefeitura | FAFIPA | 01/01 a 31/01 | 28/02/2027 | 28 cargos, 10 vagas + CR; no ar desde 24/12 (D90) |
-| 97 | ✅ Campina Grande-PB, Prefeitura | Idecan | 22/12 a 20/01 | 20/02/2027 (Guarda e Trânsito 28/02) | 80 cargos, 1.005 vagas; no ar desde 27/12 com 45 cargos (D98) |
-| 98 | ✅ Gramado-RS, Prefeitura | Consulplan | 28/12 a 28/01 | 07/03/2027 | 18 cargos, 190 vagas; no ar desde 27/12 com 16 cargos (D99) |
+| 97 | ✅ Campina Grande-PB, Prefeitura | Idecan | 22/12 a 20/01 | 20/02/2027 (Guarda e Trânsito 28/02) | 80 cargos, 1.005 vagas; no ar desde 27/12 com 48 cargos (D98, D100) |
+| 98 | ✅ Gramado-RS, Prefeitura | Consulplan | 28/12 a 28/01 | 07/03/2027 | 18 cargos, 190 vagas; no ar desde 27/12 com os 18 cargos (D99, D100) |
+| 99 | ✅ Corumbaíba-GO, Prefeitura | Itame | 04/01 a 26/01 | 07/03/2027 | 45 cargos, 209 vagas; no ar desde 27/12 com 27 cargos (D101) |
+| 100 | ✅ Campo Limpo de Goiás-GO, Prefeitura e Câmara | Itame | 21/12 a 21/01 | 14/03/2027 | 21 cargos, 105 vagas; no ar desde 27/12 com 18 cargos (D101) |
 | 11 | ✅ Pinhão-PR, Câmara | Instituto OMNI | 27/11 a 28/12 | 17/01/2027 | datas de site de notícias, conferir no edital |
 
 ## 2. Prefeituras e câmaras da segunda leva (51) — FOCO ATUAL
