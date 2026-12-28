@@ -44,6 +44,7 @@ https://business.facebook.com/latest/settings/events_dataset_and_pixel?business_
    - ler o kit oficial da startup (logo, cores, telas, frases do site);
    - **foto de perfil:** o ícone oficial do kit, sem passar por IA;
    - **capa:** o Codex gera a imagem inteira (2,63:1), com logo, tela do app e arte aprovada como referência; o que importa fica fora dos 17% de cada lado e dos 22% de baixo;
+   - **nitidez da capa:** poucos elementos e grandes, nenhum texto miúdo na tela do app; enviar em 1640x624 e conferir reduzida a 940 px de largura, que é como o Facebook mostra (a 1ª do Bora Marca tinha a tela inteira do app e pareceu borrada);
    - comparar a logo gerada com a oficial, em zoom, e simular o corte do celular;
    - publicar com `foto_perfil_pagina`, `capa_pagina` e `editar_info_pagina`, e conferir a imagem que ficou no ar;
    - `salvar_marca` e `acervo_marca` no Estúdio;
