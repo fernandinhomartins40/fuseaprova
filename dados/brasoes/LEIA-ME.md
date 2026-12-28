@@ -148,3 +148,4 @@ A licença continua a do arquivo de origem (tabelas acima). As versões de baixa
 | taboao-da-serra-sp.png | Taboão da Serra-SP | Wikimedia Commons, "Brasão de Taboão da Serra.svg" | Domínio público |
 | aparecida-sp.png | Aparecida-SP | Wikimedia Commons, "Brasão de Aparecida, SP.svg" (Enzo Silveira) | Domínio público |
 | sao-miguel-arcanjo-sp.png | São Miguel Arcanjo-SP | Wikimedia Commons, "Brasão sma.JPG" (Toninhosma), fundo retirado | Domínio público |
+| santana-de-parnaiba-sp.png | Santana de Parnaíba-SP | Wikimedia Commons, "Santana Parnaíba.PNG" (Domaleixo), fundo retirado | CC BY-SA 3.0 |

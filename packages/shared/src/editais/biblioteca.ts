@@ -395,6 +395,7 @@ export const CONCURSOS_COM_BIBLIOTECA: ReadonlySet<string> = new Set([
   'camara-taboao-da-serra-sp-2026',
   'aparecida-sp-2026',
   'sao-miguel-arcanjo-sp-2026',
+  'santana-de-parnaiba-sp-2026',
 ]);
 
 /** O pacote com os assuntos da biblioteca das profissões dos seus cargos (a regra do pacote vence). */
