@@ -1,0 +1,203 @@
+{
+ "slug": "angra-dos-reis-rj-2026",
+ "pasta": "angraDosReis2026",
+ "constante": "ANGRA_DOS_REIS",
+ "municipio": "Angra dos Reis",
+ "uf": "RJ",
+ "ano": 2026,
+ "camara": false,
+ "nomeConcurso": "Concurso da Guarda Civil Municipal de Angra dos Reis-RJ 2026/27",
+ "banca": "IDIB",
+ "dataProva": "2027-01-31",
+ "cadastroReserva": true,
+ "orgao": "Prefeitura Municipal de Angra dos Reis",
+ "numero": "Edital nº 01/2026",
+ "publicacao": "2026-11-18",
+ "regime": "Estatutário, com adicional de periculosidade de 30% sobre o vencimento.",
+ "validade": "2 anos a partir da homologação, prorrogável uma vez por igual período",
+ "links": [
+  {
+   "titulo": "Página do concurso no IDIB",
+   "url": "https://concurso.idib.org.br/"
+  }
+ ],
+ "cronograma": [
+  {
+   "inicio": "2026-11-18",
+   "texto": "Publicação do edital"
+  },
+  {
+   "inicio": "2026-11-18",
+   "fim": "2027-01-05",
+   "texto": "Inscrições (prorrogadas pela Retificação nº 02)"
+  },
+  {
+   "inicio": "2026-12-24",
+   "texto": "Reabertura do pedido de isenção da taxa"
+  },
+  {
+   "inicio": "2027-01-04",
+   "texto": "Resultado final dos pedidos de isenção"
+  },
+  {
+   "inicio": "2027-01-06",
+   "texto": "Último dia para gerar e pagar o boleto"
+  },
+  {
+   "inicio": "2027-01-22",
+   "texto": "Locais de prova"
+  },
+  {
+   "inicio": "2027-01-31",
+   "texto": "Prova objetiva e redação (domingo)"
+  },
+  {
+   "inicio": "2027-02-01",
+   "texto": "Gabarito preliminar"
+  },
+  {
+   "inicio": "2027-02-02",
+   "fim": "2027-02-03",
+   "texto": "Recursos contra o gabarito"
+  },
+  {
+   "inicio": "2027-02-15",
+   "texto": "Gabarito definitivo e resultado preliminar da prova objetiva"
+  },
+  {
+   "inicio": "2027-03-02",
+   "texto": "Resultado definitivo da prova objetiva"
+  },
+  {
+   "inicio": "2027-03-16",
+   "texto": "Resultado preliminar da redação"
+  },
+  {
+   "inicio": "2027-03-31",
+   "texto": "Resultado definitivo da redação"
+  }
+ ],
+ "inscricoes": {
+  "inicio": "2026-11-18",
+  "fim": "2027-01-05"
+ },
+ "provas": [
+  {
+   "nivel": "medio",
+   "materias": [
+    {
+     "nome": "Língua Portuguesa",
+     "questoes": 10,
+     "valor": 1,
+     "total": 10
+    },
+    {
+     "nome": "Raciocínio Lógico-Matemático",
+     "questoes": 5,
+     "valor": 1,
+     "total": 5
+    },
+    {
+     "nome": "Noções de Direito Administrativo e Constitucional",
+     "questoes": 20,
+     "valor": 1,
+     "total": 20
+    },
+    {
+     "nome": "Noções de Informática",
+     "questoes": 5,
+     "valor": 1,
+     "total": 5
+    },
+    {
+     "nome": "Conhecimentos Específicos",
+     "questoes": 20,
+     "valor": 2,
+     "total": 40
+    }
+   ]
+  }
+ ],
+ "notaMinima": "50% do total de pontos da prova objetiva, com pelo menos 1 ponto em cada matéria de Conhecimentos Gerais e 2 pontos em Conhecimentos Específicos.",
+ "retificacoes": [
+  {
+   "data": "2026-12-01",
+   "titulo": "Retificação nº 01",
+   "resumo": "Passa a prova de 24/01 para 31/01/2027, muda a carga horária de 40 para 35 horas semanais e ajusta regras de caderno de prova, inspeção de saúde, tatuagens e posse."
+  },
+  {
+   "data": "2026-12-22",
+   "titulo": "Retificação nº 02",
+   "resumo": "Prorroga as inscrições até 05/01/2027, com pagamento até 06/01, e reabre o pedido de isenção em 24/12/2026."
+  }
+ ],
+ "cargos": [
+  {
+   "codigo": 1300,
+   "nome": "Guarda Civil Municipal",
+   "nivel": "medio",
+   "vagas": 200,
+   "vagasTexto": "200 (120 AC + 20 PcD + 50 negros + 6 indígenas + 4 quilombolas) + 250 CR",
+   "salario": "R$ 3.872,27",
+   "carga": "35h semanais",
+   "taxa": "R$ 133,00",
+   "requisitos": [
+    "Diploma ou certificado de ensino médio.",
+    "CNH na categoria AB.",
+    "Idade mínima de 18 anos completos.",
+    "Altura mínima de 1,60 m para homens e 1,55 m para mulheres.",
+    "Aprovação em concurso público."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 31/01/2027, das 13h às 18h, junto com a redação. 60 questões com 5 alternativas."
+    },
+    {
+     "nome": "Redação",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "30 pontos, de 20 a 30 linhas, com mínimo de 50%. São corrigidas até 1.000 redações (5 por vaga)."
+    },
+    {
+     "nome": "Inspeção de saúde",
+     "carater": "eliminatório",
+     "detalhe": "Exames de saúde, toxicológico e de altura."
+    },
+    {
+     "nome": "Teste de aptidão física (TAF)",
+     "carater": "eliminatório",
+     "detalhe": "Homens: 6 barras fixas, 50 m em até 10 s, 2.400 m em 12 min e 25 m de natação em até 2 min. Mulheres: barra estática por 30 s, 50 m em até 12 s, 2.200 m em 12 min e 25 m de natação em até 2min20s."
+    },
+    {
+     "nome": "Avaliação psicológica",
+     "carater": "eliminatório",
+     "detalhe": "Feita pelo IDIB (item 21 do edital)."
+    },
+    {
+     "nome": "Investigação social",
+     "carater": "eliminatório",
+     "detalhe": "Feita pela Prefeitura (item 22 do edital)."
+    },
+    {
+     "nome": "Curso de formação",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Pelo menos 524 horas, em tempo integral, com bolsa-auxílio."
+    }
+   ],
+   "area": "social_juridico",
+   "profissoes": [
+    "guarda_municipal"
+   ],
+   "especificos": "Noções de Direitos Humanos: Teoria geral: conceito, características, dimensões; incorporação de tratados de direitos humanos e status supralegal [CF, art. 5º, §§ 2º e 3º; Súmula Vinculante 25]. Declaração Universal dos Direitos Humanos (Resolução nº 217 A (III) da Assembleia Geral da ONU, de 1948) [art. 1º a 12]. Convenção Americana sobre Direitos Humanos — Pacto de São José da Costa Rica [Decreto Federal nº 678/1992, Anexo, art. 1º, 4º, 5º, 7º, 8º e 11]. Tratamento de mulheres presas e medidas não privativas de liberdade para mulheres infratoras [Regras das Nações Unidas — Regras de Bangkok, Resolução nº 2010/16 do Conselho Econômico e Social da ONU, de 22 de julho de 2010]. Proibição da tortura: conceito internacional e crimes de tortura [Convenção da ONU contra a Tortura, art. 1º — Decreto Federal nº 40/1991; Lei Federal nº 9.455/1997. Parâmetros internacionais da atuação policial: Código de Conduta para os Funcionários Responsáveis pela Aplicação da Lei (Resolução nº 34/169 da Assembleia Geral da ONU, de 1979) e Princípios Básicos sobre o Uso da Força e de Armas de Fogo (adotados pela ONU em 1990). Uso da força pelos profissionais de segurança pública: diretrizes [Portaria MJSP nº 855/2025, que regulamenta o Decreto Federal nº 12.341/2024]. Discriminação e grupos vulneráveis na abordagem: racismo e injúria racial [Lei Federal nº 7.716/1989, com alterações posteriores, art. 1º, 2º-A e 20]; violência doméstica e familiar contra a mulher — formas de violência, medidas protetivas e crime de descumprimento [Lei Federal nº 11.340/2006, com alterações posteriores, art. 5º, 7º, 22 e 24-A]; população em situação de rua [Decreto Federal nº 7.053/2009, com alterações posteriores, art. 1º, parágrafo único, e 5º]. Noções de Direito Penal (Decreto-Lei Federal nº 2.848/1940 — Código Penal, com alterações posteriores) e de Processual Penal (Decreto-Lei Federal nº 3.689/1941 — Código de Processo Penal, com alterações posteriores): Princípio da legalidade e lei penal no tempo [CP, art. 1º e 2º]. Fato típico: conduta, resultado, nexo causal e relevância da omissão [CP, art. 13]; crime consumado e tentado, desistência voluntária, arrependimento eficaz e posterior, crime impossível [CP, art. 14 a 17]; dolo e culpa [CP, art. 18]. Exclusão da ilicitude: estado de necessidade, legítima defesa (inclusive do agente de segurança pública), estrito cumprimento do dever legal e exercício regular de direito; excesso punível [CP, art. 23 a 25]. Imputabilidade penal e menoridade [CP, art. 26 a 28]; concurso de pessoas [CP, art. 29]. Crimes em espécie: homicídio, inclusive privilegiado e qualificado [art. 121, caput e §§ 1º e 2º]; feminicídio e vicaricídio [art. 121-A e 121-B]; lesão corporal, inclusive no contexto de violência doméstica [art. 129]; omissão de socorro [art. 135]; ameaça, perseguição e violência psicológica contra a mulher [art. 147, 147-A, 147-B e 147-C]; furto [art. 155]; roubo [art. 157]; dano [art. 163]; receptação [art. 180]; receptação de animal [art. 180-A]. Crimes contra a Administração Pública: conceito de funcionário público [art. 327]; peculato, concussão, corrupção passiva e prevaricação [art. 312, 316, 317 e 319]; resistência, desobediência, desacato e corrupção ativa [art. 329, 330, 331 e 333]. Inquérito policial: natureza e atribuição da polícia judiciária; providências da autoridade policial; preservação do local de crime [CPP, art. 4º a 6º] — limites da guarda municipal. Cadeia de custódia [CPP, art. 158-A a 158-F]. Busca pessoal e domiciliar; fundada suspeita [CPP, art. 240 e 244]. Prisão em flagrante: sujeitos, espécies, apresentação à autoridade e comunicações; audiência de custódia [CPP, art. 301 a 306 e 310]. Uso de algemas [Súmula Vinculante 11; Decreto Federal nº 8.858/2016]. Legislação Extravagante: Estatuto Geral das Guardas Municipais: disposições preliminares, princípios, competências, criação, investidura, capacitação, controle, prerrogativas, vedações e disposições transitórias [Lei Federal nº 13.022/2014, art. 1º a 22]. Legislação municipal da GCMAR: criação, subordinação, finalidades e funções institucionais; investidura e etapas do concurso; Curso de Formação; capacitação; armamento e vedações; atribuições do cargo [Lei Municipal nº 2.872/2012, art. 1º a 9º, 11, 12, 19 a 21 e Anexo, com alterações posteriores]. Estatuto do Desarmamento: porte de arma funcional das guardas municipais e suas condições; aumento de pena para agentes do art. 6º [Lei Federal nº 10.826/2003, art. 6º, caput, III e IV; art. 20]. Crimes de posse irregular, porte ilegal de uso permitido, disparo e posse ou porte de uso restrito [art. 12, 14, 15 e 16]. Abuso de autoridade: sujeitos, elemento subjetivo especial, ação penal, efeitos da condenação e independência das instâncias [Lei Federal nº 13.869/2019, art. 1º a 8º]; crimes de maior pertinência ao cargo [art. 13, 15-A, 16, 22, 23, 24, 25, 28, 33 e 38]. Disciplina exclusiva: o tema não é cobrado em Penal nem em Direitos Humanos. Uso da força e instrumentos de menor potencial ofensivo [Lei Federal nº 13.060/2014; Decreto Federal nº 12.341/2024]. Lei Federal nº 9.099/1995. Trânsito — competências municipais e atuação do agente: competência dos órgãos executivos municipais; agente da autoridade de trânsito; auto de infração; infrações de estacionamento e parada [CTB — Lei Federal nº 9.503/1997, art. 24, 161 a 312-B]. Resoluções do CONTRAN Nº 947/2022 e 996/2023. Estatuto da Criança e do Adolescente: conceito de criança e adolescente; comunicação ao Conselho Tutelar; ato infracional, direitos individuais e apreensão em flagrante; condução e vedação de transporte em compartimento fechado [Lei Federal nº 8.069/1990, art. 2º, 13, 103 a 109 e 171 a 178]. Crimes ambientais de maior incidência no território: fauna, maus-tratos, flora e áreas protegidas, unidades de conservação, incêndio, poluição, patrimônio cultural e pichação; infração administrativa ambiental [Lei Federal nº 9.605/1998, art. 29, 32, 38, 38-A, 40, 41, 54, 62, 63, 65 e 70]."
+  }
+ ],
+ "comuns": {
+  "medio": {
+   "Língua Portuguesa": "Compreensão e interpretação de textos: ideia central, inferências, pressupostos e subentendidos; tipologia (narração, descrição, dissertação, injunção) e gêneros do serviço (notícia, relatório, comunicado, boletim de ocorrência). Ortografia oficial e acentuação gráfica [Acordo Ortográfico — Decreto Federal nº 6.583/2008]. Classes de palavras; emprego e colocação de pronomes; emprego de tempos e modos verbais; vozes verbais. Sintaxe: termos da oração; coordenação e subordinação. Concordância nominal e verbal; regência nominal e verbal; crase. Pontuação. Semântica: sinonímia, antonímia, polissemia; sentido denotativo e conotativo. Coesão e coerência textuais; reescrita de frases sem alteração de sentido. Redação oficial: padrão ofício, pronomes de tratamento, clareza e concisão [Manual de Redação da Presidência da República, 3ª ed., 2018].",
+   "Raciocínio Lógico-Matemático": "Proposições simples e compostas; conectivos; tabelas-verdade; tautologia e contradição. Equivalências lógicas e negação de proposições (inclusive Leis de Morgan). Quantificadores (todo, algum, nenhum) e diagramas lógicos; validade de argumentos. Sequências lógicas de números, letras e figuras. Princípio fundamental da contagem, arranjos e combinações simples; probabilidade elementar. Problemas aritméticos: razão e proporção, regra de três simples e composta, porcentagem",
+   "Noções de Direito Administrativo e Constitucional": "Direito Administrativo: Administração Pública: conceito; administração direta e indireta; centralização, descentralização e desconcentração. Princípios da Administração Pública: legalidade, impessoalidade, moralidade, publicidade e eficiência; supremacia do interesse público, razoabilidade e autotutela [CF, art. 37, caput]. Poderes administrativos: vinculado, discricionário, hierárquico, disciplinar e regulamentar. Poder de polícia: conceito, atributos (discricionariedade, autoexecutoriedade e coercibilidade), ciclo de polícia e limites [Lei Federal nº 5.172/1966 — Código Tributário Nacional, art. 78]. Abuso de poder (excesso e desvio de finalidade) apenas em sua dimensão administrativa. Atos administrativos: requisitos, atributos, classificação; anulação e revogação. Agentes públicos: classificação; acesso a cargos, concurso, estabilidade e estágio probatório [CF, art. 37, I a V, e 41]. Regime Jurídico Único de Angra dos Reis, aplicável à GCMAR por força do art. 22 da Lei Municipal nº 2.872/2012: requisitos de ingresso, formas de provimento, posse e exercício [Lei Municipal nº 412/1995, art. 6º a 16]. Estabilidade e estágio probatório cobrados exclusivamente pela CF, art. 41. Responsabilidade civil do Estado: teoria do risco administrativo, responsabilidade por ação e omissão, ação regressiva [CF, art. 37, § 6º]. Bens públicos: classificação (uso comum, uso especial e dominicais), características e uso por particulares (autorização, permissão e concessão de uso) [Lei Federal nº 10.406/2002 — Código Civil, com alterações posteriores, art. 98 a 103; correlação com a Lei Federal nº 13.022/2014, art. 4º, parágrafo único]. Improbidade administrativa: exigência de dolo, atos que importam enriquecimento ilícito, lesão ao erário e violação de princípios; sanções [Lei Federal nº 8.429/1992, com alterações posteriores, art. 1º, 9º, 10, 11 e 12]. Direito Constitucional (CRFB, atualizada pelas Emendas Constitucionais publicadas até a data deste Edital): Princípios fundamentais [CF, art. 1º a 4º]. Direitos e deveres individuais e coletivos: igualdade, legalidade, liberdade de expressão, intimidade, inviolabilidade do domicílio, locomoção, reunião, vedação à tortura, integridade do preso, devido processo legal, provas ilícitas, presunção de inocência, hipóteses de prisão e direitos do preso; habeas corpus e mandado de segurança [CF, art. 5º, I a IV, X, XI, XV, XVI, XLI a XLIII, XLIX, LIV a LVII, LXI a LXVI, LXVIII e LXIX]. Organização político-administrativa: autonomia dos entes; o Município: Lei Orgânica, competências e fiscalização [CF, art. 18, 29, 30 e 31]; competências comuns em meio ambiente e patrimônio cultural [CF, art. 23, III, IV, VI e VII]. Segurança pública: órgãos, atribuições, guardas municipais e segurança viária [CF, art. 144, incisos e §§ 1º a 10]. Patrimônio cultural e meio ambiente: conceito e proteção do patrimônio cultural; espaços territorialmente protegidos; Mata Atlântica e Zona Costeira; localização de usinas nucleares definida em lei federal [CF, art. 216, caput e § 1º, e 225, caput, §§ 1º, III, 3º, 4º e 6º]. Atividades nucleares: competência da União para explorar serviços e instalações nucleares e legislar sobre atividades nucleares; monopólio dos minérios nucleares [CF, art. 21, XXIII, 22, XXVI, e 177, V]. Objeto e finalidade da legislação federal do setor nuclear: Comissão Nacional de Energia Nuclear [Lei Federal nº 4.118/1962]; Lei Federal nº 7.781/1989; depósitos de rejeitos radioativos [Lei Federal nº 10.308/2001]; Sistema de Proteção ao Programa Nuclear Brasileiro — SIPRON [Lei Federal nº 12.731/2012]; Autoridade Nacional de Segurança Nuclear [Lei Federal nº 14.222/2021]; pesquisa, lavra e comercialização de minérios nucleares [Lei Federal nº 14.514/2022]. Guardas municipais: diretrizes nacionais de organização e atuação [Livro Azul das Guardas Municipais do Brasil, Ministério da Justiça e Segurança Pública, edição de dezembro de 2019, disponível em https://www.gov.br/mj/pt-br/assuntos/sua-seguranca/seguranca-publica/guarda-municipal/download/livro_azul/livro-azul-das-guardas-municipais-do-brasil_111100-dez-19.pdf/view]. Lei Federal nº 13.675/2015, com alterações posteriores (institui o Sistema Único de Segurança Pública (Susp) e dá outras providências).",
+   "Noções de Informática": "Conceitos de hardware, software, periféricos e armazenamento. Sistema operacional Windows 10/11: arquivos, pastas, atalhos e configurações básicas. Editor de texto e planilha eletrônica Microsoft 365: edição, formatação, fórmulas e funções básicas. Internet e intranet: navegadores, mecanismos de busca, correio eletrônico, computação em nuvem e videoconferência. Segurança da informação: malware, phishing, engenharia social, senhas, autenticação em dois fatores e cópia de segurança. Noções de proteção de dados pessoais: conceitos de dado pessoal e dado sensível e princípios do tratamento [Lei Federal nº 13.709/2018, art. 5º, I e II, e 6º]."
+  }
+ }
+}

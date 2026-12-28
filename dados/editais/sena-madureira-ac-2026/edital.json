@@ -1,0 +1,456 @@
+{
+ "slug": "sena-madureira-ac-2026",
+ "pasta": "senaMadureira2026",
+ "constante": "SENA_MADUREIRA",
+ "municipio": "Sena Madureira",
+ "uf": "AC",
+ "ano": 2026,
+ "camara": false,
+ "nomeConcurso": "Processo Seletivo da Educação de Sena Madureira-AC 2026/27",
+ "banca": "IDIB",
+ "dataProva": "2027-02-14",
+ "cadastroReserva": true,
+ "orgao": "Prefeitura Municipal de Sena Madureira",
+ "numero": "Edital nº 001/2026/PMSM/SEME",
+ "publicacao": "2026-12-15",
+ "regime": "Contrato temporário de até 12 meses, prorrogável até o limite de 24 meses, pelo Regime Geral de Previdência Social.",
+ "validade": "1 ano a partir da homologação, prorrogável uma vez por igual período",
+ "links": [
+  {
+   "titulo": "Página do processo seletivo no IDIB",
+   "url": "https://concurso.idib.org.br/"
+  }
+ ],
+ "cronograma": [
+  {
+   "inicio": "2026-12-15",
+   "texto": "Publicação do edital"
+  },
+  {
+   "inicio": "2026-12-15",
+   "fim": "2027-01-13",
+   "texto": "Inscrições (das 14h de 15/12 às 23h59 de 13/01, horário do Acre)"
+  },
+  {
+   "inicio": "2026-12-16",
+   "fim": "2026-12-17",
+   "texto": "Pedido de isenção da taxa"
+  },
+  {
+   "inicio": "2026-12-29",
+   "texto": "Resultado definitivo dos pedidos de isenção"
+  },
+  {
+   "inicio": "2027-01-14",
+   "texto": "Último dia para pagar a taxa"
+  },
+  {
+   "inicio": "2027-01-28",
+   "texto": "Resultado definitivo das inscrições"
+  },
+  {
+   "inicio": "2027-02-05",
+   "texto": "Locais de prova"
+  },
+  {
+   "inicio": "2027-02-14",
+   "texto": "Prova objetiva (domingo)"
+  },
+  {
+   "inicio": "2027-02-15",
+   "texto": "Gabarito preliminar"
+  },
+  {
+   "inicio": "2027-02-16",
+   "fim": "2027-02-17",
+   "texto": "Recursos contra o gabarito"
+  },
+  {
+   "inicio": "2027-02-22",
+   "texto": "Gabarito definitivo e resultado preliminar"
+  },
+  {
+   "inicio": "2027-02-26",
+   "texto": "Resultado definitivo da prova objetiva"
+  },
+  {
+   "inicio": "2027-03-12",
+   "texto": "Resultado final"
+  }
+ ],
+ "inscricoes": {
+  "inicio": "2026-12-15",
+  "fim": "2027-01-13"
+ },
+ "provas": [
+  {
+   "nivel": "medio",
+   "materias": [
+    {
+     "nome": "Língua Portuguesa",
+     "questoes": 11,
+     "valor": 2,
+     "total": 22
+    },
+    {
+     "nome": "Raciocínio Lógico Matemático",
+     "questoes": 10,
+     "valor": 2,
+     "total": 20
+    },
+    {
+     "nome": "Conhecimentos Gerais e Regionais (Acre e Sena Madureira)",
+     "questoes": 5,
+     "valor": 2,
+     "total": 10
+    },
+    {
+     "nome": "Noções de Informática",
+     "questoes": 5,
+     "valor": 2,
+     "total": 10
+    },
+    {
+     "nome": "Conhecimentos Específicos",
+     "questoes": 19,
+     "valor": 2,
+     "total": 38
+    }
+   ]
+  },
+  {
+   "nivel": "superior",
+   "materias": [
+    {
+     "nome": "Língua Portuguesa",
+     "questoes": 11,
+     "valor": 2,
+     "total": 22
+    },
+    {
+     "nome": "Raciocínio Lógico Matemático",
+     "questoes": 10,
+     "valor": 2,
+     "total": 20
+    },
+    {
+     "nome": "Conhecimentos Gerais e Regionais (Acre e Sena Madureira)",
+     "questoes": 5,
+     "valor": 2,
+     "total": 10
+    },
+    {
+     "nome": "Noções de Informática",
+     "questoes": 5,
+     "valor": 2,
+     "total": 10
+    },
+    {
+     "nome": "Conhecimentos Específicos",
+     "questoes": 19,
+     "valor": 2,
+     "total": 38
+    }
+   ]
+  }
+ ],
+ "notaMinima": "50% dos pontos de cada matéria, sem zerar nenhuma.",
+ "retificacoes": [],
+ "cargos": [
+  {
+   "codigo": 101,
+   "nome": "Assistente de Sala (Assistente de Creche)",
+   "nivel": "medio",
+   "vagas": 15,
+   "vagasTexto": "15 + CR",
+   "salario": "R$ 1.673,92",
+   "carga": "40h semanais",
+   "taxa": "R$ 80,00",
+   "requisitos": [
+    "Certificado de conclusão do ensino médio.",
+    "Lotação na zona urbana (código 101).",
+    "Idade mínima de 18 anos completos.",
+    "Aprovação em processo seletivo."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 14/02/2027, das 8h às 12h (horário do Acre). 50 questões com 5 alternativas."
+    }
+   ],
+   "area": "educacao",
+   "profissoes": [
+    "apoio_escolar"
+   ],
+   "especificos": "Educação infantil: indissociabilidade entre cuidar e educar. Desenvolvimento infantil de 0 a 3 anos. Rotina na creche: alimentação, higiene, sono, brincadeiras e organização dos espaços. Interações e brincadeiras como eixos do currículo (BNCC – Educação Infantil). Segurança e prevenção de acidentes na infância. Noções de primeiros socorros. Relação escola, família e comunidade. Estatuto da Criança e do Adolescente (Lei nº 8.069/1990): direitos fundamentais. Ética no trabalho."
+  },
+  {
+   "codigo": 102,
+   "nome": "Cuidador - Assistente Educacional - Ensino Especial",
+   "nivel": "medio",
+   "vagas": 227,
+   "vagasTexto": "227 + CR",
+   "salario": "R$ 1.673,92",
+   "carga": "40h semanais",
+   "taxa": "R$ 80,00",
+   "requisitos": [
+    "Certificado de conclusão do ensino médio e certificado de curso na área do ensino especial, com pelo menos 180 horas.",
+    "Inscrição por zona de lotação: código 102 (urbana, 178 vagas) ou 103 (rural, 49 vagas).",
+    "Idade mínima de 18 anos completos.",
+    "Aprovação em processo seletivo."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 14/02/2027, das 8h às 12h (horário do Acre). 50 questões com 5 alternativas."
+    }
+   ],
+   "area": "educacao",
+   "profissoes": [
+    "apoio_escolar"
+   ],
+   "especificos": "Educação especial na perspectiva da educação inclusiva. Público-alvo da educação especial. Profissional de apoio escolar: atribuições (Lei nº 13.146/2015). Apoio à alimentação, higiene e locomoção do estudante. Transtorno do Espectro Autista (Lei nº 12.764/2012): características e manejo no ambiente escolar. Deficiências física, intelectual, auditiva e visual: noções e acessibilidade. Tecnologia assistiva. Noções de primeiros socorros. Estatuto da Criança e do Adolescente. Ética no trabalho."
+  },
+  {
+   "codigo": 201,
+   "nome": "Professor de Educação Infantil - Creche",
+   "nivel": "superior",
+   "vagas": 24,
+   "vagasTexto": "24 + CR",
+   "salario": "R$ 3.206,64",
+   "carga": "25h semanais",
+   "taxa": "R$ 100,00",
+   "requisitos": [
+    "Diploma de licenciatura plena em Pedagogia, reconhecido pelo MEC.",
+    "Lotação na zona urbana (código 201).",
+    "Idade mínima de 18 anos completos.",
+    "Aprovação em processo seletivo."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 14/02/2027, das 14h às 18h (horário do Acre). 50 questões com 5 alternativas."
+    }
+   ],
+   "area": "educacao",
+   "profissoes": [
+    "professor"
+   ],
+   "especificos": "Concepções de aprendizagem e desenvolvimento (Piaget, Vygotsky, Wallon e Paulo Freire). Planejamento, didática e avaliação da aprendizagem. Projeto político-pedagógico e gestão democrática. Educação inclusiva. Educação do campo e classes multisseriadas. Educação das relações étnico-raciais. Constituição Federal, arts. 205 a 214. Lei nº 9.394/1996 (LDB). Lei nº 8.069/1990 (ECA). Lei nº 13.146/2015 (direito à educação). Lei nº 13.005/2014 e Plano Nacional de Educação vigente. Base Nacional Comum Curricular. Diretrizes Curriculares Nacionais para a Educação Infantil (Resolução CNE/CEB nº 5/2009). Campos de experiências e direitos de aprendizagem. Cuidar e educar. Interações e brincadeiras. Organização de tempos e espaços. Documentação pedagógica e avaliação na educação infantil. Transição para o ensino fundamental."
+  },
+  {
+   "codigo": 202,
+   "nome": "Professor de Educação Infantil - Pré-Escola",
+   "nivel": "superior",
+   "vagas": 37,
+   "vagasTexto": "37 + CR",
+   "salario": "R$ 3.206,64",
+   "carga": "25h semanais",
+   "taxa": "R$ 100,00",
+   "requisitos": [
+    "Diploma de licenciatura plena em Pedagogia, reconhecido pelo MEC.",
+    "Inscrição por zona de lotação: código 202 (urbana, 28 vagas) ou 203 (rural, 9 vagas).",
+    "Idade mínima de 18 anos completos.",
+    "Aprovação em processo seletivo."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 14/02/2027, das 14h às 18h (horário do Acre). 50 questões com 5 alternativas."
+    }
+   ],
+   "area": "educacao",
+   "profissoes": [
+    "professor"
+   ],
+   "especificos": "Concepções de aprendizagem e desenvolvimento (Piaget, Vygotsky, Wallon e Paulo Freire). Planejamento, didática e avaliação da aprendizagem. Projeto político-pedagógico e gestão democrática. Educação inclusiva. Educação do campo e classes multisseriadas. Educação das relações étnico-raciais. Constituição Federal, arts. 205 a 214. Lei nº 9.394/1996 (LDB). Lei nº 8.069/1990 (ECA). Lei nº 13.146/2015 (direito à educação). Lei nº 13.005/2014 e Plano Nacional de Educação vigente. Base Nacional Comum Curricular. Diretrizes Curriculares Nacionais para a Educação Infantil (Resolução CNE/CEB nº 5/2009). Campos de experiências e direitos de aprendizagem. Cuidar e educar. Interações e brincadeiras. Organização de tempos e espaços. Documentação pedagógica e avaliação na educação infantil. Transição para o ensino fundamental."
+  },
+  {
+   "codigo": 204,
+   "nome": "Professor de Ensino Fundamental I (1º ao 5º ano)",
+   "nivel": "superior",
+   "vagas": 125,
+   "vagasTexto": "125 + CR",
+   "salario": "R$ 3.206,64",
+   "carga": "25h semanais",
+   "taxa": "R$ 100,00",
+   "requisitos": [
+    "Diploma de licenciatura plena em Pedagogia, reconhecido pelo MEC.",
+    "Inscrição por zona de lotação: código 204 (urbana, 61 vagas) ou 205 (rural, 64 vagas).",
+    "Idade mínima de 18 anos completos.",
+    "Aprovação em processo seletivo."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 14/02/2027, das 14h às 18h (horário do Acre). 50 questões com 5 alternativas."
+    }
+   ],
+   "area": "educacao",
+   "profissoes": [
+    "professor"
+   ],
+   "especificos": "Concepções de aprendizagem e desenvolvimento (Piaget, Vygotsky, Wallon e Paulo Freire). Planejamento, didática e avaliação da aprendizagem. Projeto político-pedagógico e gestão democrática. Educação inclusiva. Educação do campo e classes multisseriadas. Educação das relações étnico-raciais. Constituição Federal, arts. 205 a 214. Lei nº 9.394/1996 (LDB). Lei nº 8.069/1990 (ECA). Lei nº 13.146/2015 (direito à educação). Lei nº 13.005/2014 e Plano Nacional de Educação vigente. Base Nacional Comum Curricular. Diretrizes Curriculares Nacionais para o Ensino Fundamental de 9 anos (Resolução CNE/CEB nº 7/2010). Alfabetização e letramento. Política Nacional de Alfabetização e Compromisso Nacional Criança Alfabetizada. Ensino de Língua Portuguesa, Matemática, Ciências, História e Geografia nos anos iniciais."
+  },
+  {
+   "codigo": 206,
+   "nome": "Professor Mediador",
+   "nivel": "superior",
+   "vagas": 37,
+   "vagasTexto": "37 + CR",
+   "salario": "R$ 3.206,64",
+   "carga": "25h semanais",
+   "taxa": "R$ 100,00",
+   "requisitos": [
+    "Diploma de licenciatura plena em Pedagogia, reconhecido pelo MEC, e certificado de curso na área do ensino especial, com pelo menos 180 horas.",
+    "Inscrição por zona de lotação: código 206 (urbana, 34 vagas) ou 207 (rural, 3 vagas).",
+    "Idade mínima de 18 anos completos.",
+    "Aprovação em processo seletivo."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 14/02/2027, das 14h às 18h (horário do Acre). 50 questões com 5 alternativas."
+    }
+   ],
+   "area": "educacao",
+   "profissoes": [
+    "professor",
+    "apoio_escolar"
+   ],
+   "especificos": "Concepções de aprendizagem e desenvolvimento (Piaget, Vygotsky, Wallon e Paulo Freire). Planejamento, didática e avaliação da aprendizagem. Projeto político-pedagógico e gestão democrática. Educação inclusiva. Educação do campo e classes multisseriadas. Educação das relações étnico-raciais. Constituição Federal, arts. 205 a 214. Lei nº 9.394/1996 (LDB). Lei nº 8.069/1990 (ECA). Lei nº 13.146/2015 (direito à educação). Lei nº 13.005/2014 e Plano Nacional de Educação vigente. Base Nacional Comum Curricular. Política Nacional de Educação Especial na Perspectiva da Educação Inclusiva (2008). Diretrizes Operacionais para o AEE (Resolução CNE/CEB nº 4/2009). Decreto nº 7.611/2011. Público-alvo da educação especial. Plano de AEE e plano educacional individualizado. Sala de recursos multifuncionais. Desenho universal para a aprendizagem. Tecnologia assistiva e comunicação alternativa. Libras e Sistema Braille: noções. Transtorno do Espectro Autista (Lei nº 12.764/2012). Altas habilidades/superdotação."
+  },
+  {
+   "codigo": 208,
+   "nome": "Professor de AEE",
+   "nivel": "superior",
+   "vagas": 29,
+   "vagasTexto": "29 + CR",
+   "salario": "R$ 3.206,64",
+   "carga": "25h semanais",
+   "taxa": "R$ 100,00",
+   "requisitos": [
+    "Diploma de licenciatura plena em Pedagogia, reconhecido pelo MEC, e especialização (pós-graduação lato sensu) em educação especial, com pelo menos 360 horas.",
+    "Inscrição por zona de lotação: código 208 (urbana, 24 vagas) ou 209 (rural, 5 vagas).",
+    "Idade mínima de 18 anos completos.",
+    "Aprovação em processo seletivo."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 14/02/2027, das 14h às 18h (horário do Acre). 50 questões com 5 alternativas."
+    }
+   ],
+   "area": "educacao",
+   "profissoes": [
+    "professor"
+   ],
+   "especificos": "Concepções de aprendizagem e desenvolvimento (Piaget, Vygotsky, Wallon e Paulo Freire). Planejamento, didática e avaliação da aprendizagem. Projeto político-pedagógico e gestão democrática. Educação inclusiva. Educação do campo e classes multisseriadas. Educação das relações étnico-raciais. Constituição Federal, arts. 205 a 214. Lei nº 9.394/1996 (LDB). Lei nº 8.069/1990 (ECA). Lei nº 13.146/2015 (direito à educação). Lei nº 13.005/2014 e Plano Nacional de Educação vigente. Base Nacional Comum Curricular. Política Nacional de Educação Especial na Perspectiva da Educação Inclusiva (2008). Diretrizes Operacionais para o AEE (Resolução CNE/CEB nº 4/2009). Decreto nº 7.611/2011. Público-alvo da educação especial. Plano de AEE e plano educacional individualizado. Sala de recursos multifuncionais. Desenho universal para a aprendizagem. Tecnologia assistiva e comunicação alternativa. Libras e Sistema Braille: noções. Transtorno do Espectro Autista (Lei nº 12.764/2012). Altas habilidades/superdotação."
+  },
+  {
+   "codigo": 210,
+   "nome": "Professor de Ciências Humanas (6º ao 9º ano)",
+   "nivel": "superior",
+   "vagas": 10,
+   "vagasTexto": "10 + CR",
+   "salario": "R$ 3.206,64",
+   "carga": "25h semanais",
+   "taxa": "R$ 100,00",
+   "requisitos": [
+    "Diploma de licenciatura plena em História ou em Geografia, reconhecido pelo MEC.",
+    "Lotação na zona rural (código 210).",
+    "Idade mínima de 18 anos completos.",
+    "Aprovação em processo seletivo."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 14/02/2027, das 14h às 18h (horário do Acre). 50 questões com 5 alternativas."
+    }
+   ],
+   "area": "educacao",
+   "profissoes": [
+    "professor"
+   ],
+   "especificos": "Concepções de aprendizagem e desenvolvimento (Piaget, Vygotsky, Wallon e Paulo Freire). Planejamento, didática e avaliação da aprendizagem. Projeto político-pedagógico e gestão democrática. Educação inclusiva. Educação do campo e classes multisseriadas. Educação das relações étnico-raciais. Constituição Federal, arts. 205 a 214. Lei nº 9.394/1996 (LDB). Lei nº 8.069/1990 (ECA). Lei nº 13.146/2015 (direito à educação). Lei nº 13.005/2014 e Plano Nacional de Educação vigente. Base Nacional Comum Curricular. História: história do Brasil, do Acre e da Amazônia; história geral; ensino de história e cultura afro-brasileira e indígena (Leis nº 10.639/2003 e nº 11.645/2008). Geografia: espaço geográfico, cartografia, natureza e sociedade, geografia do Brasil, da Amazônia e do Acre; questões ambientais. Ensino de Ciências Humanas nos anos finais (BNCC)."
+  },
+  {
+   "codigo": 211,
+   "nome": "Professor de Matemática e Ciências da Natureza (6º ao 9º ano)",
+   "nivel": "superior",
+   "vagas": 15,
+   "vagasTexto": "15 + CR",
+   "salario": "R$ 3.206,64",
+   "carga": "25h semanais",
+   "taxa": "R$ 100,00",
+   "requisitos": [
+    "Diploma de licenciatura plena em Ciências Biológicas, Química, Física ou Matemática, reconhecido pelo MEC.",
+    "Lotação na zona rural (código 211).",
+    "Idade mínima de 18 anos completos.",
+    "Aprovação em processo seletivo."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 14/02/2027, das 14h às 18h (horário do Acre). 50 questões com 5 alternativas."
+    }
+   ],
+   "area": "educacao",
+   "profissoes": [
+    "professor"
+   ],
+   "especificos": "Concepções de aprendizagem e desenvolvimento (Piaget, Vygotsky, Wallon e Paulo Freire). Planejamento, didática e avaliação da aprendizagem. Projeto político-pedagógico e gestão democrática. Educação inclusiva. Educação do campo e classes multisseriadas. Educação das relações étnico-raciais. Constituição Federal, arts. 205 a 214. Lei nº 9.394/1996 (LDB). Lei nº 8.069/1990 (ECA). Lei nº 13.146/2015 (direito à educação). Lei nº 13.005/2014 e Plano Nacional de Educação vigente. Base Nacional Comum Curricular. Matemática: números, álgebra, geometria, grandezas e medidas, probabilidade e estatística (BNCC – anos finais). Ciências: matéria e energia, vida e evolução, Terra e Universo; corpo humano e saúde; ecologia e biodiversidade amazônica; noções de física e química. Ensino de Matemática e de Ciências nos anos finais."
+  },
+  {
+   "codigo": 212,
+   "nome": "Professor de Linguagens e Códigos I (6º ao 9º ano)",
+   "nivel": "superior",
+   "vagas": 13,
+   "vagasTexto": "13 + CR",
+   "salario": "R$ 3.206,64",
+   "carga": "25h semanais",
+   "taxa": "R$ 100,00",
+   "requisitos": [
+    "Diploma de licenciatura plena em Letras (Português, Inglês ou Espanhol) ou em Artes, reconhecido pelo MEC.",
+    "Lotação na zona rural (código 212).",
+    "Idade mínima de 18 anos completos.",
+    "Aprovação em processo seletivo."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 14/02/2027, das 14h às 18h (horário do Acre). 50 questões com 5 alternativas."
+    }
+   ],
+   "area": "educacao",
+   "profissoes": [
+    "professor"
+   ],
+   "especificos": "Concepções de aprendizagem e desenvolvimento (Piaget, Vygotsky, Wallon e Paulo Freire). Planejamento, didática e avaliação da aprendizagem. Projeto político-pedagógico e gestão democrática. Educação inclusiva. Educação do campo e classes multisseriadas. Educação das relações étnico-raciais. Constituição Federal, arts. 205 a 214. Lei nº 9.394/1996 (LDB). Lei nº 8.069/1990 (ECA). Lei nº 13.146/2015 (direito à educação). Lei nº 13.005/2014 e Plano Nacional de Educação vigente. Base Nacional Comum Curricular. Língua Portuguesa: práticas de linguagem (leitura, produção textual, oralidade e análise linguística/semiótica); literatura brasileira. Língua Inglesa e Língua Espanhola: compreensão de textos e estruturas básicas. Arte: linguagens artísticas (artes visuais, dança, música e teatro) e seu ensino. Ensino de Linguagens nos anos finais (BNCC)."
+  }
+ ],
+ "comuns": {
+  "medio": {
+   "Língua Portuguesa": "Leitura, compreensão e interpretação de textos de gêneros variados. Sentido de palavras e expressões no texto. Ortografia oficial. Acentuação gráfica. Pontuação. Classes de palavras. Concordância verbal e nominal. Regência verbal e nominal. Emprego do sinal indicativo de crase. Tipos e gêneros textuais.",
+   "Raciocínio Lógico Matemático": "Operações com números naturais, inteiros e racionais. Frações e números decimais. Porcentagem. Razão e proporção. Regra de três simples. Sistema de medidas de comprimento, massa, capacidade e tempo. Sistema monetário brasileiro. Perímetro e área de figuras planas. Equações do 1º grau. Média aritmética. Leitura e interpretação de tabelas e gráficos. Resolução de situações-problema.",
+   "Conhecimentos Gerais e Regionais (Acre e Sena Madureira)": "Aspectos históricos, geográficos, sociais, culturais, políticos e econômicos do Estado do Acre e do Município de Sena Madureira. Atualidades relevantes do Brasil, do Acre e de Sena Madureira.",
+   "Noções de Informática": "Conceitos básicos de hardware, software e periféricos. Sistema operacional Windows: área de trabalho, arquivos, pastas e atalhos. Editor de textos (Microsoft Word e LibreOffice Writer): edição e formatação básica. Planilha eletrônica (Microsoft Excel e LibreOffice Calc): células, fórmulas e funções básicas. Internet: navegadores, sites de busca e correio eletrônico. Noções de segurança da informação: senhas, vírus e golpes digitais. Uso de ferramentas digitais e aplicativos de comunicação no ambiente escolar."
+  },
+  "superior": {
+   "Língua Portuguesa": "Compreensão e interpretação de textos verbais, não verbais e multimodais. Tipos e gêneros textuais. Coesão e coerência. Variação linguística. Ortografia oficial. Acentuação gráfica. Pontuação. Emprego das classes de palavras. Concordância verbal e nominal. Regência verbal e nominal. Crase. Colocação pronominal. Reescrita de frases e parágrafos.",
+   "Raciocínio Lógico Matemático": "Números e operações. Razão, proporção, porcentagem e regra de três. Sequências lógicas. Proposições e conectivos. Problemas de contagem e probabilidade. Leitura e interpretação de tabelas e gráficos. Resolução de situações-problema.",
+   "Conhecimentos Gerais e Regionais (Acre e Sena Madureira)": "Aspectos históricos, geográficos, sociais, culturais, políticos e econômicos do Estado do Acre e do Município de Sena Madureira. Atualidades relevantes do Brasil, do Acre e de Sena Madureira.",
+   "Noções de Informática": "Conceitos de hardware, software e periféricos. Sistemas operacionais Windows: gerenciamento de arquivos e pastas. Editores de textos e planilhas eletrônicas (Microsoft Office e LibreOffice): edição, formatação, fórmulas e funções básicas. Apresentações de slides. Internet e intranet: navegadores, busca, correio eletrônico e computação em nuvem (armazenamento e compartilhamento de arquivos). Segurança da informação: senhas, vírus, golpes digitais e cópias de segurança. Tecnologias digitais da informação e comunicação na educação: ambientes virtuais, recursos educacionais digitais e cultura digital (BNCC)."
+  }
+ }
+}

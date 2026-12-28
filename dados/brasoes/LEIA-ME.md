@@ -132,3 +132,11 @@ A licença continua a do arquivo de origem (tabelas acima). As versões de baixa
 | nova-mamore-ro.png | Nova Mamoré-RO | Cabeçalho do edital nº 01/2026, ampliado | Símbolo oficial do município |
 | periquito-mg.png | Periquito-MG | Cabeçalho do edital nº 01/2026, fundo retirado e ampliado | Símbolo oficial do município |
 | jandira-sp.png | Jandira-SP | Wikimedia Commons, "Brasao-oficial-jandira-sp.svg" (Flávio Ricardo), PNG de 960 px | CC BY-SA 4.0 |
+| novo-sao-joaquim-mt.png | Novo São Joaquim-MT | Wikimedia Commons, "Brasão de Novo São Joaquim.png" (Wgsilveira), fundo retirado | CC BY-SA 4.0 |
+| angra-dos-reis-rj.png | Angra dos Reis-RJ | Wikimedia Commons, "Brasão de Angra dos Reis.png", fundo retirado e ampliado | Domínio público |
+| luislandia-mg.png | Luislândia-MG | Site da Prefeitura, fundo retirado e ampliado | Símbolo oficial do município |
+| sena-madureira-ac.png | Sena Madureira-AC | Wikimedia Commons, "Brasão de Sena Madureira - AC.svg" (BrCaLeTo), convertido para PNG | Domínio público |
+| santa-rita-de-jacutinga-mg.png | Santa Rita de Jacutinga-MG | Cabeçalho do edital nº 01/2026, fundo retirado e ampliado | Símbolo oficial do município |
+| agua-boa-mg.png | Água Boa-MG | Cabeçalho do edital nº 01/2026, fundo retirado e ampliado | Símbolo oficial do município |
+| itueta-mg.png | Itueta-MG | Cabeçalho do edital nº 01/2026, fundo retirado e ampliado | Símbolo oficial do município |
+| caparao-mg.png | Caparaó-MG | Logo oficial no site da Prefeitura, ampliada | Símbolo oficial do município |

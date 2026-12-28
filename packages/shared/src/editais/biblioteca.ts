@@ -382,6 +382,10 @@ export const CONCURSOS_COM_BIBLIOTECA: ReadonlySet<string> = new Set([
   'agua-boa-mg-2026',
   'itueta-mg-2026',
   'caparao-mg-2026',
+  'angra-dos-reis-rj-2026',
+  'luislandia-mg-2026',
+  'patis-mg-2026',
+  'sena-madureira-ac-2026',
 ]);
 
 /** O pacote com os assuntos da biblioteca das profissões dos seus cargos (a regra do pacote vence). */

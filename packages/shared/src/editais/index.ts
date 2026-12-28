@@ -108,6 +108,10 @@ import { PACOTE_SANTA_RITA_DE_JACUTINGA_2026 } from './santaRitaDeJacutinga2026/
 import { PACOTE_AGUA_BOA_2026 } from './aguaBoa2026/pacote.js';
 import { PACOTE_ITUETA_2026 } from './itueta2026/pacote.js';
 import { PACOTE_CAPARAO_2026 } from './caparao2026/pacote.js';
+import { PACOTE_ANGRA_DOS_REIS_2026 } from './angraDosReis2026/pacote.js';
+import { PACOTE_LUISLANDIA_2026 } from './luislandia2026/pacote.js';
+import { PACOTE_PATIS_2026 } from './patis2026/pacote.js';
+import { PACOTE_SENA_MADUREIRA_2026 } from './senaMadureira2026/pacote.js';
 
 export * from './biblioteca.js';
 export * from './pacote.js';
@@ -218,6 +222,10 @@ export const EDITAIS: readonly PacoteEdital[] = [
   PACOTE_AGUA_BOA_2026,
   PACOTE_ITUETA_2026,
   PACOTE_CAPARAO_2026,
+  PACOTE_ANGRA_DOS_REIS_2026,
+  PACOTE_LUISLANDIA_2026,
+  PACOTE_PATIS_2026,
+  PACOTE_SENA_MADUREIRA_2026,
 ].map(comBiblioteca);
 
 /** Pacote do concurso pelo `concursos.slug` (null = concurso ainda sem pacote). */
