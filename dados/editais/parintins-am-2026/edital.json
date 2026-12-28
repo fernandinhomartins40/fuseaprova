@@ -1,0 +1,1613 @@
+{
+ "slug": "parintins-am-2026",
+ "pasta": "parintins2026",
+ "constante": "PARINTINS",
+ "municipio": "Parintins",
+ "uf": "AM",
+ "ano": 2026,
+ "camara": false,
+ "banca": "FGV",
+ "dataProva": "2027-05-16",
+ "cadastroReserva": true,
+ "orgao": "Prefeitura Municipal de Parintins",
+ "numero": "Edital nº 01/2026",
+ "publicacao": "2026-12-15",
+ "validade": "2 (dois) anos, contados da publicação da homologação, prorrogável uma única vez por igual período.",
+ "links": [
+  {
+   "titulo": "Página do concurso na FGV",
+   "url": "https://conhecimento.fgv.br/concursos/prefparintins"
+  },
+  {
+   "titulo": "Edital nº 01/2026, versão retificada em 22/12/2026",
+   "url": "https://conhecimento.fgv.br/sites/default/files/concursos/edital_pref-parintins_retificado-em-22.12.pdf"
+  },
+  {
+   "titulo": "1ª Retificação",
+   "url": "https://conhecimento.fgv.br/sites/default/files/concursos/1a-retificacao-22.12.pdf"
+  }
+ ],
+ "cronograma": [
+  {
+   "inicio": "2026-12-15",
+   "texto": "Data do edital"
+  },
+  {
+   "inicio": "2026-12-21",
+   "fim": "2027-01-21",
+   "texto": "Inscrições, pela internet (das 16h do primeiro dia às 16h do último, horário local)"
+  },
+  {
+   "inicio": "2026-12-21",
+   "fim": "2026-12-29",
+   "texto": "Pedido de isenção da taxa (até as 16h)"
+  },
+  {
+   "inicio": "2026-12-30",
+   "texto": "Fim do prazo de isenção para pessoa com deficiência (até as 16h)"
+  },
+  {
+   "inicio": "2027-01-22",
+   "texto": "Último dia para pagar a taxa"
+  },
+  {
+   "inicio": "2027-05-10",
+   "texto": "Divulgação dos locais de prova"
+  },
+  {
+   "inicio": "2027-05-16",
+   "texto": "Prova objetiva (data provável)"
+  }
+ ],
+ "inscricoes": {
+  "inicio": "2026-12-21",
+  "fim": "2027-01-21"
+ },
+ "provas": [
+  {
+   "nivel": "fundamental",
+   "materias": [
+    {
+     "nome": "Língua Portuguesa",
+     "questoes": 20,
+     "valor": 1,
+     "total": 20
+    },
+    {
+     "nome": "Matemática",
+     "questoes": 10,
+     "valor": 1,
+     "total": 10
+    },
+    {
+     "nome": "Conhecimentos Gerais e Atualidades",
+     "questoes": 10,
+     "valor": 1,
+     "total": 10
+    },
+    {
+     "nome": "Conhecimentos Específicos",
+     "questoes": 10,
+     "valor": 1,
+     "total": 10
+    }
+   ]
+  },
+  {
+   "nivel": "medio",
+   "materias": [
+    {
+     "nome": "Língua Portuguesa",
+     "questoes": 15,
+     "valor": 1,
+     "total": 15
+    },
+    {
+     "nome": "Raciocínio Lógico e Matemático",
+     "questoes": 5,
+     "valor": 1,
+     "total": 5
+    },
+    {
+     "nome": "Noções de Informática",
+     "questoes": 5,
+     "valor": 1,
+     "total": 5
+    },
+    {
+     "nome": "História, Geografia e Legislação do Município de Parintins",
+     "questoes": 5,
+     "valor": 1,
+     "total": 5
+    },
+    {
+     "nome": "Conhecimentos Específicos",
+     "questoes": 30,
+     "valor": 1,
+     "total": 30
+    }
+   ]
+  },
+  {
+   "nivel": "tecnico",
+   "materias": [
+    {
+     "nome": "Língua Portuguesa",
+     "questoes": 15,
+     "valor": 1,
+     "total": 15
+    },
+    {
+     "nome": "Raciocínio Lógico e Matemático",
+     "questoes": 5,
+     "valor": 1,
+     "total": 5
+    },
+    {
+     "nome": "Noções de Informática",
+     "questoes": 5,
+     "valor": 1,
+     "total": 5
+    },
+    {
+     "nome": "História, Geografia e Legislação do Município de Parintins",
+     "questoes": 5,
+     "valor": 1,
+     "total": 5
+    },
+    {
+     "nome": "Conhecimentos Específicos",
+     "questoes": 30,
+     "valor": 1,
+     "total": 30
+    }
+   ]
+  },
+  {
+   "nivel": "superior",
+   "materias": [
+    {
+     "nome": "Língua Portuguesa",
+     "questoes": 20,
+     "valor": 1,
+     "total": 20
+    },
+    {
+     "nome": "Raciocínio Lógico e Matemático",
+     "questoes": 7,
+     "valor": 1,
+     "total": 7
+    },
+    {
+     "nome": "Noções de Informática",
+     "questoes": 7,
+     "valor": 1,
+     "total": 7
+    },
+    {
+     "nome": "História, Geografia e Legislação do Município de Parintins",
+     "questoes": 6,
+     "valor": 1,
+     "total": 6
+    },
+    {
+     "nome": "Conhecimentos Específicos",
+     "questoes": 30,
+     "valor": 1,
+     "total": 30
+    }
+   ]
+  }
+ ],
+ "notaMinima": "Metade dos pontos de conhecimentos gerais e metade dos específicos, sem zerar nenhuma disciplina. Fundamental incompleto: 40% do total.",
+ "retificacoes": [
+  {
+   "data": "2026-12-22",
+   "titulo": "1ª Retificação",
+   "resumo": "Isenção da taxa também para pessoa com deficiência, com laudo, e prazo desse pedido até as 16h de 30/12/2026.",
+   "url": "https://conhecimento.fgv.br/sites/default/files/concursos/1a-retificacao-22.12.pdf"
+  }
+ ],
+ "cargos": [
+  {
+   "codigo": 1,
+   "nome": "Agente de Fiscalização Ambiental",
+   "nivel": "medio",
+   "vagas": 2,
+   "vagasTexto": "02 + CR (1 ampla, 1 pessoa negra)",
+   "salario": "R$ 2.000,00",
+   "carga": "40h semanais",
+   "taxa": "R$ 100,00",
+   "requisitos": [
+    "Ensino Médio Completo e Curso de Capacitação na área."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 16/05/2027 (data provável), das 13h às 16h30. 60 questões com 5 alternativas, 1 ponto cada. Para passar: 15 dos 30 pontos de conhecimentos gerais e 15 dos 30 de específicos, sem zerar nenhuma disciplina. Horário do Amazonas."
+    }
+   ],
+   "area": "administrativo",
+   "profissoes": [
+    "meio_ambiente"
+   ],
+   "especificos": "Noções de ecologia e poluição ambiental: tipos de poluição. Conceitos de Unidades de Conservação: Área de Proteção Permanente (APP). Área de reserva legal – ARL. Diagnóstico Ambiental. Medidas de Proteção e Controle da Qualidade Ambiental. Plano de Recuperação de área degradada. Monitoramento do solo, da água e do ar. Impactos ambientais: análise do cabimento de medidas mitigadoras. Tecnologias de tratamento de resíduos doméstico e industrial. Vigilância Sanitária e Ambiental. Gerenciamento de Bacias Hidrográficas. Geoprocessamento: elaboração e interpretação de dados cartográficos e georreferenciados.",
+   "prova": "medio"
+  },
+  {
+   "codigo": 2,
+   "nome": "Agente de Transporte e Trânsito",
+   "nivel": "medio",
+   "vagas": 6,
+   "vagasTexto": "06 + CR (2 ampla, 2 PcD, 2 pessoas negras)",
+   "salario": "R$ 1.800,00",
+   "carga": "40h semanais",
+   "taxa": "R$ 100,00",
+   "requisitos": [
+    "Ensino Médio Completo e Carteira Nacional de Habilitação categoria \"AB\", \"AC\", \"AD\" ou \"AE\" dentro do prazo de validade."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 16/05/2027 (data provável), das 13h às 16h30. 60 questões com 5 alternativas, 1 ponto cada. Para passar: 15 dos 30 pontos de conhecimentos gerais e 15 dos 30 de específicos, sem zerar nenhuma disciplina. Horário do Amazonas."
+    }
+   ],
+   "area": "administrativo",
+   "profissoes": [
+    "administrativo"
+   ],
+   "especificos": "Código de Trânsito Brasileiro e atualizações: Lei nº 9.503/1997. Resoluções do Conselho Nacional de Trânsito (CONTRAN): Resolução nº 432/2013 - Dispõe sobre os procedimentos a serem adotados pelas autoridades de trânsito e seus agentes na fiscalização do consumo de álcool ou de outra substância psicoativa que determine dependência. Resolução nº 886/2021 - Regulamenta as especificações, a produção e a expedição da Carteira Nacional de Habilitação e dá outras providências. Resolução nº 844/2021 - Dispõe sobre uniformização do procedimento administrativo para imposição das penalidades de suspensão do direito de dirigir e da cassação do documento de habilitação. Tópicos das áreas de transporte, trânsito, mobilidade urbana e meio ambiente: infraestrutura, modos de transporte, o custo do transporte e os problemas do trânsito e do transporte. Lei nº 12.587/2012.",
+   "prova": "medio"
+  },
+  {
+   "codigo": 3,
+   "nome": "Arquiteto",
+   "nivel": "superior",
+   "vagas": 1,
+   "vagasTexto": "01 + CR",
+   "salario": "R$ 2.400,00",
+   "carga": "40h semanais",
+   "taxa": "R$ 130,00",
+   "requisitos": [
+    "Curso Superior Completo em Arquitetura e Urbanismo, com Registro no Conselho competente."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 16/05/2027 (data provável), das 13h às 17h. 70 questões com 5 alternativas, 1 ponto cada. Para passar: 20 dos 40 pontos de conhecimentos gerais e 15 dos 30 de específicos, sem zerar nenhuma disciplina. Horário do Amazonas."
+    },
+    {
+     "nome": "Avaliação de títulos",
+     "carater": "classificatório",
+     "detalhe": "Até 6 pontos: doutorado 3, mestrado 2 e pós-graduação 1. Envio pela internet, em data de edital próprio."
+    }
+   ],
+   "area": "administrativo",
+   "profissoes": [
+    "arquitetura"
+   ],
+   "especificos": "História da arquitetura e do urbanismo. Modelos e maquetes eletrônicas. Princípios arquitetônicos, estéticos e funcionais. Arquitetura do meio ambiente. Edificações – Técnicas de construção. Arquitetura brasileira. Projeto arquitetônico: especificação de materiais e serviços e dimensionamento básico. Acessibilidade para portadores de necessidades especiais. Instalações para prevenção e combate a incêndio e pânico. Urbanismo e organização territorial. Planejamento urbano e regional. Plano Diretor Municipal. Desenho urbano. Projeto e obras em áreas urbanas. Planejamento e orçamento de obras. Gestão urbana. Instrumentos de política urbana. Diagnóstico urbano. Estudos socioeconômicos. Estudos urbano-ambientais. Viabilidade econômica de empreendimentos. Habitação de interesse social. Mobiliário urbano. Mobilidade urbana. Mobilidade ativa. Licenciamento urbanístico e licenciamento ambiental. Convenções e representações de plantas planialtimétricas de áreas urbanas, greides de ruas, perfis topográficos, cálculo de áreas e volumes. Noções de sistema cartográfico, de geoprocessamento e topografia. Cadastro Territorial Multifinalitário - CTM. Dimensionamento e programação dos equipamentos públicos e comunitários. Sistema viário: noções de hierarquização, dimensionamento e geometria. Análise crítica de espaços e propostas urbanas. Evolução urbana, estrutura morfológica, estrutura funcional e apropriação urbana. Imagem e apropriação do espaço público e privado. Parcelamentos urbanos e obras em logradouro. Noções de saneamento ambiental (drenagem, abastecimento, coleta e tratamento de esgotos, coleta e destinação de resíduos sólidos). Soluções baseadas na natureza. Gestão de mais-valias fundiárias. Nova Agenda Urbana. Objetivos do Desenvolvimento Sustentável. Resiliência urbana e sustentabilidade. Mecanismo de sustentabilidade. Regularização de interesse social. Cidades Inteligentes. Paisagismo e Meio Ambiente – planejamento ambiental. Projeto e obras paisagísticas. Macropaisagem. Micropaisagem. Projetos com soluções baseadas na natureza. Desenho da paisagem. Ecologia humana, proteção e controle ambiental. Percepção ambiental. Arquitetura e meio ambiente. Energia e meio ambiente. Economia e meio ambiente. Avaliação de impactos de atividades modificadoras dos ambientes e respectivas medidas mitigadoras. Desenho Arquitetônico – Leitura e interpretação de desenhos. Computação gráfica – software Autocad, Revit, Sketchup. Softwares livres de desenho. Métodos e técnicas de desenho e projeto. Gestão pública - Processos participativos. Conselhos de Política Pública.",
+   "prova": "superior"
+  },
+  {
+   "codigo": 4,
+   "nome": "Assistente Social",
+   "nivel": "superior",
+   "vagas": 5,
+   "vagasTexto": "05 + CR (3 ampla, 1 PcD, 1 pessoa negra)",
+   "salario": "R$ 2.400,00",
+   "carga": "30h semanais",
+   "taxa": "R$ 130,00",
+   "requisitos": [
+    "Curso Superior em Serviço Social com registro no Conselho Competente."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 16/05/2027 (data provável), das 13h às 17h. 70 questões com 5 alternativas, 1 ponto cada. Para passar: 20 dos 40 pontos de conhecimentos gerais e 15 dos 30 de específicos, sem zerar nenhuma disciplina. Horário do Amazonas."
+    },
+    {
+     "nome": "Avaliação de títulos",
+     "carater": "classificatório",
+     "detalhe": "Até 6 pontos: doutorado 3, mestrado 2 e pós-graduação 1. Envio pela internet, em data de edital próprio."
+    }
+   ],
+   "area": "social_juridico",
+   "profissoes": [
+    "servico_social"
+   ],
+   "especificos": "Fundamentos históricos, teóricos e metodológicos do Serviço Social. O Serviço Social na contemporaneidade. A dimensão pedagógica do trabalho do Assistente Social. Materialismo Histórico Dialético e a práxis profissional. Princípios fundamentais do código de ética profissional. Serviço Social e Economia Política. Ética Profissional do Assistente Social na área da saúde. Serviço Social e a emissão de relatórios, laudos e pareceres; instrumentos e técnicas do Serviço Social. Metodologias participativas para grupos. Serviço Social: direitos e competências profissionais. Supervisão de Estágio. Controle Social e Participação em Políticas Públicas. Planejamento: programas, projetos, serviços e benefícios. Serviço Social e o sistema de seguridade social. Serviço Social e trabalho com famílias. Interdisciplinaridade e multidisciplinaridade. Questão Social e saúde. Reforma Sanitária e política de saúde no Brasil. Serviço Social e Saúde: estratégias de intervenção. Serviço Social e Reforma Psiquiátrica. Níveis de proteção em saúde. Programas de saúde. Reforma Sanitária e os desafios para a saúde pública no Brasil. Política antidrogas e redução de danos. Estatuto da Criança e do Adolescente; Estatuto da Pessoa com Deficiência; Estatuto do Idoso. 16. Lei de Regulamentação da Profissão (Lei nº 8662/1993).",
+   "prova": "superior"
+  },
+  {
+   "codigo": 5,
+   "nome": "Assistente Técnico Administrativo",
+   "nivel": "medio",
+   "vagas": 29,
+   "vagasTexto": "29 + CR (14 ampla, 6 PcD, 7 pessoas negras, 1 indígena, 1 quilombola)",
+   "salario": "R$ 2.000,00",
+   "carga": "40h semanais",
+   "taxa": "R$ 100,00",
+   "requisitos": [
+    "Ensino Médio Completo e Curso Básico de Informática.",
+    "Lotação: zona rural e zona urbana."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 16/05/2027 (data provável), das 13h às 16h30. 60 questões com 5 alternativas, 1 ponto cada. Para passar: 15 dos 30 pontos de conhecimentos gerais e 15 dos 30 de específicos, sem zerar nenhuma disciplina. Horário do Amazonas."
+    }
+   ],
+   "area": "administrativo",
+   "profissoes": [
+    "administrativo"
+   ],
+   "especificos": "Conhecimentos básicos de administração: planejamento, organização, direção e controle. Atendimento ao público: comunicação, postura profissional e relações Interpessoais. Organização e gestão de documentos; tipos de correspondências oficiais e suas especificações. Conhecimentos sobre gestão de materiais, controle de patrimônio e inventários, gestão de Recursos Humanos e de administração financeira. Organização do ambiente de trabalho. Comunicações oficiais: Aspectos gerais da redação oficial, Redação dos atos normativos e comunicações, Aplicação de princípios da ortografia e de elementos da gramática à redação oficial. Serviços Públicos: conceitos, elementos de definição, princípios e classificação. Atos e contratos administrativos. Arquivologia: Gestão, classificação e avaliação de documentos; Organização, planejamento, sistemas e métodos de arquivamento; Arquivística e informática; Legislação arquivística. Noções de administração pública: modelos de administração pública; princípios fundamentais da administração pública; órgãos, entidades e organização da administração pública; administração pública direta e indireta; descentralização, desconcentração e delegação; controle interno e externo aplicados à administração pública. Serviço público. Lei nº 14.133, de 1º de abril de 2021 – Lei de Licitações. Lei nº 12.527, de 18/11/2011, que regula o acesso a informações. Lei nº 13.709, de 14/08/2018, Lei Geral de Proteção de Dados. Ética no Serviço Público.",
+   "prova": "medio"
+  },
+  {
+   "codigo": 6,
+   "nome": "Auxiliar de Serviços Gerais",
+   "nivel": "fundamental",
+   "vagas": 27,
+   "vagasTexto": "27 + CR (12 ampla, 6 PcD, 7 pessoas negras, 1 indígena, 1 quilombola)",
+   "salario": "R$ 1.621,00",
+   "carga": "40h semanais",
+   "taxa": "R$ 70,00",
+   "requisitos": [
+    "Ensino Fundamental Incompleto.",
+    "Lotação: zona rural e zona urbana."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 16/05/2027 (data provável), das 13h às 16h. 30 questões com 5 alternativas, 1 ponto cada. Para passar: 12 dos 30 pontos. Horário do Amazonas."
+    }
+   ],
+   "area": "servicos_gerais",
+   "profissoes": [
+    "servicos_gerais"
+   ],
+   "especificos": "Noções de limpeza e conservação: técnicas básicas de varrição, lavagem, higienização e conservação de pisos, paredes, vidros, banheiros e áreas internas e externas; utilização correta de materiais e produtos de limpeza; diluição e armazenamento adequado de produtos; organização e conservação de ambientes. Coleta e destinação de resíduos: separação e acondicionamento do lixo; coleta interna; uso de recipientes apropriados; noções de coleta seletiva; cuidados com resíduos comuns e recicláveis; procedimentos para manter a limpeza e higiene do local de trabalho. Manuseio e conservação de materiais e equipamentos: uso adequado de vassouras, rodos, panos, baldes e demais utensílios; zelo e guarda do material de serviço; movimentação e organização de móveis, materiais de expediente e itens de higiene e limpeza; noções básicas de conservação do patrimônio público. Noções de segurança no trabalho: prevenção de acidentes; uso de equipamentos de proteção individual (EPI); cuidados no manuseio de produtos de limpeza; prevenção de quedas e riscos elétricos; postura adequada durante a execução das atividades. Rotinas operacionais: abertura e fechamento de ambientes; ligar e desligar luzes, ventiladores e aparelhos de ar condicionado; organização de salas e setores; apoio às atividades internas conforme orientação da chefia imediata. Noções de higiene pessoal e postura profissional: apresentação pessoal; responsabilidade, disciplina e trabalho em equipe; respeito às normas internas e ao patrimônio público.",
+   "materias": [
+    {
+     "nome": "Língua Portuguesa",
+     "questoes": 10,
+     "valor": 1,
+     "total": 10
+    },
+    {
+     "nome": "Matemática",
+     "questoes": 5,
+     "valor": 1,
+     "total": 5
+    },
+    {
+     "nome": "Conhecimentos Gerais e Atualidades",
+     "questoes": 5,
+     "valor": 1,
+     "total": 5
+    },
+    {
+     "nome": "Conhecimentos Específicos",
+     "questoes": 10,
+     "valor": 1,
+     "total": 10
+    }
+   ],
+   "comuns": "fundamental_incompleto"
+  },
+  {
+   "codigo": 7,
+   "nome": "Bibliotecário",
+   "nivel": "superior",
+   "vagas": 1,
+   "vagasTexto": "01 + CR",
+   "salario": "R$ 2.400,00",
+   "carga": "40h semanais",
+   "taxa": "R$ 130,00",
+   "requisitos": [
+    "Curso Superior Completo em Biblioteconomia com registro no Conselho de Classe (CRB); Curso Básico de Informática.",
+    "Lotação: zona urbana."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 16/05/2027 (data provável), das 13h às 17h. 70 questões com 5 alternativas, 1 ponto cada. Para passar: 20 dos 40 pontos de conhecimentos gerais e 15 dos 30 de específicos, sem zerar nenhuma disciplina. Horário do Amazonas."
+    },
+    {
+     "nome": "Avaliação de títulos",
+     "carater": "classificatório",
+     "detalhe": "Até 6 pontos: doutorado 3, mestrado 2 e pós-graduação 1. Envio pela internet, em data de edital próprio."
+    }
+   ],
+   "area": "administrativo",
+   "profissoes": [
+    "administrativo"
+   ],
+   "especificos": "Biblioteconomia e bibliotecas: História, conceitos, princípios, funções, leis e finalidades. Relação interdisciplinar entre Biblioteconomia e Ciência da Informação. Biblioteca digital: origem e evolução das bibliotecas digitais e repositórios institucionais nas universidades públicas brasileiras, bases de dados científicas, principais softwares disponíveis, principais mecanismos, ferramentas, protocolos, padrões, softwares, e licenças para os processos de tratamento, manutenção, disseminação, preservação e acesso da produção científica. Acesso aberto e diferentes tipos de repositórios. Políticas de preservação digital e auto arquivamento. Normalização de documentos: aplicação das normas técnicas. Indexação: linguagens de indexação, descritores, processos de indexação, tipos de indexação, linguagem documentária, análise conceitual, categorização de conceitos, construção de estruturas conceituais e tesauro. Catalogação (AACR-2): catalogação descritiva, entradas e cabeçalhos. Classificação: Classificação Decimal de Dewey (CDD): história, estrutura, princípios, índices principais, emprego das tabelas, tabela de Cutter e número de chamada. Serviços de referência: atividades direta e indiretamente relacionadas com o usuário, análise das necessidades de informação dos usuários, disseminação da informação, circulação de documentos, estudo de usuários, estratégias de buscas, pesquisa em fontes de informação e bases de dados. Disseminação Seletiva da Informação. Planejamento, organização e avaliação do serviço de referência em unidades de informação. Redes e Sistemas de Informação: tipos de sistemas e redes, Sistema Pergamum, compartilhamento de recursos e cooperação bibliotecária. Planejamento de sistemas de informação na área de documentação. Processos e organização de dados para automação em bibliotecas universitárias: modelo e estrutura de dados, produção de bases de dados, padrões e normas nacionais e internacionais, características dos documentos/objetos a serem tratados. Fluxo e administração de documentos eletrônicos. Intercâmbio de dados e formatos. Informática em bibliotecas: processo de informatização, bancos e bases de dados bibliográficas, ferramentas de busca, formato MARC e principais softwares disponíveis. Recuperação e Disseminação de Informação: estratégia de busca, sistema de recuperação e disseminação da informação. Utilização das novas tecnologias para recuperar e disseminar a informação científica. Organização e Gestão de Bibliotecas: planejamento, gestão e avaliação de bibliotecas: infraestrutura física, acervos, serviços e produtos. Administração de recursos físicos e humanos. Controle Bibliográfico: ISBN, ISSN e catalogação na publicação. Desenvolvimento de coleções: estudo da comunidade, seleção, aquisição, desbaste e avaliação de materiais bibliográficos. Fontes de informação: em qualquer suporte, físico ou digital, gratuitas ou pagas, incluindo obras de referência, bibliotecas digitais, repositórios digitais institucionais, bases de dados científicos e o portal de periódicos da CAPES.",
+   "prova": "superior"
+  },
+  {
+   "codigo": 8,
+   "nome": "Coveiro",
+   "nivel": "fundamental",
+   "vagas": 2,
+   "vagasTexto": "02 + CR (1 ampla, 1 pessoa negra)",
+   "salario": "R$ 1.621,00",
+   "carga": "40h semanais",
+   "taxa": "R$ 70,00",
+   "requisitos": [
+    "Ensino Fundamental Incompleto."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 16/05/2027 (data provável), das 13h às 16h. 30 questões com 5 alternativas, 1 ponto cada. Para passar: 12 dos 30 pontos. Horário do Amazonas."
+    }
+   ],
+   "area": "servicos_gerais",
+   "profissoes": [
+    "servicos_gerais"
+   ],
+   "especificos": "Serviços Funerários: Noções sobre organização e funcionamento de cemitérios públicos. Procedimentos de sepultamento, exumação e traslado (noções básicas). Preparação, abertura e fechamento de sepulturas. Tipos de sepulturas (jazigos, covas rasas, carneiras e gavetas). Rotinas operacionais do cemitério. Conservação e Manutenção: Limpeza e conservação de áreas internas e externas do cemitério. Organização e manutenção de túmulos e áreas comuns. Manutenção preventiva básica de ferramentas e equipamentos. Noções de jardinagem e roçagem. Coleta e descarte adequado de resíduos. Ferramentas, Equipamentos e Máquinas: Identificação, uso correto e conservação de ferramentas manuais (pá, enxada, cavadeira, carrinho de mão, entre outros). Noções básicas de operação segura de máquinas e equipamentos utilizados em cemitérios. Armazenamento adequado de materiais. Saúde e Segurança no Trabalho: Noções de higiene pessoal e ambiental. Uso de Equipamentos de Proteção Individual (EPIs). Prevenção de acidentes. Noções básicas de primeiros socorros. Cuidados no manuseio de materiais e na execução de atividades que envolvam esforço físico. Normas de segurança aplicáveis ao serviço público municipal. Atendimento ao Público e Ética Profissional: Postura profissional. Atendimento respeitoso e humanizado aos familiares. Ética no serviço público. Sigilo e discrição. Trabalho em equipe. Cumprimento de ordens e rotinas administrativas.",
+   "materias": [
+    {
+     "nome": "Língua Portuguesa",
+     "questoes": 10,
+     "valor": 1,
+     "total": 10
+    },
+    {
+     "nome": "Matemática",
+     "questoes": 5,
+     "valor": 1,
+     "total": 5
+    },
+    {
+     "nome": "Conhecimentos Gerais e Atualidades",
+     "questoes": 5,
+     "valor": 1,
+     "total": 5
+    },
+    {
+     "nome": "Conhecimentos Específicos",
+     "questoes": 10,
+     "valor": 1,
+     "total": 10
+    }
+   ],
+   "comuns": "fundamental_incompleto"
+  },
+  {
+   "codigo": 9,
+   "nome": "Enfermeiro",
+   "nivel": "superior",
+   "vagas": 10,
+   "vagasTexto": "10 + CR (5 ampla, 2 PcD, 3 pessoas negras)",
+   "salario": "R$ 4.750,00",
+   "carga": "40h semanais",
+   "taxa": "R$ 130,00",
+   "requisitos": [
+    "Curso Superior de Enfermagem com registro no COREN."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 16/05/2027 (data provável), das 13h às 17h. 70 questões com 5 alternativas, 1 ponto cada. Para passar: 20 dos 40 pontos de conhecimentos gerais e 15 dos 30 de específicos, sem zerar nenhuma disciplina. Horário do Amazonas."
+    },
+    {
+     "nome": "Avaliação de títulos",
+     "carater": "classificatório",
+     "detalhe": "Até 6 pontos: doutorado 3, mestrado 2 e pós-graduação 1. Envio pela internet, em data de edital próprio."
+    }
+   ],
+   "area": "saude_superior",
+   "profissoes": [
+    "enfermagem"
+   ],
+   "especificos": "Sistema Único de Saúde (SUS): princípios, diretrizes, estrutura e organização; políticas de saúde; estrutura e funcionamento das instituições e suas relações com os serviços de saúde; níveis progressivos de assistência à saúde; políticas públicas do SUS para gestão de recursos físicos, financeiros, materiais e humanos; sistema de planejamento do SUS; planejamento estratégico e normativo; direitos dos usuários do SUS; participação e controle social; ações e programas do SUS; legislação básica do SUS. Vigilância epidemiológica e vigilância em saúde: programas de prevenção e controle de doenças transmissíveis prevalentes no cenário epidemiológico brasileiro; doenças e agravos não- transmissíveis; Programa Nacional de Imunizações. Modalidades assistenciais: hospital-dia, assistência domiciliar, trabalho de grupo; prática de enfermagem na comunidade; cuidado de saúde familiar; Estratégia da Saúde da Família. Teorias e processo de enfermagem: taxonomias de diagnósticos de enfermagem. Assistência de enfermagem ao adulto com transtorno mental. Unidades de Atenção à Saúde mental. Ambulatório de saúde mental, centro de atenção psicossocial e hospital psiquiátrico. Instrumentos de intervenção de enfermagem em saúde mental. Relacionamento interpessoal, comunicação terapêutica, psicopatologias, psicofarmacologia. Assistência de enfermagem em gerontologia. Assistência de enfermagem ao paciente oncológico nas diferentes fases da doença e tratamentos. Quimioterapia, radioterapia e cirurgias. Procedimentos técnicos em enfermagem. Assistência de enfermagem perioperatória. Assistência de enfermagem a pacientes com alterações da função cardiovascular e circulatória: digestiva e gastrointestinal; metabólica e endócrina; renal e do trato urinário; reprodutiva; tegumentar; neurológica; músculo esquelético. Assistência de enfermagem aplicada à saúde sexual e reprodutiva da mulher com ênfase nas ações de baixa e média complexidade. Assistência de enfermagem à gestante, parturiente e puérpera. Assistência de enfermagem ao recém-nascido: modelos de atenção ao recém-nascido que compõem o programa de humanização no pré-natal e nascimento. Assistência de enfermagem à mulher no climatério e menopausa e na prevenção e tratamento de ginecopatias. Assistência de enfermagem à criança sadia: crescimento, desenvolvimento, aleitamento materno, alimentação; cuidado nas doenças prevalentes na infância (diarreicas e respiratórias). Atendimento a pacientes em situações de urgência e emergência: estrutura organizacional do serviço de emergência hospitalar e pré-hospitalar; suporte básico de vida em emergências; emergências relacionadas a doenças do aparelho respiratório, do aparelho circulatório e psiquiátricas; atendimento inicial ao politraumatizado; atendimento na parada cardiorrespiratória; assistência de enfermagem ao paciente crítico com distúrbios hidroeletrolíticos, acidobásicos, insuficiência respiratória e ventilação mecânica; insuficiência renal e métodos dialíticos; insuficiência hepática. Avaliação de consciência no paciente em coma. Doação, captação e transplante de órgãos. Enfermagem em urgências. Violência, abuso de drogas, intoxicações, emergências ambientais. Gerenciamento de enfermagem em serviços de saúde. Gerenciamento de recursos humanos: dimensionamento, recrutamento e seleção, educação continuada, avaliação de desempenho, liderança, supervisão, comunicação, relações de trabalho e processo grupal. Avaliação da qualidade nos processos de trabalho. Custos, auditoria, acreditação. Processo de trabalho de gerenciamento em enfermagem. Atuação da enfermagem em procedimentos e métodos diagnósticos. Agravos à saúde relacionados ao trabalho. Gerenciamento dos resíduos de serviços de saúde; RDC n°. 222, de 28 de março de 2018 que regulamenta as Boas Práticas de Gerenciamento dos Resíduos de Serviços de Saúde e dá outras providências. Pressupostos teóricos e metodológicos da pesquisa em saúde e enfermagem. Central de material e esterilização; processamento de produtos para saúde; Processos de esterilização de produtos para saúde; controle de qualidade e validação dos processos de esterilização de produtos para saúde. Práticas de biossegurança aplicadas ao processo de cuidar. Risco biológico e medidas de precauções básicas para a segurança individual e coletiva no serviço de assistência à saúde. Precaução- padrão e precauções por forma de transmissão das doenças. 39) Definição, indicações de uso e recursos materiais. Medidas de proteção cabíveis nas situações de risco potencial de exposição. Controle de infecção hospitalar. Código de ética dos profissionais de enfermagem.",
+   "prova": "superior"
+  },
+  {
+   "codigo": 10,
+   "nome": "Farmacêutico Bioquímico",
+   "nivel": "superior",
+   "vagas": 1,
+   "vagasTexto": "01 + CR",
+   "salario": "R$ 2.400,00",
+   "carga": "30h semanais",
+   "taxa": "R$ 130,00",
+   "requisitos": [
+    "Curso Superior em Farmácia Bioquímica com registro no Conselho Competente."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 16/05/2027 (data provável), das 13h às 17h. 70 questões com 5 alternativas, 1 ponto cada. Para passar: 20 dos 40 pontos de conhecimentos gerais e 15 dos 30 de específicos, sem zerar nenhuma disciplina. Horário do Amazonas."
+    },
+    {
+     "nome": "Avaliação de títulos",
+     "carater": "classificatório",
+     "detalhe": "Até 6 pontos: doutorado 3, mestrado 2 e pós-graduação 1. Envio pela internet, em data de edital próprio."
+    }
+   ],
+   "area": "saude_superior",
+   "profissoes": [
+    "farmacia"
+   ],
+   "especificos": "Farmácia hospitalar: estrutura organizacional e administrativa. Medicamentos controlados, genéricos e excepcionais; padronização de medicamentos. Controle de infecção hospitalar: planejamento e controle de estoques de medicamentos e correlatos. Farmacocinética e farmacodinâmica: introdução à farmacologia; noções de ensaios biológicos; vias de administração e manipulação de formas farmacêuticas magistrais e oficinais; absorção, distribuição e eliminação de fármacos; biodisponibilidade e bioequivalência de medicamentos; interação droga-receptor; interação de drogas; mecanismos moleculares de ação das drogas. Fármacos que agem no sistema nervoso autônomo e no sistema nervoso periférico: parassimpatomiméticos; parassimpatolícos; simpatomiméticos; simpatolíticos; anestésicos locais; bloqueadores neuromusculares. Fármacos que agem no sistema nervoso central: hipnoanalgésicos; anestésicos gerais; tranquilizantes; estimulantes do SNC; anticonvulsivantes; autacoides e antagonistas; antiinflamatórios não esteroides; antiinflamatórios esteroides. Farmacologia: interações medicamentosas, agonistas, antagonistas, bloqueadores neuromusculares, anestésicos, anti-inflamatórios, cardiotônicos, antihipertensivos e antibióticos. Reações adversas a medicamento; interações e incompatibilidade medicamentosas. Farmacotécnica: formas farmacêuticas para uso parenteral; formas farmacêuticas obtidas por divisão mecânica; formas farmacêuticas obtidas por dispersão mecânica. Manipulação de medicamentos: produção de antissépticos e desinfetantes; preparo de soluções; conceitos de molaridade e normalidade. Padronização de técnicas e controle de qualidade. Desenvolvimento e validação de métodos analíticos: ensaios farmacopeicos de controle de qualidade; métodos cromatográficos e espectrométricos de análises - fundamentos e aplicações; técnicas modernas na investigação de produtos naturais - biotecnologia, preparo, diluição e padronização de soluções. Nanotecnologia farmacêutica. Biossegurança. Análise de protocolos e relatórios de estudos de equivalência farmacêutica e perfil de dissolução; análise de protocolos e relatórios de bioequivalência; notificação de matérias primas reprovadas à ANVISA; atividades de implantação da farmacovigilância seguindo recomendações da Anvisa. Biossegurança em hemoterapia. Legislação farmacêutica: Lei nº 5.991/73, Lei nº 3.820/60, Lei nº 14.133/2021, Decreto nº 85878/81, Decreto nº 74.170/74, Lei nº 9.782/99 e suas alterações, Portaria nº 344/98, RDC 302/05; RDC 67/2007. Portaria nº 2.436/2017: aprova a Política Nacional de Atenção Básica – PNAB. Código de Ética Farmacêutica.",
+   "prova": "superior"
+  },
+  {
+   "codigo": 11,
+   "nome": "Fiscal de Obras",
+   "nivel": "medio",
+   "vagas": 4,
+   "vagasTexto": "04 + CR (3 ampla, 1 pessoa negra)",
+   "salario": "R$ 2.000,00",
+   "carga": "40h semanais",
+   "taxa": "R$ 100,00",
+   "requisitos": [
+    "Ensino Médio Completo."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 16/05/2027 (data provável), das 13h às 16h30. 60 questões com 5 alternativas, 1 ponto cada. Para passar: 15 dos 30 pontos de conhecimentos gerais e 15 dos 30 de específicos, sem zerar nenhuma disciplina. Horário do Amazonas."
+    }
+   ],
+   "area": "administrativo",
+   "profissoes": [
+    "fiscal_obras"
+   ],
+   "especificos": "Noções de legislação urbanística, ambiental e sanitária: Código de Obras e Posturas do Município; Plano Diretor; normas sobre uso e ocupação do solo; licenciamento de obras; noções de vigilância sanitária e ambiental; infrações e penalidades administrativas; poder de polícia administrativa. Fiscalização de obras: procedimentos de vistoria e inspeção; análise básica de projetos arquitetônicos; verificação de alvarás, licenças e autorizações; embargo e interdição de obras; lavratura de notificações e autos de infração; elaboração de relatórios técnicos. Noções de construção civil: etapas da obra; fundações; estruturas; alvenaria; instalações elétricas e hidrossanitárias; materiais de construção; leitura e interpretação básica de plantas e croquis. Saúde pública e meio ambiente: controle de resíduos da construção civil; prevenção da poluição sonora, do ar e da água; controle de vetores; higiene e segurança em canteiros de obras; impactos ambientais urbanos; medidas de prevenção e preservação ambiental. Educação sanitária e ambiental: orientação à população e aos responsáveis técnicos; ações educativas; comunicação clara e objetiva; mediação de conflitos. Segurança no trabalho: noções de normas de segurança aplicáveis à construção civil; uso de equipamentos de proteção individual (EPI); identificação de situações de risco. Procedimentos administrativos: organização de processos; atendimento ao público; ética no serviço público; redação básica de documentos e relatórios de fiscalização.",
+   "prova": "medio"
+  },
+  {
+   "codigo": 12,
+   "nome": "Fiscal de Tributos Municipal",
+   "nivel": "superior",
+   "vagas": 4,
+   "vagasTexto": "04 + CR (3 ampla, 1 pessoa negra)",
+   "salario": "R$ 2.000,00",
+   "carga": "40h semanais",
+   "taxa": "R$ 130,00",
+   "requisitos": [
+    "Ensino Superior Completo em Ciências Econômicas ou Administração ou Ciências Contábeis."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 16/05/2027 (data provável), das 13h às 17h. 70 questões com 5 alternativas, 1 ponto cada. Para passar: 20 dos 40 pontos de conhecimentos gerais e 15 dos 30 de específicos, sem zerar nenhuma disciplina. Horário do Amazonas."
+    },
+    {
+     "nome": "Avaliação de títulos",
+     "carater": "classificatório",
+     "detalhe": "Até 6 pontos: doutorado 3, mestrado 2 e pós-graduação 1. Envio pela internet, em data de edital próprio."
+    }
+   ],
+   "area": "administrativo",
+   "profissoes": [
+    "fiscal_tributos"
+   ],
+   "especificos": "Sistema Tributário Nacional: competência tributária dos Municípios; princípios constitucionais tributários; limitações ao poder de tributar; imunidades; repartição das receitas tributárias, nos termos da Constituição da República Federativa do Brasil. Normas gerais de Direito Tributário: conceito, natureza jurídica e espécies de tributos; obrigação tributária; fato gerador; sujeito ativo e passivo; responsabilidade tributária; crédito tributário; constituição e modalidades de lançamento; suspensão, extinção e exclusão do crédito tributário; decadência e prescrição; garantias e privilégios do crédito tributário; dívida ativa; execução fiscal; infrações e penalidades tributárias, conforme disposições do Código Tributário Nacional. Tributos de competência municipal: IPTU, ISSQN e ITBI — hipótese de incidência, fato gerador, base de cálculo, alíquotas, imunidades, isenções, lançamento e arrecadação; taxas decorrentes do exercício do poder de polícia e da utilização de serviços públicos; contribuição de melhoria; cadastro fiscal mobiliário e imobiliário; Planta Genérica de Valores; substituição e responsabilidade tributária no âmbito municipal. Fiscalização tributária municipal: poder de polícia administrativa; planejamento, coordenação e execução da ação fiscal; procedimentos de fiscalização; diligências; auditoria e levantamento fiscal; arbitramento; cruzamento de informações fiscais e contábeis; análise de documentos fiscais e contábeis; constituição do crédito tributário; lavratura de auto de infração e notificações; aplicação de penalidades; combate à evasão e à sonegação fiscal; fiscalização da circulação de bens, mercadorias e serviços no âmbito municipal. Processo administrativo fiscal: instauração, instrução e tramitação; impugnação, defesa e recursos; julgamento em instâncias administrativas; nulidades; revisão de ofício; garantias do contraditório e da ampla defesa. Administração tributária municipal: lançamento, arrecadação e controle da receita tributária; cobrança administrativa; inscrição e controle da dívida ativa; certidões tributárias; gestão e controle de receitas; ética, deveres e responsabilidades do agente fiscal; organização e funcionamento dos órgãos da administração tributária municipal. Contabilidade aplicada à fiscalização: noções de contabilidade geral; escrituração contábil e fiscal; regimes de apuração; demonstrações contábeis; análise de balanço para fins fiscais; documentos fiscais; conciliação e verificação de receitas, custos e despesas para fins de apuração tributária.",
+   "prova": "superior"
+  },
+  {
+   "codigo": 13,
+   "nome": "Fisioterapeuta",
+   "nivel": "superior",
+   "vagas": 2,
+   "vagasTexto": "02 + CR (1 ampla, 1 pessoa negra)",
+   "salario": "R$ 2.400,00",
+   "carga": "30h semanais",
+   "taxa": "R$ 130,00",
+   "requisitos": [
+    "Curso Superior em Fisioterapia com registro no Conselho Competente."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 16/05/2027 (data provável), das 13h às 17h. 70 questões com 5 alternativas, 1 ponto cada. Para passar: 20 dos 40 pontos de conhecimentos gerais e 15 dos 30 de específicos, sem zerar nenhuma disciplina. Horário do Amazonas."
+    },
+    {
+     "nome": "Avaliação de títulos",
+     "carater": "classificatório",
+     "detalhe": "Até 6 pontos: doutorado 3, mestrado 2 e pós-graduação 1. Envio pela internet, em data de edital próprio."
+    }
+   ],
+   "area": "saude_superior",
+   "profissoes": [
+    "fisioterapia"
+   ],
+   "especificos": "Métodos e técnicas de avaliação, tratamento e procedimentos em fisioterapia. Provas de função muscular. Cinesiologia e Biomecânica. Análise da marcha. Exercícios terapêuticos e treinamento funcional. Indicação, contraindicação, técnicas e efeitos fisiológicos da hidroterapia, massoterapia, mecanoterapia, crioterapia, eletroterapia, termoterapia superficial e profunda. Prescrição e treinamento de órteses e próteses. Anatomia, fisiologia, fisiologia do exercício e fisiopatologia, semiologia e procedimentos fisioterápicos nas áreas: neurológicas e neuro pediátricas; ortopedia e traumatologia; cardiologia; pneumologia; ginecologia e obstetrícia. Geriatria: fisioterapia preventiva, curativa e reabilitadora. Ética profissional.",
+   "prova": "superior"
+  },
+  {
+   "codigo": 14,
+   "nome": "Fonoaudiólogo",
+   "nivel": "superior",
+   "vagas": 1,
+   "vagasTexto": "01 + CR",
+   "salario": "R$ 2.400,00",
+   "carga": "30h semanais",
+   "taxa": "R$ 130,00",
+   "requisitos": [
+    "Curso Superior em Fonoaudiologia com registro no Conselho Competente."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 16/05/2027 (data provável), das 13h às 17h. 70 questões com 5 alternativas, 1 ponto cada. Para passar: 20 dos 40 pontos de conhecimentos gerais e 15 dos 30 de específicos, sem zerar nenhuma disciplina. Horário do Amazonas."
+    },
+    {
+     "nome": "Avaliação de títulos",
+     "carater": "classificatório",
+     "detalhe": "Até 6 pontos: doutorado 3, mestrado 2 e pós-graduação 1. Envio pela internet, em data de edital próprio."
+    }
+   ],
+   "area": "saude_superior",
+   "profissoes": [
+    "fonoaudiologia"
+   ],
+   "especificos": "Desenvolvimento e aquisição de linguagem. Diagnóstico e intervenção fonoaudiológica junto aos recém-nascidos de risco para o desenvolvimento neuropsicomotor. Avaliação audiológica do recém-nascido, da criança, do adolescente e do adulto. Triagem auditiva. Programas de conservação auditiva. Deficiência auditiva: classificação, diagnóstico diferencial, indicação, adaptação de próteses auditivas e reabilitação. Avaliação e tratamento de doença mental infantil, do sistema estomatognático e das fissuras labiopalatinas. Alterações de Fala e Linguagem Oral e/ou Escrita, Alterações da Voz. Alterações da Fluência. Atuação fonoaudiológica junto ao idoso. Atuação fonoaudiológica nos diversos meios sociais: creche, escola, comunidade, entre outros. Saúde vocal. Inclusão social e escolar da pessoa com deficiência e/ou doença mental. Desenvolvimento da linguagem oral e escrita. Fisiologia da Fonação: processo de aquisição, percepção e produção dos sons da fala. Fisiologia da audição: patologias, exames audiológicos, próteses auditivas e implantes cocleares. Intervenção fonoaudiológica nos distúrbios da comunicação. Trabalho em equipe multi e interdisciplinar. Planejamento e programas preventivos. Fonoaudiologia hospitalar. Programas fonoaudiólogos de triagem. Lei nº 10.436/2002, que dispõe sobre a Língua Brasileira de Sinais. Lei nº 10.424/2002, que dispõe sobre as condições para a promoção, proteção e recuperação da saúde, a organização e o funcionamento de serviços correspondentes e regulamentando a assistência domiciliar no Sistema Único de Saúde. Lei nº 10.216/2001, que dispõe sobre a proteção e os direitos das pessoas portadoras de transtornos mentais e redireciona o modelo assistencial em saúde mental. Lei nº 10.098/2000, que estabelece normas gerais e critérios básicos para a promoção da acessibilidade das pessoas portadoras de deficiência ou com mobilidade reduzida. Decreto nº 5.296/2004. Lei nº 6.965, de 09.12.1981, que dispõe sobre a regulamentação da profissão de Fonoaudiólogo.",
+   "prova": "superior"
+  },
+  {
+   "codigo": 15,
+   "nome": "Inspetor de Alunos",
+   "nivel": "medio",
+   "vagas": 10,
+   "vagasTexto": "10 + CR (5 ampla, 2 PcD, 3 pessoas negras)",
+   "salario": "R$ 1.621,00",
+   "carga": "40h semanais",
+   "taxa": "R$ 100,00",
+   "requisitos": [
+    "Ensino Médio Completo com Curso de Relações Humanas.",
+    "Lotação: zona rural e zona urbana."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 16/05/2027 (data provável), das 13h às 16h30. 60 questões com 5 alternativas, 1 ponto cada. Para passar: 15 dos 30 pontos de conhecimentos gerais e 15 dos 30 de específicos, sem zerar nenhuma disciplina. Horário do Amazonas."
+    }
+   ],
+   "area": "educacao",
+   "profissoes": [
+    "apoio_escolar"
+   ],
+   "especificos": "Organização e Funcionamento da Escola: Estrutura organizacional da unidade escolar. Regimento escolar. Normas internas. Direitos e deveres dos alunos. Rotinas escolares. Controle de entrada e saída de estudantes. Organização de filas e deslocamentos internos. Acompanhamento em horários de recreio e atividades livres. Disciplina e Mediação de Conflitos: Noções de disciplina escolar. Mediação de conflitos no ambiente escolar. Postura ética e profissional. Comunicação assertiva. Limites e autoridade. Relações interpessoais. Cultura de paz. Prevenção ao bullying. Segurança no Ambiente Escolar: Zelo pela integridade física dos alunos. Procedimentos de segurança nas dependências e proximidades da escola. Controle de acesso de pessoas. Situações de risco. Noções básicas de primeiros socorros. Prevenção de acidentes. Organização de espaços de recreação. Apoio às Atividades Pedagógicas: Acompanhamento e apoio em atividades internas e externas. Organização de eventos escolares. Auxílio na manutenção da ordem em sala e nos ambientes comuns. Colaboração com a equipe gestora e docente. Ética e Atendimento ao Público: Ética no serviço público. Relação com alunos, pais, responsáveis e comunidade escolar. Sigilo profissional. Atendimento humanizado. Trabalho em equipe. Legislação: Constituição Federal (artigos referentes à Educação). Lei de Diretrizes e Bases da Educação Nacional. Estatuto da Criança e do Adolescente. Regimento Escolar e legislação municipal pertinente.",
+   "prova": "medio"
+  },
+  {
+   "codigo": 16,
+   "nome": "Inspetor de Alunos Educação Infantil",
+   "nivel": "medio",
+   "vagas": 8,
+   "vagasTexto": "08 + CR (4 ampla, 2 PcD, 2 pessoas negras)",
+   "salario": "R$ 1.621,00",
+   "carga": "40h semanais",
+   "taxa": "R$ 100,00",
+   "requisitos": [
+    "Ensino Médio Completo ou Magistério, Curso de Qualificação na área.",
+    "Lotação: zona rural e zona urbana."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 16/05/2027 (data provável), das 13h às 16h30. 60 questões com 5 alternativas, 1 ponto cada. Para passar: 15 dos 30 pontos de conhecimentos gerais e 15 dos 30 de específicos, sem zerar nenhuma disciplina. Horário do Amazonas."
+    }
+   ],
+   "area": "educacao",
+   "profissoes": [
+    "apoio_escolar"
+   ],
+   "especificos": "Fundamentos da Educação Infantil: Concepções de infância. A criança como sujeito de direitos. Cuidar e educar na Educação Infantil. Desenvolvimento integral da criança (físico, emocional, cognitivo e social). Interações e brincadeiras como eixos estruturantes da prática pedagógica, conforme a Base Nacional Comum Curricular. Desenvolvimento Infantil: Etapas do desenvolvimento infantil (0 a 5 anos). Desenvolvimento motor, cognitivo, afetivo e social. Processos de socialização. Linguagem oral na primeira infância. Noções básicas das teorias do desenvolvimento (como as de Jean Piaget, Lev Vygotsky e Henri Wallon). Segurança e Organização do Ambiente Escolar: Zelo pela integridade física das crianças. Procedimentos de segurança nas dependências da unidade escolar. Controle de entrada e saída de alunos. Organização de espaços pedagógicos e recreativos. Prevenção de acidentes. Noções básicas de primeiros socorros. Higiene e cuidados diários na Educação Infantil. Atividades Pedagógicas e Recreativas: Planejamento e acompanhamento de atividades dirigidas e livres. Jogos, brincadeiras e atividades lúdicas. Organização da rotina escolar. Apoio às práticas pedagógicas do professor. Estímulo à autonomia, convivência e respeito às regras. Disciplina e Relações Interpessoais: Orientação quanto às regras de convivência. Mediação de conflitos na infância. Comunicação assertiva com crianças. Postura ética e profissional. Cultura de paz e prevenção ao bullying. Trabalho em equipe. Relação Escola-Família-Comunidade: Comunicação com pais e responsáveis. Participação em reuniões e eventos escolares. Integração com a comunidade. Ética no atendimento ao público. CONHECIMENTOS PEDAGÓGICOS: Planejamento e avaliação na Educação Infantil (noções básicas). Observação e registro de comportamentos e desenvolvimento. Projeto Político-Pedagógico (PPP). Direitos de aprendizagem e desenvolvimento. Educação inclusiva na primeira infância (noções introdutórias). Acessibilidade e respeito à diversidade. LEGISLAÇÃO: Constituição Federal (artigos referentes à Educação e à proteção da criança). Lei de Diretrizes e Bases da Educação Nacional (Educação Infantil). Estatuto da Criança e do Adolescente. Base Nacional Comum Curricular (Educação Infantil). Legislação municipal pertinente.",
+   "prova": "medio"
+  },
+  {
+   "codigo": 17,
+   "nome": "Instrutor de Informática",
+   "nivel": "tecnico",
+   "vagas": 3,
+   "vagasTexto": "03 + CR (2 ampla, 1 pessoa negra)",
+   "salario": "R$ 1.621,00",
+   "carga": "20h semanais",
+   "taxa": "R$ 100,00",
+   "requisitos": [
+    "Ensino Médio completo e Curso Técnico em Informática.",
+    "Lotação: zona rural e zona urbana."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 16/05/2027 (data provável), das 13h às 16h30. 60 questões com 5 alternativas, 1 ponto cada. Para passar: 15 dos 30 pontos de conhecimentos gerais e 15 dos 30 de específicos, sem zerar nenhuma disciplina. Horário do Amazonas."
+    }
+   ],
+   "area": "administrativo",
+   "profissoes": [
+    "ti"
+   ],
+   "especificos": "Fundamentos de informática: conceitos básicos de hardware e software; sistemas operacionais (instalação, configuração e uso); gerenciamento de arquivos e pastas; manutenção preventiva e identificação de falhas simples; periféricos e dispositivos de armazenamento. Aplicativos e ferramentas: editores de texto, planilhas eletrônicas e apresentações; navegação na internet; correio eletrônico; armazenamento em nuvem; noções de redes de computadores; segurança da informação; uso responsável das tecnologias digitais. Lógica e programação: noções de algoritmos e lógica de programação; conceitos básicos de linguagem de programação; desenvolvimento de atividades práticas voltadas à iniciação tecnológica. Manutenção e laboratório de informática: organização e funcionamento de laboratório; instalação e configuração de softwares; noções de redes locais; segurança física e lógica dos equipamentos; procedimentos de backup; cuidados com energia elétrica e equipamentos. Metodologia do ensino profissional: planejamento de aulas; elaboração de planos de ensino; desenvolvimento de situações de aprendizagem para jovens e adultos; avaliação do processo ensino-aprendizagem; elaboração de material didático; metodologias ativas; inclusão digital. Gestão e documentação escolar: registros acadêmicos; controle de frequência e desempenho; organização de oficinas e laboratórios; elaboração de relatórios e registros pedagógicos. Segurança, higiene e meio ambiente: normas de segurança em laboratórios de informática; ergonomia; uso adequado dos equipamentos; descarte correto de resíduos eletrônicos; ética e responsabilidade no uso das tecnologias.",
+   "prova": "tecnico"
+  },
+  {
+   "codigo": 18,
+   "nome": "Intérprete de Libras",
+   "nivel": "superior",
+   "vagas": 2,
+   "vagasTexto": "02 + CR (1 ampla, 1 pessoa negra)",
+   "salario": "R$ 2.400,00",
+   "carga": "20h semanais",
+   "taxa": "R$ 130,00",
+   "requisitos": [
+    "Curso Superior completo e Especialização na área ou Certificado de proficiência."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 16/05/2027 (data provável), das 13h às 17h. 70 questões com 5 alternativas, 1 ponto cada. Para passar: 20 dos 40 pontos de conhecimentos gerais e 15 dos 30 de específicos, sem zerar nenhuma disciplina. Horário do Amazonas."
+    },
+    {
+     "nome": "Avaliação de títulos",
+     "carater": "classificatório",
+     "detalhe": "Até 6 pontos: doutorado 3, mestrado 2 e pós-graduação 1. Envio pela internet, em data de edital próprio."
+    }
+   ],
+   "area": "educacao",
+   "profissoes": [
+    "libras"
+   ],
+   "especificos": "Aspectos linguísticos e gramaticais da Libras: Parâmetros da Libras; Sinais homônimos/polissêmicos; Datilologia vs Sinal soletrado; Alfabeto manual (também para surdocego); Números em Libras: cardinal, ordinal, quantificadores e suas expressões idiomáticas.; Indicadores de tempo em Libras; Tipos de frases; Pronomes pessoais, possessivos, demonstrativos, interrogativos e indefinidos; Advérbios de tempo, modo e lugar; Adjetivos (com grau de comparativos); Tipos de verbos na Libras; Verbos classificadores. Legislação: Lei de Diretrizes e Bases da Educação Nacional (Lei nº 9.394, de 20 de dezembro de 1996); Lei 10.436/2002- Lei de Libras; Lei 12.319/2010- Regulamenta a profissão de tradutor e/intérprete de Libras; Lei 14.191/2021 - altera LDB na modalidade de Educação Bilíngue para Surdos; Decreto 5.626/2005 - Regulamenta a Libras; Abordagens de ensino ao longo da história da Língua de Sinais (oralismo, comunicação total, bilinguismo); CODA; Cultura e identidades surdas. Contextos sociopolíticos de tradução e interpretação; Teorias dos Estudos da Tradução e Estudos da Interpretação. Surdocegueira – tradução e interpretação para surdocegos. Ética profissional (código de ética); Intérprete educacional;",
+   "prova": "superior"
+  },
+  {
+   "codigo": 19,
+   "nome": "Médico Veterinário",
+   "nivel": "superior",
+   "vagas": 1,
+   "vagasTexto": "01 + CR",
+   "salario": "R$ 2.400,00",
+   "carga": "40h semanais",
+   "taxa": "R$ 130,00",
+   "requisitos": [
+    "Curso Superior em Medicina Veterinária com registro no Conselho Competente."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 16/05/2027 (data provável), das 13h às 17h. 70 questões com 5 alternativas, 1 ponto cada. Para passar: 20 dos 40 pontos de conhecimentos gerais e 15 dos 30 de específicos, sem zerar nenhuma disciplina. Horário do Amazonas."
+    },
+    {
+     "nome": "Avaliação de títulos",
+     "carater": "classificatório",
+     "detalhe": "Até 6 pontos: doutorado 3, mestrado 2 e pós-graduação 1. Envio pela internet, em data de edital próprio."
+    }
+   ],
+   "area": "saude_superior",
+   "profissoes": [
+    "veterinaria"
+   ],
+   "especificos": "Anatomia e Fisiologia de Animais de Produção: Anatomia e Fisiologia das espécies bovina, caprina, ovina e suína. Sistemas locomotor, cardiorrespiratório e digestivo. Enfermidades de Animais de Produção e Silvestres: Etiopatogenia, diagnóstico, profilaxia e tratamento das enfermidades de espécies de produção herbívoras ruminantes e não ruminantes e silvestres da Região Amazônica. Zoonoses: Enfermidades de animais domésticos e silvestres transmissíveis ao homem. Etiopatogenia, diagnóstico e profilaxia. Reprodução de Animais de Produção: Anatomia e fisiopatologia da reprodução de herbívoros ruminantes e não ruminantes. Reprodução assistida. Vigilância Sanitária e Ambiental: Legislação Federal do Sistema Nacional de Vigilância Sanitária, do Meio Ambiente e da Saúde.",
+   "prova": "superior"
+  },
+  {
+   "codigo": 20,
+   "nome": "Motorista Categoria B",
+   "nivel": "fundamental",
+   "vagas": 2,
+   "vagasTexto": "02 + CR (1 ampla, 1 pessoa negra)",
+   "salario": "R$ 1.621,00",
+   "carga": "40h semanais",
+   "taxa": "R$ 70,00",
+   "requisitos": [
+    "Fundamental Completo e CNH B."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 16/05/2027 (data provável), das 13h às 16h. 50 questões com 5 alternativas, 1 ponto cada. Para passar: 20 dos 40 pontos de conhecimentos gerais e 5 dos 10 de específicos, sem zerar nenhuma disciplina. Horário do Amazonas."
+    }
+   ],
+   "area": "operacional",
+   "profissoes": [
+    "motorista"
+   ],
+   "especificos": "Legislação de trânsito: normas gerais de circulação e conduta; regras de prioridade; direitos e deveres do condutor; infrações e penalidades; sinalização de trânsito; direção defensiva; disposições pertinentes do Código de Trânsito Brasileiro. Condução de veículos leves (furgão ou similar): técnicas de direção segura; condução em vias urbanas e rodovias; transporte de passageiros; embarque e desembarque seguro; uso correto de equipamentos obrigatórios; utilização de sinalização sonora e luminosa quando autorizada. Noções de mecânica básica: funcionamento do motor; sistemas de freios, suspensão, direção e elétrica; verificação de níveis (óleo, água, combustível); troca de pneus; identificação de falhas simples; manutenção preventiva. Segurança e meio ambiente: prevenção de acidentes; condução econômica; cuidados com o meio ambiente; normas básicas de higiene e segurança no trabalho. Noções de primeiros socorros: procedimentos iniciais em caso de acidente; acionamento de serviços de emergência.",
+   "prova": "fundamental"
+  },
+  {
+   "codigo": 21,
+   "nome": "Motorista Categoria C",
+   "nivel": "fundamental",
+   "vagas": 2,
+   "vagasTexto": "02 + CR (1 ampla, 1 pessoa negra)",
+   "salario": "R$ 1.621,00",
+   "carga": "40h semanais",
+   "taxa": "R$ 70,00",
+   "requisitos": [
+    "Fundamental Completo e CNH C."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 16/05/2027 (data provável), das 13h às 16h. 50 questões com 5 alternativas, 1 ponto cada. Para passar: 20 dos 40 pontos de conhecimentos gerais e 5 dos 10 de específicos, sem zerar nenhuma disciplina. Horário do Amazonas."
+    }
+   ],
+   "area": "operacional",
+   "profissoes": [
+    "motorista"
+   ],
+   "especificos": "Legislação de trânsito aplicada a veículos de carga: normas gerais de circulação e conduta; regras específicas para transporte de cargas; infrações e penalidades; sinalização; direção defensiva; disposições do Código de Trânsito Brasileiro. Transporte de cargas: acondicionamento, amarração e fixação de cargas; limites de peso e dimensões; transporte de cargas volumosas e pesadas; vistoria da carga; documentação de transporte; responsabilidade do condutor. Condução de caminhões: técnicas de direção segura; frenagem e manobras com carga; condução em aclives e declives; definição de rotas; cuidados no carregamento e descarregamento. Noções de mecânica básica: sistemas de freios (inclusive freio a ar), motor, transmissão e suspensão; inspeções diárias; manutenção preventiva; identificação de defeitos simples; conservação do veículo. Segurança no trabalho e meio ambiente: prevenção de acidentes; uso de equipamentos de proteção; direção econômica; normas de segurança aplicáveis ao transporte de cargas.",
+   "prova": "fundamental"
+  },
+  {
+   "codigo": 22,
+   "nome": "Motorista Categoria D",
+   "nivel": "fundamental",
+   "vagas": 2,
+   "vagasTexto": "02 + CR (1 ampla, 1 pessoa negra)",
+   "salario": "R$ 1.621,00",
+   "carga": "40h semanais",
+   "taxa": "R$ 70,00",
+   "requisitos": [
+    "Fundamental Completo e CNH D."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 16/05/2027 (data provável), das 13h às 16h. 50 questões com 5 alternativas, 1 ponto cada. Para passar: 20 dos 40 pontos de conhecimentos gerais e 5 dos 10 de específicos, sem zerar nenhuma disciplina. Horário do Amazonas."
+    }
+   ],
+   "area": "operacional",
+   "profissoes": [
+    "motorista"
+   ],
+   "especificos": "Legislação de trânsito aplicada ao transporte de passageiros: normas gerais de circulação e conduta; regras específicas para transporte coletivo; direitos e deveres do condutor; infrações e penalidades; sinalização; disposições do Código de Trânsito Brasileiro. Transporte coletivo urbano: procedimentos de embarque e desembarque; atendimento ao público; acessibilidade; condução segura com passageiros em pé; uso correto de portas e dispositivos de segurança; utilização de equipamentos obrigatórios. Direção defensiva: prevenção de acidentes; condução em vias urbanas; condições adversas; responsabilidade na condução de passageiros. Noções de mecânica básica: inspeção do veículo; sistemas de freios, direção e suspensão; manutenção preventiva; verificação de itens obrigatórios. Segurança, higiene e meio ambiente: normas de segurança no transporte coletivo; postura profissional; cuidados com o meio ambiente. Noções de primeiros socorros aplicados ao transporte de passageiros.",
+   "prova": "fundamental"
+  },
+  {
+   "codigo": 23,
+   "nome": "Nutricionista",
+   "nivel": "superior",
+   "vagas": 2,
+   "vagasTexto": "02 + CR (1 ampla, 1 pessoa negra)",
+   "salario": "R$ 2.400,00",
+   "carga": "40h semanais",
+   "taxa": "R$ 130,00",
+   "requisitos": [
+    "Curso Superior em Nutrição com registro com Conselho de Classe."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 16/05/2027 (data provável), das 13h às 17h. 70 questões com 5 alternativas, 1 ponto cada. Para passar: 20 dos 40 pontos de conhecimentos gerais e 15 dos 30 de específicos, sem zerar nenhuma disciplina. Horário do Amazonas."
+    },
+    {
+     "nome": "Avaliação de títulos",
+     "carater": "classificatório",
+     "detalhe": "Até 6 pontos: doutorado 3, mestrado 2 e pós-graduação 1. Envio pela internet, em data de edital próprio."
+    }
+   ],
+   "area": "saude_superior",
+   "profissoes": [
+    "nutricao"
+   ],
+   "especificos": "Nutrição básica: nutrientes: conceito, classificação, funções, requerimentos, recomendações e fontes alimentares; aspectos clínicos da carência e do excesso; dietas não convencionais; aspectos antropométricos, clínico e bioquímico da avaliação nutricional; nutrição e fibras; utilização de tabelas de alimentos; alimentação nas diferentes fases e momentos biológicos. 2. Educação nutricional: conceito, importância, princípios e objetivos da educação nutricional; papel que desempenha a educação nutricional nos hábitos alimentares; aplicação de meios e técnicas do processo educativo; desenvolvimento e avaliação de atividades educativas em nutrição. 3. Avaliação nutricional: métodos diretos e indiretos de avaliação nutricional; técnicas de medição; avaliação do estado e situação nutricional da população. 4. Alimentos: conceito, classificação, características e grupos de alimentos, valor nutritivo, caracteres organoléticos; seleção e preparo; planejamento, execução e avaliação de cardápios. 5. Higiene de alimentos: análise microbiológica e toxicológica; fontes de contaminação; fatores extrínsecos e intrínsecos que condicionam o desenvolvimento de microrganismos no alimento; modificações físicas, químicas e biológicas dos alimentos; enfermidades transmitidas pelos alimentos. 6. Nutrição e dietética: recomendações nutricionais; função social dos alimentos; atividade física e alimentação; alimentação vegetariana e suas implicações nutricionais. 7. Tecnologia dos alimentos: operações unitárias; conservação e embalagem dos alimentos; processamento tecnológico de produtos de origem vegetal e animal; análise sensorial. 8. Controle Higiênico-Sanitário dos Alimentos: higiene pessoal, do ambiente, utensílios, superfície de trabalho e dos equipamentos; Doenças Transmitidas por Alimentos (DTAs) e os procedimentos para sua avaliação; deterioração dos alimentos; métodos de conservação dos alimentos; procedimentos operacionais padronizados (POP); boas práticas de fabricação de alimentos; análise de perigos e pontos críticos de controle (APPCC). 9. Nutrição em Saúde Pública: análise dos distúrbios nutricionais como problemas de Saúde Pública; Vigilância Sanitária de Alimentos: legislação sanitária para alimentos; problemas nutricionais das populações de países em desenvolvimento. 10. Técnica Dietética: conceito, classificação e características dos alimentos; pré-preparo e preparo dos alimentos; operações, modificações e técnicas fundamentais no preparo de alimentos. 11. Dietoterapia: abordagem do paciente hospitalizado; generalidades, fisiopatologia e tratamento das diversas enfermidades; exames laboratoriais: importância e interpretação; suporte nutricional enteral e parenteral. 12. Bromatologia: aditivos alimentares; condimentos; pigmentos; estudo químico-bromatológico dos alimentos: proteínas, lipídios e carboidratos; vitaminas; minerais; bebidas. 13. Ética Profissional.",
+   "prova": "superior"
+  },
+  {
+   "codigo": 24,
+   "nome": "Professor AEE (Atendimento Educacional Especializado)",
+   "nivel": "superior",
+   "vagas": 10,
+   "vagasTexto": "10 + CR (5 ampla, 2 PcD, 3 pessoas negras)",
+   "salario": "R$ 2.565,31",
+   "carga": "20h semanais",
+   "taxa": "R$ 130,00",
+   "requisitos": [
+    "Curso Superior para o exercício da docência e formação específica para a Educação Especial e/ou Inclusiva.",
+    "Lotação: zona urbana."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 16/05/2027 (data provável), das 13h às 17h. 70 questões com 5 alternativas, 1 ponto cada. Para passar: 20 dos 40 pontos de conhecimentos gerais e 15 dos 30 de específicos, sem zerar nenhuma disciplina. Horário do Amazonas."
+    },
+    {
+     "nome": "Avaliação de títulos",
+     "carater": "classificatório",
+     "detalhe": "Até 6 pontos: doutorado 3, mestrado 2 e pós-graduação 1. Envio pela internet, em data de edital próprio."
+    }
+   ],
+   "area": "educacao",
+   "profissoes": [
+    "professor"
+   ],
+   "especificos": "Fundamentos da Educação Especial na Perspectiva Inclusiva: Políticas públicas de Educação Especial. Educação Especial na perspectiva da educação inclusiva. Público-alvo da Educação Especial: pessoas com deficiência, transtornos do espectro autista e altas habilidades/superdotação. Princípios da inclusão escolar. Acessibilidade e eliminação de barreiras (arquitetônicas, comunicacionais, pedagógicas e atitudinais). Atendimento Educacional Especializado (AEE): Conceito, objetivos e organização do AEE. Sala de Recursos Multifuncionais. Elaboração, execução e avaliação do Plano de Atendimento Educacional Especializado. Estudo de caso. Avaliação funcional e pedagógica. Articulação entre AEE e sala de aula comum. Organização dos atendimentos (individual e em pequenos grupos). Registro e acompanhamento do desenvolvimento do estudante. Deficiência Física, Intelectual, Visual e Auditiva: Características, potencialidades e necessidades educacionais específicas. Estratégias pedagógicas diferenciadas. Adaptações curriculares. Comunicação alternativa e ampliada (CAA). Sistema Braille (noções básicas). Soroban (noções básicas). Língua Brasileira de Sinais – Libras (noções básicas). Recursos ópticos e não ópticos. Orientação e mobilidade (noções introdutórias). Transtorno do Espectro Autista (TEA): Características e níveis de suporte. Estratégias pedagógicas estruturadas. Rotinas e organização visual. Comunicação e interação social. Manejo comportamental no contexto escolar. Altas Habilidades/Superdotação: Identificação. Enriquecimento curricular. Aceleração de estudos. Estratégias de estímulo ao potencial e à criatividade. Tecnologia Assistiva: Conceito e classificação. Recursos de baixa e alta tecnologia. Softwares educacionais acessíveis. Comunicação alternativa. Adaptação de materiais didáticos. Recursos pedagógicos acessíveis. Avaliação da funcionalidade e aplicabilidade dos recursos. Promoção da autonomia e da participação. Planejamento e Avaliação: Plano de Desenvolvimento Individual (PDI). Avaliação diagnóstica e processual. Documentação pedagógica. Monitoramento e reavaliação das estratégias. Elaboração de relatórios técnicos e pedagógicos. Trabalho Colaborativo e Intersetorialidade: Articulação com professores da sala comum. Orientação a famílias. Trabalho em equipe multiprofissional. Parcerias intersetoriais (saúde, assistência social e outros serviços). Mediação escolar e práticas colaborativas. CONHECIMENTOS PEDAGÓGICOS: Fundamentos da Educação. Tendências pedagógicas. Currículo e flexibilização curricular. Planejamento educacional. Avaliação inclusiva. Gestão da sala de aula inclusiva. Desenho Universal para a Aprendizagem (DUA). Ética profissional. Relação escola-família-comunidade. LEGISLAÇÃO EDUCACIONAL: Constituição Federal (artigos referentes à Educação e à inclusão). Lei de Diretrizes e Bases da Educação Nacional (disposições sobre Educação Especial). Lei Brasileira de Inclusão da Pessoa com Deficiência. Estatuto da Criança e do Adolescente. Base Nacional Comum Curricular (diretrizes para a Educação Inclusiva). Política Nacional de Educação Especial na Perspectiva da Educação Inclusiva. Diretrizes Operacionais do Atendimento Educacional Especializado. Legislação municipal pertinente à Educação Especial.",
+   "prova": "superior"
+  },
+  {
+   "codigo": 25,
+   "nome": "Professor Ciências Naturais",
+   "nivel": "superior",
+   "vagas": 6,
+   "vagasTexto": "06 + CR (2 ampla, 2 PcD, 2 pessoas negras)",
+   "salario": "R$ 2.565,31",
+   "carga": "20h semanais",
+   "taxa": "R$ 130,00",
+   "requisitos": [
+    "Curso Superior em Licenciatura Plena em Ciências Biologia, Ciências Naturais, Química ou Física.",
+    "Lotação: zona rural e zona urbana."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 16/05/2027 (data provável), das 13h às 17h. 70 questões com 5 alternativas, 1 ponto cada. Para passar: 20 dos 40 pontos de conhecimentos gerais e 15 dos 30 de específicos, sem zerar nenhuma disciplina. Horário do Amazonas."
+    },
+    {
+     "nome": "Avaliação de títulos",
+     "carater": "classificatório",
+     "detalhe": "Até 6 pontos: doutorado 3, mestrado 2 e pós-graduação 1. Envio pela internet, em data de edital próprio."
+    }
+   ],
+   "area": "educacao",
+   "profissoes": [
+    "professor"
+   ],
+   "especificos": "Compreensão da tabela periódica como uma construção científica e sua relação com a origem do universo, átomos e a estrutura da matéria. Reconhecimento das propriedades e composição dos materiais presentes em nosso cotidiano. Misturas homogêneas e heterogêneas. Práticas experimentais simples para avaliação do reconhecimento e da classificação pelos estudantes de misturas homogêneas e heterogêneas. Transformações Físicas e Químicas: compreensão docente das dificuldades conceituais dos estudantes na interpretação de transformações químicas como um processo de interação e recombinação de átomos. Características das transformações físicas e químicas: experimentos e práticas laboratoriais, em sala de aula, sobre transformação química com ênfase na formação de novos materiais e substâncias. Mudanças de estados físicos da matéria: estratégias de escolha de experimentos simples e/ou questões e problemas para consolidação de conceitos e identificação das características das transformações físicas e químicas. Termodinâmica: calor e temperatura; princípio do equilíbrio térmico; compreensão do desenvolvimento histórico das máquinas térmicas e a importância do equilíbrio termodinâmico. Ondulatória: ondas mecânicas e eletromagnética. Compreensão das grandezas físicas: período, frequência e comprimento de onda; espectro eletromagnético. Reconhecimento do processo de refração e reflexão da luz. Avaliação e/ou estratégia de seleção de atividades didáticas envolvendo práticas experimentais simples e/ou simulações digitais (softwares de simulação e de realidade virtual, entre outros) e/ou exposição de exemplos cotidianos no estudo das ondas eletromagnéticas e mecânicas (luz e som), elaboração e implementação de sequências didáticas que promovam o ensino de Ondas Eletromagnéticas. Eletricidade: compreensão e reconhecimento dos diferentes processos de transformação de energia na produção da energia elétrica. Compreensão do princípio de funcionamento de circuitos e equipamentos elétricos simples. Escolha de estratégias de ensino visando à promoção do pensamento crítico dos estudantes sobre a importância da eletricidade para o desenvolvimento humano e a necessidade de uma matriz energética diversa e sustentável. Construção de modelos práticos e investigativos para o ensino-aprendizagem em Magnetismo. Ímãs: pólos magnéticos. Princípio de funcionamento do motor eletromagnético. Conceitos fundamentais da Cinemática: referencial, movimento uniforme e uniformemente variado, trajetória, velocidade e aceleração. Conceitos da Dinâmica relativos à Força, Trabalho e Energia; princípio universal da Gravitação. Estratégia de debate e/ou atividade ativa na discussão sobre a exploração do espaço pelo ser humano e a busca pela origem do Universo, do Sistema Solar e da Terra. Estratégias de representações multiculturais e explicações científicas acerca do Dia, Noite, Eclipses, Fases da Lua e Estações do ano e sua importância para as diferentes escalas de medidas de tempo. Explicações sobre a estrutura geológica da Terra e seu dinamismo: vulcanismo, tectônica, clima, marés e previsão do tempo. Reconhecimento de estratégias instrucionais específicas para promoção do pensamento crítico sobre o impacto humano nos sistemas naturais: Efeito estufa e camada de ozônio. Formação de rochas e solo com comparações físico-químicas entre os diferentes tipos: aspectos teóricos e práticos. Observações sobre as adaptações dos vegetais ao solo. Elaboração e seleção de atividades/tarefas acerca de conceitos sobre fotossíntese e respiração celular. Práticas sobre a decomposição e sua importância ecológica. Elaboração e implementação de sequências didáticas sobre fluxo de energia e matéria nos ecossistemas, incluindo as consequências de alterações antrópicas. Problematização por meio de simulações sobre relação presa predador e dinâmica populacional. Utilização de microscopia e modelos em atividades didáticas para exemplificar a célula como unidade da vida. Estudos comparativos macroscópicos e microscópicos sobre o funcionamento dos seres vivos em diferentes sistemas: digestório, respiratório, circulatório, locomotor e excretor. Avaliação crítica da alimentação humana: composição, rótulos, valores nutricionais, conservação de alimentos e dietas. Análise comparativa sobre a diversidade de mecanismos reprodutivos nos seres vivos. Sequência didática relacionando a diferenciação sexual humana com ênfase em: embriologia, genética, sistema endócrino e puberdade. O impacto do uso de drogas sobre o sistema nervoso e alterações sensoriais. Sistema imunológico, vacinas e soros: pesquisas bibliográficas didáticas e de comunicação científica e midiática em saúde sobre métodos de vacinação e impacto na saúde pública. Debates sobre as diferentes hipóteses para a origem da vida na Terra. Dificuldades conceituais e erros procedimentais dos estudantes na interpretação de processos evolutivos biológicos com ênfase na seleção natural e adaptação como agentes promotores da Biodiversidade. Dificuldades conceituais e erros procedimentais dos estudantes na interpretação de fenômenos hereditários e a previsão de resultados de cruzamentos. Estrutura e construção de Sequências de Ensino Investigativo. Uso de práticas científicas como aspectos primordiais na construção e proposição de conhecimentos nas ciências. Promoção da alfabetização científica nos estudantes. Contextualização social, cultural e histórica das principais teorias científicas biológicas. Metodologias e práticas para o ensino de Ciências Naturais. O ensino de Ciências para estudantes com deficiência. Diagnósticos do processo de ensino e aprendizagem das Ciências Naturais e análise de resultados no contexto da avaliação externa estadual, no SAEB e no PISA. Atividades de recomposição de conhecimentos prévios necessários para o aprendizado de Ciências Naturais.",
+   "prova": "superior"
+  },
+  {
+   "codigo": 26,
+   "nome": "Professor Educação Física",
+   "nivel": "superior",
+   "vagas": 4,
+   "vagasTexto": "04 + CR (3 ampla, 1 pessoa negra)",
+   "salario": "R$ 2.565,31",
+   "carga": "20h semanais",
+   "taxa": "R$ 130,00",
+   "requisitos": [
+    "Curso Superior em Licenciatura Plena em Educação Física.",
+    "Lotação: zona rural e zona urbana."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 16/05/2027 (data provável), das 13h às 17h. 70 questões com 5 alternativas, 1 ponto cada. Para passar: 20 dos 40 pontos de conhecimentos gerais e 15 dos 30 de específicos, sem zerar nenhuma disciplina. Horário do Amazonas."
+    },
+    {
+     "nome": "Avaliação de títulos",
+     "carater": "classificatório",
+     "detalhe": "Até 6 pontos: doutorado 3, mestrado 2 e pós-graduação 1. Envio pela internet, em data de edital próprio."
+    }
+   ],
+   "area": "educacao",
+   "profissoes": [
+    "educacao_fisica"
+   ],
+   "especificos": "A Educação Física no Brasil – sua história. A importância social da Educação Física: na escola, no lazer, na formação do indivíduo e na transformação social; desenvolvimento psicomotor. A Educação Física e a pluralidade cultural. Atividade Física/Movimento Humano/Performance (desempenho e condicionamento humano); Atividade Física/Movimento Humano/Saúde e Qualidade de Vida (aptidão física e aspectos preventivos e terapêuticos do exercício físico); Materiais e equipamentos indispensáveis da Educação Física. A importância do Jogo no processo de Educação Física: concepção de jogo; jogos cooperativos, recreativos e competitivos; jogo simbólico; jogo de construção; jogo de regras; pequenos e grandes jogos; jogos e brincadeiras da cultura popular. Desportos: regras, organização de competições e aprendizagem dos principais desportos. Esportes: individuais e coletivos. Técnicas e táticas. Regras e penalidades. Ginásticas: de manutenção da saúde, aeróbica e musculação; de preparação e aperfeiçoamento para a dança; de preparação e aperfeiçoamento para os esportes, jogos e lutas; a capoeira como herança cultural; ginástica olímpica e rítmica desportiva. Organização de eventos esportivos; dimensão social do esporte. Princípios norteadores da Educação Física: inclusão, diversidade, corporeidade, ludicidade, reflexão crítica do esporte, valores éticos e estéticos. Educação Física e Educação Especial. Avaliação em Educação Física. Organização e legislação do ensino da Educação Física. Base Nacional Comum Curricular (BNCC): Educação Física. Os Parâmetros Curriculares Nacionais e o ensino de Educação Física.",
+   "prova": "superior"
+  },
+  {
+   "codigo": 27,
+   "nome": "Professor Geografia",
+   "nivel": "superior",
+   "vagas": 5,
+   "vagasTexto": "05 + CR (3 ampla, 1 PcD, 1 pessoa negra)",
+   "salario": "R$ 2.565,31",
+   "carga": "20h semanais",
+   "taxa": "R$ 130,00",
+   "requisitos": [
+    "Curso Superior em Licenciatura Plena em Geografia.",
+    "Lotação: zona rural e zona urbana."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 16/05/2027 (data provável), das 13h às 17h. 70 questões com 5 alternativas, 1 ponto cada. Para passar: 20 dos 40 pontos de conhecimentos gerais e 15 dos 30 de específicos, sem zerar nenhuma disciplina. Horário do Amazonas."
+    },
+    {
+     "nome": "Avaliação de títulos",
+     "carater": "classificatório",
+     "detalhe": "Até 6 pontos: doutorado 3, mestrado 2 e pós-graduação 1. Envio pela internet, em data de edital próprio."
+    }
+   ],
+   "area": "educacao",
+   "profissoes": [
+    "professor"
+   ],
+   "especificos": "A Terra no espaço: características determinantes para a manutenção da vida. Tempo geológico. Estrutura da Terra. Tectônica de placas. Vulcanismo e abalos sísmicos. Minerais e rochas. Bens minerais, matéria-prima e fontes de energia no Brasil e no mundo. Riscos geológicos no Brasil e no mundo. Formas de relevo, identificação, classificação, localização no Brasil e no mundo. Evolução do relevo: processos erosivos, identificação, classificação e localização no Brasil e no mundo. Áreas de risco de ocupação no Brasil. Características da atmosfera e implicações para a vida na superfície terrestre. Movimentos atmosféricos e estados de tempo. Elementos e fatores climáticos. Ritmo sazonário. Classificações climáticas e sua aplicação em nível local, regional e global. Alterações climáticas pela ação antrópica em nível local, regional e global. A água na superfície terrestre: o ciclo da água. A distribuição da água no planeta e características de seus diversos reservatórios. Recursos hídricos no Brasil e no mundo. Processos de formação dos solos: características, classificação e localização. Uso e ocupação dos solos no Brasil e no mundo. Domínios e diversidade da vegetação. Classificação da vegetação brasileira. Importância da vegetação para a manutenção da vida. Alteração da vegetação natural pela ação antrópica. Gerenciamento dos recursos naturais: recursos naturais e conflitos no Brasil e no mundo. Recursos naturais e planejamento no Brasil. Legislação ambiental brasileira. Unidades de Conservação no Brasil. Teorias demográficas. Conceitos básicos em demografia. Distribuição da população e fatores determinantes. Características da população mundial e do Brasil. Países jovens, intermediários e velhos. Mobilidade populacional: movimentos transitórios, movimentos pendulares e migrações. Etnias, cultura e religião. Políticas demográficas no Brasil e no mundo. O Estado-nação, origem e desenvolvimento. Características e funções das fronteiras no mundo globalizado. A geopolítica mundial: da origem da guerra fria à queda do Muro de Berlim. Os conflitos geopolíticos contemporâneos. Os blocos econômicos. A divisão internacional do trabalho. Regionalização do espaço mundial. A globalização e os organismos multilaterais. A urbanização em países desenvolvidos e subdesenvolvidos. Rede urbana: hierarquia e funções. Metropolização no Brasil e no mundo. Planejamento e gestão das cidades. Os centros urbanos e a globalização. A organização da produção agropecuária no Brasil e no mundo. A questão fundiária. As novas dimensões do espaço rural: turismo, lazer e conservação ambiental. Os fatores de localização e do desenvolvimento industrial. Tipos de indústrias. O novo paradigma industrial: a produção flexível. O impacto das novas tecnologias sobre o mercado de trabalho. A divisão territorial do trabalho no Brasil. A representação do espaço terrestre: representações gráficas e cartográficas. Identificação, leitura e interpretação de tabelas, gráficos, perfis, plantas, cartas e mapas. Sistema de coordenadas geográficas. Projeções cartográficas. Escalas, reconhecimento e cálculo. Base Nacional Comum Curricular (BNCC): Geografia. Os Parâmetros Curriculares Nacionais e o ensino de Geografia.",
+   "prova": "superior"
+  },
+  {
+   "codigo": 28,
+   "nome": "Professor História",
+   "nivel": "superior",
+   "vagas": 6,
+   "vagasTexto": "06 + CR (2 ampla, 2 PcD, 2 pessoas negras)",
+   "salario": "R$ 2.565,31",
+   "carga": "20h semanais",
+   "taxa": "R$ 130,00",
+   "requisitos": [
+    "Curso Superior em Licenciatura Plena em História.",
+    "Lotação: zona rural e zona urbana."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 16/05/2027 (data provável), das 13h às 17h. 70 questões com 5 alternativas, 1 ponto cada. Para passar: 20 dos 40 pontos de conhecimentos gerais e 15 dos 30 de específicos, sem zerar nenhuma disciplina. Horário do Amazonas."
+    },
+    {
+     "nome": "Avaliação de títulos",
+     "carater": "classificatório",
+     "detalhe": "Até 6 pontos: doutorado 3, mestrado 2 e pós-graduação 1. Envio pela internet, em data de edital próprio."
+    }
+   ],
+   "area": "educacao",
+   "profissoes": [
+    "professor"
+   ],
+   "especificos": "Elementos introdutórios dos estudos históricos: ciências e disciplinas auxiliares da História; cronologia; periodização da História; a Pré-História – antiga idade da pedra ou paleolítico; nova idade da pedra ou neolítico; idade dos metais. Economia, Sociedade e Cultura na Antiguidade: as civilizações do Oriente. Antiguidade Clássica: Grécia: a polis, Atenas, Esparta, civilização helenística; Roma: Realeza, República e Império. Idade Média: povos bárbaros, invasões, reinos bárbaros, o Império Carolíngio; Império e civilização árabe; Império Bizantino ou Romano do Oriente; o feudalismo; as Cruzadas (apenas causas e consequências); a Igreja Medieval e as principais heresias; a cultura medieval. Idade Moderna: a expansão marítima e comercial; os impérios coloniais e a política mercantilista; os Países Baixos e as companhias de comércio; Renascimento; cultura barroca; revolução científica; Reforma Protestante e Contrarreforma; absolutismo: teóricos do absolutismo real; o absolutismo real em França e Inglaterra; Iluminismo e despotismo esclarecido; a Independência das 13 Colônias; a Constituição de 1787 e a Federação. Idade Contemporânea: Revolução Francesa: causas, fases; Napoleão e o Congresso de Viena. A doutrina Monroe. A Revolução Industrial: causas, fases e consequências. Ciência e cultura no século XIX. O imperialismo europeu e o norte-americano. Estados Unidos no século XIX: expansão territorial; guerra de secessão; o governo de Abraham Lincoln e a libertação dos escravos. A política das nacionalidades: a unificação da Alemanha e suas consequências; a Comuna de Paris; a unificação da Itália e a Questão Romana. Ideias políticas na Europa do século XIX: liberalismo, socialismo, anarquismo e terrorismo anarquista. A Igreja a questão social. A Primeira Guerra Mundial: causas; fases do conflito em terra; a guerra naval e aérea, novos armamentos; consequências do conflito; tratados de paz; a gripe espanhola. A Revolução Socialista na Rússia: causas; formação da URSS; governos de Lenin e Stalin. Os totalitarismos de direita: fascismo, nazismo, salazarismo; a Guerra Civil Espanhola e o franquismo. A Grande Depressão e seus desdobramentos. A Segunda Guerra Mundial: causas e síntese da guerra. A guerra fria e o mundo bipolarizado: o império norteamericano e a URSS; a ONU; revoluções comunistas no pós-Guerra: China (Chiang Kai-shek x Mao Tsé-tung), Coreia, Vietnã, Cuba; descolonização em África e Ásia; queda do Muro de Berlim e desintegração da União Soviética; União Europeia: origem, evolução, situação atual. A Igreja Católica (Concílio do Vaticano II, Teologia da Libertação, renúncia de Bento XVI e Pontificado do Papa Francisco). O mundo atual: globalização. O Estado de Bem-Estar Social e sua crise; migrações e terrorismo; conflitos no Oriente Médio e Primavera Árabe; crise econômica de 2008 e seus desdobramentos; Brics e suas economias; democratas e republicanos nos Estados Unidos; a Questão Palestina; pressões ocidentais sobre o Irã e Coreia do Norte; ressurgimento e novas facetas da esquerda: ativismo político e midiático; narcotráfico e narcoterrorismo; blocos econômicos: Nafta, Mercosul, Aliança do Pacífico, projeto de bloco de livre comércio EUA e Europa; o crescimento da China e suas implicações. História do Brasil - Período colonial - Administração: capitanias hereditárias e governo geral; a economia colonial; a sociedade do ciclo do ouro; jesuítas e catequese; tratados de limites – de Tordesilhas, de Madri, de Santo Ildefonso; conquistas territoriais lusobrasileiras no Sul, posteriores ao Tratado de Santo Ildefonso e definição das fronteiras com as colônias espanholas; a Inconfidência Mineira. O governo joanino (1808-1821); a Independência do Brasil: causas, o movimento e o reconhecimento da independência. O primeiro imperador do Brasil: Constituição de 1824 e Ato Adicional de 1834; a política interna e externa do primeiro imperador; a abdicação de Dom Pedro I. Os governos regenciais: origens; Regência Trina Permanente; Regências Unas; rebeliões regenciais: Cabanagem e Guerra dos Farrapos. O segundo imperador: a maioridade de Dom Pedro II; economia; política externa; abolição da escravidão, imigração europeia. A Proclamação da República e a República Velha (oligárquica) ou Primeira República: proclamação da República e o governo provisório; a República da Espada: governos de Deodoro e Floriano Peixoto; a Constituição de 1891; Guerra de Canudos; política dos governadores, do café com leite, coronelismo; Questão Acreana; a participação do Brasil na Primeira Guerra Mundial; economia e finanças: encilhamento, inflação, saneamento financeiro de Joaquim Murtinho; café, borracha, açúcar, cacau; industrialização e proletariado; socialistas e anarquistas; imigração; o tenentismo e a Revolução de 1930. A Segunda República: governos de Getulio Vargas (1930-1945); progressos econômicos e sociais do período, em especial sob o Estado Novo; reflexos políticos e ideológicos: Aliança Nacional Libertadora e Integralismo; a Constituição de 1937; o populismo; a Constituição de 1946; governos Dutra, Vargas e JK; a experiência parlamentarista em 1961-1963; o ciclo dos governos militares (1964-1985), a Constituição de 1967 e a emenda de 1969. A Nova República: governos de 1985 até a atualidade (aspectos políticos e econômicos); a Constituição de 1988. Base Nacional Comum Curricular (BNCC): História. Os Parâmetros Curriculares Nacionais e o ensino de História.",
+   "prova": "superior"
+  },
+  {
+   "codigo": 29,
+   "nome": "Professor Espanhol",
+   "nivel": "superior",
+   "vagas": 2,
+   "vagasTexto": "02 + CR (1 ampla, 1 pessoa negra)",
+   "salario": "R$ 2.565,31",
+   "carga": "20h semanais",
+   "taxa": "R$ 130,00",
+   "requisitos": [
+    "Curso Superior em Licenciatura Plena em Letras com Habilitação em Língua Espanhola.",
+    "Lotação: zona urbana."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 16/05/2027 (data provável), das 13h às 17h. 70 questões com 5 alternativas, 1 ponto cada. Para passar: 20 dos 40 pontos de conhecimentos gerais e 15 dos 30 de específicos, sem zerar nenhuma disciplina. Horário do Amazonas."
+    },
+    {
+     "nome": "Avaliação de títulos",
+     "carater": "classificatório",
+     "detalhe": "Até 6 pontos: doutorado 3, mestrado 2 e pós-graduação 1. Envio pela internet, em data de edital próprio."
+    }
+   ],
+   "area": "educacao",
+   "profissoes": [
+    "professor"
+   ],
+   "especificos": "Gramática: fonética e fonologia. Ortografia. Morfologia. Sintaxe; Vocabulário. Compreensão de texto variados, pertencentes aos diversos gêneros textuais. Prática pedagógica do ensino da Língua Espanhola: Processo ensino aprendizagem centrados nas competências e habilidades linguísticas. Contextualização e interdisciplinaridade do ensino dos conteúdos. Métodos e técnicas de ensino. Recursos didáticos. Avaliação no desenvolvimento do processo de ensino-aprendizagem; Leitura como letramento; Comunicação oral como letramento. Base Nacional Comum Curricular (BNCC): Espanhol. Os Parâmetros Curriculares Nacionais e o ensino de Espanhol.",
+   "prova": "superior"
+  },
+  {
+   "codigo": 30,
+   "nome": "Professor Inglês",
+   "nivel": "superior",
+   "vagas": 2,
+   "vagasTexto": "02 + CR (1 ampla, 1 pessoa negra)",
+   "salario": "R$ 2.565,31",
+   "carga": "20h semanais",
+   "taxa": "R$ 130,00",
+   "requisitos": [
+    "Curso Superior em Licenciatura Plena em Letras com Habilitação em Língua Inglesa.",
+    "Lotação: zona rural."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 16/05/2027 (data provável), das 13h às 17h. 70 questões com 5 alternativas, 1 ponto cada. Para passar: 20 dos 40 pontos de conhecimentos gerais e 15 dos 30 de específicos, sem zerar nenhuma disciplina. Horário do Amazonas."
+    },
+    {
+     "nome": "Avaliação de títulos",
+     "carater": "classificatório",
+     "detalhe": "Até 6 pontos: doutorado 3, mestrado 2 e pós-graduação 1. Envio pela internet, em data de edital próprio."
+    }
+   ],
+   "area": "educacao",
+   "profissoes": [
+    "professor"
+   ],
+   "especificos": "Gramática: fonética e fonologia. Ortografia. Morfologia. Sintaxe. Vocabulário. Compreensão e produção de gêneros textuais diversos. O processo ensino-aprendizagem na Língua Inglesa. Prática pedagógica do ensino da Língua Inglesa: Abordagem comunicativa. Abordagem lexical. Abordagem reflexiva. Interculturalidade e interdisciplinaridade no ensino de Língua Inglesa. Competências para ensinar e aprender língua inglesa. Avaliação do processo ensino-aprendizagem e de seus atores. Interação em sala de aula e valorização do conhecimento prévio e de mundo do aluno. Conceito de letramento: aplicações ao ensino-aprendizagem de língua estrangeira/Inglês, entre as quais: leitura como letramento, comunicação oral como letramento, prática escrita como letramento. Base Nacional Comum Curricular (BNCC): Inglês. Os Parâmetros Curriculares Nacionais e o ensino de Inglês.",
+   "prova": "superior"
+  },
+  {
+   "codigo": 31,
+   "nome": "Professor de Língua Portuguesa",
+   "nivel": "superior",
+   "vagas": 16,
+   "vagasTexto": "16 + CR (8 ampla, 4 PcD, 4 pessoas negras)",
+   "salario": "R$ 2.565,31",
+   "carga": "20h semanais",
+   "taxa": "R$ 130,00",
+   "requisitos": [
+    "Curso Superior em Licenciatura Plena em Letras com Habilitação em Língua Portuguesa.",
+    "Lotação: zona rural e zona urbana."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 16/05/2027 (data provável), das 13h às 17h. 70 questões com 5 alternativas, 1 ponto cada. Para passar: 20 dos 40 pontos de conhecimentos gerais e 15 dos 30 de específicos, sem zerar nenhuma disciplina. Horário do Amazonas."
+    },
+    {
+     "nome": "Avaliação de títulos",
+     "carater": "classificatório",
+     "detalhe": "Até 6 pontos: doutorado 3, mestrado 2 e pós-graduação 1. Envio pela internet, em data de edital próprio."
+    }
+   ],
+   "area": "educacao",
+   "profissoes": [
+    "professor"
+   ],
+   "especificos": "Conhecimentos essenciais para o processo de letramento e alfabetização na língua portuguesa. Produção de gêneros orais. Cultura escrita. Leitura: concepção, competência leitora, estratégias e práticas. Apropriação do sistema de escrita alfabético/ortográfico. Produção de textos: concepção, tipos e estratégias. Língua e linguagem: conhecimentos pragmáticos, conhecimentos discursivos, conhecimentos textuais, conhecimentos gramaticais e conhecimentos notacionais. Ensino dos diferentes tipos de linguagem e seus códigos. Práticas de leitura em situações concretas de interação. Seleção de textos, representando diferentes níveis de complexidade e diferentes aspectos da compreensão leitora. A importância da devolutiva. Correção da produção textual em sala de aula, com a finalidade de despertar a noção de autoria. Análise das relações estabelecidas pela linguagem em situações comunicativas concretas, como, por exemplo, nos diversos canais digitais. Seleção de exemplos e tarefas sobre linguagem conotativa e denotativa. Explicação e exemplificação da noção de preconceito linguístico. O ensino de figuras de linguagem por meio de práticas contextualizadas. Elaboração de atividades epilinguísticas, a fim de provocar a reflexão sobre os usos da linguagem. Seleção de atividades de produção de textos orais e escritos. Modalidades didáticas para o ensino de produção de textos: reconto, reescrita com escriba, produção coletiva com escriba, escrita de texto que se sabe de memória, reescrita de texto, reescrita com modificações, produção de partes dos textos. Ensino-aprendizagem do conceito de análise linguística e seleção de atividades didáticas pertinentes ao tópico. Seleção de atividades sobre as características dos diversos tipos de textos e gêneros textuais: coesão, coerência, segmentação, aspectos semânticos e lexicais, aspectos gráficos, variação linguística, morfologia, sintaxe, fonologia, ortografia. O ensino de Língua Portuguesa para estudantes com deficiência. Práticas Didático-Metodológicas do Ensino de Língua Portuguesa no Ensino Fundamental: seleção de atividades lúdicas de alfabetização e letramento. Multiletramentos.",
+   "prova": "superior"
+  },
+  {
+   "codigo": 32,
+   "nome": "Professor Matemática",
+   "nivel": "superior",
+   "vagas": 12,
+   "vagasTexto": "12 + CR (6 ampla, 3 PcD, 3 pessoas negras)",
+   "salario": "R$ 2.565,31",
+   "carga": "20h semanais",
+   "taxa": "R$ 130,00",
+   "requisitos": [
+    "Curso Superior em Licenciatura Plena em Matemática.",
+    "Lotação: zona rural e zona urbana."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 16/05/2027 (data provável), das 13h às 17h. 70 questões com 5 alternativas, 1 ponto cada. Para passar: 20 dos 40 pontos de conhecimentos gerais e 15 dos 30 de específicos, sem zerar nenhuma disciplina. Horário do Amazonas."
+    },
+    {
+     "nome": "Avaliação de títulos",
+     "carater": "classificatório",
+     "detalhe": "Até 6 pontos: doutorado 3, mestrado 2 e pós-graduação 1. Envio pela internet, em data de edital próprio."
+    }
+   ],
+   "area": "educacao",
+   "profissoes": [
+    "professor"
+   ],
+   "especificos": "Aritmética e conjuntos: Os conjuntos numéricos (naturais, inteiros, racionais, irracionais e reais); operações básicas, propriedades, divisibilidade, contagem e princípio multiplicativo; proporcionalidade. Álgebra: Equações de 1º e 2º graus; funções elementares, suas representações gráficas e aplicações: lineares, quadráticas, exponenciais, logarítmicas e trigonométricas; progressões aritméticas e geométricas; polinômios; números complexos; matrizes, sistemas lineares e aplicações na informática; fundamentos de matemática financeira. Espaço e forma: Geometria plana, plantas e mapas; geometria espacial; geometria métrica; geometria analítica. Tratamento de dados: fundamentos de Estatística. Análise combinatória e probabilidade. Análise e interpretação de informações expressas em gráficos e tabelas. Matemática, sociedade e currículo: currículos de Matemática e recentes movimentos de reforma; os objetivos da Matemática na Educação Básica; seleção e organização dos conteúdos para os Ensinos Fundamental e Médio; tendências em Educação Matemática (resolução de problemas, modelagem, etnomatemática, história da matemática e mídias tecnológicas). Base Nacional Comum Curricular (BNCC): Matemática. Os Parametros Curriculares Nacionais e o ensino de Matemática.",
+   "prova": "superior"
+  },
+  {
+   "codigo": 33,
+   "nome": "Professor Fundamental I",
+   "nivel": "superior",
+   "vagas": 30,
+   "vagasTexto": "30 + CR (14 ampla, 6 PcD, 8 pessoas negras, 1 indígena, 1 quilombola)",
+   "salario": "R$ 2.565,31",
+   "carga": "20h semanais",
+   "taxa": "R$ 130,00",
+   "requisitos": [
+    "Curso Superior em Licenciatura Plena em Pedagogia ou Normal Superior.",
+    "Lotação: zona rural e zona urbana."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 16/05/2027 (data provável), das 13h às 17h. 70 questões com 5 alternativas, 1 ponto cada. Para passar: 20 dos 40 pontos de conhecimentos gerais e 15 dos 30 de específicos, sem zerar nenhuma disciplina. Horário do Amazonas."
+    },
+    {
+     "nome": "Avaliação de títulos",
+     "carater": "classificatório",
+     "detalhe": "Até 6 pontos: doutorado 3, mestrado 2 e pós-graduação 1. Envio pela internet, em data de edital próprio."
+    }
+   ],
+   "area": "educacao",
+   "profissoes": [
+    "professor"
+   ],
+   "especificos": "Conhecimentos Pedagógicos: Fundamentos da Educação. Tendências pedagógicas. Teorias da aprendizagem (como as de Jean Piaget, Lev Vygotsky e Paulo Freire). Planejamento de ensino. Projeto Político-Pedagógico (PPP). Avaliação da aprendizagem. Interdisciplinaridade. Currículo no Ensino Fundamental. Gestão de sala de aula. Práticas pedagógicas nos anos iniciais. Relação escola-família-comunidade. Ética profissional. Educação Inclusiva: Educação especial na perspectiva da educação inclusiva. Atendimento Educacional Especializado (AEE). Adaptações curriculares. Plano de Desenvolvimento Individual (PDI). Educação para estudantes com deficiência, transtornos do espectro autista e altas habilidades/superdotação. Práticas pedagógicas inclusivas. Desenho Universal para a Aprendizagem (DUA). Acessibilidade pedagógica e arquitetônica. Avaliação inclusiva. Legislação referente à educação inclusiva, incluindo: Lei Brasileira de Inclusão da Pessoa com Deficiência e Lei de Diretrizes e Bases da Educação Nacional (disposições sobre Educação Especial). Tecnologias Educacionais: Tecnologias digitais na educação. Recursos tecnológicos aplicados ao Ensino Fundamental I. Cultura digital e educação. Ferramentas digitais para planejamento e avaliação. Ambientes virtuais de aprendizagem. Uso pedagógico da internet. Segurança digital e ética no uso das tecnologias. Metodologias ativas mediadas por tecnologia. Integração das tecnologias ao currículo conforme a Base Nacional Comum Curricular. Legislação Educacional: Constituição Federal (artigos referentes à Educação); Lei de Diretrizes e Bases da Educação Nacional; Estatuto da Criança e do Adolescente; Base Nacional Comum Curricular; Plano Nacional de Educação (PNE). Diretrizes Curriculares Nacionais para o Ensino Fundamental. Legislação municipal pertinente à educação. Educação do Campo. Educação Escolar Quilombola.",
+   "prova": "superior"
+  },
+  {
+   "codigo": 34,
+   "nome": "Professor Educação Infantil",
+   "nivel": "superior",
+   "vagas": 44,
+   "vagasTexto": "44 + CR (22 ampla, 9 PcD, 11 pessoas negras, 1 indígena, 1 quilombola)",
+   "salario": "R$ 2.565,31",
+   "carga": "20h semanais",
+   "taxa": "R$ 130,00",
+   "requisitos": [
+    "Curso Superior em Licenciatura Plena em Pedagogia ou Normal Superior.",
+    "Lotação: zona rural e zona urbana."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 16/05/2027 (data provável), das 13h às 17h. 70 questões com 5 alternativas, 1 ponto cada. Para passar: 20 dos 40 pontos de conhecimentos gerais e 15 dos 30 de específicos, sem zerar nenhuma disciplina. Horário do Amazonas."
+    },
+    {
+     "nome": "Avaliação de títulos",
+     "carater": "classificatório",
+     "detalhe": "Até 6 pontos: doutorado 3, mestrado 2 e pós-graduação 1. Envio pela internet, em data de edital próprio."
+    }
+   ],
+   "area": "educacao",
+   "profissoes": [
+    "professor"
+   ],
+   "especificos": "Fundamentos da Educação Infantil: Concepções de infância. A criança como sujeito de direitos. Cuidar e educar na Educação Infantil. Desenvolvimento integral (físico, emocional, cognitivo e social). Interações e brincadeiras como eixos estruturantes da prática pedagógica. Organização dos tempos, espaços e materiais; Desenvolvimento Infantil: Teorias do desenvolvimento e da aprendizagem (como as de Jean Piaget, Lev Vygotsky e Henri Wallon). Desenvolvimento motor, cognitivo, afetivo e social. Linguagem oral e escrita na primeira infância. Processos de socialização; Planejamento e Avaliação: Planejamento na Educação Infantil. Projetos pedagógicos. Sequências didáticas. Observação, registro e documentação pedagógica. Avaliação formativa e processual. Relatórios descritivos. Organização da rotina. Projeto Político-Pedagógico (PPP); Linguagens na Educação Infantil: Oralidade e ampliação do vocabulário. Literatura infantil e contação de histórias. Música, artes visuais e expressão corporal. Brincadeiras e jogos simbólicos. Psicogênese da língua escrita (noções introdutórias). CONHECIMENTOS PEDAGÓGICOS: Fundamentos da Educação. Tendências pedagógicas. Currículo na Educação Infantil. Gestão da sala de aula na primeira infância. Relação escola-família-comunidade. Ética profissional. Trabalho em equipe. Educação para a diversidade. Documentação pedagógica. Direitos de aprendizagem e desenvolvimento. LEGISLAÇÃO EDUCACIONAL: Constituição Federal (artigos referentes à Educação). Lei de Diretrizes e Bases da Educação Nacional (disposições sobre Educação Infantil). Estatuto da Criança e do Adolescente. Base Nacional Comum Curricular (Educação Infantil). Diretrizes Curriculares Nacionais para a Educação Infantil. Legislação municipal pertinente à Educação. Educação do Campo. Educação Escolar Quilombola.",
+   "prova": "superior"
+  },
+  {
+   "codigo": 35,
+   "nome": "Psicólogo",
+   "nivel": "superior",
+   "vagas": 4,
+   "vagasTexto": "04 + CR (3 ampla, 1 pessoa negra)",
+   "salario": "R$ 2.400,00",
+   "carga": "30h semanais",
+   "taxa": "R$ 130,00",
+   "requisitos": [
+    "Curso Superior em Psicologia com registro no Conselho Competente."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 16/05/2027 (data provável), das 13h às 17h. 70 questões com 5 alternativas, 1 ponto cada. Para passar: 20 dos 40 pontos de conhecimentos gerais e 15 dos 30 de específicos, sem zerar nenhuma disciplina. Horário do Amazonas."
+    },
+    {
+     "nome": "Avaliação de títulos",
+     "carater": "classificatório",
+     "detalhe": "Até 6 pontos: doutorado 3, mestrado 2 e pós-graduação 1. Envio pela internet, em data de edital próprio."
+    }
+   ],
+   "area": "saude_superior",
+   "profissoes": [
+    "psicologia"
+   ],
+   "especificos": "Diagnóstico Psicológico: conceituação e objetivos; avaliação psicológica; entrevista psicológica; elaboração de laudos e outros documentos. Técnicas de intervenção psicológica. Psicopatologia: natureza e causa dos distúrbios; psicopatologia e justiça; drogas e álcool: dependência química; a criança e o adolescente: desenvolvimento emocional e social; clínica do idoso. Psicologia Social. Grupo social e familiar: o indivíduo e o grupo; as transformações da família. Saúde mental e os princípios da luta antimanicomial. Psicologia e Justiça: compromisso social, ética e direitos humanos. Psicologia Jurídica: adoção, infância e juventude, idoso, família, adolescente em conflito com a lei, violência doméstica familiar e violência contra a mulher, área criminal, abuso sexual e suas interfaces. Estatuto da Criança e do Adolescente. Estatuto do Idoso. Lei da Adoção: Lei nº 12.010/2009. Lei Maria da Penha: Lei nº 11.340/2006. Código de Ética do Psicólogo e Resoluções do CFP.",
+   "prova": "superior"
+  },
+  {
+   "codigo": 36,
+   "nome": "Técnico Agropecuário",
+   "nivel": "tecnico",
+   "vagas": 2,
+   "vagasTexto": "02 + CR (1 ampla, 1 pessoa negra)",
+   "salario": "R$ 2.000,00",
+   "carga": "40h semanais",
+   "taxa": "R$ 100,00",
+   "requisitos": [
+    "Curso Técnico Agrícola ou em Agropecuária."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 16/05/2027 (data provável), das 13h às 16h30. 60 questões com 5 alternativas, 1 ponto cada. Para passar: 15 dos 30 pontos de conhecimentos gerais e 15 dos 30 de específicos, sem zerar nenhuma disciplina. Horário do Amazonas."
+    }
+   ],
+   "area": "administrativo",
+   "profissoes": [
+    "tecnico_agricola"
+   ],
+   "especificos": "Manejo e conservação dos solos. Fertilidade do solo, Adubos, Adubação e Corretivos; Noções de Hidráulica; Irrigação e drenagem; Conhecimentos gerais de fitotecnia; Grandes culturas; Horticultura; Mecanização agrícola; Máquinas e implementos agrícolas; Manejo e controle de pragas e doenças; Controle de Plantas Invasoras; Construções rurais e Ambiência animal; Conhecimentos Gerais de Zootecnia; Noções de higiene e de segurança individual, coletiva e de instalações e Primeiros Socorros; Levantamento topográfico (Altimetria e Planimetria); Conceitos de Hidrologia.",
+   "prova": "tecnico"
+  },
+  {
+   "codigo": 37,
+   "nome": "Técnico de Tributos Municipal",
+   "nivel": "medio",
+   "vagas": 1,
+   "vagasTexto": "01 + CR",
+   "salario": "R$ 2.000,00",
+   "carga": "40h semanais",
+   "taxa": "R$ 100,00",
+   "requisitos": [
+    "Ensino Médio Completo."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 16/05/2027 (data provável), das 13h às 16h30. 60 questões com 5 alternativas, 1 ponto cada. Para passar: 15 dos 30 pontos de conhecimentos gerais e 15 dos 30 de específicos, sem zerar nenhuma disciplina. Horário do Amazonas."
+    }
+   ],
+   "area": "administrativo",
+   "profissoes": [
+    "fiscal_tributos"
+   ],
+   "especificos": "Noções do Sistema Tributário Nacional: conceito de tributo; espécies tributárias; competência tributária dos Municípios; princípios básicos da tributação, conforme a Constituição da República Federativa do Brasil; disposições gerais do Código Tributário Nacional. Tributos municipais: noções sobre IPTU, ISSQN e ITBI; fato gerador; base de cálculo; alíquotas; arrecadação; taxas municipais e contribuição de melhoria; cadastro imobiliário e mobiliário; emissão de guias e documentos de arrecadação. Fiscalização e controle: verificação do cumprimento das obrigações tributárias; conferência de documentos fiscais; atualização cadastral; notificações; apoio às ações fiscais; controle da arrecadação; procedimentos básicos de cobrança administrativa. Atendimento ao contribuinte: orientação sobre tributos municipais; prazos e formas de pagamento; emissão de certidões; abertura, alteração e baixa de inscrição municipal; redação básica de expedientes administrativos. Administração tributária municipal: organização e funcionamento do setor de tributos; rotinas administrativas; arquivamento e controle de processos; utilização de sistemas informatizados; deveres e responsabilidades do servidor público.",
+   "prova": "medio"
+  },
+  {
+   "codigo": 38,
+   "nome": "Técnico em Manutenção de Informática",
+   "nivel": "tecnico",
+   "vagas": 2,
+   "vagasTexto": "02 + CR (1 ampla, 1 pessoa negra)",
+   "salario": "R$ 2.000,00",
+   "carga": "40h semanais",
+   "taxa": "R$ 100,00",
+   "requisitos": [
+    "Ensino Médio completo e Curso Técnico em informática."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 16/05/2027 (data provável), das 13h às 16h30. 60 questões com 5 alternativas, 1 ponto cada. Para passar: 15 dos 30 pontos de conhecimentos gerais e 15 dos 30 de específicos, sem zerar nenhuma disciplina. Horário do Amazonas."
+    }
+   ],
+   "area": "administrativo",
+   "profissoes": [
+    "ti"
+   ],
+   "especificos": "Fundamentos de Eletricidade e Segurança Eletroeletrônica. Conceitos básicos: tensão, corrente, potência e frequência. Corrente contínua (CC) e alternada (CA), tensão de pico e média. Riscos elétricos e métodos de prevenção. Aterramento elétrico e eletrostático na proteção de equipamentos. EPIs e cuidados de segurança na manutenção. Equipamentos de Medição e Ferramentas. Uso de multímetros para medição de tensão, corrente e resistência. Teste de componentes: resistores, capacitores, transistores, diodos. Ferramentas básicas: chaves, pinças, extratores, pulseiras antiestáticas. Arquitetura e Componentes. Placas-mãe: formatos, chipsets e soquetes. Processadores: arquiteturas 32 e 64 bits, núcleos e cache. Memórias: RAM (DDR e gerações), ROM e cache. Fontes de alimentação e gabinetes. Placas de expansão e periféricos básicos. Armazenamento de Dados. HDs (IDE, SATA, SCSI, SAS) e SSDs. Configurações RAID: conceitos e aplicações. Unidades ópticas (CD, DVD, Blu-ray) e dispositivos removíveis. Montagem e Manutenção Preventiva. Sequência correta de instalação de componentes. Conectorização de cabos e periféricos. Aplicação de pasta térmica e instalação de refrigeração. Limpeza física interna e verificação de conexões. Diagnóstico e Manutenção Corretiva. Identificação de falhas de hardware. Testes físicos e funcionais com softwares e instrumentos. Substituição e atualização de componentes. Atualização de BIOS/UEFI. Homologação e Documentação. Planos de testes e registro de resultados. Checklist de qualidade antes da entrega. Segurança, Sustentabilidade e Organização. Organização e ergonomia no trabalho. Descarte correto de resíduos eletrônicos. Reaproveitamento de componentes quando possível.",
+   "prova": "tecnico"
+  },
+  {
+   "codigo": 39,
+   "nome": "Técnico em Radiologia",
+   "nivel": "tecnico",
+   "vagas": 1,
+   "vagasTexto": "01 + CR",
+   "salario": "R$ 2.000,00",
+   "carga": "30h semanais",
+   "taxa": "R$ 100,00",
+   "requisitos": [
+    "Ensino Médio Completo, Curso Técnico em Radiologia com Registro no Conselho Competente."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 16/05/2027 (data provável), das 13h às 16h30. 60 questões com 5 alternativas, 1 ponto cada. Para passar: 15 dos 30 pontos de conhecimentos gerais e 15 dos 30 de específicos, sem zerar nenhuma disciplina. Horário do Amazonas."
+    }
+   ],
+   "area": "saude_medio",
+   "profissoes": [
+    "radiologia"
+   ],
+   "especificos": "Fundamentos de radioproteção. Normas de radioproteção: Diretrizes Básicas de Proteção Radiológica CNEN e RDC 330/2019 da ANVISA. Fundamentos de dosimetria e radiobiologia. Efeitos biológicos das radiações ionizantes. Exames radiológicos em contraste, gerais e especiais. Operação de equipamentos em radiologia. Câmara escura: manipulação de filmes, chassis, écrans, processamento manual e automático de filmes. Câmara clara: seleção de exames, identificação, exames gerais e especializados em radiologia. étnicas radiográficas em tomografia computadorizada e em ressonância magnética: bases físicas e tecnológicas aplicadas à tomografia computadorizada e a ressonância magnética; protocolos de exames em tomografia computadorizada e em ressonância magnética. Medicina Nuclear: bases físicas e tecnológicas aplicadas à medicina nuclear; protocolos de exames em medicina nuclear; normas de radioproteção aplicadas à medicina nuclear; contaminações radioativas, fontes não seladas, prevenção e controle. Informática aplicada ao diagnóstico por imagem: processamento de imagens digitais; ajustes para a qualidade no processamento digital de imagens; equipamentos utilizados no processamento de imagens digitais; técnicas de trabalho na produção de imagens digitais; protocolos de operação de equipamentos de aquisição de imagens digitais. Anatomia Humana: nomenclatura e terminologia anatômica; planos de delimitação do corpo e eixos: sistema esquelético, articulações e músculos; sistema neurológico; sistema cardiovascular; sistema linfático; sistema respiratório; sistema gastrointestinal; sistema renal; sistema reprodutor masculino e feminino; sistema endócrino; traumatologia. Princípios gerais de segurança no trabalho: prevenção e causas dos acidentes do trabalho; princípios de ergonomia no trabalho; códigos e símbolos específicos de Saúde e Segurança no Trabalho. Conduta ética dos profissionais da área de saúde.",
+   "prova": "tecnico"
+  },
+  {
+   "codigo": 40,
+   "nome": "Técnico em Saúde Bucal",
+   "nivel": "tecnico",
+   "vagas": 3,
+   "vagasTexto": "03 + CR (2 ampla, 1 pessoa negra)",
+   "salario": "R$ 2.000,00",
+   "carga": "30h semanais",
+   "taxa": "R$ 100,00",
+   "requisitos": [
+    "Ensino Médio Completo, Curso Técnico em higiene dental com Registro no Conselho Regional de Odontologia - CRO."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 16/05/2027 (data provável), das 13h às 16h30. 60 questões com 5 alternativas, 1 ponto cada. Para passar: 15 dos 30 pontos de conhecimentos gerais e 15 dos 30 de específicos, sem zerar nenhuma disciplina. Horário do Amazonas."
+    }
+   ],
+   "area": "saude_medio",
+   "profissoes": [
+    "saude_bucal"
+   ],
+   "especificos": "Políticas Nacionais Relacionadas à Saúde Bucal: Programa Brasil Sorridente e outras políticas voltadas à saúde bucal no SUS. Saúde Bucal na Atenção Primária: Princípios da Saúde Bucal Coletiva: Promoção de saúde bucal, prevenção de doenças e organização dos serviços odontológicos no âmbito da APS. Ações de Saúde Bucal no PSF: Planejamento e execução de ações voltadas à promoção, prevenção e recuperação da saúde bucal. Educação em Saúde Bucal: Estratégias educativas para diferentes públicos (crianças, adultos, idosos, gestantes). Diagnóstico Epidemiológico em Saúde Bucal: Métodos e ferramentas para o levantamento das condições de saúde bucal da população assistida. Atendimento Odontológico na Estratégia Saúde da Família: Protocolo de Atendimento Odontológico no PSF: Acolhimento, triagem, atendimento e acompanhamento dos usuários. Abordagem Integral do Paciente: Integração do cuidado odontológico com outras áreas da saúde, considerando o paciente de forma holística. Planejamento e Intervenções Clínicas: Avaliação de risco, planejamento individualizado e execução de tratamentos odontológicos na atenção primária. Odontologia para Grupos Prioritários: Atendimento a crianças, gestantes, idosos e pacientes com necessidades especiais. Prevenção e Promoção de Saúde Bucal: Promoção de Saúde Bucal na Comunidade: Programas e ações de prevenção em saúde bucal voltados para a comunidade, com ênfase no uso de flúor, selantes e orientação de higiene bucal.",
+   "prova": "tecnico"
+  },
+  {
+   "codigo": 41,
+   "nome": "Técnico em Segurança do Trabalho",
+   "nivel": "tecnico",
+   "vagas": 1,
+   "vagasTexto": "01 + CR",
+   "salario": "R$ 2.000,00",
+   "carga": "40h semanais",
+   "taxa": "R$ 100,00",
+   "requisitos": [
+    "Ensino Médio Completo, Curso Técnico de Segurança no Trabalho."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 16/05/2027 (data provável), das 13h às 16h30. 60 questões com 5 alternativas, 1 ponto cada. Para passar: 15 dos 30 pontos de conhecimentos gerais e 15 dos 30 de específicos, sem zerar nenhuma disciplina. Horário do Amazonas."
+    }
+   ],
+   "area": "administrativo",
+   "profissoes": [
+    "engenharia_civil"
+   ],
+   "especificos": "Segurança Aplicada ao Trabalho: Histórico da Segurança do Trabalho. Efeitos do acidente de trabalho: trabalhador, família e empresa. Causas do acidente de trabalho. Comunicação e registro de acidentes. Saneamento do Meio Ambiente: aspectos legais; esgotos. Efluentes líquidos industriais. Resíduos: composição, acondicionamento e coleta, destinação final. Primeiros Socorros e Doenças Ocupacionais: temperatura, pulso e respiração; desmaios; envenenamento; queimadura; fraturas; hemorragias; respiração artificial e massagem cardíaca. Doenças profissionais. Lesão por Esforço Repetitivo. Transporte de acidentados. Ergonomia. Fadiga; iluminação, cores e clima. Prevenção e Controle de Perdas: observação planejada do trabalho. Análise de riscos; análise Preliminar de Riscos; Análise de Modos Falhas. Máquinas, Equipamentos e Materiais: equipamentos e dispositivos elétricos; equipamentos de guindar e transportar; ferramentas manuais e motorizadas; compressores e equipamentos pneumáticos. Equipamentos de Proteção Individual (EPI) e Coletiva. Tanques, silos e tubulações. Obras de construção, demolição e reforma. Tecnologia e Prevenção de Incêndios: princípios básicos do fogo; extintores de incêndio; hidrantes; equipamentos e sistemas de proteção contra incêndio. Higiene do Trabalho: conceituação, classificação e riscos, agentes físicos, químicos e biológicos. Ruído e vibrações. Conforto térmico; ventilação aplicada à Engenharia de Segurança do Trabalho. Radiações ionizantes e não ionizantes. Contaminantes químicos: sólidos, líquidos e gasosos. Iluminação. Legislação.",
+   "prova": "tecnico"
+  },
+  {
+   "codigo": 42,
+   "nome": "Tecnólogo em Agroecologia",
+   "nivel": "superior",
+   "vagas": 1,
+   "vagasTexto": "01 + CR",
+   "salario": "R$ 2.000,00",
+   "carga": "40h semanais",
+   "taxa": "R$ 130,00",
+   "requisitos": [
+    "Curso Superior em Tecnologia em Agroecologia e Registro no Conselho Competente."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 16/05/2027 (data provável), das 13h às 17h. 70 questões com 5 alternativas, 1 ponto cada. Para passar: 20 dos 40 pontos de conhecimentos gerais e 15 dos 30 de específicos, sem zerar nenhuma disciplina. Horário do Amazonas."
+    },
+    {
+     "nome": "Avaliação de títulos",
+     "carater": "classificatório",
+     "detalhe": "Até 6 pontos: doutorado 3, mestrado 2 e pós-graduação 1. Envio pela internet, em data de edital próprio."
+    }
+   ],
+   "area": "administrativo",
+   "profissoes": [
+    "agronomia"
+   ],
+   "especificos": "Fundamentos de Agroecologia: princípios da agroecologia; sistemas agroecológicos de produção; sustentabilidade econômica, ambiental, social e cultural; transição agroecológica; agrobiodiversidade; integração entre produção vegetal, animal e recursos naturais. Manejo ecológico de sistemas produtivos: horticultura, fruticultura e silvicultura em bases agroecológicas; adubação orgânica; compostagem; adubação verde; rotação e consorciação de culturas; controle biológico e manejo ecológico de pragas, doenças e plantas espontâneas; sistemas agroflorestais. Recursos naturais: conservação e manejo do solo; fertilidade e recuperação de áreas degradadas; conservação da água; proteção de nascentes; manejo da fauna e flora; legislação ambiental aplicada ao meio rural; uso sustentável dos recursos naturais. Produção e certificação: normas e princípios da produção orgânica; sistemas participativos de garantia; certificação de produtos agroecológicos; rastreabilidade; qualidade e segurança alimentar. Gestão e comercialização: planejamento e gestão da produção agroecológica; cooperativismo e associativismo; organização de cadeias curtas de comercialização; mercados institucionais; agregação de valor; processamento artesanal de produtos agropecuários. Extensão rural e metodologias participativas: diagnóstico rural participativo; organização social e produtiva; assistência técnica; elaboração e acompanhamento de projetos; políticas públicas voltadas à agricultura familiar e ao desenvolvimento rural sustentável. Pesquisa e monitoramento: elaboração de projetos; coleta e análise de dados; monitoramento de sistemas produtivos; indicadores de sustentabilidade; elaboração de relatórios técnicos e pareceres.",
+   "prova": "superior"
+  },
+  {
+   "codigo": 43,
+   "nome": "Terapeuta Ocupacional",
+   "nivel": "superior",
+   "vagas": 1,
+   "vagasTexto": "01 + CR",
+   "salario": "R$ 2.400,00",
+   "carga": "30h semanais",
+   "taxa": "R$ 130,00",
+   "requisitos": [
+    "Curso Superior Completo em Terapia Ocupacional, com Registro no Conselho Competente."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 16/05/2027 (data provável), das 13h às 17h. 70 questões com 5 alternativas, 1 ponto cada. Para passar: 20 dos 40 pontos de conhecimentos gerais e 15 dos 30 de específicos, sem zerar nenhuma disciplina. Horário do Amazonas."
+    },
+    {
+     "nome": "Avaliação de títulos",
+     "carater": "classificatório",
+     "detalhe": "Até 6 pontos: doutorado 3, mestrado 2 e pós-graduação 1. Envio pela internet, em data de edital próprio."
+    }
+   ],
+   "area": "saude_superior",
+   "profissoes": [
+    "terapia_ocupacional"
+   ],
+   "especificos": "Processos de enfrentamento da condição de adoecimento e hospitalização. Processos de avaliação em Terapia Ocupacional (condições físicas, psíquica e social). Práticas, métodos e técnicas de Terapia Ocupacional em contexto hospitalar e afins. Desenvolvimento neuropsicomotor de bebês e crianças. Desenvolvimento humano. Relações de apego entre mães e bebês prematuros e filhos. Processos de apoio emocional para paciente e família/cuidador. Adesão ao tratamento e adaptação. Recursos de comunicação complementar ou alternativa e tecnologia assistiva. Orientação familiar/cuidador quanto aos cuidados com o paciente. Terapia Ocupacional para pacientes e familiares em situações de perda e luto. Atividades de vida diária e atividades de vida prática e adaptações no contexto hospitalar. Órteses e adaptações. Aspectos psicossociais e espirituais nos cuidados ao paciente hospitalizado. Criação, promoção e estabelecimento de espaços lúdicos (brinquedotecas – legislação). Ambiência (diferentes ciclos). Cotidiano e Hospital. Papéis sócio-ocupacionais do indivíduo. Alívio da dor e sintomas desconfortáveis, conservação de energia. Cuidados Paliativos e Terapia Ocupacional. Terapia Ocupacional no cuidado do paciente crítico. Terapia Ocupacional no cuidado do paciente crônico em agudização. Terapia Ocupacional com pacientes em crise. Terapia Ocupacional Aplicada à Neonatologia e Pediatria. Terapia Ocupacional Aplicada à Saúde Mental. Código de Ética e Deontologia da Terapia Ocupacional.",
+   "prova": "superior"
+  },
+  {
+   "codigo": 44,
+   "nome": "Vigia",
+   "nivel": "fundamental",
+   "vagas": 20,
+   "vagasTexto": "20 + CR (10 ampla, 4 PcD, 5 pessoas negras, 1 indígena)",
+   "salario": "R$ 1.621,00",
+   "carga": "40h semanais",
+   "taxa": "R$ 70,00",
+   "requisitos": [
+    "Ensino Fundamental Completo, Curso de Formação de Vigilantes devidamente credenciado.",
+    "Lotação: zona rural e zona urbana."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 16/05/2027 (data provável), das 13h às 16h. 50 questões com 5 alternativas, 1 ponto cada. Para passar: 20 dos 40 pontos de conhecimentos gerais e 5 dos 10 de específicos, sem zerar nenhuma disciplina. Horário do Amazonas."
+    }
+   ],
+   "area": "operacional",
+   "profissoes": [
+    "vigia"
+   ],
+   "especificos": "Noções de vigilância patrimonial: princípios e finalidades da segurança patrimonial; prevenção de perdas e danos; proteção de bens públicos; postura e conduta profissional; ética do vigilante; responsabilidade funcional. Legislação aplicada à atividade de vigilância: direitos e deveres do vigilante; noções sobre segurança privada e exercício da profissão, conforme a Lei 14.967/2024; crimes contra o patrimônio previstos no Código Penal (noções básicas). Controle de acesso: identificação de pessoas; registro e controle de entrada e saída de visitantes, servidores e veículos; orientação ao público; encaminhamento aos setores competentes; procedimentos para situações suspeitas. Rondas e inspeções: técnicas de ronda; inspeção de dependências; prevenção e identificação de riscos; verificação de portas, janelas, portões e sistemas de iluminação; registro de ocorrências. Prevenção e combate a incêndios: noções básicas de prevenção; classes de incêndio; tipos de extintores e formas de utilização; procedimentos em situações de emergência; abandono de área. Noções de primeiros socorros: atendimento inicial em casos de mal súbito, quedas e outras ocorrências até a chegada de socorro especializado. Segurança no trabalho: prevenção de acidentes; uso de equipamentos de proteção individual; cuidados com instalações elétricas e hidráulicas; noções de manutenção simples no local de trabalho. Comunicação e atendimento ao público: comunicação clara e objetiva; elaboração de relatórios simples de ocorrência; trabalho em equipe; postura profissional no serviço público.",
+   "prova": "fundamental"
+  },
+  {
+   "codigo": 45,
+   "nome": "Zootecnista",
+   "nivel": "superior",
+   "vagas": 1,
+   "vagasTexto": "01 + CR",
+   "salario": "R$ 2.400,00",
+   "carga": "40h semanais",
+   "taxa": "R$ 130,00",
+   "requisitos": [
+    "Curso Superior completo em Zootecnia."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 16/05/2027 (data provável), das 13h às 17h. 70 questões com 5 alternativas, 1 ponto cada. Para passar: 20 dos 40 pontos de conhecimentos gerais e 15 dos 30 de específicos, sem zerar nenhuma disciplina. Horário do Amazonas."
+    },
+    {
+     "nome": "Avaliação de títulos",
+     "carater": "classificatório",
+     "detalhe": "Até 6 pontos: doutorado 3, mestrado 2 e pós-graduação 1. Envio pela internet, em data de edital próprio."
+    }
+   ],
+   "area": "saude_superior",
+   "profissoes": [
+    "veterinaria"
+   ],
+   "especificos": "Fundamentos de Zootecnia: princípios de produção animal; sistemas de criação; bem-estar animal; melhoramento genético; manejo reprodutivo e sanitário; ambiência e instalações zootécnicas; manejo de pastagens. Nutrição e alimentação animal: exigências nutricionais das principais espécies; formulação básica de rações; alimentos volumosos e concentrados; conservação de forragens; suplementação mineral. Produção animal: bovinocultura de corte e leite; suinocultura; avicultura; ovinocultura e caprinocultura; planejamento da produção; indicadores zootécnicos; qualidade de produtos de origem animal. Biotecnologia e reprodução animal: inseminação artificial; melhoramento genético; técnicas reprodutivas aplicadas à produção. Gestão e economia rural: noções de administração rural; custos de produção; comercialização agropecuária; cadeias produtivas. Extensão rural: elaboração e execução de projetos; assistência técnica; transferência de tecnologia ao produtor. Sustentabilidade e legislação: conservação ambiental; uso sustentável dos recursos naturais; noções de licenciamento ambiental; elaboração de laudos, pareceres e atestados técnicos; ética e legislação profissional. Metodologia científica: noções de pesquisa, coleta e análise de dados e elaboração de relatórios técnicos.",
+   "prova": "superior"
+  }
+ ],
+ "comuns": {
+  "superior": {
+   "Língua Portuguesa": "Interpretação e Compreensão de texto. Organização estrutural dos textos. Marcas de textualidade: coesão, coerência e intertextualidade. Modos de organização discursiva: descrição, narração, exposição, argumentação e injunção; características específicas de cada modo. Tipos textuais, características específicas de cada tipo. Textos literários e não literários. Tipologia da frase portuguesa. Estrutura da frase portuguesa: operações de deslocamento, substituição, modificação e correção. Problemas estruturais das frases. Norma culta. Pontuação e sinais gráficos. Organização sintática das frases: termos e orações. Ordem direta e inversa. Tipos de discurso. Registros de linguagem. Funções da linguagem. Elementos dos atos de comunicação. Estrutura e formação de palavras. Formas de abreviação. Classes de palavras, aspectos morfológicos, sintáticos, semânticos e textuais de substantivos, adjetivos, artigos, numerais, pronomes, verbos, advérbios, conjunções e interjeições, modalizadores. Semântica: sentido próprio e figurado; antônimos, sinônimos, parônimos e hiperônimos. Polissemia e ambiguidade. Os dicionários: tipos, organização de verbetes. Vocabulário: neologismos, arcaísmos, estrangeirismos, latinismos. Ortografia e acentuação gráfica, crase.",
+   "Raciocínio Lógico e Matemático": "Proposições, valor-verdade, negação, conjunção, disjunção, implicação, equivalência, proposições compostas; Equivalências lógicas; Problemas de raciocínio: deduzir informações de relações arbitrárias entre objetos, lugares, pessoas e/ou eventos fictícios dados; Diagramas lógicos, tabelas e gráficos; Conjuntos e suas operações; Números naturais, inteiros, racionais, reais e suas operações; Representação na reta; Unidades de medida: distância, massa e tempo; Representação de pontos no plano cartesiano; Álgebra básica: equações, sistemas e problemas do primeiro grau; Porcentagem e proporcionalidade direta e inversa; Sequências, reconhecimento de padrões, progressões aritmética e geométrica; Juros; Geometria básica: distâncias e ângulos, polígonos, circunferência, perímetro e área; Semelhança e relações métricas no triângulo retângulo; Medidas de comprimento, área, volume; Princípios de contagem e noção de probabilidade.",
+   "Noções de Informática": "Arquivos digitais: documentos, planilhas, imagens, sons, vídeos; principais padrões e características; Arquivos PDF; Sistema operacional 10 ou superior: manipulação de janelas, programas e arquivos; telas de controle e menus típicos; mecanismos de ajuda; mecanismos de busca; Editores de texto: formatação, configuração de páginas, impressão, títulos, fontes, tabelas, corretores ortográficos, manipulação de figuras, cabeçalhos, rodapés, anotações e outras funcionalidades de formatação; Comandos de localização e substituição; Manipulação de arquivos: leitura e gravação; controle de alterações; uso de senhas para proteção; formatos para gravação; inserção de objetos; macros; impressão; criação e manipulação de formulários; integração com planilhas; MS Word 2010 BR ou superior; Planilhas: criação, manipulação de dados, fórmulas, cópia e recorte de dados, formatação de dados e outras funcionalidades para operação; manipulação de arquivos: leitura e gravação; integração com outras planilhas; filtros; ordenação; macros; controle de exibição; recursos para impressão; importação e exportação de dados; controle de alterações; proteção de dados e planilhas; MS Excel 2010 BR ou superior; MS Power Point 2010 BR interface básica. 8. Internet: conceitos gerais e funcionamento; endereçamento de recursos; navegação segura: cuidados no uso da Internet; ameaças; uso de senhas e criptografia; tokens e outros dispositivos de segurança; senhas fracas e fortes; navegadores (browsers) e suas principais funções; sites e links; buscas; transferência de arquivos e dados: upload, download, banda, velocidades de transmissão.",
+   "História, Geografia e Legislação do Município de Parintins": "História de Parintins: Povos originários na Amazônia e no Baixo Amazonas: etnias, organização social, línguas e cosmologias; intercâmbios culturais e resistências. Povoamento e colonização da região: missões religiosas, frentes extrativistas, navegação fluvial, relações entre indígenas, colonos e Estado. Formação social local e criação do município: constituição do povoado, marcos da emancipação político-administrativa, evolução político-administrativa e institucional. Ciclos econômicos de Parintins: borracha, juta e malva, pecuária, extrativismo, comércio e serviços; reestruturações produtivas e efeitos demográficos. Formação e diversidade cultural do município: religiosidades, saberes tradicionais, artesanato, culinária, toadas e grafismos. Festival Folclórico de Parintins: origem, história e transformações; bois-bumbás Garantido e Caprichoso; patrimônio imaterial, economia criativa, turismo e impactos socioculturais. Patrimônio histórico e cultural: acervos, espaços e práticas; políticas de preservação e salvaguarda. Aspectos demográficos e socioeconômicos: crescimento populacional, migrações internas/ribeirinhas, escolarização, trabalho e renda; indicadores sociais locais. História ambiental e territorial: cheias e estiagens, várzeas e terra firme; mudanças no uso do solo e conflitos socioambientais. Geografia de Parintins: Localização geográfica: posição no Estado do Amazonas e no Brasil; inserção no Médio/baixo Amazonas. Limites territoriais e organização do território: Ilha Tupinambarana e arquipélago; áreas urbanas e rurais; comunidades ribeirinhas. Relevo e unidades ambientais locais (várzea e terra firme). Clima equatorial úmido: regime de chuvas, sazonalidade das águas. Vegetação (floresta ombrófila e formações associadas); solos e dinâmica de inundação. Hidrografia: Rio Amazonas e cursos associados; papel da bacia na circulação, economia e cultura. Recursos naturais e uso do solo: agropecuária, pesca e aquicultura, extrativismo vegetal; áreas de preservação e APPs de várzea. Organização do espaço urbano: expansão urbana, bairros, centralidades, equipamentos públicos, habitação e serviços. Atividades econômicas: setor público, comércio e serviços, turismo e eventos; cadeias ligadas ao Festival (indústrias criativas, artes visuais, cenografia). Infraestrutura e transportes: logística fluvial, porto/terminais; conexões aeroviárias e rodofluviais; desafios de mobilidade. Aspectos ambientais e socioambientais: erosão de barrancos, resíduos sólidos e saneamento; riscos e resiliência a desastres (cheias/estiagens); educação ambiental. População e indicadores sociais: distribuição espacial, estrutura etária, escolarização, saúde e trabalho; dinâmicas territoriais recentes. Legislação do Município de Parintins: 1) Constituição da República Federativa do Brasil de 1988. 2) Lei nº 9.394/1996 – Lei de Diretrizes e Bases da Educação Nacional (LDB). 3) Estatuto da Criança e do Adolescente – ECA (Lei nº 8.069/1990). 4) Base Nacional Curricular – BNCC. 5) Educação Inclusiva: Lei Brasileira de Inclusão da Pessoa com Deficiência (Lei nº 13.146/2015); Política Nacional de Educação Especial; Atendimento Educacional Especializado (AEE); Educação Inclusiva e acessibilidade. 6) Referencial Curricular Amazonense – RCA. 7) Lei Orgânica do Município de Parintins (Organização político-administrativa; Competências do Município; Educação; Cultura; Administração Pública; Servidores Públicos Municipais). 8) Educação Escolar Indígena: Diretrizes Curriculares Nacionais; Educação intercultural; Valorização das línguas e culturas indígenas. 9) Lei nº 885/2023 – PGMP: Reestruturação do Plano de Carreira, Cargos e Remuneração dos profissionais da educação básica da Prefeitura Municipal de Parintins."
+  },
+  "medio": {
+   "Língua Portuguesa": "Interpretação de textos argumentativos, com destaque para métodos de raciocínio e tipologia argumentativa; Processos de construção textual; A progressão textual; As marcas de textualidade: a coesão, a coerência e a intertextualidade; Reescritura de frases em busca da melhor expressão escrita; Domínio vocabular e sua importância na construção do sentido do texto; A presença dos estrangeirismos em nosso léxico; Os diversos usos das várias classes de palavras; A organização sintática e o emprego dos sinais de pontuação; A variação linguística e sua adequação às diversas situações comunicativas; A linguagem denotativa e a conotativa; A nova ortografia.",
+   "Raciocínio Lógico e Matemático": "Proposições, valor-verdade, negação, conjunção, disjunção, implicação, equivalência, proposições compostas; Equivalências lógicas; Problemas de raciocínio: deduzir informações de relações arbitrárias entre objetos, lugares, pessoas e/ou eventos fictícios dados; Diagramas lógicos, tabelas e gráficos; Conjuntos e suas operações; Números naturais, inteiros, racionais, reais e suas operações; Representação na reta; Unidades de medida: distância, massa e tempo; Representação de pontos no plano cartesiano; Álgebra básica: equações, sistemas e problemas do primeiro grau; Porcentagem e proporcionalidade direta e inversa; Sequências, reconhecimento de padrões, progressões aritmética e geométrica; Juros; Geometria básica: distâncias e ângulos, polígonos, circunferência, perímetro e área; Semelhança e relações métricas no triângulo retângulo; Medidas de comprimento, área e volume; Princípios de contagem e noção de probabilidade.",
+   "Noções de Informática": "Arquivos digitais: documentos, planilhas, imagens, sons, vídeos; principais padrões e características; Arquivos PDF; Sistema operacional Windows 10 ou superior: manipulação de janelas, programas e arquivos; telas de controle e menus típicos; mecanismos de ajuda; mecanismos de busca; Editores de texto: formatação, configuração de páginas, impressão, títulos, fontes, tabelas, corretores ortográficos, manipulação de figuras, cabeçalhos, rodapés, anotações e outras funcionalidades de formatação; Comandos de localização e substituição; Manipulação de arquivos: leitura e gravação; controle de alterações; uso de senhas para proteção; formatos para gravação; inserção de objetos; macros; impressão; criação e manipulação de formulários; integração com planilhas; MS Word 2010 BR ou superior; Planilhas: criação, manipulação de dados, fórmulas, cópia e recorte de dados, formatação de dados e outras funcionalidades para operação; manipulação de arquivos: leitura e gravação; integração com outras planilhas; filtros; ordenação; macros; controle de exibição; recursos para impressão; importação e exportação de dados; controle de alterações; proteção de dados e planilhas; MS Excel 2010 BR ou superior; MS Power Point 2010 BR interface básica. Internet: conceitos gerais e funcionamento; endereçamento de recursos; navegação segura: cuidados no uso da Internet; ameaças; uso de senhas e criptografia; tokens e outros dispositivos de segurança; senhas fracas e fortes; navegadores (browsers) e suas principais funções; sites e links; buscas; transferência de arquivos e dados: upload, download, banda, velocidades de transmissão.",
+   "História, Geografia e Legislação do Município de Parintins": "História de Parintins: Povos originários na Amazônia e no Baixo Amazonas: etnias, organização social, línguas e cosmologias; intercâmbios culturais e resistências. Povoamento e colonização da região: missões religiosas, frentes extrativistas, navegação fluvial, relações entre indígenas, colonos e Estado. Formação social local e criação do município: constituição do povoado, marcos da emancipação político-administrativa, evolução político-administrativa e institucional. Ciclos econômicos de Parintins: borracha, juta e malva, pecuária, extrativismo, comércio e serviços; reestruturações produtivas e efeitos demográficos. Formação e diversidade cultural do município: religiosidades, saberes tradicionais, artesanato, culinária, toadas e grafismos. Festival Folclórico de Parintins: origem, história e transformações; bois-bumbás Garantido e Caprichoso; patrimônio imaterial, economia criativa, turismo e impactos socioculturais. Patrimônio histórico e cultural: acervos, espaços e práticas; políticas de preservação e salvaguarda. Aspectos demográficos e socioeconômicos: crescimento populacional, migrações internas/ribeirinhas, escolarização, trabalho e renda; indicadores sociais locais. História ambiental e territorial: cheias e estiagens, várzeas e terra firme; mudanças no uso do solo e conflitos socioambientais. Geografia de Parintins: Localização geográfica: posição no Estado do Amazonas e no Brasil; inserção no Médio/baixo Amazonas. Limites territoriais e organização do território: Ilha Tupinambarana e arquipélago; áreas urbanas e rurais; comunidades ribeirinhas. Relevo e unidades ambientais locais (várzea e terra firme). Clima equatorial úmido: regime de chuvas, sazonalidade das águas. Vegetação (floresta ombrófila e formações associadas); solos e dinâmica de inundação. Hidrografia: Rio Amazonas e cursos associados; papel da bacia na circulação, economia e cultura. Recursos naturais e uso do solo: agropecuária, pesca e aquicultura, extrativismo vegetal; áreas de preservação e APPs de várzea. Organização do espaço urbano: expansão urbana, bairros, centralidades, equipamentos públicos, habitação e serviços. Atividades econômicas: setor público, comércio e serviços, turismo e eventos; cadeias ligadas ao Festival (indústrias criativas, artes visuais, cenografia). Infraestrutura e transportes: logística fluvial, porto/terminais; conexões aeroviárias e rodofluviais; desafios de mobilidade. Aspectos ambientais e socioambientais: erosão de barrancos, resíduos sólidos e saneamento; riscos e resiliência a desastres (cheias/estiagens); educação ambiental. População e indicadores sociais: distribuição espacial, estrutura etária, escolarização, saúde e trabalho; dinâmicas territoriais recentes. Legislação do Município de Parintins: 1) Constituição da República Federativa do Brasil de 1988. 2) Lei nº 9.394/1996 – Lei de Diretrizes e Bases da Educação Nacional (LDB). 3) Estatuto da Criança e do Adolescente – ECA (Lei nº 8.069/1990). 4) Base Nacional Curricular – BNCC. 5) Educação Inclusiva: Lei Brasileira de Inclusão da Pessoa com Deficiência (Lei nº 13.146/2015); Política Nacional de Educação Especial; Atendimento Educacional Especializado (AEE); Educação Inclusiva e acessibilidade. 6) Referencial Curricular Amazonense – RCA. 7) Lei Orgânica do Município de Parintins (Organização político-administrativa; Competências do Município; Educação; Cultura; Administração Pública; Servidores Públicos Municipais). 8) Educação Escolar Indígena: Diretrizes Curriculares Nacionais; Educação intercultural; Valorização das línguas e culturas indígenas. 9) Lei nº 885/2023 – PGMP: Reestruturação do Plano de Carreira, Cargos e Remuneração dos profissionais da educação básica da Prefeitura Municipal de Parintins."
+  },
+  "fundamental": {
+   "Língua Portuguesa": "Interpretação de Texto. Compreensão de textos verbais e não verbais. Identificação da ideia principal e das ideias secundárias. Localização de informações explícitas no texto. Inferência de informações implícitas. Finalidade e gênero do texto. Vocabulário contextualizado. Ortografia Oficial. Escrita correta das palavras. Uso de letras com grafia semelhante (s/ss/ç/sc; g/j; x/ch; z/s). Emprego do hífen (noções básicas). Acentuação Gráfica. Regras gerais de acentuação. Oxítonas, paroxítonas e proparoxítonas. Uso do acento indicativo de crase (noções básicas). Classes de Palavras. Substantivo (gênero, número e grau). Adjetivo. Artigo. Pronome (pessoal, possessivo e demonstrativo). Verbo (tempos verbais mais usuais). Advérbio. Preposição e conjunção (noções básicas). Concordância. Concordância nominal (regras básicas). Concordância verbal (casos simples). Pontuação. Emprego do ponto final. Vírgula em enumeração. Vírgula entre sujeito e predicado (noções). Dois-pontos. Ponto de interrogação e exclamação. Frase, Oração e Período. Identificação de frase. Noção de oração. Período simples. 8. Sinônimos, Antônimos e Sentido das Palavras. Relação de sentido entre palavras. Uso adequado no contexto.",
+   "Matemática": "Números inteiros e decimais. Operações de adição, subtração, multiplicação e divisão. Conceito de fração. Conjuntos e suas operações. Álgebra básica. Medidas de comprimento, massa, área, volume e tempo. Geometria básica: polígonos, ângulos perímetro e área. Princípios simples de contagem. Problemas de raciocínio envolvendo situações do cotidiano.",
+   "Conhecimentos Gerais e Atualidades": "Fatos atuais do Município de Parintins: acontecimentos recentes nas áreas social, econômica, política e cultural; programas e ações do governo municipal; serviços públicos essenciais (saúde, educação, transporte, segurança e assistência social); datas comemorativas e eventos importantes; problemas e desafios enfrentados pela comunidade local. Noções de cidadania: significado de ser cidadão; participação da população na comunidade; respeito às leis; convivência social; importância do voto; direitos humanos básicos; igualdade e respeito às diferenças. Direitos e deveres do cidadão: direito à saúde, educação, moradia, trabalho e segurança; dever de respeitar as leis, pagar tributos, preservar espaços públicos e agir com responsabilidade no convívio social; importância da documentação pessoal. Acontecimentos sociais, culturais e econômicos: manifestações culturais locais e nacionais; festas populares; tradições regionais; principais atividades econômicas da região; geração de emprego e renda; comércio e prestação de serviços. Meio ambiente e sustentabilidade: preservação da natureza; uso consciente da água e da energia; coleta seletiva; descarte correto do lixo; prevenção de queimadas e poluição; importância das áreas verdes e dos recursos naturais. Preservação do patrimônio público: cuidados com prédios, praças, escolas, postos de saúde e demais bens públicos; combate ao vandalismo; responsabilidade coletiva na conservação dos espaços públicos; uso adequado dos serviços oferecidos à população."
+  },
+  "fundamental_incompleto": {
+   "Língua Portuguesa": "Interpretação e compreensão de texto. Ortografia e acentuação gráfica. A estruturação da frase em língua portuguesa: aspectos morfológicos (estudo da palavra), sintáticos (organização da frase) e semânticos (significado das palavras). Emprego das diversas classes de palavras.",
+   "Matemática": "Conjuntos: vazio e unitário. Números naturais: operações de adição, subtração, multiplicação e divisão. Números pares e números ímpares. Unidades de medidas: comprimento, superfície, volume e massa. Sentenças matemáticas. Sistema monetário brasileiro. Sistema de numeração decimal. Múltiplos e divisores. Problemas e cálculos de raciocínio lógico. Sucessor e antecessor (até 1000). Resolução e interpretação de problemas envolvendo todas as operações. Números decimais e porcentagem.",
+   "Conhecimentos Gerais e Atualidades": "Atualidades e Conhecimentos sobre o Município de Parintins: Fatos recentes do município nas áreas social, econômica, cultural e administrativa. Serviços públicos essenciais. Datas comemorativas, eventos e manifestações culturais. Noções de Cidadania: Direitos e deveres do cidadão. Respeito às leis, à diversidade e à convivência social. Importância da participação comunitária, do voto e da documentação pessoal. Meio Ambiente: Preservação ambiental. Uso consciente da água e da energia. Descarte correto do lixo e conservação dos recursos naturais. Patrimônio Público: Conservação de prédios, escolas, praças e demais bens públicos. Uso adequado dos serviços públicos e responsabilidade na preservação do patrimônio coletivo."
+  },
+  "tecnico": {
+   "Língua Portuguesa": "Interpretação de textos argumentativos, com destaque para métodos de raciocínio e tipologia argumentativa; Processos de construção textual; A progressão textual; As marcas de textualidade: a coesão, a coerência e a intertextualidade; Reescritura de frases em busca da melhor expressão escrita; Domínio vocabular e sua importância na construção do sentido do texto; A presença dos estrangeirismos em nosso léxico; Os diversos usos das várias classes de palavras; A organização sintática e o emprego dos sinais de pontuação; A variação linguística e sua adequação às diversas situações comunicativas; A linguagem denotativa e a conotativa; A nova ortografia.",
+   "Raciocínio Lógico e Matemático": "Proposições, valor-verdade, negação, conjunção, disjunção, implicação, equivalência, proposições compostas; Equivalências lógicas; Problemas de raciocínio: deduzir informações de relações arbitrárias entre objetos, lugares, pessoas e/ou eventos fictícios dados; Diagramas lógicos, tabelas e gráficos; Conjuntos e suas operações; Números naturais, inteiros, racionais, reais e suas operações; Representação na reta; Unidades de medida: distância, massa e tempo; Representação de pontos no plano cartesiano; Álgebra básica: equações, sistemas e problemas do primeiro grau; Porcentagem e proporcionalidade direta e inversa; Sequências, reconhecimento de padrões, progressões aritmética e geométrica; Juros; Geometria básica: distâncias e ângulos, polígonos, circunferência, perímetro e área; Semelhança e relações métricas no triângulo retângulo; Medidas de comprimento, área e volume; Princípios de contagem e noção de probabilidade.",
+   "Noções de Informática": "Arquivos digitais: documentos, planilhas, imagens, sons, vídeos; principais padrões e características; Arquivos PDF; Sistema operacional Windows 10 ou superior: manipulação de janelas, programas e arquivos; telas de controle e menus típicos; mecanismos de ajuda; mecanismos de busca; Editores de texto: formatação, configuração de páginas, impressão, títulos, fontes, tabelas, corretores ortográficos, manipulação de figuras, cabeçalhos, rodapés, anotações e outras funcionalidades de formatação; Comandos de localização e substituição; Manipulação de arquivos: leitura e gravação; controle de alterações; uso de senhas para proteção; formatos para gravação; inserção de objetos; macros; impressão; criação e manipulação de formulários; integração com planilhas; MS Word 2010 BR ou superior; Planilhas: criação, manipulação de dados, fórmulas, cópia e recorte de dados, formatação de dados e outras funcionalidades para operação; manipulação de arquivos: leitura e gravação; integração com outras planilhas; filtros; ordenação; macros; controle de exibição; recursos para impressão; importação e exportação de dados; controle de alterações; proteção de dados e planilhas; MS Excel 2010 BR ou superior; MS Power Point 2010 BR interface básica. Internet: conceitos gerais e funcionamento; endereçamento de recursos; navegação segura: cuidados no uso da Internet; ameaças; uso de senhas e criptografia; tokens e outros dispositivos de segurança; senhas fracas e fortes; navegadores (browsers) e suas principais funções; sites e links; buscas; transferência de arquivos e dados: upload, download, banda, velocidades de transmissão.",
+   "História, Geografia e Legislação do Município de Parintins": "História de Parintins: Povos originários na Amazônia e no Baixo Amazonas: etnias, organização social, línguas e cosmologias; intercâmbios culturais e resistências. Povoamento e colonização da região: missões religiosas, frentes extrativistas, navegação fluvial, relações entre indígenas, colonos e Estado. Formação social local e criação do município: constituição do povoado, marcos da emancipação político-administrativa, evolução político-administrativa e institucional. Ciclos econômicos de Parintins: borracha, juta e malva, pecuária, extrativismo, comércio e serviços; reestruturações produtivas e efeitos demográficos. Formação e diversidade cultural do município: religiosidades, saberes tradicionais, artesanato, culinária, toadas e grafismos. Festival Folclórico de Parintins: origem, história e transformações; bois-bumbás Garantido e Caprichoso; patrimônio imaterial, economia criativa, turismo e impactos socioculturais. Patrimônio histórico e cultural: acervos, espaços e práticas; políticas de preservação e salvaguarda. Aspectos demográficos e socioeconômicos: crescimento populacional, migrações internas/ribeirinhas, escolarização, trabalho e renda; indicadores sociais locais. História ambiental e territorial: cheias e estiagens, várzeas e terra firme; mudanças no uso do solo e conflitos socioambientais. Geografia de Parintins: Localização geográfica: posição no Estado do Amazonas e no Brasil; inserção no Médio/baixo Amazonas. Limites territoriais e organização do território: Ilha Tupinambarana e arquipélago; áreas urbanas e rurais; comunidades ribeirinhas. Relevo e unidades ambientais locais (várzea e terra firme). Clima equatorial úmido: regime de chuvas, sazonalidade das águas. Vegetação (floresta ombrófila e formações associadas); solos e dinâmica de inundação. Hidrografia: Rio Amazonas e cursos associados; papel da bacia na circulação, economia e cultura. Recursos naturais e uso do solo: agropecuária, pesca e aquicultura, extrativismo vegetal; áreas de preservação e APPs de várzea. Organização do espaço urbano: expansão urbana, bairros, centralidades, equipamentos públicos, habitação e serviços. Atividades econômicas: setor público, comércio e serviços, turismo e eventos; cadeias ligadas ao Festival (indústrias criativas, artes visuais, cenografia). Infraestrutura e transportes: logística fluvial, porto/terminais; conexões aeroviárias e rodofluviais; desafios de mobilidade. Aspectos ambientais e socioambientais: erosão de barrancos, resíduos sólidos e saneamento; riscos e resiliência a desastres (cheias/estiagens); educação ambiental. População e indicadores sociais: distribuição espacial, estrutura etária, escolarização, saúde e trabalho; dinâmicas territoriais recentes. Legislação do Município de Parintins: 1) Constituição da República Federativa do Brasil de 1988. 2) Lei nº 9.394/1996 – Lei de Diretrizes e Bases da Educação Nacional (LDB). 3) Estatuto da Criança e do Adolescente – ECA (Lei nº 8.069/1990). 4) Base Nacional Curricular – BNCC. 5) Educação Inclusiva: Lei Brasileira de Inclusão da Pessoa com Deficiência (Lei nº 13.146/2015); Política Nacional de Educação Especial; Atendimento Educacional Especializado (AEE); Educação Inclusiva e acessibilidade. 6) Referencial Curricular Amazonense – RCA. 7) Lei Orgânica do Município de Parintins (Organização político-administrativa; Competências do Município; Educação; Cultura; Administração Pública; Servidores Públicos Municipais). 8) Educação Escolar Indígena: Diretrizes Curriculares Nacionais; Educação intercultural; Valorização das línguas e culturas indígenas. 9) Lei nº 885/2023 – PGMP: Reestruturação do Plano de Carreira, Cargos e Remuneração dos profissionais da educação básica da Prefeitura Municipal de Parintins."
+  }
+ }
+}
