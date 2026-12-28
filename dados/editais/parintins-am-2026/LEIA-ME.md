@@ -21,7 +21,7 @@ Conferido em 28/12/2026 nas fontes oficiais abaixo (município e UF conferidos n
 - Edital nº 01/2026 na versão retificada em 22/12/2026, com os anexos, e a 1ª Retificação. Os PDFs não foram guardados no repositório; estão nos links oficiais.
 
 ## Brasão
-- `dados/brasoes/parintins-am.png`: Wikimedia Commons, "Brasão de Parintins, AM.png" (Teodomiro Sicsu Júnior), domínio público, já com fundo transparente. É um redesenho do mesmo brasão que está no cabeçalho do edital. Linha para o LEIA-ME dos brasões: | parintins-am.png | Parintins-AM | Wikimedia Commons, "Brasão de Parintins, AM.png" (Teodomiro Sicsu Júnior) | Domínio público |
+- `dados/brasoes/parintins-am.png`: Wikimedia Commons, "Brasao-parintins.jpg" (Prefeitura de Parintins), domínio público, ampliado e com o fundo retirado; é o mesmo desenho do cabeçalho do edital. Linha para o LEIA-ME dos brasões: | parintins-am.png | Parintins-AM | Wikimedia Commons, "Brasao-parintins.jpg" (Prefeitura de Parintins), fundo retirado | Domínio público |
 
 ## Observações
 - A soma das vagas confere com o total do edital: 45 cargos e 301 vagas. Zona rural e zona urbana estão no mesmo cargo e com vagas somadas, como no próprio quadro.
