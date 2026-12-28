@@ -1,0 +1,65 @@
+# Ligar uma startup à Meta: passo a passo
+
+Testado com o Bora Marca em 28/12/2026. Troque **NOME**, **@conta** e o endereço do site em cada startup.
+
+**Vale para todas:** portfólio Fuse Agência (1300625125525434), app "Fuse Agência" (2144644333091083), conta de anúncios 1674784337323723 e usuário do sistema "zapfuse". Não criar app nem conta de anúncios nova. Antes de cada passo, conferir se o nome no topo é **Fuse Agência**.
+
+## O que o dono faz
+
+### 1. Instagram (celular)
+https://www.instagram.com
+1. Criar a conta e mudar para profissional, tipo **Empresa**.
+
+### 2. Página
+https://business.facebook.com/latest/settings/pages?business_id=1300625125525434
+1. **+ Adicionar** → **Criar nova Página**.
+2. Nome: **NOME**. Categoria usada no Bora Marca: empresa de software.
+
+### 3. Ligar o Instagram à Página (aplicativo do Instagram)
+1. Entrar na **@conta** → foto → **Editar perfil** → **Página** → **Conectar uma Página existente** → **NOME**.
+
+### 4. Conferir o Instagram no portfólio
+https://business.facebook.com/latest/settings/instagram_account?business_id=1300625125525434
+1. A **@conta** precisa estar na lista. Se não estiver: **+ Adicionar** e entrar com ela.
+
+### 5. Dar acesso ao painel
+https://business.facebook.com/latest/settings/system_users?business_id=1300625125525434
+1. **zapfuse** → **Atribuir ativos** → **Páginas** → marcar **NOME** → **Controle total** → salvar.
+2. Só a Página basta: o Instagram chega ao painel por ela.
+3. Nunca clicar em "Gerar token" nem em "Anular tokens".
+
+### 6. Criar o pixel
+https://business.facebook.com/latest/settings/events_dataset_and_pixel?business_id=1300625125525434
+1. **+ Adicionar**. Nome: **NOME - vendas**.
+2. **Desmarcar** a caixinha "Conecte todos os conjuntos de dados novos e existentes…".
+3. Categoria: é opcional, deixar em branco. O site também é opcional.
+4. **Criar**. Na sequência a Meta oferece conectar a conta de anúncios: marcar **1674784337323723** e confirmar.
+5. Se falar em instalar código manualmente, fechar no X.
+
+## O que o Claude faz
+1. `atualizar_contas_redes` e `ver_pagina`: conferir a Página e o Instagram.
+2. `pixels_anuncio`: conferir o pixel.
+3. `configurar_vendas` com a `origem` do produto (o domínio sem o final, ex.: `boramarca`) e o `pixel_id`. Sem isso, os eventos caem no pixel do Fuse Aprova.
+4. Marca no Estúdio, capa, foto e textos da Página.
+5. No sistema da startup: enviar cadastro e compra para `/api/vendas/evento` e revisar a política de privacidade.
+6. Campanhas criadas pausadas; ativar só com o ok do dono.
+
+## O que não funcionou
+| Tentativa | O que aconteceu | Fazer assim |
+|---|---|---|
+| Criar o segundo pixel pela API | A Meta recusa (#6200 e #10) | O dono cria (passo 6) |
+| Criar o pixel pelo Gerenciador de Eventos | Várias telas de instalação e o pixel não foi criado | Criar em Configurações |
+| Ligar o Instagram pelo link do Facebook | O dono não conseguiu | Usar o aplicativo |
+| Atribuir o Instagram ao zapfuse | Não foi preciso | Só a Página |
+| Conectar a conta de anúncios depois, em "Ativos conectados" | Não foi preciso | A própria criação do pixel oferece |
+
+**Ainda não testado:** o pixel do Bora Marca não recebeu evento. Se o envio falhar por permissão, atribuir o pixel ao zapfuse (passo 5, em Conjuntos de dados).
+
+## Situação
+| Startup | Página e Instagram | Pixel | Envio de cadastros e vendas |
+|---|---|---|---|
+| Fuse Aprova | ok | 1805580383878713 | ok |
+| Bora Marca | ok | 1680187407176461 | falta |
+| Apostila Certa | ok | falta criar | pronto, espera o pixel |
+| MercadoFlow | falta | falta | falta |
+| Rapidinho Entrega | falta | falta | falta |
