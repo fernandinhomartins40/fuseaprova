@@ -1,0 +1,558 @@
+{
+ "slug": "aparecida-sp-2026",
+ "pasta": "aparecida2026",
+ "constante": "APARECIDA",
+ "municipio": "Aparecida",
+ "uf": "SP",
+ "camara": false,
+ "orgao": "Prefeitura Municipal de Aparecida",
+ "numero": "Concurso Público nº 02/2026",
+ "publicacao": "2026-12-16",
+ "regime": "Estatutário (Lei Complementar Municipal nº 04/2023); professor, também o Estatuto do Magistério (Lei Municipal nº 3.707/2011).",
+ "links": [
+  {
+   "titulo": "Página do concurso na Avança SP",
+   "url": "https://www.avancasp.org.br/informacoes/301/"
+  },
+  {
+   "titulo": "Edital nº 02/2026 em PDF",
+   "url": "https://anexos-r2.selecao.net.br/uploads/301/concursos/301/anexos/9a7445de-1a7c-4274-bacb-dc7b550f14bd.pdf"
+  },
+  {
+   "titulo": "Retificação nº 1 em PDF",
+   "url": "https://anexos-r2.selecao.net.br/uploads/301/concursos/301/anexos/42379dc9-bf62-4d02-992f-4705bda7aab9.pdf"
+  }
+ ],
+ "cronograma": [
+  {
+   "inicio": "2026-12-16",
+   "texto": "Publicação do edital"
+  },
+  {
+   "inicio": "2026-12-16",
+   "fim": "2027-01-18",
+   "texto": "Inscrições, pela internet"
+  },
+  {
+   "inicio": "2026-12-16",
+   "fim": "2026-12-21",
+   "texto": "Pedido de isenção da taxa"
+  },
+  {
+   "inicio": "2026-12-28",
+   "fim": "2027-01-28",
+   "texto": "Pedido de reembolso da taxa de quem se inscreveu em cargo excluído"
+  },
+  {
+   "inicio": "2027-01-06",
+   "texto": "Resultado definitivo dos pedidos de isenção"
+  },
+  {
+   "inicio": "2027-01-19",
+   "texto": "Último dia para pagar a taxa e enviar títulos"
+  },
+  {
+   "inicio": "2027-02-01",
+   "texto": "Resultado definitivo de cotas, PcD, condições especiais e nome social"
+  },
+  {
+   "inicio": "2027-02-19",
+   "texto": "Lista de inscritos e locais de prova"
+  },
+  {
+   "inicio": "2027-02-28",
+   "texto": "Prova objetiva (data prevista)"
+  },
+  {
+   "inicio": "2027-03-01",
+   "texto": "Gabarito preliminar, após as 17h"
+  },
+  {
+   "inicio": "2027-03-02",
+   "fim": "2027-03-03",
+   "texto": "Recursos do gabarito"
+  },
+  {
+   "inicio": "2027-03-22",
+   "texto": "Gabarito definitivo, títulos e resultado preliminar"
+  },
+  {
+   "inicio": "2027-03-23",
+   "fim": "2027-03-24",
+   "texto": "Recursos do resultado"
+  },
+  {
+   "inicio": "2027-03-29",
+   "texto": "Resultado definitivo"
+  }
+ ],
+ "inscricoes": {
+  "inicio": "2026-12-16",
+  "fim": "2027-01-18"
+ },
+ "provas": [
+  {
+   "nivel": "medio",
+   "materias": [
+    {
+     "nome": "Língua Portuguesa",
+     "questoes": 10,
+     "valor": 2.5,
+     "total": 25.0
+    },
+    {
+     "nome": "Matemática e Raciocínio Lógico",
+     "questoes": 5,
+     "valor": 2.5,
+     "total": 12.5
+    },
+    {
+     "nome": "Noções de Informática",
+     "questoes": 5,
+     "valor": 2.5,
+     "total": 12.5
+    },
+    {
+     "nome": "Conhecimentos Específicos",
+     "questoes": 20,
+     "valor": 2.5,
+     "total": 50.0
+    }
+   ]
+  },
+  {
+   "nivel": "tecnico",
+   "materias": [
+    {
+     "nome": "Língua Portuguesa",
+     "questoes": 10,
+     "valor": 2.5,
+     "total": 25.0
+    },
+    {
+     "nome": "Matemática e Raciocínio Lógico",
+     "questoes": 5,
+     "valor": 2.5,
+     "total": 12.5
+    },
+    {
+     "nome": "Noções de Informática",
+     "questoes": 5,
+     "valor": 2.5,
+     "total": 12.5
+    },
+    {
+     "nome": "Conhecimentos Específicos",
+     "questoes": 20,
+     "valor": 2.5,
+     "total": 50.0
+    }
+   ]
+  },
+  {
+   "nivel": "superior",
+   "materias": [
+    {
+     "nome": "Língua Portuguesa",
+     "questoes": 10,
+     "valor": 2.0,
+     "total": 20.0
+    },
+    {
+     "nome": "Matemática e Raciocínio Lógico",
+     "questoes": 10,
+     "valor": 2.0,
+     "total": 20.0
+    },
+    {
+     "nome": "Noções de Informática",
+     "questoes": 5,
+     "valor": 2.0,
+     "total": 10.0
+    },
+    {
+     "nome": "Conhecimentos Específicos",
+     "questoes": 25,
+     "valor": 2.0,
+     "total": 50.0
+    }
+   ]
+  }
+ ],
+ "retificacoes": [
+  {
+   "data": "2026-12-23",
+   "titulo": "Retificação nº 1",
+   "resumo": "Tira do concurso os cargos de Fonoaudiólogo e Psicólogo. Quem já pagou pode pedir o dinheiro de volta de 28/12/2026 a 28/01/2027, na Área do Candidato.",
+   "url": "https://anexos-r2.selecao.net.br/uploads/301/concursos/301/anexos/42379dc9-bf62-4d02-992f-4705bda7aab9.pdf"
+  }
+ ],
+ "cargos": [
+  {
+   "codigo": 1,
+   "nome": "Agente Sanitário",
+   "nivel": "medio",
+   "vagas": 1,
+   "vagasTexto": "01 + CR",
+   "salario": "R$ 1.991,33",
+   "carga": "40h semanais",
+   "taxa": "R$ 66,00",
+   "requisitos": [
+    "Ensino Médio Completo."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 28/02/2027 (data prevista), de manhã, às 9h. 40 questões com 5 alternativas, em 3 horas. Para passar: 50 dos 100 pontos."
+    }
+   ],
+   "prova": "medio",
+   "area": "saude_medio",
+   "profissoes": [
+    "vigilancia_saude"
+   ],
+   "especificos": "Princípios e Diretrizes do Sistema Único de Saúde e as leis 8.080/1990 e 8.142/1990; Saúde Coletiva: ações de assistência, prevenção e promoção da saúde; Evolução histórica da vigilância sanitária no Brasil; Conceito de vigilância sanitária e áreas de atuação; Poder de polícia e as ações de vigilância sanitária; Sistema Nacional de Vigilância Sanitária; Agência Nacional de Vigilância Sanitária; Conceitos operativos e complementares em vigilância sanitária; Ação regulatória: ambiente, produtos e serviços de interesse em saúde; Meios de atuação em vigilância sanitária: fases do controle sanitário de produtos e serviços; Ações educativas em vigilância sanitária."
+  },
+  {
+   "codigo": 2,
+   "nome": "Auxiliar de Creche",
+   "nivel": "medio",
+   "vagas": 1,
+   "vagasTexto": "01 + CR",
+   "salario": "R$ 2.082,89",
+   "carga": "40h semanais",
+   "taxa": "R$ 66,00",
+   "requisitos": [
+    "Ensino Médio Completo + Curso de Capacitação em Cuidado Infantil de no mínimo 160 horas."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 28/02/2027 (data prevista), de manhã, às 9h. 40 questões com 5 alternativas, em 3 horas. Para passar: 50 dos 100 pontos."
+    }
+   ],
+   "prova": "medio",
+   "area": "educacao",
+   "profissoes": [
+    "apoio_escolar"
+   ],
+   "especificos": "Objetivos e funções da creche. Organização Administrativa: a direção e o cotidiano da creche. Aspectos do desenvolvimento da criança (físico, social, cognitivo e afetivo). Cuidados físicos com a criança. O ambiente físico/afetivo da creche. A relação Agente de Cuidados Infantis - Criança. Jogos Infantis. Noções de educação inclusiva. Noções de primeiros socorros: fraturas, hemorragias, queimaduras, desmaios, convulsões e ferimentos. Noções de legislação: Constituição Federal de 1988 (artigos 205 a 214); Lei nº 9.394/1996 – Lei de Diretrizes e Bases da Educação; Lei nº 8.069/1990 – Estatuto da Criança e do Adolescente (artigos 1º ao 6º e 53 a 69); Política Nacional da Educação Especial na Perspectiva da Educação Inclusiva; Parecer CNE/CP 8/2012 – Diretrizes Nacionais para a Educação em Direitos Humanos."
+  },
+  {
+   "codigo": 3,
+   "nome": "Inspetor de Alunos",
+   "nivel": "medio",
+   "vagas": 1,
+   "vagasTexto": "01 + CR",
+   "salario": "R$ 1.789,52",
+   "carga": "40h semanais",
+   "taxa": "R$ 66,00",
+   "requisitos": [
+    "Ensino Médio Completo."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 28/02/2027 (data prevista), à tarde, às 14h30. 40 questões com 5 alternativas, em 3 horas. Para passar: 50 dos 100 pontos."
+    }
+   ],
+   "prova": "medio",
+   "area": "educacao",
+   "profissoes": [
+    "apoio_escolar"
+   ],
+   "especificos": "Controle da movimentação dos alunos. Observação da conduta dos alunos: manutenção da ordem e da observância das normas da escola. Noções de educação e escola: função social da escola; educação inclusiva; construção do conhecimento; tecnologias de informação e comunicação na educação. Relações entre escola, família e comunidade: comportamento profissional no auxílio aos alunos e ao público externo; comportamento profissional nas relações interpessoais com os colegas de trabalho. Organização do espaço escolar. Organização e manutenção de materiais e equipamentos. Comportamento infantil. Cuidar e educar. Brincadeira na educação infantil. Formação pessoal e social do educando. Noções de atendimento às necessidades educacionais: deficiência física; deficiência visual; Transtorno do Espectro Autista (TEA); altas habilidades ou superdotação. Noções de higiene pessoal. Noções de primeiros socorros: fraturas, hemorragias, queimaduras, desmaios, convulsões e ferimentos. Noções de legislação: Constituição Federal de 1988 (artigos 205 a 214); Lei nº 9.394/1996 – Lei de Diretrizes e Bases da Educação Nacional; Lei nº 8.069/1990 – Estatuto da Criança e do Adolescente (artigos 1º ao 6º e 53 a 69); Lei nº 13.146/2015 – Lei Brasileira de Inclusão da Pessoa com Deficiência; Decreto Federal nº 12.686/2025, com suas alterações; Parecer CNE/CP nº 8/2012 – Diretrizes Nacionais para a Educação em Direitos Humanos. Bibliografia sugerida: ABRAMOVAY, Miriam et al. Violências nas escolas. Brasília: UNESCO, 2002. ESTABILE, C. Batista; CORDEIRO, A. Fusca Machado. Profissionais de Apoio na Concepção de Professoras da Sala Regular. Revista Pedagógica, [S. l.], v. 24, n. 1, p. 1-23, 2022. DOI: 10.22196/rp. v. 24i1.7026. BRASIL. MEC. Saberes e práticas da inclusão: recomendações para a construção de escolas inclusivas. Coordenação geral SEESP/MEC. Brasília: MEC, Secretaria de Educação Especial, 2006. BRASIL. MEC. Oficina Pedagógica: Construção do Projeto de Vida do Estudante. Brasília (DF): MEC, Secretaria de Educação Básica (SEB), 2023. (Programa Educação e Família). p. 67; 71-78. BRASIL. MEC. Escola Segura: Como lidar com conteúdos de violência online e conversar com crianças e jovens sobre o tema. Brasília (DF): MEC, Secretaria de Comunicação Social. p. 12-21. BRASIL. MEC. Oficina Pedagógica: Desafios da Comunicação nas Relações do Cotidiano: Família e Escola. Brasília (DF): MEC, Secretaria de Educação Básica (SEB), 2023. (Programa Educação e Família). p. 53-55; 5860; 63-75. BRASIL. MEC. Higiene e Segurança nas Escolas. Brasília: Universidade de Brasília, 2008. Brasília (DF): MEC, Secretaria de Educação Básica (SEB), 2008. (Profuncionário Curso Técnico de Formação para os Funcionários da Educação). BRASIL. MEC. Equipamentos e materiais didáticos. Brasília: Universidade de Brasília, 2007. (Profuncionário Curso Técnico de Formação para os Funcionários da Educação). BRASIL. MEC. Recomendações para Proteção e Segurança no Ambiente Escolar. Brasília (DF): MEC. BRASIL. MMFDH. Prevenção aos Acidentes Domésticos & Guia Rápido de Primeiros Socorros. Brasília (DF): Ministério da Mulher, da Família e dos Direitos Humanos, Secretaria Nacional dos Direitos da Criança e do Adolescente, 2020. p. 12-23. LOPES, Mariana Moraes; MENDES, Enicéia Gonçalves. Profissionais de apoio à inclusão escolar: quem são e o que fazem esses novos atores no cenário educacional? Revista Brasileira de Educação, v. 28, 2023. MANTOAN, Maria Teresa Eglér. Inclusão Escolar: O que é? Por quê? Como fazer? São Paulo: Moderna, 2006. MENDES, E. G.; MALHEIRO, C. A. L. Salas de recursos multifuncionais: é possível um serviço “tamanho único” de atendimento educacional especializado? In: MIRANDA, T. G.; FILHO, T. A. G. (org.). O professor e a educação inclusiva: formação, práticas e lugares. Salvador: EDUFBA, 2012. NONO, Maévi Anabel. Organização do Tempo e do Espaço na Educação infantil – Pesquisas e Práticas. UNESP – Instituto de Biociências, Letras e Ciências Exatas. Departamento de Educação, São José do Rio Preto."
+  },
+  {
+   "codigo": 4,
+   "nome": "Monitor de Transporte Escolar",
+   "nivel": "medio",
+   "vagas": 1,
+   "vagasTexto": "01 + CR",
+   "salario": "R$ 1.789,52",
+   "carga": "40h semanais",
+   "taxa": "R$ 66,00",
+   "requisitos": [
+    "Ensino Médio Completo + Curso de Capacitação na Área de Atuação."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 28/02/2027 (data prevista), à tarde, às 14h30. 40 questões com 5 alternativas, em 3 horas. Para passar: 50 dos 100 pontos."
+    }
+   ],
+   "prova": "medio",
+   "area": "educacao",
+   "profissoes": [
+    "apoio_escolar"
+   ],
+   "especificos": "Noções sobre desenvolvimento infanto-juvenil. Noções sobre Educação Infantil, Ensino Fundamental e Educação de Jovens e Adultos. Noções sobre legislação: Constituição Federal de 1988 (artigos 205 a 214); Lei nº 9.394/1996 – Lei de Diretrizes e Bases da Educação; Noções sobre o Estatuto da Criança e do Adolescente (ECA - Lei nº 8.069/1990 – artigos 1º ao 6º e 53 a 69). Noções sobre inclusão e acessibilidade - Lei Federal nº 13.146/2015 (artigos 46 a 52); Lei Federal nº 13.185/2015 - Programa de Combate à Intimidação Sistemática (Bullying). Primeiros socorros em acidentes de trânsito."
+  },
+  {
+   "codigo": 5,
+   "nome": "Técnico de Enfermagem",
+   "nivel": "tecnico",
+   "vagas": 1,
+   "vagasTexto": "01 + CR",
+   "salario": "R$ 4.061,44",
+   "carga": "40h semanais",
+   "taxa": "R$ 66,00",
+   "requisitos": [
+    "Ensino Médio Completo + Curso Técnico na Área de Atuação + Registro no respectivo Conselho de Classe."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 28/02/2027 (data prevista), de manhã, às 9h. 40 questões com 5 alternativas, em 3 horas. Para passar: 50 dos 100 pontos."
+    }
+   ],
+   "prova": "tecnico",
+   "area": "saude_medio",
+   "profissoes": [
+    "tecnico_enfermagem"
+   ],
+   "especificos": "Introdução à Enfermagem. Materiais necessários aos diversos procedimentos de enfermagem. Técnicas de enfermagem: sinais vitais, medidas antropométricas, higiene, conforto e segurança do paciente. Uso de material estéril. Fundamentos teóricos da prática de Enfermagem. Noções sobre cuidados de enfermagem na sua preparação, cálculo e administração. Cuidados na prática de Enfermagem. Procedimentos de enfermagem que requerem utilização de técnica asséptica: curativo e cateterismo nasogástrico e vesical, coleta de exames. Noções de controle de infecção hospitalar. Promoção da Saúde e Cuidados Preventivos. Assistência de enfermagem com necessidades básicas de pacientes, alimentação e hidratação, eliminações. Cálculos e diluição de medicamentos e gotejamento de soros. Noções básicas de exames clínicos, posições para exames e cuidados de enfermagem. Cuidados de enfermagem ao paciente cirúrgico. Cuidados de enfermagem com pacientes de urgência e emergência, ferimentos, choque, fraturas, entorse, luxação e traumas. Transporte intra-hospitalar de pacientes. Cuidado do Adulto Idoso ou Incapacitado. Cuidados de enfermagem em terapia intensiva, monitorização venosa e arterial através de cateteres, equilíbrio hidroeletrolítico em pacientes de terapia intensiva. Cuidados com pacientes em isolamento. Código de Ética do Conselho Federal de Enfermagem. Lei do Exercício Profissional de Enfermagem nº 7.498/86 e suas alterações."
+  },
+  {
+   "codigo": 6,
+   "nome": "Assistente Social Educacional",
+   "nivel": "superior",
+   "vagas": 1,
+   "vagasTexto": "01 + CR",
+   "salario": "R$ 3.645,99",
+   "carga": "30h semanais",
+   "taxa": "R$ 97,00",
+   "requisitos": [
+    "Ensino Superior Completo na Área de Atuação + Pós-Graduação em Serviço Social na Educação com no mínimo 360 horas + Registro no respectivo Conselho de Classe."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 28/02/2027 (data prevista), de manhã, às 9h. 50 questões com 5 alternativas, em 3 horas. Para passar: 50 dos 100 pontos."
+    }
+   ],
+   "prova": "superior",
+   "area": "social_juridico",
+   "profissoes": [
+    "servico_social"
+   ],
+   "especificos": "Fundamentos éticos, políticos, teóricos e metodológicos do trabalho social na educação. Atuação do assistente social nas questões sociais. Psicologia social. Serviço social em Educação. Políticas sociais: Política Nacional de Assistência Social – PNAS; Sistema Único de Assistência Social – SUAS; Centro de Referência da Assistência Social – CRAS; Norma Operacional Básica da Assistência Social – NOB/SUAS; Orientações para o acompanhamento das famílias beneficiárias do Programa Bolsa Família no âmbito do SUAS; Orientação Técnicas para o Centro de Referência de Assistência Social – CRAS; Centro de Referência Especializado de Assistência Social – CREAS; Programa de Atenção Integral à Família – PAIF; Programa de Proteção Integral da Criança e do Adolescente; Benefícios Assistenciais; Objetivos e Diretrizes do Cadastro Único; Serviço de Proteção Social a Crianças e Adolescentes Vítimas de Violência, Abuso e Exploração Sexual e suas famílias; Política Nacional de Integração da Pessoa com Deficiência; Decreto nº 3956/2001 – Convenção Interamericana para a Eliminação de Todas as Formas de Discriminação contra as Pessoas Portadoras de Deficiência. Ministério do Desenvolvimento Social e Combate à Fome: Ações e programas. Serviços de Acolhimento: crianças e adolescentes; adultos e famílias; pessoas com deficiência. O trabalho interdisciplinar da assistência social na escola. Instrumentos e técnicas na prática do Serviço Social: investigação social; parecer social; laudo e parecer social. Projetos societários e profissão. Processos comunitários e mobilização social. Políticas sociais da educação e da infância e adolescência: Plano Nacional de Educação – PNE; Política Nacional da Educação Especial na Perspectiva da Educação Inclusiva; Parecer CNE/CP 8/2012 – Diretrizes Nacionais para a Educação em Direitos Humanos; Decreto n° 7.611 – Educação Especial e atendimento educacional especializado; Resolução CNE/CEB 04/2009 – Diretrizes Operacionais para o Atendimento Educacional Especializado na Educação Básica, modalidade Educação Especial; Programa de Erradicação do Trabalho Infantil. Assistência social escolar e adolescentes em atendimento socioeducativo. As relações entre escola, família e comunidade. Gestão social participativa na escola. Serviço social e bullying escolar. Redes sociais como estratégia de enfrentamento das expressões da questão social. Legislação: Constituição da República Federativa do Brasil (artigos 5º ao 11 e artigos 193 ao 217); Lei Federal nº 8.069/1990 (Estatuto da Criança e do Adolescente); Lei nº 9.394/1996 – Lei de Diretrizes e Bases da Educação; Lei nº 12.288/2010 (Estatuto da Igualdade Racial); Decreto nº 11.074/2022 (Institui o Programa de Proteção Integral da Criança e do Adolescente); Lei nº 14.601/2023 (Institui o Programa Bolsa Família); Lei Federal nº 8.742/1993 (Lei Orgânica da Assistência Social - LOAS); Lei Federal nº 8.662/1993 (Lei do exercício de Assistente Social); Código de Ética do Assistente Social."
+  },
+  {
+   "codigo": 7,
+   "nome": "Médico",
+   "nivel": "superior",
+   "vagas": 1,
+   "vagasTexto": "01 + CR",
+   "salario": "R$ 7.607,00",
+   "carga": "20h semanais",
+   "taxa": "R$ 97,00",
+   "requisitos": [
+    "Ensino Superior Completo na Área de Atuação + Registro no respectivo Conselho de Classe."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "classificatório",
+     "detalhe": "Domingo, 28/02/2027 (data prevista), de manhã, às 9h. 50 questões com 5 alternativas, em 3 horas. A nota só classifica: não há mínimo."
+    }
+   ],
+   "prova": "superior",
+   "area": "saude_superior",
+   "profissoes": [
+    "medicina"
+   ],
+   "especificos": "Especialidade: Ética profissional, responsabilidade e trabalho em equipe. Doenças cardiovasculares: insuficiência cardíaca, coronarianas, arritmias, doenças reumáticas, aneurisma, hipertensão, tromboses, choque. Doenças pulmonares: insuficiência respiratória, bronquite, asma, DPOC, pneumonia, tuberculose, embolia, pneumopatias. Doenças gastrointestinais: neoplasias, gastrite, úlcera, colecistopatias, diarreias, pancreatites, hepatites, parasitoses, doenças inflamatórias, diverticulite. Doenças renais: insuficiência renal, glomerulonefrites, distúrbios hidroeletrolíticos, nefrolitíase, infecções urinárias. Doenças metabólicas e endócrinas: desnutrição, diabetes, distúrbios tireoidianos, hipófise e adrenal. Doenças reumatológicas: osteoartrose, osteoporose, artrite, gota, lúpus, doenças do colágeno. Doenças neurológicas: coma, cefaleias, epilepsias, AVC, meningites, neuropatias, encefalopatias. Doenças psiquiátricas: alcoolismo, pânico, depressão, surtos psicóticos, reações ao estresse. Doenças infectocontagiosas: sarampo, rubéola, difteria, tétano, DST, AIDS, Chagas, dengue, malária, hanseníase, leptospirose, meningite, toxoplasmose. Dermatologia: escabiose, pediculose, dermatites, infecções bacterianas e fúngicas. Imunologia: anafilaxia, urticária, edema angioneurótico. Ginecologia: doenças inflamatórias pélvicas, câncer ginecológico e de mama, intercorrências gestacionais. Hematologia: anemias, talassemias, neoplasias. Noções básicas de urgência e emergência médica. Noções básicas de urgência e emergência médica. Clínica Geral: Insuficiência Coronariana; Hipertensão Arterial; Insuficiência Cardíaca; Arritmia Cardíaca; Choque; Asma Brônquica; Insuficiência Respiratória; Doença Pulmonar Obstrutiva; Tromboembolismo Venoso; Distúrbios Hidroeletrolíticos; Distúrbios Ácido Básicos; Reanimação Cardiopulmonar; Trauma; Urgências em Neurologia; Farmacologia Aplicada às Urgências; Fisiologia Cardiopulmonar; Reposição Volêmica e Sanguínea; Procedimentos Básicos nas Urgências; Transporte Médico em Urgências; Noções básicas sobre Doação de Órgãos; Acidentes com Animais Peçonhentos; Insuficiência Renal; Urgências em Psiquiatria; Infecções Comunitárias; Antibioticoterapia; Epidemiologia das Doenças Infecciosas; Doenças mais comuns na população idosa. Legislação e Política de Saúde: Diretrizes e bases da implantação do SUS. Constituição da República Federativa do Brasil: Saúde; Constituição Federal: Título VIII — Da Ordem Social, Cap. II - Da Seguridade Social. Organização da Atenção Básica no Sistema Único de Saúde. Epidemiologia, história natural e prevenção de doenças. Reforma Sanitária e Modelos Assistenciais de Saúde — Vigilância em Saúde. Indicadores de nível de saúde da população. Políticas de descentralização e atenção primária à Saúde. Doenças de notificação compulsória. Doenças de notificação compulsória Estadual e Nacional. Calendário Nacional de Vacinação. Leis Federais n° 8.080/1990 e 8.142/1990 e Decreto Federal n° 7.508/2011. Código de Ética Profissional."
+  },
+  {
+   "codigo": 8,
+   "nome": "Médico Endocrinologista",
+   "nivel": "superior",
+   "vagas": 1,
+   "vagasTexto": "01 + CR",
+   "salario": "R$ 7.607,00",
+   "carga": "20h semanais",
+   "taxa": "R$ 97,00",
+   "requisitos": [
+    "Ensino Superior Completo na Área de Atuação + Título de Especialista ou Residência Médica na Área de Atuação + Registro no respectivo Conselho de Classe."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "classificatório",
+     "detalhe": "Domingo, 28/02/2027 (data prevista), de manhã, às 9h. 50 questões com 5 alternativas, em 3 horas. A nota só classifica: não há mínimo."
+    }
+   ],
+   "prova": "superior",
+   "area": "saude_superior",
+   "profissoes": [
+    "medicina_especialidade"
+   ],
+   "especificos": "Especialidade: Fisiologia e fisiopatologia do sistema endócrino. Eixo hipotálamo-hipofisário: distúrbios, adenomas, hiperprolactinemia, diabetes insipidus, SIADH. Doenças da tireoide: hipotireoidismo, hipertireoidismo, bócio, doença de Graves, tireoidites, nódulos, câncer e seguimento. Distúrbios das paratireoides: hiper e hipoparatireoidismo, metabolismo do cálcio, osteoporose. Doenças da adrenal: síndrome de Cushing, doença de Addison, feocromocitoma, hiperaldosteronismo, incidentalomas. Diabetes mellitus tipo 1 e 2: fisiopatologia, diagnóstico, tratamento, insulinoterapia, complicações, diabetes gestacional. Hipoglicemias, síndrome metabólica, resistência insulínica. Dislipidemias: diagnóstico, risco cardiovascular, tratamento. Obesidade: avaliação, causas, tratamento clínico e cirúrgico, pré e pós-cirúrgico bariátrico. Distúrbios do crescimento e puberdade: baixa estatura, puberdade precoce/tardia, terapias hormonais. Doenças da reprodução: SOP, amenorreia, infertilidade, hirsutismo, hipogonadismos, alterações menstruais. Endocrinologia do envelhecimento: osteoporose senil, andropausa, climatério e manejo hormonal. Neoplasias endócrinas múltiplas (MEN 1 e 2) e tumores euroendócrinos. Emergências endócrinas: cetoacidose diabética, crise tireotóxica, coma mixedematoso, crise adrenal, hipocalcemia/hipercalcemia graves. Clínica Geral: Insuficiência Coronariana; Hipertensão Arterial; Insuficiência Cardíaca; Arritmia Cardíaca; Choque; Asma Brônquica; Insuficiência Respiratória; Doença Pulmonar Obstrutiva; Tromboembolismo Venoso; Distúrbios Hidroeletrolíticos; Distúrbios Ácido Básicos; Reanimação Cardiopulmonar; Trauma; Urgências em Neurologia; Farmacologia Aplicada às Urgências; Fisiologia Cardiopulmonar; Reposição Volêmica e Sanguínea; Procedimentos Básicos nas Urgências; Transporte Médico em Urgências; Noções básicas sobre Doação de Órgãos; Acidentes com Animais Peçonhentos; Insuficiência Renal; Urgências em Psiquiatria; Infecções Comunitárias; Antibioticoterapia; Epidemiologia das Doenças Infecciosas; Doenças mais comuns na população idosa. Legislação e Política de Saúde: Diretrizes e bases da implantação do SUS. Constituição da República Federativa do Brasil: Saúde; Constituição Federal: Título VIII — Da Ordem Social, Cap. II - Da Seguridade Social. Organização da Atenção Básica no Sistema Único de Saúde. Epidemiologia, história natural e prevenção de doenças. Reforma Sanitária e Modelos Assistenciais de Saúde — Vigilância em Saúde. Indicadores de nível de saúde da população. Políticas de descentralização e atenção primária à Saúde. Doenças de notificação compulsória. Doenças de notificação compulsória Estadual e Nacional. Calendário Nacional de Vacinação. Leis Federais n° 8.080/1990 e 8.142/1990 e Decreto Federal n° 7.508/2011. Código de Ética Profissional."
+  },
+  {
+   "codigo": 9,
+   "nome": "Médico Pediatra",
+   "nivel": "superior",
+   "vagas": 1,
+   "vagasTexto": "01 + CR",
+   "salario": "R$ 7.607,00",
+   "carga": "20h semanais",
+   "taxa": "R$ 97,00",
+   "requisitos": [
+    "Ensino Superior Completo na Área de Atuação + Título de Especialista ou Residência Médica na Área de Atuação + Registro no respectivo Conselho de Classe."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "classificatório",
+     "detalhe": "Domingo, 28/02/2027 (data prevista), de manhã, às 9h. 50 questões com 5 alternativas, em 3 horas. A nota só classifica: não há mínimo."
+    }
+   ],
+   "prova": "superior",
+   "area": "saude_superior",
+   "profissoes": [
+    "pediatria"
+   ],
+   "especificos": "Especialidade: Indicadores de mortalidade perinatal, neonatal e infantil. Crescimento e desenvolvimento: desnutrição, obesidade e distúrbios do desenvolvimento neuropsicomotor. Imunizações: ativa e passiva. Alimentação do recém-nascido e lactente: carências nutricionais, desvitaminoses. Patologia do lactente e da criança: distúrbios cardiocirculatórios: cardiopatias congênitas, choque, crise hipertensa, insuficiência cardíaca, reanimação cardiorrespiratória. Distúrbios respiratórios: afecções de vias aéreas superiores, bronquite, bronquiolite, estado de mal asmático, insuficiência respiratória aguda, pneumopatias agudas e derrames pleurais. Distúrbios metabólicos e endócrinos: acidose e alcalose metabólicas, desidratação aguda, diabetes mellitus, hipotireoidismo e hipertireoidismo, insuficiência suprarrenal. Distúrbios neurológicos: coma, distúrbios motores de instalação aguda, estado de mal convulsivo. Distúrbios do aparelho urinário e renal: glomerulopatias, infecções do trato urinário, insuficiência renal aguda e crônica, síndrome hemolítico-urêmica, síndrome nefrótica. Distúrbios oncohematológicos: Anemias carenciais e hemolíticas, hemorragia digestiva, leucemias e tumores sólidos, síndromes hemorrágicas. Patologia do fígado e das vias biliares: hepatites virais, insuficiência hepática. Doenças infectocontagiosas: AIDS, Diarreias agudas. Doenças infecciosas comuns da infância. Estafilococcias e estreptococcias. Infecção hospitalar. Meningoencefalites virais e fúngicas. Sepse e meningite de etiologia bacteriana. Tuberculose. Viroses respiratórias. Acidentes: acidentes por submersão. Intoxicações exógenas agudas. Violência doméstica. Primeiros socorros no paciente politraumatizado. Clínica Geral: Insuficiência Coronariana; Hipertensão Arterial; Insuficiência Cardíaca; Arritmia Cardíaca; Choque; Asma Brônquica; Insuficiência Respiratória; Doença Pulmonar Obstrutiva; Tromboembolismo Venoso; Distúrbios Hidroeletrolíticos; Distúrbios Ácido Básicos; Reanimação Cardiopulmonar; Trauma; Urgências em Neurologia; Farmacologia Aplicada às Urgências; Fisiologia Cardiopulmonar; Reposição Volêmica e Sanguínea; Procedimentos Básicos nas Urgências; Transporte Médico em Urgências; Noções básicas sobre Doação de Órgãos; Acidentes com Animais Peçonhentos; Insuficiência Renal; Urgências em Psiquiatria; Infecções Comunitárias; Antibioticoterapia; Epidemiologia das Doenças Infecciosas; Doenças mais comuns na população idosa. Legislação e Política de Saúde: Diretrizes e bases da implantação do SUS. Constituição da República Federativa do Brasil: Saúde; Constituição Federal: Título VIII — Da Ordem Social, Cap. II - Da Seguridade Social. Organização da Atenção Básica no Sistema Único de Saúde. Epidemiologia, história natural e prevenção de doenças. Reforma Sanitária e Modelos Assistenciais de Saúde — Vigilância em Saúde. Indicadores de nível de saúde da população. Políticas de descentralização e atenção primária à Saúde. Doenças de notificação compulsória. Doenças de notificação compulsória Estadual e Nacional. Calendário Nacional de Vacinação. Leis Federais n° 8.080/1990 e 8.142/1990 e Decreto Federal n° 7.508/2011."
+  },
+  {
+   "codigo": 10,
+   "nome": "Médico Psiquiatra",
+   "nivel": "superior",
+   "vagas": 1,
+   "vagasTexto": "01 + CR",
+   "salario": "R$ 7.607,00",
+   "carga": "20h semanais",
+   "taxa": "R$ 97,00",
+   "requisitos": [
+    "Ensino Superior Completo na Área de Atuação + Título de Especialista ou Residência Médica na Área de Atuação + Registro no respectivo Conselho de Classe."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "classificatório",
+     "detalhe": "Domingo, 28/02/2027 (data prevista), de manhã, às 9h. 50 questões com 5 alternativas, em 3 horas. A nota só classifica: não há mínimo."
+    }
+   ],
+   "prova": "superior",
+   "area": "saude_superior",
+   "profissoes": [
+    "medicina_especialidade"
+   ],
+   "especificos": "Especialidade: Síndromes e Transtornos Mentais Orgânicos; Demências na senilidade e pré-senilidade; Transtornos Mentais Orgânicos induzidos por substâncias psicoativas; Esquizofrenia; Transtorno delirante paranóico; Transtornos Psicóticos S.O.E.; Transtornos afetivos; Transtornos de Ansiedade; Transtornos Somatomorfos; Transtornos Dissociativos; Transtornos Sexuais; Transtornos do Sono; Transtornos Factícios; Transtornos de Personalidade; Transtornos da Alimentação; Psiquiatria Infantil; Psiquiatria Comunitária; Psiquiatria Forense; Emergências psiquiátricas; Epidemiologia dos Transtornos Mentais; Testes Laboratoriais e outros Testes; Psicofarmacoterapia e Terapias convulsivantes; Psicoterapias. Clínica Geral: Insuficiência Coronariana; Hipertensão Arterial; Insuficiência Cardíaca; Arritmia Cardíaca; Choque; Asma Brônquica; Insuficiência Respiratória; Doença Pulmonar Obstrutiva; Tromboembolismo Venoso; Distúrbios Hidroeletrolíticos; Distúrbios Ácido Básicos; Reanimação Cardiopulmonar; Trauma; Urgências em Neurologia; Farmacologia Aplicada às Urgências; Fisiologia Cardiopulmonar; Reposição Volêmica e Sanguínea; Procedimentos Básicos nas Urgências; Transporte Médico em Urgências; Noções básicas sobre Doação de Órgãos; Acidentes com Animais Peçonhentos; Insuficiência Renal; Urgências em Psiquiatria; Infecções Comunitárias; Antibioticoterapia; Epidemiologia das Doenças Infecciosas; Doenças mais comuns na população idosa. Legislação e Política de Saúde: Diretrizes e bases da implantação do SUS. Constituição da República Federativa do Brasil: Saúde; Constituição Federal: Título VIII — Da Ordem Social, Cap. II - Da Seguridade Social. Organização da Atenção Básica no Sistema Único de Saúde. Epidemiologia, história natural e prevenção de doenças. Reforma Sanitária e Modelos Assistenciais de Saúde — Vigilância em Saúde. Indicadores de nível de saúde da população. Políticas de descentralização e atenção primária à Saúde. Doenças de notificação compulsória no Estado de São Paulo. Doenças de notificação compulsória Estadual e Nacional. Calendário Nacional de Vacinação. Leis Federais n° 8.080/1990 e 8.142/1990. Decreto Federal n° 7.508/2011."
+  },
+  {
+   "codigo": 11,
+   "nome": "Médico Urologista",
+   "nivel": "superior",
+   "vagas": 1,
+   "vagasTexto": "01 + CR",
+   "salario": "R$ 7.607,00",
+   "carga": "20h semanais",
+   "taxa": "R$ 97,00",
+   "requisitos": [
+    "Ensino Superior Completo na Área de Atuação + Título de Especialista ou Residência Médica na Área de Atuação + Registro no respectivo Conselho de Classe."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "classificatório",
+     "detalhe": "Domingo, 28/02/2027 (data prevista), de manhã, às 9h. 50 questões com 5 alternativas, em 3 horas. A nota só classifica: não há mínimo."
+    }
+   ],
+   "prova": "superior",
+   "area": "saude_superior",
+   "profissoes": [
+    "medicina_especialidade"
+   ],
+   "especificos": "Especialidade: Neoplasia de Rim; Tumores de Bexiga; Infecções urinárias; Letíase urinária; Câncer de Próstata; DST; Imaginologia do trato genitourinário. Semiologia urológica. Traumatismo urogenital. Tumores da suprarrenal. Tumores renais, do uroepitélio alto, da bexiga, da próstata, do testículo, de pênis. Litíase urinária; Tuberculose urogenital. Transplante renal. Uropediatria. Infertilidade masculina. Disfunções sexuais. Urologia feminina. Uroneurologia. Endourologia e cirurgia videolaparoscópica. Hipertensão renovascular. Cirurgia reconstrutora urogenital. Clínica Geral: Insuficiência Coronariana; Hipertensão Arterial; Insuficiência Cardíaca; Arritmia Cardíaca; Choque; Asma Brônquica; Insuficiência Respiratória; Doença Pulmonar Obstrutiva; Tromboembolismo Venoso; Distúrbios Hidroeletrolíticos; Distúrbios Ácido Básicos; Reanimação Cardiopulmonar; Trauma; Urgências em Neurologia; Farmacologia Aplicada às Urgências; Fisiologia Cardiopulmonar; Reposição Volêmica e Sanguínea; Procedimentos Básicos nas Urgências; Transporte Médico em Urgências; Noções básicas sobre Doação de Órgãos; Acidentes com Animais Peçonhentos; Insuficiência Renal; Urgências em Psiquiatria; Infecções Comunitárias; Antibioticoterapia; Epidemiologia das Doenças Infecciosas; Doenças mais comuns na população idosa. Clínica Geral: Insuficiência Coronariana; Hipertensão Arterial; Insuficiência Cardíaca; Arritmia Cardíaca; Choque; Asma Brônquica; Insuficiência Respiratória; Doença Pulmonar Obstrutiva; Tromboembolismo Venoso; Distúrbios Hidroeletrolíticos; Distúrbios Ácido Básicos; Reanimação Cardiopulmonar; Trauma; Urgências em Neurologia; Farmacologia Aplicada às Urgências; Fisiologia Cardiopulmonar; Reposição Volêmica e Sanguínea; Procedimentos Básicos nas Urgências; Transporte Médico em Urgências; Noções básicas sobre Doação de Órgãos; Acidentes com Animais Peçonhentos; Insuficiência Renal; Urgências em Psiquiatria; Infecções Comunitárias; Antibioticoterapia; Epidemiologia das Doenças Infecciosas; Doenças mais comuns na população idosa. Legislação e Política de Saúde: Diretrizes e bases da implantação do SUS. Constituição da República Federativa do Brasil: Saúde; Constituição Federal: Título VIII — Da Ordem Social, Cap. II - Da Seguridade Social. Organização da Atenção Básica no Sistema Único de Saúde. Epidemiologia, história natural e prevenção de doenças. Reforma Sanitária e Modelos Assistenciais de Saúde — Vigilância em Saúde. Indicadores de nível de saúde da população. Políticas de descentralização e atenção primária à Saúde. Doenças de notificação compulsória. Doenças de notificação compulsória Estadual e Nacional. Calendário Nacional de Vacinação. Leis Federais n° 8.080/1990 e 8.142/1990 e Decreto Federal n° 7.508/2011. Código de Ética Profissional."
+  },
+  {
+   "codigo": 12,
+   "nome": "Médico Veterinário",
+   "nivel": "superior",
+   "vagas": 1,
+   "vagasTexto": "01 + CR",
+   "salario": "R$ 7.607,00",
+   "carga": "20h semanais",
+   "taxa": "R$ 97,00",
+   "requisitos": [
+    "Ensino Superior Completo na Área de Atuação + Registro no respectivo Conselho de Classe."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 28/02/2027 (data prevista), à tarde, às 14h30. 50 questões com 5 alternativas, em 3 horas. Para passar: 50 dos 100 pontos."
+    }
+   ],
+   "prova": "superior",
+   "area": "saude_superior",
+   "profissoes": [
+    "veterinaria"
+   ],
+   "especificos": "Ações de vigilância em saúde (epidemiológica, sanitária e ambiental). Agravos à saúde provocados por alimentos (intoxicações e infecções). Bioestatística. Clínica médico-cirúrgica veterinária. Doenças infectocontagiosas dos animais domésticos. Epidemiologia e saúde pública veterinária. Farmacologia e terapêutica médico-veterinária. Higiene e higienização de estabelecimentos e de alimentos. Fisiologia dos animais domésticos. Inspeção e tecnologia de produtos de origem animal. Legislações sanitárias (federal e estadual/SP). Manejo de animais de pequeno e médio portes. Medidas de controle urbano de animais de fauna sinantrópica. Medidas de controle urbano de animais domésticos. Microbiologia e imunologia. Nutrição animal. Parasitologia médico-veterinária. Patologia médico-veterinária. Reprodução e fisiologia da reprodução animal. Toxicologia. Zoonoses. Zootecnia."
+  },
+  {
+   "codigo": 13,
+   "nome": "Professor III - Arte",
+   "nivel": "superior",
+   "vagas": 1,
+   "vagasTexto": "01 + CR",
+   "salario": "R$ 28,50 por hora-aula",
+   "carga": "24 horas-aula semanais",
+   "taxa": "R$ 97,00",
+   "requisitos": [
+    "Ensino Superior Completo (Licenciatura Plena em Artes)."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 28/02/2027 (data prevista), à tarde, às 14h30. 50 questões com 5 alternativas, em 3 horas. Para passar: 50 dos 100 pontos."
+    },
+    {
+     "nome": "Prova de títulos",
+     "carater": "classificatório",
+     "detalhe": "Para quem passar na objetiva. Vale só o maior título: especialização 2 pontos, mestrado 3,5 ou doutorado 5. Envio pela internet até 19/01/2027."
+    }
+   ],
+   "prova": "superior",
+   "area": "educacao",
+   "profissoes": [
+    "professor"
+   ],
+   "especificos": "Arte na educação escolar. Procedimentos pedagógicos em Arte. Objetivos, conteúdos, métodos e avaliação. A BNCC e o ensino de Arte. A Arte na história. Arte, comunicação e cultura: linguagens artísticas na atualidade. Manifestações artístico-culturais populares. Artes Visuais: princípios conceituais; formas de expressão artística; elementos constitutivos; categorias de artistas. Teatro: conceito; modos de criação, produção, divulgação, circulação e organização; estilos cênicos; composição cênica; espaço cênico; formas de dramaturgia; funções teatrais; texto teatral; personagens. Dança: aspectos culturais da dança; fatores de movimento; processos de criação; elementos e espaços de composição cênica; apresentação coreográfica. Música: características e elementos básicos da música (forma e estrutura); elementos constitutivos da música; meios de circulação musical; estilos musicais; composição, execução e apreciação musical; instrumentos musicais; formas de registro musical; expressão musical. Artes Integradas: relações entre linguagens artísticas; práticas artísticas e as dimensões da vida social; aspectos históricos e sociais da produção artística, arte e as diferentes etnias e culturas. Currículo. Planejamento. Projeto Político-Pedagógico. Projeto de ensino-aprendizagem. Didática e metodologia de ensino. Ensino por competências. Avaliação e acompanhamento do rendimento escolar. Formação continuada. Formação pessoal e social do educando. Fundamentos filosóficos, socioculturais, psicológicos e pedagógicos da Educação: relação entre sociedade, escola e conhecimento. Construção do conhecimento. Leitura e escrita. Resolução de problemas. Teóricos da educação. Função social da escola. Concepções de educação e escola. Pedagogia crítica. História da educação. Políticas, estrutura e organização da escola. Participação e trabalho coletivo na escola. Mediação e gestão de conflitos entre os diferentes atores na escola: comunidade, família, alunos e equipe escolar. Organização e planejamento do espaço na escola. Avaliação da educação e indicadores educacionais. Tecnologias de informação e comunicação na educação. Educação Inclusiva. Direitos Humanos no ambiente escolar. Prevenção de acidentes e primeiros socorros. Educação, legislação e publicações institucionais. Bibliografia sugerida: ARROYO, M. G. Currículo, Território em Disputa. Petrópolis, RJ: Vozes, 2013. BARBOSA, Ana Mae; CUNHA, Fernanda P. da (Orgs.). A Abordagem Triangular no Ensino das Artes e Culturas Visuais. São Paulo: Cortez, 2010. BRASIL. MEC. Educação digital e midiática: como elaborar e implementar o currículo nas escolas. Brasília (DF): Ministério da Educação, 2025. ______. Arte na Educação Básica (vol. 2): Experiências, Processos, Práticas Contemporâneas. Jundiaí, SP: Paco e Littera, 2021. _________. MMFDH. Prevenção aos Acidentes Domésticos & Guia Rápido de Primeiros Socorros. Brasília (DF): Ministério da Mulher, da Família e dos Direitos Humanos, Secretaria Nacional dos Direitos da Criança e do Adolescente, 2020. p. 12-23. _________. SECON/PR. Crianças, adolescentes e telas: guia sobre usos de dispositivos digitais. Brasília (DF): Secretaria de Comunicação Social da Presidência da República, 2024. _________. Secretaria de Direitos Humanos da Presidência da República. Caderno de Educação e Direitos Humanos. Educação em direitos humanos: Diretrizes Nacionais. Brasília: Coordenação Geral de Educação em SDH/PR, Direitos Humanos, Secretaria Nacional de Promoção e Defesa dos Direitos Humanos, 2013. CORTELLA, Mário Sérgio. A escola e o conhecimento: fundamentos epistemológicos e políticos. São Paulo: Cortez, 2011. COSTA, Daniel Santos; BASSANI, Tiago Samuel (orgs.). Arte na Educação Básica: Experiências, Processos, Práticas Contemporâneas. Jundiaí, SP: Paco e Littera, 2019. FILATRO, A. Teorias e Abordagens Pedagógicas. São Paulo: Editora Senac, 2018. FREIRE, Paulo. Pedagogia da Autonomia. São Paulo: Paz e Terra, 2011. HOOKS, Bell. Ensinando a transgredir: a educação como prática de liberdade. São Paulo: WMF Martins Fontes, 2017. LIBÂNEO, José Carlos. Didática. São Paulo: Cortez, 2006. LIBÂNEO, José C.; OLIVEIRA, João F.; TOSCHI, Mirza, S. Educação Escolar: políticas, estrutura e organização. São Paulo: Cortez, 2017. LUCKESI, Cipriano C. Filosofia da Educação. São Paulo: Cortez, 2002. ______. Avaliação da aprendizagem escolar: estudos e proposições. 22. ed. São Paulo: Cortez, 2011. MANTOAN, Maria Teresa Eglér. Inclusão Escolar: O que é? Por quê? Como fazer? São Paulo: Moderna, 2006. MORAN, José Manuel. A educação que desejamos: novos desafios e como chegar lá. São Paulo: Papirus, 2007. MOTA, Thiago Henrique (Org.). Ensino antirracista na educação básica: da formação de professores às práticas escolares. Porto Alegre: Editora Fi, 2021. SAVIANI, Demerval. Pedagogia histórico-crítica. Campinas, SP: Autores Associados, 2025. SCHAFER, Murray. O ouvido pensante. São Paulo: Editora Unesp, 2012. SMOLE, Kátia Cristina Stocco; DINIZ, Maria Ignez de Souza Vieira. Ler, Escrever e Resolver Problemas: habilidades básicas para aprender matemática. Porto Alegre: Editora Penso, 2001. SPOLIN, Viola. Jogos teatrais na sala de aula: um manual para o professor. São Paulo: Perspectiva, 2021. VASCONCELLOS, Celso dos Santos. Planejamento: Projeto de Ensino-Aprendizagem e Projeto Político-Pedagógico – Elementos metodológicos para elaboração e realização. 7. ed. São Paulo: Libertad, 2000. VASCONCELOS, Maria Lucia. Educação básica: a formação do professor, relação professor-aluno, planejamento, mídia e educação. São Paulo: Contexto, 2012. ZABALA, Antoni. A Prática Educativa: como ensinar. Porto Alegre: ArtMed, 1998. ZABALA, Antoni; ARNAU, Laia. Métodos para ensinar competências. Porto Alegre: Penso, 2020. Legislação: BRASIL. Constituição Federal de 1988 (artigos 205 a 214). BRASIL. Base Nacional Comum Curricular (BNCC). Decreto nº 11.556, de 12 de junho de 2023. Institui o Compromisso Nacional Criança Alfabetizada. BRASIL. Decreto nº 12.686, de 20 de outubro de 2025. Institui a Política Nacional de Educação Especial Inclusiva e a Rede Nacional de Educação Especial Inclusiva. BRASIL. Lei nº 8.069, de 13 de julho de 1990 – Estatuto da Criança e do Adolescente: artigos 7º a 24, 53 a 69, 131 a 140. BRASIL. Lei nº 9.394, de 20 de dezembro de 1996. Estabelece as Diretrizes e Bases da Educação Nacional. BRASIL. Lei nº 13.185, de 6 de novembro de 2015. Institui o Programa de Combate à Intimidação Sistemática (Bullying). BRASIL. Lei nº 13.257, de 8 de março de 2016. Políticas públicas para primeira infância. BRASIL. Lei nº 13.722/2018, de 4 de outubro de 2018. Capacitação em noções básicas de primeiros socorros. BRASIL. Lei nº 14.533, de 11 de janeiro de 2023. Institui a Política Nacional de Educação Digital. BRASIL. Lei nº 15.388, de 14 de abril de 2026. Plano Nacional de Educação. BRASIL. Parecer CNE/CEB nº 7/2010, de 7 de abril de 2010. Diretrizes Curriculares Nacionais Gerais para a Educação Básica. BRASIL. Parecer CNE/CP 08, de 6 de março de 2012. Diretrizes Nacionais para a Educação em Direitos Humanos. BRASIL. Parecer CNE/CEB nº 11/2010, de 7 de julho de 2010. Diretrizes Curriculares Nacionais para o Brasil. BRASIL. Parecer CNE/CEB nº 17, de 03 de julho de 2001. Diretrizes Curriculares Nacionais para a Educação Especial na Educação Básica. BRASIL. Parecer CNE/CEB nº 20/2009, de 11 de novembro de 2009. Revisão das diretrizes curriculares nacionais para a Educação Infantil. BRASIL. Resolução CNE/CEB nº 2, de 11 de setembro de 2001. Institui Diretrizes Nacionais para a Educação Especial na Educação Básica. BRASIL. Resolução CNE/CEB nº 02, de 21 de março de 2025. Institui as Diretrizes Operacionais Nacionais sobre o uso de dispositivos digitais em espaços escolares e integração curricular de educação digital e midiática. BRASIL. Resolução CNE/CEB nº 04, de 13 de julho de 2010. Diretrizes Curriculares Nacionais Gerais para a Educação Básica. BRASIL. Resolução CNE/CEB nº 5/2009, de 17 de dezembro de 2009. Fixa as diretrizes curriculares nacionais para a Educação Infantil. BRASIL. Resolução CNE/CEB nº 07, de 14 de dezembro de 2010. Fixa Diretrizes Curriculares Nacionais para o Ensino Fundamental de 9 (nove) anos. BRASIL. Resolução CNE/CEB nº 07, de 1º de agosto de 2025. Institui as Diretrizes Operacionais acionais para a Educação Integral em Tempo Integral na Educação Básica."
+  }
+ ],
+ "comuns": {
+  "medio": {
+   "Língua Portuguesa": "Leitura e interpretação de diversos tipos de textos (literários e não literários). Sinônimos e antônimos. Sentido próprio e figurado das palavras. Pontuação. Ortografia. Classes de palavras: substantivo, artigo, adjetivo, numeral, pronome, verbo, advérbio, preposição, conjunção e interjeição: uso e sentido que imprimem às relações que estabelecem. Concordância verbal e nominal. Regência verbal e nominal. Colocação pronominal. Crase.",
+   "Matemática e Raciocínio Lógico": "Operações com números reais. Mínimo múltiplo comum e máximo divisor comum. Razão e proporção. Porcentagem. Regra de três simples e composta. Média aritmética simples e ponderada. Juro simples. Sistema de equações do 1º grau. Relação entre grandezas: tabelas e gráficos. Sistemas de medidas usuais. Noções de geometria: forma, perímetro, área, volume, ângulo, teorema de Pitágoras. Resolução de situações-problema. Estrutura lógica das relações arbitrárias entre pessoas, lugares, coisas, eventos fictícios; dedução de novas informações das relações fornecidas e avaliação das condições usadas para estabelecer a estrutura daquelas relações. Identificação de regularidades de uma sequência, numérica ou figural, de modo a indicar qual é o elemento de uma dada posição. Estruturas lógicas, lógicas de argumentação, diagramas lógicos, sequências.",
+   "Noções de Informática": "MS-Windows em sua versão mais recente: conceito de pastas, diretórios, arquivos e atalhos, área de trabalho, área de transferência, manipulação de arquivos e pastas, uso dos menus, programas e aplicativos, interação com o conjunto de aplicativos. MS-Word em sua versão mais recente: estrutura básica dos documentos, edição e formatação de textos, cabeçalhos, parágrafos, fontes, colunas, marcadores simbólicos e numéricos, tabelas, impressão, controle de quebras e numeração de páginas, legendas, índices, inserção de objetos, campos predefinidos, caixas de texto. MS-Excel em sua versão mais recente: estrutura básica das planilhas, conceitos de células, linhas, colunas, pastas e gráficos, elaboração de tabelas e gráficos, uso de fórmulas, funções e macros, impressão, inserção de objetos, campos predefinidos, controle de quebras e numeração de páginas, obtenção de dados externos, classificação de dados. MS-PowerPoint em sua versão mais recente: estrutura básica das apresentações, conceitos de slides, anotações, régua, guias, cabeçalhos e rodapés, noções de edição e formatação de apresentações, inserção de objetos, numeração de páginas, botões de ação, animação e transição entre slides. Correio Eletrônico: uso de correio eletrônico, preparo e envio de mensagens, anexação de arquivos. Internet: navegação internet, conceitos de URL, links, sites, busca e impressão de páginas."
+  },
+  "tecnico": {
+   "Língua Portuguesa": "Leitura e interpretação de diversos tipos de textos (literários e não literários). Sinônimos e antônimos. Sentido próprio e figurado das palavras. Pontuação. Ortografia. Classes de palavras: substantivo, artigo, adjetivo, numeral, pronome, verbo, advérbio, preposição, conjunção e interjeição: uso e sentido que imprimem às relações que estabelecem. Concordância verbal e nominal. Regência verbal e nominal. Colocação pronominal. Crase.",
+   "Matemática e Raciocínio Lógico": "Operações com números reais. Mínimo múltiplo comum e máximo divisor comum. Razão e proporção. Porcentagem. Regra de três simples e composta. Média aritmética simples e ponderada. Juro simples. Sistema de equações do 1º grau. Relação entre grandezas: tabelas e gráficos. Sistemas de medidas usuais. Noções de geometria: forma, perímetro, área, volume, ângulo, teorema de Pitágoras. Resolução de situações-problema. Estrutura lógica das relações arbitrárias entre pessoas, lugares, coisas, eventos fictícios; dedução de novas informações das relações fornecidas e avaliação das condições usadas para estabelecer a estrutura daquelas relações. Identificação de regularidades de uma sequência, numérica ou figural, de modo a indicar qual é o elemento de uma dada posição. Estruturas lógicas, lógicas de argumentação, diagramas lógicos, sequências.",
+   "Noções de Informática": "MS-Windows em sua versão mais recente: conceito de pastas, diretórios, arquivos e atalhos, área de trabalho, área de transferência, manipulação de arquivos e pastas, uso dos menus, programas e aplicativos, interação com o conjunto de aplicativos. MS-Word em sua versão mais recente: estrutura básica dos documentos, edição e formatação de textos, cabeçalhos, parágrafos, fontes, colunas, marcadores simbólicos e numéricos, tabelas, impressão, controle de quebras e numeração de páginas, legendas, índices, inserção de objetos, campos predefinidos, caixas de texto. MS-Excel em sua versão mais recente: estrutura básica das planilhas, conceitos de células, linhas, colunas, pastas e gráficos, elaboração de tabelas e gráficos, uso de fórmulas, funções e macros, impressão, inserção de objetos, campos predefinidos, controle de quebras e numeração de páginas, obtenção de dados externos, classificação de dados. MS-PowerPoint em sua versão mais recente: estrutura básica das apresentações, conceitos de slides, anotações, régua, guias, cabeçalhos e rodapés, noções de edição e formatação de apresentações, inserção de objetos, numeração de páginas, botões de ação, animação e transição entre slides. Correio Eletrônico: uso de correio eletrônico, preparo e envio de mensagens, anexação de arquivos. Internet: navegação internet, conceitos de URL, links, sites, busca e impressão de páginas."
+  },
+  "superior": {
+   "Língua Portuguesa": "Leitura e interpretação de diversos tipos de textos (literários e não literários). Sinônimos e antônimos. Sentido próprio e figurado das palavras. Figuras de Linguagem. Ortografia. Pontuação. Classes de palavras: substantivo, artigo, adjetivo, numeral, pronome, verbo, advérbio, preposição, conjunção e interjeição: uso e sentido que imprimem às relações que estabelecem. Concordância verbal e nominal. Análise sintática. Colocação pronominal. Regência verbal e nominal. Crase. Coesão. Redação oficial: atributos da redação oficial, pronomes de tratamento, tipos de documentos.",
+   "Matemática e Raciocínio Lógico": "Operações com números reais. Mínimo múltiplo comum e máximo divisor comum. Razão e proporção. Porcentagem. Regra de três simples e composta. Média aritmética simples e ponderada. Juro simples. Sistema de equações do 1º grau. Relação entre grandezas: tabelas e gráficos. Sistemas de medidas usuais. Noções de geometria: forma, perímetro, área, volume, ângulo, teorema de Pitágoras. Resolução de situações-problema. Estrutura lógica das relações arbitrárias entre pessoas, lugares, coisas, eventos fictícios; dedução de novas informações das relações fornecidas e avaliação das condições usadas para estabelecer a estrutura daquelas relações. Identificação de regularidades de uma sequência, numérica ou figural, de modo a indicar qual é o elemento de uma dada posição. Estruturas lógicas, lógicas de argumentação, diagramas lógicos, sequências.",
+   "Noções de Informática": "MS-Windows em sua versão mais recente: conceito de pastas, diretórios, arquivos e atalhos, área de trabalho, área de transferência, manipulação de arquivos e pastas, uso dos menus, programas e aplicativos, interação com o conjunto de aplicativos. MS-Word em sua versão mais recente: estrutura básica dos documentos, edição e formatação de textos, cabeçalhos, parágrafos, fontes, colunas, marcadores simbólicos e numéricos, tabelas, impressão, controle de quebras e numeração de páginas, legendas, índices, inserção de objetos, campos predefinidos, caixas de texto. MS-Excel em sua versão mais recente: estrutura básica das planilhas, conceitos de células, linhas, colunas, pastas e gráficos, elaboração de tabelas e gráficos, uso de fórmulas, funções e macros, impressão, inserção de objetos, campos predefinidos, controle de quebras e numeração de páginas, obtenção de dados externos, classificação de dados. MS-PowerPoint em sua versão mais recente: estrutura básica das apresentações, conceitos de slides, anotações, régua, guias, cabeçalhos e rodapés, noções de edição e formatação de apresentações, inserção de objetos, numeração de páginas, botões de ação, animação e transição entre slides. Correio Eletrônico: uso de correio eletrônico, preparo e envio de mensagens, anexação de arquivos. Internet: navegação internet, conceitos de URL, links, sites, busca e impressão de páginas."
+  }
+ },
+ "ano": 2026,
+ "banca": "Avança SP",
+ "dataProva": "2027-02-28",
+ "cadastroReserva": true,
+ "validade": "2 (dois) anos, contados da publicação da homologação, prorrogável por igual período.",
+ "notaMinima": "50 dos 100 pontos da prova objetiva. Para médico, a prova só classifica (não vale para Médico Veterinário)."
+}

@@ -145,3 +145,6 @@ A licença continua a do arquivo de origem (tabelas acima). As versões de baixa
 | jurema-pe.png | Jurema-PE | Logo oficial no site da Prefeitura, só o brasão, ampliado | Símbolo oficial do município |
 | elesbao-veloso-pi.png | Elesbão Veloso-PI | Cabeçalho do edital nº 01/2026, ampliado | Símbolo oficial do município |
 | duartina-sp.png | Duartina-SP | Wikimedia Commons, "Brasão de Duartina.jpg" (Prefeitura Municipal de Duartina), fundo retirado | Domínio público |
+| taboao-da-serra-sp.png | Taboão da Serra-SP | Wikimedia Commons, "Brasão de Taboão da Serra.svg" | Domínio público |
+| aparecida-sp.png | Aparecida-SP | Wikimedia Commons, "Brasão de Aparecida, SP.svg" (Enzo Silveira) | Domínio público |
+| sao-miguel-arcanjo-sp.png | São Miguel Arcanjo-SP | Wikimedia Commons, "Brasão sma.JPG" (Toninhosma), fundo retirado | Domínio público |

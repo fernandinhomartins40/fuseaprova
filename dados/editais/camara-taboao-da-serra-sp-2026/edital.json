@@ -1,0 +1,446 @@
+{
+ "slug": "camara-taboao-da-serra-sp-2026",
+ "pasta": "camaraTaboaoDaSerra2026",
+ "constante": "CAMARA_TABOAO_DA_SERRA",
+ "municipio": "Taboão da Serra",
+ "uf": "SP",
+ "camara": true,
+ "orgao": "Câmara Municipal de Taboão da Serra",
+ "numero": "Concurso Público nº 01/2026",
+ "publicacao": "2026-12-11",
+ "regime": "Estatutário (Lei Complementar Municipal nº 18/1994).",
+ "links": [
+  {
+   "titulo": "Página do concurso na Avança SP",
+   "url": "https://www.avancasp.org.br/informacoes/303/"
+  },
+  {
+   "titulo": "Edital nº 01/2026 em PDF",
+   "url": "https://anexos-r2.selecao.net.br/uploads/301/concursos/303/anexos/8c12a305-cf7f-40f5-b53a-d96088fad38a.pdf"
+  }
+ ],
+ "cronograma": [
+  {
+   "inicio": "2026-12-11",
+   "texto": "Publicação do edital"
+  },
+  {
+   "inicio": "2026-12-11",
+   "fim": "2027-01-11",
+   "texto": "Inscrições, pela internet"
+  },
+  {
+   "inicio": "2026-12-11",
+   "fim": "2026-12-16",
+   "texto": "Pedido de isenção da taxa"
+  },
+  {
+   "inicio": "2026-12-28",
+   "texto": "Resultado definitivo dos pedidos de isenção"
+  },
+  {
+   "inicio": "2027-01-12",
+   "texto": "Último dia para pagar a taxa"
+  },
+  {
+   "inicio": "2027-01-25",
+   "texto": "Resultado definitivo de PcD, condições especiais e nome social"
+  },
+  {
+   "inicio": "2027-02-19",
+   "texto": "Lista de inscritos e locais de prova"
+  },
+  {
+   "inicio": "2027-02-28",
+   "texto": "Prova objetiva (data prevista)"
+  },
+  {
+   "inicio": "2027-03-01",
+   "texto": "Gabarito preliminar, após as 17h"
+  },
+  {
+   "inicio": "2027-03-02",
+   "fim": "2027-03-03",
+   "texto": "Recursos do gabarito"
+  },
+  {
+   "inicio": "2027-03-22",
+   "texto": "Gabarito definitivo e resultado preliminar"
+  },
+  {
+   "inicio": "2027-03-23",
+   "fim": "2027-03-24",
+   "texto": "Recursos do resultado"
+  },
+  {
+   "inicio": "2027-03-29",
+   "texto": "Resultado definitivo da prova objetiva"
+  }
+ ],
+ "inscricoes": {
+  "inicio": "2026-12-11",
+  "fim": "2027-01-11"
+ },
+ "provas": [
+  {
+   "nivel": "fundamental",
+   "materias": [
+    {
+     "nome": "Língua Portuguesa",
+     "questoes": 15,
+     "valor": 2.5,
+     "total": 37.5
+    },
+    {
+     "nome": "Raciocínio Lógico",
+     "questoes": 10,
+     "valor": 2.5,
+     "total": 25.0
+    },
+    {
+     "nome": "Noções de Informática",
+     "questoes": 5,
+     "valor": 2.5,
+     "total": 12.5
+    },
+    {
+     "nome": "Conhecimentos Específicos",
+     "questoes": 10,
+     "valor": 2.5,
+     "total": 25.0
+    }
+   ]
+  },
+  {
+   "nivel": "medio",
+   "materias": [
+    {
+     "nome": "Língua Portuguesa",
+     "questoes": 20,
+     "valor": 2.0,
+     "total": 40.0
+    },
+    {
+     "nome": "Raciocínio Lógico",
+     "questoes": 10,
+     "valor": 2.0,
+     "total": 20.0
+    },
+    {
+     "nome": "Noções de Informática",
+     "questoes": 10,
+     "valor": 2.0,
+     "total": 20.0
+    },
+    {
+     "nome": "Conhecimentos Específicos",
+     "questoes": 10,
+     "valor": 2.0,
+     "total": 20.0
+    }
+   ]
+  },
+  {
+   "nivel": "tecnico",
+   "materias": [
+    {
+     "nome": "Língua Portuguesa",
+     "questoes": 20,
+     "valor": 2.0,
+     "total": 40.0
+    },
+    {
+     "nome": "Raciocínio Lógico",
+     "questoes": 10,
+     "valor": 2.0,
+     "total": 20.0
+    },
+    {
+     "nome": "Noções de Informática",
+     "questoes": 10,
+     "valor": 2.0,
+     "total": 20.0
+    },
+    {
+     "nome": "Conhecimentos Específicos",
+     "questoes": 10,
+     "valor": 2.0,
+     "total": 20.0
+    }
+   ]
+  },
+  {
+   "nivel": "superior",
+   "materias": [
+    {
+     "nome": "Língua Portuguesa",
+     "questoes": 25,
+     "valor": 1.6667,
+     "total": 41.6675
+    },
+    {
+     "nome": "Raciocínio Lógico",
+     "questoes": 10,
+     "valor": 1.6667,
+     "total": 16.667
+    },
+    {
+     "nome": "Noções de Informática",
+     "questoes": 10,
+     "valor": 1.6667,
+     "total": 16.667
+    },
+    {
+     "nome": "Conhecimentos Específicos",
+     "questoes": 15,
+     "valor": 1.6667,
+     "total": 25.0005
+    }
+   ]
+  }
+ ],
+ "retificacoes": [],
+ "cargos": [
+  {
+   "codigo": 1,
+   "nome": "Auxiliar de Serviços Gerais",
+   "nivel": "fundamental",
+   "vagas": 4,
+   "vagasTexto": "04 + CR",
+   "salario": "R$ 1.892,32",
+   "carga": "40h semanais",
+   "taxa": "R$ 52,00",
+   "requisitos": [
+    "Ensino Fundamental Completo."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 28/02/2027 (data prevista), de manhã, às 9h. 40 questões com 5 alternativas, em 3 horas. Para passar: 50 dos 100 pontos."
+    }
+   ],
+   "prova": "fundamental",
+   "area": "servicos_gerais",
+   "profissoes": [
+    "servicos_gerais"
+   ],
+   "especificos": "Noções de organização, limpeza, higienização e conservação de ambientes, mobiliário e equipamentos. Produtos de limpeza: finalidade, diluição, armazenamento e riscos. Utensílios, ferramentas e equipamentos: uso, guarda e conservação. Noções de manutenção predial e pequenos reparos (elétrica, hidráulica, alvenaria, pintura e marcenaria). Remoção e transporte de móveis, equipamentos e materiais e postura no levantamento de cargas. Controle de materiais, almoxarifado e noções de inventário de bens patrimoniais. Noções de biossegurança, segurança do trabalho e uso de EPI (NR-6 e suas alterações). Prevenção e combate a incêndio (NR-23). Noções de primeiros socorros. Relações humanas no trabalho e ética no serviço público."
+  },
+  {
+   "codigo": 2,
+   "nome": "Almoxarife",
+   "nivel": "medio",
+   "vagas": 1,
+   "vagasTexto": "01 + CR",
+   "salario": "R$ 4.926,29",
+   "carga": "40h semanais",
+   "taxa": "R$ 68,00",
+   "requisitos": [
+    "Ensino Médio Completo."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 28/02/2027 (data prevista), de manhã, às 9h. 50 questões com 5 alternativas, em 3 horas. Para passar: 50 dos 100 pontos."
+    }
+   ],
+   "prova": "medio",
+   "area": "administrativo",
+   "profissoes": [
+    "almoxarife"
+   ],
+   "especificos": "Almoxarifado: conceito, objetivos e organização. Funções do almoxarife. Gestão de materiais e controle de estoques. Material de consumo e material permanente: conceitos e critérios de classificação. Recebimento, conferência, aceitação, armazenamento, movimentação, distribuição e expedição de materiais. Controle de entradas e saídas. Critérios e técnicas de armazenagem. Identificação, codificação e classificação de materiais. Tipos de armazenamento e de estoques. Estoque mínimo, máximo e de segurança. Método de classificação ABC. Inventário físico e contagem cíclica. Ficha de controle de estoque. Equipamentos utilizados em almoxarifados. Carga unitária: conceito, tipos e vantagens. Organização, limpeza, conservação e segurança no almoxarifado. Documentos utilizados na gestão de materiais: requisição, ordem de compra, nota fiscal, registro de entrada e saída e relatórios de consumo. Planejamento da reposição de estoques. Levantamento das necessidades de materiais. Documento de Formalização de Demanda (DFD). Plano de Contratações Anual (PCA). Noções de compras públicas aplicadas ao planejamento de materiais. Sistemas informatizados de controle de estoque e almoxarifado. Noções de logística interna e gestão operacional de materiais."
+  },
+  {
+   "codigo": 3,
+   "nome": "Auxiliar de Administração",
+   "nivel": "medio",
+   "vagas": 6,
+   "vagasTexto": "06 + CR",
+   "salario": "R$ 2.674,27",
+   "carga": "40h semanais",
+   "taxa": "R$ 68,00",
+   "requisitos": [
+    "Ensino Médio Completo."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 28/02/2027 (data prevista), à tarde, às 14h30. 50 questões com 5 alternativas, em 3 horas. Para passar: 50 dos 100 pontos."
+    }
+   ],
+   "prova": "medio",
+   "area": "administrativo",
+   "profissoes": [
+    "administrativo"
+   ],
+   "especificos": "Rotinas administrativas e redação oficial: elaboração, registro, conferência, controle e organização de documentos administrativos, tais como atas, ofícios, memorandos, cartas, circulares, requerimentos, despachos, declarações, certidões, registros de juntada e demais expedientes administrativos. Protocolo administrativo: recebimento, registro, distribuição, tramitação, movimentação, remessa, expedição e arquivamento de documentos e processos administrativos. Organização, controle e acompanhamento de processos administrativos. Gestão documental: classificação, organização, guarda, conservação, pesquisa, localização e temporalidade de documentos físicos e digitais. Elaboração e atualização de relatórios, demonstrativos, formulários, cadastros e registros administrativos. Atendimento ao público, comunicação interpessoal e prestação de informações sobre documentos e processos administrativos. Controle de correspondências, protocolos e registros administrativos. Noções de execução orçamentária e financeira: instrução de processos de despesa; empenho, liquidação e pagamento. Noções de gestão de materiais e patrimônio: requisição, recebimento e controle de materiais de consumo; controle e inventário de bens patrimoniais. Transparência e acesso à informação: Lei de Acesso à Informação (Lei Federal nº 12.527/2011) e Lei Geral de Proteção de Dados Pessoais (Lei Federal nº 13.709/2018). Ética e sigilo profissional. Princípios da Administração Pública: legalidade, impessoalidade, moralidade, publicidade e eficiência."
+  },
+  {
+   "codigo": 4,
+   "nome": "Recepcionista",
+   "nivel": "medio",
+   "vagas": 5,
+   "vagasTexto": "05 + CR",
+   "salario": "R$ 2.111,27",
+   "carga": "40h semanais",
+   "taxa": "R$ 68,00",
+   "requisitos": [
+    "Ensino Médio Completo."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 28/02/2027 (data prevista), à tarde, às 14h30. 50 questões com 5 alternativas, em 3 horas. Para passar: 50 dos 100 pontos."
+    }
+   ],
+   "prova": "medio",
+   "area": "administrativo",
+   "profissoes": [
+    "administrativo"
+   ],
+   "especificos": "Técnicas de comunicação e qualidade no atendimento ao público. Formas de atendimento ao público e telefone. Relações humanas no trabalho. Noções de protocolo. Acesso e sigilo dos Documentos Públicos. Digitalização dos documentos originais. Gestão, manutenção e preservação dos documentos digitalizados. Princípios arquivísticos. Noções básicas de arquivos. Organização e arquivamento de documentos e correspondências. O arquivo e as técnicas de arquivamento. Classificação da correspondência. Redação e documentos oficiais: formas de tratamento, elaboração, organização e expedição de documentos oficiais como relatório, ofício, aviso, ata, atestado, declaração, despacho, portaria, moção, pedido de providência, requerimento, circular etc. Fluxo de entrada e saída de documentos. Tipos de agenda. Serviço Postal. Utilização da copiadora. Telefones úteis e de emergência. Transferências de chamadas telefônicas em PABX. Imagem profissional. Sigilo profissional. Ética profissional. Comunicação institucional."
+  },
+  {
+   "codigo": 5,
+   "nome": "Técnico de Manutenção",
+   "nivel": "tecnico",
+   "vagas": 1,
+   "vagasTexto": "01 + CR",
+   "salario": "R$ 4.926,29",
+   "carga": "40h semanais",
+   "taxa": "R$ 68,00",
+   "requisitos": [
+    "Ensino Médio Completo + Curso Técnico Completo na Área de Atuação."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 28/02/2027 (data prevista), à tarde, às 14h30. 50 questões com 5 alternativas, em 3 horas. Para passar: 50 dos 100 pontos."
+    },
+    {
+     "nome": "Prova prática",
+     "carater": "classificatório",
+     "detalhe": "Para os 11 melhores habilitados na objetiva (10 da ampla concorrência e 1 PcD), em data a ser marcada por edital. Vale de 0 a 100 pontos; quem faltar ou tirar 0 é eliminado."
+    }
+   ],
+   "prova": "tecnico",
+   "area": "operacional",
+   "profissoes": [
+    "eletricista"
+   ],
+   "especificos": "Manutenção predial elétrica: instalações elétricas prediais em baixa tensão; manutenção preventiva e corretiva de máquinas, motores e equipamentos elétricos; diagnóstico de defeitos, consertos e troca de componentes; testes de funcionamento após o reparo; uso de ferramentas e materiais de trabalho. Manutenção predial hidráulica: noções de hidráulica aplicada a instalações prediais de água e esgoto; instalação, modificação, reparo e conservação de tubulações, válvulas e registros; inspeção e manutenção preventiva e corretiva de instalações hidrossanitárias; identificação e uso de ferramentas específicas para hidráulica. Alvenaria e acabamentos: preparo de argamassa, assentamento de tijolos e blocos, revestimentos, reparos em alvenaria, pisos e azulejos. Serralheria e pintura: noções de corte, montagem e reparo de peças metálicas; preparo de superfícies, tipos de tinta e técnicas de aplicação. Levantamento de materiais e custos: unidades de medida, cálculo de áreas e volumes e estimativa de quantidade de materiais e mão de obra. Segurança do trabalho: cuidados de segurança em todas as operações; uso de EPIs e de equipamentos de proteção coletiva (EPCs); manuseio correto de ferramentas, materiais e produtos utilizados na atividade; remoção de resíduos e organização do local de trabalho."
+  },
+  {
+   "codigo": 6,
+   "nome": "Vigia",
+   "nivel": "medio",
+   "vagas": 2,
+   "vagasTexto": "02 + CR",
+   "salario": "R$ 2.111,27",
+   "carga": "40h semanais",
+   "taxa": "R$ 68,00",
+   "requisitos": [
+    "Ensino Médio Completo."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 28/02/2027 (data prevista), de manhã, às 9h. 50 questões com 5 alternativas, em 3 horas. Para passar: 50 dos 100 pontos."
+    }
+   ],
+   "prova": "medio",
+   "area": "operacional",
+   "profissoes": [
+    "vigia"
+   ],
+   "especificos": "Serviços de portaria. Noções de segurança patrimonial. Vigilância do Patrimônio Público. Noções de segurança pessoal e patrimonial. Controle de entrada e saída de veículos em estacionamento. Ronda. Prática de atendimento de telefone e anotações de informações e recados. Elaboração de boletins de ocorrência. Prevenção de acidentes. Prevenção de incêndios. Manutenção da segurança no trabalho. Noções de combate a incêndios e de primeiros socorros. Regras básicas de comportamento profissional. Relacionamento humano. Deveres dos servidores públicos. Noções de primeiros socorros."
+  },
+  {
+   "codigo": 7,
+   "nome": "Controlador Interno",
+   "nivel": "superior",
+   "vagas": 1,
+   "vagasTexto": "01 + CR",
+   "salario": "R$ 10.882,14",
+   "carga": "40h semanais",
+   "taxa": "R$ 88,00",
+   "requisitos": [
+    "Ensino Superior Completo em Administração, Administração Pública, Ciências Contábeis, Economia ou Direito."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 28/02/2027 (data prevista), de manhã, às 9h. 60 questões com 5 alternativas, em 3 horas. Para passar: 50 dos 100 pontos."
+    }
+   ],
+   "prova": "superior",
+   "area": "administrativo",
+   "profissoes": [
+    "controle_interno"
+   ],
+   "especificos": "Constituição Federal: Administração Pública (arts. 37 a 41); Poder Legislativo Municipal e limites de despesa da Câmara (arts. 29, 29-A e 31); fiscalização contábil, financeira e orçamentária (arts. 70 a 75); finanças públicas e orçamentos (arts. 163 a 169). Controle da Administração Pública: controle interno, externo e social; sistema de controle interno — finalidades, competências e integração com o controle externo; competências do Tribunal de Contas; legalidade, legitimidade, economicidade, eficiência e eficácia. Auditoria governamental: planejamento, execução, achados e relatórios; gestão de riscos e controles internos administrativos. Normas gerais de direito financeiro (Lei Federal nº 4.320/1964): estágios da despesa, restos a pagar, regime de adiantamento e controle da execução orçamentária. Planejamento e orçamento: Plano Plurianual, Lei de Diretrizes Orçamentárias, Lei Orçamentária Anual e créditos adicionais. Lei de Responsabilidade Fiscal (Lei Complementar Federal nº 101/2000): metas fiscais, despesa com pessoal e seus limites, restos a pagar, Relatório Resumido da Execução Orçamentária, Relatório de Gestão Fiscal e transparência. Crimes contra as finanças públicas (Lei Federal nº 10.028/2000). Contabilidade aplicada ao setor público: patrimônio público, controle de bens e demonstrações contábeis. Lei de Licitações e Contratos Administrativos (Lei Federal nº 14.133/2021): modalidades, contratação direta, contratos administrativos, fiscalização e sanções. Prestação de contas, tomada de contas e tomada de contas especial. Fiscalização pelo Tribunal de Contas do Estado de São Paulo: instruções aplicáveis às Câmaras Municipais, relatórios do controle interno, prestação de contas anual e sistema AUDESP. Improbidade administrativa (Lei Federal nº 8.429/1992, com as alterações da Lei Federal nº 14.230/2021). Responsabilização de pessoas jurídicas por atos contra a Administração Pública (Lei Federal nº 12.846/2013). Responsabilidade de prefeitos e vereadores (Decreto-Lei Federal nº 201/1967). Processo administrativo: contraditório e ampla defesa. Lei de Acesso à Informação (Lei Federal nº 12.527/2011) e Portal da Transparência. Direitos do usuário dos serviços públicos, ouvidoria e tratamento de denúncias (Lei Federal nº 13.460/2017). Lei Geral de Proteção de Dados Pessoais (Lei Federal nº 13.709/2018). Estatuto dos Servidores Públicos do Município (Lei Complementar nº 18/1994): direitos, deveres e proibições, responsabilidade do servidor e processo administrativo disciplinar. Lei Orgânica do Município e Regimento Interno da Câmara. Ética no serviço público."
+  },
+  {
+   "codigo": 8,
+   "nome": "Ouvidor",
+   "nivel": "superior",
+   "vagas": 1,
+   "vagasTexto": "01 + CR",
+   "salario": "R$ 10.882,14",
+   "carga": "40h semanais",
+   "taxa": "R$ 88,00",
+   "requisitos": [
+    "Ensino Superior Completo."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 28/02/2027 (data prevista), à tarde, às 14h30. 60 questões com 5 alternativas, em 3 horas. Para passar: 50 dos 100 pontos."
+    }
+   ],
+   "prova": "superior",
+   "area": "administrativo",
+   "profissoes": [
+    "administrativo"
+   ],
+   "especificos": "Constituição Federal: Administração Pública e participação do usuário (art. 37 e § 3º); direito de petição, de acesso à informação e de obtenção de certidões (art. 5º); Poder Legislativo Municipal e fiscalização do Município (arts. 29 a 31); fiscalização contábil, financeira e orçamentária e legitimidade para denúncia ao Tribunal de Contas (arts. 70 a 75, em especial o art. 74, § 3º). Ouvidoria no setor público: conceito, princípios e atribuições; instrumento de participação e controle social; perfil e atuação do ouvidor; autonomia, imparcialidade e sigilo. Manifestações: reclamação, denúncia, sugestão, elogio e solicitação; recebimento, tratamento, encaminhamento, prazos e resposta conclusiva. Proteção da identidade do manifestante e do denunciante. Canais de atendimento presencial, telefônico e digital. Relatórios de gestão da ouvidoria e guarda da documentação. Código de Defesa do Usuário do Serviço Público (Lei Federal nº 13.460/2017). Lei de Acesso à Informação (Lei Federal nº 12.527/2011): transparência ativa e passiva, pedido de acesso, prazos, recursos e informações sigilosas e pessoais. Serviço de recebimento de denúncias e proteção ao informante (Lei Federal nº 13.608/2018, com as alterações da Lei Federal nº 13.964/2019). Lei Geral de Proteção de Dados Pessoais (Lei Federal nº 13.709/2018). Controle da Administração Pública: controle interno, externo e social; atuação do Tribunal de Contas e do Ministério Público; Tribunal de Contas do Estado de São Paulo — competências e encaminhamento de notícias de irregularidade. Improbidade administrativa (Lei Federal nº 8.429/1992, com as alterações da Lei Federal nº 14.230/2021). Responsabilização de pessoas jurídicas por atos contra a Administração Pública (Lei Federal nº 12.846/2013). Responsabilidade de prefeitos e vereadores (Decreto-Lei Federal nº 201/1967). Responsabilidade administrativa, civil e penal dos agentes públicos. Crimes contra a Administração Pública (Código Penal, arts. 312 a 327). Sindicância, processo administrativo disciplinar e correição; Estatuto dos Servidores Públicos do Município (Lei Complementar nº 18/1994): deveres e proibições e responsabilidade do servidor. Processo administrativo: contraditório e ampla defesa. Atendimento ao público: comunicação, escuta ativa, mediação de conflitos e atendimento prioritário (Lei Federal nº 10.048/2000). Acessibilidade e atendimento à pessoa com deficiência (Lei Federal nº 13.146/2015). Lei Orgânica do Município e Regimento Interno da Câmara. Redação oficial: ofícios, memorandos, relatórios e pareceres. Ética no serviço público."
+  }
+ ],
+ "comuns": {
+  "fundamental": {
+   "Língua Portuguesa": "Leitura e interpretação de diversos tipos de textos (literários e não literários). Sinônimos e antônimos. Pontuação. Ortografia. Classes de palavras: substantivo, artigo, adjetivo, numeral, pronome, verbo, advérbio, preposição, conjunção e interjeição: uso e sentido que imprimem às relações que estabelecem. Concordância verbal e nominal. Crase.",
+   "Raciocínio Lógico": "Compreensão e resolução de problemas lógicos cotidianos; sequências lógicas simples (números, figuras, palavras e dias da semana); orientação espacial e temporal (esquerda/direita, antes/depois, calendários e horas); associação lógica (correspondência entre pessoas, objetos e lugares); padrões e regularidades; noções básicas de conjuntos (pertinência e agrupamento).",
+   "Noções de Informática": "MS-Windows em sua versão mais recente: área de trabalho, ícones e janelas; pastas e arquivos; criar, abrir, salvar, renomear, copiar, mover e excluir arquivos e pastas; Lixeira. MS-Word em sua versão mais recente: digitação, edição e formatação básica de textos — fonte, tamanho, cor, negrito, itálico, sublinhado e alinhamento de parágrafos; salvar e imprimir documentos. MS-Excel em sua versão mais recente: noções de planilha — linhas, colunas e células; digitação de dados; soma e operações aritméticas simples; salvar e imprimir. Correio eletrônico: receber e enviar mensagens, anexar arquivos. Internet: uso do navegador, endereços de sites e pesquisa de informações."
+  },
+  "medio": {
+   "Língua Portuguesa": "Leitura e interpretação de diversos tipos de textos (literários e não literários). Sinônimos e antônimos. Sentido próprio e figurado das palavras. Pontuação. Ortografia. Classes de palavras: substantivo, artigo, adjetivo, numeral, pronome, verbo, advérbio, preposição, conjunção e interjeição: uso e sentido que imprimem às relações que estabelecem. Concordância verbal e nominal. Regência verbal e nominal. Colocação pronominal. Crase.",
+   "Raciocínio Lógico": "Estruturas lógicas e lógica sentencial (proposições simples e compostas, conectivos, tabelas-verdade, equivalências e negações); lógica de argumentação (analogias, inferências, deduções, validade de argumentos e conclusões); lógica de primeira ordem (quantificadores universal e existencial e suas negações); diagramas lógicos (silogismos e relações entre conjuntos); estrutura lógica das relações arbitrárias entre pessoas, lugares, objetos ou eventos fictícios; dedução de novas informações das relações fornecidas e avaliação das condições usadas para estabelecer a estrutura daquelas relações; identificação de regularidades de uma sequência (numérica, figural ou de letras), de modo a indicar qual é o elemento de uma dada posição; problemas de verdades e mentiras; orientação espacial e temporal; princípio da casa dos pombos.",
+   "Noções de Informática": "MS-Windows em sua versão mais recente: conceito de pastas, diretórios, arquivos e atalhos, área de trabalho, área de transferência, manipulação de arquivos e pastas, uso dos menus, programas e aplicativos, interação com o conjunto de aplicativos. MS-Word em sua versão mais recente: estrutura básica dos documentos, edição e formatação de textos, cabeçalhos, parágrafos, fontes, colunas, marcadores simbólicos e numéricos, tabelas, impressão, controle de quebras e numeração de páginas, legendas, índices, inserção de objetos, campos predefinidos, caixas de texto. MS-Excel em sua versão mais recente: estrutura básica das planilhas, conceitos de células, linhas, colunas, pastas e gráficos, elaboração de tabelas e gráficos, uso de fórmulas, funções e macros, impressão, inserção de objetos, campos predefinidos, controle de quebras e numeração de páginas, obtenção de dados externos, classificação de dados. MS-PowerPoint em sua versão mais recente: estrutura básica das apresentações, conceitos de slides, anotações, régua, guias, cabeçalhos e rodapés, noções de edição e formatação de apresentações, inserção de objetos, numeração de páginas, botões de ação, animação e transição entre slides. Correio Eletrônico: uso de correio eletrônico, preparo e envio de mensagens, anexação de arquivos. Internet: navegação internet, conceitos de URL, links, sites, busca e impressão de páginas."
+  },
+  "tecnico": {
+   "Língua Portuguesa": "Leitura e interpretação de diversos tipos de textos (literários e não literários). Sinônimos e antônimos. Sentido próprio e figurado das palavras. Pontuação. Ortografia. Classes de palavras: substantivo, artigo, adjetivo, numeral, pronome, verbo, advérbio, preposição, conjunção e interjeição: uso e sentido que imprimem às relações que estabelecem. Concordância verbal e nominal. Regência verbal e nominal. Colocação pronominal. Crase.",
+   "Raciocínio Lógico": "Estruturas lógicas e lógica sentencial (proposições simples e compostas, conectivos, tabelas-verdade, equivalências e negações); lógica de argumentação (analogias, inferências, deduções, validade de argumentos e conclusões); lógica de primeira ordem (quantificadores universal e existencial e suas negações); diagramas lógicos (silogismos e relações entre conjuntos); estrutura lógica das relações arbitrárias entre pessoas, lugares, objetos ou eventos fictícios; dedução de novas informações das relações fornecidas e avaliação das condições usadas para estabelecer a estrutura daquelas relações; identificação de regularidades de uma sequência (numérica, figural ou de letras), de modo a indicar qual é o elemento de uma dada posição; problemas de verdades e mentiras; orientação espacial e temporal; princípio da casa dos pombos.",
+   "Noções de Informática": "MS-Windows em sua versão mais recente: conceito de pastas, diretórios, arquivos e atalhos, área de trabalho, área de transferência, manipulação de arquivos e pastas, uso dos menus, programas e aplicativos, interação com o conjunto de aplicativos. MS-Word em sua versão mais recente: estrutura básica dos documentos, edição e formatação de textos, cabeçalhos, parágrafos, fontes, colunas, marcadores simbólicos e numéricos, tabelas, impressão, controle de quebras e numeração de páginas, legendas, índices, inserção de objetos, campos predefinidos, caixas de texto. MS-Excel em sua versão mais recente: estrutura básica das planilhas, conceitos de células, linhas, colunas, pastas e gráficos, elaboração de tabelas e gráficos, uso de fórmulas, funções e macros, impressão, inserção de objetos, campos predefinidos, controle de quebras e numeração de páginas, obtenção de dados externos, classificação de dados. MS-PowerPoint em sua versão mais recente: estrutura básica das apresentações, conceitos de slides, anotações, régua, guias, cabeçalhos e rodapés, noções de edição e formatação de apresentações, inserção de objetos, numeração de páginas, botões de ação, animação e transição entre slides. Correio Eletrônico: uso de correio eletrônico, preparo e envio de mensagens, anexação de arquivos. Internet: navegação internet, conceitos de URL, links, sites, busca e impressão de páginas."
+  },
+  "superior": {
+   "Língua Portuguesa": "Leitura e interpretação de diversos tipos de textos (literários e não literários). Sinônimos e antônimos. Sentido próprio e figurado das palavras. Figuras de Linguagem. Ortografia. Pontuação. Classes de palavras: substantivo, artigo, adjetivo, numeral, pronome, verbo, advérbio, preposição, conjunção e interjeição: uso e sentido que imprimem às relações que estabelecem. Concordância verbal e nominal. Análise sintática. Colocação pronominal. Regência verbal e nominal. Crase. Coesão. Redação oficial: atributos da redação oficial, pronomes de tratamento, tipos de documentos.",
+   "Raciocínio Lógico": "Estruturas lógicas e lógica sentencial (proposições simples e compostas, conectivos, tabelas-verdade, equivalências e negações); lógica de argumentação (analogias, inferências, deduções, validade de argumentos e conclusões); lógica de primeira ordem (quantificadores universal e existencial e suas negações); diagramas lógicos (silogismos e relações entre conjuntos); estrutura lógica das relações arbitrárias entre pessoas, lugares, objetos ou eventos fictícios; dedução de novas informações das relações fornecidas e avaliação das condições usadas para estabelecer a estrutura daquelas relações; identificação de regularidades de uma sequência (numérica, figural ou de letras), de modo a indicar qual é o elemento de uma dada posição; problemas de verdades e mentiras; orientação espacial e temporal; princípio da casa dos pombos.",
+   "Noções de Informática": "MS-Windows em sua versão mais recente: conceito de pastas, diretórios, arquivos e atalhos, área de trabalho, área de transferência, manipulação de arquivos e pastas, uso dos menus, programas e aplicativos, interação com o conjunto de aplicativos. MS-Word em sua versão mais recente: estrutura básica dos documentos, edição e formatação de textos, cabeçalhos, parágrafos, fontes, colunas, marcadores simbólicos e numéricos, tabelas, impressão, controle de quebras e numeração de páginas, legendas, índices, inserção de objetos, campos predefinidos, caixas de texto. MS-Excel em sua versão mais recente: estrutura básica das planilhas, conceitos de células, linhas, colunas, pastas e gráficos, elaboração de tabelas e gráficos, uso de fórmulas, funções e macros, impressão, inserção de objetos, campos predefinidos, controle de quebras e numeração de páginas, obtenção de dados externos, classificação de dados. MS-PowerPoint em sua versão mais recente: estrutura básica das apresentações, conceitos de slides, anotações, régua, guias, cabeçalhos e rodapés, noções de edição e formatação de apresentações, inserção de objetos, numeração de páginas, botões de ação, animação e transição entre slides. Correio Eletrônico: uso de correio eletrônico, preparo e envio de mensagens, anexação de arquivos. Internet: navegação internet, conceitos de URL, links, sites, busca e impressão de páginas."
+  }
+ },
+ "ano": 2026,
+ "banca": "Avança SP",
+ "dataProva": "2027-02-28",
+ "cadastroReserva": true,
+ "validade": "2 (dois) anos, contados da publicação da homologação, prorrogável por igual período.",
+ "notaMinima": "50 dos 100 pontos da prova objetiva."
+}

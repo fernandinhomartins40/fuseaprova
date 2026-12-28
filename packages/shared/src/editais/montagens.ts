@@ -115,6 +115,9 @@ import { MONTAGEM_JUREMA_2026 } from './jurema2026/montagem.js';
 import { MONTAGEM_ANGICAL_DO_PIAUI_2026 } from './angicalDoPiaui2026/montagem.js';
 import { MONTAGEM_ELESBAO_VELOSO_2026 } from './elesbaoVeloso2026/montagem.js';
 import { MONTAGEM_DUARTINA_2026 } from './duartina2026/montagem.js';
+import { MONTAGEM_CAMARA_TABOAO_DA_SERRA_2026 } from './camaraTaboaoDaSerra2026/montagem.js';
+import { MONTAGEM_APARECIDA_2026 } from './aparecida2026/montagem.js';
+import { MONTAGEM_SAO_MIGUEL_ARCANJO_2026 } from './saoMiguelArcanjo2026/montagem.js';
 
 export type { CargoDaMontagem, MontagemConcurso } from './montagem.js';
 
@@ -231,4 +234,7 @@ export const MONTAGENS: readonly MontagemConcurso[] = [
   MONTAGEM_ANGICAL_DO_PIAUI_2026,
   MONTAGEM_ELESBAO_VELOSO_2026,
   MONTAGEM_DUARTINA_2026,
+  MONTAGEM_CAMARA_TABOAO_DA_SERRA_2026,
+  MONTAGEM_APARECIDA_2026,
+  MONTAGEM_SAO_MIGUEL_ARCANJO_2026,
 ];

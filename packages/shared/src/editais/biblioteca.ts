@@ -392,6 +392,9 @@ export const CONCURSOS_COM_BIBLIOTECA: ReadonlySet<string> = new Set([
   'angical-do-piaui-pi-2026',
   'elesbao-veloso-pi-2026',
   'duartina-sp-2026',
+  'camara-taboao-da-serra-sp-2026',
+  'aparecida-sp-2026',
+  'sao-miguel-arcanjo-sp-2026',
 ]);
 
 /** O pacote com os assuntos da biblioteca das profissões dos seus cargos (a regra do pacote vence). */
