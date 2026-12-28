@@ -109,6 +109,8 @@ import { MONTAGEM_ANGRA_DOS_REIS_2026 } from './angraDosReis2026/montagem.js';
 import { MONTAGEM_LUISLANDIA_2026 } from './luislandia2026/montagem.js';
 import { MONTAGEM_PATIS_2026 } from './patis2026/montagem.js';
 import { MONTAGEM_SENA_MADUREIRA_2026 } from './senaMadureira2026/montagem.js';
+import { MONTAGEM_CAMPINAS_2026 } from './campinas2026/montagem.js';
+import { MONTAGEM_OSASCO_2026 } from './osasco2026/montagem.js';
 
 export type { CargoDaMontagem, MontagemConcurso } from './montagem.js';
 
@@ -219,4 +221,6 @@ export const MONTAGENS: readonly MontagemConcurso[] = [
   MONTAGEM_LUISLANDIA_2026,
   MONTAGEM_PATIS_2026,
   MONTAGEM_SENA_MADUREIRA_2026,
+  MONTAGEM_CAMPINAS_2026,
+  MONTAGEM_OSASCO_2026,
 ];

@@ -140,3 +140,5 @@ A licença continua a do arquivo de origem (tabelas acima). As versões de baixa
 | agua-boa-mg.png | Água Boa-MG | Cabeçalho do edital nº 01/2026, fundo retirado e ampliado | Símbolo oficial do município |
 | itueta-mg.png | Itueta-MG | Cabeçalho do edital nº 01/2026, fundo retirado e ampliado | Símbolo oficial do município |
 | caparao-mg.png | Caparaó-MG | Logo oficial no site da Prefeitura, ampliada | Símbolo oficial do município |
+| campinas-sp.png | Campinas-SP | Wikimedia Commons, "Brasão da Cidade de Campinas.png" | Domínio público |
+| osasco-sp.png | Osasco-SP | Wikimedia Commons, "Brasão de Osasco.svg" (Prefeitura de Osasco), convertido para PNG | Domínio público |

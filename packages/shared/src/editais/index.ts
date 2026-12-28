@@ -112,6 +112,8 @@ import { PACOTE_ANGRA_DOS_REIS_2026 } from './angraDosReis2026/pacote.js';
 import { PACOTE_LUISLANDIA_2026 } from './luislandia2026/pacote.js';
 import { PACOTE_PATIS_2026 } from './patis2026/pacote.js';
 import { PACOTE_SENA_MADUREIRA_2026 } from './senaMadureira2026/pacote.js';
+import { PACOTE_CAMPINAS_2026 } from './campinas2026/pacote.js';
+import { PACOTE_OSASCO_2026 } from './osasco2026/pacote.js';
 
 export * from './biblioteca.js';
 export * from './pacote.js';
@@ -226,6 +228,8 @@ export const EDITAIS: readonly PacoteEdital[] = [
   PACOTE_LUISLANDIA_2026,
   PACOTE_PATIS_2026,
   PACOTE_SENA_MADUREIRA_2026,
+  PACOTE_CAMPINAS_2026,
+  PACOTE_OSASCO_2026,
 ].map(comBiblioteca);
 
 /** Pacote do concurso pelo `concursos.slug` (null = concurso ainda sem pacote). */
