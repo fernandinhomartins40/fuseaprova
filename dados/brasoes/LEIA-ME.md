@@ -131,3 +131,4 @@ A licença continua a do arquivo de origem (tabelas acima). As versões de baixa
 | uniao-pi.png | União-PI | Cabeçalho do edital nº 10/2026, fundo retirado | Símbolo oficial do município |
 | nova-mamore-ro.png | Nova Mamoré-RO | Cabeçalho do edital nº 01/2026, ampliado | Símbolo oficial do município |
 | periquito-mg.png | Periquito-MG | Cabeçalho do edital nº 01/2026, fundo retirado e ampliado | Símbolo oficial do município |
+| jandira-sp.png | Jandira-SP | Wikimedia Commons, "Brasao-oficial-jandira-sp.svg" (Flávio Ricardo), PNG de 960 px | CC BY-SA 4.0 |

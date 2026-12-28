@@ -1,0 +1,1298 @@
+{
+ "slug": "jandira-sp-2026-medio",
+ "pasta": "jandiraMedio2026",
+ "constante": "JANDIRA_MEDIO",
+ "municipio": "Jandira",
+ "uf": "SP",
+ "ano": 2026,
+ "camara": false,
+ "banca": "Vunesp",
+ "dataProva": "2027-02-28",
+ "cadastroReserva": true,
+ "orgao": "Prefeitura Municipal de Jandira",
+ "numero": "Concursos Públicos nº 1, 2, 3 e 4/2026 (nível médio)",
+ "publicacao": "2026-11-06",
+ "regime": "Estatutário (Lei Municipal nº 152/1968).",
+ "validade": "2 (dois) anos, contados da publicação da homologação, prorrogável uma única vez por igual período.",
+ "links": [
+  {
+   "titulo": "Concurso nº 1/2026 na Vunesp (cargos gerais)",
+   "url": "https://www.vunesp.com.br/PJAN2601"
+  },
+  {
+   "titulo": "Concurso nº 3/2026 na Vunesp (Saúde)",
+   "url": "https://www.vunesp.com.br/PJAN2603"
+  },
+  {
+   "titulo": "Concurso nº 4/2026 na Vunesp (Educação)",
+   "url": "https://www.vunesp.com.br/PJAN2604"
+  },
+  {
+   "titulo": "Edital nº 1/2026 (PDF)",
+   "url": "https://apisite.jandira.sp.gov.br/uploads/jandira-site-assets/concursos/concurso/Publicacao/anexo-0612c066-135f-4d17-81ea-be55f1d045cb.pdf"
+  },
+  {
+   "titulo": "Edital nº 2/2026 (PDF)",
+   "url": "https://apisite.jandira.sp.gov.br/uploads/jandira-site-assets/concursos/concurso/Publicacao/anexo-acf3137a-eaca-40dd-a6b8-48e7dc136d34.pdf"
+  },
+  {
+   "titulo": "Edital nº 3/2026 (PDF)",
+   "url": "https://apisite.jandira.sp.gov.br/uploads/jandira-site-assets/concursos/concurso/Publicacao/anexo-2341be12-14c7-459a-9d3f-78717d1651ab.pdf"
+  },
+  {
+   "titulo": "Edital nº 4/2026 (PDF)",
+   "url": "https://apisite.jandira.sp.gov.br/uploads/jandira-site-assets/concursos/concurso/Publicacao/anexo-37a5b2e9-6ec8-42b3-a91d-5e9f2bf1ef31.pdf"
+  },
+  {
+   "titulo": "Site da Prefeitura: concursos 2026",
+   "url": "https://portal.jandira.sp.gov.br/concursos-2026"
+  }
+ ],
+ "cronograma": [
+  {
+   "inicio": "2026-11-06",
+   "texto": "Publicação dos quatro editais"
+  },
+  {
+   "inicio": "2026-11-16",
+   "fim": "2027-01-04",
+   "texto": "Inscrições (das 10h de 16/11 às 23h59 de 04/01) e envio dos títulos"
+  },
+  {
+   "inicio": "2027-01-05",
+   "texto": "Vencimento do boleto"
+  },
+  {
+   "inicio": "2027-01-12",
+   "texto": "Resultado dos pedidos de PcD, de condição especial e de jurado"
+  },
+  {
+   "inicio": "2027-01-13",
+   "fim": "2027-01-14",
+   "texto": "Recursos contra esse resultado"
+  },
+  {
+   "inicio": "2027-01-22",
+   "texto": "Resposta aos recursos"
+  },
+  {
+   "inicio": "2027-02-28",
+   "texto": "Prova objetiva do nível médio (e técnico), à tarde",
+   "provavel": true
+  },
+  {
+   "inicio": "2027-03-03",
+   "texto": "Gabarito das provas de 28/02",
+   "provavel": true
+  },
+  {
+   "inicio": "2027-03-04",
+   "fim": "2027-03-05",
+   "texto": "Recursos contra o gabarito de 28/02",
+   "provavel": true
+  }
+ ],
+ "inscricoes": {
+  "inicio": "2026-11-16",
+  "fim": "2027-01-04"
+ },
+ "provas": [
+  {
+   "nivel": "medio",
+   "materias": [
+    {
+     "nome": "Língua Portuguesa",
+     "questoes": 10,
+     "valor": 2.5,
+     "total": 25.0
+    },
+    {
+     "nome": "Matemática",
+     "questoes": 10,
+     "valor": 2.5,
+     "total": 25.0
+    },
+    {
+     "nome": "Conhecimentos Específicos",
+     "questoes": 20,
+     "valor": 2.5,
+     "total": 50.0
+    }
+   ]
+  },
+  {
+   "nivel": "tecnico",
+   "materias": [
+    {
+     "nome": "Língua Portuguesa",
+     "questoes": 10,
+     "valor": 2.5,
+     "total": 25.0
+    },
+    {
+     "nome": "Matemática",
+     "questoes": 10,
+     "valor": 2.5,
+     "total": 25.0
+    },
+    {
+     "nome": "Conhecimentos Específicos",
+     "questoes": 20,
+     "valor": 2.5,
+     "total": 50.0
+    }
+   ]
+  },
+  {
+   "nivel": "medio_educacao",
+   "materias": [
+    {
+     "nome": "Língua Portuguesa",
+     "questoes": 10,
+     "valor": 2.5,
+     "total": 25.0
+    },
+    {
+     "nome": "Matemática",
+     "questoes": 5,
+     "valor": 2.5,
+     "total": 12.5
+    },
+    {
+     "nome": "Relações Étnico-Raciais e Diversidade",
+     "questoes": 5,
+     "valor": 2.5,
+     "total": 12.5
+    },
+    {
+     "nome": "Conhecimentos Específicos",
+     "questoes": 20,
+     "valor": 2.5,
+     "total": 50.0
+    }
+   ]
+  }
+ ],
+ "notaMinima": "50 dos 100 pontos da prova objetiva; nas provas práticas, também 50 de 100.",
+ "retificacoes": [
+  {
+   "data": "2026-11-16",
+   "titulo": "Edital nº 1: 2ª retificação",
+   "resumo": "Completa o quadro de vagas e troca o nome \"Motorista Categoria D\" por \"Motorista\".",
+   "url": "https://apisite.jandira.sp.gov.br/uploads/jandira-site-assets/concursos/concurso/Publicacao/anexo-0361518d-554c-464f-91ea-ce807f9d2c57.pdf"
+  },
+  {
+   "data": "2026-11-16",
+   "titulo": "Edital nº 3: 1ª retificação",
+   "resumo": "Completa o quadro de vagas, muda os requisitos de Técnico de Imobilização Ortopédica e republica a tabela de provas.",
+   "url": "https://apisite.jandira.sp.gov.br/uploads/jandira-site-assets/concursos/concurso/Publicacao/anexo-5335e4d6-9db1-429a-9421-c2b09149a123.pdf"
+  },
+  {
+   "data": "2026-11-16",
+   "titulo": "Edital nº 4: 1ª retificação",
+   "resumo": "Nova composição das provas, com 5 questões de Relações Étnico-Raciais e Diversidade; Intérprete de Libras passa a 30 horas semanais.",
+   "url": "https://apisite.jandira.sp.gov.br/uploads/jandira-site-assets/concursos/concurso/Publicacao/anexo-0d54ebbe-16f4-48ab-a62b-e9d4603289fc.pdf"
+  },
+  {
+   "data": "2026-11-24",
+   "titulo": "Editais nº 1, 2, 3 e 4: isenção reaberta",
+   "resumo": "Pedido de isenção da taxa reaberto em 30/11 e 01/12, também para desempregados.",
+   "url": "https://apisite.jandira.sp.gov.br/uploads/jandira-site-assets/concursos/concurso/Publicacao/anexo-ae1332a2-f46b-4ae1-9e03-aba7c4dfb1eb.pdf"
+  },
+  {
+   "data": "2026-12-09",
+   "titulo": "Editais nº 1, 3 e 4: recursos",
+   "resumo": "Inclui recurso contra o resultado da perícia médica de PcD.",
+   "url": "https://apisite.jandira.sp.gov.br/uploads/jandira-site-assets/concursos/concurso/Publicacao/anexo-7d42f951-4012-4201-81d6-822127bc524e.pdf"
+  },
+  {
+   "data": "2026-12-16",
+   "titulo": "Edital nº 4: 5ª retificação",
+   "resumo": "Troca os livros de Cultura, História e Temática Indígena.",
+   "url": "https://apisite.jandira.sp.gov.br/uploads/jandira-site-assets/concursos/concurso/Publicacao/anexo-ae18b167-2d09-4aca-bb4d-77726d6957da.pdf"
+  }
+ ],
+ "cargos": [
+  {
+   "codigo": 112,
+   "nome": "Agente de Defesa Ambiental",
+   "nivel": "medio",
+   "vagas": 1,
+   "vagasTexto": "01 + CR",
+   "salario": "R$ 2.316,84",
+   "carga": "8 horas diárias ou 12 por 36/40 horas semanais, 200 horas mensais",
+   "taxa": "R$ 80,00",
+   "requisitos": [
+    "Ensino Médio Completo.",
+    "Conhecimentos em Informática.",
+    "Cargo do Edital nº 1/2026."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 28/02/2027, à tarde. 40 questões com 5 alternativas, 3 horas. Para passar: 50 dos 100 pontos."
+    }
+   ],
+   "prova": "medio",
+   "area": "administrativo",
+   "profissoes": [
+    "meio_ambiente"
+   ],
+   "especificos": "Introdução e conceitos da Ecologia. Componentes abióticos dos ecossistemas. Componentes bióticos dos ecossistemas. Hábitat e nicho ecológico. Fluxo de energia e ciclo da matéria nos ecossistemas. Ciclo da água. Ciclo do gás carbônico. Ciclo do oxigênio. Ciclo do nitrogênio. Biomas terrestres. Exploração de recursos renováveis e não renováveis. Intervenção antrópica sobre o meio ambiente. Conceito de poluição. Poluição e contaminação do meio ambiente. Poluição das águas. Poluição do ar. Poluição do solo. Atividades geradoras de resíduos sólidos, de efluentes líquidos e de emissões atmosféricas. Noções sobre reciclagem e sobre tratamento de resíduos sólidos e líquidos. Origem dos resíduos. Consequências do lançamento de resíduos à biosfera: reciclagem e poluição. Compostos biodegradáveis e não biodegradáveis. Tratamento biológico dos resíduos biodegradáveis. Impacto ambiental. Risco Ambiental. Preservação ambiental. Legislação Ambiental. Processos de degradação natural de origem química, geológica e biológica. Sistemas naturais. Origem dos rios. Características gerais dos rios. Ética profissional. Legislação ambiental. Lei dos crimes ambientais (Lei nº 9.605/1998, Decreto nº 6.514/2008). Código Florestal (Lei nº 12.651/2012). Política Nacional de Educação Ambiental – PNEA (Lei nº 9.795/1999 e Decreto nº 4.281/2002); 17) Política Nacional do Meio Ambiente (Lei nº 6.938/198). Sistema Nacional de Unidades de Conservação da Natureza – SNUC (Lei nº 9.985/2000); 18) Política Nacional de Resíduos Sólidos (Lei nº 12.305/2010). Política Nacional de Recursos Hídricos (Lei nº 9.433/1997). Código Sanitário do Estado de São Paulo."
+  },
+  {
+   "codigo": 113,
+   "nome": "Agente de Trânsito",
+   "nivel": "medio",
+   "vagas": 5,
+   "vagasTexto": "05 + CR (4 ampla, 1 PcD)",
+   "salario": "R$ 2.316,84",
+   "carga": "8 horas diárias ou 12 por 36/40 horas semanais, 200 horas mensais",
+   "taxa": "R$ 80,00",
+   "requisitos": [
+    "Ensino Médio Completo.",
+    "CNH nas categorias “A\" e “D\".",
+    "Conhecimento em Informática.",
+    "Cargo do Edital nº 1/2026."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 28/02/2027, à tarde. 40 questões com 5 alternativas, 3 horas. Para passar: 50 dos 100 pontos."
+    }
+   ],
+   "prova": "medio",
+   "area": "administrativo",
+   "profissoes": [
+    "administrativo"
+   ],
+   "especificos": "Legislação de trânsito. Código de Trânsito Brasileiro (Lei Federal nº 9.503/1997). Conceitos e definições do Sistema Nacional de Trânsito. Normas gerais de circulação e de conduta. Sinalização de trânsito. Operação e fiscalização de trânsito. Veículos. Infrações. Penalidades. Medidas Administrativas. Processo Administrativo. Regulamento de sinalização viária (Resolução CONTRAN nº 973/2022). Manual Brasileiro de Sinalização de Trânsito (volumes de I a IX). Manual Brasileiro de Fiscalização de Trânsito – MBFT. Requisitos técnicos mínimos para a fiscalização da velocidade de veículos automotores, elétricos, reboques e semirreboques (Resolução CONTRAN nº 798/2020)."
+  },
+  {
+   "codigo": 114,
+   "nome": "Agente Fiscal de Postura",
+   "nivel": "medio",
+   "vagas": 1,
+   "vagasTexto": "01 + CR",
+   "salario": "R$ 2.813,69 + gratificação de produtividade de até 100%",
+   "carga": "8 h diárias, 40 h semanais, 200 h mensais ou escala",
+   "taxa": "R$ 80,00",
+   "requisitos": [
+    "Ensino Médio Completo.",
+    "Conhecimentos em Informática.",
+    "Carteira Nacional de Habilitação categoria “B”.",
+    "Cargo do Edital nº 1/2026."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 28/02/2027, à tarde. 40 questões com 5 alternativas, 3 horas. Para passar: 50 dos 100 pontos."
+    }
+   ],
+   "prova": "medio",
+   "area": "administrativo",
+   "profissoes": [
+    "fiscal_obras"
+   ],
+   "especificos": "Legislação de zoneamento, de loteamento e de obras e posturas. Elaboração de correspondências, de protocolos e de notas fiscais. Regras de comportamento no ambiente de trabalho. Regras básicas de comportamento profissional para o trato diário com o público interno, externo e com colegas de trabalho. Zelo e conservação do patrimônio público. Noções de controle de estoque de materiais nas obras particulares. Licenciamento e funcionamento de bares, de lanchonetes, de restaurantes e de casas de shows. Poder de Polícia. Definições, políticas e cuidados éticos da profissão de fiscal. Legislação sobre Microempreendedorismo individual (MEI). Legislação de perturbação de sossego. Trabalho informal. Atividade de feirante. Noções de segurança do trabalho. Legislação: Administração Pública (Constituição Federal – arts. 37 a 41). Lei de Responsabilidade Fiscal (Lei Complementar nº 101/2000). Noções de Licitações e Contratos Públicos (Lei nº 14.133/2021). Estatuto das Cidades (Lei n.º 10.257/2001). Noções do Código de Defesa do Consumidor."
+  },
+  {
+   "codigo": 115,
+   "nome": "Agente Social",
+   "nivel": "medio",
+   "vagas": 10,
+   "vagasTexto": "10 + CR (9 ampla, 1 PcD)",
+   "salario": "R$ 1.958,10",
+   "carga": "8 h diárias, 40 h semanais ou escala, 200 h mensais",
+   "taxa": "R$ 80,00",
+   "requisitos": [
+    "Ensino Médio.",
+    "Experiência em atendimento ao público, sistema de dados, trabalho social com criança, adolescentes e idosos.",
+    "Cargo do Edital nº 1/2026."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 28/02/2027, à tarde. 40 questões com 5 alternativas, 3 horas. Para passar: 50 dos 100 pontos."
+    }
+   ],
+   "prova": "medio",
+   "area": "social_juridico",
+   "profissoes": [
+    "educador_social"
+   ],
+   "especificos": "Papel do agente social. Conhecimentos em higiene, saúde, alimentação, educação e proteção. Noções em primeiros socorros. Noções sobre os ciclos de vida. Sexualidade humana. Ética e cidadania. Participação social. Autonomia e emancipação. Importância do brincar e da contação de estórias. Abandono infantil e medidas de amparo. Violência doméstica contra criança e adolescente (VDCCA). Violência doméstica contra a pessoa idosa. Violência doméstica contra a pessoa com deficiência. Violência de gênero. Comunicação não violenta. Mediação de conflitos. Residência inclusiva. Serviços de acolhimento institucional. Princípios, diretrizes e objetivos do Sistema Único de Assistência Social (SUAS). Estatuto da Criança e do Adolescente (Lei nº 8.069/1990 – Artigos 7º ao 14, 19 ao 24, 70 ao 73, 81, 98 ao 102, 131 ao 140). Estatuto da Pessoa Idosa (Lei nº 10.741/2003 – Artigos 1º ao 25, 33 ao 36, 43 ao 51). Estatuto da Juventude (Lei nº 12.852/2013). Política Nacional para População em Situação de Rua (Decreto Federal nº 7.053/2009)."
+  },
+  {
+   "codigo": 116,
+   "nome": "Assistente de Controle de Trânsito",
+   "nivel": "medio",
+   "vagas": 2,
+   "vagasTexto": "02 + CR",
+   "salario": "R$ 3.050,64",
+   "carga": "8 h diárias, 40 h semanais, 200 h mensais ou escala",
+   "taxa": "R$ 80,00",
+   "requisitos": [
+    "Ensino Médio Completo.",
+    "Conhecimentos em Informática.",
+    "Cargo do Edital nº 1/2026."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 28/02/2027, à tarde. 40 questões com 5 alternativas, 3 horas. Para passar: 50 dos 100 pontos."
+    }
+   ],
+   "prova": "medio",
+   "area": "administrativo",
+   "profissoes": [
+    "administrativo"
+   ],
+   "especificos": "Legislação de trânsito: Código de Trânsito Brasileiro (Lei Federal nº 9.503/1997 – Do Sistema Nacional de Trânsito, Das Normas Gerais de Circulação e Conduta, Da Sinalização de Trânsito, Da Engenharia de Tráfego, da Operação, da Fiscalização e do Policiamento Ostensivo de Trânsito, Dos Veículos, Das Infrações, Das Penalidades, Das Medidas Administrativas, Do Processo Administrativo e Anexo I – Dos Conceitos e Definições). Regulamento de Sinalização Viária (Resolução CONTRAN nº 973/2022). Manual Brasileiro de Fiscalização de Trânsito (Resolução CONTRAN nº 985/2022 – Anexos Parte I, Parte II, Parte III, Parte IV, Parte V, Parte VI e Parte VII). Fiscalização da velocidade de veículos automotores, elétricos, reboques e semirreboques (Resolução CONTRAN nº 798/2020); Municipalização do trânsito: Atribuições e responsabilidades dos órgãos municipais de trânsito. Conhecimentos básicos de transporte urbano: introdução ao planejamento de transportes – conceitos e definições. Sistemas de transporte coletivo de passageiros – sistemas e tecnologias de transporte urbano. Panorama sobre o transporte público no Brasil. Programação da operação do transporte coletivo urbano por ônibus."
+  },
+  {
+   "codigo": 117,
+   "nome": "Assistente de Pessoal",
+   "nivel": "medio",
+   "vagas": null,
+   "vagasTexto": "CR",
+   "salario": "R$ 2.316,84",
+   "carga": "8 h diárias, 40 h semanais, 200 h mensais",
+   "taxa": "R$ 80,00",
+   "requisitos": [
+    "Ensino Médio Completo.",
+    "Curso Técnico e/ou Profissionalizante de Assistente de Departamento Pessoal.",
+    "Conhecimento em informática.",
+    "Cargo do Edital nº 1/2026."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 28/02/2027, à tarde. 40 questões com 5 alternativas, 3 horas. Para passar: 50 dos 100 pontos."
+    }
+   ],
+   "prova": "medio",
+   "area": "administrativo",
+   "profissoes": [
+    "administrativo"
+   ],
+   "especificos": "Recursos humanos. Diferença de emprego e função. Folha de pagamentos. Admissão. Demissão. Movimentação. Cessão. Desligamento. Registro. Pagamento de salários. Vantagens e benefícios dos empregados. Verbas e regras rescisórias. Promoção. Transferência. Férias. Entrevistas de desligamento. Departamento de pessoal. Estrutura organizacional. Contratos de trabalho. Descrição de empregos. Escala salarial. Administração de benefícios. Legislação trabalhista. Consolidação das Leis do Trabalho – CLT. E-Social. FGTS. PIS. RAIS. Segurança do trabalho. Dispositivos e atualizações da Constituição Federal: provimento e requisitos para investidura em cargos públicos, nomeação, posse, início de exercício e vacância de cargo. Dispositivos e atualizações da Constituição Federal: reintegração, aproveitamento, readaptação, substituição, portaria, exoneração, demissão, licenças, benefícios/direitos e acumulação de cargos."
+  },
+  {
+   "codigo": 118,
+   "nome": "Assistente de Tributos e Rendas",
+   "nivel": "medio",
+   "vagas": 5,
+   "vagasTexto": "05 + CR (4 ampla, 1 PcD)",
+   "salario": "R$ 2.591,57",
+   "carga": "8 h diárias, 40 h semanais, 200 h mensais",
+   "taxa": "R$ 80,00",
+   "requisitos": [
+    "Ensino Médio Completo.",
+    "Conhecimentos em Informática.",
+    "Cargo do Edital nº 1/2026."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 28/02/2027, à tarde. 40 questões com 5 alternativas, 3 horas. Para passar: 50 dos 100 pontos."
+    }
+   ],
+   "prova": "medio",
+   "area": "administrativo",
+   "profissoes": [
+    "fiscal_tributos"
+   ],
+   "especificos": "Noções de Direito Constitucional. Princípios fundamentais da Constituição Federal. Direitos e garantias fundamentais. Direitos e deveres individuais e coletivos. Direitos sociais. Nacionalidade. Cidadania. Direitos políticos e partidos políticos. Organização político-administrativa (União, Estados e Municípios). Disposições gerais da Administração pública. Servidores públicos. Noções de Direito Administrativo. Princípios básicos da Administração Pública (legalidade, impessoalidade, moralidade, publicidade e eficiência). Conceito, requisitos, atributos, classificação, espécies, anulação e revogação do Ato administrativo. Agentes públicos (Constituição Federal/1988 – art. 37 a 41). Poderes administrativos (vinculado, discricionário, hierárquico, disciplinar e regulamentar). Conceito, requisitos e espécies de processo administrativo. Noções de Direito Penal. Dos crimes contra a fé pública (da falsidade de títulos e outros papéis públicos e da falsidade documental). Dos crimes contra a Administração Pública (dos crimes praticados por funcionário público e por particulares contra a administração em geral). Noções de Direito Tributário. Legislação Tributária (alcance da expressão, vigência, aplicação, interpretação e integração da legislação tributária). Conceito e tipos de tributos. Obrigação Tributária. Obrigação principal e acessória. Fato gerador. Sujeito ativo. Sujeito passivo. Solidariedade. Capacidade tributária. Domicílio tributário. Responsabilidade tributária. Lançamento, modalidades de lançamento, suspensão, extinção e exclusão do Crédito tributário. Administração Tributária (fiscalização, dívida ativa, certidões negativas e sigilo fiscal). Impostos municipais (ISSQN, IPTU e ITBI). Noções de Contabilidade. Princípios e convenções de Contabilidade. Escrituração (contábil e conciliação de contas). Conceitos básicos de ativo, passivo, receita, despesa e investimento. Sistema de Análise de Apuração de Custos. Conceitos básicos de custo. Contabilidade Geral. Estrutura conceitual básica da contabilidade. Princípios fundamentais da contabilidade. Noções de Administração. Conceitos básicos de Administração. Funções administrativas (planejamento, organização, direção e controle). Tipos de organização. Estrutura organizacional (características, vantagens e desvantagens da departamentalização). Conceito, importância e objetivos da gestão de pessoas. Comportamento organizacional (relações indivíduo/organização, motivação, liderança e desempenho). Noções de Atendimento no Serviço Público. Postura do atendente. Tipos de atendimento (presencial, telefônico e eletrônico). Redação oficial. Conceito e tipos de comunicações oficiais."
+  },
+  {
+   "codigo": 119,
+   "nome": "Auxiliar Administrativo",
+   "nivel": "medio",
+   "vagas": 125,
+   "vagasTexto": "125 + CR (119 ampla, 6 PcD)",
+   "salario": "R$ 1.793,60",
+   "carga": "8 h diárias, 40 h semanais, 200 h mensais ou escala",
+   "taxa": "R$ 80,00",
+   "requisitos": [
+    "Ensino Médio Completo.",
+    "Conhecimentos em Informática.",
+    "Cargo do Edital nº 1/2026."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 28/02/2027, à tarde. 40 questões com 5 alternativas, 3 horas. Para passar: 50 dos 100 pontos."
+    }
+   ],
+   "prova": "medio",
+   "area": "administrativo",
+   "profissoes": [
+    "administrativo"
+   ],
+   "especificos": "Noções de Administração Pública e Rotinas Administrativas: Noções básicas de administração pública. Princípios constitucionais da administração pública. Princípios explícitos e implícitos. Organização da Administração Pública. Administração Pública direta e indireta. Rotinas administrativas básicas e suas ferramentas auxiliares. Noções de gestão de processos: técnicas de mapeamento, análise e melhoria de processos. Fluxos de trabalho. Noções de gestão de materiais. Uso e manutenção preditiva, preventiva e corretiva de equipamentos. Noções de Arquivologia. Conceitos fundamentais. Conhecimentos básicos em métodos de arquivamento. Gestão física e digital de documentos. Tipos de arquivos. Arquivos físicos e digitais. Serviço físico e digital de protocolo: recebimento, registro, classificação, distribuição, tramitação e expedição de documentos. Agenda e outros meios analógicos e digitais de gestão de compromissos. Gestão de prioridades. Elementos básicos no processo de comunicação. Barreiras, bloqueios e distorções à comunicação. Comunicação interpessoal e gestão de conflitos. Hierarquia e relações pessoais no ambiente de trabalho. Noções básicas de atendimento ao público. Atendimento a pessoas com deficiência. Qualidade e excelência no atendimento ao público. Princípios básicos do atendimento presencial e por telefone. Fraseologia adequada para atendimento presencial e remoto. Atendimento multicanal. Técnicas de conversação presencial e remota. A voz e suas funções. Comportamento moral e ético na função pública. Redação Oficial: Aspectos gerais da redação oficial. Manual de Redação da Presidência da República – 3ª edição, revista, atualizada e ampliada. Atributos da Redação Oficial: clareza e precisão, objetividade, concisão, coesão e coerência, impessoalidade, formalidade e padronização. Linguagem dos atos. Pronomes de tratamento. Fechos para comunicações. Identificação do signatário. Editoração de textos. Tipos, composição e estrutura dos documentos oficiais. Comunicações oficiais (ofício, e-mail e mensagem)."
+  },
+  {
+   "codigo": 120,
+   "nome": "Auxiliar de Comunicação e Eventos",
+   "nivel": "medio",
+   "vagas": 1,
+   "vagasTexto": "01 + CR",
+   "salario": "R$ 1.793,67",
+   "carga": "8 h diárias, 40 h semanais, 200 h mensais ou escala",
+   "taxa": "R$ 80,00",
+   "requisitos": [
+    "Ensino Médio Completo.",
+    "Conhecimentos em Informática.",
+    "Cargo do Edital nº 1/2026."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 28/02/2027, à tarde. 40 questões com 5 alternativas, 3 horas. Para passar: 50 dos 100 pontos."
+    }
+   ],
+   "prova": "medio",
+   "area": "administrativo",
+   "profissoes": [
+    "jornalismo",
+    "administrativo"
+   ],
+   "especificos": "Teoria da comunicação. Papel social da comunicação. Opinião pública. Pesquisa, estudo e análise em busca de canais de interação com cada público específico. Classificação de públicos. Planejamento da comunicação. Planejamento da imagem institucional. Ética. Comunicação organizacional. Noções de técnicas administrativas aplicadas às relações públicas. Redes, níveis, direções e barreiras na comunicação organizacional. Comunicação integrada. Comunicação dirigida. Comunicação Pública. Comunicação governamental e política. Noções de relações públicas governamentais. Relações públicas com comunidades. Noções de relações públicas e responsabilidade social. Relacionamento com a imprensa. Comunicação e gerenciamento de crise. Distribuição e divulgação de produtos audiovisuais. Noções básicas de marketing. Técnicas de redação. Gêneros de redação (informativo, release e relatório). Novas tecnologias e a globalização da informação. Criação de interfaces e de layout para apresentações e documentos. Organização de eventos: conceituação geral, especificidades e níveis de abrangência. Eventos formais, sociais, recreativos, competitivos e expositivos. Fases de planejamento, execução e avaliação. A realização de eventos no contexto do serviço público. Realização de eventos de forma remota: contextualização e validação. Conhecimento de plataformas de reuniões digitais (Google Meeting, Zoom, Youtube)."
+  },
+  {
+   "codigo": 121,
+   "nome": "Auxiliar de Habitação e Urbanismo",
+   "nivel": "medio",
+   "vagas": null,
+   "vagasTexto": "CR",
+   "salario": "R$ 2.316,84",
+   "carga": "8 h diárias, 40 h semanais, 200 h mensais",
+   "taxa": "R$ 80,00",
+   "requisitos": [
+    "Ensino Médio Completo.",
+    "Conhecimentos em Informática.",
+    "Cargo do Edital nº 1/2026."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 28/02/2027, à tarde. 40 questões com 5 alternativas, 3 horas. Para passar: 50 dos 100 pontos."
+    }
+   ],
+   "prova": "medio",
+   "area": "administrativo",
+   "profissoes": [
+    "administrativo"
+   ],
+   "especificos": "Noções de Administração Pública e Rotinas Administrativas: Noções básicas de administração pública. Princípios constitucionais da administração pública. Princípios explícitos e implícitos. Organização da Administração Pública. Administração Pública direta e indireta. Rotinas administrativas básicas e suas ferramentas auxiliares. Noções de gestão de processos: técnicas de mapeamento, análise e melhoria de processos. Fluxos de trabalho. Noções de gestão de materiais. Uso e manutenção preditiva, preventiva e corretiva de equipamentos. Noções de Arquivologia. Conceitos fundamentais. Conhecimentos básicos em métodos de arquivamento. Gestão física e digital de documentos. Tipos de arquivos. Arquivos físicos e digitais. Serviço físico e digital de protocolo: recebimento, registro, classificação, distribuição, tramitação e expedição de documentos. Agenda e outros meios analógicos e digitais de gestão de compromissos. Gestão de prioridades. Elementos básicos no processo de comunicação. Barreiras, bloqueios e distorções à comunicação. Comunicação interpessoal e gestão de conflitos. Hierarquia e relações pessoais no ambiente de trabalho. Noções básicas de atendimento ao público. Atendimento a pessoas com deficiência. Qualidade e excelência no atendimento ao público. Princípios básicos do atendimento presencial e por telefone. Fraseologia adequada para atendimento presencial e remoto. Atendimento multicanal. Técnicas de conversação presencial e remota. A voz e suas funções. Comportamento moral e ético na função pública. Redação Oficial: Aspectos gerais da redação oficial. Manual de Redação da Presidência da República – 3ª edição, revista, atualizada e ampliada. Atributos da Redação Oficial: clareza e precisão, objetividade, concisão, coesão e coerência, impessoalidade, formalidade e padronização. Linguagem dos atos. Pronomes de tratamento. Fechos para comunicações. Identificação do signatário. Editoração de textos. Tipos, composição e estrutura dos documentos oficiais. Comunicações oficiais (ofício, e-mail e mensagem)."
+  },
+  {
+   "codigo": 122,
+   "nome": "Instrutor de Curso de Violão",
+   "nivel": "medio",
+   "vagas": 1,
+   "vagasTexto": "01 + CR",
+   "salario": "R$ 2.137,46",
+   "carga": "5 h diárias, 25 h semanais, 125 h mensais",
+   "taxa": "R$ 80,00",
+   "requisitos": [
+    "Formação Técnica em Conservatório Musical ou Curso Superior ou Técnico em Música com Ênfase em Teoria e Prática.",
+    "Experiência Mínima de 06 Meses como Instrutor na Área.",
+    "Cargo do Edital nº 1/2026."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 28/02/2027, à tarde. 40 questões com 5 alternativas, 3 horas. Para passar: 50 dos 100 pontos."
+    },
+    {
+     "nome": "Prova prática",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "De 0 a 100 pontos; para passar, 50. São convocados os 10 primeiros da ampla concorrência e todos os habilitados com deficiência. Data a definir."
+    }
+   ],
+   "prova": "medio",
+   "area": "social_juridico",
+   "profissoes": [
+    "educador_social"
+   ],
+   "especificos": "Didática do ensino musical. Bases psicológicas da educação musical: a expressão musical na criança e no adolescente. Intervalos: classificação; inversão; simples e compostos; melódicos e harmônicos. Escalas: maiores, menores, cromáticas e modais. Síncope e contratempo. Quiálteras. Acordes de 3, 4 e 5 sons: classificação. Acordes alterados: acordes de sexta aumentada; sexta napolitana; dominante secundária; sensível secundária e empréstimo modal. Funções Tonais. Tons vizinhos. Modulação. Formas binária e ternária; forma sonata. Análise harmônica e morfológica. História da Música Ocidental (do Barroco ao século XX): principais gêneros, estilos e compositores. Violão popular: Métodos e metodologias de iniciação ao ensino do violão popular. O violão na MPB (Música Popular Brasileira). Harmonia e improvisação aplicadas ao ensino do violão popular. Iniciação ao violão. O cifrado de acordes como auxiliar didático para quem não conhece notação musical. Violão clássico: A importância didática da obra para violão de Heitor Villa-Lobos. Aspectos de técnica de mão direita para violão. A obra didática de autores clássicos e sua aplicabilidade na formação do violinista."
+  },
+  {
+   "codigo": 123,
+   "nome": "Instrutor de Música Clássica",
+   "nivel": "medio",
+   "vagas": 1,
+   "vagasTexto": "01 + CR",
+   "salario": "R$ 2.137,46",
+   "carga": "5 h diárias, 25 h semanais, 125 h mensais",
+   "taxa": "R$ 80,00",
+   "requisitos": [
+    "Formação Técnica em Conservatório Musical ou Curso Superior ou Técnico em Música com Ênfase em Teoria e Prática.",
+    "Experiência Mínima de 06 Meses como Instrutor na Área.",
+    "Cargo do Edital nº 1/2026."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 28/02/2027, à tarde. 40 questões com 5 alternativas, 3 horas. Para passar: 50 dos 100 pontos."
+    },
+    {
+     "nome": "Prova prática",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "De 0 a 100 pontos; para passar, 50. São convocados os 10 primeiros da ampla concorrência e todos os habilitados com deficiência. Data a definir."
+    }
+   ],
+   "prova": "medio",
+   "area": "social_juridico",
+   "profissoes": [
+    "educador_social"
+   ],
+   "especificos": "Notas musicais. Tom e semitom. Claves. Classificação numérica dos intervalos. Formação das Escalas maiores. Campo Harmônico Maior, ordem dos sustenidos, ordem dos bemóis, funções harmônicas, resolução harmônica, modos gregos. Formação e nomenclatura de tríades e tétrades, compassos simples. Compassos compostos. Síncope. Leitura rítmica. Classificação de vozes (coral), nomenclatura e sinalização de elementos de dinâmica e forma da partitura musical."
+  },
+  {
+   "codigo": 124,
+   "nome": "Motorista",
+   "nivel": "medio",
+   "vagas": 10,
+   "vagasTexto": "10 + CR (9 ampla, 1 PcD)",
+   "salario": "R$ 1.958,10",
+   "carga": "8 h diárias, 40 h semanais, 200 h mensais ou escala",
+   "taxa": "R$ 80,00",
+   "requisitos": [
+    "Ensino Médio Completo.",
+    "Carteira Nacional de Habilitação.",
+    "CNH, na categoria D (dentro do prazo de validade).",
+    "Cargo do Edital nº 1/2026."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 28/02/2027, à tarde. 40 questões com 5 alternativas, 3 horas. Para passar: 50 dos 100 pontos."
+    },
+    {
+     "nome": "Prova prática",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "De 0 a 100 pontos; para passar, 50. São convocados os 55 primeiros da ampla concorrência e todos os habilitados com deficiência. Data a definir."
+    }
+   ],
+   "prova": "medio",
+   "area": "operacional",
+   "profissoes": [
+    "motorista"
+   ],
+   "especificos": "Legislação de trânsito. Código de Trânsito Brasileiro (Lei nº 9.503/1997 – Do Sistema Nacional de Trânsito. Das Normas Gerais de Circulação e Conduta. Da Sinalização de Trânsito. Da Operação e Fiscalização de Trânsito. Dos Veículos. Das Infrações. Das Penalidades. Das Medidas Administrativas. Do Processo Administrativo. Anexo I – Dos Conceitos e Definições). Regulamento de Sinalização Viária (Resolução CONTRAN nº 973/2022). Manual Brasileiro de Fiscalização de Trânsito (Resolução CONTRAN nº 985/2022). Mecânica de veículos. Conhecimentos elementares de mecânica de automóveis. Troca e rodízio de rodas. Regulagem de motor. Regulagem e revisão de freios. Troca de bomba d’água. Troca e regulagem de tensão nas correias. Troca e regulagem da fricção. Troca de óleo. Serviços corriqueiros de eletricidade automotiva. Troca de fusíveis. Troca de Lâmpadas. Troca de acessórios simples. Direção defensiva. Distância de segurança. Regras para evitar colisão. Ação no cruzamento, em ultrapassagem e nas curvas. Noções de primeiros socorros."
+  },
+  {
+   "codigo": 125,
+   "nome": "Orientador Social",
+   "nivel": "medio",
+   "vagas": 22,
+   "vagasTexto": "22 + CR (21 ampla, 1 PcD)",
+   "salario": "R$ 2.137,46",
+   "carga": "Escala 12x36, carga horária de 180 horas mensais",
+   "taxa": "R$ 80,00",
+   "requisitos": [
+    "Ensino Médio Completo.",
+    "Experiência comprovada em trabalho social com crianças e adolescentes e conhecimento da Política Nacional de Assistência Social e do Estatuto da Criança e do Adolescente (ECA).",
+    "Cargo do Edital nº 1/2026."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 28/02/2027, à tarde. 40 questões com 5 alternativas, 3 horas. Para passar: 50 dos 100 pontos."
+    }
+   ],
+   "prova": "medio",
+   "area": "social_juridico",
+   "profissoes": [
+    "educador_social"
+   ],
+   "especificos": "Planejamento e práticas pedagógicas (construção coletiva do projeto pedagógico da unidade socioeducativa). Demandas sociais e da comunidade educativa. Relações humanas e concepção de protagonismo juvenil. Mediação de conflitos no processo socioeducativo. Construção da cidadania. Diversidade como princípio para a formação de valores democráticos. Participação da família no processo socioeducativo. Função protetiva da família. Noções básicas da família contemporânea. Estatuto da Criança e do Adolescente (Lei nº 8.069/1990 – Título II, Capítulo II. Título II, Capítulo IV, arts. 15 a 18 e 53 a 59. Parte Especial, Título III, Capítulo III, arts. 110 e 111); 8) Constituição/1988 (Título II, Capítulo I ao III, art. 5º ao 13. Título VIII, Capítulo III, Seção I, arts. 205 a 214). Plano Nacional de Enfrentamento da Violência contra Crianças e Adolescentes. Sistema Nacional de Atendimento Socioeducativo (SINASE). Declaração Universal dos Direitos Humanos. Declaração Universal dos Direitos das Crianças. Pedagogia do Oprimido (FREIRE, P. Pedagogia do Oprimido. São Paulo: Paz & Terra, 2019). Política Nacional de Assistência Social - PNAS, ao Sistema Único de Assistência Social - SUAS, à Proteção Social Básica e Especial, à Tipificação Nacional dos Serviços Socioassistenciais, ao Serviço de Convivência e Fortalecimento de Vínculos - SCFV, ao trabalho social com famílias e grupos, à prevenção de situações de vulnerabilidade, risco e violação de direitos, à atuação em rede e articulação intersetorial, bem como às principais legislações de proteção de crianças e adolescentes, pessoas idosas e pessoas com deficiência."
+  },
+  {
+   "codigo": 126,
+   "nome": "Técnico em Edificações",
+   "nivel": "tecnico",
+   "vagas": null,
+   "vagasTexto": "CR",
+   "salario": "R$ 3.050,64",
+   "carga": "8 h diárias, 40 h semanais, 200 h mensais",
+   "taxa": "R$ 80,00",
+   "requisitos": [
+    "Ensino Médio Completo.",
+    "Curso Técnico em Edificações.",
+    "Registro no órgão competente.",
+    "Cargo do Edital nº 1/2026."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 28/02/2027, à tarde. 40 questões com 5 alternativas, 3 horas. Para passar: 50 dos 100 pontos."
+    }
+   ],
+   "prova": "tecnico",
+   "area": "administrativo",
+   "profissoes": [
+    "engenharia_civil",
+    "fiscal_obras"
+   ],
+   "especificos": "Projetos necessários para a execução da obra. Características dos materiais de construção. Controle tecnológico. Revestimentos e pinturas: alvenaria, tijolo cerâmico, blocos de concreto. Esquadrias de alumínio ferro e PVC. Materiais cerâmicos, betuminosos, metálicos e aço. Argamassas. Agregados. Aglomerantes. Concreto e cimento Portland. Resistência dos materiais. Tensões e deformações. Conceitos e materiais de instalações elétricas. Instalações elétricas de baixa e de média tensão. Componentes de uma instalação elétrica. Pontos de comando. Circuitos de tomadas, interruptores, condutores, disjuntores. Instalações hidráulicas e sanitárias (água fria). Dimensionamento de barriletes, ramal. Colunas de distribuição. Reservatórios. Consumo máximo possível e provável. Águas pluviais: ligação da água pluvial à rede pública. Noções, normas e técnicas de esgoto. Simbologia hidráulica. Esgoto primário. Esgoto secundário. Ventilação. Desenhos de plantas e de cortes de edificações e de componentes dos edifícios. Leitura, interpretação e produção de desenhos de arquitetura, de estruturas e de instalações prediais em geral. Programas em autoCAD. Planejamento e controle de obras. Organização de canteiros de obras. Quantificações de materiais e serviços. Orçamentos. Elaboração de cronogramas. Vistorias técnicas e fiscalização de obras. Processos de compra e de controle de materiais. Elaboração de termo de referência. Elementos de mecânica estrutural: reconhecimento de tipos de estruturas. Identificação de componentes das estruturas. Sistemas de cargas. Fundamentos das estruturas de concreto armado. Normas gerais e critérios básicos para a promoção da acessibilidade de pessoas com deficiência ou com mobilidade reduzida (Lei nº 10.098/2000. Decreto nº 5.296/2004. ABNT NBR nº 9.050/2020)."
+  },
+  {
+   "codigo": 127,
+   "nome": "Técnico em Tecnologia da Informação",
+   "nivel": "tecnico",
+   "vagas": 2,
+   "vagasTexto": "02 + CR",
+   "salario": "R$ 2.316,84",
+   "carga": "8 h diárias, 40 h semanais, 200 h mensais ou escala",
+   "taxa": "R$ 80,00",
+   "requisitos": [
+    "Ensino médio completo.",
+    "Curso Técnico em Informática concluído (com duração mínima de 1 ano).",
+    "Cargo do Edital nº 1/2026."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 28/02/2027, à tarde. 40 questões com 5 alternativas, 3 horas. Para passar: 50 dos 100 pontos."
+    }
+   ],
+   "prova": "tecnico",
+   "area": "administrativo",
+   "profissoes": [
+    "ti"
+   ],
+   "especificos": "Arquitetura de computadores. Princípio de funcionamento do microcomputador: Microprocessadores. Memórias. Placas de rede e placas de vídeo. Pontes e BIOS. Portas de comunicação: serial, paralela e USB. Periféricos. Montagem e manutenção de microcomputadores do tipo IBM-PC: Manutenção de microcomputadores. Noções de instalação elétrica (monofásica e bifásica). Aterramento e eletricidade estática. Manuseio de componentes eletrônicos. Procedimentos de segurança para a instalação de equipamentos externos e internos ao microcomputador. Instalação, uso e manutenção de periféricos: monitor de vídeo, teclado, mouse, impressora, scanner, discos rígidos, DVD, projetor de multimídia, HD externo etc. Sistema operacional WINDOWS 11, Server 2016 ou superior e LINUX: agendador de tarefas, configuração do sistema, desfragmentação e otimização de unidades, diagnóstico de memórias, gerenciamento do computador, informações do sistema, limpeza de disco, monitor de desempenho, monitor de recursos, serviços de componentes e unidade de recuperação. Instalação e organização de programas. Direitos e licenças de programas. Manutenção de arquivos. Obtenção e instalação de drivers e dispositivos. Conceitos gerais e protocolos de rede de Internet. Redes de computadores: tipos de rede (LAN, WAN e WAN). Sistemas de comunicação e meios de transmissão: coaxial, par trançado, fibra óptica, rádio e infravermelho. Componentes de rede: repetidores, hubs, switches, brigdes, roteadores, tranceivers e placas de redes. Protocolos de Comunicação TCP/IP. Interconexão de redes. Endereçamento de redes (endereçamento IP) e máscara de sub-redes. Noções de sistemas operacionais para redes e serviços: ponto a ponto e cliente/servidor. Montagem de cabo: par trançado não blindado com conector RJ-45. Procedimentos para instalação de sistemas operacionais e de aplicativos. Programas antivírus. Programas de backup. Restauração de documentos e de sistemas."
+  },
+  {
+   "codigo": 128,
+   "nome": "Topógrafo",
+   "nivel": "tecnico",
+   "vagas": 1,
+   "vagasTexto": "01 + CR",
+   "salario": "R$ 3.850,33",
+   "carga": "8 h diárias, 40 h semanais, 200 h mensais",
+   "taxa": "R$ 80,00",
+   "requisitos": [
+    "Ensino Médio Completo.",
+    "Curso de Topografia ou Agrimensura.",
+    "Registro no órgão competente.",
+    "Cargo do Edital nº 1/2026."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 28/02/2027, à tarde. 40 questões com 5 alternativas, 3 horas. Para passar: 50 dos 100 pontos."
+    }
+   ],
+   "prova": "tecnico",
+   "area": "administrativo",
+   "profissoes": [
+    "engenharia_civil"
+   ],
+   "especificos": "Conceitos e usos de divisões, topometria e topologia, curvas de nível, planimetria e altimetria, taquerometria, desenho topográfico - analógico e digital. Unidade de medida: definições, sistema métrico decimal, medidas de superfície, medidas angulares, conversão de graus em grados e vice-versa. Cálculos das poligonais: erros e compensações e desenhos de planta. Processo de avaliação de áreas: áreas extrapoligonais. Leitura de cartas topográficas, interpretação do projeto, planta, perfil. Operação de equipamentos e trabalho de campo em áreas rurais e urbanas. Cálculos de desenhos topográficos. Cartografia e Geoprocessamento. Aerofotogrametria, sensoriamento remoto, imagens de satélite. Operação de Estação Total. GPS topográfico e Geodésico. Conhecimentos em AUTOCAD, ARCGIS, ARC MAP e TOPOGRAFIC. Conhecimento em levantamentos topográficos a campo de áreas rurais e urbanas."
+  },
+  {
+   "codigo": 201,
+   "nome": "Auxiliar de Apoio Administrativo e Jurídico",
+   "nivel": "medio",
+   "vagas": 5,
+   "vagasTexto": "05 + CR (4 ampla, 1 PcD)",
+   "salario": "R$ 2.591,57",
+   "carga": "40 h semanais, 200 h mensais ou escala",
+   "taxa": "R$ 80,00",
+   "requisitos": [
+    "Ensino Médio Completo.",
+    "Cargo do Edital nº 2/2026 (Procuradoria)."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 28/02/2027, à tarde. 40 questões com 5 alternativas, 3 horas. Para passar: 50 dos 100 pontos."
+    }
+   ],
+   "prova": "medio",
+   "area": "administrativo",
+   "profissoes": [
+    "administrativo"
+   ],
+   "especificos": "Direito Constitucional. Princípios constitucionais. noções gerais de Controle de Constitucionalidade. Writs Constitucionais: habeas corpus, habeas data, mandado de injunção, mandado de segurança e ação popular. Eficácia e aplicabilidade das normas constitucionais. Organização do Estado e do poder. União. Competência. Regiões administrativas e de desenvolvimento. Estados-membros. Competência dos estados- membros. Regiões metropolitanas, aglomerações urbanas e microrregiões. Municípios. Competência dos municípios. Repartição das competências. Intervenção federal. Intervenção estadual. Estrutura, funcionamento e atribuições do Poder Legislativo. Fiscalização contábil, financeira e orçamentária. Tribunal de Contas da União (TCU). Poder Judiciário: disposições gerais. Órgãos do Poder Judiciário. Organização e competências. Conselho Nacional de Justiça (CNJ). Funções essenciais à Justiça. Direitos e garantias fundamentais. Direitos individuais e coletivos. Direitos sociais. Direitos da nacionalidade. Mecanismos de participação do cidadão, do povo e da sociedade na vida política e administrativa brasileira. Administração Pública. Princípios gerais do Sistema Tributário Nacional. Ordem social e seguridade social. Família, criança, adolescente, jovem e idoso. Direito Administrativo. Conceito de direito administrativo. Função pública. Função administrativa. Função política ou de governo. Regime jurídico-administrativo. Princípios constitucionais do direito administrativo. Organização administrativa. Competências administrativas. Centralização e descentralização administrativa. Desconcentração. Hierarquia administrativa. Delegação e avocação de competência. Administração indireta. Conceito de terceiro setor. Entes paraestatais. Serviços sociais autônomos. Organizações sociais e contrato de gestão (Lei Federal nº 9.637/1998). Organizações de sociedade civil de interesse público. Termo de parceria (Lei Federal nº 9.790/1999, Lei Federal nº 13.019/2014, Lei Federal nº13.204/2015). Atos administrativos. Poderes da administração. Servidores públicos. Processo administrativo disciplinar. Responsabilidade civil dos servidores públicos. Abuso de poder, excesso de poder e desvio de poder. Processo administrativo. Improbidade administrativa (Lei Federal nº 8.429/1992 e Lei nº 14.230/2021). Audiências e consultas públicas. Licitações e contratos administrativos (Lei nº 14.133/2021). Desapropriação. Desapropriação indireta. Requisição. Servidão administrativa. Tombamento. Bens públicos. Controle da administração. Responsabilidade extracontratual do Estado. Lei de Responsabilidade Fiscal (Lei Complementar nº 101/2000). Lei de Acesso à Informação (Lei Federal nº 12.527/2011). Direito Civil. Pessoas naturais. Pessoas jurídicas. Domicílio. Fatos jurídicos: negócio jurídico. Atos jurídicos lícitos e ilícitos. Prescrição e decadência. Prova. Direito das obrigações. Contratos em geral. Compra e venda. Venda com reserva de domínio. Doação. Locação de coisas. Comodato. Mútuo. Prestação de serviço. Empreitada. Depósito. Mandato. Seguro. Fiança. Atos unilaterais. Responsabilidade civil. Indenização por dano moral. Responsabilidade civil por perda de uma chance. Desconsideração da personalidade jurídica. Direito das coisas: posse e propriedade. A garantia do direito de propriedade em relação com sua função social e ambiental. Condomínio. Condomínio edilício. Direito de superfície. Loteamento e Incorporação Imobiliária. Registros públicos. Código de Proteção e Defesa do Consumidor (Lei nº 8.078/1990). Direito Processual Civil; Princípios gerais do Direito Processual Civil. Natureza jurídica da ação. Classificação das ações. Condições da ação. Jurisdição e competência dos Órgãos Jurisdicionais. Processo, procedimento, sujeitos, objeto e pressupostos da relação jurídica processual. Prazos no processo, contagem e preclusão. Partes em geral. Advogados. Defensoria Pública. Litisconsórcio. Intervenção de terceiros. Atos processuais: forma, tempo, lugar, validade, invalidade e convalidação. Comunicações dos atos processuais. Antecipação da tutela jurisdicional. Petição inicial. Contestação. Revelia. Saneamento do processo. Audiência. Prova. O juiz e a prova. Sentença e coisa julgada. Cumprimento de sentença e processo de execução. Execução de obrigação de fazer, de não fazer, de dar e de pagar quantia. Execuções especiais e específicas. Defesas do executado. Recursos. Direito Penal. Código Penal. Aplicação da lei penal. Crime. Imputabilidade. Concurso de pessoas. Penas. Extinção da punibilidade. Crimes contra a administração pública. Legislação municipal: Estatuto dos Servidores (Lei nº 152/68); Lei Orgânica: Redação da Lei é dada pela Emenda à Lei Orgânica de nº 001/2006; Lei nº 2.260, De 18 de junho de 2019: \"Dispõe sobre o Plano Diretor Participativo do Município de Jandira e estabelece as normas de o uso, ocupação e parcelamento do solo urbano.\""
+  },
+  {
+   "codigo": 302,
+   "nome": "Agente Comunitário de Saúde",
+   "nivel": "medio",
+   "vagas": 61,
+   "vagasTexto": "61 + CR (54 ampla, 7 PcD)",
+   "salario": "R$ 3.242,00 + insalubridade de 20% do salário mínimo",
+   "carga": "8 h diárias, 40 h semanais ou escala, 200 h mensais",
+   "taxa": "R$ 80,00",
+   "requisitos": [
+    "Ensino Médio Completo + Conhecimento em Informática e residir na área de abrangência da Unidade Básica de Saúde desde a publicação do edital.",
+    "Vagas por unidade: UBS Alvorada (4); UBS Analândia (7); UBS Jardim Brotinho (8); UBS Jardim Gabriela (11); UBS Nossa Senhora de Fátima (5); UBS Ouro Verde (4); UBS Parque Santa Tereza (4); UBS Sagrado Coração (6); UBS Vale do Sol (6); UBS Vila Eunice (6). A inscrição é para a UBS escolhida.",
+    "Cargo do Edital nº 3/2026 (Saúde)."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 28/02/2027, à tarde. 40 questões com 5 alternativas, 3 horas. Para passar: 50 dos 100 pontos."
+    }
+   ],
+   "prova": "medio",
+   "area": "saude_medio",
+   "profissoes": [
+    "acs"
+   ],
+   "especificos": "Conceito e estratégias de promoção de saúde. Conceito de comunidade e de controle social. Educação popular em saúde e noções de educação em saúde com coletividades. Ferramentas de trabalho do agente comunitário de saúde: entrevista e visita domiciliar. Finalidade e instrumentos do cadastramento familiar e territorial. Conceito de territorialização, de microárea e de área de abrangência. Acolhimento. Intersetorialidade. Medidas de saneamento básico. Noções de biossegurança. Papel do Agente comunitário de saúde nas ações de controle das arboviroses. Construção de diagnóstico de saúde da comunidade. Agente comunitário de saúde e o acompanhamento da criança, do adolescente, da mulher, do adulto e da pessoa idosa. Abordagem e medidas facilitadoras de inclusão social e direitos da pessoa com deficiência. Agente comunitário de saúde e a Lei Ruth Brilhante (Lei nº 11.350/2006). Estatuto da Criança e do Adolescente (Lei nº8.069/1990). Estatuto da Pessoa Idosa (Lei nº10.741/2003). Princípios e diretrizes do Sistema Único de Saúde. Estratégia Saúde da Família. Lei Orgânica da Saúde (Lei nº 8.080/1990). Política Nacional da Atenção Básica – PNAB (Portaria nº 2.436/2017). Noções de ética e cidadania. Calendário de vacinação do Estado de São Paulo. Política Nacional de Atenção Básica – Portaria GM/MS nº 2.436/2017 e suas alterações posteriores. Princípios, diretrizes, organização e funcionamento da Atenção Primária à Saúde. Composição, atribuições e responsabilidades das equipes de Saúde da Família. Territorialização, adscrição da população, coordenação do cuidado, longitudinalidade, integralidade e responsabilidade sanitária. Portaria GM/MS nº 3.493/2024 e atualizações posteriores. Metodologia de cofinanciamento federal da APS. Componentes de financiamento, incluindo componente fixo, vínculo e acompanhamento territorial e componente de qualidade. Critérios de classificação e avaliação das equipes. Relação entre organização do processo de trabalho, acompanhamento da população, desempenho assistencial e financiamento federal. Cadastro individual, domiciliar e territorial. Qualificação, completude e atualização cadastral. Vinculação da população às equipes. Critérios de acompanhamento dos usuários. Visitas domiciliares e territoriais. Identificação de vulnerabilidades sociais e sanitárias. Busca ativa, continuidade do cuidado e fortalecimento do vínculo entre profissionais, famílias e comunidade. Indicadores de qualidade da Atenção Primária à Saúde, conforme metodologias e notas técnicas vigentes do Ministério da Saúde. Monitoramento e avaliação dos resultados por equipe. Organização do acesso e das agendas assistenciais. Boas práticas no acompanhamento do desenvolvimento infantil, pré-natal e puerpério, saúde da mulher, saúde da pessoa idosa, hipertensão arterial e diabetes mellitus. Registros assistenciais, monitoramento quadrimestral e utilização dos indicadores no planejamento das ações de saúde. Estratégia e-SUS APS, prontuário eletrônico, sistemas nacionais de informação da Atenção Primária à Saúde e Cadastro Nacional de Estabelecimentos de Saúde (CNES). Registro adequado das atividades individuais e coletivas, visitas domiciliares, procedimentos e acompanhamento dos usuários. Qualidade, consistência e utilização dos dados para monitoramento dos indicadores. Sigilo profissional e Lei Geral de Proteção de Dados Pessoais. Acolhimento, acesso, demanda espontânea e programada, planejamento territorial, trabalho interdisciplinar, atuação integrada entre ACS e equipe de enfermagem, visitas domiciliares, ações coletivas, educação em saúde, vigilância em saúde, busca ativa e acompanhamento de grupos prioritários. Redes de Atenção à Saúde, referência e contrarreferência, coordenação do cuidado e atuação das equipes multiprofissionais na APS. Legislação vigente relacionada ao exercício profissional, competências e responsabilidades dos Agentes Comunitários de Saúde e dos profissionais de enfermagem. Processo de Enfermagem, protocolos assistenciais, segurança do paciente, imunização, prevenção de doenças, promoção da saúde e assistência integral nos diferentes ciclos de vida. Doenças de Notificação Compulsória e Exantemáticas: Resolução SS-SP nº 119/2026; Resolução SS-SP nº 88/2024; Lei Estadual nº 10.083/1998 (Código Sanitário do Estado de São Paulo). Calendários: Normas Técnicas do PEI/CVE-SP (Programa Estadual de Imunização); Resolução SS-SP n° 105/2026 e Resolução SS-SP n° 131/2025; Calendário de vacinação do Estado de São Paulo; Lei Federal n° 6.259/1975 e Decreto n° 78.231/1976."
+  },
+  {
+   "codigo": 303,
+   "nome": "Agente Controlador de Zoonoses",
+   "nivel": "medio",
+   "vagas": 10,
+   "vagasTexto": "10 + CR (9 ampla, 1 PcD)",
+   "salario": "R$ 3.242,00 + insalubridade conforme Lei N° 919/93",
+   "carga": "8 h diárias, 40 h semanais ou escala, 200 h mensais",
+   "taxa": "R$ 80,00",
+   "requisitos": [
+    "Ensino Médio Completo.",
+    "Conhecimentos em Informática.",
+    "Cargo do Edital nº 3/2026 (Saúde)."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 28/02/2027, à tarde. 40 questões com 5 alternativas, 3 horas. Para passar: 50 dos 100 pontos."
+    }
+   ],
+   "prova": "medio",
+   "area": "saude_medio",
+   "profissoes": [
+    "endemias"
+   ],
+   "especificos": "Visita domiciliar. Avaliação das áreas de risco ambiental e sanitário. Noções de ética e cidadania. Noções básicas de epidemiologia, meio ambiente e saneamento. Noções básicas das doenças consideradas zoonoses, como raiva, dengue, leptospirose, febre amarela, leishmaniose visceral e tegumentar. Medidas de combate e controle das zoonoses. Dengue. Aspectos biológicos e controle do Aedes Aegypti. Medidas de controle e profilaxia. Combate ao vetor. Ações do saneamento ambiental. Ações integradas de educação em saúde. Comunicação e mobilização social. Amparo legal à execução das ações de campo. Conhecimentos básicos e controle de roedores, de animais peçonhentos e de animais sinantrópicos (escorpiões, lacraias, aracnídeos). Noções básicas de saúde e bem-estar dos animais de estimações (cães e gatos). Controle e manejo da população canina e felina em canis e gatis públicos. Noções básicas das funções necessárias para o auxílio dos médicos veterinários nas ações de manejo e de cuidados com os animais sob a tutela do município (recolhimento, socialização, doações, tratamento e cirurgias de cães e gatos. Princípios e diretrizes do Sistema Único de Saúde. Código Sanitário do Estado de São Paulo (Lei Estadual nº 10.083/1998). Atribuições e competências do município no combate às doenças."
+  },
+  {
+   "codigo": 304,
+   "nome": "Agente de Vigilância Sanitária",
+   "nivel": "medio",
+   "vagas": 2,
+   "vagasTexto": "02 + CR",
+   "salario": "R$ 1.621,00",
+   "carga": "8 h diárias, 40 h semanais ou escala, 200 h mensais",
+   "taxa": "R$ 80,00",
+   "requisitos": [
+    "Ensino Médio Completo.",
+    "Conhecimentos em Informática.",
+    "Cargo do Edital nº 3/2026 (Saúde)."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 28/02/2027, à tarde. 40 questões com 5 alternativas, 3 horas. Para passar: 50 dos 100 pontos."
+    }
+   ],
+   "prova": "medio",
+   "area": "saude_medio",
+   "profissoes": [
+    "vigilancia_saude"
+   ],
+   "especificos": "Biossegurança. Riscos do trabalho da prestação de serviços de interesse da saúde. Problemas sanitários classificados em risco médio. Epidemiologia, fiscalização sanitária voltadas a riscos epidemiológicos e sanitários. Padrões estabelecidos em normas sanitárias usadas para fiscalização na área de transporte e comercialização de alimentos. Sistemas de informação (SIVISA), monitoramento e coleta de água para Consumo Humano, com uso dos sistemas: SISAGUA e GAL (Gerenciador de Ambiente Laboratorial – DATASUS). Fiscalização sanitária para área de saneamento básico. Conceitos de saúde pública e de vigilância sanitária. Normas Técnicas referentes a Resíduos de Serviços de Saúde (Resolução RDC nº 222/2018). Código Sanitário do Estado de São Paulo (Lei Estadual nº 10.083/1998). Portaria CVS 01, de 05 de janeiro de 2024."
+  },
+  {
+   "codigo": 305,
+   "nome": "Atendente de Unidade Básica de Saúde",
+   "nivel": "medio",
+   "vagas": 20,
+   "vagasTexto": "20 + CR (19 ampla, 1 PcD)",
+   "salario": "R$ 1.883,65",
+   "carga": "8 h diárias, 40 h semanais, 200 h mensais",
+   "taxa": "R$ 80,00",
+   "requisitos": [
+    "Ensino Médio Completo.",
+    "Conhecimentos em Informática.",
+    "Cargo do Edital nº 3/2026 (Saúde)."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 28/02/2027, à tarde. 40 questões com 5 alternativas, 3 horas. Para passar: 50 dos 100 pontos."
+    }
+   ],
+   "prova": "medio",
+   "area": "administrativo",
+   "profissoes": [
+    "administrativo"
+   ],
+   "especificos": "Rotinas administrativas básicas e suas ferramentas auxiliares. Noções de gestão de processos: técnicas de mapeamento, análise e melhoria de processos. Fluxos de trabalho. Noções de gestão de materiais. Uso e manutenção preditiva, preventiva e corretiva de equipamentos. Noções de Arquivologia. Conceitos fundamentais. Conhecimentos básicos em métodos de arquivamento. Gestão física e digital de documentos. Tipos de arquivos. Arquivos físicos e digitais. Serviço físico e digital de protocolo: recebimento, registro, classificação, distribuição, tramitação e expedição de documentos. Agenda e outros meios analógicos e digitais de gestão de compromissos; Gestão de prioridades. Elementos básicos no processo de comunicação. Barreiras, bloqueios e distorções à comunicação. Comunicação interpessoal e gestão de conflitos. Hierarquia e relações pessoais no ambiente de trabalho. Noções básicas de atendimento ao público. Atendimento a pessoas com deficiência. Qualidade e excelência no atendimento ao público. Princípios básicos do atendimento presencial e por telefone. Fraseologia adequada para atendimento presencial e remoto. Atendimento multicanal. Técnicas de conversação presencial e remota. A voz e suas funções. Comportamento moral e ético na função pública. Lei de Acesso à Informação (Lei n° 12.527/2011). Lei Geral de Proteção de Dados (Lei nº 13.709/2018). Redação Oficial. Tipos, composição e estrutura dos documentos oficiais. Aspectos gerais da redação oficial. Definição, formalidade, padronização e impessoalidade da correspondência oficial. Linguagem dos atos e comunicações oficiais (atas, memorandos, relatórios, ofícios etc.). Concisão, clareza e editoração de textos (Manual de Redação da Presidência da República – 3ª edição, revista, atualizada e ampliada)."
+  },
+  {
+   "codigo": 306,
+   "nome": "Auxiliar de Farmácia",
+   "nivel": "medio",
+   "vagas": 20,
+   "vagasTexto": "20 + CR (19 ampla, 1 PcD)",
+   "salario": "R$ 1.883,36 + insalubridade de 20% do salário mínimo",
+   "carga": "8 h diárias, 40 h semanais, 200 h mensais ou escala 12x36",
+   "taxa": "R$ 80,00",
+   "requisitos": [
+    "Ensino Médio Completo.",
+    "Habilitação Profissional: Curso de Auxiliar de Farmácia com carga horária mínima de 100 horas.",
+    "Conhecimentos em Informática.",
+    "Cargo do Edital nº 3/2026 (Saúde)."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 28/02/2027, à tarde. 40 questões com 5 alternativas, 3 horas. Para passar: 50 dos 100 pontos."
+    }
+   ],
+   "prova": "medio",
+   "area": "saude_medio",
+   "profissoes": [
+    "farmacia_tecnico"
+   ],
+   "especificos": "Seleção de medicamentos, controle e conservação de medicamentos, distribuição e controle de consumo e armazenamento. Boas práticas de armazenamento de medicamentos. Farmacologia geral. Classificação dos medicamentos, vias de administração, conservação, dispensação e acondicionamento de medicamentos. Formas farmacêuticas. Regulamento Técnico sobre substâncias e medicamentos sujeitos a controle especial (Portaria SVS/MS nº 344/1998). Farmacovigilância. Logística de abastecimento da farmácia: ponto de requisição, estoque mínimo e estoque máximo. Noções básicas em informática. Relação Nacional de Medicamentos Essenciais – RENAME. Princípios e Diretrizes do Sistema Único de Saúde – SUS. Política Nacional de Humanização do SUS. Programa de Saúde da Família."
+  },
+  {
+   "codigo": 307,
+   "nome": "Encarregado de Faturamento Hospitalar",
+   "nivel": "medio",
+   "vagas": null,
+   "vagasTexto": "CR",
+   "salario": "R$ 2.365,89 + insalubridade de 20% do salário mínimo",
+   "carga": "8 h diárias, 40 h semanais, 200 h mensais ou escala",
+   "taxa": "R$ 80,00",
+   "requisitos": [
+    "Ensino Médio Completo.",
+    "Conhecimentos em Informática.",
+    "Cargo do Edital nº 3/2026 (Saúde)."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 28/02/2027, à tarde. 40 questões com 5 alternativas, 3 horas. Para passar: 50 dos 100 pontos."
+    }
+   ],
+   "prova": "medio",
+   "area": "administrativo",
+   "profissoes": [
+    "administrativo"
+   ],
+   "especificos": "Sistema Único de Saúde – SUS: conceito, princípios, diretrizes, objetivos, organização e funcionamento. Universalidade, integralidade, equidade, descentralização, regionalização, hierarquização e participação social. Organização político-administrativa do SUS. Competências e atribuições das esferas federal, estadual e municipal. Gestão, planejamento, controle e avaliação das ações e dos serviços de saúde. Participação complementar da iniciativa privada no SUS. Redes de Atenção à Saúde. Acesso aos serviços de saúde. Assistência hospitalar e ambulatorial no âmbito do SUS. Faturamento hospitalar e ambulatorial: conceitos, objetivos e etapas do faturamento hospitalar e ambulatorial. Fluxo da informação assistencial até o processamento da produção. Registro, conferência, processamento, fechamento e envio da produção. Controle de prazos e competências. Conferência da documentação assistencial. Compatibilidade entre atendimento realizado, documentação, procedimentos registrados e produção apresentada. Processamento da produção hospitalar e ambulatorial. Identificação e tratamento de inconsistências. Correção de registros. Controle de pendências. Prevenção de perdas de produção e faturamento. Qualidade e integridade das informações. Sistema de informação SAI/SUS. Finalidade e conceitos do SIA/SUS. Registro e processamento da produção ambulatorial. Instrumentos de registro da produção ambulatorial. Boletim de Produção Ambulatorial – BPA. Autorização de Procedimentos Ambulatoriais – APAC. BPA individualizado e consolidado, quando aplicáveis. Consistência e processamento das informações. Competências e prazos. Produção aprovada, rejeitada e apresentada. Correção de inconsistências. Conceito, objetivos, finalidade e funcionamento do CNES. Cadastro e atualização dos estabelecimentos de saúde. Informações cadastrais referentes a profissionais, serviços, equipamentos, instalações, estrutura física e capacidade instalada. Responsabilidade pela atualização e consistência das informações cadastrais. Relação entre o CNES e os demais sistemas de informação do SUS. Compatibilidade entre cadastro, habilitações, serviços ofertados e produção apresentada. Importância do CNES para planejamento, programação, controle, avaliação e processamento da produção em saúde. Tabela de procedimentos do SUS-SIGTAP-Noções sobre a Tabela de Procedimentos, Medicamentos e OPM do SUS – SIGTAP. Estrutura e consulta da tabela. Procedimentos principais e secundários. Compatibilidades e atributos dos procedimentos. Modalidade de atendimento. Complexidade. Instrumento de registro. Serviço e classificação. Habilitação. Idade e sexo. Quantidade máxima. Permanência e demais atributos relacionados ao registro e processamento da produção. Auditoria, controle e avaliação no SUS. Conceitos e finalidade de auditoria, controle, regulação, monitoramento e avaliação em saúde. Conferência da produção hospitalar e ambulatorial. Análise de registros e documentos assistenciais. Identificação de inconsistências e não conformidades. Rastreabilidade das informações. Controles internos. Atendimento às solicitações de auditoria e órgãos de controle. Responsabilidade sobre a qualidade e fidedignidade das informações registradas nos sistemas oficiais. Conhecimento específico relacionado à função. Organização e acompanhamento dos serviços de faturamento. Coordenação das rotinas operacionais. Orientação da equipe. Controle de produtividade e qualidade. Conferência de documentos. Controle e acompanhamento das pendências. Relacionamento do faturamento com recepção, unidades assistenciais, corpo clínico, áreas administrativas, auditoria e gestão. Identificação de falhas de registro na origem. Orientação às áreas responsáveis para garantir a completude das informações. Elaboração de pareceres, relatórios técnicos e administrativos. Coleta, consolidação, interpretação e apresentação de dados. Elaboração de planilhas, gráficos e relatórios gerenciais. Preparação e disponibilização de informações aos gestores e órgãos competentes. Lei Federal nº 8.080/1990 – Lei Orgânica da Saúde: Lei Federal nº 8.142/1990, Lei Complementar nº 141/2012, Portaria de Consolidação GM/MS nº 5, de 28 de setembro de 2017. Lei Federal nº 13.709/2018 – Lei Geral de Proteção de Dados Pessoais – LGPD."
+  },
+  {
+   "codigo": 308,
+   "nome": "Motorista de Ambulância",
+   "nivel": "medio",
+   "vagas": 8,
+   "vagasTexto": "08 + CR (7 ampla, 1 PcD)",
+   "salario": "R$ 2.056,00 + insalubridade de 20% do salário mínimo",
+   "carga": "8 h diárias, 40 h semanais, 200 h mensais ou escala",
+   "taxa": "R$ 80,00",
+   "requisitos": [
+    "Ensino Médio Completo.",
+    "Carteira Nacional de Habilitação CNH, na categoria D (dentro do prazo de validade).",
+    "Curso de Treinamento de Prática Veicular em Situação de Risco.",
+    "Cargo do Edital nº 3/2026 (Saúde)."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 28/02/2027, à tarde. 40 questões com 5 alternativas, 3 horas. Para passar: 50 dos 100 pontos."
+    },
+    {
+     "nome": "Prova prática",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "De 0 a 100 pontos; para passar, 50. São convocados os 45 primeiros da ampla concorrência e todos os habilitados com deficiência. Data a definir."
+    }
+   ],
+   "prova": "medio",
+   "area": "operacional",
+   "profissoes": [
+    "motorista"
+   ],
+   "especificos": "Legislação de trânsito. Código de Trânsito Brasileiro (Lei Federal nº 9.503/1997 – Do Sistema Nacional de Trânsito. Das Normas Gerais de Circulação e Conduta. Da Sinalização de Trânsito. Da Operação e Fiscalização de Trânsito. Dos Veículos. Das Infrações. Das Penalidades. Das Medidas Administrativas. Do Processo Administrativo. Anexo I – Dos Conceitos e Definições. Anexo II – Resolução CONTRAN nº 973/2022, Volumes de I a IX). Manual Brasileiro de Fiscalização de Trânsito (Resolução CONTRAN nº 925/2022 – Volume I, sumário, 01 ao 10). Mecânica de veículos. Conhecimentos elementares de mecânica de automóveis. Troca e rodízio de rodas. Regulagem de motor. Regulagem e revisão de freios. Troca de bomba d’água. Troca e regulagem de tensão nas correias. Troca e regulagem da fricção. Troca de óleo. Serviços corriqueiros de eletricidade. Troca de fusíveis, lâmpadas, acessórios simples etc. Direção defensiva. Noções de prática veicular em situação de risco (CTB, art. 145 e 145-A, nos termos da normatização do CONTRAN). Conhecimentos básicos de primeiros socorros. Tipos de ambulância (Portaria MS/GM nº 2.048/2002)."
+  },
+  {
+   "codigo": 309,
+   "nome": "Oficineiro",
+   "nivel": "medio",
+   "vagas": 1,
+   "vagasTexto": "01 + CR",
+   "salario": "R$ 1.621,00",
+   "carga": "8 h diárias, 40 h semanais, 200 h mensais",
+   "taxa": "R$ 80,00",
+   "requisitos": [
+    "Ensino Médio Completo.",
+    "Cargo do Edital nº 3/2026 (Saúde)."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 28/02/2027, à tarde. 40 questões com 5 alternativas, 3 horas. Para passar: 50 dos 100 pontos."
+    }
+   ],
+   "prova": "medio",
+   "area": "social_juridico",
+   "profissoes": [
+    "educador_social"
+   ],
+   "especificos": "História geral das artes. Teoria da arte (arte como produção, conhecimento e expressão). Criatividade – conceito, originalidade, desenvolvimento, inibição, processo e produto). Cor, disco cromático e espectro. Pintura, desenho, cerâmica, gravura e escultura. Utilização de elementos visuais e táteis. Decoupage, pedraria, patchwork, colagem, biscuit, pátina, dobraduras, pintura em tela e em tecido, texturizações, costura, tricô, crochê, ponto cruz, craquelado e mosaico. Reciclagem e conscientização ambiental. Vidros, MDF, EVA, TNT e latas. Papel, tinta, gesso, argila, tecido, linhas, madeira e metais na produção de peças artísticas. Processo de criação. Percepção. Técnicas e ferramentas artísticas."
+  },
+  {
+   "codigo": 310,
+   "nome": "Técnico de Enfermagem Estratégia Saúde da Família",
+   "nivel": "tecnico",
+   "vagas": 20,
+   "vagasTexto": "20 + CR (19 ampla, 1 PcD)",
+   "salario": "R$ 3.022,73 + insalubridade de 20% do salário mínimo",
+   "carga": "8 h diárias, 40 h semanais, 200 h mensais",
+   "taxa": "R$ 80,00",
+   "requisitos": [
+    "Ensino Médio Completo.",
+    "Curso Técnico em Enfermagem.",
+    "Registro no COREN.",
+    "Cargo do Edital nº 3/2026 (Saúde)."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 28/02/2027, à tarde. 40 questões com 5 alternativas, 3 horas. Para passar: 50 dos 100 pontos."
+    }
+   ],
+   "prova": "tecnico",
+   "area": "saude_medio",
+   "profissoes": [
+    "tecnico_enfermagem"
+   ],
+   "especificos": "Enfermagem Geral: Fundamentos de enfermagem. Técnicas básicas de enfermagem. Trabalho em equipe. Assistência de enfermagem em: clínica médica, clínica cirúrgica, doenças crônicas degenerativas, doenças transmissíveis e saúde mental. Saúde da pessoa idosa. Saúde da criança e do adolescente. Procedimentos de enfermagem. Enfermagem na administração de medicamentos. Programa Nacional de Imunização. Calendário de vacinação para o estado de São Paulo. Assistência de enfermagem em primeiros socorros; Saneamento do meio ambiente. Doenças de notificação compulsória. Enfermagem em saúde do trabalhador (enfoque na promoção e prevenção em saúde). Aplicação de medidas de biossegurança. Medidas de controle de infecção, esterilização e desinfecção. Classificação de artigos e superfícies a partir de conhecimentos de desinfecção, limpeza, preparo, esterilização de material e precauções-padrão. Atuação em grupos por patologias. Ética profissional. Código de ética de enfermagem. Legislação Profissional COFEN/COREN; Atuação na Estratégia de Saúde da Família: Imunizações. Saúde da mulher, da criança, da família e de pessoas idosas. Doentes crônicos degenerativos. Vigilância epidemiológica e sanitária. Enfermagem e o cuidado na Saúde da Família. Processo saúde-doença das famílias e do coletivo. A visita domiciliar no contexto da Saúde da Família. Legislação: Lei do exercício profissional (Lei nº 7.498/1986). Estatuto da Criança e do Adolescente (Lei nº 8.069/1990). Estatuto da Pessoa Idosa (Lei nº 10.741/2023). Política Nacional de Atenção Básica – Portaria GM/MS nº 2.436/2017 e suas alterações posteriores. Princípios, diretrizes, organização e funcionamento da Atenção Primária à Saúde. Composição, atribuições e responsabilidades das equipes de Saúde da Família. Territorialização, adscrição da população, coordenação do cuidado, longitudinalidade, integralidade e responsabilidade sanitária. Portaria GM/MS nº 3.493/2024 e atualizações posteriores. Metodologia de cofinanciamento federal da APS. Componentes de financiamento, incluindo componente fixo, vínculo e acompanhamento territorial e componente de qualidade. Critérios de classificação e avaliação das equipes. Relação entre organização do processo de trabalho, acompanhamento da população, desempenho assistencial e financiamento federal. Cadastro individual, domiciliar e territorial. Qualificação, completude e atualização cadastral. Vinculação da população às equipes. Critérios de acompanhamento dos usuários. Visitas domiciliares e territoriais. Identificação de vulnerabilidades sociais e sanitárias. Busca ativa, continuidade do cuidado e fortalecimento do vínculo entre profissionais, famílias e comunidade. Indicadores de qualidade da Atenção Primária à Saúde, conforme metodologias e notas técnicas vigentes do Ministério da Saúde. Monitoramento e avaliação dos resultados por equipe. Organização do acesso e das agendas assistenciais. Boas práticas no acompanhamento do desenvolvimento infantil, pré-natal e puerpério, saúde da mulher, saúde da pessoa idosa, hipertensão arterial e diabetes mellitus. Registros assistenciais, monitoramento quadrimestral e utilização dos indicadores no planejamento das ações de saúde. Estratégia e-SUS APS, prontuário eletrônico, sistemas nacionais de informação da Atenção Primária à Saúde e Cadastro Nacional de Estabelecimentos de Saúde (CNES). Registro adequado das atividades individuais e coletivas, visitas domiciliares, procedimentos e acompanhamento dos usuários. Qualidade, consistência e utilização dos dados para monitoramento dos indicadores. Sigilo profissional e Lei Geral de Proteção de Dados Pessoais. Acolhimento, acesso, demanda espontânea e programada, planejamento territorial, trabalho interdisciplinar, atuação integrada entre ACS e equipe de enfermagem, visitas domiciliares, ações coletivas, educação em saúde, vigilância em saúde, busca ativa e acompanhamento de grupos prioritários. Redes de Atenção à Saúde, referência e contrarreferência, coordenação do cuidado e atuação das equipes multiprofissionais na APS. Legislação vigente relacionada ao exercício profissional, competências e responsabilidades dos Agentes Comunitários de Saúde e dos profissionais de enfermagem. Processo de Enfermagem, protocolos assistenciais, segurança do paciente, imunização, prevenção de doenças, promoção da saúde e assistência integral nos diferentes ciclos de vida. Doenças de Notificação Compulsória e Exantemáticas: Resolução SS-SP nº 119/2026; Resolução SS-SP nº 88/2024; Lei Estadual nº 10.083/1998 (Código Sanitário do Estado de São Paulo). Calendários: Normas Técnicas do PEI/CVE- SP (Programa Estadual de Imunização); Resolução SS-SPn° 105/2026 e Resolução SS-SP n° 131/2025; Instrução Normativa do Calendário Nacional de Vacinação do PNI (Versão Vigente); Lei Federal n° 6.259/1975 e Decreto n° 78.231/1976."
+  },
+  {
+   "codigo": 311,
+   "nome": "Técnico de Enfermagem Sistema Municipal de Saúde",
+   "nivel": "tecnico",
+   "vagas": 80,
+   "vagasTexto": "80 + CR (76 ampla, 4 PcD)",
+   "salario": "R$ 2.267,05 + insalubridade de 20% do salário mínimo",
+   "carga": "30 h semanais, 6 h diárias ou escala 12x36, 150 h mensais",
+   "taxa": "R$ 80,00",
+   "requisitos": [
+    "Ensino Médio Completo.",
+    "Curso Técnico em Enfermagem.",
+    "Registro no COREN.",
+    "Cargo do Edital nº 3/2026 (Saúde)."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 28/02/2027, à tarde. 40 questões com 5 alternativas, 3 horas. Para passar: 50 dos 100 pontos."
+    }
+   ],
+   "prova": "tecnico",
+   "area": "saude_medio",
+   "profissoes": [
+    "tecnico_enfermagem"
+   ],
+   "especificos": "Fundamentos de enfermagem. Assistência de enfermagem em: clínica médica, clínica cirúrgica, doenças crônicas degenerativas, doenças transmissíveis, saúde mental, urgência e emergência. Saúde da Pessoa Idosa. Saúde da mulher. Saúde da criança e do adolescente. Saúde da família. Doentes crônicos degenerativos. Vigilância epidemiológica e sanitária. Procedimentos de enfermagem. Enfermagem na administração de medicamentos. Técnicas básicas de enfermagem. Programa Nacional de Imunização (Lei nº 6.259/1975). Calendário de vacinação para o Estado de São Paulo. Assistência de Enfermagem em Primeiros Socorros. Enfermagem em Saúde Pública. Saneamento do meio ambiente. Imunizações. Doenças de notificação compulsória (dengue, leishmaniose, sífilis, tuberculose, covid-19, HIV/AIDS etc.). Enfermagem em saúde do trabalhador. Promoção e Prevenção em Saúde. Aplicação de medidas de biossegurança. Medidas de controle de infecção, de esterilização e desinfecção. Classificação de artigos e superfícies a partir de conhecimentos de desinfecção, limpeza, preparo e esterilização de material. Precauções-padrão. Trabalho em equipe. Atuação na atenção básica (Estratégia Saúde da Família). Atribuições comuns e específicas (acolhimento, imunizações). Atuação em grupos por patologias. Legislação: Constituição Federal (artigos 196 a 200). Princípios e diretrizes do Sistema Único de Saúde (Lei nº 8.080/1990). Princípios e diretrizes da Política Nacional de Humanização. Princípios e diretrizes da Política Nacional da Atenção Básica. Ética profissional. Código de ética de enfermagem. Lei do exercício profissional. Legislação Profissional COFEN/COREN. Doenças de Notificação Compulsória e Exantemáticas: Resolução SS-SP nº 119/2026; Resolução SS- SP nº 88/2024; Lei Estadual nº 10.083/1998 (Código Sanitário do Estado de São Paulo). Calendários: Normas Técnicas do PEI/CVE-SP (Programa Estadual de Imunização); Resolução SS-SP n° 105/2026 e Resolução SS-SP n° 131/2025; Instrução Normativa do Calendário Nacional de Vacinação do PNI (Versão Vigente); Lei Federal n° 6.259/1975 e Decreto n° 78.231/1976."
+  },
+  {
+   "codigo": 312,
+   "nome": "Técnico de Imobilização Ortopédica",
+   "nivel": "tecnico",
+   "vagas": 5,
+   "vagasTexto": "05 + CR (4 ampla, 1 PcD)",
+   "salario": "R$ 1.855,00 + insalubridade de 20% do salário mínimo",
+   "carga": "36 h semanais ou escala de plantão 12x36, 180 h mensais",
+   "taxa": "R$ 80,00",
+   "requisitos": [
+    "Ensino médio completo.",
+    "Curso técnico em imobilização ortopédica com carga horária mínima de 1.200 horas.",
+    "Registro ativo na entidade de classe competente (ASTEGO – associação brasileira dos técnicos de imobilizações ortopédicas).",
+    "Cargo do Edital nº 3/2026 (Saúde)."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 28/02/2027, à tarde. 40 questões com 5 alternativas, 3 horas. Para passar: 50 dos 100 pontos."
+    }
+   ],
+   "prova": "tecnico",
+   "area": "saude_medio",
+   "profissoes": [
+    "tecnico_enfermagem"
+   ],
+   "especificos": "Aparelho locomotor: membros superiores, inferiores e coluna vertebral. Principais ossos, músculos, tendões, vasos, nervos e articulações (cartilagem articular, cápsula e ligamentos). Distúrbios ortopédicos principais: contusões, entorses, luxações, fraturas, feridas, distensão ou estiramento muscular, roturas de músculo, tendão ou ligamento. Distúrbios osteoarticulares relacionados ao trabalho: tendinites, tenossinovites, mialgias, sinovites e bursites. Malformações congênitas e de desenvolvimento: luxação congênita do quadril, torcicolo, pés “tortos”, escolioses e cifoses. Sinais e sintomas comuns dos distúrbios ortopédicos: dor (algias), parestesia (dormência, formigamento), palidez, cianose, ausência de pulso, paralisia sensitivo-motora. Tumefação, edema, hematoma, equimose, crepitação óssea, deformidades. Mobilidade anormal. Incapacidade funcional incompleta ou completa. Noções sobre tratamento: tratamento conservador ou incruento ou não cirúrgico. Redução incruenta. Tratamento cruento ou cirúrgico. Redução cruenta + osteossíntese. Osteotomias. Artroplastias. Imobilizações provisórias ou definitivas: materiais utilizados. Tipos de imobilizações. Enfaixamentos e bandagens. Talas ou goteiras gessadas ou não. Aparelhos gessados (gessos circulares). Trações cutâneas ou esqueléticas. Denominações conforme região ou segmentos imobilizados. Cuidados pré, durante e pós- imobilizações. Complicações das imobilizações. Aberturas no gesso (janelas, fendas com alargamento ou estreitamento, cunhas corretivas no gesso). Retirada de talas, gessos ou trações. Biossegurança."
+  },
+  {
+   "codigo": 313,
+   "nome": "Técnico em Higiene Dental",
+   "nivel": "tecnico",
+   "vagas": 8,
+   "vagasTexto": "08 + CR (7 ampla, 1 PcD)",
+   "salario": "R$ 1.696,00 + insalubridade de 20% do salário mínimo",
+   "carga": "8 h diárias, 40 h semanais, 200 h mensais ou escala",
+   "taxa": "R$ 80,00",
+   "requisitos": [
+    "Ensino Médio Completo.",
+    "Curso Técnico em Higiene Dental.",
+    "Registro no CRO.",
+    "Cargo do Edital nº 3/2026 (Saúde)."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 28/02/2027, à tarde. 40 questões com 5 alternativas, 3 horas. Para passar: 50 dos 100 pontos."
+    }
+   ],
+   "prova": "tecnico",
+   "area": "saude_medio",
+   "profissoes": [
+    "saude_bucal"
+   ],
+   "especificos": "Recepção do paciente: ficha clínica, organização de arquivo e de fichário. Preenchimento de odontograma. Controle do movimento financeiro. Material de uso odontológico: classificação e manipulação. Instrumental odontológico: identificação e classificação. Preparo e manutenção das salas de atendimento com suprimento do material necessário. Consultório odontológico: conservação e manutenção do equipamento e do ambiente do trabalho. Preparo do paciente para o atendimento. Isolamento do campo operatório. Auxílio no atendimento: instrumentação do cirurgião-dentista (junto à cadeira odontológica, no ambiente clínico e no ambiente hospitalar). Orientações pré e pós-operatórias. Educação e saúde bucal: orientações sobre dieta, higiene bucal e produtos (fluoretados e para higiene bucal). Uso tópico e sistêmico do flúor. Radiografias intraorais: técnicas, revelação, montagem e arquivamento. Moldeiras odontológicas: tipos e seleção. Confecção de modelos em gesso. Primeiros socorros. Esterilização e desinfecção de instrumentais e equipamentos. Biossegurança no atendimento odontológico. Índices epidemiológicos Princípios ergonômicos na clínica odontológica. Aspectos éticos do exercício profissional do (a) Técnico em Saúde Bucal (TSB). Atribuições do (a) TSB e sua importância na equipe odontológica. Odontologia social e saúde pública: Sistema Único de Saúde (SUS) e Programa de Saúde da Família (PSF). Aplicação de medidas de biossegurança no armazenamento, no transporte, no manuseio e no descarte de produtos e de resíduos odontológicos. Aplicação de cariostático. Afiação de instrumental periodontal. Remoção de biofilme e de cálculo dental supragengival. Inserção e distribuição de materiais odontológicos no preparo cavitário. Acabamento e polimento de restaurações. Remoção de suturas."
+  },
+  {
+   "codigo": 314,
+   "nome": "Técnico em Radiologia",
+   "nivel": "tecnico",
+   "vagas": 9,
+   "vagasTexto": "09 + CR (8 ampla, 1 PcD)",
+   "salario": "R$ 1.749,00 + insalubridade de 40% do salário mínimo",
+   "carga": "24 horas semanais conforme escala, 120 h mensais",
+   "taxa": "R$ 80,00",
+   "requisitos": [
+    "Ensino Médio Completo.",
+    "Curso Técnico em Radiologia.",
+    "Registro no respectivo Conselho de Classe dentro da validade - CRTR.",
+    "Cargo do Edital nº 3/2026 (Saúde)."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 28/02/2027, à tarde. 40 questões com 5 alternativas, 3 horas. Para passar: 50 dos 100 pontos."
+    }
+   ],
+   "prova": "tecnico",
+   "area": "saude_medio",
+   "profissoes": [
+    "radiologia"
+   ],
+   "especificos": "Efeitos biológicos das radiações. Meios de proteção. Identificação, componentes, acessórios, utilização e funcionamento dos equipamentos radiológicos. Raios X, tomografia e mamografia. Anatomia e técnicas radiológicas. Crânio, mastoides e sela turca, coluna cervical, torácica, lombo-sacra, cóccix, bacia e articulações locais. Membros inferiores e superiores, tórax e abdome. Processamento de filmes radiológicos. Atitude ética e profissional do técnico de radiologia."
+  },
+  {
+   "codigo": 403,
+   "nome": "Atendente de Desenvolvimento Educacional",
+   "nivel": "medio",
+   "vagas": 100,
+   "vagasTexto": "100 + CR (95 ampla, 5 PcD)",
+   "salario": "R$ 1.866,07",
+   "carga": "8 h diárias, 40 h semanais, 200 h mensais",
+   "taxa": "R$ 80,00",
+   "requisitos": [
+    "Ensino Médio Completo.",
+    "Cargo do Edital nº 4/2026 (Educação)."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 28/02/2027, à tarde. 40 questões com 5 alternativas, 3 horas. Para passar: 50 dos 100 pontos."
+    }
+   ],
+   "prova": "medio_educacao",
+   "area": "educacao",
+   "profissoes": [
+    "apoio_escolar"
+   ],
+   "especificos": "Noções básicas de relações humanas. Conhecimento e incentivo ao desenvolvimento infantil. Noções de ética e cidadania. Conhecimento da organização de creches e de escolas de educação infantil. Controle da frequência dos alunos. Fiscalização da manutenção dos aspectos físicos do prédio. Organização e conservação dos materiais. Atendimento a ordens de serviços. Noções básicas de assepsia, de desinfecção e de esterilização do ambiente. Orientação quanto à higiene e cuidados com a criança. Conhecimento dos procedimentos para atendimento aos pais. Fiscalização de entrada e saída de crianças. Atitudes visando à disciplina de alunos. Iniciativa para redução de problemas dentro da unidade. Noções de nutrição. Auxílio e orientação quanto à alimentação. Desenvolvimento de brincadeiras e de atividades esportivas. Execução de atividades previstas no planejamento escolar. Postura como educador: escutar a criança, brincar junto e dialogar com a criança. Recreação com as crianças. Modos de falar com a criança e tom de voz. Trabalho em equipe. Atividades lúdicas. Noções de deficiências e de como atuar com a criança com deficiência. Combate à discriminação de gênero, de credo, étnica, econômica. Demais conhecimentos compatíveis com as atribuições do cargo/função."
+  },
+  {
+   "codigo": 404,
+   "nome": "Inspetor de Alunos",
+   "nivel": "medio",
+   "vagas": 20,
+   "vagasTexto": "20 + CR (19 ampla, 1 PcD)",
+   "salario": "R$ 1.621,00",
+   "carga": "8 h diárias, 40 h semanais, 200 h mensais",
+   "taxa": "R$ 80,00",
+   "requisitos": [
+    "Ensino Médio Completo.",
+    "Cargo do Edital nº 4/2026 (Educação)."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 28/02/2027, à tarde. 40 questões com 5 alternativas, 3 horas. Para passar: 50 dos 100 pontos."
+    }
+   ],
+   "prova": "medio_educacao",
+   "area": "educacao",
+   "profissoes": [
+    "apoio_escolar"
+   ],
+   "especificos": "Orientação à movimentação dos alunos. Orientação à manutenção da ordem e da observância das normas da escola. Atendimento a alunos em caso de necessidade. Regras básicas de comportamento profissional para o trato diário com o público interno e externo e com colegas de trabalho. Relações interpessoais e ética no serviço público. Conhecimentos básicos da relação entre educação, escola e sociedade: concepções de “educação” e de “escola”. Função social da escola. Gestão democrática: participação como princípio. Organização da escola centrada no processo de desenvolvimento integral do educando. Educar e cuidar: dimensões interdependentes na educação básica. Educação inclusiva e compromisso ético e social do educador. Conhecimentos básicos sobre deficiências e a atuação adequada à criança com deficiência. Recepção a alunos com necessidades educacionais especializadas. Auxílio no transporte dos materiais e dos objetos pessoais. A escola inclusiva (ROPOLI, E. A. A Educação Especial na Perspectiva da Inclusão Escolar: a escola comum inclusiva. MEC/SEESP/UFC, 2010. Parte I). Valorização das diferenças individuais, étnicas, socioculturais e de gênero. Combate à desigualdade. Mediação na promoção da autonomia, do reconhecimento e do respeito entre educandos. Combate ao bullying (Programa de Combate à Intimidação Sistemática – Lei nº 13.185/2015). Constituição Federal e Educação (arts. 205 a 214 e artigo 227). Estatuto da Criança e do Adolescente (Lei Federal nº 8.069/1990 – arts. 15 a 18- A e arts. 53 a 59). Diretrizes e Bases da Educação Nacional (Lei Federal nº 9.394/1996 – arts. 1º, 2º e 3º; 8º ao 14; 21 e 22; 29 a 34). Diretrizes Curriculares Nacionais Gerais para a Educação Básica (Resolução CNE/CEB nº 04/2010). Diretrizes Curriculares Nacionais Gerais para a Educação Fundamental (Parecer CNE/CEB nº 11/2010 – arts. 3º ao 6º; 8º ao 11)."
+  },
+  {
+   "codigo": 405,
+   "nome": "Intérprete de Libras",
+   "nivel": "medio",
+   "vagas": 1,
+   "vagasTexto": "01 + CR",
+   "salario": "R$ 2.220,48",
+   "carga": "30 h semanais, 150 h mensais",
+   "taxa": "R$ 80,00",
+   "requisitos": [
+    "Ensino Médio Completo.",
+    "Curso de Libras com carga mínima de 120 horas.",
+    "Certificação de proficiência em Libras.",
+    "Cargo do Edital nº 4/2026 (Educação)."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 28/02/2027, à tarde. 40 questões com 5 alternativas, 3 horas. Para passar: 50 dos 100 pontos."
+    }
+   ],
+   "prova": "medio_educacao",
+   "area": "educacao",
+   "profissoes": [
+    "libras"
+   ],
+   "especificos": "Modalidades das línguas: oral-auditiva, visual-espacial, gráfico-visual. Modalidades de tradução-interpretação com a Língua Brasileira de Sinais: sinais para fala, sinais para escrita, fala para sinais e escrita para sinais. Conceitos, características e identidades da Cultura Surda. Organização do pensamento e da linguagem da Pessoa Surda. Tradutor. Tradutor-intérprete. Tradutor-intérprete da Língua Brasileira de Sinais: traduz e interpreta a língua de sinais para a língua alvo e vice-versa em quaisquer modalidades que se apresentar (oral ou escrita). Tradução-interpretação simultânea e seus métodos. Tradução-interpretação consecutiva e seus métodos. Processamento da informação na Tradução-Interpretação. Percurso histórico da Tradução-Interpretação de Língua de Sinais no Brasil. Normas gerais e critérios básicos para a promoção da acessibilidade das pessoas com deficiência (Lei nº 10.098/2000 – Artigo 18). Língua Brasileira de Sinais (Lei nº 10.436/2002 – Capítulo V. Decreto nº 5.626/2005 – Artigos 17 a 19). Profissão de tradutor, intérprete e guia-intérprete da Língua Brasileira de Sinais – Libras (Lei nº 12.319/2010. Lei nº 14.704/2023)."
+  },
+  {
+   "codigo": 406,
+   "nome": "Monitor de Educação Básica",
+   "nivel": "medio",
+   "vagas": 200,
+   "vagasTexto": "200 + CR (190 ampla, 10 PcD)",
+   "salario": "R$ 1.621,00",
+   "carga": "6 h diárias, 30 h semanais, 150 h mensais",
+   "taxa": "R$ 80,00",
+   "requisitos": [
+    "Ensino Médio Completo.",
+    "Cargo do Edital nº 4/2026 (Educação)."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 28/02/2027, à tarde. 40 questões com 5 alternativas, 3 horas. Para passar: 50 dos 100 pontos."
+    }
+   ],
+   "prova": "medio_educacao",
+   "area": "educacao",
+   "profissoes": [
+    "apoio_escolar"
+   ],
+   "especificos": "Orientação à movimentação dos alunos nas dependências da escola (portões de entrada e de saída, pátio, corredores etc.). Fiscalização de entrada e saída dos alunos. Segurança no trânsito e auxílio ao transporte escolar. Noções de primeiros socorros. Conhecimento e incentivo ao desenvolvimento infantil e juvenil. Atitudes visando à disciplina e à promoção da autonomia dos educandos. Postura como educador: brincar junto, escutar e dialogar, atentando-se ao tom de voz e à maneira de se expressar com os alunos. Auxílio à execução de atividades previstas no planejamento escolar. Orientação quanto à higiene e cuidados dos educandos. Orientações quanto à recreação dos educandos. Orientações quanto à alimentação dos educandos. Noções de nutrição. Noções de educação inclusiva e compromisso ético e social do educador. A Escola Inclusiva (E. A. Ropoli et al. A Educação Especial na Perspectiva da Inclusão Escolar: A Escola Comum Inclusiva. Brasília: MEC/SEESP. Fortaleza: UFC, 2010. Parte I). Conhecimentos básicos sobre deficiências e sobre a atuação adequada com a criança/aluno com deficiência. Recepção a alunos com deficiência/necessidades educacionais especiais e auxílio no transporte de seus materiais e objetos pessoais. Valorização das diferenças individuais, de gênero, étnicas e socioculturais. Combate à desigualdade e à discriminação. Combate ao bullying (Lei Federal nº 13.185/2015 – Programa de Combate à Intimidação Sistemática). Legislação Educacional: Constituição Federal de 1988: arts. 205 a 214 e art. 227. Estatuto da Criança e do Adolescente (ECA) – Lei nº 8.069/90: arts. 1º ao 6º, 15 ao 18-B e 53 ao 59. Lei de Diretrizes e Bases da Educação Nacional – LDB (Lei nº 9.394/96): arts. 1º, 2º, 3º, 8º ao 14, 21, 22 e 29 a 34). Estatuto da Pessoa com Deficiência (Lei nº 13.146/2015): Título II, Capítulo IV. Trabalho em equipe e noções básicas de relações humanas. Relações interpessoais e ética no serviço público. Noções de ética e cidadania."
+  },
+  {
+   "codigo": 407,
+   "nome": "Oficial de Escola",
+   "nivel": "medio",
+   "vagas": 20,
+   "vagasTexto": "20 + CR (19 ampla, 1 PcD)",
+   "salario": "R$ 1.621,00",
+   "carga": "8 h diárias, 40 h semanais, 200 h mensais",
+   "taxa": "R$ 80,00",
+   "requisitos": [
+    "Ensino Médio Completo.",
+    "Cargo do Edital nº 4/2026 (Educação)."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 28/02/2027, à tarde. 40 questões com 5 alternativas, 3 horas. Para passar: 50 dos 100 pontos."
+    }
+   ],
+   "prova": "medio_educacao",
+   "area": "administrativo",
+   "profissoes": [
+    "administrativo"
+   ],
+   "especificos": "Noções de censo escolar. Escrituração escolar. Classificação individual dos registros. Guia de transferência. Ficha individual do aluno e do funcionário. Histórico escolar. Redação de atas, ofícios, requerimentos e correspondências oficiais. Noções de protocolo e arquivo. Atas de conselho de classe. Atas de resultados finais e outros. Modos de registrar. Normas gerais de organização. Escrituração. Procedimentos comuns e especiais. Eventos escolares objeto de registro: matrícula e transferência. Regras básicas de comportamento profissional. Regras básicas de trato diário com o público interno, externo e com colegas de trabalho. Relações interpessoais. Ética no serviço público. Disciplinas de formação técnica em secretaria escolar (Cadernos 11 e 13 – MEC/Profuncionário. Disponível em: http://portal.mec.gov.br/pet/195-secretarias-112877938/seb-educacao-basica- 2007048997/13155-curso-tecnico-de-formacao-para-os-funcionarios-da-educacao). Legislação e documentação federal oficial (Constituição Federal/1988 – artigos 205 a 214 e artigo 227 –Redação pela Emenda Constitucional nº 65/2010). Estatuto da Criança e do Adolescente (Lei Federal nº 8.069/1990 – Título I. Título II, Capítulo I, II e IV. Título V, Capítulo I e Capítulo II, arts. 131 ao 137). Diretrizes e Bases da Educação Nacional (Lei Federal nº 9.394/1996 – arts. 1º ao 6º, 11 e 12, 22 a 24, 29 a 34 e 58 a 60). Manual de Procedimentos de Vida Escolar do Estado de São Paulo – CITEM / DGREM / CVESC."
+  },
+  {
+   "codigo": 408,
+   "nome": "Secretário Escolar",
+   "nivel": "medio",
+   "vagas": 10,
+   "vagasTexto": "10 + CR (9 ampla, 1 PcD)",
+   "salario": "R$ 1.866,07",
+   "carga": "8 h diárias, 40 h semanais, 200 h mensais",
+   "taxa": "R$ 80,00",
+   "requisitos": [
+    "Ensino Médio Completo.",
+    "Cargo do Edital nº 4/2026 (Educação)."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 28/02/2027, à tarde. 40 questões com 5 alternativas, 3 horas. Para passar: 50 dos 100 pontos."
+    }
+   ],
+   "prova": "medio_educacao",
+   "area": "administrativo",
+   "profissoes": [
+    "administrativo"
+   ],
+   "especificos": "Técnicas e procedimentos administrativos e de secretaria. Excelência no atendimento ao cidadão. Enfoque na qualidade. Atendimento presencial e por telefone. Organização de arquivos. Conceitos fundamentais da arquivologia. Protocolo. Tipos de arquivo. Gestão de documentos. Correspondência oficial. Histórico escolar. Certificados. Ofícios. Relatórios. Atas. Memorandos. Cartas. Circulares. Atestados. Requerimentos. Expedientes. Processos. Remessas. Tipos, composição e estrutura de documentos oficiais. Disciplinas de formação técnica em secretaria escolar (Cadernos 11, 12 e 13 – MEC/Profuncionário Disponível em: http://portal.mec.gov.br/pet/195-secretarias-112877938/seb-educacao-basica-2007048997/13155-curso-tecnico- de-formacao-para-os-funcionarios-da-educacao). Constituição Federal de 1988 e Educação (arts. 205 a 214). Estatuto da Criança e do Adolescente (Lei Federal nº 8.069/1990 – arts. 15 a 18-A e 53 a 59). Direitos da criança e do adolescente. Liberdade. Respeito. Dignidade. Educação. Cultura. Esporte. Lazer. Diretrizes e Bases da Educação Nacional (Lei Federal nº 9.394/1996 – arts. 1º, 2º e 3º, 8º ao 14, 21 e 22 e 29 a 34). Diretrizes Curriculares Nacionais Gerais para a Educação Básica (Resolução CNE/CEB nº 04/2010 – arts. 3º ao 6º e 8º ao 11). Manual de Procedimentos de Vida Escolar do Estado de São Paulo – CITEM / DGREM / CVESC."
+  }
+ ],
+ "comuns": {
+  "medio": {
+   "Língua Portuguesa": "Leitura e interpretação de diversos tipos de textos (literários e não literários). Sinônimos e antônimos. Sentido próprio e figurado das palavras. Pontuação. Classes de palavras: substantivo, adjetivo, numeral, artigo, pronome, verbo, advérbio, preposição e conjunção – emprego e sentido que imprimem às relações que estabelecem. Concordância verbal e nominal. Regência verbal e nominal. Colocação pronominal. Crase.",
+   "Matemática": "Situações-problema envolvendo: adição, subtração, multiplicação, divisão, potenciação e radiciação com números racionais nas suas representações fracionária ou decimal. Mínimo múltiplo comum. Máximo divisor comum. Porcentagem. Razão e proporção. Regra de três simples ou composta. Equações do 1º ou do 2º grau. Sistema de equações do 1º grau. Grandezas e medidas – quantidade, tempo, comprimento, superfície, capacidade e massa. Relação entre grandezas – tabela ou gráfico. Tratamento da informação – média aritmética simples. Noções de Geometria – forma, ângulos, área, perímetro, volume, teoremas de Pitágoras e de Tales."
+  },
+  "tecnico": {
+   "Língua Portuguesa": "Leitura e interpretação de diversos tipos de textos (literários e não literários). Sinônimos e antônimos. Sentido próprio e figurado das palavras. Pontuação. Classes de palavras: substantivo, adjetivo, numeral, artigo, pronome, verbo, advérbio, preposição e conjunção – emprego e sentido que imprimem às relações que estabelecem. Concordância verbal e nominal. Regência verbal e nominal. Colocação pronominal. Crase.",
+   "Matemática": "Situações-problema envolvendo: adição, subtração, multiplicação, divisão, potenciação e radiciação com números racionais nas suas representações fracionária ou decimal. Mínimo múltiplo comum. Máximo divisor comum. Porcentagem. Razão e proporção. Regra de três simples ou composta. Equações do 1º ou do 2º grau. Sistema de equações do 1º grau. Grandezas e medidas – quantidade, tempo, comprimento, superfície, capacidade e massa. Relação entre grandezas – tabela ou gráfico. Tratamento da informação – média aritmética simples. Noções de Geometria – forma, ângulos, área, perímetro, volume, teoremas de Pitágoras e de Tales."
+  },
+  "medio_educacao": {
+   "Língua Portuguesa": "Leitura e interpretação de diversos tipos de textos (literários e não literários). Sinônimos e antônimos. Sentido próprio e figurado das palavras. Pontuação. Classes de palavras: substantivo, adjetivo, numeral, artigo, pronome, verbo, advérbio, preposição e conjunção – emprego e sentido que imprimem às relações que estabelecem. Concordância verbal e nominal. Regência verbal e nominal. Colocação pronominal. Crase.",
+   "Matemática": "Situações-problema envolvendo: adição, subtração, multiplicação, divisão, potenciação e radiciação com números racionais nas suas representações fracionária ou decimal. Mínimo múltiplo comum. Máximo divisor comum. Porcentagem. Razão e proporção. Regra de três simples ou composta. Equações do 1º ou do 2º grau. Sistema de equações do 1º grau. Grandezas e medidas – quantidade, tempo, comprimento, superfície, capacidade e massa. Relação entre grandezas – tabela ou gráfico. Tratamento da informação – média aritmética simples. Noções de Geometria – forma, ângulos, área, perímetro, volume, teoremas de Pitágoras e de Tales.",
+   "Relações Étnico-Raciais e Diversidade": "Cultura Negra, Relações Étnico-Raciais e Antirracismo: BENTO, Cida. O pacto da branquitude. 1. ed. São Paulo: Companhia das Letras, 2022. 152 p. CAVALLEIRO, Eliane (org.). Racismo e antirracismo na educação: repensando nossa escola. 1. ed. São Paulo: Selo Negro, 2001. 160 p. GOMES, Nilma Lino. O movimento negro educador: saberes construídos nas lutas por emancipação. 1. ed. Petrópolis: Vozes, 2017. 184 p. MUNANGA, Kabengele (org.). Superando o racismo na escola. 5. ed. Brasília: Ministério da Educação, Secretaria de Educação Básica, 2015. 204 p. PINHEIRO, Bárbara Carine Soares. Como ser um educador antirracista: para familiares e professores. 1. ed. São Paulo: Planeta, 2023. 192p. Cultura, História e Temática Indígena: FUNARI, Pedro Paulo A.; PIÑÓN, Ana. A temática indígena na escola: subsídios para os professores. 1. ed. São Paulo: Contexto, 2011. 128 p. SILVA, Giovani José da; COSTA, Anna Maria Ribeiro F. M. da. Histórias e culturas indígenas na Educação Básica. Belo Horizonte: Autêntica, 2018. 160 p. KRENAK, Ailton. Futuro ancestral. 1. ed. São Paulo: Companhia das Letras, 2022. 128 p. FIGUEIREDO, Alexandra Aparecida de Araújo; TORCHI, Gicelma da Fonseca Chacarosqui; REIS, Leidiani da Silva; SGARBI, Nara Maria Fiel de Quevedo (org.). Línguas indígenas: linguística, cultura e ensino. 1. ed. Campinas: Mercado de Letras, 2021."
+  }
+ },
+ "nomeConcurso": "Concurso da Prefeitura de Jandira-SP 2026/27 (nível médio)"
+}

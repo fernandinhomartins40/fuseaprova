@@ -1,0 +1,580 @@
+{
+ "slug": "itueta-mg-2026",
+ "pasta": "itueta2026",
+ "constante": "ITUETA",
+ "municipio": "Itueta",
+ "uf": "MG",
+ "ano": 2026,
+ "camara": false,
+ "banca": "IBGP",
+ "dataProva": "2027-03-28",
+ "cadastroReserva": true,
+ "orgao": "Prefeitura Municipal de Itueta",
+ "numero": "Edital nº 01/2026",
+ "publicacao": "2026-11-23",
+ "regime": "Estatutário (Lei Complementar nº 002/2011).",
+ "validade": "2 (dois) anos, contados da publicação da homologação do resultado final, prorrogável uma única vez, por igual período.",
+ "links": [
+  {
+   "titulo": "Página do concurso no IBGP",
+   "url": "https://novo.ibgpconcursos.com.br/concurso.jsp?cod=806"
+  }
+ ],
+ "cronograma": [
+  {
+   "inicio": "2026-11-23",
+   "texto": "Publicação do edital"
+  },
+  {
+   "inicio": "2027-01-25",
+   "fim": "2027-02-25",
+   "texto": "Inscrições (das 9h de 25/01 às 16h de 25/02)"
+  },
+  {
+   "inicio": "2027-01-25",
+   "fim": "2027-01-27",
+   "texto": "Pedido de isenção da taxa"
+  },
+  {
+   "inicio": "2027-02-12",
+   "texto": "Resultado final dos pedidos de isenção"
+  },
+  {
+   "inicio": "2027-02-26",
+   "texto": "Último dia para pagar o boleto"
+  },
+  {
+   "inicio": "2027-03-05",
+   "texto": "Resultado preliminar das inscrições"
+  },
+  {
+   "inicio": "2027-03-22",
+   "texto": "Locais e horários de prova"
+  },
+  {
+   "inicio": "2027-03-28",
+   "texto": "Prova objetiva (domingo) e gabarito preliminar"
+  },
+  {
+   "inicio": "2027-03-29",
+   "fim": "2027-03-31",
+   "texto": "Recursos contra as questões"
+  },
+  {
+   "inicio": "2027-04-13",
+   "texto": "Gabarito depois dos recursos"
+  },
+  {
+   "inicio": "2027-05-11",
+   "texto": "Resultado da prova objetiva"
+  },
+  {
+   "inicio": "2027-05-12",
+   "fim": "2027-05-14",
+   "texto": "Envio dos títulos"
+  },
+  {
+   "inicio": "2027-06-05",
+   "fim": "2027-06-06",
+   "texto": "Prova prática"
+  },
+  {
+   "inicio": "2027-06-29",
+   "texto": "Classificação final"
+  }
+ ],
+ "inscricoes": {
+  "inicio": "2027-01-25",
+  "fim": "2027-02-25"
+ },
+ "provas": [
+  {
+   "nivel": "incompleto",
+   "materias": [
+    {
+     "nome": "Língua Portuguesa",
+     "questoes": 10,
+     "valor": 4,
+     "total": 40
+    },
+    {
+     "nome": "Matemática",
+     "questoes": 5,
+     "valor": 4,
+     "total": 20
+    },
+    {
+     "nome": "Legislação",
+     "questoes": 5,
+     "valor": 2,
+     "total": 10
+    },
+    {
+     "nome": "Conhecimentos Gerais",
+     "questoes": 10,
+     "valor": 3,
+     "total": 30
+    }
+   ]
+  },
+  {
+   "nivel": "fundamental",
+   "materias": [
+    {
+     "nome": "Língua Portuguesa",
+     "questoes": 10,
+     "valor": 4,
+     "total": 40
+    },
+    {
+     "nome": "Matemática",
+     "questoes": 5,
+     "valor": 4,
+     "total": 20
+    },
+    {
+     "nome": "Legislação",
+     "questoes": 5,
+     "valor": 2,
+     "total": 10
+    },
+    {
+     "nome": "Conhecimentos Gerais",
+     "questoes": 10,
+     "valor": 3,
+     "total": 30
+    }
+   ]
+  },
+  {
+   "nivel": "superior",
+   "materias": [
+    {
+     "nome": "Língua Portuguesa",
+     "questoes": 10,
+     "valor": 2,
+     "total": 20
+    },
+    {
+     "nome": "Raciocínio Lógico",
+     "questoes": 10,
+     "valor": 2,
+     "total": 20
+    },
+    {
+     "nome": "Noções de Informática",
+     "questoes": 5,
+     "valor": 1,
+     "total": 5
+    },
+    {
+     "nome": "Legislação",
+     "questoes": 10,
+     "valor": 1,
+     "total": 10
+    },
+    {
+     "nome": "Conhecimentos Gerais",
+     "questoes": 5,
+     "valor": 1,
+     "total": 5
+    },
+    {
+     "nome": "Conhecimentos Específicos",
+     "questoes": 10,
+     "valor": 4,
+     "total": 40
+    }
+   ]
+  }
+ ],
+ "notaMinima": "50% do total de pontos da prova objetiva.",
+ "retificacoes": [],
+ "cargos": [
+  {
+   "codigo": 101,
+   "nome": "Auxiliar de Serviços Gerais",
+   "nivel": "fundamental",
+   "vagas": 20,
+   "vagasTexto": "20 + CR",
+   "salario": "R$ 1.621,07",
+   "carga": "40h semanais",
+   "taxa": "R$ 60,00",
+   "requisitos": [
+    "Alfabetizado.",
+    "Aprovação em concurso público."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 28/03/2027, das 14h45 às 17h45. 30 questões com 4 alternativas."
+    }
+   ],
+   "area": "servicos_gerais",
+   "profissoes": [
+    "servicos_gerais"
+   ],
+   "especificos": "Este cargo não tem prova de conhecimentos específicos: são 10 questões de Língua Portuguesa, 5 de Matemática, 5 de Legislação e 10 de Conhecimentos Gerais.",
+   "prova": "incompleto"
+  },
+  {
+   "codigo": 102,
+   "nome": "Motorista",
+   "nivel": "fundamental",
+   "vagas": 16,
+   "vagasTexto": "16 + CR",
+   "salario": "R$ 1.818,90",
+   "carga": "40h semanais",
+   "taxa": "R$ 60,00",
+   "requisitos": [
+    "Alfabetizado e CNH categoria “D”.",
+    "Aprovação em concurso público."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 28/03/2027, das 14h45 às 17h45. 30 questões com 4 alternativas."
+    },
+    {
+     "nome": "Prova prática",
+     "carater": "eliminatório",
+     "detalhe": "Prevista para 05 e/ou 06/06/2027, com mínimo de 50% dos pontos."
+    }
+   ],
+   "area": "operacional",
+   "profissoes": [
+    "motorista"
+   ],
+   "especificos": "Este cargo não tem prova de conhecimentos específicos: são 10 questões de Língua Portuguesa, 5 de Matemática, 5 de Legislação e 10 de Conhecimentos Gerais.",
+   "prova": "incompleto"
+  },
+  {
+   "codigo": 201,
+   "nome": "Auxiliar Administrativo",
+   "nivel": "fundamental",
+   "vagas": 4,
+   "vagasTexto": "04 + CR",
+   "salario": "R$ 1.621,17",
+   "carga": "40h semanais",
+   "taxa": "R$ 60,00",
+   "requisitos": [
+    "Ensino Fundamental.",
+    "Aprovação em concurso público."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 28/03/2027, das 14h45 às 17h45. 30 questões com 4 alternativas."
+    }
+   ],
+   "area": "administrativo",
+   "profissoes": [
+    "administrativo"
+   ],
+   "especificos": "Este cargo não tem prova de conhecimentos específicos: são 10 questões de Língua Portuguesa, 5 de Matemática, 5 de Legislação e 10 de Conhecimentos Gerais."
+  },
+  {
+   "codigo": 501,
+   "nome": "Assistente Social",
+   "nivel": "superior",
+   "vagas": 3,
+   "vagasTexto": "03 + CR",
+   "salario": "R$ 3.751,46",
+   "carga": "30h semanais",
+   "taxa": "R$ 100,00",
+   "requisitos": [
+    "Ensino Superior Completo em Serviço Social e registro no CRESS/MG.",
+    "Aprovação em concurso público."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 28/03/2027, das 14h45 às 17h45. 50 questões com 4 alternativas."
+    },
+    {
+     "nome": "Prova de títulos",
+     "carater": "classificatório",
+     "detalhe": "Até 10 pontos. Envio de 12 a 14/05/2027."
+    }
+   ],
+   "area": "social_juridico",
+   "profissoes": [
+    "servico_social"
+   ],
+   "especificos": "Planejamento Social. Ética e Serviço Social (fundamentos). Serviço Social na Previdência. Regulamentação da Profissão de Assistente Social. Legislação da Saúde ligadas a Assistência e da Assistência Social. Política para Crianças e do Adolescentes (Estatuto da Criança e do Adolescente – ECA). Política para Pessoas Idosas (Estatuto da Pessoa Idosa). Política para Pessoas com Necessidades Especiais. Instrumentalidade. Lei Maria da Penha. Direitos Humanos. Sistema Nacional de Atendimento Socioeducativo. Norma Operacional Básica do SUAS NOB/SUAS. Desafios da Gestão do SUAS nos Municípios. Vigilância Socioassistencial: Garantia do Caráter Público da Política de Assistência Social. Fundamentos ético-políticos e rumos teórico-metodológicos para fortalecer o Trabalho Social com Famílias na Política Nacional de Assistência Social. Serviço de Proteção e Atendimento Integral à Família e Serviço de Convivência e Fortalecimento de Vínculos. Orientações Técnicas: Centro de Referência Especializado de Assistência Social. Capacita SUAS. Serviço social e reforma sanitária. Serviço Social na Contemporaneidade: trabalho e formação profissional. Saúde mental e Serviço Social. Estatuto da Criança e do Adolescente – ECA (Lei Federal nº 8.069/1990, e atualizações). Política Nacional de Saúde da Pessoa com Deficiência. Lei Brasileira de Inclusão da Pessoa com Deficiência (Lei Federal nº 13.146/2015, e atualizações). Estatuto da Pessoa Idosa (Lei Federal nº 10.741/2003, e atualizações). Política Nacional para a População em Situação de Rua. Lei Maria da Penha. Apropriação teórica e prática do projeto ético-político-profissional da Assistência Social."
+  },
+  {
+   "codigo": 502,
+   "nome": "Professor PI",
+   "nivel": "superior",
+   "vagas": 24,
+   "vagasTexto": "24 + CR",
+   "salario": "R$ 2.671,75",
+   "carga": "25h semanais",
+   "taxa": "R$ 100,00",
+   "requisitos": [
+    "Curso Normal Superior ou Pedagogia (habilitação em anos iniciais). Formação mínima: licenciatura plena ou Normal Superior.",
+    "Aprovação em concurso público."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 28/03/2027, das 14h45 às 17h45. 50 questões com 4 alternativas."
+    },
+    {
+     "nome": "Prova de títulos",
+     "carater": "classificatório",
+     "detalhe": "Até 10 pontos. Envio de 12 a 14/05/2027."
+    }
+   ],
+   "area": "educacao",
+   "profissoes": [
+    "professor"
+   ],
+   "especificos": "Base Nacional Comum Curricular (BNCC): fundamentos, princípios, competências gerais, competências específicas, habilidades e direitos de aprendizagem e desenvolvimento. Currículo Referência – Educação Infantil e Ensino Fundamental: fundamentos, organização, competências, habilidades e orientações para a prática pedagógica. Diretrizes Curriculares Nacionais para a Educação Básica. Diretrizes Curriculares Nacionais para a Educação Infantil e para o Ensino Fundamental de 9 (nove) anos. Resolução CNE/CEB nº 7, de 14 de dezembro de 2010, e alterações. Organização da educação brasileira: princípios, níveis, etapas e modalidades da Educação Básica. Organização e funcionamento do ensino nas escolas de Educação Básica, conforme a legislação e as normas do respectivo sistema de ensino. Legislação federal, estadual e municipal de ensino. Lei Federal nº 9.394/1996 - Lei de Diretrizes e Bases da Educação Nacional e alterações. Estatuto da Criança e do Adolescente (ECA) - Lei Federal nº 8.069/1990 e alterações. Lei Federal nº 13.146/2015 - Lei Brasileira de Inclusão da Pessoa com Deficiência e alterações. Lei Federal nº 10.639/2003 e Lei Federal nº 11.645/2008 - Educação das Relações Étnico-Raciais e ensino de História e Cultura AfroBrasileira, Africana e Indígena. Lei Federal nº 11.738/2008 - Piso Salarial Profissional Nacional para os Profissionais do Magistério Público da Educação Básica e alterações. Lei Federal nº 14.113/2020 Fundo de Manutenção e Desenvolvimento da Educação Básica e de Valorização dos Profissionais da Educação (Fundeb) e alterações. Lei Federal nº 15.388/2026 - Plano Nacional de Educação (PNE). Educação inclusiva, diversidade, equidade e direito à aprendizagem. Política Nacional de Educação Especial na Perspectiva da Educação Inclusiva e legislação educacional pertinente. Atendimento educacional especializado, acessibilidade e tecnologias assistivas. Educação para as relações étnicoraciais. Educação em direitos humanos. Respeito à diversidade e à pluralidade no ambiente escolar. Prevenção e enfrentamento do preconceito, da discriminação e das diferentes formas de violência no ambiente escolar. Psicologia do desenvolvimento e da aprendizagem. Desenvolvimento infantil e desenvolvimento integral da criança. Construção da identidade da criança. Aspectos cognitivos, afetivos, sociais e culturais do desenvolvimento. Concepções e teorias da aprendizagem. Relação entre desenvolvimento, aprendizagem e práticas pedagógicas. A criança e a sociedade letrada. Didática: fundamentos, princípios e práticas. Tendências pedagógicas. Processo de ensino e aprendizagem. Organização do trabalho pedagógico. Planejamento educacional, planejamento participativo, plano de ensino e plano de aula. Organização do tempo e do espaço escolar. Métodos, metodologias e estratégias de ensino. Gestão da sala de aula. Interdisciplinaridade e contextualização. Relação entre teoria e prática. Currículo e cultura: currículo escolar, cultura escolar, saberes escolares, métodos didáticos, relações coletivas e trabalho docente. Currículo e desenvolvimento de competências e habilidades. Alfabetização e letramento. Psicogênese da língua escrita: contribuições de Emilia Ferreiro e Ana Teberosky. Hipóteses de escrita e construção do sistema de escrita alfabética. Práticas de leitura e escrita. Oralidade, leitura e produção textual. Literatura infantil e formação do leitor. Processos de alfabetização e letramento na Educação Infantil e nos anos iniciais do Ensino Fundamental. Educação Infantil: concepções, princípios e organização do trabalho pedagógico. Direitos de aprendizagem e desenvolvimento. Campos de experiências. Interações e brincadeiras como eixos estruturantes. Desenvolvimento integral da criança. Jogos e brincadeiras infantis. Ludicidade e aprendizagem. Cuidados, higiene, saúde e educação. Rotinas, espaços, tempos e materiais na Educação Infantil. Avaliação educacional e avaliação da aprendizagem: concepções, princípios, funções e instrumentos. Avaliação diagnóstica, formativa e somativa. Acompanhamento da aprendizagem e do desenvolvimento dos estudantes. Recuperação da aprendizagem e intervenção pedagógica. Avaliação como instrumento de planejamento e reorganização da prática docente. Construção, implementação e acompanhamento do Projeto Político-Pedagógico (PPP) da escola: concepção, princípios e eixos norteadores. Relação entre PPP, currículo, planejamento e prática pedagógica. Gestão democrática e participativa. Relação escola-família-comunidade. Participação da comunidade escolar no processo educativo. Uso das tecnologias digitais da informação e comunicação no contexto escolar. Cultura digital e educação. Recursos tecnológicos e digitais aplicados aos processos de ensino e aprendizagem. Mediação pedagógica e uso crítico e responsável das tecnologias. Formação e desenvolvimento profissional docente. Ética profissional. Relações interpessoais no ambiente escolar. Trabalho coletivo e colaboração entre os profissionais da educação. Práticas pedagógicas comprometidas com a aprendizagem, a inclusão, a equidade e o desenvolvimento integral dos estudantes. Noções de primeiros socorros no ambiente escolar, prevenção de acidentes e procedimentos básicos de segurança e proteção de crianças e estudantes."
+  },
+  {
+   "codigo": 503,
+   "nome": "Professor PII - Ciências",
+   "nivel": "superior",
+   "vagas": 2,
+   "vagasTexto": "02 + CR",
+   "salario": "R$ 24,71 por hora/aula",
+   "carga": "Hora/aula",
+   "taxa": "R$ 100,00",
+   "requisitos": [
+    "Licenciatura Plena com habilitação específica em Ciências Biológicas. Admite-se outra graduação correspondente à área de conhecimento do currículo, com complementação pedagógica.",
+    "Aprovação em concurso público."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 28/03/2027, das 9h15 às 12h15. 50 questões com 4 alternativas."
+    },
+    {
+     "nome": "Prova de títulos",
+     "carater": "classificatório",
+     "detalhe": "Até 10 pontos. Envio de 12 a 14/05/2027."
+    }
+   ],
+   "area": "educacao",
+   "profissoes": [
+    "professor"
+   ],
+   "especificos": "Biologia e Princípios de Ecologia. Vida e composição química dos seres vivos. Vida e energia. Ecologia: conceitos fundamentais. Fluxo da matéria e energia. Ciclos biogeoquímicos, sucessão ecológica e desequilíbrios ambientais. Ecossistemas e população. Relações entre os seres vivos. Conquistas tecnológicas e qualidade de vida. Desenvolvimento sustentável. Origem da vida e biologia Celular. Origem da vida. Citologia. Embriologia e histologia animal. Embriologia animal. Histologia animal. Os seres vivos. Sistema de classificação. Os seres vivos e os vírus: Reino Monera. Reino Protista. Reino Fungos. Reino Plantae. Reino Animália. O ser humano: Evolução. Fisiologia. Saúde. Genética: Genética e a Primeira Lei de Mendel. Polialelia. A Segunda Lei de Mendel. Genética pós Mendel. Biologia Molecular: síntese de proteína e engenharia genética. Evolução: Conceitos e evidências. Teoria sintética da evolução e a genética de populações. Química: Estrutura da matéria. Classificação dos elementos químicos. Ligações e reações químicas. Funções químicas. Física: Movimento e força; (Mecânica); Trabalho e máquinas; Energia; Calor e som; Luz e sistemas ópticos; Eletricidade e magnetismo. Didática. Ensino de Ciências. Base Nacional Comum Curricular (BNCC). Currículo Referência de Minas Gerais (CRMG) – Educação Infantil e Ensino Fundamental. Política Nacional de Educação Especial na Perspectiva da Educação Inclusiva. Conhecimento da legislação federal, estadual e municipal de ensino: Lei Federal nº 8.069/1990 - Estatuto da Criança e do Adolescente – ECA; Diretrizes Curriculares; Lei Federal nº 9.394/1996, e atualizações; Lei Federal nº 13.146/2015 - Inclusão de Pessoa com Deficiência; Base Nacional Comum; Plano Nacional de Educação; Lei Federal nº 11.738/2008 - Piso Educacional, e atualizações; Fundo de Manutenção e Desenvolvimento da Educação Básica e de Valorização dos Profissionais da Educação (FUNDEB); Resolução CEE nº 481/2021 - Institui e orienta a implementação do Currículo Referência de Minas Gerais nas escolas de Educação Básica do Sistema de Ensino do Estado de Minas Gerais."
+  },
+  {
+   "codigo": 504,
+   "nome": "Professor PII - Educação Física",
+   "nivel": "superior",
+   "vagas": 2,
+   "vagasTexto": "02 + CR",
+   "salario": "R$ 24,71 por hora/aula",
+   "carga": "Hora/aula",
+   "taxa": "R$ 100,00",
+   "requisitos": [
+    "Licenciatura Plena com habilitação específica em Educação Física e registro no Conselho de Classe. Admite-se outra graduação correspondente à área de conhecimento do currículo, com complementação pedagógica.",
+    "Aprovação em concurso público."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 28/03/2027, das 9h15 às 12h15. 50 questões com 4 alternativas."
+    },
+    {
+     "nome": "Prova de títulos",
+     "carater": "classificatório",
+     "detalhe": "Até 10 pontos. Envio de 12 a 14/05/2027."
+    }
+   ],
+   "area": "educacao",
+   "profissoes": [
+    "educacao_fisica"
+   ],
+   "especificos": "A educação física no Brasil – sua história. A importância social da Educação física: na escola, no lazer, na formação do indivíduo e na transformação social. Desenvolvimento psicomotor. A educação física no desenvolvimento infantil, no ensino fundamental como inclusão escolar (relações étnico-raciais, gênero, Pessoa com Deficiência - PcD). As relações entre a Educação física e as outras disciplinas. Lúdico, o jogo, criatividade e a cultura popular. O lazer enquanto elemento pedagógico. Avaliação em educação física. Organização e legislação do ensino da educação física. Conhecimento das regras dos esportes em geral e treinamentos esportivos. Didática. Base Nacional Comum Curricular (BNCC). Currículo Referência de Minas Gerais (CRMG) – Educação Infantil e Ensino Fundamental. Política Nacional de Educação Especial na Perspectiva da Educação Inclusiva. Conhecimento da legislação federal, estadual e municipal de ensino: Lei Federal nº 8.069/1990 - Estatuto da Criança e do Adolescente – ECA; Diretrizes Curriculares; Lei Federal nº 9.394/1996, e atualizações; Lei Federal nº 13.146/2015 - Inclusão de Pessoa com Deficiência; Base Nacional Comum; Plano Nacional de Educação; Lei Federal nº 11.738/2008 - Piso Educacional, e atualizações; Fundo de Manutenção e Desenvolvimento da Educação Básica e de Valorização dos Profissionais da Educação (FUNDEB); Resolução CEE nº 481/2021 - Institui e orienta a implementação do Currículo Referência de Minas Gerais nas escolas de Educação Básica do Sistema de Ensino do Estado de Minas Gerais."
+  },
+  {
+   "codigo": 505,
+   "nome": "Professor PII - Geografia",
+   "nivel": "superior",
+   "vagas": 2,
+   "vagasTexto": "02 + CR",
+   "salario": "R$ 24,71 por hora/aula",
+   "carga": "Hora/aula",
+   "taxa": "R$ 100,00",
+   "requisitos": [
+    "Licenciatura Plena com habilitação específica em Geografia. Admite-se outra graduação correspondente à área de conhecimento do currículo, com complementação pedagógica.",
+    "Aprovação em concurso público."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 28/03/2027, das 9h15 às 12h15. 50 questões com 4 alternativas."
+    },
+    {
+     "nome": "Prova de títulos",
+     "carater": "classificatório",
+     "detalhe": "Até 10 pontos. Envio de 12 a 14/05/2027."
+    }
+   ],
+   "area": "educacao",
+   "profissoes": [
+    "professor"
+   ],
+   "especificos": "Mundo - O planeta Terra: O planeta no Sistema Solar. Distribuição de calor, zonas térmicas da Terra. Movimentos da Terra/consequências (terremotos, vulcanismo etc.). A estrutura geológica da Terra. As terras emersas/áreas continentais. Geologia e recursos naturais. Relevo: agentes construtores (externos e internos); diferentes formas do relevo mundial; Classificações dos relevos terrestres e oceânicos; Processos erosivos e movimentos de massa; Solos: formação, desenvolvimento, uso e degradação; Tipos de intemperismo; Formas de degradação dos solos; Classificação dos solos; Clima: elementos do clima. Fatores do clima. Circulação geral da atmosfera. Tipos climáticos mundiais. Previsão do tempo. Fenômenos climáticos (ilha de calor, efeito estufa, inversão térmica, El Niño e La Niña). Hidrosfera: disponibilidade e qualidade dos recursos hídricos. Hidrologia e hidrografia (ciclo hidrológico, hidrogeologia/aquíferos, bacias hidrográficas mundiais, oceanos e mares, poluição das águas superficiais e subterrâneas). Domínios da natureza e patrimônio ambiental: paisagens e domínios naturais no mundo. Sociobiodiversidade e biopirataria. Cartografia temática e suas aplicações; Cartografia Geral (orientação, coordenadas geográficas, diferentes formas de representação, projeções, escalas, elaboração/interpretação cartográfica). Os mapas e suas ideologias. Sensoriamento remoto, aerofotografias, Sistema de Informação Global; Geoprocessamento. Cartografia tátil; Cartografia social. População: indicadores demográficos. Distribuição espacial do crescimento da população. Teorias demográficas. Fluxos migratórios antigos e contemporâneos (refugiados, xenofobia, fuga de cérebros, imigração ilegal, refugiados ambientais). Urbanização e metropolização mundial (passado, presente e futuro). Classificações das cidades. Problemas socioambientais no contexto urbano. Movimentos sociais e a reprodução das cidades/metrópoles. Atividades econômicas: extração mineral, vegetal e seus impactos. Geografia agrária e agrícola mundial. Industrialização (passado, presente e futuro). Fontes de energia no mundo. Políticas energéticas mundiais. Impactos sociais e ambientais derivados dos usos das energias. Comércio e serviços/turismo. Transporte mundial. Regionalizações do espaço mundial. Cenário político e econômico mundial: formação de blocos econômicos e os diferentes tipos de associação. Organizações supranacionais. As grandes guerras e o reordenamento do mundo no século XX. A Guerra Fria. Globalização e seus efeitos socioeconômicos, culturais, geopolíticos e políticos no espaço mundial. Aspectos da geopolítica mundial (passado, presente e futuro). As principais potências do século XXI. Conflitos contemporâneos. Geopolíticas da Europa, Ásia, África e América Latina. Alterações no mundo do trabalho ao longo da história (modelos produtivos, tipologias de trabalho, mercados de trabalho). As lutas sociais no mundo: trabalhista, moradia, ecológica, de gênero, por reforma agrária, contra grandes empreendimentos etc. Brasil - A natureza do território: geologia; relevo (classificações do relevo brasileiro; agentes internos e externos); Processos erosivos e movimentos de massa no Brasil; Solos brasileiros: formação, desenvolvimento, uso e degradação; Tipos de intemperismo; Formas de degradação dos solos; Classificação dos solos brasileiros; climas brasileiros (tipos climáticos; vegetação; Hidrosfera brasileira: disponibilidade e qualidade dos recursos hídricos. Hidrologia e hidrografia do Brasil (ciclo hidrológico, hidrogeologia/aquíferos, bacias hidrográficas mundiais, oceanos e mares, poluição das águas superficiais e subterrâneas). Domínios morfoclimáticos, com suas apropriações e consequências. Sociobiodiversidade e biopirataria no Brasil. Unidades de Conservação no Brasil. As políticas energéticas brasileiras e suas consequências. Fontes de energia e matriz energética brasileira. O Estado e a produção do espaço socioeconômico brasileiro. Ocupação do espaço brasileiro (grandes projetos agropecuários, minerais, industriais, urbanizadores etc. e suas consequências). As regionalizações brasileiras. Geografia agrária e agrícola no Brasil. As lutas sociais no campo. Os processos industriais no Brasil em diferentes momentos da história. A espacialização da indústria brasileira no século XX e XXI. O processo de urbanização e metropolização no Brasil (passado, presente e futuro). As reformas urbanas no Brasil. As lutas sociais nas cidades brasileiras. Problemas socioambientais no urbano brasileiro. A população brasileira (teorias demográficas aplicadas ao contexto brasileiro; formação e distribuição territorial da população na história brasileira, fluxos migratórios na história, Estrutura étnica brasileira; comportamento demográfico, imigração no Brasil e distribuição espacial da população). As diferentes propostas de regionalização do Brasil ao longo de nossa formação territorial. O Brasil na América do Sul: relações diplomáticas, geopolíticas, culturais e comerciais. O Brasil e o Mercosul. Formação territorial da América do Sul: diferenças advindas do processo de colonização. Aspectos naturais do continente sul-americano. Regionalização da América do Sul: atuação de blocos econômicos e relações internacionais. A inserção do Brasil no mundo globalizado. Geopolítica brasileira (passado, presente, futuro). O ensino de geografia e a cartografia. Cartografia básica e temática. A BNCC e o ensino de geografia. Educação Ambiental, educação básica e geografia. Didática e avaliação na Educação Básica. Categorias geográficas (Espaço, território, fronteira, paisagem, lugar, região). Didática. Base Nacional Comum Curricular (BNCC). Currículo Referência de Minas Gerais (CRMG) – Educação Infantil e Ensino Fundamental. Política Nacional de Educação Especial na Perspectiva da Educação Inclusiva. Conhecimento da legislação federal, estadual e municipal de ensino: Lei Federal nº 8.069/1990 - Estatuto da Criança e do Adolescente – ECA; Diretrizes Curriculares; Lei Federal nº 9.394/1996, e atualizações; Lei Federal nº 13.146/2015 Inclusão de Pessoa com Deficiência; Base Nacional Comum; Plano Nacional de Educação; Lei Federal nº 11.738/2008 - Piso Educacional, e atualizações; Fundo de Manutenção e Desenvolvimento da Educação Básica e de Valorização dos Profissionais da Educação (FUNDEB); Resolução CEE nº 481/2021 - Institui e orienta a implementação do Currículo Referência de Minas Gerais nas escolas de Educação Básica do Sistema de Ensino do Estado de Minas Gerais."
+  },
+  {
+   "codigo": 506,
+   "nome": "Professor PII - História",
+   "nivel": "superior",
+   "vagas": 1,
+   "vagasTexto": "01 + CR",
+   "salario": "R$ 24,71 por hora/aula",
+   "carga": "Hora/aula",
+   "taxa": "R$ 100,00",
+   "requisitos": [
+    "Licenciatura Plena com habilitação específica em História. Admite-se outra graduação correspondente à área de conhecimento do currículo, com complementação pedagógica.",
+    "Aprovação em concurso público."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 28/03/2027, das 9h15 às 12h15. 50 questões com 4 alternativas."
+    },
+    {
+     "nome": "Prova de títulos",
+     "carater": "classificatório",
+     "detalhe": "Até 10 pontos. Envio de 12 a 14/05/2027."
+    }
+   ],
+   "area": "educacao",
+   "profissoes": [
+    "professor"
+   ],
+   "especificos": "População mineira e brasileira: várias origens, várias histórias. Primeiros povoadores: os ameríndios e suas origens. Os primeiros europeus: os portugueses do Reino. Os povos africanos. Os povos indígenas: diversidade e migrações. Os imigrantes europeus nos séculos XIX e XX e os “outros” imigrantes nos séculos XIX e XX: árabes, judeus e orientais. Expansão econômica europeia e descobrimentos marítimos nos séculos XV e XVI. O “sistema colonial” e a realidade efetiva da colonização: política metropolitana versus diversificação econômica e interesses locais. A agromanufatura do açúcar e a escravidão. A economia e a sociedade colonial: dinamismo econômico e diversidade populacional. Experiências de colonização concorrentes à colonização portuguesa no Brasil: franceses e holandeses. A escravidão indígena na América espanhola; a União Ibérica; as guerras religiosas na Europa; as revoluções inglesas do século XVII e surgimento do parlamentarismo monárquico. O desbravamento do sertão, os vários processos de expansão da colonização portuguesa: a pecuária no Nordeste e no Sul; o extrativismo no Norte; bandeiras e entradas. As missões no Sul e delimitação do território brasileiro as disputas sobre o território sul-americano entre Portugal e outras potências europeias no século XVIII por meio dos principais tratados do período. Cidadania e sociedade colonial: os “homens bons” e a escravidão e sua relação com a estrutura do poder local (as câmaras das vilas e cidades). Revoluções liberais: industrial, americana e francesa. Inconfidências e Brasil Joanino: movimentos de contestação e reorganização da relação metrópole e colônia. A Revolução de 1817 e a Independência. Bases do estado monárquico e limites da cidadania: patrimonialismo, escravidão e grande propriedade. Mudanças sociais, econômicas e religiosas, crise política e fim da monarquia. Primeira República: grande propriedade, coronelismo, federalismo e “modernidade” e a busca da nacionalidade: a Semana de Arte Moderna de 1922 e movimento operário, anarquismo e comunismo no Brasil. Primeira Guerra Mundial. Revolução Russa de 1917. Crise do capitalismo: Crise de 1929 e ascensão dos regimes totalitários. Revolução de 1930 no Brasil: a Era Vargas: autoritarismo, estado e nação. Segunda Guerra Mundial: o mundo novamente em guerra e o pós-guerra e a formação de organizações supranacionais. Guerra Fria e a divisão do mundo em áreas de influência dos EUA e URSS, identificando os conflitos em que essas potências se envolveram direta ou indiretamente na Europa, Ásia, África e América. Era Populista: de Dutra a Goulart e crise do populismo. Ditadura Militar (1964-1985). Os avanços do capital estrangeiro e o golpe de 1964. Repressão, resistência política, produção cultural, bases jurídicas e institucionais da ditadura militar: atos institucionais, Constituição de 1967 e Emenda Constitucional de 1969. Implantação dos governos autoritários e da luta armada na América Latina. Democracia e cidadania no Brasil atual. “Constituição Cidadã” de 1988 e os avanços da cidadania nela expressos. Tensões e reivindicações sociais no Brasil atual: eleições brasileiras de 2002, o Movimento dos Sem-Terra (MST) e a reforma agrária; os semteto; movimento negro; a questão das políticas afirmativas, a eleição de Fernando Collor de Mello e a abertura econômica do mercado brasileiro, o impeachment de Fernando Collor de Mello (1992), os dois governos de Fernando Henrique Cardoso e a implantação do neoliberalismo no Brasil, os dois governos de Luiz Inácio Lula da Silva e o governo de Dilma Rousseff. As transformações mundiais do final do século XX e início do século XXI a partir da desagregação do socialismo real. O estabelecimento de uma “nova ordem” mundial: ascensão dos governos conservadores e do neoliberalismo e a criação dos blocos econômicos regionais. Parâmetros curriculares nacionais: história. Didática. Base Nacional Comum Curricular (BNCC). Currículo Referência de Minas Gerais (CRMG) – Educação Infantil e Ensino Fundamental. Política Nacional de Educação Especial na Perspectiva da Educação Inclusiva. Conhecimento da legislação federal, estadual e municipal de ensino: Lei Federal nº 8.069/1990 - Estatuto da Criança e do Adolescente – ECA; Diretrizes Curriculares; Lei Federal nº 9.394/1996, e atualizações; Lei Federal nº 13.146/2015 - Inclusão de Pessoa com Deficiência; Base Nacional Comum; Plano Nacional de Educação; Lei Federal nº 11.738/2008 - Piso Educacional, e atualizações; Fundo de Manutenção e Desenvolvimento da Educação Básica e de Valorização dos Profissionais da Educação (FUNDEB); Resolução CEE nº 481/2021 - Institui e orienta a implementação do Currículo Referência de Minas Gerais nas escolas de Educação Básica do Sistema de Ensino do Estado de Minas Gerais."
+  },
+  {
+   "codigo": 507,
+   "nome": "Professor PII - Inglês",
+   "nivel": "superior",
+   "vagas": 2,
+   "vagasTexto": "02 + CR",
+   "salario": "R$ 24,71 por hora/aula",
+   "carga": "Hora/aula",
+   "taxa": "R$ 100,00",
+   "requisitos": [
+    "Licenciatura Plena com habilitação específica em Língua Inglesa. Admite-se outra graduação correspondente à área de conhecimento do currículo, com complementação pedagógica.",
+    "Aprovação em concurso público."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 28/03/2027, das 9h15 às 12h15. 50 questões com 4 alternativas."
+    },
+    {
+     "nome": "Prova de títulos",
+     "carater": "classificatório",
+     "detalhe": "Até 10 pontos. Envio de 12 a 14/05/2027."
+    }
+   ],
+   "area": "educacao",
+   "profissoes": [
+    "professor"
+   ],
+   "especificos": "Interpretação de texto: habilidades de inferência, dedução, análise e síntese. Artigos. Pronomes. Modificadores (modifiers). Preposições. Substantivos: gênero, número e caso. Sistema verbal: formas, uso e voz. Discurso direto e indireto. Ordem das palavras e estrutura da oração. Orações subordinadas. Voz passiva. Formação de palavras: processo de derivação e de composição. Didática. Base Nacional Comum Curricular (BNCC). Currículo Referência de Minas Gerais (CRMG) – Educação Infantil e Ensino Fundamental. Política Nacional de Educação Especial na Perspectiva da Educação Inclusiva. Conhecimento da legislação federal, estadual e municipal de ensino: Lei Federal nº 8.069/1990 Estatuto da Criança e do Adolescente – ECA; Diretrizes Curriculares; Lei Federal nº 9.394/1996, e atualizações; Lei Federal nº 13.146/2015 - Inclusão de Pessoa com Deficiência; Base Nacional Comum; Plano Nacional de Educação; Lei Federal nº 11.738/2008 - Piso Educacional, e atualizações; Fundo de Manutenção e Desenvolvimento da Educação Básica e de Valorização dos Profissionais da Educação (FUNDEB); Resolução CEE nº 481/2021 - Institui e orienta a implementação do Currículo Referência de Minas Gerais nas escolas de Educação Básica do Sistema de Ensino do Estado de Minas Gerais."
+  },
+  {
+   "codigo": 508,
+   "nome": "Professor PII - Matemática",
+   "nivel": "superior",
+   "vagas": 1,
+   "vagasTexto": "01 + CR",
+   "salario": "R$ 24,71 por hora/aula",
+   "carga": "Hora/aula",
+   "taxa": "R$ 100,00",
+   "requisitos": [
+    "Licenciatura Plena com habilitação específica em Matemática. Admite-se outra graduação correspondente à área de conhecimento do currículo, com complementação pedagógica.",
+    "Aprovação em concurso público."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 28/03/2027, das 9h15 às 12h15. 50 questões com 4 alternativas."
+    },
+    {
+     "nome": "Prova de títulos",
+     "carater": "classificatório",
+     "detalhe": "Até 10 pontos. Envio de 12 a 14/05/2027."
+    }
+   ],
+   "area": "educacao",
+   "profissoes": [
+    "professor"
+   ],
+   "especificos": "Linguagem dos conjuntos: representações de um conjunto, pertinência, inclusão, igualdade, união, interseção e complementação de conjuntos. Números reais: o conjunto dos números naturais: operações, divisibilidade, decomposição de um número natural nos seus fatores primos, máximo divisor comum e mínimo múltiplo comum de dois ou mais números naturais. O conjunto dos números inteiros: operações, múltiplos e divisores. O conjunto dos números racionais: propriedades, operações, valor absoluto de um número, potenciação e radiciação. O conjunto dos números reais: números irracionais, a reta real, intervalos. Unidades de medidas: comprimento, área, volume, massa, tempo, ângulo e velocidade. Conversão de unidade de medidas. Proporcionalidade: razões e proporções: grandezas direta e inversamente proporcionais, regra de três simples e composta. Porcentagens. Juros simples e compostos. Cálculo algébrico: operações com expressões algébricas, identidades algébricas. Polinômios de coeficientes reais: operações (soma, subtração, multiplicação e divisão). Equações e inequações: equações do 1º e 2º graus, relação entre coeficientes e raízes. Inequações de 1º e 2º graus, desigualdades produto e quociente, interpretação geométrica. Sistemas de equações de 1º e 2º graus, interpretação geométrica. Resolução de situações problemas envolvendo equações de 1º e 2º grau. Funções: conceito de função, função de variável real e seu gráfico no plano cartesiano. Composição de funções, função modular, funções inversas, funções polinomiais. Estudo das funções do 1º e 2º graus. Funções crescentes e decrescentes, máximos e mínimos de uma função. Resolução de situações problemas envolvendo funções de 1º e 2º grau. Geometria Plana: ângulos - definição, classificação e operações, ângulos entre retas paralelas intersectadas por uma transversal. Elementos e propriedades de polígonos convexos, área e perímetro de superfícies planas. Triângulos – classificação quanto aos lados e ângulos, congruência e semelhança de triângulos, relações métricas e trigonométricas em um triângulo retângulo. Razão e proporção de segmentos, teorema de Tales. Círculo e circunferência: partes de um círculo e de uma circunferência. Ângulos em uma circunferência. Geometria Espacial: cálculo de volume e área de superfície de prismas e cilindros. Resolução de situações problemas envolvendo volume e área de superfície de prismas e cilindros. Análise combinatória e probabilidade: resolução de situações problemas envolvendo o Princípio Fundamental da Contagem. Identificação do espaço amostral e evento de experimentos aleatórios. Resolução de Problemas envolvendo probabilidade simples. Parâmetros curriculares nacionais: matemática. Didática. Base Nacional Comum Curricular (BNCC). Currículo Referência de Minas Gerais (CRMG) – Educação Infantil e Ensino Fundamental. Política Nacional de Educação Especial na Perspectiva da Educação Inclusiva. Conhecimento da legislação federal, estadual e municipal de ensino: Lei Federal nº 8.069/1990 Estatuto da Criança e do Adolescente – ECA; Diretrizes Curriculares; Lei Federal nº 9.394/1996, e atualizações; Lei Federal nº 13.146/2015 - Inclusão de Pessoa com Deficiência; Base Nacional Comum; Plano Nacional de Educação; Lei Federal nº 11.738/2008 - Piso Educacional, e atualizações; Fundo de Manutenção e Desenvolvimento da Educação Básica e de Valorização dos Profissionais da Educação (FUNDEB); Resolução CEE nº 481/2021 - Institui e orienta a implementação do Currículo Referência de Minas Gerais nas escolas de Educação Básica do Sistema de Ensino do Estado de Minas Gerais."
+  },
+  {
+   "codigo": 509,
+   "nome": "Professor PII - Português",
+   "nivel": "superior",
+   "vagas": 2,
+   "vagasTexto": "02 + CR",
+   "salario": "R$ 24,71 por hora/aula",
+   "carga": "Hora/aula",
+   "taxa": "R$ 100,00",
+   "requisitos": [
+    "Licenciatura Plena com habilitação específica em Língua Portuguesa. Admite-se outra graduação correspondente à área de conhecimento do currículo, com complementação pedagógica.",
+    "Aprovação em concurso público."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 28/03/2027, das 9h15 às 12h15. 50 questões com 4 alternativas."
+    },
+    {
+     "nome": "Prova de títulos",
+     "carater": "classificatório",
+     "detalhe": "Até 10 pontos. Envio de 12 a 14/05/2027."
+    }
+   ],
+   "area": "educacao",
+   "profissoes": [
+    "professor"
+   ],
+   "especificos": "Princípios e pressupostos teórico-conceituais e metodológicos do ensino de Língua. A leitura e a produção de textos na escola (O processo de leitura; A leitura nos textos didáticos; A formação do leitor literário; O processo de produção de textos; Texto, textualidade, textualização; Gêneros textuais; As relações entre oralidade e escrita). O ensino de gramática (Concepções de gramática e suas implicações teóricas e pedagógicas; Problemas que envolvem o ensino de gramática: conteúdos e perspectivas; Relação entre sistema fonológico e sistema ortográfico; Estudo do período e da oração: aspectos sintáticos e semânticos). A variação linguística como fenômeno inerente ao uso da língua em diferentes situações de interação. Morfologia. Didática. Base Nacional Comum Curricular (BNCC). Currículo Referência de Minas Gerais (CRMG) – Educação Infantil e Ensino Fundamental. Política Nacional de Educação Especial na Perspectiva da Educação Inclusiva. Conhecimento da legislação federal, estadual e municipal de ensino: Lei Federal nº 8.069/1990 - Estatuto da Criança e do Adolescente – ECA; Diretrizes Curriculares; Lei Federal nº 9.394/1996, e atualizações; Lei Federal nº 13.146/2015 - Inclusão de Pessoa com Deficiência; Base Nacional Comum; Plano Nacional de Educação; Lei Federal nº 11.738/2008 - Piso Educacional, e atualizações; Fundo de Manutenção e Desenvolvimento da Educação Básica e de Valorização dos Profissionais da Educação (FUNDEB); Resolução CEE nº 481/2021 - Institui e orienta a implementação do Currículo Referência de Minas Gerais nas escolas de Educação Básica do Sistema de Ensino do Estado de Minas Gerais."
+  }
+ ],
+ "comuns": {
+  "incompleto": {
+   "Língua Portuguesa": "Ortografia: uso de S e Z. Emprego de SS, C, Ç, X, CH, EX, J e G. Divisão silábica: separação e partição de sílabas. Classificação das palavras quanto ao número de sílabas. Acentuação gráfica: princípios básicos (regras), classificação das palavras quanto à posição da sílaba tônica. Classe de palavras (classes gramaticais). Flexões: gênero, número e grau do substantivo e adjetivo. Sinônimos e antônimos. Interpretação de texto [informativo ou literário].",
+   "Matemática": "Operações fundamentais: adição, subtração, multiplicação e divisão. Operações com números naturais. Problemas. Regra de três. Números primos. Transformação em dias, horas, minutos e segundos. Sistema Monetário Brasileiro. Raciocínio lógico: Sequências Lógicas envolvendo números, letras e figuras.",
+   "Legislação": "Lei Orgânica do Município de Itueta/MG. Lei Complementar nº 002/2011 (Estatuto dos Servidores Públicos do Município de Itueta). Constituição da República Federativa do Brasil – Noções de Direito Constitucional: Título II – Dos Direitos e Garantias Fundamentais: do art. 5º ao art. 11. Capítulo VII – Da Administração Pública – art. 37 a 41.",
+   "Conhecimentos Gerais": "Cultura Geral: Fatos Políticos econômicos e sociais do Município, do Estado, do Brasil e do mundo ocorridos nos últimos 05 (cinco) anos, divulgados na mídia nacional e internacional. Humanidades: movimentos artísticos, culturais e sociais do Município, do Estado, do Brasil e do mundo. Conhecimentos Gerais e Atualidades: aspectos geográficos, históricos, físicos, econômicos, sociais, políticos e estatísticos do Município, do Estado, do Brasil e do mundo. Noções de cidadania. Símbolos nacionais, estaduais e municipais. Atualidades nos assuntos relacionados com economia, ecologia, história, política, meio ambiente, justiça, segurança pública, saúde, cultura, educação, religião, qualidade de vida, esportes, turismo, georreferenciamento, inovações tecnológicas e científicas do Município, do Estado, do Brasil e do mundo. Questões da realidade, econômica, cultural, história, geográfica e socioambiental do Município, do Estado, do Brasil e do mundo. Notícias em Geral: Site da Prefeitura Municipal de Itueta."
+  },
+  "fundamental": {
+   "Língua Portuguesa": "Ortografia: uso de S e Z. Emprego de SS, C, Ç, X, CH, EX, J e G. Divisão silábica: separação e partição de sílabas. Classificação das palavras quanto ao número de sílabas. Acentuação gráfica: princípios básicos (regras), classificação das palavras quanto à posição da sílaba tônica. Classe de palavras (classes gramaticais). Flexões: gênero, número e grau do substantivo e adjetivo. Sinônimos e antônimos. Interpretação de texto [informativo ou literário].",
+   "Matemática": "Operações fundamentais: adição, subtração, multiplicação e divisão. Operações com números naturais. Problemas. Regra de três. Números primos. Transformação em dias, horas, minutos e segundos. Sistema Monetário Brasileiro. Raciocínio lógico: Sequências Lógicas envolvendo números, letras e figuras.",
+   "Legislação": "Lei Orgânica do Município de Itueta/MG. Lei Complementar nº 002/2011 (Estatuto dos Servidores Públicos do Município de Itueta). Constituição da República Federativa do Brasil – Noções de Direito Constitucional: Título II – Dos Direitos e Garantias Fundamentais: do art. 5º ao art. 11. Capítulo VII – Da Administração Pública – art. 37 a 41.",
+   "Conhecimentos Gerais": "Cultura Geral: Fatos Políticos econômicos e sociais do Município, do Estado, do Brasil e do mundo ocorridos nos últimos 05 (cinco) anos, divulgados na mídia nacional e internacional. Humanidades: movimentos artísticos, culturais e sociais do Município, do Estado, do Brasil e do mundo. Conhecimentos Gerais e Atualidades: aspectos geográficos, históricos, físicos, econômicos, sociais, políticos e estatísticos do Município, do Estado, do Brasil e do mundo. Noções de cidadania. Símbolos nacionais, estaduais e municipais. Atualidades nos assuntos relacionados com economia, ecologia, história, política, meio ambiente, justiça, segurança pública, saúde, cultura, educação, religião, qualidade de vida, esportes, turismo, georreferenciamento, inovações tecnológicas e científicas do Município, do Estado, do Brasil e do mundo. Questões da realidade, econômica, cultural, história, geográfica e socioambiental do Município, do Estado, do Brasil e do mundo. Notícias em Geral: Site da Prefeitura Municipal de Itueta."
+  },
+  "superior": {
+   "Língua Portuguesa": "Compreensão e interpretação de textos. Gêneros e tipos de textos. Variação linguística: diversidade de usos da língua. Discursos direto, indireto e indireto livre. Coerência e coesão textuais. Estratégias argumentativas. Processos de formação de palavras. Classes de palavras: identificação, flexão e emprego de substantivos, adjetivos, pronomes, verbos, advérbios, preposições e conjunções. Verbo: flexão, conjugação, correlação dos modos e tempos verbais, vozes. Estrutura da oração e do período: aspectos sintáticos e semânticos. Concordância verbal e nominal. Regência verbal e nominal. Uso dos pronomes relativos. Colocação dos pronomes pessoais oblíquos átonos. Emprego do sinal indicativo da crase. Usos da pontuação. Ortografia oficial. Acentuação gráfica.",
+   "Raciocínio Lógico": "Conjuntos numéricos: naturais, inteiros, racionais e reais. Operações de adição, subtração, multiplicação, divisão, potenciação e radiciação; números decimais; valor absoluto; propriedades no conjunto dos números naturais; decomposição de um número natural em fatores primos; múltiplos e divisores; máximo divisor comum e mínimo múltiplo comum. Razões e proporções: grandezas direta e inversamente proporcionais; regra de três simples e composta. Porcentagem. Grandezas e medidas: quantidade, tempo, comprimento, capacidade e massa. Equações do 1º grau, sistemas de equações do 1º grau e função do 1º grau: resolução de problemas. Média aritmética simples e ponderada. Noções de lógica matemática: proposições simples e compostas; conectivos lógicos; tabelas-verdade; negação de proposições; equivalências e implicações lógicas; quantificadores. Argumentação lógica: premissas e conclusões; inferências; análise e validade de argumentos. Diagramas lógicos. Linguagem dos conjuntos: notação e representação; elementos e relação de pertinência; igualdade de conjuntos; relação de inclusão e subconjuntos; conjunto unitário, conjunto vazio, conjunto universo e conjunto das partes; conjuntos finitos e infinitos; operações com conjuntos - união, interseção, diferença e complementar. Sequências lógicas com números, letras, palavras e figuras. Problemas de associação lógica e de verdades e mentiras. Análise combinatória: princípio fundamental da contagem, arranjos, permutações e combinações. Probabilidade: conceitos básicos e cálculo de probabilidades em espaços amostrais finitos. Resolução de problemas envolvendo raciocínio lógico e sequencial.",
+   "Noções de Informática": "Sistema operacional Microsoft Windows (versões 10 e 11): conceitos básicos; uso de janelas, menus, barra de tarefas e área de trabalho; Explorador de Arquivos; gerenciamento de arquivos e pastas localização, criação, cópia, movimentação, renomeação e exclusão; área de transferência e compartilhamento de arquivos; configurações essenciais - resolução de tela, cores, fontes e impressoras. Ambientes Microsoft 365 e Google Workspace: elaboração, edição e formatação de documentos, planilhas e apresentações; organização de conteúdos; integração entre aplicativos; recursos de colaboração e comunicação em equipe. Noções de hardware e software: fundamentos de computação; organização e arquitetura de computadores; componentes de um computador; periféricos e dispositivos de armazenamento. Noções de redes de computadores: conceitos de internet e intranet; tecnologias, protocolos, serviços, ferramentas, aplicativos e procedimentos associados à internet e à intranet; navegadores; recursos de pesquisa e busca; computação em nuvem e armazenamento de dados na nuvem. Noções de banco de dados: conceitos básicos. Segurança da informação: procedimentos e boas práticas; proteção de dados pessoais; noções de vírus, worms, malwares e demais pragas virtuais; golpes digitais e engenharia social; aplicativos de segurança - antivírus, firewall e antispyware; boas práticas para criação e guarda de senhas e de informações sensíveis; segurança em ambientes de nuvem; ética digital; Certificados Digitais (conhecimentos básicos). Noções de sistemas de backup: tipos de backup; procedimentos e políticas de backup e de recuperação de dados; meios de armazenamento; planos de contingência. Inteligência artificial: conceitos básicos; aplicações no ambiente de trabalho; assistentes virtuais e automação de tarefas; ferramentas de IA generativa; recursos inteligentes integrados a softwares de produtividade; limitações, uso responsável e boas práticas.",
+   "Legislação": "Lei Orgânica do Município de Itueta/MG. Lei Complementar nº 002/2011 (Estatuto dos Servidores Públicos do Município de Itueta). Conhecimento da Lei Brasileira de Inclusão da Pessoa com Deficiência (Estatuto da Pessoa com Deficiência). Constituição da República Federativa do Brasil Noções de Direito Constitucional: Constituição Brasileira: Título I - Dos Princípios Fundamentais. Título II - Dos Direitos e Garantias Fundamentais: do art. 5º ao art. 13. Título III - Da Organização do Estado: Capítulo IV - Dos Municípios - art. 29, 29-A, 30, 31 e Capítulo VII - Da Administração Pública – art. 37, 38 e 39. Lei de Licitações e Pregão (Lei Federal nº 14.133/2021). Legislações de Acesso à Informação (Decreto Estadual nº 45.969/2012 e Lei Federal nº 12.527/2011).",
+   "Conhecimentos Gerais": "Cultura Geral: Fatos Políticos econômicos e sociais do Município, do Estado, do Brasil e do mundo ocorridos nos últimos 05 (cinco) anos, divulgados na mídia nacional e internacional. Humanidades: movimentos artísticos, culturais e sociais do Município, do Estado, do Brasil e do mundo. Conhecimentos Gerais e Atualidades: aspectos geográficos, históricos, físicos, econômicos, sociais, políticos e estatísticos do Município, do Estado, do Brasil e do mundo. Noções de cidadania. Símbolos nacionais, estaduais e municipais. Atualidades nos assuntos relacionados com economia, ecologia, história, política, meio ambiente, justiça, segurança pública, saúde, cultura, educação, religião, qualidade de vida, esportes, turismo, georreferenciamento, inovações tecnológicas e científicas do Município, do Estado, do Brasil e do mundo. Questões da realidade, econômica, cultural, história, geográfica e socioambiental do Município, do Estado, do Brasil e do mundo. Notícias em Geral: Site da Prefeitura Municipal de Itueta."
+  }
+ }
+}

@@ -1,0 +1,1708 @@
+{
+ "slug": "novo-sao-joaquim-mt-2026",
+ "pasta": "novoSaoJoaquim2026",
+ "constante": "NOVO_SAO_JOAQUIM",
+ "municipio": "Novo São Joaquim",
+ "uf": "MT",
+ "ano": 2026,
+ "camara": false,
+ "banca": "IBGP",
+ "dataProva": "2027-02-21",
+ "cadastroReserva": true,
+ "orgao": "Prefeitura Municipal de Novo São Joaquim",
+ "numero": "Edital nº 01/2026",
+ "publicacao": "2026-10-23",
+ "regime": "Estatutário (Lei Municipal nº 456/2007).",
+ "validade": "2 (dois) anos, contados da publicação da homologação do resultado final, prorrogável uma única vez, por igual período.",
+ "links": [
+  {
+   "titulo": "Página do concurso no IBGP",
+   "url": "https://novo.ibgpconcursos.com.br/concurso.jsp?cod=765"
+  }
+ ],
+ "cronograma": [
+  {
+   "inicio": "2026-10-23",
+   "texto": "Publicação do edital"
+  },
+  {
+   "inicio": "2026-12-02",
+   "fim": "2027-01-04",
+   "texto": "Inscrições (das 9h de 02/12 às 16h de 04/01, horário de Mato Grosso)"
+  },
+  {
+   "inicio": "2026-12-02",
+   "fim": "2026-12-04",
+   "texto": "Pedido de isenção da taxa"
+  },
+  {
+   "inicio": "2026-12-21",
+   "texto": "Resultado final dos pedidos de isenção"
+  },
+  {
+   "inicio": "2027-01-05",
+   "texto": "Último dia para pagar o boleto"
+  },
+  {
+   "inicio": "2027-01-11",
+   "texto": "Resultado preliminar das inscrições"
+  },
+  {
+   "inicio": "2027-02-15",
+   "texto": "Locais e horários de prova"
+  },
+  {
+   "inicio": "2027-02-21",
+   "texto": "Provas objetiva e discursiva (domingo) e gabarito preliminar"
+  },
+  {
+   "inicio": "2027-02-22",
+   "fim": "2027-02-24",
+   "texto": "Recursos contra as questões"
+  },
+  {
+   "inicio": "2027-03-12",
+   "texto": "Gabarito depois dos recursos"
+  },
+  {
+   "inicio": "2027-04-02",
+   "texto": "Resultado da prova objetiva e preliminar da discursiva"
+  },
+  {
+   "inicio": "2027-04-10",
+   "fim": "2027-04-11",
+   "texto": "Prova prática"
+  },
+  {
+   "inicio": "2027-04-14",
+   "fim": "2027-04-16",
+   "texto": "Envio dos títulos"
+  },
+  {
+   "inicio": "2027-05-13",
+   "texto": "Classificação final"
+  }
+ ],
+ "inscricoes": {
+  "inicio": "2026-12-02",
+  "fim": "2027-01-04"
+ },
+ "provas": [
+  {
+   "nivel": "incompleto",
+   "materias": [
+    {
+     "nome": "Língua Portuguesa",
+     "questoes": 10,
+     "valor": 4,
+     "total": 40
+    },
+    {
+     "nome": "Matemática",
+     "questoes": 5,
+     "valor": 4,
+     "total": 20
+    },
+    {
+     "nome": "Conhecimentos Gerais",
+     "questoes": 10,
+     "valor": 4,
+     "total": 40
+    }
+   ]
+  },
+  {
+   "nivel": "fundamental",
+   "materias": [
+    {
+     "nome": "Língua Portuguesa",
+     "questoes": 10,
+     "valor": 4,
+     "total": 40
+    },
+    {
+     "nome": "Matemática",
+     "questoes": 5,
+     "valor": 4,
+     "total": 20
+    },
+    {
+     "nome": "Conhecimentos Gerais",
+     "questoes": 10,
+     "valor": 4,
+     "total": 40
+    }
+   ]
+  },
+  {
+   "nivel": "medio",
+   "materias": [
+    {
+     "nome": "Língua Portuguesa",
+     "questoes": 10,
+     "valor": 3,
+     "total": 30
+    },
+    {
+     "nome": "Raciocínio Lógico",
+     "questoes": 5,
+     "valor": 2,
+     "total": 10
+    },
+    {
+     "nome": "Noções de Informática",
+     "questoes": 5,
+     "valor": 2,
+     "total": 10
+    },
+    {
+     "nome": "Legislação Municipal",
+     "questoes": 5,
+     "valor": 2,
+     "total": 10
+    },
+    {
+     "nome": "Conhecimentos Gerais",
+     "questoes": 5,
+     "valor": 2,
+     "total": 10
+    },
+    {
+     "nome": "Conhecimentos Específicos",
+     "questoes": 5,
+     "valor": 6,
+     "total": 30
+    }
+   ]
+  },
+  {
+   "nivel": "tecnico",
+   "materias": [
+    {
+     "nome": "Língua Portuguesa",
+     "questoes": 10,
+     "valor": 3,
+     "total": 30
+    },
+    {
+     "nome": "Raciocínio Lógico",
+     "questoes": 5,
+     "valor": 2,
+     "total": 10
+    },
+    {
+     "nome": "Noções de Informática",
+     "questoes": 5,
+     "valor": 2,
+     "total": 10
+    },
+    {
+     "nome": "Legislação Municipal",
+     "questoes": 5,
+     "valor": 2,
+     "total": 10
+    },
+    {
+     "nome": "Conhecimentos Gerais",
+     "questoes": 5,
+     "valor": 2,
+     "total": 10
+    },
+    {
+     "nome": "Conhecimentos Específicos",
+     "questoes": 5,
+     "valor": 6,
+     "total": 30
+    }
+   ]
+  },
+  {
+   "nivel": "superior",
+   "materias": [
+    {
+     "nome": "Língua Portuguesa",
+     "questoes": 10,
+     "valor": 2,
+     "total": 20
+    },
+    {
+     "nome": "Raciocínio Lógico",
+     "questoes": 5,
+     "valor": 2,
+     "total": 10
+    },
+    {
+     "nome": "Noções de Informática",
+     "questoes": 5,
+     "valor": 2,
+     "total": 10
+    },
+    {
+     "nome": "Legislação Municipal",
+     "questoes": 5,
+     "valor": 2,
+     "total": 10
+    },
+    {
+     "nome": "Conhecimentos Gerais",
+     "questoes": 5,
+     "valor": 2,
+     "total": 10
+    },
+    {
+     "nome": "Conhecimentos Específicos",
+     "questoes": 10,
+     "valor": 4,
+     "total": 40
+    }
+   ]
+  }
+ ],
+ "notaMinima": "50% do total de pontos da prova objetiva.",
+ "retificacoes": [],
+ "cargos": [
+  {
+   "codigo": 101,
+   "nome": "Agente de Serviços Gerais - Servente",
+   "nivel": "fundamental",
+   "vagas": 2,
+   "vagasTexto": "02 + CR",
+   "salario": "R$ 1.913,43",
+   "carga": "40h semanais",
+   "taxa": "R$ 60,00",
+   "requisitos": [
+    "Ensino Fundamental Incompleto.",
+    "Aprovação em concurso público."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 21/02/2027, das 14h45 às 17h45. 25 questões com 4 alternativas."
+    }
+   ],
+   "area": "servicos_gerais",
+   "profissoes": [
+    "servicos_gerais"
+   ],
+   "especificos": "Este cargo não tem prova de conhecimentos específicos: são 10 questões de Língua Portuguesa, 5 de Matemática e 10 de Conhecimentos Gerais.",
+   "prova": "incompleto"
+  },
+  {
+   "codigo": 102,
+   "nome": "Agente de Serviços Gerais - Coletor de Lixo",
+   "nivel": "fundamental",
+   "vagas": 20,
+   "vagasTexto": "20 + CR",
+   "salario": "R$ 1.913,42",
+   "carga": "40h semanais",
+   "taxa": "R$ 60,00",
+   "requisitos": [
+    "Ensino Fundamental Incompleto.",
+    "Inscrição por local de trabalho: 3 opções no edital, códigos 102 a 104.",
+    "Aprovação em concurso público."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 21/02/2027, das 9h15 às 12h15. 25 questões com 4 alternativas."
+    }
+   ],
+   "area": "servicos_gerais",
+   "profissoes": [
+    "coletor",
+    "servicos_gerais"
+   ],
+   "especificos": "Este cargo não tem prova de conhecimentos específicos: são 10 questões de Língua Portuguesa, 5 de Matemática e 10 de Conhecimentos Gerais.",
+   "prova": "incompleto"
+  },
+  {
+   "codigo": 105,
+   "nome": "Agente de Serviços Gerais - Cozinheira",
+   "nivel": "fundamental",
+   "vagas": 5,
+   "vagasTexto": "05 + CR",
+   "salario": "R$ 1.621,00",
+   "carga": "40h semanais",
+   "taxa": "R$ 60,00",
+   "requisitos": [
+    "Ensino Fundamental Incompleto.",
+    "Inscrição por local de trabalho: 2 opções no edital, códigos 105 a 106.",
+    "Aprovação em concurso público."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 21/02/2027, das 14h45 às 17h45. 25 questões com 4 alternativas."
+    }
+   ],
+   "area": "servicos_gerais",
+   "profissoes": [
+    "merenda"
+   ],
+   "especificos": "Este cargo não tem prova de conhecimentos específicos: são 10 questões de Língua Portuguesa, 5 de Matemática e 10 de Conhecimentos Gerais.",
+   "prova": "incompleto"
+  },
+  {
+   "codigo": 107,
+   "nome": "Agente de Serviços Gerais - Lavadeira/Passadeira",
+   "nivel": "fundamental",
+   "vagas": 1,
+   "vagasTexto": "01 + CR",
+   "salario": "R$ 1.621,00",
+   "carga": "40h semanais",
+   "taxa": "R$ 60,00",
+   "requisitos": [
+    "Ensino Fundamental Incompleto.",
+    "Aprovação em concurso público."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 21/02/2027, das 14h45 às 17h45. 25 questões com 4 alternativas."
+    }
+   ],
+   "area": "servicos_gerais",
+   "profissoes": [
+    "servicos_gerais"
+   ],
+   "especificos": "Este cargo não tem prova de conhecimentos específicos: são 10 questões de Língua Portuguesa, 5 de Matemática e 10 de Conhecimentos Gerais.",
+   "prova": "incompleto"
+  },
+  {
+   "codigo": 108,
+   "nome": "Agente de Serviços Gerais - Faxineira",
+   "nivel": "fundamental",
+   "vagas": 28,
+   "vagasTexto": "28 + CR",
+   "salario": "R$ 1.621,00",
+   "carga": "40h semanais",
+   "taxa": "R$ 60,00",
+   "requisitos": [
+    "Ensino Fundamental Incompleto.",
+    "Inscrição por local de trabalho: 3 opções no edital, códigos 108 a 110.",
+    "Aprovação em concurso público."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 21/02/2027, das 9h15 às 12h15. 25 questões com 4 alternativas."
+    }
+   ],
+   "area": "servicos_gerais",
+   "profissoes": [
+    "servicos_gerais"
+   ],
+   "especificos": "Este cargo não tem prova de conhecimentos específicos: são 10 questões de Língua Portuguesa, 5 de Matemática e 10 de Conhecimentos Gerais.",
+   "prova": "incompleto"
+  },
+  {
+   "codigo": 111,
+   "nome": "Agente de Serviços Gerais - Gari",
+   "nivel": "fundamental",
+   "vagas": 19,
+   "vagasTexto": "19 + CR",
+   "salario": "R$ 1.621,00",
+   "carga": "40h semanais",
+   "taxa": "R$ 60,00",
+   "requisitos": [
+    "Ensino Fundamental Incompleto.",
+    "Inscrição por local de trabalho: 3 opções no edital, códigos 111 a 113.",
+    "Aprovação em concurso público."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 21/02/2027, das 14h45 às 17h45. 25 questões com 4 alternativas."
+    }
+   ],
+   "area": "servicos_gerais",
+   "profissoes": [
+    "coletor",
+    "servicos_gerais"
+   ],
+   "especificos": "Este cargo não tem prova de conhecimentos específicos: são 10 questões de Língua Portuguesa, 5 de Matemática e 10 de Conhecimentos Gerais.",
+   "prova": "incompleto"
+  },
+  {
+   "codigo": 114,
+   "nome": "Agente de Serviços Gerais - Guarda",
+   "nivel": "fundamental",
+   "vagas": 5,
+   "vagasTexto": "05 + CR",
+   "salario": "R$ 1.621,00",
+   "carga": "40h semanais",
+   "taxa": "R$ 60,00",
+   "requisitos": [
+    "Ensino Fundamental Incompleto.",
+    "Inscrição por local de trabalho: 2 opções no edital, códigos 114 a 115.",
+    "Aprovação em concurso público."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 21/02/2027, das 14h45 às 17h45. 25 questões com 4 alternativas."
+    }
+   ],
+   "area": "servicos_gerais",
+   "profissoes": [
+    "vigia"
+   ],
+   "especificos": "Este cargo não tem prova de conhecimentos específicos: são 10 questões de Língua Portuguesa, 5 de Matemática e 10 de Conhecimentos Gerais.",
+   "prova": "incompleto"
+  },
+  {
+   "codigo": 116,
+   "nome": "Agente de Serviços Gerais - Merendeira",
+   "nivel": "fundamental",
+   "vagas": 3,
+   "vagasTexto": "03 + CR",
+   "salario": "R$ 1.621,00",
+   "carga": "40h semanais",
+   "taxa": "R$ 60,00",
+   "requisitos": [
+    "Ensino Fundamental Incompleto.",
+    "Aprovação em concurso público."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 21/02/2027, das 9h15 às 12h15. 25 questões com 4 alternativas."
+    }
+   ],
+   "area": "servicos_gerais",
+   "profissoes": [
+    "merenda"
+   ],
+   "especificos": "Este cargo não tem prova de conhecimentos específicos: são 10 questões de Língua Portuguesa, 5 de Matemática e 10 de Conhecimentos Gerais.",
+   "prova": "incompleto"
+  },
+  {
+   "codigo": 117,
+   "nome": "Eletricista",
+   "nivel": "fundamental",
+   "vagas": 1,
+   "vagasTexto": "01 + CR",
+   "salario": "R$ 3.000,00",
+   "carga": "40h semanais",
+   "taxa": "R$ 60,00",
+   "requisitos": [
+    "Ensino Fundamental Incompleto/curso de formação técnica.",
+    "Aprovação em concurso público."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 21/02/2027, das 14h45 às 17h45. 25 questões com 4 alternativas."
+    },
+    {
+     "nome": "Prova prática",
+     "carater": "eliminatório",
+     "detalhe": "Prevista para 10 e/ou 11/04/2027, com mínimo de 50% dos pontos."
+    }
+   ],
+   "area": "operacional",
+   "profissoes": [
+    "eletricista"
+   ],
+   "especificos": "Este cargo não tem prova de conhecimentos específicos: são 10 questões de Língua Portuguesa, 5 de Matemática e 10 de Conhecimentos Gerais.",
+   "prova": "incompleto"
+  },
+  {
+   "codigo": 118,
+   "nome": "Mecânico",
+   "nivel": "fundamental",
+   "vagas": 2,
+   "vagasTexto": "02 + CR",
+   "salario": "R$ 3.952,17",
+   "carga": "40h semanais",
+   "taxa": "R$ 60,00",
+   "requisitos": [
+    "Ensino Fundamental Incompleto/curso de formação técnica.",
+    "Aprovação em concurso público."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 21/02/2027, das 14h45 às 17h45. 25 questões com 4 alternativas."
+    },
+    {
+     "nome": "Prova prática",
+     "carater": "eliminatório",
+     "detalhe": "Prevista para 10 e/ou 11/04/2027, com mínimo de 50% dos pontos."
+    }
+   ],
+   "area": "operacional",
+   "profissoes": [
+    "mecanico"
+   ],
+   "especificos": "Este cargo não tem prova de conhecimentos específicos: são 10 questões de Língua Portuguesa, 5 de Matemática e 10 de Conhecimentos Gerais.",
+   "prova": "incompleto"
+  },
+  {
+   "codigo": 119,
+   "nome": "Motorista",
+   "nivel": "fundamental",
+   "vagas": 30,
+   "vagasTexto": "30 + CR",
+   "salario": "R$ 2.570,49",
+   "carga": "40h semanais",
+   "taxa": "R$ 60,00",
+   "requisitos": [
+    "Ensino Fundamental Incompleto/CNH categoria D, E.",
+    "Inscrição por local de trabalho: 4 opções no edital, códigos 119 a 122.",
+    "Aprovação em concurso público."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 21/02/2027, das 9h15 às 12h15. 25 questões com 4 alternativas."
+    },
+    {
+     "nome": "Prova prática",
+     "carater": "eliminatório",
+     "detalhe": "Prevista para 10 e/ou 11/04/2027, com mínimo de 50% dos pontos."
+    }
+   ],
+   "area": "operacional",
+   "profissoes": [
+    "motorista"
+   ],
+   "especificos": "Este cargo não tem prova de conhecimentos específicos: são 10 questões de Língua Portuguesa, 5 de Matemática e 10 de Conhecimentos Gerais.",
+   "prova": "incompleto"
+  },
+  {
+   "codigo": 123,
+   "nome": "Operador de Máquina - Escavadeira Hidráulica",
+   "nivel": "fundamental",
+   "vagas": 1,
+   "vagasTexto": "01 + CR",
+   "salario": "R$ 3.057,60",
+   "carga": "40h semanais",
+   "taxa": "R$ 60,00",
+   "requisitos": [
+    "Ensino Fundamental Incompleto/CNH categoria C/curso de formação técnica.",
+    "Aprovação em concurso público."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 21/02/2027, das 14h45 às 17h45. 25 questões com 4 alternativas."
+    },
+    {
+     "nome": "Prova prática",
+     "carater": "eliminatório",
+     "detalhe": "Prevista para 10 e/ou 11/04/2027, com mínimo de 50% dos pontos."
+    }
+   ],
+   "area": "operacional",
+   "profissoes": [
+    "operador_maquinas"
+   ],
+   "especificos": "Este cargo não tem prova de conhecimentos específicos: são 10 questões de Língua Portuguesa, 5 de Matemática e 10 de Conhecimentos Gerais.",
+   "prova": "incompleto"
+  },
+  {
+   "codigo": 124,
+   "nome": "Operador de Máquina - Motoniveladora",
+   "nivel": "fundamental",
+   "vagas": 4,
+   "vagasTexto": "04 + CR",
+   "salario": "R$ 2.710,29",
+   "carga": "40h semanais",
+   "taxa": "R$ 60,00",
+   "requisitos": [
+    "Ensino Fundamental Incompleto/CNH categoria C/curso de formação técnica.",
+    "Aprovação em concurso público."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 21/02/2027, das 14h45 às 17h45. 25 questões com 4 alternativas."
+    },
+    {
+     "nome": "Prova prática",
+     "carater": "eliminatório",
+     "detalhe": "Prevista para 10 e/ou 11/04/2027, com mínimo de 50% dos pontos."
+    }
+   ],
+   "area": "operacional",
+   "profissoes": [
+    "operador_maquinas"
+   ],
+   "especificos": "Este cargo não tem prova de conhecimentos específicos: são 10 questões de Língua Portuguesa, 5 de Matemática e 10 de Conhecimentos Gerais.",
+   "prova": "incompleto"
+  },
+  {
+   "codigo": 125,
+   "nome": "Operador de Máquina - Pá Carregadeira",
+   "nivel": "fundamental",
+   "vagas": 2,
+   "vagasTexto": "02 + CR",
+   "salario": "R$ 2.710,29",
+   "carga": "40h semanais",
+   "taxa": "R$ 60,00",
+   "requisitos": [
+    "Ensino Fundamental Incompleto/CNH categoria C/curso de formação técnica.",
+    "Aprovação em concurso público."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 21/02/2027, das 9h15 às 12h15. 25 questões com 4 alternativas."
+    },
+    {
+     "nome": "Prova prática",
+     "carater": "eliminatório",
+     "detalhe": "Prevista para 10 e/ou 11/04/2027, com mínimo de 50% dos pontos."
+    }
+   ],
+   "area": "operacional",
+   "profissoes": [
+    "operador_maquinas"
+   ],
+   "especificos": "Este cargo não tem prova de conhecimentos específicos: são 10 questões de Língua Portuguesa, 5 de Matemática e 10 de Conhecimentos Gerais.",
+   "prova": "incompleto"
+  },
+  {
+   "codigo": 126,
+   "nome": "Operador de Máquina - Retroescavadeira",
+   "nivel": "fundamental",
+   "vagas": 2,
+   "vagasTexto": "02 + CR",
+   "salario": "R$ 2.710,29",
+   "carga": "40h semanais",
+   "taxa": "R$ 60,00",
+   "requisitos": [
+    "Ensino Fundamental Incompleto/CNH categoria C/curso de formação técnica.",
+    "Aprovação em concurso público."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 21/02/2027, das 14h45 às 17h45. 25 questões com 4 alternativas."
+    },
+    {
+     "nome": "Prova prática",
+     "carater": "eliminatório",
+     "detalhe": "Prevista para 10 e/ou 11/04/2027, com mínimo de 50% dos pontos."
+    }
+   ],
+   "area": "operacional",
+   "profissoes": [
+    "operador_maquinas"
+   ],
+   "especificos": "Este cargo não tem prova de conhecimentos específicos: são 10 questões de Língua Portuguesa, 5 de Matemática e 10 de Conhecimentos Gerais.",
+   "prova": "incompleto"
+  },
+  {
+   "codigo": 127,
+   "nome": "Operador de Máquina - Trator",
+   "nivel": "fundamental",
+   "vagas": 4,
+   "vagasTexto": "04 + CR",
+   "salario": "R$ 2.710,29",
+   "carga": "40h semanais",
+   "taxa": "R$ 60,00",
+   "requisitos": [
+    "Ensino Fundamental Incompleto/CNH categoria C/curso de formação técnica.",
+    "Aprovação em concurso público."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 21/02/2027, das 9h15 às 12h15. 25 questões com 4 alternativas."
+    },
+    {
+     "nome": "Prova prática",
+     "carater": "eliminatório",
+     "detalhe": "Prevista para 10 e/ou 11/04/2027, com mínimo de 50% dos pontos."
+    }
+   ],
+   "area": "operacional",
+   "profissoes": [
+    "operador_maquinas"
+   ],
+   "especificos": "Este cargo não tem prova de conhecimentos específicos: são 10 questões de Língua Portuguesa, 5 de Matemática e 10 de Conhecimentos Gerais.",
+   "prova": "incompleto"
+  },
+  {
+   "codigo": 128,
+   "nome": "Pedreiro",
+   "nivel": "fundamental",
+   "vagas": 2,
+   "vagasTexto": "02 + CR",
+   "salario": "R$ 2.391,77",
+   "carga": "40h semanais",
+   "taxa": "R$ 60,00",
+   "requisitos": [
+    "Ensino Fundamental Incompleto.",
+    "Aprovação em concurso público."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 21/02/2027, das 14h45 às 17h45. 25 questões com 4 alternativas."
+    },
+    {
+     "nome": "Prova prática",
+     "carater": "eliminatório",
+     "detalhe": "Prevista para 10 e/ou 11/04/2027, com mínimo de 50% dos pontos."
+    }
+   ],
+   "area": "operacional",
+   "profissoes": [
+    "pedreiro"
+   ],
+   "especificos": "Este cargo não tem prova de conhecimentos específicos: são 10 questões de Língua Portuguesa, 5 de Matemática e 10 de Conhecimentos Gerais.",
+   "prova": "incompleto"
+  },
+  {
+   "codigo": 201,
+   "nome": "Motorista II",
+   "nivel": "fundamental",
+   "vagas": 1,
+   "vagasTexto": "01 + CR",
+   "salario": "R$ 3.636,50",
+   "carga": "40h semanais",
+   "taxa": "R$ 60,00",
+   "requisitos": [
+    "Ensino Fundamental Completo, CNH categoria E, Curso de Transporte de Cargas Indivisíveis (TCI) e Curso de Transporte Coletivo de Passageiros (TCP).",
+    "Aprovação em concurso público."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 21/02/2027, das 14h45 às 17h45. 25 questões com 4 alternativas."
+    },
+    {
+     "nome": "Prova prática",
+     "carater": "eliminatório",
+     "detalhe": "Prevista para 10 e/ou 11/04/2027, com mínimo de 50% dos pontos."
+    }
+   ],
+   "area": "operacional",
+   "profissoes": [
+    "motorista"
+   ],
+   "especificos": "Este cargo não tem prova de conhecimentos específicos: são 10 questões de Língua Portuguesa, 5 de Matemática e 10 de Conhecimentos Gerais."
+  },
+  {
+   "codigo": 301,
+   "nome": "Agente Administrativo",
+   "nivel": "medio",
+   "vagas": 3,
+   "vagasTexto": "03 + CR",
+   "salario": "R$ 1.664,09",
+   "carga": "40h semanais",
+   "taxa": "R$ 80,00",
+   "requisitos": [
+    "Ensino Médio Completo.",
+    "Aprovação em concurso público."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 21/02/2027, das 14h45 às 17h45. 35 questões com 4 alternativas."
+    }
+   ],
+   "area": "administrativo",
+   "profissoes": [
+    "administrativo"
+   ],
+   "especificos": "Atendimento ao público, atendimento telefônico, identificação e classificação de correspondência, atitudes e comportamentos adequados, práticas de relacionamento interpessoal, elaboração de correspondências e ofícios, práticas e comportamentos higiênicos, de conduta, apresentação pessoal e etiqueta. Organização do local de trabalho. Definição de materiais, controle de estoque e patrimônio. Controle de agenda e protocolos."
+  },
+  {
+   "codigo": 302,
+   "nome": "Agente Administrativo - Recepcionista",
+   "nivel": "medio",
+   "vagas": 5,
+   "vagasTexto": "05 + CR",
+   "salario": "R$ 1.664,09",
+   "carga": "40h semanais",
+   "taxa": "R$ 80,00",
+   "requisitos": [
+    "Ensino Médio Completo.",
+    "Aprovação em concurso público."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 21/02/2027, das 9h15 às 12h15. 35 questões com 4 alternativas."
+    }
+   ],
+   "area": "administrativo",
+   "profissoes": [
+    "administrativo"
+   ],
+   "especificos": "Atendimento ao público, atendimento telefônico, identificação e classificação de correspondência, atitudes e comportamentos adequados, práticas de relacionamento interpessoal, elaboração de correspondências e ofícios, práticas e comportamentos higiênicos, de conduta, apresentação pessoal e etiqueta. Organização do local de trabalho. Definição de materiais, controle de estoque e patrimônio. Controle de agenda e protocolos. Práticas de atendimento ao cliente/cidadão."
+  },
+  {
+   "codigo": 303,
+   "nome": "Assistente Administrativo",
+   "nivel": "medio",
+   "vagas": 3,
+   "vagasTexto": "03 + CR",
+   "salario": "R$ 3.452,04",
+   "carga": "40h semanais",
+   "taxa": "R$ 80,00",
+   "requisitos": [
+    "Ensino Médio Completo.",
+    "Aprovação em concurso público."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 21/02/2027, das 14h45 às 17h45. 35 questões com 4 alternativas."
+    }
+   ],
+   "area": "administrativo",
+   "profissoes": [
+    "administrativo"
+   ],
+   "especificos": "Conhecimentos gerais de Administração Pública: Constituição da República Federativa do Brasil: Título III Da Organização do Estado, Capítulo VII - Da Administração Pública, especialmente os arts. 37 a 41, e alterações posteriores. Lei de Licitações e Contratos Administrativos - Lei Federal nº 14.133/2021, e alterações. Noções de Arquivologia. Departamentalização e descentralização. Almoxarifado e gestão de estoques. Patrimônio público: registro, controle, tombamento e baixa de bens móveis. Protocolo: recebimento, classificação, registro, tramitação, distribuição e expedição de documentos e processos administrativos. Atendimento ao cidadão. Redação oficial e elaboração de documentos administrativos. Noções de Direito Público e de Direito Administrativo. Noções de Administração de Recursos Humanos no serviço público. Lei de Responsabilidade Fiscal - Lei Complementar Federal nº 101/2000, e alterações. Noções de Contabilidade Pública. Noções Gerais do Código Tributário Municipal - Lei Complementar Municipal nº 775/2017, e alterações. Noções Gerais do Código Ambiental do Município de Novo São Joaquim - Lei Complementar Municipal nº 005/2011, e alterações: Sistema Municipal de Meio Ambiente, licenciamento ambiental e fiscalização. Vigilância sanitária de produtos de origem animal: noções gerais sobre o Selo de Inspeção Municipal - SIM. Informática básica: sistemas informatizados de uso administrativo, planilhas eletrônicas e editor de texto (Lei Municipal nº 1.034/2026). Ética no serviço público. Exercer outras atividades correlatas compatíveis com a natureza do cargo."
+  },
+  {
+   "codigo": 304,
+   "nome": "Auxiliar de Saúde Bucal",
+   "nivel": "medio",
+   "vagas": 3,
+   "vagasTexto": "03 + CR",
+   "salario": "R$ 1.621,00",
+   "carga": "40h semanais",
+   "taxa": "R$ 80,00",
+   "requisitos": [
+    "Ensino Médio Completo, Curso de Auxiliar de Saúde Bucal e registro no CRO/MT.",
+    "Aprovação em concurso público."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 21/02/2027, das 9h15 às 12h15. 35 questões com 4 alternativas."
+    }
+   ],
+   "area": "saude_medio",
+   "profissoes": [
+    "saude_bucal"
+   ],
+   "especificos": "Princípios e normas do exercício da profissão. Código de ética odontológica. Biossegurança e controle de infecção cruzada em odontologia: processamento de instrumentais e superfícies, gerenciamento de resíduos e Equipamentos de Proteção Individual (EPI). Noções de ergonomia aplicada à odontologia: atendimento a quatro e a seis mãos; técnicas de instrumentação, preparo de bandejas clínicas, cirúrgicas e para o isolamento do campo operatório. Equipamentos e instrumentais odontológicos: utilização, manutenção e conservação. Materiais de uso odontológico: indicação, técnicas de manipulação; armazenamento. Anatomia dental: morfologia, classificação e função dos dentes; nomenclatura e notação dentária. Preenchimento de ficha clínica; preparo do paciente para o atendimento. Educação em Saúde Bucal: ações individuais e coletivas de promoção de saúde e prevenção de doenças. Cárie dentária, doenças periodontais e câncer bucal: conceito, etiologia, medidas de controle e prevenção. Radiologia odontológica: proteção radiológica; técnicas de revelação, montagem e arquivamento de películas radiográficas. Sistema Único de Saúde, Estratégia de Saúde da Família, Atenção Básica em Saúde e Política Nacional de Saúde Bucal."
+  },
+  {
+   "codigo": 305,
+   "nome": "Auxiliar de Turma",
+   "nivel": "medio",
+   "vagas": 5,
+   "vagasTexto": "05 + CR",
+   "salario": "R$ 1.621,00",
+   "carga": "40h semanais",
+   "taxa": "R$ 80,00",
+   "requisitos": [
+    "Ensino Médio Completo.",
+    "Aprovação em concurso público."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 21/02/2027, das 14h45 às 17h45. 35 questões com 4 alternativas."
+    }
+   ],
+   "area": "educacao",
+   "profissoes": [
+    "apoio_escolar"
+   ],
+   "especificos": "Fundamentos do trabalho educativo e o papel do auxiliar de turma no acompanhamento pedagógico e na rotina escolar. Didática e Pedagogia: princípios básicos aplicados ao processo de ensino-aprendizagem. Metodologias de ensino e recursos pedagógicos de apoio ao professor. Desenvolvimento infantil: aspectos físicos, cognitivos e socioemocionais nas diferentes faixas etárias. Acompanhamento individualizado de alunos com necessidades específicas. Inclusão e diversidade: apoio ao aluno com deficiência e promoção de um ambiente escolar inclusivo. Jogos e brincadeiras no espaço escolar. Organização e conservação de materiais pedagógicos e do ambiente escolar. Noções de assepsia, higienização e organização do espaço escolar. Acompanhamento de entrada e saída dos alunos e controle de frequência. Higiene pessoal, alimentação saudável e bem-estar da criança no ambiente escolar. Segurança no ambiente escolar e noções de primeiros socorros. Comportamento e disciplina: manejo de conflitos e manutenção de um ambiente de aprendizagem positivo. Comunicação com professores, alunos, famílias e demais membros da equipe escolar. Uso de tecnologias da informação e comunicação no meio escolar. Ética profissional no trato com crianças e adolescentes. Constituição da República Federativa do Brasil: Título VIII, Capítulo III, Seção I - Da Educação, arts. 205 a 214, e alterações. Lei de Diretrizes e Bases da Educação Nacional - Lei Federal nº 9.394/1996, e alterações, especialmente os dispositivos referentes à Educação Infantil (arts. 29 a 31). Estatuto da Criança e do Adolescente - ECA - Lei Federal nº 8.069/1990, e alterações. Diretrizes Curriculares Nacionais para a Educação Infantil - Resolução CNE/CEB nº 5/2009. Base Nacional Comum Curricular - BNCC, no que se refere à etapa da Educação Infantil e aos Anos Iniciais do Ensino Fundamental. Parâmetros Nacionais de Qualidade para a Educação Infantil."
+  },
+  {
+   "codigo": 306,
+   "nome": "Cuidador do Idoso",
+   "nivel": "medio",
+   "vagas": 4,
+   "vagasTexto": "04 + CR",
+   "salario": "R$ 1.621,00",
+   "carga": "40h semanais",
+   "taxa": "R$ 80,00",
+   "requisitos": [
+    "Ensino Médio Completo.",
+    "Aprovação em concurso público."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 21/02/2027, das 9h15 às 12h15. 35 questões com 4 alternativas."
+    }
+   ],
+   "area": "social_juridico",
+   "profissoes": [
+    "educador_social",
+    "tecnico_enfermagem"
+   ],
+   "especificos": "Noções fundamentais sobre Direitos Humanos. Constituição da República Federativa do Brasil: Título II Dos Direitos e Garantias Fundamentais, arts. 5º a 17; Título VIII - Da Ordem Social, arts. 193 a 232, e alterações. Código Civil Brasileiro - Lei Federal nº 10.406/2002: Livro I, Título I - Das Pessoas Naturais, e alterações. Estatuto da Pessoa Idosa - Lei Federal nº 10.741/2003, e alterações. Noções sobre o processo de envelhecimento: aspectos físicos, cognitivos, emocionais e sociais. Cuidados básicos de saúde ao idoso: higiene pessoal, alimentação, mobilidade, posicionamento e prevenção de quedas e de úlceras por pressão. Auxílio na administração de medicamentos conforme prescrição e orientação de profissional habilitado, sem competência para prescrever ou substituir orientação médica. Observação e comunicação de alterações no estado de saúde, comportamento e humor do idoso à equipe responsável. Noções sobre doenças comuns na terceira idade e sinais de alerta (hipertensão, diabetes, quedas, doenças demenciais, incluindo Alzheimer). Noções de primeiros socorros aplicados ao idoso. Promoção do bem-estar físico, emocional e social do idoso: atividades de estímulo, socialização e combate ao isolamento. Registro e comunicação de informações relativas ao acompanhamento do assistido. Ética, sigilo profissional e humanização no cuidado ao idoso. Guia Prático do Cuidador de Idosos (Ministério da Saúde)."
+  },
+  {
+   "codigo": 307,
+   "nome": "Cuidador do Menor",
+   "nivel": "medio",
+   "vagas": 6,
+   "vagasTexto": "06 + CR",
+   "salario": "R$ 1.621,00",
+   "carga": "40h semanais",
+   "taxa": "R$ 80,00",
+   "requisitos": [
+    "Ensino Médio Completo.",
+    "Aprovação em concurso público."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 21/02/2027, das 14h45 às 17h45. 35 questões com 4 alternativas."
+    }
+   ],
+   "area": "social_juridico",
+   "profissoes": [
+    "educador_social"
+   ],
+   "especificos": "Controle e administração de medicamentos de acordo com receita. Apoiar na alimentação - técnicas de mastigação e realizar a higiene. Cuidados especiais: dietas; curativos; administração de medicamentos. Decreto Federal nº 3.298/1999, e atualizações. Política Nacional para a Integração da Pessoa Portadora de Deficiência. Decreto Federal nº 7.053/2009, e atualizações. Política Nacional para a População em Situação de Rua. Lei Federal nº 7.853/1989, e atualizações. Estatuto da Pessoa com Deficiência. Lei Federal nº 8.069/1990, e atualizações. Estatuto da Criança e do Adolescente. Plano Nacional de Enfrentamento à Violência contra Crianças e Adolescentes. Plano Nacional de Prevenção e Erradicação ao Trabalho Infantil. Plano Nacional de Promoção, Proteção e Defesa do Direito de Crianças e Adolescentes à Convivência Familiar e Comunitária. Jogos e brincadeiras infantis. Higiene e educação. Interação escola-família."
+  },
+  {
+   "codigo": 308,
+   "nome": "Lactarista",
+   "nivel": "medio",
+   "vagas": 1,
+   "vagasTexto": "01 + CR",
+   "salario": "R$ 1.621,00",
+   "carga": "40h semanais",
+   "taxa": "R$ 80,00",
+   "requisitos": [
+    "Ensino Médio Completo.",
+    "Aprovação em concurso público."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 21/02/2027, das 9h15 às 12h15. 35 questões com 4 alternativas."
+    }
+   ],
+   "area": "servicos_gerais",
+   "profissoes": [
+    "merenda"
+   ],
+   "especificos": "Técnicas dietéticas; Técnicas de lactário; Manipulação de dietas enterais e suplementos; Noções de higiene; Ética profissional; Noções de nutrição, Equipamento de Proteção Individual - EPI. Preenchimento de formulários e indicação de dietas, manipulações, fórmulas e mamadeiras."
+  },
+  {
+   "codigo": 309,
+   "nome": "Monitor de Creche",
+   "nivel": "medio",
+   "vagas": 15,
+   "vagasTexto": "15 + CR",
+   "salario": "R$ 1.621,00",
+   "carga": "40h semanais",
+   "taxa": "R$ 80,00",
+   "requisitos": [
+    "Ensino Médio Completo.",
+    "Aprovação em concurso público."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 21/02/2027, das 9h15 às 12h15. 35 questões com 4 alternativas."
+    }
+   ],
+   "area": "educacao",
+   "profissoes": [
+    "apoio_escolar"
+   ],
+   "especificos": "Incentivo ao Desenvolvimento Infantil. Orientação à Higiene e aos cuidados com a criança. Conhecimento da organização dos centros infantis. Organização e conservação dos materiais. Recreação com as crianças. Noções básicas de assepsia, desinfecção e esterilização do ambiente. Conhecimento de procedimentos para atendimento aos pais. Acompanhamento de entrada e saída das crianças. Atitudes visando à disciplina das crianças. Controle de frequência. Auxílio e orientação quanto à alimentação. Desenvolvimento de brincadeiras e atividades esportivas. Jogos e Brincadeiras Infantis. Execução de atividades previstas no planejamento Escolar. Interação escola-família. Uso das tecnologias da informação e comunicação no meio escolar. Noções de Primeiros Socorros."
+  },
+  {
+   "codigo": 401,
+   "nome": "Instrutor de Informática",
+   "nivel": "tecnico",
+   "vagas": 2,
+   "vagasTexto": "02 + CR",
+   "salario": "R$ 2.040,19",
+   "carga": "40h semanais",
+   "taxa": "R$ 80,00",
+   "requisitos": [
+    "Ensino Médio Completo; Curso Técnico em Informática.",
+    "Aprovação em concurso público."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 21/02/2027, das 14h45 às 17h45. 35 questões com 4 alternativas."
+    }
+   ],
+   "area": "administrativo",
+   "profissoes": [
+    "ti"
+   ],
+   "especificos": "Fundamentos de informática: hardware - noções básicas sobre processador, memórias, armazenamento e periféricos. Software: sistemas operacionais (noções de Windows Linux), aplicativos de escritório (editor de texto, planilha eletrônica e apresentações), navegadores e ferramentas de comunicação e colaboração on-line. Noções de redes de computadores e internet: conceitos básicos de conexão, navegação segura e uso de e-mail. Didática e metodologia de ensino aplicadas à informática: planejamento de aulas, elaboração de material didático e atividades práticas, avaliação de aprendizagem. Inclusão digital: conceitos, objetivos e estratégias de promoção do acesso e uso das tecnologias da informação e comunicação. Organização, uso e conservação de laboratórios de informática e equipamentos. Suporte técnico básico a usuários: instalação e configuração simples de programas e periféricos, identificação de problemas comuns. Segurança da informação e cidadania digital: uso responsável da internet, proteção de dados pessoais e prevenção a golpes e cyberbullying. Lei Geral de Proteção de Dados Pessoais - LGPD - Lei Federal nº 13.709/2018, e alterações. Marco Civil da Internet - Lei Federal nº 12.965/2014, e alterações. Lei de Diretrizes e Bases da Educação Nacional - Lei Federal nº 9.394/1996, e alterações. Base Nacional Comum Curricular - BNCC, no que se refere à Computação e à Cultura Digital. Ética profissional no trato com alunos e no uso das tecnologias educacionais."
+  },
+  {
+   "codigo": 402,
+   "nome": "Técnico de Enfermagem",
+   "nivel": "tecnico",
+   "vagas": 18,
+   "vagasTexto": "18 + CR",
+   "salario": "R$ 2.033,01",
+   "carga": "40h semanais",
+   "taxa": "R$ 80,00",
+   "requisitos": [
+    "Ensino Médio Completo; Curso Técnico em Enfermagem e registro no Coren/MT.",
+    "Aprovação em concurso público."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 21/02/2027, das 14h45 às 17h45. 35 questões com 4 alternativas."
+    }
+   ],
+   "area": "saude_medio",
+   "profissoes": [
+    "tecnico_enfermagem"
+   ],
+   "especificos": "Legislação profissional: Constituição Federal 1988, Título VIII - artigos de 194 a 200. Lei Orgânica da Saúde Lei Federal nº 8.080/1990, Lei Federal nº 8.142/1990 e Decreto Presidencial nº 7.508, de 28 de junho de 2011. Política Nacional de Humanização (PNH). Código de Ética e Lei do exercício profissional. Sistema Único de Saúde (SUS): evolução histórica da organização do sistema de saúde no Brasil e a construção do Sistema Único de Saúde (SUS) – princípios, diretrizes, estrutura, organização e arcabouço legal. Cenário epidemiológico do Brasil: transição demográfica e epidemiológica das DCNT e Agravos da Saúde. Ciência e tecnologia em saúde. Estrutura e funcionamento das instituições e suas relações com os serviços de saúde. Níveis progressivos de assistência à saúde. Políticas públicas do SUS para gestão de recursos físicos, financeiros, materiais e humanos. Sistema de planejamento do SUS: Planejamento estratégico e normativo. Direitos dos usuários do SUS. Participação e controle social. Ações e programas do SUS. Estudos e avaliação de indicadores de saúde: sistemas nacionais de informação para doenças transmissíveis e não transmissíveis. Vigilância em saúde. Cuidados de Enfermagem: Sinais vitais. Semiologia e Semiotécnica de Enfermagem. Preparo, administração e cálculos de medicamentos. Vacinação e calendário vacinal. Cuidados com feridas, suturas, primeiros socorros: dados vitais, oxigenoterapia, sondagem gástrica, vesical, lavagem intestinal, gástrica, aplicações quentes e frias, massagens, observações de sinais e sintomas. Cuidados com o recémnascido e prematuro, patologias do recém-nascido, noções de crescimento e desenvolvimento, assistência de enfermagem nas FVAS e nas IRAS, terapia de reintegração oral, assistência à criança desidratada e à criança desnutrida, parasitoses, doenças transmissíveis comuns na infância. Cuidados com o adulto, patologias crônicas, hipertensão arterial sistêmica, diabetes, noções sobre oncologia, assistência à saúde do trabalhador (principalmente doenças profissionais). Biossegurança. Segurança do Paciente."
+  },
+  {
+   "codigo": 403,
+   "nome": "Técnico em Radiologia",
+   "nivel": "tecnico",
+   "vagas": 1,
+   "vagasTexto": "01 + CR",
+   "salario": "R$ 2.221,84",
+   "carga": "20h semanais",
+   "taxa": "R$ 80,00",
+   "requisitos": [
+    "Ensino Médio Completo; Curso Técnico em Radiologia e registro no CRTR12.",
+    "Aprovação em concurso público."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 21/02/2027, das 14h45 às 17h45. 35 questões com 4 alternativas."
+    }
+   ],
+   "area": "saude_medio",
+   "profissoes": [
+    "radiologia"
+   ],
+   "especificos": "Conhecimentos básicos de anatomia e fisiologia - ossos do crânio, face, coluna, tórax, membros superiores e inferiores, órgãos do tórax e abdômen. Técnicas radiográficas dos membros superiores e inferiores, crânio, face, coluna vertebral, sistema esquelético e suas articulações, do aparelho urinário, das vias biliares, do aparelho respiratório. Incidências especiais. Conhecimentos básicos de equipamentos radiológicos e seu funcionamento - Produção de Raios X, estrutura básica da aparelhagem fixa e portátil, câmara escura. Documentação da imagem radiográfica por processamento químico e digital. Conhecimentos de técnicas de revelação e fixação e de elementos dos componentes químicos do revelador e fixador. Qualidade da imagem radiográfica. Conhecimento básico sobre organização de um Serviço de Raios X. Meios, tipos e utilização específica, indicações e contraindicações, em exames de imagens. Conhecimentos de técnicas de utilização do Raios X. Conhecimento em aquisição de imagens tomográficas e gerenciamento dessas imagens em sistemas computadorizados. Conhecimento sobre mamografia, noções de anatomia das mamas e regras gerais para o estudo radiográfico. Princípios da radioscopia e metodologia aplicada. Legislação concernente ao operador de Raios X. Efeitos biológicos das radiações ionizantes e meios de proteção. Riscos e precauções Equipamentos de proteção individual e coletiva. Resolução nº 611 de 09 de março de 2022, e atualizações. Portaria nº 485, de 11 de novembro de 2005, e atualizações, (NR 32). Norma CNEN NN 3.01. Vigilância Sanitária. Código de Ética Profissional."
+  },
+  {
+   "codigo": 501,
+   "nome": "Assistente Social",
+   "nivel": "superior",
+   "vagas": 2,
+   "vagasTexto": "02 + CR",
+   "salario": "R$ 4.688,32",
+   "carga": "30h semanais",
+   "taxa": "R$ 100,00",
+   "requisitos": [
+    "Ensino Superior Completo em Serviço Social e registro no CRESS/MT.",
+    "Aprovação em concurso público."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 21/02/2027, das 9h15 às 12h15. 40 questões com 4 alternativas."
+    },
+    {
+     "nome": "Prova de títulos",
+     "carater": "classificatório",
+     "detalhe": "Até 10 pontos: 5 de formação e 5 de experiência. Envio de 14 a 16/04/2027."
+    }
+   ],
+   "area": "social_juridico",
+   "profissoes": [
+    "servico_social"
+   ],
+   "especificos": "Planejamento Social. Código de Ética Profissional e Serviço Social (fundamentos). Serviço Social na Previdência. Regulamentação da Profissão de Assistente Social. Legislação da Saúde ligadas a Assistência e da Assistência Social. Política para Crianças e do Adolescentes. Política para Pessoas Idosas. Política para Pessoas com Necessidades Especiais. Instrumentalidade. Direitos Humanos. Sistema Nacional de Atendimento Socioeducativo. Norma Operacional Básica do SUAS - NOB/SUAS. Desafios da Gestão do SUAS nos Municípios. Vigilância Socioassistencial: Garantia do Caráter Público da Política de Assistência Social. Fundamentos ético-políticos e rumos teórico-metodológicos para fortalecer o Trabalho Social com Famílias na Política Nacional de Assistência Social. Serviço de Proteção e Atendimento Integral à Família e Serviço de Convivência e Fortalecimento de Vínculos. Serviço social e reforma sanitária. Serviço Social na Contemporaneidade: trabalho e formação profissional. Saúde mental e Serviço Social. Estatuto da Criança e do Adolescente – ECA (Lei Federal nº 8.069/1990, e atualizações). Política Nacional de Saúde da Pessoa com Deficiência. Lei Brasileira de Inclusão da Pessoa com Deficiência (Lei Federal nº 13.146/2015, e atualizações). Estatuto da Pessoa Idosa (Lei Federal nº 10.741/2003, e atualizações). Política Nacional para a População em Situação de Rua. Lei Maria da Penha. Apropriação teórica e prática do projeto ético-político profissional da Assistência Social."
+  },
+  {
+   "codigo": 502,
+   "nome": "Bioquímico/Farmacêutico",
+   "nivel": "superior",
+   "vagas": 3,
+   "vagasTexto": "03 + CR",
+   "salario": "R$ 4.688,32",
+   "carga": "40h semanais",
+   "taxa": "R$ 100,00",
+   "requisitos": [
+    "Ensino Superior Completo em Farmácia (Graduação plena/Generalista) ou Graduação em Farmácia com habilitação em Bioquímica/Análises Clínicas; e registro ativo no respectivo Conselho Regional de Farmácia (CRF).",
+    "Aprovação em concurso público."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 21/02/2027, das 9h15 às 12h15. 40 questões com 4 alternativas."
+    },
+    {
+     "nome": "Prova de títulos",
+     "carater": "classificatório",
+     "detalhe": "Até 10 pontos: 5 de formação e 5 de experiência. Envio de 14 a 16/04/2027."
+    }
+   ],
+   "area": "saude_superior",
+   "profissoes": [
+    "farmacia"
+   ],
+   "especificos": "Bioquímica Clínica: Preparo e Variações nas Determinações Laboratoriais. Fotometria: Conceitos básicos, tipos e leis da fotometria aplicadas à bioquímica clínica. Principais Exames Bioquímicos: técnicas, fundamentos e interpretação de exames para glicemia, colesterol e triglicerídeos. Coleta de sangue para exames laboratoriais, incluindo técnicas de punção venosa e capilar e conhecimento dos diferentes tipos de tubos de coleta, sua finalidade, aditivos e impacto nos resultados laboratoriais. Exames de Marcadores cardíacos; hepáticos; renais; tumorais, hormonais e inflamatórios. Hemograma e Índices Hematimétricos: interpretação clínica dos resultados, com ênfase nas anemias e nas alterações hematológicas; ImunoHematologia: Testes para classificação sanguínea e compatibilidade transfusional. Coagulação e Hemostasia: Princípios dos testes de coagulação, métodos de coloração e interpretação de exames para avaliação de hemostasia. Eletroforese: fundamentos da técnica e aplicação para análise de proteínas, hemoglobinas e outras macromoléculas, com interpretação de padrões eletroforéticos em diagnósticos clínicos. Diagnóstico Parasitológico: métodos de diagnóstico das principais parasitoses humanas. Diagnóstico Microbiológico: Técnicas de coloração, cultura e identificação de patógenos, com foco em doenças relevantes. Biologia Molecular: Fundamentos para o diagnóstico molecular de doenças infecciosas e genéticas. Citopatologia: Técnicas de coleta, preparo e interpretação de amostras celulares, com ênfase na patologia celular. Fundamentos e Técnicas Sorológicas em Imunologia Clínica: aplicação de técnicas sorológicas (ELISA, imunofluorescência, fixação do complemento) para diagnóstico de doenças infecciosas e autoimunes. Exame de Urina: Avaliação física, química e microscópica da urina, com interpretação clínica dos achados. Marcadores em Urinálise: Pesquisa de proteínas, cetonas, glicose, e outros marcadores urinários que possam indicar desordens metabólicas ou renais. Ética e Legislação: Conhecimento do Código de Ética Farmacêutica e responsabilidades técnicas do farmacêutico bioquímico; Normas de segurança em laboratórios de análises clínicas, incluindo descarte de resíduos e boas práticas laboratoriais. Legislação vigente aplicada a serviços de saúde e laboratórios, visando à conformidade com normas de segurança e qualidade."
+  },
+  {
+   "codigo": 503,
+   "nome": "Contador",
+   "nivel": "superior",
+   "vagas": 1,
+   "vagasTexto": "01 + CR",
+   "salario": "R$ 11.979,03",
+   "carga": "40h semanais",
+   "taxa": "R$ 100,00",
+   "requisitos": [
+    "Ensino Superior Completo em Ciências Contábeis e registro no CRC/MT.",
+    "Aprovação em concurso público."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 21/02/2027, das 9h15 às 12h15. 40 questões com 4 alternativas."
+    },
+    {
+     "nome": "Prova de títulos",
+     "carater": "classificatório",
+     "detalhe": "Até 10 pontos: 5 de formação e 5 de experiência. Envio de 14 a 16/04/2027."
+    }
+   ],
+   "area": "administrativo",
+   "profissoes": [
+    "contabilidade"
+   ],
+   "especificos": "Contabilidade Aplicada ao Setor Público: Conceito, objeto, objetivos, princípios, regimes contábeis, campo de aplicação, patrimônio público, sistemas de informações contábeis, normas gerais de contabilidade pública e convergência às Normas Brasileiras de Contabilidade Técnicas do Setor Público (NBC TSP). Receitas Públicas: Conceitos, classificação, receitas de competência dos Municípios, receitas orçamentárias e extraorçamentárias, estágios da receita pública, arrecadação, recolhimento, restituição e anulação de receitas, dívida ativa, inscrição, cobrança administrativa e judicial, regime de contabilização e procedimentos contábeis aplicáveis. Despesas Públicas: Conceitos, classificação, despesas orçamentárias e extraorçamentárias, estágios da despesa pública (empenho, liquidação e pagamento), regime de adiantamento (suprimento de fundos), regime de contabilização e procedimentos contábeis aplicáveis. Licitações e Contratos Administrativos: Princípios, modalidades, hipóteses de contratação direta, planejamento das contratações, instrumentos auxiliares, contratos administrativos, fiscalização contratual e demais disposições da Lei Federal nº 14.133/2021 e alterações posteriores. Orçamento Público: Conceito, princípios orçamentários, ciclo orçamentário, exercício financeiro, Plano Plurianual (PPA), Lei de Diretrizes Orçamentárias (LDO), Lei Orçamentária Anual (LOA), créditos adicionais, descentralização de créditos, programação financeira, cronograma de execução mensal de desembolso, antecipação de receita orçamentária (ARO), restos a pagar e despesas de exercícios anteriores. Lei Federal nº 4.320/1964: Normas gerais de Direito Financeiro para elaboração e controle dos orçamentos e balanços da União, dos Estados, do Distrito Federal e dos Municípios e alterações posteriores. Manual de Contabilidade Aplicada ao Setor Público (MCASP): Edição vigente. Plano de Contas Aplicado ao Setor Público (PCASP) vigente. Procedimentos Contábeis Orçamentários (PCO). Procedimentos Contábeis Patrimoniais (PCP). Procedimentos Contábeis Específicos (PCE). Procedimentos de Consolidação das Contas Públicas. Demonstrações Contábeis Aplicadas ao Setor Público (DCASP): Estrutura, finalidade, componentes, elaboração e análise das demonstrações contábeis, de acordo com a Lei Federal nº 4.320/1964, a edição vigente do MCASP e as Normas Brasileiras de Contabilidade Técnicas do Setor Público (NBC TSP), incluindo o Balanço Orçamentário, Balanço Financeiro, Balanço Patrimonial, Demonstração das Variações Patrimoniais, Demonstração dos Fluxos de Caixa, Demonstração das Mutações do Patrimônio Líquido e Notas Explicativas. Normas Brasileiras de Contabilidade Técnicas do Setor Público (NBC TSP): Estrutura Conceitual para Elaboração e Divulgação de Informação Contábil de Propósito Geral pelas Entidades do Setor Público. Relatório Contábil de Propósito Geral (RCPG). Objetivos, usuários, prestação de contas e responsabilização (accountability), tomada de decisão, continuidade das entidades públicas, situação patrimonial, desempenho, fluxos de caixa, regimes de competência e de caixa, características qualitativas da informação contábil, entidade que reporta a informação, elementos das demonstrações contábeis, reconhecimento, mensuração, evidenciação, desreconhecimento e bases de mensuração de ativos, passivos, receitas e despesas. NBC TSP 11 (Apresentação das Demonstrações Contábeis) e NBC TSP 13 (Apresentação de Informação Orçamentária nas Demonstrações Contábeis). Lei Complementar nº 101/2000 (Lei de Responsabilidade Fiscal): Objetivos, princípios, planejamento, transparência, controle e fiscalização, limites e controle das despesas com pessoal, dívida pública e endividamento, operações de crédito, operações de crédito por antecipação de receita orçamentária, transferências voluntárias, destinação de recursos públicos ao setor privado, restos a pagar, Relatório Resumido da Execução Orçamentária (RREO), Relatório de Gestão Fiscal (RGF) e alterações posteriores. Patrimônio Público: Variações patrimoniais quantitativas e qualitativas. Ativos, passivos, patrimônio líquido, mensuração e avaliação patrimonial, depreciação, amortização, exaustão, provisões, contingências, reconhecimento e baixa patrimonial. Sistemas de Informações Contábeis: Subsistemas orçamentário, patrimonial, de custos e de compensação. Escrituração contábil, consolidação das contas públicas e evidenciação contábil. Execução Orçamentária e Financeira: Controle da execução da receita e da despesa orçamentárias, classificação das receitas e despesas, receitas e despesas extraorçamentárias, restos a pagar, dívida pública, dívida ativa, suprimento de fundos, encerramento do exercício financeiro e prestação de contas. Legislação Tributária: Código Tributário Nacional (Lei Federal nº 5.172/1966 e alterações posteriores). Cobrança judicial da Dívida Ativa (Lei Federal nº 6.830/1980 e alterações posteriores). Lei Complementar nº 116/2003 (Imposto Sobre Serviços de Qualquer Natureza – ISSQN) e alterações posteriores. Lei Complementar nº 123/2006 (Estatuto Nacional da Microempresa e da Empresa de Pequeno Porte) e alterações posteriores. Legislação Municipal: Código Tributário do Município. Código de Posturas do Município. Lei Municipal de Meio Ambiente e demais normas tributárias, financeiras e contábeis aplicáveis ao Município."
+  },
+  {
+   "codigo": 504,
+   "nome": "Controlador Interno",
+   "nivel": "superior",
+   "vagas": null,
+   "vagasTexto": "CR",
+   "salario": "R$ 11.979,03",
+   "carga": "40h semanais",
+   "taxa": "R$ 100,00",
+   "requisitos": [
+    "Ensino Superior Completo em Ciências Contábeis ou Economia e registro no respectivo Conselho de Classe.",
+    "Aprovação em concurso público."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 21/02/2027, das 9h15 às 12h15. 40 questões com 4 alternativas."
+    },
+    {
+     "nome": "Prova de títulos",
+     "carater": "classificatório",
+     "detalhe": "Até 10 pontos: 5 de formação e 5 de experiência. Envio de 14 a 16/04/2027."
+    }
+   ],
+   "area": "administrativo",
+   "profissoes": [
+    "controle_interno"
+   ],
+   "especificos": "Noções de Direito Administrativo: Princípios da Administração Pública. Poderes administrativos. Ato administrativo. Licitação e Contratos Administrativos (Lei Federal nº 14.133/2021). Auditoria Governamental: Conceito e evolução. Auditoria Interna e Externa. Normas Brasileiras de Auditoria do Setor Público - NBASP. Auditoria Financeira, Operacional e de Conformidade. Planejamento de auditoria. Determinação de escopo. Matriz de Planejamento. Execução de Auditoria. Técnicas e procedimentos: exame documental, inspeção física, conferência de cálculos, observação, entrevista, circularização, conciliações, análise de contas contábeis, revisão analítica. Administração Financeira e Orçamentária: Orçamento Público: conceitos, tipos, técnicas de elaboração e princípios; Instrumentos de Planejamento na Constituição de 1988: Plano Plurianual, Lei de Diretrizes Orçamentárias, Lei Orçamentária Anual; O ciclo orçamentário: etapas e processo; Receita Pública: conceitos, classificações, estágios, regime de contabilização e Dívida Ativa; Despesa Pública: conceitos, classificações, estágios, regime de contabilização, restos a pagar; Créditos Adicionais. Lei de Responsabilidade Fiscal (LRF) (Lei Complementar nº 101/2000). Lei de elaboração e o controle dos orçamentos e balanços (Lei Federal nº 4.320/1964)."
+  },
+  {
+   "codigo": 505,
+   "nome": "Enfermeiro",
+   "nivel": "superior",
+   "vagas": 4,
+   "vagasTexto": "04 + CR",
+   "salario": "R$ 4.688,32",
+   "carga": "40h semanais",
+   "taxa": "R$ 100,00",
+   "requisitos": [
+    "Ensino Superior Completo em Enfermagem e registro no COREN/MT.",
+    "Aprovação em concurso público."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 21/02/2027, das 9h15 às 12h15. 40 questões com 4 alternativas."
+    },
+    {
+     "nome": "Prova de títulos",
+     "carater": "classificatório",
+     "detalhe": "Até 10 pontos: 5 de formação e 5 de experiência. Envio de 14 a 16/04/2027."
+    }
+   ],
+   "area": "saude_superior",
+   "profissoes": [
+    "enfermagem"
+   ],
+   "especificos": "Legislação profissional: Código de Ética e Exercício da Profissão. Lei do exercício profissional. Sistematização da Assistência de Enfermagem Sistema Único de Saúde: Pacto pela Saúde. Programa Nacional de Humanização. Redes de Atenção, Política Nacional de Atenção Básica, Atenção domiciliar, Política Nacional de Promoção da Saúde, Programa Nacional de Imunização, Política Nacional de Vigilância em Saúde, Programa Previne Brasil. Cuidados de Enfermagem: Teorias de Enfermagem. Cuidados com feridas, Assistência de Enfermagem à saúde da criança, da mulher. Doenças Crônicas Não Transmissíveis e Doenças Infecto Parasitárias. Sinais vitais. Semiologia e Semiotécnica de Enfermagem. Preparo, administração e cálculos de medicamentos. Vacinação e calendário vacinal. Cuidados com feridas, suturas, primeiros socorros: dados vitais, oxigenoterapia, sondagem gástrica, vesical, lavagem intestinal, gástrica, aplicações quentes e frias, massagens, observações de sinais e sintomas. Cuidados com o recém-nascido e prematuro, patologias do recém-nascido, noções de crescimento e desenvolvimento, assistência de enfermagem nas FVAS e nas IRAS, terapia de reintegração oral, assistência à criança desidratada e à criança desnutrida, parasitoses, doenças transmissíveis comuns na infância. Cuidados com o adulto, patologias crónicas, hipertensão arterial sistémica, diabetes, noções sobre oncologia, assistência à saúde do trabalhador (principalmente doenças profissionais). Biossegurança. Segurança do Paciente. Gerenciamento dos serviços de enfermagem. Planejamento, organização e avaliação da assistência de enfermagem. Dimensionamento de pessoal de enfermagem. Supervisão e avaliação da equipe de enfermagem. Responsabilidade técnica em enfermagem."
+  },
+  {
+   "codigo": 506,
+   "nome": "Fisioterapeuta",
+   "nivel": "superior",
+   "vagas": 2,
+   "vagasTexto": "02 + CR",
+   "salario": "R$ 4.688,33",
+   "carga": "30h semanais",
+   "taxa": "R$ 100,00",
+   "requisitos": [
+    "Ensino Superior Completo em Fisioterapia e registro no CREFITO/MT.",
+    "Aprovação em concurso público."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 21/02/2027, das 9h15 às 12h15. 40 questões com 4 alternativas."
+    },
+    {
+     "nome": "Prova de títulos",
+     "carater": "classificatório",
+     "detalhe": "Até 10 pontos: 5 de formação e 5 de experiência. Envio de 14 a 16/04/2027."
+    }
+   ],
+   "area": "saude_superior",
+   "profissoes": [
+    "fisioterapia"
+   ],
+   "especificos": "Função e disfunção dos tecidos, órgãos, sistemas e aparelhos. Anatomia funcional e palpatória. Semiologia. Fisiologia e Fisiopatologia: respiratória, cardiovascular, neurofisiologia, fisiologia articular e do envelhecimento. Cinesiologia e cinesioterapia. Epidemiologia, bioética e processo saúde-doença. Ciências sociais e humanas. Princípios epidêmicos da saúde pública e saúde coletiva. Recursos terapêuticos, no âmbito ambulatorial. Suporte básico de vida. Avaliação e conduta fisioterapêutica nas diversas patologias (métodos e técnicas): pulmonares, cardiovasculares, reumatológicas, geriátricas, traumato-ortopédicas, neurológicas, pediátricas, dermatológicas, ginecológica e obstetrícia. Fisioterapia preventiva. Oxigenoterapia. Prótese, órtese e tecnologia assistiva. Indicação e tipos de auxílio à locomoção. Atenção do pé diabético. Código de Ética e deontologia profissional."
+  },
+  {
+   "codigo": 507,
+   "nome": "Fonoaudiólogo",
+   "nivel": "superior",
+   "vagas": 1,
+   "vagasTexto": "01 + CR",
+   "salario": "R$ 4.687,40",
+   "carga": "30h semanais",
+   "taxa": "R$ 100,00",
+   "requisitos": [
+    "Ensino Superior Completo em Fonoaudiologia e registro no CREFONO/MT.",
+    "Aprovação em concurso público."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 21/02/2027, das 9h15 às 12h15. 40 questões com 4 alternativas."
+    },
+    {
+     "nome": "Prova de títulos",
+     "carater": "classificatório",
+     "detalhe": "Até 10 pontos: 5 de formação e 5 de experiência. Envio de 14 a 16/04/2027."
+    }
+   ],
+   "area": "saude_superior",
+   "profissoes": [
+    "fonoaudiologia"
+   ],
+   "especificos": "Código de ética Profissional. Avaliação e intervenção fonoaudiológica na motricidade orofacial: desenvolvimento das funções estomatognáticas, respiração, fala, mastigação, paralisia facial, distúrbios articulatórios e da articulação temporomandibular. Fisiologia da produção vocal; classificação, avaliação e tratamento fonoaudiológico das disfonias. Atuação fonoaudiológica nas disfagias orofaríngeas neurogênicas e mecânicas. Atuação fonoaudiológica com o paciente idoso: linguagem, disfagia e audição. Anatomofisiologia, desenvolvimento e alterações do sistema auditivo; Avaliações auditivas. Linguagem infantil: aquisição, desenvolvimento e distúrbios. Fonoaudiologia Hospitalar: atuação fonoaudiológica em UTI e leito adulto e infantil, na unidade de cuidados intermediários neonatal e alojamento conjunto. Classificação Internacional de Funcionalidade, Incapacidade e Saúde (CIF). Fonoaudiologia na Atenção Primária à Saúde. Atuação Fonoaudiológica no Núcleo de Atenção à Saúde da Família."
+  },
+  {
+   "codigo": 508,
+   "nome": "Médico Veterinário",
+   "nivel": "superior",
+   "vagas": 1,
+   "vagasTexto": "01 + CR",
+   "salario": "R$ 2.733,37",
+   "carga": "20h semanais",
+   "taxa": "R$ 100,00",
+   "requisitos": [
+    "Ensino Superior Completo em Medicina Veterinária e registro no CRMV/MT.",
+    "Aprovação em concurso público."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 21/02/2027, das 9h15 às 12h15. 40 questões com 4 alternativas."
+    },
+    {
+     "nome": "Prova de títulos",
+     "carater": "classificatório",
+     "detalhe": "Até 10 pontos: 5 de formação e 5 de experiência. Envio de 14 a 16/04/2027."
+    }
+   ],
+   "area": "saude_superior",
+   "profissoes": [
+    "veterinaria"
+   ],
+   "especificos": "Controle de Zoonoses - aspectos epidemiológicos, clínicos e normativos: Cisticercose, Tuberculose, Raiva, Leishmaniose, Leptospirose, Doença de Chagas, Dengue, Febre Maculosa, Esquistossomose, Febre Amarela, Toxoplasmose, Brucelose e demais zoonoses de interesse em saúde pública. Procedimentos em vigilância sanitária, infrações e sanções relacionadas à legislação sanitária no âmbito federal e estadual. Inspeção industrial e sanitária dos produtos de origem animal. Condições Higiênico-Sanitárias e de Boas Práticas de Fabricação para Estabelecimentos Elaboradores/Industrializadores de Alimentos. Sistema de Análise de Perigos e Pontos Críticos de Controle - APPCC. Programas brasileiros de controle e erradicação de zoonoses. Controle e combate de vetores e animais peçonhentos. Elaboração e realização de Campanha da Raiva e Educação para saúde pública ligada às zoonoses. Doenças transmitidas por alimentos de origem animal. Métodos de insensibilização para abate humanitário de animais de açougue. Condições higiênico-sanitárias e Boas Práticas de Funcionamento para os estabelecimentos que exercem atividades veterinárias. Código de Ética Profissional."
+  },
+  {
+   "codigo": 509,
+   "nome": "Nutricionista",
+   "nivel": "superior",
+   "vagas": 1,
+   "vagasTexto": "01 + CR",
+   "salario": "R$ 4.688,29",
+   "carga": "40h semanais",
+   "taxa": "R$ 100,00",
+   "requisitos": [
+    "Ensino Superior Completo em Nutrição e registro no CRN/MT.",
+    "Aprovação em concurso público."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 21/02/2027, das 9h15 às 12h15. 40 questões com 4 alternativas."
+    },
+    {
+     "nome": "Prova de títulos",
+     "carater": "classificatório",
+     "detalhe": "Até 10 pontos: 5 de formação e 5 de experiência. Envio de 14 a 16/04/2027."
+    }
+   ],
+   "area": "saude_superior",
+   "profissoes": [
+    "nutricao"
+   ],
+   "especificos": "Código de Ética da profissão e atividades privativas. Triagem e avaliação nutricional. Indicadores antropométricos, dietéticos e laboratoriais nas diferentes faixas etárias. Ingestão, digestão, absorção, excreção, metabolismo e fontes alimentares dos nutrientes. Necessidades e recomendações de nutrientes e energia nas diferentes faixas etárias. Terapia nutricional nas diversas comorbidades. Tipos de dietas e classificação de acordo com a consistência. Dietas enterais. Suplementos nutricionais. Alimentos: composição, classificação, seleção, conservação, higienização e armazenamento. Modificações físicas, químicas e biológicas dos alimentos. Doenças transmitidas por alimentos. Técnicas de pré-preparo, preparo e cocção. Fator de correção e índice de conversão dos alimentos. Planejamento, elaboração, custo e avaliação de cardápios. Ficha técnica. Distribuição das refeições, recebimento dos gêneros alimentícios, estocagem de alimentos e combate a insetos e roedores. Aconselhamento nutricional. Educação nutricional: conceitos, objetivos, metodologias e aspectos sociais, econômicos e culturais, planejamento, organização, implementação e avaliação de programas de educação nutricional. Política Nacional de Alimentação e Nutrição. Inquéritos Populacionais e chamadas nutricionais. Política Nacional de Promoção da Saúde. Programa de Alimentação do Trabalhador. Política Nacional de Atenção Básica."
+  },
+  {
+   "codigo": 510,
+   "nome": "Odontólogo",
+   "nivel": "superior",
+   "vagas": 3,
+   "vagasTexto": "03 + CR",
+   "salario": "R$ 4.688,32",
+   "carga": "40h semanais",
+   "taxa": "R$ 100,00",
+   "requisitos": [
+    "Ensino Superior Completo em Odontologia e registro no CRO/MT.",
+    "Aprovação em concurso público."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 21/02/2027, das 9h15 às 12h15. 40 questões com 4 alternativas."
+    },
+    {
+     "nome": "Prova de títulos",
+     "carater": "classificatório",
+     "detalhe": "Até 10 pontos: 5 de formação e 5 de experiência. Envio de 14 a 16/04/2027."
+    }
+   ],
+   "area": "saude_superior",
+   "profissoes": [
+    "odontologia"
+   ],
+   "especificos": "SB Brasil 2023. Epidemiologia das doenças bucais: cárie, doenças periodontais e câncer bucal: conceito, etiologia, evolução, medidas de controle, diagnóstico, tratamento, prognóstico e prevenção. Uso do flúor na prevenção e tratamento da cárie dentária; Métodos de Uso Coletivo do Flúor; Fluorose Dentária - Aspectos clínicos e Epidemiológicos. Prática odontológica baseada na promoção de saúde. Educação em Saúde: ações coletivas voltadas à promoção da saúde e à prevenção de doenças bucais. Biossegurança, ergonomia e controle de infecção em odontologia. Procedimentos cirúrgicos de pequeno e médio porte, extração simples, sem odontosecção e com odontosecção, extração com alveoloplastia, biópsias, suturas, drenagem de manifestações agudas e crônicas. Dentística: preparo de cavidades, materiais de proteção do complexo pulpodentário, materiais restauradores. Estomatologia: patologias intra e extraósseas da cavidade bucal – características clínicas, diagnóstico e tratamento. Manifestações bucais de doenças sistêmicas. Farmacologia e terapêutica: bases farmacológicas da terapêutica medicamentosa em odontologia; prevenção e controle da dor; uso clínico de medicamentos; mecanismos de ação e efeitos tóxicos dos fármacos, receituário. Lei Federal nº 8.080/1990. Portaria Federal nº 2.436/2017. Lei Federal nº 8.142/1990. Código de Ética Profissional."
+  },
+  {
+   "codigo": 511,
+   "nome": "Professor de Educação Física",
+   "nivel": "superior",
+   "vagas": 1,
+   "vagasTexto": "01 + CR",
+   "salario": "R$ 6.005,00",
+   "carga": "30h semanais",
+   "taxa": "R$ 100,00",
+   "requisitos": [
+    "Ensino Superior Completo com Licenciatura em Educação Física e registro no CREF/MT.",
+    "Aprovação em concurso público."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 21/02/2027, das 14h45 às 18h45, junto com a discursiva. 40 questões com 4 alternativas."
+    },
+    {
+     "nome": "Prova discursiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Redação de 20 pontos, com mínimo de 50%."
+    },
+    {
+     "nome": "Prova de títulos",
+     "carater": "classificatório",
+     "detalhe": "Até 10 pontos: 5 de formação e 5 de experiência. Envio de 14 a 16/04/2027."
+    }
+   ],
+   "area": "educacao",
+   "profissoes": [
+    "educacao_fisica"
+   ],
+   "especificos": "A educação física no Brasil – sua história. A importância social da Educação física: na escola, no lazer, na formação do indivíduo e na transformação social. Desenvolvimento psicomotor. A educação física no desenvolvimento infantil, no ensino fundamental como inclusão escolar (relações étnico-raciais, gênero, Pessoa com Deficiência - PcD). As relações entre a Educação física e as outras disciplinas. Lúdico, o jogo, criatividade e a cultura popular. O lazer enquanto elemento pedagógico. Avaliação em educação física. Organização e legislação do ensino da educação física. Conhecimento das regras dos esportes em geral e treinamentos esportivos. Didática. Base Nacional Comum Curricular (BNCC). Documento de Referência Curricular para Mato Grosso (DRC-MT) – Concepções para a Educação Básica, Educação Infantil, Anos Iniciais e Anos Finais do Ensino Fundamental. Política Nacional de Educação Especial na Perspectiva da Educação Inclusiva. Conhecimento da legislação federal, estadual e municipal de ensino: Lei Federal n° 8.069/1990 - Estatuto da Criança e do Adolescente – ECA; Diretrizes Curriculares; Lei Federal nº 9.394/1996, e atualizações; Lei Federal nº 13.146/2015 - Inclusão de Pessoa com Deficiência; Base Nacional Comum; Plano Nacional de Educação; Lei Federal nº 11.738/2008 - Piso Salarial Profissional Nacional do Magistério, e atualizações; Fundo de Manutenção e Desenvolvimento da Educação Básica e de Valorização dos Profissionais da Educação (FUNDEB); Resolução Normativa nº 002/2013-CEE/MT- Fixa normas para a oferta da Educação Básica, no Sistema Estadual de Ensino de Mato Grosso."
+  },
+  {
+   "codigo": 512,
+   "nome": "Professor de Inglês",
+   "nivel": "superior",
+   "vagas": 1,
+   "vagasTexto": "01 + CR",
+   "salario": "R$ 6.005,00",
+   "carga": "30h semanais",
+   "taxa": "R$ 100,00",
+   "requisitos": [
+    "Ensino Superior Completo com Licenciatura em Língua Inglesa.",
+    "Aprovação em concurso público."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 21/02/2027, das 14h45 às 18h45, junto com a discursiva. 40 questões com 4 alternativas."
+    },
+    {
+     "nome": "Prova discursiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Redação de 20 pontos, com mínimo de 50%."
+    },
+    {
+     "nome": "Prova de títulos",
+     "carater": "classificatório",
+     "detalhe": "Até 10 pontos: 5 de formação e 5 de experiência. Envio de 14 a 16/04/2027."
+    }
+   ],
+   "area": "educacao",
+   "profissoes": [
+    "professor"
+   ],
+   "especificos": "Interpretação de texto: habilidades de inferência, dedução, análise e síntese. Artigos. Pronomes. Modificadores (modifiers). Preposições. Substantivos: gênero, número e caso. Sistema verbal: formas, uso e voz. Discurso direto e indireto. Ordem das palavras e estrutura da oração. Orações subordinadas. Voz passiva. Formação de palavras: processo de derivação e de composição. Didática. Base Nacional Comum Curricular (BNCC). Documento de Referência Curricular para Mato Grosso (DRC-MT) – Concepções para a Educação Básica, Educação Infantil, Anos Iniciais e Anos Finais do Ensino Fundamental. Política Nacional de Educação Especial na Perspectiva da Educação Inclusiva. Conhecimento da legislação federal, estadual e municipal de ensino: Lei Federal n° 8.069/1990 - Estatuto da Criança e do Adolescente – ECA; Diretrizes Curriculares; Lei Federal nº 9.394/1996, e atualizações; Lei Federal nº 13.146/2015 - Inclusão de Pessoa com Deficiência; Base Nacional Comum; Plano Nacional de Educação; Lei Federal nº 11.738/2008 - Piso Salarial Profissional Nacional do Magistério, e atualizações; Fundo de Manutenção e Desenvolvimento da Educação Básica e de Valorização dos Profissionais da Educação (FUNDEB); Resolução Normativa nº 002/2013-CEE/MT- Fixa normas para a oferta da Educação Básica, no Sistema Estadual de Ensino de Mato Grosso."
+  },
+  {
+   "codigo": 513,
+   "nome": "Professor (Pedagogia)",
+   "nivel": "superior",
+   "vagas": 43,
+   "vagasTexto": "43 + CR",
+   "salario": "R$ 6.005,00",
+   "carga": "30h semanais",
+   "taxa": "R$ 100,00",
+   "requisitos": [
+    "Licenciatura em Pedagogia.",
+    "Inscrição por local de trabalho: 5 opções no edital, códigos 513 a 517.",
+    "Aprovação em concurso público."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 21/02/2027, das 14h45 às 18h45, junto com a discursiva. 40 questões com 4 alternativas."
+    },
+    {
+     "nome": "Prova discursiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Redação de 20 pontos, com mínimo de 50%."
+    },
+    {
+     "nome": "Prova de títulos",
+     "carater": "classificatório",
+     "detalhe": "Até 10 pontos: 5 de formação e 5 de experiência. Envio de 14 a 16/04/2027."
+    }
+   ],
+   "area": "educacao",
+   "profissoes": [
+    "professor"
+   ],
+   "especificos": "Base Nacional Comum Curricular (BNCC). Documento de Referência Curricular para Mato Grosso (DRCMT) – Concepções para a Educação Básica, Educação Infantil, Anos Iniciais e Anos Finais do Ensino Fundamental. Política Nacional de Educação Especial na Perspectiva da Educação Inclusiva. Conhecimento da legislação federal, estadual e municipal de ensino: Lei Federal n° 8.069/1990 - Estatuto da Criança e do Adolescente – ECA; Diretrizes Curriculares; Lei Federal nº 9.394/1996, e atualizações; Lei Federal nº 13.146/2015 - Inclusão de Pessoa com Deficiência; Base Nacional Comum; Plano Nacional de Educação; Lei Federal nº 11.738/2008 - Piso Salarial Profissional Nacional do Magistério, e atualizações; Fundo de Manutenção e Desenvolvimento da Educação Básica e de Valorização dos Profissionais da Educação (FUNDEB); Resolução Normativa nº 002/2013-CEE/MT- Fixa normas para a oferta da Educação Básica, no Sistema Estadual de Ensino de Mato Grosso. Resolução CNE/CEB nº 7, de 14 de dezembro de 2010, e atualizações: Fixa Diretrizes Curriculares Nacionais para o Ensino Fundamental de 9 (nove) anos. Noções sobre primeiros socorros. Educação inclusiva. Psicologia do Desenvolvimento e Aprendizagem. Construção da Identidade da Criança. Jogos e brincadeiras infantis. Higiene e educação. Interação escola-família. Avaliação educacional. Uso das tecnologias da informação e comunicação no meio escolar. Construção do Projeto-Político-Pedagógico (PPP) da escola: concepção, princípios e eixos norteadores. Conhecimentos da prática de ensino: processo e conteúdo de ensino-aprendizagem, organização do tempo e espaço. Interdisciplinaridade. Tendências pedagógicas. Currículo e cultura: elementos da cultura escolar (saber escolar, método didático, fundamento das relações coletivas e trabalho decente). A criança e a sociedade letrada. Ferreiro e Teberosky: psicogênese da língua escrita e suas hipóteses, construção da escrita. Ética profissional."
+  },
+  {
+   "codigo": 518,
+   "nome": "Psicólogo",
+   "nivel": "superior",
+   "vagas": 2,
+   "vagasTexto": "02 + CR",
+   "salario": "R$ 4.688,32",
+   "carga": "30h semanais",
+   "taxa": "R$ 100,00",
+   "requisitos": [
+    "Ensino Superior Completo em Psicologia e registro no CRP/MT.",
+    "Aprovação em concurso público."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 21/02/2027, das 9h15 às 12h15. 40 questões com 4 alternativas."
+    },
+    {
+     "nome": "Prova de títulos",
+     "carater": "classificatório",
+     "detalhe": "Até 10 pontos: 5 de formação e 5 de experiência. Envio de 14 a 16/04/2027."
+    }
+   ],
+   "area": "saude_superior",
+   "profissoes": [
+    "psicologia"
+   ],
+   "especificos": "O conceito de saúde como fenômeno multideterminado. O processo de avaliação psicológica como base para a intervenção profissional do Psicólogo. Influências sociais e ambientais sobre a saúde. Processo grupal. Psicologia e Teorias da Personalidade. Psicologia, trabalho e saúde mental. Psicopatologia: conceituação; doenças de natureza psíquica (alcoolismo, depressão, esquizofrenia, ansiedade). Desenvolvimento psíquico motor das crianças e adolescentes. Psicologia e a Retificação subjetiva em saúde. O lugar da Psicologia no hospital. Psicologia e Saúde: prevenção, promoção e aconselhamento em Doenças Sexualmente Transmissíveis. Código de Ética do Psicólogo."
+  },
+  {
+   "codigo": 519,
+   "nome": "Terapeuta Ocupacional",
+   "nivel": "superior",
+   "vagas": 1,
+   "vagasTexto": "01 + CR",
+   "salario": "R$ 6.293,95",
+   "carga": "30h semanais",
+   "taxa": "R$ 100,00",
+   "requisitos": [
+    "Ensino Superior Completo em Terapia Ocupacional e registro no CREFITO/MT.",
+    "Aprovação em concurso público."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 21/02/2027, das 9h15 às 12h15. 40 questões com 4 alternativas."
+    },
+    {
+     "nome": "Prova de títulos",
+     "carater": "classificatório",
+     "detalhe": "Até 10 pontos: 5 de formação e 5 de experiência. Envio de 14 a 16/04/2027."
+    }
+   ],
+   "area": "saude_superior",
+   "profissoes": [
+    "terapia_ocupacional"
+   ],
+   "especificos": "Código de Ética e Deontologia Profissional da Terapia Ocupacional. Sistema Único de Saúde (SUS). Classificação Internacional de Funcionalidade, Incapacidade e Saúde (CIF). Terapia Ocupacional na Atenção à Saúde da Criança. Terapia Ocupacional na Atenção à Saúde do Adulto. Terapia Ocupacional na Atenção à Saúde do Idoso. Terapia Ocupacional em Programas de Saúde Mental. Terapia Ocupacional em Programas de Saúde Coletiva. Terapia Ocupacional em Programas de Saúde Pública. Terapia Ocupacional em Programas de Contextos Hospitalares. Terapia Ocupacional em Programas de Assistência Social. Ocupação e Saúde. Processo Terapêutico Ocupacional. Comunicação em Terapia Ocupacional. Modelos, Métodos e Práticas da Terapia Ocupacional. Prática da Terapia Ocupacional em Cuidado Individual. Prática da Terapia Ocupacional em Cuidado Coletivo. Prática da Terapia Ocupacional em Cuidado ao Usuário SUS. Prática da Terapia Ocupacional em Cuidado dos Familiares e Cuidadores. Prática da Terapia Ocupacional em Diferentes Equipamentos de Saúde. Prática da Terapia Ocupacional em Cuidado em Domicílios. Prática da Terapia Ocupacional em Diferentes Modalidades, Cenários e Contextos. Avaliação e Tratamento em Terapia Ocupacional com Diferentes Condições de Saúde. Avaliação e Tratamento em Terapia Ocupacional das Funções e Estruturas do Corpo. Avaliação e Tratamento em Terapia Ocupacional dos Fatores Ambientais. Avaliação e Tratamento em Terapia Ocupacional dos Fatores Pessoais. Avaliação e Tratamento em Terapia Ocupacional das Atividades e da Participação no Autocuidado, Trabalho e Lazer. Órteses, Adaptações e Tecnologia Assistiva. Prática Baseada em Evidência em Terapia Ocupacional. Raciocínio Clínico ou Profissional em Terapia Ocupacional. História da terapia ocupacional no Brasil e na saúde mental. Reforma psiquiátrica. Políticas Públicas de Saúde Mental. Reabilitação psicossocial. Atenção aos usuários de álcool e outras drogas. Ações em saúde mental. Psicopatologia. Projeto Terapêutico Singular. Desempenho Ocupacional e Saúde Mental."
+  },
+  {
+   "codigo": 601,
+   "nome": "Neuropsicólogo",
+   "nivel": "superior",
+   "vagas": 1,
+   "vagasTexto": "01 + CR",
+   "salario": "R$ 5.157,15",
+   "carga": "30h semanais",
+   "taxa": "R$ 100,00",
+   "requisitos": [
+    "Graduação em Psicologia com especialização em Neuropsicologia reconhecida pelo Conselho Federal de Psicologia.",
+    "Aprovação em concurso público."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 21/02/2027, das 14h45 às 18h45, junto com a discursiva. 40 questões com 4 alternativas."
+    },
+    {
+     "nome": "Prova discursiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Redação de 20 pontos, com mínimo de 50%."
+    },
+    {
+     "nome": "Prova de títulos",
+     "carater": "classificatório",
+     "detalhe": "Até 10 pontos: 5 de formação e 5 de experiência. Envio de 14 a 16/04/2027."
+    }
+   ],
+   "area": "saude_superior",
+   "profissoes": [
+    "psicologia"
+   ],
+   "especificos": "Avaliação psicológica e avaliação neuropsicológica: pontos em comum e particularidades de cada abordagem. Entrevista clínica e técnicas de observação aplicadas ao contexto neuropsicológico. Sinais comportamentais associados a quadros típicos, clínicos e patológicos do sistema nervoso. Fundamentos anatômicos, fisiológicos e funcionais do Sistema Nervoso: organização e funcionamento do sistema nervoso; anatomia neuronal e transmissão de sinais entre neurônios. Processos de excitação e inibição neuronal. Estruturas corticais e subcorticais do encéfalo e suas respectivas funções. Áreas corticais unimodais e heteromodais. Fundamentos neuroanatômicos dos processos cognitivos. Descrição e avaliação das funções neuropsicológicas: percepção sensorial, atenção, memória, linguagem, habilidades visoespaciais e visoconstrutivas, praxias, funções executivas, leitura, escrita e cálculo. Processos de raciocínio e a noção ampliada de inteligência. Articulação e integração entre as diferentes habilidades cognitivas. Processo de avaliação neuropsicológica. Planejamento e condução de programas de assistência, apoio e reabilitação voltados a pacientes e, quando cabível, a grupos específicos de pessoas, em articulação com profissionais de outras áreas. Orientação a familiares, cuidadores e demais membros da equipe multiprofissional sobre o quadro neuropsicológico do paciente e as condutas de manejo indicadas. Iniciativas de caráter preventivo e psicoeducativo no campo da neuropsicologia. Produção de documentos técnicos decorrentes da atuação profissional em Psicologia. A Neuropsicologia enquanto campo de conhecimento interdisciplinar. Principais correntes teóricas da neuropsicologia: a neuropsicologia cognitiva e a neuropsicologia histórico-cultural. O exame neuropsicológico e seus procedimentos. Principais abordagens de avaliação neuropsicológica: os modelos nomotético e ideográfico. Fases do neurodesenvolvimento, da gestação até a velhice. Transtornos relacionados ao neurodesenvolvimento. Quadros psicopatológicos na infância e adolescência, na vida adulta e na velhice. Doenças de caráter neurodegenerativo. Abordagens e modelos de reabilitação e intervenção em neuropsicologia. Interface entre a neuropsicologia e os métodos quantitativos: noções gerais de estatística descritiva e inferencial; evidências de validade dos instrumentos; aplicabilidade clínica, com interpretação de tabelas normativas (por critério ou por norma) e de medidas de classificação, como percentil e escore z. Código de Ética Profissional do Psicólogo, instituído pela Resolução CFP nº 010/2005. Lei Federal nº 4.119/1962, que dispõe sobre os cursos de formação em Psicologia e regulamenta a profissão de Psicólogo."
+  },
+  {
+   "codigo": 602,
+   "nome": "Psicopedagogo",
+   "nivel": "superior",
+   "vagas": 1,
+   "vagasTexto": "01 + CR",
+   "salario": "R$ 6.293,85",
+   "carga": "30h semanais",
+   "taxa": "R$ 100,00",
+   "requisitos": [
+    "Graduação em Psicopedagogia ou nos cursos de Psicologia, Fonoaudiologia, Pedagogia ou outra licenciatura, com especialização em Psicopedagogia Clínica e Institucional, com registro no Conselho Regional de sua área de atuação.",
+    "Aprovação em concurso público."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 21/02/2027, das 14h45 às 18h45, junto com a discursiva. 40 questões com 4 alternativas."
+    },
+    {
+     "nome": "Prova discursiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Redação de 20 pontos, com mínimo de 50%."
+    },
+    {
+     "nome": "Prova de títulos",
+     "carater": "classificatório",
+     "detalhe": "Até 10 pontos: 5 de formação e 5 de experiência. Envio de 14 a 16/04/2027."
+    }
+   ],
+   "area": "educacao",
+   "profissoes": [
+    "gestao_escolar",
+    "professor"
+   ],
+   "especificos": "Fundamentos da Psicopedagogia: Compreensão das teorias da aprendizagem e do desenvolvimento cognitivo, afetivo e social. Conhecimento sobre os principais pensadores e teorias psicopedagógicos, como Piaget, Vygotsky, Wallon e outros. Diagnóstico e Intervenção Psicopedagógico: Técnicas de avaliação psicopedagógico para identificar dificuldades e transtornos de aprendizagem. Métodos de intervenção psicopedagógico para auxiliar na superação das dificuldades de aprendizagem. Desenvolvimento de planos de intervenção individualizados. Psicologia do Desenvolvimento: Estágios do desenvolvimento humano, desde a infância até a adolescência. Impacto das fases do desenvolvimento no processo de aprendizagem. Psicologia Educacional: Aplicação dos conhecimentos da psicologia no contexto educacional. Estratégias para promoção de um ambiente de aprendizagem positivo e inclusivo. Neuropsicologia da Aprendizagem: Funcionamento do cérebro e seus impactos no processo de aprendizagem. Relação entre processos cognitivos e dificuldades de aprendizagem. Inclusão Educacional: Princípios e práticas de educação inclusiva. Adaptação curricular e metodologias para atender alunos com necessidades educacionais especiais. Políticas Educacionais e Legislação: Conhecimento das diretrizes e bases da educação nacional (LDB - Lei Federal nº 9.394/1996). Base Nacional Comum Curricular (BNCC) e sua aplicação prática. Políticas de educação inclusiva e atendimento educacional especializado. Orientação e Aconselhamento Educacional: Técnicas de orientação e aconselhamento para estudantes, pais e professores. Desenvolvimento de programas de orientação educacional e vocacional. Trabalho em Equipe e Interdisciplinaridade: Colaboração com professores, coordenadores, outros especialistas e a comunidade escolar. Participação em reuniões pedagógicas e discussões de casos."
+  }
+ ],
+ "comuns": {
+  "incompleto": {
+   "Língua Portuguesa": "Ortografia: uso de S e Z. Emprego de SS, C, Ç, X, CH, EX, J e G. Divisão silábica: separação e partição de sílabas. Classificação das palavras quanto ao número de sílabas. Acentuação gráfica: princípios básicos (regras), classificação das palavras quanto à posição da sílaba tônica. Classe de palavras (classes gramaticais). Flexões: gênero, número e grau do substantivo e adjetivo. Sinônimos e antônimos. Interpretação de texto [informativo ou literário].",
+   "Matemática": "Operações fundamentais: adição, subtração, multiplicação e divisão. Operações com números naturais. Problemas. Regra de três. Números primos. Transformação em dias, horas, minutos e segundos. Sistema Monetário Brasileiro. Raciocínio lógico: Sequências Lógicas envolvendo números, letras e figuras.",
+   "Conhecimentos Gerais": "Cultura Geral: Fatos Políticos econômicos e sociais do Brasil e do mundo ocorridos nos últimos 05 (cinco) anos, divulgados na mídia nacional e internacional. Humanidades: movimentos artísticos, culturais e sociais do Município, do Estado, do Brasil e do mundo. Conhecimentos Gerais e Atualidades: aspectos geográficos, históricos, físicos, econômicos, sociais, políticos e estatísticos do Município, do Estado, do Brasil e do mundo. Noções de cidadania. Símbolos nacionais, estaduais e municipais. Atualidades nos assuntos relacionados com economia, ecologia, história, política, meio ambiente, justiça, segurança pública, saúde, cultura, educação, religião, qualidade de vida, esportes, turismo, georreferenciamento, inovações tecnológicas e científicas, do Município, do Estado, do Brasil e do mundo. Questões da realidade, econômica, cultural, história, geográfica e socioambiental do Município, do Estado, do Brasil e do mundo. Notícias em Geral: Site da Prefeitura de Novo São Joaquim/MT."
+  },
+  "fundamental": {
+   "Língua Portuguesa": "Compreensão e interpretação de textos. Tipologia e gêneros textuais. Coerência e coesão textual. Formação e significação de palavras. Sinônimos e antônimos. Ordem alfabética. Sílaba: separação e classificação. Ortografia e acentuação. Tipos de frase. Pontuação. Morfologia: emprego e classificação das classes de palavras. Sintaxe: estrutura da oração e do período e termos essenciais e acessórios da oração.",
+   "Matemática": "Operações básicas: adição, subtração, multiplicação e divisão. Potenciação e Radiciação. Operações com números naturais. Expressões Numéricas. Problemas. Regra de três. Números primos. Múltiplos, Divisores, MDC e MMC. Operações Básicas com Polinômios. Equações do 1º grau, Sistemas de Equação do 1º grau. Leitura e identificação de dados apresentados em gráficos de colunas e Tabelas. Frações, Decimais e Dízimas. Regra de três. Transformação em dias, horas, minutos e segundos. Sistema de Medidas. Porcentagem. Sistema de Conjuntos. Sistema Monetário Brasileiro. Raciocínio lógico: Sequências Lógicas envolvendo números, letras e figuras.",
+   "Conhecimentos Gerais": "Cultura Geral: Fatos Políticos econômicos e sociais do Brasil e do mundo ocorridos nos últimos 05 (cinco) anos, divulgados na mídia nacional e internacional. Humanidades: movimentos artísticos, culturais e sociais do Município, do Estado, do Brasil e do mundo. Conhecimentos Gerais e Atualidades: aspectos geográficos, históricos, físicos, econômicos, sociais, políticos e estatísticos do Município, do Estado, do Brasil e do mundo. Noções de cidadania. Símbolos nacionais, estaduais e municipais. Atualidades nos assuntos relacionados com economia, ecologia, história, política, meio ambiente, justiça, segurança pública, saúde, cultura, educação, religião, qualidade de vida, esportes, turismo, georreferenciamento, inovações tecnológicas e científicas, do Município, do Estado, do Brasil e do mundo. Questões da realidade, econômica, cultural, história, geográfica e socioambiental do Município, do Estado, do Brasil e do mundo. Notícias em Geral: Site da Prefeitura de Novo São Joaquim/MT."
+  },
+  "medio": {
+   "Língua Portuguesa": "Compreensão e interpretação de textos. Gêneros e tipos de texto. Significação das palavras. Figuras de Sintaxe. Figuras de Linguagem. Articulação textual: operadores sequenciais, expressões referenciais. Coesão e coerência textual. Identificação, definição, classificação, flexão e emprego das classes de palavras; formação de palavras. Verbos: flexão, conjugação, vozes, correlação entre tempos e modos verbais. Concordância verbal e nominal. Regência verbal e nominal. Crase. Colocação pronominal. Estrutura da oração e do período: aspectos sintáticos e semânticos. Acentuação gráfica. Ortografia. Pontuação. Variação linguística.",
+   "Raciocínio Lógico": "Noções básicas da lógica matemática: proposições, conectivos, equivalência e implicação lógica, argumentos válidos, problemas com tabelas e argumentação. Linguagem dos conjuntos: Notação e representação de conjuntos; Elementos de um conjunto e relação de pertinência; Igualdade de conjuntos; Relação de inclusão; Subconjuntos; Conjunto unitário; Conjunto vazio; Conjuntos das partes; Formas e representações de conjuntos; Conjunto finito e infinito; Conjunto universo; Operações com conjuntos; União. Operações de adição, subtração, multiplicação, divisão, potenciação e radiciação. Números decimais. Valor absoluto. Propriedades no conjunto dos números naturais. Decomposição de um número natural em fatores primos. Múltiplos e divisores, máximo divisor comum e mínimo múltiplo comum de dois números naturais. Verdades e Mentiras: resolução de problemas. Sequências (com números, com figuras, de palavras). Análise combinatória e probabilidade. Problemas envolvendo raciocínio lógico.",
+   "Noções de Informática": "Sistema Operacional Windows 10: conceitos básicos do Windows; uso de janelas, menus, barra de tarefas e área de trabalho; gerenciamento de arquivos e pastas: localização, criação, cópia, movimentação e exclusão; compartilhamento de arquivos e utilização da área de transferência; configurações essenciais: resolução de tela, cores, fontes e impressoras; Windows Explorer; noções de Internet e Intranet; utilização de ferramentas, aplicativos e navegadores; recursos de pesquisa e busca; princípios de Inteligência Artificial aplicados a softwares e ferramentas de produtividade; assistentes virtuais e automação de tarefas. Microsoft 365 - Word, Excel, PowerPoint, Teams e Outlook: elaboração e edição de documentos, planilhas e apresentações; formatação e organização de conteúdos; colaboração e comunicação em equipe; integração entre aplicativos; uso de recursos inteligentes e automáticos. Segurança da Informação: cuidados com a proteção de dados; noções de vírus, malwares e golpes digitais; boas práticas para senhas e informações sensíveis; políticas de backup e recuperação de dados; ética digital; segurança em nuvem; ferramentas e usos de Inteligência Artificial. Noções de Sistemas de Backup: Tipos de backup. Planos de contingência. Meios de armazenamento para backups. Noções de rede de computadores: conceitos e serviços relacionados à Internet, tecnologias e protocolos da internet, ferramentas, aplicativos e procedimentos associados à internet/intranet. Noções de Hardware e Software: Fundamentos de computação: Conceitos de hardware e software. Organização e arquitetura de computadores. Componentes de um computador (hardware e software).",
+   "Legislação Municipal": "Lei Orgânica do Município de Novo São Joaquim/MT. Lei Municipal nº 456/2007. Lei Municipal nº 1.057/2026.",
+   "Conhecimentos Gerais": "Cultura Geral: Fatos Políticos econômicos e sociais do Brasil e do mundo ocorridos nos últimos 05 (cinco) anos, divulgados na mídia nacional e internacional. Humanidades: movimentos artísticos, culturais e sociais do Município, do Estado, do Brasil e do mundo. Conhecimentos Gerais e Atualidades: aspectos geográficos, históricos, físicos, econômicos, sociais, políticos e estatísticos do Município, do Estado, do Brasil e do mundo. Noções de cidadania. Símbolos nacionais, estaduais e municipais. Atualidades nos assuntos relacionados com economia, ecologia, história, política, meio ambiente, justiça, segurança pública, saúde, cultura, educação, religião, qualidade de vida, esportes, turismo, georreferenciamento, inovações tecnológicas e científicas, do Município, do Estado, do Brasil e do mundo. Questões da realidade, econômica, cultural, história, geográfica e socioambiental do Município, do Estado, do Brasil e do mundo. Notícias em Geral: Site da Prefeitura de Novo São Joaquim/MT."
+  },
+  "tecnico": {
+   "Língua Portuguesa": "Compreensão e interpretação de textos. Gêneros e tipos de texto. Significação das palavras. Figuras de Sintaxe. Figuras de Linguagem. Articulação textual: operadores sequenciais, expressões referenciais. Coesão e coerência textual. Identificação, definição, classificação, flexão e emprego das classes de palavras; formação de palavras. Verbos: flexão, conjugação, vozes, correlação entre tempos e modos verbais. Concordância verbal e nominal. Regência verbal e nominal. Crase. Colocação pronominal. Estrutura da oração e do período: aspectos sintáticos e semânticos. Acentuação gráfica. Ortografia. Pontuação. Variação linguística.",
+   "Raciocínio Lógico": "Noções básicas da lógica matemática: proposições, conectivos, equivalência e implicação lógica, argumentos válidos, problemas com tabelas e argumentação. Linguagem dos conjuntos: Notação e representação de conjuntos; Elementos de um conjunto e relação de pertinência; Igualdade de conjuntos; Relação de inclusão; Subconjuntos; Conjunto unitário; Conjunto vazio; Conjuntos das partes; Formas e representações de conjuntos; Conjunto finito e infinito; Conjunto universo; Operações com conjuntos; União. Operações de adição, subtração, multiplicação, divisão, potenciação e radiciação. Números decimais. Valor absoluto. Propriedades no conjunto dos números naturais. Decomposição de um número natural em fatores primos. Múltiplos e divisores, máximo divisor comum e mínimo múltiplo comum de dois números naturais. Verdades e Mentiras: resolução de problemas. Sequências (com números, com figuras, de palavras). Análise combinatória e probabilidade. Problemas envolvendo raciocínio lógico.",
+   "Noções de Informática": "Sistema Operacional Windows 10: conceitos básicos do Windows; uso de janelas, menus, barra de tarefas e área de trabalho; gerenciamento de arquivos e pastas: localização, criação, cópia, movimentação e exclusão; compartilhamento de arquivos e utilização da área de transferência; configurações essenciais: resolução de tela, cores, fontes e impressoras; Windows Explorer; noções de Internet e Intranet; utilização de ferramentas, aplicativos e navegadores; recursos de pesquisa e busca; princípios de Inteligência Artificial aplicados a softwares e ferramentas de produtividade; assistentes virtuais e automação de tarefas. Microsoft 365 - Word, Excel, PowerPoint, Teams e Outlook: elaboração e edição de documentos, planilhas e apresentações; formatação e organização de conteúdos; colaboração e comunicação em equipe; integração entre aplicativos; uso de recursos inteligentes e automáticos. Segurança da Informação: cuidados com a proteção de dados; noções de vírus, malwares e golpes digitais; boas práticas para senhas e informações sensíveis; políticas de backup e recuperação de dados; ética digital; segurança em nuvem; ferramentas e usos de Inteligência Artificial. Noções de Sistemas de Backup: Tipos de backup. Planos de contingência. Meios de armazenamento para backups. Noções de rede de computadores: conceitos e serviços relacionados à Internet, tecnologias e protocolos da internet, ferramentas, aplicativos e procedimentos associados à internet/intranet. Noções de Hardware e Software: Fundamentos de computação: Conceitos de hardware e software. Organização e arquitetura de computadores. Componentes de um computador (hardware e software).",
+   "Legislação Municipal": "Lei Orgânica do Município de Novo São Joaquim/MT. Lei Municipal nº 456/2007. Lei Municipal nº 1.057/2026.",
+   "Conhecimentos Gerais": "Cultura Geral: Fatos Políticos econômicos e sociais do Brasil e do mundo ocorridos nos últimos 05 (cinco) anos, divulgados na mídia nacional e internacional. Humanidades: movimentos artísticos, culturais e sociais do Município, do Estado, do Brasil e do mundo. Conhecimentos Gerais e Atualidades: aspectos geográficos, históricos, físicos, econômicos, sociais, políticos e estatísticos do Município, do Estado, do Brasil e do mundo. Noções de cidadania. Símbolos nacionais, estaduais e municipais. Atualidades nos assuntos relacionados com economia, ecologia, história, política, meio ambiente, justiça, segurança pública, saúde, cultura, educação, religião, qualidade de vida, esportes, turismo, georreferenciamento, inovações tecnológicas e científicas, do Município, do Estado, do Brasil e do mundo. Questões da realidade, econômica, cultural, história, geográfica e socioambiental do Município, do Estado, do Brasil e do mundo. Notícias em Geral: Site da Prefeitura de Novo São Joaquim/MT."
+  },
+  "superior": {
+   "Língua Portuguesa": "Compreensão e interpretação de textos. Gêneros e tipos de textos. Variação linguística: diversidade de usos da língua. Discursos direto, indireto e indireto livre. Coerência e coesão textuais. Estratégias argumentativas. Processos de formação de palavras. Classes de palavras: identificação, flexão e emprego de substantivos, adjetivos, pronomes, verbos, advérbios, preposições e conjunções. Verbo: flexão, conjugação, correlação dos modos e tempos verbais, vozes. Estrutura da oração e do período: aspectos sintáticos e semânticos. Concordância verbal e nominal. Regência verbal e nominal. Uso dos pronomes relativos. Colocação dos pronomes pessoais oblíquos átonos. Emprego do sinal indicativo da crase. Usos da pontuação. Ortografia oficial. Acentuação gráfica.",
+   "Raciocínio Lógico": "Noções básicas da lógica matemática: proposições, conectivos, equivalência e implicação lógica, argumentos válidos, problemas com tabelas e argumentação. Linguagem dos conjuntos: Notação e representação de conjuntos; Elementos de um conjunto e relação de pertinência; Igualdade de conjuntos; Relação de inclusão; Subconjuntos; Conjunto unitário; Conjunto vazio; Conjuntos das partes; Formas e representações de conjuntos; Conjunto finito e infinito; Conjunto universo; Operações com conjuntos; União. Operações de adição, subtração, multiplicação, divisão, potenciação e radiciação. Números decimais. Valor absoluto. Propriedades no conjunto dos números naturais. Decomposição de um número natural em fatores primos. Múltiplos e divisores, máximo divisor comum e mínimo múltiplo comum de dois números naturais. Verdades e Mentiras: resolução de problemas. Sequências (com números, com figuras, de palavras). Análise combinatória e probabilidade. Problemas envolvendo raciocínio lógico.",
+   "Noções de Informática": "Sistema Operacional Windows 10: conceitos básicos do Windows; uso de janelas, menus, barra de tarefas e área de trabalho; gerenciamento de arquivos e pastas: localização, criação, cópia, movimentação e exclusão; compartilhamento de arquivos e utilização da área de transferência; configurações essenciais: resolução de tela, cores, fontes e impressoras; Windows Explorer; noções de Internet e Intranet; utilização de ferramentas, aplicativos e navegadores; recursos de pesquisa e busca; princípios de Inteligência Artificial aplicados a softwares e ferramentas de produtividade; assistentes virtuais e automação de tarefas. Microsoft 365 - Word, Excel, PowerPoint, Teams e Outlook: elaboração e edição de documentos, planilhas e apresentações; formatação e organização de conteúdos; colaboração e comunicação em equipe; integração entre aplicativos; uso de recursos inteligentes e automáticos. Segurança da Informação: cuidados com a proteção de dados; noções de vírus, malwares e golpes digitais; boas práticas para senhas e informações sensíveis; políticas de backup e recuperação de dados; ética digital; segurança em nuvem; ferramentas e usos de Inteligência Artificial. Noções de Sistemas de Backup: Tipos de backup. Planos de contingência. Meios de armazenamento para backups. Noções de rede de computadores: conceitos e serviços relacionados à Internet, tecnologias e protocolos da internet, ferramentas, aplicativos e procedimentos associados à internet/intranet. Noções de Hardware e Software: Fundamentos de computação: Conceitos de hardware e software. Organização e arquitetura de computadores. Componentes de um computador (hardware e software).",
+   "Legislação Municipal": "Lei Orgânica do Município de Novo São Joaquim/MT. Lei Municipal nº 456/2007. Lei Municipal nº 1.057/2026.",
+   "Conhecimentos Gerais": "Cultura Geral: Fatos Políticos econômicos e sociais do Brasil e do mundo ocorridos nos últimos 05 (cinco) anos, divulgados na mídia nacional e internacional. Humanidades: movimentos artísticos, culturais e sociais do Município, do Estado, do Brasil e do mundo. Conhecimentos Gerais e Atualidades: aspectos geográficos, históricos, físicos, econômicos, sociais, políticos e estatísticos do Município, do Estado, do Brasil e do mundo. Noções de cidadania. Símbolos nacionais, estaduais e municipais. Atualidades nos assuntos relacionados com economia, ecologia, história, política, meio ambiente, justiça, segurança pública, saúde, cultura, educação, religião, qualidade de vida, esportes, turismo, georreferenciamento, inovações tecnológicas e científicas, do Município, do Estado, do Brasil e do mundo. Questões da realidade, econômica, cultural, história, geográfica e socioambiental do Município, do Estado, do Brasil e do mundo. Notícias em Geral: Site da Prefeitura de Novo São Joaquim/MT."
+  }
+ }
+}

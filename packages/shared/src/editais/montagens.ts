@@ -98,6 +98,13 @@ import { MONTAGEM_PARAGUACU_2026 } from './paraguacu2026/montagem.js';
 import { MONTAGEM_UNIAO_2026 } from './uniao2026/montagem.js';
 import { MONTAGEM_NOVA_MAMORE_2026 } from './novaMamore2026/montagem.js';
 import { MONTAGEM_PERIQUITO_2026 } from './periquito2026/montagem.js';
+import { MONTAGEM_JANDIRA_2026 } from './jandira2026/montagem.js';
+import { MONTAGEM_JANDIRA_MEDIO_2026 } from './jandiraMedio2026/montagem.js';
+import { MONTAGEM_NOVO_SAO_JOAQUIM_2026 } from './novoSaoJoaquim2026/montagem.js';
+import { MONTAGEM_SANTA_RITA_DE_JACUTINGA_2026 } from './santaRitaDeJacutinga2026/montagem.js';
+import { MONTAGEM_AGUA_BOA_2026 } from './aguaBoa2026/montagem.js';
+import { MONTAGEM_ITUETA_2026 } from './itueta2026/montagem.js';
+import { MONTAGEM_CAPARAO_2026 } from './caparao2026/montagem.js';
 
 export type { CargoDaMontagem, MontagemConcurso } from './montagem.js';
 
@@ -197,4 +204,11 @@ export const MONTAGENS: readonly MontagemConcurso[] = [
   MONTAGEM_UNIAO_2026,
   MONTAGEM_NOVA_MAMORE_2026,
   MONTAGEM_PERIQUITO_2026,
+  MONTAGEM_JANDIRA_2026,
+  MONTAGEM_JANDIRA_MEDIO_2026,
+  MONTAGEM_NOVO_SAO_JOAQUIM_2026,
+  MONTAGEM_SANTA_RITA_DE_JACUTINGA_2026,
+  MONTAGEM_AGUA_BOA_2026,
+  MONTAGEM_ITUETA_2026,
+  MONTAGEM_CAPARAO_2026,
 ];

@@ -101,6 +101,13 @@ import { PACOTE_PARAGUACU_2026 } from './paraguacu2026/pacote.js';
 import { PACOTE_UNIAO_2026 } from './uniao2026/pacote.js';
 import { PACOTE_NOVA_MAMORE_2026 } from './novaMamore2026/pacote.js';
 import { PACOTE_PERIQUITO_2026 } from './periquito2026/pacote.js';
+import { PACOTE_JANDIRA_2026 } from './jandira2026/pacote.js';
+import { PACOTE_JANDIRA_MEDIO_2026 } from './jandiraMedio2026/pacote.js';
+import { PACOTE_NOVO_SAO_JOAQUIM_2026 } from './novoSaoJoaquim2026/pacote.js';
+import { PACOTE_SANTA_RITA_DE_JACUTINGA_2026 } from './santaRitaDeJacutinga2026/pacote.js';
+import { PACOTE_AGUA_BOA_2026 } from './aguaBoa2026/pacote.js';
+import { PACOTE_ITUETA_2026 } from './itueta2026/pacote.js';
+import { PACOTE_CAPARAO_2026 } from './caparao2026/pacote.js';
 
 export * from './biblioteca.js';
 export * from './pacote.js';
@@ -204,6 +211,13 @@ export const EDITAIS: readonly PacoteEdital[] = [
   PACOTE_UNIAO_2026,
   PACOTE_NOVA_MAMORE_2026,
   PACOTE_PERIQUITO_2026,
+  PACOTE_JANDIRA_2026,
+  PACOTE_JANDIRA_MEDIO_2026,
+  PACOTE_NOVO_SAO_JOAQUIM_2026,
+  PACOTE_SANTA_RITA_DE_JACUTINGA_2026,
+  PACOTE_AGUA_BOA_2026,
+  PACOTE_ITUETA_2026,
+  PACOTE_CAPARAO_2026,
 ].map(comBiblioteca);
 
 /** Pacote do concurso pelo `concursos.slug` (null = concurso ainda sem pacote). */

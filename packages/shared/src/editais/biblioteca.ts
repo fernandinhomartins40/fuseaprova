@@ -375,6 +375,13 @@ export const CONCURSOS_COM_BIBLIOTECA: ReadonlySet<string> = new Set([
   'uniao-pi-2026',
   'nova-mamore-ro-2026',
   'periquito-mg-2026',
+  'jandira-sp-2026',
+  'jandira-sp-2026-medio',
+  'novo-sao-joaquim-mt-2026',
+  'santa-rita-de-jacutinga-mg-2026',
+  'agua-boa-mg-2026',
+  'itueta-mg-2026',
+  'caparao-mg-2026',
 ]);
 
 /** O pacote com os assuntos da biblioteca das profissões dos seus cargos (a regra do pacote vence). */

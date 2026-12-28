@@ -50,6 +50,22 @@ const NO_BANCO = [
   'Igeduc',
   'IBDO',
   'Copese-UFPI',
+  // 28/12/2026: compradas na Quest
+  'Vunesp',
+  'FGV',
+  'Avança SP',
+  'FACET',
+  'Instituto Mais',
+  'IBED',
+  'Legatus',
+  'IDEAP',
+  'INDEC',
+  'FCPC',
+  'Auctor',
+  'OM Consultoria',
+  'APTA',
+  'ESDN',
+  'Aplicativa',
 ].map(chaveBanca);
 
 describe('bancas dos pacotes de edital', () => {
