@@ -136,6 +136,72 @@ As datas e bancas vêm das notícias do PCI Concursos e de buscas, lidas em 16/1
 
 Fora da lista: Sorriso-MT e Paraí-RS (seletivos da própria prefeitura), Luziânia-GO (inscrições até 18/12).
 
+### Levantamento de 28/12/2026 (fontes: notícias; conferir no edital antes de anunciar)
+
+Ainda não montados. Nas colunas de questões: as da banca que já temos e as que a Quest API oferece. 49 abertos e 10 previstos.
+
+| Concurso | Banca | Vagas | Inscrições | Prova | Nossas / Quest | Situação |
+|---|---|---|---|---|---|---|
+| 🔎 [Extremoz-RN, Prefeitura](https://www.pciconcursos.com.br/noticias/prefeitura-de-extremoz-rn-abre-concurso-publico-com-474-vagas-de-nivel-superior) | Instituto Seleção | 474 | 10/12 a 08/01 | 28/02/2027 | 0 / 0 | Banca não existe na Quest |
+| 🔎 [29 municípios (SimPIAUÍ)-PI, Prefeituras](https://www.pciconcursos.com.br/noticias/simpiaui-pi-divulga-concursos-publicos-com-1883-vagas-em-29-municipios) | COPESE-UFPI | 1883 | 06/01 a 30/01 | 25/04/2027 | 1721 / 1721 | Pouco (Quest não acrescenta) |
+| 🔎 [Custódia-PE, Prefeitura](https://www.pciconcursos.com.br/noticias/prefeitura-de-custodia-pe-prorroga-inscricoes-de-concurso-publico) | IGEDUC | 384 | até 08/01 | 24/01/2027 | 49300 / 49300 | Já temos |
+| 🔎 [Novo São Joaquim-MT, Prefeitura](https://www.pciconcursos.com.br/noticias/prefeitura-de-novo-sao-joaquim-mt-abre-concurso-com-salarios-de-ate-11979) | IBGP | 266 | 02/12 a 04/01 | 21/02/2027 | 5953 / 5260 | Já temos |
+| 🔎 [Campo do Meio-MG, Prefeitura](https://www.pciconcursos.com.br/noticias/prefeitura-de-campo-do-meio-mg-abre-concurso-publico-com-226-vagas) | IMAM | 226 | 23/02 a 23/03 | 24/04/2027 | 0 / 16 | Pouco: só 16 na Quest (96 créditos) |
+| 🔎 [Angra dos Reis-RJ, Prefeitura (guarda, com TAF)](https://www.pciconcursos.com.br/noticias/prefeitura-de-angra-dos-reis-rj-prorroga-concurso-para-guarda-civil-municipal-com-450-vagas-totalizadas) | IDIB | 200 | 18/11 a 05/01 | 31/01/2027 | 5963 / 5963 | Já temos |
+| 🔎 [Sena Madureira-AC, Prefeitura, Educação (processo seletivo)](https://www.pciconcursos.com.br/noticias/prefeitura-de-sena-madureira-ac-abre-selecao-com-532-vagas-para-a-area-da-educacao) | IDIB | 532 | 15/12 a 13/01 | 14/02/2027 | 5963 / 5963 | Já temos |
+| 🔎 [Serrinha-BA, Prefeitura](https://www.pciconcursos.com.br/noticias/prefeitura-de-serrinha-ba-abre-concurso-publico-com-180-vagas-imediatas) | IPGE | 180 | 11/01 a 28/02 | 21/03/2027 | 0 / 0 | Banca não existe na Quest |
+| 🔎 [Patis-MG, Prefeitura](https://www.pciconcursos.com.br/noticias/prefeitura-de-patis-mg-abre-concurso-com-salarios-de-ate-13500) | COTEC | 155 | 18/12 a 15/01 | 31/01/2027 | 14909 / 14675 | Já temos |
+| 🔎 [Tacuru-MS, Prefeitura](https://www.pciconcursos.com.br/noticias/prefeitura-de-tacuru-ms-prorroga-concurso-publico-com-151-vagas-e-cadastro-reserva) | Instituto Império | 151 | até 10/01 | — | 0 / 0 | Banca não existe na Quest |
+| 🔎 [Canapi-AL, Prefeitura](https://www.pciconcursos.com.br/noticias/prefeitura-de-canapi-al-abre-concurso-publico-com-134-vagas-e-salarios-de-ate-3493) | IPGE | 134 | 11/12 a 11/01 | 07/03/2027 | 0 / 0 | Banca não existe na Quest |
+| 🔎 [Jurema-PE, Prefeitura](https://www.pciconcursos.com.br/noticias/prefeitura-de-jurema-pe-abre-concurso-publico-com-113-vagas-em-diversos-cargos) | FACET | 113 | 07/12 a 08/01 | 14/02/2027 | 0 / 6969 | Falta comprar 41.814 créditos |
+| 🔎 [São Julião-PI, Prefeitura](https://www.pciconcursos.com.br/noticias/prefeitura-de-sao-juliao-pi-retoma-concurso-publico-com-110-vagas-efetivas) | IBED | 110 | 22/12 a 22/01 | 14/03/2027 | 0 / 3872 | Falta comprar 23.232 créditos |
+| 🔎 [Guaraí-TO, Prefeitura](https://www.pciconcursos.com.br/noticias/prefeitura-de-guarai-to-abre-concurso-com-104-vagas-para-professores-de-nivel-superior) | CONSEP | 104 | 16/12 a 08/01 | 31/01/2027 | 0 / 62 | Pouco: só 62 na Quest (372 créditos) |
+| 🔎 [Passa-Quatro-MG, Prefeitura](https://www.pciconcursos.com.br/noticias/prefeitura-de-passa-quatro-mg-abre-concurso-publico-com-101-vagas-e-salarios-de-ate-16524) | AB Concursos | 101 | 04/02 a 08/03 | 11/04/2027 | 0 / 0 | Banca não existe na Quest |
+| 🔎 [Elesbão Veloso-PI, Prefeitura](https://www.pciconcursos.com.br/noticias/prefeitura-de-elesbao-veloso-pi-abre-concurso-publico-com-91-vagas-e-cadastro-reserva) | Legatus | 91 | 07/12 a 11/01 | 21/02/2027 | 0 / 3443 | Falta comprar 20.658 créditos |
+| 🔎 [Água Boa-MG, Prefeitura](https://www.pciconcursos.com.br/noticias/prefeitura-de-agua-boa-mg-abre-concurso-publico-com-salarios-de-ate-13945) | IBGP | 91 | 11/01 a 11/02 | 21/03/2027 | 5953 / 5260 | Já temos |
+| 🔎 [Nova Ponte-MG, Prefeitura](https://www.pciconcursos.com.br/noticias/prefeitura-de-nova-ponte-mg-abre-concurso-publico-para-docentes) | APTA | 89 | 18/01 a 21/02 | 21/03/2027 | 0 / 326 | Falta comprar 1.956 créditos |
+| 🔎 [Caparaó-MG, Prefeitura](https://www.pciconcursos.com.br/noticias/prefeitura-de-caparao-mg-abre-concurso-publico-com-87-vagas-e-salarios-de-ate-5692) | IBGP | 87 | 22/02 a 23/03 | 25/04/2027 | 5953 / 5260 | Já temos |
+| 🔎 [Luislândia-MG, Prefeitura](https://www.pciconcursos.com.br/noticias/prefeitura-de-luislandia-mg-abre-concurso-publico-com-vagas-em-diversas-areas) | COTEC | 87 | 10/12 a 06/01 | 31/01/2027 | 14909 / 14675 | Já temos |
+| 🔎 [Hulha Negra-RS, Prefeitura e Câmara](https://www.pciconcursos.com.br/noticias/prefeitura-e-camara-de-hulha-negra-rs-abrem-concursos-com-81-vagas-e-salarios-de-ate-10-mil) | FUNDATEC | 81 | 22/12 a 01/02 | 28/02/2027 | 41197 / 109371 | Já temos |
+| 🔎 [Itueta-MG, Prefeitura](https://www.pciconcursos.com.br/noticias/prefeitura-de-itueta-mg-abre-concurso-publico-para-diversos-cargos) | IBGP | 79 | 25/01 a 25/02 | 28/03/2027 | 5953 / 5260 | Já temos |
+| 🔎 [Inaciolândia-GO, Prefeitura e Câmara](https://www.pciconcursos.com.br/noticias/prefeitura-de-inaciolandia-go-abre-vagas-para-agente-comunitario-de-saude-com-salarios-de-3242) | IETEC | 74 | até 15/01 | 21/02/2027 | 0 / 0 | Banca não existe na Quest |
+| 🔎 [Quiterianópolis-CE, Prefeitura](https://www.pciconcursos.com.br/noticias/prefeitura-de-quiterianopolis-ce-abre-concurso-publico-para-diversos-cargos) | Universidade Patativa | 67 | 11/12 a 10/01 | 21/02/2027 | 0 / 0 | Banca não existe na Quest |
+| 🔎 [Jaquirana-RS, Prefeitura](https://www.pciconcursos.com.br/noticias/prefeitura-de-jaquirana-rs-abre-concurso-com-66-vagas-e-salarios-de-ate-11023) | Legalle | 66 | 17/12 a 10/01 | 31/01/2027 | 24361 / 20472 | Já temos |
+| 🔎 [São José do Divino-MG, Prefeitura](https://www.pciconcursos.com.br/noticias/prefeitura-de-sao-jose-do-divino-mg-abre-concurso-publico-para-diversos-cargos) | IDEAP | 64 | 11/01 a 10/02 | 14/03/2027 | 0 / 791 | Falta comprar 4.746 créditos |
+| 🔎 [Santa Rita de Jacutinga-MG, Prefeitura](https://www.pciconcursos.com.br/noticias/prefeitura-de-santa-rita-de-jacutinga-mg-abre-concurso-publico-com-63-vagas-e-salarios-de-ate-10207) | IBGP | 63 | 22/12 a 20/01 | 14/02/2027 | 5953 / 5260 | Já temos |
+| 🔎 [Aracati-CE, Prefeitura](https://www.pciconcursos.com.br/noticias/prefeitura-de-aracati-ce-abre-concursos-para-agente-comunitario-de-saude-e-interprete-de-libras) | FCPC | 60 | 24/11 a 07/01 | 28/02/2027 | 0 / 433 | Falta comprar 2.598 créditos |
+| 🔎 [Landri Sales-PI, Prefeitura](https://www.pciconcursos.com.br/noticias/prefeitura-de-landri-sales-pi-retifica-concurso-com-54-vagas-para-a-educacao) | Instituto Vicente Nelson | 54 | 21/12 a 10/01 | 24/01/2027 | 0 / 0 | Banca não existe na Quest |
+| 🔎 [Rio Claro-SP, Prefeitura](https://www.pciconcursos.com.br/noticias/prefeitura-de-rio-claro-sp-abre-concurso-com-47-vagas-na-area-da-educacao) | Vunesp | 47 | 10/12 a 14/01 | 07/03/2027 | 0 / 101917 | Falta comprar 60.000 créditos |
+| 🔎 [Gastão Vidigal-SP, Prefeitura](https://www.pciconcursos.com.br/noticias/prefeitura-de-gastao-vidigal-sp-abre-concurso-com-salarios-de-ate-12764) | Aplicativa | 45 | 12/01 a 19/01 | 31/01/2027 | 0 / 273 | Falta comprar 1.638 créditos |
+| 🔎 [Santana dos Montes-MG, Prefeitura](https://www.pciconcursos.com.br/noticias/prefeitura-de-santana-dos-montes-mg-abre-concurso-publico-com-salarios-de-ate-20418) | Elo Assessoria | 43 | 23/12 a 21/01 | 21/02/2027 | 0 / 0 | Banca não existe na Quest |
+| 🔎 [Tatuí-SP, Prefeitura](https://www.pciconcursos.com.br/noticias/prefeitura-de-tatui-sp-abre-concurso-publico-com-40-vagas-e-salarios-de-ate-18960) | OM | 40 | 18/01 a 15/02 | 04/04/2027 | 0 / 384 | Falta comprar 2.304 créditos |
+| 🔎 [Coxilha-RS, Prefeitura](https://www.pciconcursos.com.br/noticias/prefeitura-de-coxilha-rs-abre-concurso-publico-com-salarios-de-ate-6491) | FUNDATEC | 39 | 22/12 a 18/01 | — | 41197 / 109371 | Já temos |
+| 🔎 [Santa Bárbara do Tugúrio-MG, Prefeitura](https://www.pciconcursos.com.br/noticias/prefeitura-de-santa-barbara-do-tugurio-mg-abre-concurso-com-38-vagas-e-salarios-de-ate-10059) | Auctor | 38 | 22/02 a 23/03 | 25/04/2027 | 0 / 414 | Falta comprar 2.484 créditos |
+| 🔎 [Sorocaba-SP, Prefeitura](https://www.pciconcursos.com.br/noticias/prefeitura-de-sorocaba-sp-abre-concurso-com-37-vagas-e-salarios-de-ate-9842) | FCC | 37 | 06/01 a 12/02 | 04/04/2027 | 12284 / 6352 | Já temos |
+| 🔎 [Angical do Piauí-PI, Prefeitura](https://www.pciconcursos.com.br/noticias/prefeitura-de-angical-do-piaui-pi-abre-concurso-publico-com-31-vagas) | Legatus | 31 | 07/12 a 08/01 | 14/02/2027 | 0 / 3443 | Falta comprar 20.658 créditos |
+| 🔎 [São Roque-SP, Prefeitura (Guarda Civil)](https://www.pciconcursos.com.br/noticias/prefeitura-de-sao-roque-sp-prorroga-inscricoes-de-concurso-publico-para-guarda-civil-municipal) | ABCP | 30 | 10/12 a 11/01 | 24/01/2027 | 1207 / 1157 | Pouco (Quest não acrescenta) |
+| 🔎 [Capela do Alto-SP, Prefeitura](https://www.pciconcursos.com.br/noticias/prefeitura-de-capela-do-alto-sp-abre-concurso-com-salario-de-3242-para-agentes-de-saude) | CONSULPAM | 24 | 18/12 a 08/01 | 21/02/2027 | 17888 / 12955 | Já temos |
+| 🔎 [Taboão da Serra-SP, Câmara](https://www.pciconcursos.com.br/noticias/camara-de-taboao-da-serra-sp-abre-concurso-publico-com-salarios-de-ate-10882) | Avança SP | 21 | 11/12 a 11/01 | 28/02/2027 | 0 / 71538 | Falta comprar 48.000 créditos |
+| 🔎 [Monte Mor-SP, Prefeitura (guarda)](https://www.pciconcursos.com.br/noticias/prefeitura-de-monte-mor-sp-abre-concurso-com-20-vagas-para-guarda-civil-municipal) | IGECS | 20 | 02/12 a 25/01 | 21/02/2027 | 269 / 269 | Pouco (Quest não acrescenta) |
+| 🔎 [Franca-SP, Prefeitura (4 editais, cadastro)](https://www.pciconcursos.com.br/noticias/prefeitura-de-franca-sp-abre-concursos-publicos-para-cadastro-reserva-em-diversas-areas) | IBAM | — | 18/12 a 18/01 | 28/02/2027 | 9043 / 8774 | Já temos |
+| 🔎 [Petrolina-PE, Câmara](https://www.pciconcursos.com.br/noticias/camara-de-petrolina-pe-abre-concurso-com-17-vagas-e-salarios-de-ate-8561) | IDECAN | 17 | até 11/01 | 14/03/2027 | 6776 / 6776 | Já temos |
+| 🔎 [Morrinhos-CE, Câmara](https://www.pciconcursos.com.br/noticias/camara-de-morrinhos-ce-abre-concurso-publico-com-16-vagas-e-salarios-de-ate-3900) | SERCTAM | 16 | 28/12 a 08/01 | — | 0 / 0 | Banca não existe na Quest |
+| 🔎 [Bauru-SP, Prefeitura (médicos)](https://www.pciconcursos.com.br/noticias/prefeitura-de-bauru-sp-abre-15-concursos-publicos-para-diversas-areas) | — | 15 | 25/01 a 04/02 | — | 0 / 0 | Sem banca definida |
+| 🔎 [Santana de Parnaíba-SP, Prefeitura](https://www.pciconcursos.com.br/noticias/prefeitura-de-santana-de-parnaiba-sp-abre-concurso-para-medicos-com-14-vagas-e-cadastro-reserva) | Instituto Mais | 14 | 17/12 a 14/01 | 31/01/2027 | 0 / 4888 | Falta comprar 29.328 créditos |
+| 🔎 [São Miguel Arcanjo-SP, Prefeitura](https://www.pciconcursos.com.br/noticias/prefeitura-de-sao-miguel-arcanjo-sp-abre-concurso-publico-com-14-vagas-e-cadastro-reserva) | Avança SP | 14 | 23/12 a 25/01 | 28/02/2027 | 0 / 71538 | Falta comprar 48.000 créditos |
+| 🔎 [Aparecida-SP, Prefeitura](https://www.pciconcursos.com.br/noticias/prefeitura-de-aparecida-sp-retifica-concurso-publico-com-13-vagas-e-salarios-de-ate-7607) | Avança SP | 13 | 16/12 a 18/01 | 28/02/2027 | 0 / 71538 | Falta comprar 48.000 créditos |
+| 🔎 [Jaboticabal-SP, Prefeitura](https://www.pciconcursos.com.br/noticias/prefeitura-de-jaboticabal-sp-abre-concurso-com-salarios-de-ate-8513-na-educacao) | INDEC | 14 | 01/12 a 07/01 | 21/02/2027 | 0 / 496 | Falta comprar 2.976 créditos |
+| 🔎 [Teresópolis-RJ, Prefeitura (concurso efetivo)](https://folha.qconcursos.com/n/concurso-teresopolis-rj-2026-banca-contratada) (previsto) | Instituto Seleção | — | — | — | 0 / 0 | Banca não existe na Quest |
+| 🔎 Guaraci-SP, Prefeitura (previsto) | Avança SP | — | — | — | 0 / 71538 | Falta comprar 48.000 créditos |
+| 🔎 [Ubatuba-SP, Prefeitura](https://cursosdoportal.com.br/noticias/concurso-ubatuba-sp-banca-definida-para-novo-edital-oportunidades-devem-abranger-diversas-areas) (previsto) | Avança SP | — | — | — | 0 / 71538 | Falta comprar 48.000 créditos |
+| 🔎 [Porto Belo-SC, Prefeitura (concurso efetivo)](https://www.novaconcursos.com.br/portal/noticias/concurso-de-porto-belo-sc-furb-banca/) (previsto) | FURB | 90 | — | — | 69862 / 62962 | Já temos |
+| 🔎 [Giruá-RS, Prefeitura](https://concursos.estrategia.com/portal/concurso-prefeitura-girua/) (previsto) | Objetiva | — | — | — | 63871 / 71458 | Já temos |
+| 🔎 [Goiânia-GO, Guarda Municipal](https://folha.qconcursos.com/n/concurso-guarda-de-goiania-go-edital-em-janeiro-2027) (previsto) | — | — | — | — | 0 / 0 | Sem banca definida |
+| 🔎 [Porto Alegre-RS, Câmara](https://ceisc.com.br/blog/post/fundacao-carlos-chagas-sera-banca-de-novo-edital-para-camara-municipal-de-porto-alegre?category=undefined) (previsto) | FCC | — | — | — | 12284 / 6352 | Já temos |
+| 🔎 [Belo Horizonte-MG, Prefeitura](https://concursos.estrategia.com/portal/concurso-prefeitura-belo-horizonte/) (previsto) | CESPE | — | — | — | 11053 / 17568 | Já temos |
+| 🔎 Olímpia-SP, Câmara (previsto) | Vunesp | — | — | — | 0 / 101917 | Falta comprar 60.000 créditos |
+| 🔎 Prata-MG, Prefeitura (previsto) | — | — | — | — | 0 / 0 | Sem banca definida |
+
 ## 3. Concursos maiores (16) — DEPOIS das prefeituras e câmaras
 
 | # | Concurso | Situação |
