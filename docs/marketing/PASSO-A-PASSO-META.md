@@ -40,9 +40,24 @@ https://business.facebook.com/latest/settings/events_dataset_and_pixel?business_
 1. `atualizar_contas_redes` e `ver_pagina`: conferir a Página e o Instagram.
 2. `pixels_anuncio`: conferir o pixel.
 3. `configurar_vendas` com a `origem` do produto (o domínio sem o final, ex.: `boramarca`) e o `pixel_id`. Sem isso, os eventos caem no pixel do Fuse Aprova.
-4. Marca no Estúdio, capa, foto e textos da Página.
+4. Visual, assim que a Página estiver com acesso (não esperar o dono pedir):
+   - ler o kit oficial da startup (logo, cores, telas, frases do site);
+   - **foto de perfil:** o ícone oficial do kit, sem passar por IA;
+   - **capa:** o Codex gera a imagem inteira (2,63:1), com logo, tela do app e arte aprovada como referência; o que importa fica fora dos 17% de cada lado e dos 22% de baixo;
+   - comparar a logo gerada com a oficial, em zoom, e simular o corte do celular;
+   - publicar com `foto_perfil_pagina`, `capa_pagina` e `editar_info_pagina`, e conferir a imagem que ficou no ar;
+   - `salvar_marca` e `acervo_marca` no Estúdio;
+   - deixar os arquivos em `Downloads/Redes das startups/NOME` e mandar ao dono a foto e a bio do Instagram.
 5. No sistema da startup: enviar cadastro e compra para `/api/vendas/evento` e revisar a política de privacidade.
 6. Campanhas criadas pausadas; ativar só com o ok do dono.
+
+## Quando a startup está pronta
+Só passar para a próxima com tudo marcado (regra do dono, 28/12/2026):
+- [ ] Página com foto, capa, textos e site
+- [ ] Instagram com foto, nome, bio e link
+- [ ] Página e Instagram no painel
+- [ ] Pixel ligado ao produto
+- [ ] Cadastros e vendas chegando ao painel
 
 ## O que não funcionou
 | Tentativa | O que aconteceu | Fazer assim |
@@ -59,7 +74,7 @@ https://business.facebook.com/latest/settings/events_dataset_and_pixel?business_
 | Startup | Página e Instagram | Pixel | Envio de cadastros e vendas |
 |---|---|---|---|
 | Fuse Aprova | ok | 1805580383878713 | ok |
-| Bora Marca | ok | 1680187407176461 | falta |
+| Bora Marca | Página completa; falta foto, bio e link do Instagram | 1680187407176461 | falta |
 | Apostila Certa | ok | 3758120261009599 | ligado em 28/12, falta o primeiro evento |
 | MercadoFlow | falta | falta | falta |
 | Rapidinho Entrega | falta | falta | falta |
