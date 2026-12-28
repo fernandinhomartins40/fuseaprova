@@ -127,6 +127,7 @@ import { MONTAGEM_JAQUIRANA_2026 } from './jaquirana2026/montagem.js';
 import { MONTAGEM_LAGES_PS_2026 } from './lagesPs2026/montagem.js';
 import { MONTAGEM_FRANCA_2026 } from './franca2026/montagem.js';
 import { MONTAGEM_SOROCABA_2026 } from './sorocaba2026/montagem.js';
+import { MONTAGEM_SAO_JOSE_DO_DIVINO_2026 } from './saoJoseDoDivino2026/montagem.js';
 
 export type { CargoDaMontagem, MontagemConcurso } from './montagem.js';
 
@@ -255,4 +256,5 @@ export const MONTAGENS: readonly MontagemConcurso[] = [
   MONTAGEM_LAGES_PS_2026,
   MONTAGEM_FRANCA_2026,
   MONTAGEM_SOROCABA_2026,
+  MONTAGEM_SAO_JOSE_DO_DIVINO_2026,
 ];

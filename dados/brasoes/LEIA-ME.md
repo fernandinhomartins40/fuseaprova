@@ -157,3 +157,4 @@ A licença continua a do arquivo de origem (tabelas acima). As versões de baixa
 | lages-sc.png | Lages-SC | Wikimedia Commons, "Brasão de Lages.png" (Ght sulista) | CC0 |
 | franca-sp.png | Franca-SP | Wikimedia Commons, "Brasão de Franca.gif" (Thiagoleal1993), fundo retirado e ampliado | CC BY-SA 4.0 |
 | sorocaba-sp.png | Sorocaba-SP | Wikimedia Commons, "BrasaoSorocaba.svg" (Prefeitura de Sorocaba), convertido para PNG | Domínio público |
+| sao-jose-do-divino-mg.png | São José do Divino-MG | Cabeçalho do Edital nº 01/2026 (Diário Oficial do Município, 03/11/2026), fundo retirado | Símbolo público municipal |

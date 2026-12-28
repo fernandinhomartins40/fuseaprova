@@ -404,6 +404,7 @@ export const CONCURSOS_COM_BIBLIOTECA: ReadonlySet<string> = new Set([
   'lages-sc-2026-ps',
   'franca-sp-2026',
   'sorocaba-sp-2026',
+  'sao-jose-do-divino-mg-2026',
 ]);
 
 /** O pacote com os assuntos da biblioteca das profissões dos seus cargos (a regra do pacote vence). */
