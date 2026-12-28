@@ -112,6 +112,9 @@ import { MONTAGEM_SENA_MADUREIRA_2026 } from './senaMadureira2026/montagem.js';
 import { MONTAGEM_CAMPINAS_2026 } from './campinas2026/montagem.js';
 import { MONTAGEM_OSASCO_2026 } from './osasco2026/montagem.js';
 import { MONTAGEM_JUREMA_2026 } from './jurema2026/montagem.js';
+import { MONTAGEM_ANGICAL_DO_PIAUI_2026 } from './angicalDoPiaui2026/montagem.js';
+import { MONTAGEM_ELESBAO_VELOSO_2026 } from './elesbaoVeloso2026/montagem.js';
+import { MONTAGEM_DUARTINA_2026 } from './duartina2026/montagem.js';
 
 export type { CargoDaMontagem, MontagemConcurso } from './montagem.js';
 
@@ -225,4 +228,7 @@ export const MONTAGENS: readonly MontagemConcurso[] = [
   MONTAGEM_CAMPINAS_2026,
   MONTAGEM_OSASCO_2026,
   MONTAGEM_JUREMA_2026,
+  MONTAGEM_ANGICAL_DO_PIAUI_2026,
+  MONTAGEM_ELESBAO_VELOSO_2026,
+  MONTAGEM_DUARTINA_2026,
 ];

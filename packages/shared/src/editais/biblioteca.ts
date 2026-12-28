@@ -389,6 +389,9 @@ export const CONCURSOS_COM_BIBLIOTECA: ReadonlySet<string> = new Set([
   'campinas-sp-2026',
   'osasco-sp-2026',
   'jurema-pe-2026',
+  'angical-do-piaui-pi-2026',
+  'elesbao-veloso-pi-2026',
+  'duartina-sp-2026',
 ]);
 
 /** O pacote com os assuntos da biblioteca das profissões dos seus cargos (a regra do pacote vence). */

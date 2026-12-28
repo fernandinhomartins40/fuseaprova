@@ -15,7 +15,7 @@ import {
 import { calcularTrilha } from '../src/servicos/trilha.js';
 import { criarAmbienteTeste, type Aluno, type AmbienteTeste } from '../src/teste/index.js';
 import { candidatasDoAssunto, revisoesVencidas } from '../src/servicos/estudo.js';
-import { focoAtualDoAluno } from '../src/servicos/foco.js';
+import { focoAtualDoAluno, focoVale } from '../src/servicos/foco.js';
 import { revisoesPendentes } from '../src/servicos/usuario.js';
 import { licaoAtual, responderTudo, usuario } from './ajuda.js';
 
@@ -474,3 +474,16 @@ async function questaoExtra(cargo: string, assuntoId: string): Promise<string> {
     .returning();
   return q!.id;
 }
+
+describe('D103: quando o foco vale', () => {
+  it('sem a lista do edital, pede 3 temas, ou 200 questões em um ou dois', () => {
+    expect(focoVale(3, 20, false)).toBe(true);
+    expect(focoVale(2, 199, false)).toBe(false);
+    expect(focoVale(2, 200, false)).toBe(true);
+    expect(focoVale(0, 0, false)).toBe(false);
+  });
+  it('com a lista do edital, um tema basta; menos de 20 questões nunca', () => {
+    expect(focoVale(1, 20, true)).toBe(true);
+    expect(focoVale(1, 19, true)).toBe(false);
+  });
+});

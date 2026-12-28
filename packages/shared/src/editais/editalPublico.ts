@@ -84,7 +84,7 @@ export type MateriaEdital = z.infer<typeof MateriaEditalSchema>;
 export type FaseEdital = z.infer<typeof FaseEditalSchema>;
 
 /** Arquivo (edital, anexo, retificação) ou página de prefeitura: não é onde se faz a inscrição. */
-const RE_ARQUIVO = /\.pdf(\?|$)|[?&]download=|\/edital-n-[^/]*$/i;
+const RE_ARQUIVO = /\.pdf(\?|$)|[?&]download=|\/download\/?$|\/edital-n-[^/]*$/i;
 const RE_SITE_ORGAO = /\b(site|portal) d[ao] (prefeitura|c[âa]mara)\b/i;
 
 /**

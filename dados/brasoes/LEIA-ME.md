@@ -143,3 +143,5 @@ A licença continua a do arquivo de origem (tabelas acima). As versões de baixa
 | campinas-sp.png | Campinas-SP | Wikimedia Commons, "Brasão da Cidade de Campinas.png" | Domínio público |
 | osasco-sp.png | Osasco-SP | Wikimedia Commons, "Brasão de Osasco.svg" (Prefeitura de Osasco), convertido para PNG | Domínio público |
 | jurema-pe.png | Jurema-PE | Logo oficial no site da Prefeitura, só o brasão, ampliado | Símbolo oficial do município |
+| elesbao-veloso-pi.png | Elesbão Veloso-PI | Cabeçalho do edital nº 01/2026, ampliado | Símbolo oficial do município |
+| duartina-sp.png | Duartina-SP | Wikimedia Commons, "Brasão de Duartina.jpg" (Prefeitura Municipal de Duartina), fundo retirado | Domínio público |

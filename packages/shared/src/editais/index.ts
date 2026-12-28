@@ -115,6 +115,9 @@ import { PACOTE_SENA_MADUREIRA_2026 } from './senaMadureira2026/pacote.js';
 import { PACOTE_CAMPINAS_2026 } from './campinas2026/pacote.js';
 import { PACOTE_OSASCO_2026 } from './osasco2026/pacote.js';
 import { PACOTE_JUREMA_2026 } from './jurema2026/pacote.js';
+import { PACOTE_ANGICAL_DO_PIAUI_2026 } from './angicalDoPiaui2026/pacote.js';
+import { PACOTE_ELESBAO_VELOSO_2026 } from './elesbaoVeloso2026/pacote.js';
+import { PACOTE_DUARTINA_2026 } from './duartina2026/pacote.js';
 
 export * from './biblioteca.js';
 export * from './pacote.js';
@@ -232,6 +235,9 @@ export const EDITAIS: readonly PacoteEdital[] = [
   PACOTE_CAMPINAS_2026,
   PACOTE_OSASCO_2026,
   PACOTE_JUREMA_2026,
+  PACOTE_ANGICAL_DO_PIAUI_2026,
+  PACOTE_ELESBAO_VELOSO_2026,
+  PACOTE_DUARTINA_2026,
 ].map(comBiblioteca);
 
 /** Pacote do concurso pelo `concursos.slug` (null = concurso ainda sem pacote). */

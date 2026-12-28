@@ -1,0 +1,1038 @@
+{
+ "slug": "elesbao-veloso-pi-2026",
+ "pasta": "elesbaoVeloso2026",
+ "constante": "ELESBAO_VELOSO",
+ "municipio": "Elesbão Veloso",
+ "dataProva": "2027-02-21",
+ "orgao": "Prefeitura Municipal de Elesbão Veloso",
+ "numero": "Edital nº 01/2026",
+ "publicacao": "2026-12-07",
+ "links": [
+  {
+   "titulo": "Página do concurso no Instituto Legatus",
+   "url": "https://www.legatus.org.br/concursos/165/municipio-de-elesbao-veloso-pi/"
+  },
+  {
+   "titulo": "Edital nº 01/2026",
+   "url": "https://www.legatus.org.br/concursos/3343/download/"
+  },
+  {
+   "titulo": "Retificação nº 01",
+   "url": "https://www.legatus.org.br/concursos/3358/download/"
+  }
+ ],
+ "retificacoes": [
+  {
+   "data": "2026-12-09",
+   "titulo": "Retificação nº 01",
+   "resumo": "Só identifica o contrato do Instituto Legatus com a Prefeitura (item 1.1). Não muda requisitos, vagas, taxas, programa nem datas.",
+   "url": "https://www.legatus.org.br/concursos/3358/download/"
+  }
+ ],
+ "cronograma": [
+  {
+   "inicio": "2026-12-07",
+   "texto": "Publicação do edital no Diário Oficial dos Municípios"
+  },
+  {
+   "inicio": "2026-12-07",
+   "fim": "2027-01-11",
+   "texto": "Inscrições, pela internet"
+  },
+  {
+   "inicio": "2026-12-11",
+   "texto": "Último dia para pedir isenção da taxa"
+  },
+  {
+   "inicio": "2026-12-28",
+   "texto": "Resultado dos pedidos de isenção"
+  },
+  {
+   "inicio": "2026-12-29",
+   "fim": "2026-12-30",
+   "texto": "Recursos da isenção"
+  },
+  {
+   "inicio": "2027-01-06",
+   "texto": "Resultado dos recursos da isenção"
+  },
+  {
+   "inicio": "2027-01-12",
+   "texto": "Último dia para pagar a taxa"
+  },
+  {
+   "inicio": "2027-02-12",
+   "texto": "Locais de prova, no Cartão de Informação"
+  },
+  {
+   "inicio": "2027-02-21",
+   "texto": "Prova objetiva"
+  },
+  {
+   "inicio": "2027-02-22",
+   "texto": "Gabarito preliminar"
+  },
+  {
+   "inicio": "2027-02-23",
+   "fim": "2027-02-24",
+   "texto": "Recursos do gabarito"
+  },
+  {
+   "inicio": "2027-03-23",
+   "texto": "Resultado preliminar da prova objetiva"
+  },
+  {
+   "inicio": "2027-04-08",
+   "texto": "Resultado final da objetiva e convocação para títulos"
+  },
+  {
+   "inicio": "2027-04-15",
+   "texto": "Prazo para enviar os títulos"
+  },
+  {
+   "inicio": "2027-05-05",
+   "texto": "Resultado final"
+  }
+ ],
+ "inscricoes": {
+  "inicio": "2026-12-07",
+  "fim": "2027-01-11"
+ },
+ "uf": "PI",
+ "ano": 2026,
+ "camara": false,
+ "banca": "Legatus",
+ "cadastroReserva": true,
+ "regime": "Estatutário.",
+ "validade": "2 (dois) anos, contados da homologação do resultado final, prorrogável uma única vez pelo mesmo período.",
+ "provas": [
+  {
+   "nivel": "superior",
+   "materias": [
+    {
+     "nome": "Língua Portuguesa",
+     "questoes": 10,
+     "valor": 2,
+     "total": 20
+    },
+    {
+     "nome": "Raciocínio Lógico-Matemático",
+     "questoes": 5,
+     "valor": 2,
+     "total": 10
+    },
+    {
+     "nome": "Noções de Informática",
+     "questoes": 5,
+     "valor": 2,
+     "total": 10
+    },
+    {
+     "nome": "Conhecimentos Específicos e Locais",
+     "questoes": 20,
+     "valor": 3,
+     "total": 60
+    }
+   ]
+  },
+  {
+   "nivel": "medio",
+   "materias": [
+    {
+     "nome": "Língua Portuguesa",
+     "questoes": 10,
+     "valor": 2,
+     "total": 20
+    },
+    {
+     "nome": "Raciocínio Lógico-Matemático",
+     "questoes": 5,
+     "valor": 2,
+     "total": 10
+    },
+    {
+     "nome": "Noções de Informática",
+     "questoes": 5,
+     "valor": 2,
+     "total": 10
+    },
+    {
+     "nome": "Conhecimentos Específicos e Locais",
+     "questoes": 20,
+     "valor": 3,
+     "total": 60
+    }
+   ]
+  },
+  {
+   "nivel": "tecnico",
+   "materias": [
+    {
+     "nome": "Língua Portuguesa",
+     "questoes": 10,
+     "valor": 2,
+     "total": 20
+    },
+    {
+     "nome": "Raciocínio Lógico-Matemático",
+     "questoes": 5,
+     "valor": 2,
+     "total": 10
+    },
+    {
+     "nome": "Noções de Informática",
+     "questoes": 5,
+     "valor": 2,
+     "total": 10
+    },
+    {
+     "nome": "Conhecimentos Específicos e Locais",
+     "questoes": 20,
+     "valor": 3,
+     "total": 60
+    }
+   ]
+  },
+  {
+   "nivel": "fundamental",
+   "materias": [
+    {
+     "nome": "Língua Portuguesa",
+     "questoes": 10,
+     "valor": 2,
+     "total": 20
+    },
+    {
+     "nome": "Raciocínio Lógico-Matemático",
+     "questoes": 5,
+     "valor": 2,
+     "total": 10
+    },
+    {
+     "nome": "Atualidades",
+     "questoes": 5,
+     "valor": 2,
+     "total": 10
+    },
+    {
+     "nome": "Conhecimentos Específicos e Locais",
+     "questoes": 20,
+     "valor": 3,
+     "total": 60
+    }
+   ]
+  },
+  {
+   "nivel": "professor",
+   "materias": [
+    {
+     "nome": "Língua Portuguesa",
+     "questoes": 10,
+     "valor": 2,
+     "total": 20
+    },
+    {
+     "nome": "Noções de Informática",
+     "questoes": 5,
+     "valor": 2,
+     "total": 10
+    },
+    {
+     "nome": "Conhecimentos Específicos (Pedagógicos)",
+     "questoes": 5,
+     "valor": 2,
+     "total": 10
+    },
+    {
+     "nome": "Conhecimentos Específicos e Locais",
+     "questoes": 20,
+     "valor": 3,
+     "total": 60
+    }
+   ]
+  }
+ ],
+ "notaMinima": "60 dos 100 pontos da prova objetiva e 36 dos 60 pontos de Conhecimentos Específicos e Locais.",
+ "cargos": [
+  {
+   "codigo": 1,
+   "nome": "Agente de Controle Interno",
+   "nivel": "superior",
+   "vagas": 1,
+   "vagasTexto": "01 + CR",
+   "salario": "R$ 2.500,00",
+   "carga": "40h semanais",
+   "taxa": "R$ 135,00",
+   "requisitos": [
+    "Curso superior em administração, ou direito, ou economia ou ciências contábeis."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 21/02/2027 (data prevista), pela manhã. 40 questões com até 5 alternativas, 3h30. Para passar: 60 dos 100 pontos no total e 36 dos 60 pontos de Conhecimentos Específicos e Locais."
+    }
+   ],
+   "prova": "superior",
+   "area": "administrativo",
+   "profissoes": [
+    "controle_interno"
+   ],
+   "especificos": "Contabilidade Pública: Conceitos gerais; Campo de aplicação; Regimes contábeis. Técnicas de registro e de lançamentos contábeis. Plano de Contas. Balanços Orçamentário, Financeiro e Patrimonial. Demonstração das Variações Patrimoniais. Orçamento Público: Conceitos gerais; Processo de Planejamento. Ciclo Orçamentário. Orçamento por Programas. Receita Pública: Conceito; Classificação; Estágios; Escrituração Contábil. Dívida Ativa. Despesa Pública: Conceito; Classificação; estágios, escrituração contábil. Restos a Pagar: Conceitos; Sistemática; Implicações após a Lei de Responsabilidade Fiscal. Dívida Pública: Conceitos; Sistemáticas; Implicações após a Lei de Responsabilidade Fiscal. Regime de Adiantamento: Conceito; Finalidades; Controle dos Adiantamentos. Patrimônio Público: Conceito; Bens, direitos e obrigações das Entidades Públicas. Variações Patrimoniais. Variações Ativas e Passivas. Créditos Adicionais: Conceito; Classificação; Autorização e Abertura; Vigência; Indicação e Especificação de recursos. Controle Interno: Conceitos; Objetivos; Implantação do Sistema de Controle Interno e metodologias existentes. Prestação de Contas: Demonstrativos exigidos e seu preenchimento; Prazos. Licitações e contratos administrativos (Lei nº 14.133/2021): Modalidades; Conceitos Gerais; Limites; Processos e Procedimentos Licitatórios. Aspectos econômicos, sociais, históricos, geográficos e culturais do Município de Elesbão Veloso-PI."
+  },
+  {
+   "codigo": 2,
+   "nome": "Assistente Social",
+   "nivel": "superior",
+   "vagas": 3,
+   "vagasTexto": "03 + CR",
+   "salario": "R$ 2.765,00",
+   "carga": "30h semanais",
+   "taxa": "R$ 135,00",
+   "requisitos": [
+    "Curso superior em serviço social e registro no conselho de classe."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 21/02/2027 (data prevista), pela manhã. 40 questões com até 5 alternativas, 3h30. Para passar: 60 dos 100 pontos no total e 36 dos 60 pontos de Conhecimentos Específicos e Locais."
+    }
+   ],
+   "prova": "superior",
+   "area": "social_juridico",
+   "profissoes": [
+    "servico_social"
+   ],
+   "especificos": "Fundamentos históricos, teóricos e metodológicos do Serviço Social. Movimento de reconceituação e projeto ético-político profissional. Questão social e suas expressões na sociedade brasileira contemporânea. Espaços sócio-ocupacionais, atribuições, competências, autonomia, limites e possibilidades da atuação profissional nas esferas pública e privada e nas organizações da sociedade civil. Instrumentalidade do Serviço Social: estudo social, visita domiciliar, entrevista, abordagem, acolhimento, parecer, laudo, relatório, prontuário, encaminhamento, trabalho com grupos, planejamento, monitoramento e avaliação. Pesquisa social e sistematização da prática profissional. Ética profissional e Código de Ética do Assistente Social. Lei nº 8.662/1993 e alterações. Resoluções do Conselho Federal de Serviço Social aplicáveis ao exercício profissional. Direitos humanos, cidadania, diversidade, relações étnico-raciais, gênero, família, território e trabalho em equipe interdisciplinar. Seguridade Social: saúde, previdência e assistência social. Lei nº 8.742/1993 e alterações - Lei Orgânica da Assistência Social. Política Nacional de Assistência Social - PNAS/2004. Sistema Único de Assistência Social - SUAS; NOB/SUAS; NOB-RH/SUAS; vigilância socioassistencial; gestão, financiamento, controle social e participação popular. Tipificação Nacional de Serviços Socioassistenciais. Proteção social básica e especial. CRAS, CREAS, PAIF, PAEFI, Serviço de Convivência e Fortalecimento de Vínculos, benefícios eventuais, Benefício de Prestação Continuada e Cadastro Único. Programa Bolsa Família, nos termos da Lei nº 14.601/2023 e alterações. Estatuto da Criança e do Adolescente - Lei nº 8.069/1990 e alterações. Estatuto da Pessoa Idosa - Lei nº 10.741/2003 e alterações. Lei Brasileira de Inclusão da Pessoa com Deficiência - Lei nº 13.146/2015. Lei nº 7.853/1989 e alterações. Lei Maria da Penha - Lei nº 11.340/2006. Reforma Psiquiátrica e proteção das pessoas com transtornos mentais - Lei nº 10.216/2001. Atuação do Serviço Social nas políticas de saúde, educação, habitação, trabalho, assistência social e sociojurídica. Aspectos econômicos, sociais, históricos, geográficos e culturais do Município de Elesbão Veloso-PI."
+  },
+  {
+   "codigo": 3,
+   "nome": "Educador Físico",
+   "nivel": "superior",
+   "vagas": 2,
+   "vagasTexto": "02 + CR",
+   "salario": "R$ 2.765,00",
+   "carga": "40h semanais",
+   "taxa": "R$ 135,00",
+   "requisitos": [
+    "Curso superior de bacharelado em educação física e registro no conselho de classe."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 21/02/2027 (data prevista), pela manhã. 40 questões com até 5 alternativas, 3h30. Para passar: 60 dos 100 pontos no total e 36 dos 60 pontos de Conhecimentos Específicos e Locais."
+    }
+   ],
+   "prova": "superior",
+   "area": "educacao",
+   "profissoes": [
+    "educacao_fisica"
+   ],
+   "especificos": "Desenvolvimento motor e aprendizagem motora. Corporeidade e motricidade. Atividade física, saúde e qualidade de vida. Ginástica laboral. Esportes coletivos e individuais. Atividades rítmicas e expressivas. Lazer, recreação e jogos. Atividade motora adaptada. Cinesiologia. Fisiologia do exercício. Cineantropometria. Atividades físicas para grupos especiais. Musculação. Socorros e urgências em esportes e lazer. Planejamento e prescrição da atividade física. Educação física e saúde pública diante das mudanças na produção, organização e gestão do trabalho. Legislação e ética profissional. Aspectos econômicos, sociais, históricos, geográficos e culturais do Município de Elesbão Veloso-PI."
+  },
+  {
+   "codigo": 4,
+   "nome": "Enfermeiro",
+   "nivel": "superior",
+   "vagas": 3,
+   "vagasTexto": "03 + CR",
+   "salario": "R$ 3.366,00 + complemento do piso",
+   "carga": "40h semanais",
+   "taxa": "R$ 135,00",
+   "requisitos": [
+    "Curso superior em enfermagem e registro no conselho de classe."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 21/02/2027 (data prevista), pela manhã. 40 questões com até 5 alternativas, 3h30. Para passar: 60 dos 100 pontos no total e 36 dos 60 pontos de Conhecimentos Específicos e Locais."
+    }
+   ],
+   "prova": "superior",
+   "area": "saude_superior",
+   "profissoes": [
+    "enfermagem"
+   ],
+   "especificos": "Sistema Único de Saúde: princípios, diretrizes, organização, legislação, regionalização, participação e controle social. Política Nacional de Atenção Básica. Estratégia Saúde da Família, territorialização, acolhimento, coordenação do cuidado, visita domiciliar, trabalho em equipe e atuação das equipes multiprofissionais na Atenção Primária à Saúde - eMulti. Política Nacional de Humanização. Vigilância epidemiológica, sanitária, ambiental e em saúde do trabalhador. Sistemas de informação em saúde, e-SUS APS, indicadores, notificações compulsórias e investigação epidemiológica. Processo de enfermagem, consulta de enfermagem, exame físico, registros, diagnósticos, planejamento, implementação e avaliação da assistência. Sinais vitais; administração e cálculo de medicamentos; farmacologia básica; oxigenoterapia; hemoterapia; terapia nutricional; coleta de material; sondagens; curativos; prevenção e tratamento de lesões; esterilização, desinfecção e biossegurança. Segurança do paciente, prevenção e controle de infecções e gerenciamento de resíduos de serviços de saúde. Saúde da criança e do adolescente: assistência ao recém-nascido, crescimento e desenvolvimento, alimentação, aleitamento materno, imunização, doenças prevalentes, violência e prevenção de agravos. Saúde da mulher: planejamento reprodutivo, pré-natal de risco habitual e alto risco, parto, puerpério, prevenção dos cânceres do colo do útero e da mama, climatério e violência. Saúde do adulto, do homem e da pessoa idosa: hipertensão, diabetes, condições cardiovasculares, respiratórias, renais, gastrointestinais, endócrinas, metabólicas, neurológicas, osteoarticulares e oncológicas; envelhecimento saudável e cuidados paliativos. Doenças transmissíveis e não transmissíveis; tuberculose, hanseníase, dengue, chikungunya, zika, influenza, covid-19, leishmaniose e Infecções Sexualmente Transmissíveis. Saúde mental, redução de danos, Rede de Atenção Psicossocial, CAPS e cuidado às pessoas que fazem uso de álcool e outras drogas. Urgências e emergências; suporte básico de vida; classificação de risco e assistência ao paciente clínico e cirúrgico. Gestão dos serviços de enfermagem, liderança, dimensionamento, supervisão, educação permanente, avaliação, auditoria e qualidade da atenção. Lei nº 7.498/1986, Decreto nº 94.406/1987, Código de Ética dos Profissionais de Enfermagem - Resolução Cofen nº 564/2017 - e demais normas vigentes. Aspectos econômicos, sociais, históricos, geográficos e culturais do Município de Elesbão Veloso-PI."
+  },
+  {
+   "codigo": 5,
+   "nome": "Farmacêutico",
+   "nivel": "superior",
+   "vagas": 1,
+   "vagasTexto": "01 + CR",
+   "salario": "R$ 2.765,00",
+   "carga": "40h semanais",
+   "taxa": "R$ 135,00",
+   "requisitos": [
+    "Curso superior em farmácia e registro no conselho de classe."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 21/02/2027 (data prevista), pela manhã. 40 questões com até 5 alternativas, 3h30. Para passar: 60 dos 100 pontos no total e 36 dos 60 pontos de Conhecimentos Específicos e Locais."
+    }
+   ],
+   "prova": "superior",
+   "area": "saude_superior",
+   "profissoes": [
+    "farmacia"
+   ],
+   "especificos": "Farmacologia geral: farmacocinética, farmacodinâmica, vias de administração, biodisponibilidade e bioequivalência. Interações medicamentosas, reações adversas e intoxicações. Farmacologia dos principais grupos terapêuticos: antimicrobianos, analgésicos, anti-inflamatórios, anti-hipertensivos, hipoglicemiantes, psicofármacos e medicamentos que atuam nos grandes sistemas. Assistência farmacêutica no SUS: ciclo da assistência farmacêutica (seleção, programação, aquisição, armazenamento, distribuição e dispensação). Política Nacional de Medicamentos e Política Nacional de Assistência Farmacêutica. RENAME, REMUME e componentes básico, estratégico e especializado. Uso racional de medicamentos e dispensação farmacêutica. Medicamentos genéricos (Lei nº 9.787/1999). Medicamentos sujeitos a controle especial: Portaria SVS/MS nº 344/1998 e escrituração. Controle de antimicrobianos (RDC nº 471/2021). Cuidado farmacêutico, acompanhamento farmacoterapêutico e conciliação medicamentosa. Farmacotécnica e formas farmacêuticas. Cálculos farmacêuticos. Armazenamento, conservação, transporte e gestão de estoques de medicamentos. Farmacovigilância, tecnovigilância e notificações à ANVISA. Boas práticas farmacêuticas e legislação sanitária. Gerenciamento de resíduos de serviços de saúde. Biossegurança. Ética e legislação profissional farmacêutica. Legislação do SUS: Leis Federais nº 8.080/1990 e nº 8.142/1990, princípios, diretrizes, financiamento e controle social. Aspectos econômicos, sociais, históricos, geográficos e culturais do Município de Elesbão Veloso-PI."
+  },
+  {
+   "codigo": 6,
+   "nome": "Fiscal Ambiental",
+   "nivel": "superior",
+   "vagas": 1,
+   "vagasTexto": "01 + CR",
+   "salario": "R$ 3.916,00",
+   "carga": "40h semanais",
+   "taxa": "R$ 135,00",
+   "requisitos": [
+    "Ensino superior completo."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 21/02/2027 (data prevista), pela manhã. 40 questões com até 5 alternativas, 3h30. Para passar: 60 dos 100 pontos no total e 36 dos 60 pontos de Conhecimentos Específicos e Locais."
+    }
+   ],
+   "prova": "superior",
+   "area": "administrativo",
+   "profissoes": [
+    "meio_ambiente"
+   ],
+   "especificos": "Fundamentos de ecologia, meio ambiente, sustentabilidade, recursos naturais, biodiversidade e serviços ecossistêmicos. Constituição Federal, art. 225. Política Nacional do Meio Ambiente - Lei nº 6.938/1981. Crimes e infrações ambientais - Lei nº 9.605/1998 e Decreto nº 6.514/2008. Política Nacional de Educação Ambiental - Lei nº 9.795/1999. Sistema Nacional de Unidades de Conservação - Lei nº 9.985/2000. Lei Complementar nº 140/2011: competências administrativas ambientais dos entes federativos. Política Nacional de Recursos Hídricos - Lei nº 9.433/1997. Diretrizes nacionais para o saneamento básico - Lei nº 11.445/2007 e alterações. Política Nacional de Resíduos Sólidos - Lei nº 12.305/2010 e alterações. Lei de Proteção da Vegetação Nativa - Lei nº 12.651/2012. Licenciamento ambiental: conceitos, estudos, etapas, tipos de licença, condicionantes, competência, controle e monitoramento. Resoluções CONAMA nº 1/1986, nº 237/1997 e demais normas pertinentes. Poluição do ar, da água, do solo, sonora e visual; padrões, fontes, prevenção, controle e monitoramento. Gestão de resíduos sólidos, logística reversa, coleta seletiva, disposição final e áreas contaminadas. Supressão de vegetação, áreas de preservação permanente, reserva legal, queimadas, fauna, flora e unidades de conservação. Avaliação de impactos ambientais: Estudo de Impacto Ambiental e Relatório de Impacto Ambiental (EIA/RIMA), Plano de Controle Ambiental e demais estudos ambientais; recuperação de áreas degradadas e medidas mitigadoras e compensatórias. Indicadores e parâmetros de qualidade da água, do ar e do solo; interpretação de laudos, análises e pareceres técnicos. Planos municipais de saneamento básico e de gestão integrada de resíduos sólidos. Geoprocessamento, coordenadas, mapas, imagens, GPS e interpretação de dados georreferenciados. Fiscalização ambiental: poder de polícia, vistoria, diligência, relatório, notificação, auto de infração, apreensão, embargo, suspensão, sanções e processo administrativo, com observância do contraditório e da ampla defesa. Educação ambiental e atendimento a denúncias. Segurança, biossegurança e uso de equipamentos de proteção. Legislação ambiental do Estado do Piauí e legislação ambiental do Município de Elesbão Veloso-PI vigentes. Aspectos econômicos, sociais, históricos, geográficos e culturais do Município de Elesbão Veloso-PI."
+  },
+  {
+   "codigo": 7,
+   "nome": "Fisioterapeuta",
+   "nivel": "superior",
+   "vagas": 3,
+   "vagasTexto": "03 + CR",
+   "salario": "R$ 2.765,00",
+   "carga": "30h semanais",
+   "taxa": "R$ 135,00",
+   "requisitos": [
+    "Curso superior em fisioterapia e registro no conselho de classe."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 21/02/2027 (data prevista), pela manhã. 40 questões com até 5 alternativas, 3h30. Para passar: 60 dos 100 pontos no total e 36 dos 60 pontos de Conhecimentos Específicos e Locais."
+    }
+   ],
+   "prova": "superior",
+   "area": "saude_superior",
+   "profissoes": [
+    "fisioterapia"
+   ],
+   "especificos": "Fundamentos, objeto, métodos, recursos e objetivos da Fisioterapia. Legislação, ética, responsabilidade e exercício profissional. Sistema Único de Saúde, redes de atenção, Atenção Primária, atenção domiciliar, promoção da saúde, prevenção de agravos, reabilitação e trabalho interprofissional. Saúde funcional e Classificação Internacional de Funcionalidade, Incapacidade e Saúde - CIF. Avaliação fisioterapêutica: anamnese, inspeção, palpação, testes, goniometria, força muscular, sensibilidade, equilíbrio, coordenação, marcha, postura, função cardiorrespiratória, diagnóstico cinético-funcional, prognóstico, objetivos, plano terapêutico e reavaliação. Cinesiologia, biomecânica, fisiologia do exercício e controle motor. Recursos terapêuticos: cinesioterapia, mecanoterapia, terapia manual, eletrotermofototerapia, hidroterapia e prescrição de exercícios. Fisioterapia traumato-ortopédica, reumatológica, neurológica, neuropediátrica, respiratória, cardiovascular, vascular, dermatofuncional, em queimados, saúde da mulher, obstetrícia, geriatria, oncologia, terapia intensiva e reabilitação profissional. Órteses, próteses, meios auxiliares de locomoção e tecnologia assistiva. Prevenção de quedas, lesões por pressão, incapacidades e complicações respiratórias. Reabilitação da pessoa com deficiência e inclusão social. Biossegurança, segurança do paciente, prontuário, humanização, referência e contrarreferência. Aspectos econômicos, sociais, históricos, geográficos e culturais do Município de Elesbão Veloso-PI."
+  },
+  {
+   "codigo": 8,
+   "nome": "Fonoaudiólogo",
+   "nivel": "superior",
+   "vagas": 1,
+   "vagasTexto": "01 + CR",
+   "salario": "R$ 2.765,00",
+   "carga": "40h semanais",
+   "taxa": "R$ 135,00",
+   "requisitos": [
+    "Curso superior em fonoaudiologia e registro no conselho de classe."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 21/02/2027 (data prevista), pela manhã. 40 questões com até 5 alternativas, 3h30. Para passar: 60 dos 100 pontos no total e 36 dos 60 pontos de Conhecimentos Específicos e Locais."
+    }
+   ],
+   "prova": "superior",
+   "area": "saude_superior",
+   "profissoes": [
+    "fonoaudiologia"
+   ],
+   "especificos": "Fundamentos, legislação, ética e exercício profissional da Fonoaudiologia. Atuação fonoaudiológica no Sistema Único de Saúde, na Atenção Primária, na escola, no hospital, na atenção domiciliar e em equipes multiprofissionais. Anatomia, fisiologia e desenvolvimento do sistema estomatognático: respiração, sucção, mastigação, deglutição e fala. Motricidade orofacial: avaliação, diagnóstico, prevenção e intervenção. Linguagem oral e escrita: aquisição, desenvolvimento, fonética, fonologia, morfossintaxe, semântica e pragmática; transtornos da linguagem, fala, fluência, aprendizagem e neurodesenvolvimento. Voz: anatomofisiologia da laringe, avaliação perceptivo-auditiva e acústica, disfonias, voz profissional, prevenção e reabilitação. Audiologia: anatomia e fisiologia da audição e do equilíbrio; psicoacústica; avaliação audiológica básica; triagens; diagnóstico, prognóstico, reabilitação e treinamento auditivo; saúde auditiva e processamento auditivo. Disfagia: avaliação clínica, prevenção de broncoaspiração, manejo e reabilitação nos ciclos de vida. Fonoaudiologia na infância, vida adulta e pessoa idosa. Comunicação suplementar e alternativa e tecnologia assistiva. Interpretação de laudos e exames de áreas afins. Promoção da saúde, prevenção de agravos, intervenção precoce, humanização, biossegurança, segurança do paciente, registros, referência e contrarreferência. Aspectos econômicos, sociais, históricos, geográficos e culturais do Município de Elesbão Veloso-PI."
+  },
+  {
+   "codigo": 9,
+   "nome": "Médico",
+   "nivel": "superior",
+   "vagas": 3,
+   "vagasTexto": "03 + CR",
+   "salario": "R$ 6.010,00",
+   "carga": "40h semanais",
+   "taxa": "R$ 135,00",
+   "requisitos": [
+    "Curso superior em medicina e registro no conselho de classe."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 21/02/2027 (data prevista), pela manhã. 40 questões com até 5 alternativas, 3h30. Para passar: 60 dos 100 pontos no total e 36 dos 60 pontos de Conhecimentos Específicos e Locais."
+    }
+   ],
+   "prova": "superior",
+   "area": "saude_superior",
+   "profissoes": [
+    "medicina"
+   ],
+   "especificos": "Sistema Único de Saúde: princípios, diretrizes, organização, legislação, redes de atenção, participação e controle social. Constituição Federal, arts. 196 a 200; Leis nº 8.080/1990 e nº 8.142/1990; Decreto nº 7.508/2011. Política Nacional de Atenção Básica, Estratégia Saúde da Família, territorialização, cuidado longitudinal, coordenação do cuidado, visita domiciliar, referência e contrarreferência. Política Nacional de Humanização. Epidemiologia, vigilância em saúde, notificações compulsórias, sistemas de informação e indicadores. Prevenção, promoção, rastreamento e manejo de condições prevalentes nos ciclos de vida. Método clínico centrado na pessoa e abordagem familiar e comunitária. Saúde da criança e do adolescente: crescimento e desenvolvimento, imunização, aleitamento, doenças prevalentes e situações de vulnerabilidade. Saúde da mulher: planejamento reprodutivo, pré-natal, parto e puerpério, climatério, Infecções Sexualmente Transmissíveis e rastreamento dos cânceres de colo uterino e mama. Saúde do adulto, do homem e da pessoa idosa. Hipertensão, diabetes, obesidade, dislipidemias, doenças cardiovasculares, respiratórias, gastrointestinais, hepáticas, renais, endócrinas, hematológicas, neurológicas, reumatológicas, dermatológicas e osteomusculares. Doenças infecciosas e parasitárias; tuberculose, hanseníase, arboviroses, influenza, covid-19, hepatites virais, HIV e outras IST. Uso racional de antimicrobianos. Saúde mental: depressão, ansiedade, transtornos psicóticos, risco de suicídio, álcool e outras drogas e cuidado em liberdade. Saúde do trabalhador. Atenção às pessoas com deficiência. Assistência ao paciente oncológico e cuidados paliativos. Urgências e emergências clínicas; suporte básico e avançado de vida; choque, insuficiência respiratória, dor torácica, acidente vascular cerebral, convulsões, anafilaxia, intoxicações, acidentes e violências. Interpretação de exames laboratoriais, eletrocardiograma e métodos diagnósticos usuais. Prescrição segura, farmacologia clínica e segurança do paciente. Ética médica, prontuário, sigilo, consentimento, responsabilidade profissional e Código de Ética Médica vigente. Aspectos econômicos, sociais, históricos, geográficos e culturais do Município de Elesbão Veloso-PI."
+  },
+  {
+   "codigo": 10,
+   "nome": "Médico Veterinário",
+   "nivel": "superior",
+   "vagas": 1,
+   "vagasTexto": "01 + CR",
+   "salario": "R$ 2.765,00",
+   "carga": "40h semanais",
+   "taxa": "R$ 135,00",
+   "requisitos": [
+    "Curso superior em medicina veterinária e registro no conselho de classe."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 21/02/2027 (data prevista), pela manhã. 40 questões com até 5 alternativas, 3h30. Para passar: 60 dos 100 pontos no total e 36 dos 60 pontos de Conhecimentos Específicos e Locais."
+    }
+   ],
+   "prova": "superior",
+   "area": "saude_superior",
+   "profissoes": [
+    "veterinaria"
+   ],
+   "especificos": "Zoonoses: conceito, epidemiologia, profilaxia e controle (raiva, leishmanioses, leptospirose, toxoplasmose, brucelose, tuberculose, esporotricose, febre maculosa e outras). Vigilância em saúde: epidemiológica, sanitária e ambiental. Programas de controle de zoonoses e manejo populacional de cães e gatos: posse responsável, controle reprodutivo, eutanásia e bem-estar animal. Imunização animal e campanhas de vacinação antirrábica. Acidentes por animais peçonhentos. Inspeção e tecnologia de produtos de origem animal: carne, leite, ovos, mel e pescado. Serviço de Inspeção Municipal – SIM e SISBI-POA. Boas práticas de fabricação e análise de perigos e pontos críticos de controle (APPCC). Higiene e segurança dos alimentos, doenças transmitidas por alimentos. Defesa sanitária animal: notificação de doenças, programas nacionais de sanidade (PNCEBT, PNSA, PNEFA). Clínica médica e cirúrgica de pequenos e grandes animais: semiologia, diagnóstico, terapêutica e principais enfermidades. Farmacologia e anestesiologia veterinária. Saúde única (One Health): interface saúde humana, animal e ambiental. Educação em saúde e participação comunitária. Maus-tratos contra animais: identificação e aspectos legais. Legislação sanitária federal, estadual e municipal aplicável. Ética e legislação profissional (CFMV/CRMV). Noções de legislação do SUS (Leis nº 8.080/1990 e nº 8.142/1990). Aspectos econômicos, sociais, históricos, geográficos e culturais do Município de Elesbão Veloso-PI."
+  },
+  {
+   "codigo": 11,
+   "nome": "Nutricionista",
+   "nivel": "superior",
+   "vagas": 2,
+   "vagasTexto": "02 + CR",
+   "salario": "R$ 2.765,00",
+   "carga": "40h semanais",
+   "taxa": "R$ 135,00",
+   "requisitos": [
+    "Curso superior em nutrição e registro no conselho de classe."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 21/02/2027 (data prevista), pela manhã. 40 questões com até 5 alternativas, 3h30. Para passar: 60 dos 100 pontos no total e 36 dos 60 pontos de Conhecimentos Específicos e Locais."
+    }
+   ],
+   "prova": "superior",
+   "area": "saude_superior",
+   "profissoes": [
+    "nutricao"
+   ],
+   "especificos": "Fundamentos da alimentação e nutrição. Nutrientes: classificação, funções, fontes, digestão, absorção, metabolismo, biodisponibilidade e recomendações. Avaliação nutricional de indivíduos e coletividades nos ciclos de vida. Necessidades energéticas e nutricionais. Planejamento alimentar para lactentes, crianças, adolescentes, adultos, gestantes, nutrizes e pessoas idosas. Guia Alimentar para a População Brasileira; alimentos in natura ou minimamente processados, ingredientes culinários, alimentos processados e ultraprocessados. Educação alimentar e nutricional. Política Nacional de Alimentação e Nutrição. Sistema de Vigilância Alimentar e Nutricional - SISVAN. Segurança alimentar e nutricional. Aleitamento materno e alimentação complementar. Terapia nutricional e dietoterapia nas doenças prevalentes. Avaliação, prescrição, evolução e acompanhamento nutricional. Técnica dietética: seleção, pré-preparo, preparo, cocção e alterações físico-químicas dos alimentos. Unidades de Alimentação e Nutrição: planejamento de cardápios, compras, recebimento, armazenamento, produção, distribuição, controle de custos, pessoal, qualidade e desperdício. Boas práticas de fabricação e manipulação; Procedimentos Operacionais Padronizados; análise de perigos e pontos críticos de controle - APPCC; controle de tempo e temperatura; microbiologia, doenças transmitidas por alimentos, higiene, sanitização e controle de pragas. Programa Nacional de Alimentação Escolar - PNAE: Lei nº 11.947/2009, Resolução CD/FNDE nº 6/2020 e alterações. Dietas especiais, alergias e intolerâncias alimentares. Legislação sanitária aplicável. Código de Ética e de Conduta do Nutricionista - Resolução CFN nº 599/2018 - e normas profissionais vigentes. Aspectos econômicos, sociais, históricos, geográficos e culturais do Município de Elesbão Veloso-PI."
+  },
+  {
+   "codigo": 12,
+   "nome": "Odontólogo",
+   "nivel": "superior",
+   "vagas": 4,
+   "vagasTexto": "04 + CR",
+   "salario": "R$ 3.366,00",
+   "carga": "40h semanais",
+   "taxa": "R$ 135,00",
+   "requisitos": [
+    "Curso superior em odontologia e registro no conselho de classe."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 21/02/2027 (data prevista), pela manhã. 40 questões com até 5 alternativas, 3h30. Para passar: 60 dos 100 pontos no total e 36 dos 60 pontos de Conhecimentos Específicos e Locais."
+    }
+   ],
+   "prova": "superior",
+   "area": "saude_superior",
+   "profissoes": [
+    "odontologia"
+   ],
+   "especificos": "Sistema Único de Saúde: princípios, diretrizes, organização, controle social e legislação básica. Política Nacional de Atenção Básica. Estratégia Saúde da Família e organização da saúde bucal na Atenção Primária. Política Nacional de Saúde Bucal. Planejamento, territorialização, acolhimento, trabalho em equipe, referência e contrarreferência. Epidemiologia, vigilância e indicadores de saúde bucal. Promoção, prevenção e educação em saúde bucal nos ciclos de vida. Fluoretação das águas de abastecimento, uso racional do flúor e vigilância da qualidade da água. Anatomia e fisiologia do sistema estomatognático. Anamnese, exame clínico, exames complementares, diagnóstico, prognóstico e plano de tratamento. Cariologia; cárie na primeira infância; prevenção e tratamento da cárie dentária. Dentística restauradora e materiais odontológicos. Periodontia. Endodontia: morfologia interna, acesso coronário, microbiologia, patologias pulpares e periapicais, diagnóstico, tratamento conservador da polpa, preparo, irrigação, medicação intracanal e obturação dos canais radiculares. Estomatologia e patologia oral. Diagnóstico e manejo de lesões bucais, infecções e neoplasias. Cirurgia oral menor, exodontias, alveolite, hemorragias, traumatismos dentoalveolares e urgências odontológicas. Odontopediatria. Atenção odontológica à gestante, à pessoa idosa, à pessoa com deficiência e aos pacientes com condições sistêmicas. Oclusão e noções de deformidades dentofaciais. Farmacologia, anestesiologia, prescrição e uso racional de medicamentos em Odontologia. Biossegurança, prevenção e controle de infecções, esterilização, gerenciamento de resíduos e normas sanitárias. Segurança do paciente. Prontuário odontológico, sigilo e responsabilidade profissional. Lei nº 5.081/1966, Código de Ética Odontológica e normas vigentes do Conselho Federal de Odontologia. Aspectos econômicos, sociais, históricos, geográficos e culturais do Município de Elesbão Veloso-PI."
+  },
+  {
+   "codigo": 13,
+   "nome": "Orientador Social",
+   "nivel": "superior",
+   "vagas": 4,
+   "vagasTexto": "04 + CR",
+   "salario": "R$ 1.810,00",
+   "carga": "40h semanais",
+   "taxa": "R$ 135,00",
+   "requisitos": [
+    "Ensino superior completo."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 21/02/2027 (data prevista), pela manhã. 40 questões com até 5 alternativas, 3h30. Para passar: 60 dos 100 pontos no total e 36 dos 60 pontos de Conhecimentos Específicos e Locais."
+    }
+   ],
+   "prova": "superior",
+   "area": "social_juridico",
+   "profissoes": [
+    "educador_social"
+   ],
+   "especificos": "Sistema Nacional de Atendimento Socioeducativo - SINASE. Política Nacional de Assistência Social. Sistema Único de Assistência Social – SUAS. Plano Nacional de Enfrentamento da Violência Sexual Infanto-juvenil. Lei Maria da Penha. Direitos Humanos. Violência a crianças e adolescentes. Noções sobre Educação popular. Concepções de Infância: A importância do Brincar. Conselho Tutelar: Conceito e Responsabilidades. Sistema de Garantia de Direitos da criança e adolescente: Eixos estratégicos. Fracasso escolar: Explicações Possíveis. Jogos, Dinâmicas e Vivências grupais. A rede socioassistencial, a busca ativa e o trabalho em equipe interdisciplinar. Plano Nacional de Promoção, Proteção e Defesa dos Direitos de Crianças e Adolescentes à Convivência Familiar e Comunitária. Desenvolvimento Humano – aprendizagem motora e Recreação. Noções de Planejamento Participativo. Tipificação Nacional dos Serviços Socioassistenciais (os respectivos Níveis de Proteção Social e o Serviço de Convivência e Fortalecimento de Vínculos - SCFV). Concepção de família e o trabalho social com família. Lei de Diretrizes e Bases da Educação. ECA – Estatuto da Criança e do Adolescente. Estatuto do Idoso. Estatuto da Pessoa com Deficiência. Política Nacional para a Inclusão Social da População em Situação de Rua (Decreto Federal 7.053/09). Aspectos econômicos, sociais, históricos, geográficos e culturais do Município de Elesbão Veloso-PI."
+  },
+  {
+   "codigo": 14,
+   "nome": "Professor de Educação Infantil",
+   "nivel": "superior",
+   "vagas": 15,
+   "vagasTexto": "15 + CR (14 ampla, 1 PcD)",
+   "salario": "R$ 2.565,31",
+   "carga": "20h semanais",
+   "taxa": "R$ 135,00",
+   "requisitos": [
+    "Licenciatura plena em pedagogia ou normal superior."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 21/02/2027 (data prevista), pela manhã. 40 questões com até 5 alternativas, 3h30. Para passar: 60 dos 100 pontos no total e 36 dos 60 pontos de Conhecimentos Específicos e Locais."
+    },
+    {
+     "nome": "Avaliação de títulos",
+     "carater": "classificatório",
+     "detalhe": "Até 10 pontos, somados à nota da objetiva. Vai para os 45 primeiros classificados (42 ampla, 3 PcD)."
+    }
+   ],
+   "prova": "professor",
+   "area": "educacao",
+   "profissoes": [
+    "professor"
+   ],
+   "especificos": "Concepções de infância, criança, Educação Infantil, desenvolvimento, aprendizagem, educar e cuidar. Fundamentos históricos, filosóficos, sociológicos, psicológicos e legais da Educação Infantil. Lei nº 9.394/1996 e alterações. Estatuto da Criança e do Adolescente - Lei nº 8.069/1990 e alterações. Diretrizes Curriculares Nacionais para a Educação Infantil - Resolução CNE/CEB nº 5/2009. Base Nacional Comum Curricular da Educação Infantil. Direitos de aprendizagem e desenvolvimento e campos de experiências. Princípios éticos, políticos e estéticos. Interações e brincadeiras como eixos estruturantes. Desenvolvimento físico, cognitivo, afetivo, social, motor e linguístico. Pensadores da educação e teorias da aprendizagem. Linguagem oral e escrita, literatura infantil, contação de histórias, musicalização, artes visuais, corpo, movimento, natureza, sociedade, raciocínio lógico-matemático e cultura digital. Ludicidade, jogos, brinquedos, brincadeira de faz de conta, imaginação e simbolismo. Planejamento, sequências didáticas, projetos, rotina, organização dos tempos, espaços e materiais. Acolhimento, adaptação, vínculos e relação com as famílias. Currículo, observação, escuta, registros, documentação pedagógica, portfólios e avaliação sem finalidade de promoção. Transição entre creche, pré-escola e ensino fundamental. Educação inclusiva, acessibilidade, diversidade, relações étnico-raciais e enfrentamento a preconceitos. Cuidados essenciais: alimentação, repouso, higiene, proteção e promoção de hábitos saudáveis. Identificação de sinais de alerta, comunicação à família e encaminhamento, vedada a realização de diagnóstico pelo professor. Primeiros socorros e Lei nº 13.722/2018. Proteção integral, prevenção de violências e protocolos de comunicação. Pedagogia da infância e culturas infantis. Participação, escuta, autoria e protagonismo da criança. Marco Legal da Primeira Infância - Lei nº 13.257/2016. Práticas pedagógicas antirracistas e valorização das identidades e culturas afro-brasileiras, africanas e indígenas. Cultura digital e educação midiática na infância, com uso crítico, seguro, ético e adequado à faixa etária. Política Nacional de Educação Digital - Lei nº 14.533/2023. Metodologias investigativas, experiências e projetos na Educação Infantil. Articulação entre observação, registros, documentação pedagógica e replanejamento das práticas. História da educação brasileira, função social da escola pública e tendências pedagógicas contemporâneas. Financiamento da educação básica e FUNDEB. Aspectos econômicos, sociais, históricos, geográficos e culturais do Município de Elesbão Veloso-PI."
+  },
+  {
+   "codigo": 15,
+   "nome": "Professor do Ensino Fundamental – Anos Iniciais",
+   "nivel": "superior",
+   "vagas": 15,
+   "vagasTexto": "15 + CR (14 ampla, 1 PcD)",
+   "salario": "R$ 2.565,31",
+   "carga": "20h semanais",
+   "taxa": "R$ 135,00",
+   "requisitos": [
+    "Licenciatura plena em pedagogia ou normal superior."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 21/02/2027 (data prevista), pela manhã. 40 questões com até 5 alternativas, 3h30. Para passar: 60 dos 100 pontos no total e 36 dos 60 pontos de Conhecimentos Específicos e Locais."
+    },
+    {
+     "nome": "Avaliação de títulos",
+     "carater": "classificatório",
+     "detalhe": "Até 10 pontos, somados à nota da objetiva. Vai para os 45 primeiros classificados (42 ampla, 3 PcD)."
+    }
+   ],
+   "prova": "professor",
+   "area": "educacao",
+   "profissoes": [
+    "professor"
+   ],
+   "especificos": "Fundamentos históricos, filosóficos, sociológicos, psicológicos e legais da educação. Constituição Federal de 1988: educação como direito. Lei nº 9.394/1996 e alterações - Lei de Diretrizes e Bases da Educação Nacional. Lei nº 15.388/2026 - Plano Nacional de Educação 2026-2036. Estatuto da Criança e do Adolescente - Lei nº 8.069/1990 e alterações. Base Nacional Comum Curricular dos Anos Iniciais do Ensino Fundamental. Diretrizes Curriculares Nacionais Gerais para a Educação Básica e Diretrizes Curriculares Nacionais para o Ensino Fundamental de nove anos. Currículo, interdisciplinaridade, contextualização, educação integral, temas contemporâneos transversais e diversidade. Didática: concepções, objetivos, conteúdos, metodologias, recursos, planejamento, plano de ensino, plano de aula e avaliação da aprendizagem. Projeto político-pedagógico, gestão democrática, conselho escolar e relação escola-família-comunidade. Processo de ensino e aprendizagem, teorias do desenvolvimento, mediação pedagógica, interação, ludicidade e organização do trabalho pedagógico. Alfabetização e letramento; sistema de escrita alfabética; consciência fonológica; psicogênese da língua escrita; oralidade, leitura, produção textual e análise linguística. Letramento matemático: números, operações, álgebra, geometria, grandezas e medidas, probabilidade e estatística; resolução de problemas. Ensino de Ciências, História e Geografia nos anos iniciais. Educação ambiental, cultura digital, pensamento computacional e uso pedagógico de tecnologias. Educação inclusiva, acessibilidade, adaptação curricular, desenho universal para aprendizagem e atendimento à diversidade. Educação das relações étnico-raciais, história e cultura afro-brasileira, africana e indígena. Avaliação diagnóstica, formativa e somativa; recuperação e recomposição das aprendizagens. Conhecimentos básicos de História e Geografia do Piauí e aspectos físicos, econômicos, sociais e humanos da Região Nordeste. Aspectos econômicos, sociais, históricos, geográficos e culturais do Município de Elesbão Veloso-PI. Numeracia e educação estatística. Pensamento computacional nos anos iniciais: decomposição de problemas, reconhecimento de padrões, abstração e construção de algoritmos. Fundamentos da BNCC da Computação. Educação financeira e consumo consciente. Literatura infantil, mediação de leitura, oralidade literária e experiências estéticas. Metodologias ativas, práticas investigativas, aprendizagem baseada em projetos e aprendizagem colaborativa. História da educação brasileira, função social da escola pública e tendências pedagógicas: tradicional, escolanovista, construtivista, sociointeracionista, histórico-crítica e libertadora. Contribuições de Paulo Freire, Jean Piaget, Lev Vygotsky, Emilia Ferreiro, Henri Wallon, Dermeval Saviani, José Carlos Libâneo, Cipriano Luckesi, Maurice Tardif e Philippe Perrenoud para o ensino, a aprendizagem, o currículo e a avaliação. Financiamento da educação básica e FUNDEB. Avaliação institucional e em larga escala: SAEB, IDEB, indicadores educacionais e utilização pedagógica dos resultados. Política Nacional de Educação Digital - Lei nº 14.533/2023. Educação midiática, cidadania digital, ética e segurança digital, inteligência artificial e enfrentamento à desinformação. Marco Legal da Primeira Infância - Lei nº 13.257/2016. Cultura de paz, convivência ética, mediação de conflitos e prevenção e enfrentamento ao bullying, ao cyberbullying e às demais formas de violência no ambiente escolar. Aspectos econômicos, sociais, históricos, geográficos e culturais do Município de Elesbão Veloso-PI."
+  },
+  {
+   "codigo": 16,
+   "nome": "Professor do Ensino Fundamental – Educação Física",
+   "nivel": "superior",
+   "vagas": 2,
+   "vagasTexto": "02 + CR",
+   "salario": "R$ 2.565,31",
+   "carga": "20h semanais",
+   "taxa": "R$ 135,00",
+   "requisitos": [
+    "Licenciatura plena em educação física."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 21/02/2027 (data prevista), pela manhã. 40 questões com até 5 alternativas, 3h30. Para passar: 60 dos 100 pontos no total e 36 dos 60 pontos de Conhecimentos Específicos e Locais."
+    },
+    {
+     "nome": "Avaliação de títulos",
+     "carater": "classificatório",
+     "detalhe": "Até 10 pontos, somados à nota da objetiva. Vai para os 10 primeiros classificados (9 ampla, 1 PcD)."
+    }
+   ],
+   "prova": "professor",
+   "area": "educacao",
+   "profissoes": [
+    "educacao_fisica"
+   ],
+   "especificos": "Fundamentos históricos, filosóficos, sociológicos e pedagógicos da Educação Física. Cultura corporal de movimento. Base Nacional Comum Curricular da Educação Física no Ensino Fundamental: competências, unidades temáticas, objetos de conhecimento e habilidades. Brincadeiras e jogos; esportes; ginásticas; danças; lutas; práticas corporais de aventura. Dimensões do conhecimento e progressão das aprendizagens. Abordagens pedagógicas da Educação Física escolar. Didática, planejamento, seleção de conteúdos, metodologias, avaliação e organização da aula. Educação Física na infância e na adolescência. Desenvolvimento, comportamento e aprendizagem motora. Psicomotricidade e motricidade humana. Anatomia, fisiologia do exercício, cinesiologia e biomecânica aplicadas à prática pedagógica. Capacidades físicas, aptidão física relacionada à saúde, princípios do treinamento e prevenção de lesões, sem transformar a aula escolar em treinamento de rendimento. Jogos, recreação, lazer e manifestações culturais. Dança, expressão corporal, ritmo e práticas coreográficas escolares. Esportes: história, regras básicas, fundamentos técnicos e táticos e estratégias pedagógicas. Inclusão de estudantes com deficiência, adaptações, participação e acessibilidade. Corpo, saúde, qualidade de vida, padrões corporais, mídia, gênero, diversidade, relações étnico-raciais, ética e cidadania. Primeiros socorros e segurança nas práticas corporais. Metodologia da pesquisa e produção do conhecimento em Educação Física. Dimensões do conhecimento da Educação Física na BNCC: experimentação, uso e apropriação, fruição, reflexão sobre a ação, construção de valores, análise e protagonismo comunitário. Jogos cooperativos, recreativos e competitivos. Prevenção ao sedentarismo e promoção da atividade física. Metodologias ativas aplicadas à Educação Física escolar. Tecnologias digitais, mídias, aplicativos e recursos pedagógicos aplicados às práticas corporais. Cultura de paz e enfrentamento às violências, ao bullying, à discriminação e aos padrões corporais excludentes. Aspectos econômicos, sociais, históricos, geográficos e culturais do Município de Elesbão Veloso-PI."
+  },
+  {
+   "codigo": 17,
+   "nome": "Professor do Ensino Fundamental – Língua Inglesa",
+   "nivel": "superior",
+   "vagas": 2,
+   "vagasTexto": "02 + CR",
+   "salario": "R$ 2.565,31",
+   "carga": "20h semanais",
+   "taxa": "R$ 135,00",
+   "requisitos": [
+    "Licenciatura plena em letras, com habilitação em língua inglesa."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 21/02/2027 (data prevista), pela manhã. 40 questões com até 5 alternativas, 3h30. Para passar: 60 dos 100 pontos no total e 36 dos 60 pontos de Conhecimentos Específicos e Locais."
+    },
+    {
+     "nome": "Avaliação de títulos",
+     "carater": "classificatório",
+     "detalhe": "Até 10 pontos, somados à nota da objetiva. Vai para os 10 primeiros classificados (9 ampla, 1 PcD)."
+    }
+   ],
+   "prova": "professor",
+   "area": "educacao",
+   "profissoes": [
+    "professor"
+   ],
+   "especificos": "Base Nacional Comum Curricular de Língua Inglesa: competências, eixos organizadores, unidades temáticas, objetos de conhecimento e habilidades. Língua inglesa como língua franca, interculturalidade, repertórios linguísticos, diversidade e multiletramentos. Métodos e abordagens de ensino de língua inglesa. Planejamento, sequências didáticas, avaliação e uso pedagógico de tecnologias. Oralidade: compreensão e produção oral, interação, pronúncia, ritmo, entonação, estratégias comunicativas e gêneros orais. Leitura: estratégias de antecipação, inferência, localização de informações, compreensão global e detalhada, leitura crítica, multimodalidade, intertextualidade, gêneros discursivos e relações texto-contexto. Escrita: planejamento, produção, revisão e edição de textos de diferentes gêneros e suportes. Conhecimentos linguísticos em uso: substantivos, artigos, pronomes, determinantes, adjetivos, advérbios, preposições, conjunções, numerais, caso genitivo, comparativos e superlativos. Verbos: tempos e aspectos verbais, modos, voz ativa e passiva, verbos auxiliares, verbos modais, infinitivo, gerúndio, particípio, phrasal verbs, conditional sentences e reported speech. Estrutura da oração afirmativa, negativa e interrogativa. Coesão, coerência, referenciação, conectores e organização discursiva. Fonética e fonologia da língua inglesa. Léxico, formação de palavras, falsos cognatos, expressões idiomáticas e variação linguística. Inglês em gêneros digitais, mídias, ciência, trabalho e cultura. Literatura e manifestações culturais de comunidades de língua inglesa, sem restrição a países hegemônicos. Educação inclusiva no ensino de línguas. Educação midiática, cidadania digital, segurança digital e enfrentamento à desinformação no ensino de Língua Inglesa. Inteligência artificial e ferramentas digitais aplicadas ao ensino e à aprendizagem de idiomas. Metodologias ativas, aprendizagem baseada em projetos, gamificação, sala de aula invertida e práticas colaborativas. Avaliação diagnóstica, formativa e por competências. Produção e compreensão de textos multimodais e multissemióticos. Diversidade cultural, relações étnico-raciais, direitos humanos e enfrentamento a estereótipos culturais e linguísticos. Acessibilidade e desenho universal para aprendizagem no ensino de Língua Inglesa. Aspectos econômicos, sociais, históricos, geográficos e culturais do Município de Elesbão Veloso-PI."
+  },
+  {
+   "codigo": 18,
+   "nome": "Professor do Ensino Fundamental – Matemática",
+   "nivel": "superior",
+   "vagas": 2,
+   "vagasTexto": "02 + CR",
+   "salario": "R$ 2.565,31",
+   "carga": "20h semanais",
+   "taxa": "R$ 135,00",
+   "requisitos": [
+    "Licenciatura plena em matemática."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 21/02/2027 (data prevista), pela manhã. 40 questões com até 5 alternativas, 3h30. Para passar: 60 dos 100 pontos no total e 36 dos 60 pontos de Conhecimentos Específicos e Locais."
+    },
+    {
+     "nome": "Avaliação de títulos",
+     "carater": "classificatório",
+     "detalhe": "Até 10 pontos, somados à nota da objetiva. Vai para os 10 primeiros classificados (9 ampla, 1 PcD)."
+    }
+   ],
+   "prova": "professor",
+   "area": "educacao",
+   "profissoes": [
+    "professor"
+   ],
+   "especificos": "Base Nacional Comum Curricular da Matemática no Ensino Fundamental: competências, unidades temáticas, objetos de conhecimento e habilidades. Números: naturais, inteiros, racionais, irracionais e reais; sistemas de numeração; operações, propriedades, divisibilidade, números primos, potenciação, radiciação, notação científica e estimativas. Razão, proporção, grandezas proporcionais, regra de três, porcentagem, juros simples, educação financeira e matemática comercial. Álgebra: linguagem algébrica, padrões, sequências, expressões, produtos notáveis, fatoração, equações e inequações do primeiro e segundo graus, sistemas de equações do primeiro grau, funções afim e quadrática e interpretação de gráficos. Geometria plana: ponto, reta, plano, ângulos, polígonos, triângulos, quadriláteros, circunferência, círculo, congruência, semelhança, Teorema de Tales, relações métricas e Teorema de Pitágoras. Transformações geométricas, simetria e plano cartesiano. Geometria espacial: prismas, pirâmides, cilindros, cones e esferas; planificações, áreas e volumes. Grandezas e medidas: comprimento, massa, tempo, temperatura, área, capacidade, volume e conversão de unidades. Trigonometria no triângulo retângulo. Probabilidade e estatística: princípio multiplicativo, espaço amostral, eventos, tabelas, gráficos, frequências, média, moda, mediana e medidas de dispersão elementares. Resolução de problemas, investigação matemática, modelagem, argumentação, raciocínio lógico, jogos, história da Matemática, pensamento computacional e tecnologias digitais. Didática da Matemática, planejamento, avaliação, análise de erros, inclusão e acessibilidade. Mínimo múltiplo comum e máximo divisor comum. Modelagem matemática, investigação, formulação de conjecturas, validação de resultados, argumentação e comunicação matemática. Educação estatística e leitura crítica de dados divulgados em diferentes mídias. Tecnologias digitais no ensino de Matemática: softwares de geometria dinâmica, calculadoras, planilhas eletrônicas, ambientes virtuais de aprendizagem e recursos para visualização e exploração de conceitos. Pensamento computacional aplicado à resolução de problemas matemáticos: decomposição, reconhecimento de padrões, abstração, representação de dados e construção de algoritmos. Metodologias ativas, educação midiática e uso ético da inteligência artificial no ensino da Matemática. Aspectos econômicos, sociais, históricos, geográficos e culturais do Município de Elesbão Veloso-PI."
+  },
+  {
+   "codigo": 19,
+   "nome": "Psicólogo",
+   "nivel": "superior",
+   "vagas": 3,
+   "vagasTexto": "03 + CR",
+   "salario": "R$ 2.765,00",
+   "carga": "40h semanais",
+   "taxa": "R$ 135,00",
+   "requisitos": [
+    "Curso superior em psicologia e registro no conselho de classe."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 21/02/2027 (data prevista), pela manhã. 40 questões com até 5 alternativas, 3h30. Para passar: 60 dos 100 pontos no total e 36 dos 60 pontos de Conhecimentos Específicos e Locais."
+    }
+   ],
+   "prova": "superior",
+   "area": "saude_superior",
+   "profissoes": [
+    "psicologia"
+   ],
+   "especificos": "Fundamentos, ética, legislação e exercício profissional da Psicologia. Código de Ética Profissional do Psicólogo. Avaliação psicológica: fundamentos, métodos, técnicas, entrevistas, observação, testes psicológicos, escolha de instrumentos, evidências de validade, análise, interpretação, devolutiva e guarda de documentos. Resolução CFP nº 31/2022 e Sistema de Avaliação de Testes Psicológicos - SATEPSI. Elaboração de documentos escritos produzidos pelo psicólogo, conforme a Resolução CFP nº 6/2019. Estudo de caso, prontuário, sigilo, consentimento e trabalho em equipe. Teorias e técnicas psicoterápicas: abordagens psicanalítica, sistêmica, cognitivo-comportamental, comportamental, fenomenológico-existencial e humanista; psicoterapia individual, familiar e grupal. Desenvolvimento humano e processos de aprendizagem nos ciclos de vida. Psicopatologia e saúde mental: transtornos depressivos, bipolares, de ansiedade, relacionados a trauma e estressores, psicóticos, de personalidade, alimentares, por sintomas somáticos e relacionados ao uso de substâncias, segundo classificações diagnósticas atuais. Avaliação e manejo clínico sem reducionismo diagnóstico. Psicologia da saúde: modelo biopsicossocial, promoção, prevenção, adesão ao tratamento, enfrentamento, estresse, adoecimento crônico, hospitalização, luto e cuidados paliativos. Intervenção em crise, prevenção e manejo do risco de suicídio, automutilação, violência e uso problemático de álcool e outras drogas. Reforma Psiquiátrica, cuidado em liberdade, Rede de Atenção Psicossocial, CAPS e redução de danos. Atuação da Psicologia no SUS, SUAS, educação e políticas públicas. Proteção social básica e especial, trabalho com famílias, grupos, comunidade e situações de vulnerabilidade e violação de direitos. Interdisciplinaridade, intersetorialidade, direitos humanos, diversidade, relações étnico-raciais, gênero, sexualidade, deficiência e enfrentamento de preconceitos. Aspectos econômicos, sociais, históricos, geográficos e culturais do Município de Elesbão Veloso-PI."
+  },
+  {
+   "codigo": 20,
+   "nome": "Psicopedagogo",
+   "nivel": "superior",
+   "vagas": 2,
+   "vagasTexto": "02 + CR",
+   "salario": "R$ 5.130,63",
+   "carga": "40h semanais",
+   "taxa": "R$ 135,00",
+   "requisitos": [
+    "Curso superior em psicopedagogia; ou curso superior em psicologia ou licenciatura em pedagogia, com pós-graduação em nível de especialização (lato sensu), com carga horária mínima de 360 horas, em psicopedagogia."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 21/02/2027 (data prevista), pela manhã. 40 questões com até 5 alternativas, 3h30. Para passar: 60 dos 100 pontos no total e 36 dos 60 pontos de Conhecimentos Específicos e Locais."
+    }
+   ],
+   "prova": "superior",
+   "area": "educacao",
+   "profissoes": [
+    "gestao_escolar"
+   ],
+   "especificos": "Fundamentos históricos e epistemológicos da psicopedagogia. Psicopedagogia institucional e clínica. Teorias do desenvolvimento e da aprendizagem: Piaget, Vygotsky, Wallon e Ausubel. Processos cognitivos: atenção, percepção, memória, linguagem e funções executivas. Dificuldades, distúrbios e transtornos de aprendizagem: dislexia, disgrafia, disortografia, discalculia, TDAH e Transtorno do Espectro Autista. Fatores intraescolares e extraescolares do fracasso escolar, evasão e distorção idade-série. Avaliação e diagnóstico psicopedagógico: instrumentos, técnicas, anamnese, provas operatórias e devolutiva. Intervenção psicopedagógica individual, em grupo e institucional. O jogo e o lúdico na aprendizagem. Psicomotricidade e aprendizagem. Alfabetização e letramento. Relações entre família, escola e comunidade. Educação inclusiva: Política Nacional de Educação Especial na Perspectiva da Educação Inclusiva, atendimento educacional especializado, salas de recursos multifuncionais, adaptações curriculares e Lei Brasileira de Inclusão (Lei nº 13.146/2015). Legislação educacional: Constituição Federal (educação), LDB (Lei nº 9.394/1996), Estatuto da Criança e do Adolescente (Lei nº 8.069/1990), Plano Nacional de Educação e Base Nacional Comum Curricular. Projeto político-pedagógico e conselho de classe. Trabalho em equipe multiprofissional na educação. Código de ética do psicopedagogo. Aspectos econômicos, sociais, históricos, geográficos e culturais do Município de Elesbão Veloso-PI."
+  },
+  {
+   "codigo": 21,
+   "nome": "Terapeuta Ocupacional",
+   "nivel": "superior",
+   "vagas": 1,
+   "vagasTexto": "01 + CR",
+   "salario": "R$ 2.765,00",
+   "carga": "30h semanais",
+   "taxa": "R$ 135,00",
+   "requisitos": [
+    "Curso superior em terapia ocupacional e registro no conselho de classe."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 21/02/2027 (data prevista), pela manhã. 40 questões com até 5 alternativas, 3h30. Para passar: 60 dos 100 pontos no total e 36 dos 60 pontos de Conhecimentos Específicos e Locais."
+    }
+   ],
+   "prova": "superior",
+   "area": "saude_superior",
+   "profissoes": [
+    "terapia_ocupacional"
+   ],
+   "especificos": "Fundamentos históricos, teóricos e metodológicos da Terapia Ocupacional. Modelos e abordagens da prática profissional. Ocupação humana, cotidiano, papéis ocupacionais e participação social. Análise, adaptação e graduação de atividades. Autonomia, independência, funcionalidade e Classificação Internacional de Funcionalidade, Incapacidade e Saúde (CIF). Avaliação terapêutica ocupacional: perfil ocupacional, componentes motores, sensoriais, perceptivos, cognitivos, emocionais e sociais; instrumentos padronizados, incluindo Medida Canadense de Desempenho Ocupacional (COPM), Medida de Independência Funcional (MIF) e Índice de Barthel. Diagnóstico terapêutico ocupacional, planejamento, intervenção, reavaliação e alta. Prática baseada em evidências. Intervenções nas atividades de vida diária e instrumentais, educação, trabalho, brincar, lazer, descanso, sono e participação social. Desenvolvimento humano, desenvolvimento infantil e intervenção precoce. Avaliação e intervenções em crianças e adolescentes com transtorno do espectro autista (TEA), transtorno do déficit de atenção e hiperatividade (TDAH), deficiência intelectual, síndrome de Down, paralisia cerebral e atrasos do desenvolvimento. Processamento e integração sensorial, autorregulação, habilidades motoras, cognitivas e sociais. Desenvolvimento da autonomia no autocuidado, alimentação, higiene e vestuário. Adaptação de rotinas, atividades e ambientes; orientação familiar, inclusão escolar e articulação com a equipe educacional. Habilitação e reabilitação nas deficiências físicas, sensoriais, intelectuais e múltiplas e nas condições neurológicas, musculoesqueléticas e reumatológicas. Reabilitação cognitiva, de membros superiores e da função manual. Proteção articular, conservação de energia e prevenção de deformidades. Tecnologia assistiva, órteses, adequação postural, adaptações de utensílios e ambientes, acessibilidade, desenho universal e comunicação aumentativa e alternativa. Terapia Ocupacional em saúde mental: atenção e reabilitação psicossocial, desinstitucionalização, intervenções nos transtornos mentais e nas necessidades decorrentes do uso de álcool e outras drogas. Atendimento individual e grupal, oficinas terapêuticas, atividades expressivas e inclusão social e pelo trabalho. Saúde da pessoa idosa: capacidade funcional, fragilidade, demências e prevenção de quedas. Atuação na atenção ambulatorial, hospitalar, domiciliar e comunitária, nas condições crônicas e nos cuidados paliativos. Saúde do trabalhador, ergonomia, reabilitação profissional e retorno ao trabalho. Trabalho em equipe multiprofissional e interdisciplinar. Elaboração e acompanhamento de projetos terapêuticos. Orientação a familiares e cuidadores. Registros em prontuário, relatórios e pareceres terapêuticos ocupacionais. Ética, bioética, responsabilidade profissional, consentimento, sigilo e proteção de dados. Direitos da pessoa com deficiência e Lei nº 13.146/2015 e suas alterações. Regulamentação profissional: Decreto-Lei nº 938/1969 e Lei nº 6.316/1975 e suas alterações. Código de Ética e Deontologia da Terapia Ocupacional — Resolução COFFITO nº 425/2013 e suas alterações. Aspectos econômicos, sociais, históricos, geográficos e culturais do Município de Elesbão Veloso-PI."
+  },
+  {
+   "codigo": 22,
+   "nome": "Agente Municipal de Trânsito",
+   "nivel": "medio",
+   "vagas": 2,
+   "vagasTexto": "02 + CR",
+   "salario": "R$ 1.621,00",
+   "carga": "40h semanais",
+   "taxa": "R$ 115,00",
+   "requisitos": [
+    "Ensino médio completo."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 21/02/2027 (data prevista), à tarde. 40 questões com até 5 alternativas, 3h30. Para passar: 60 dos 100 pontos no total e 36 dos 60 pontos de Conhecimentos Específicos e Locais."
+    }
+   ],
+   "prova": "medio",
+   "area": "administrativo",
+   "profissoes": [
+    "administrativo"
+   ],
+   "especificos": "1. Legislação de Trânsito: Lei nº 9.503/1997 (Código de Trânsito Brasileiro) e suas alterações vigentes até a data de abertura deste edital. Portaria SENATRAN 966/2022. Resoluções Consolidadas CONTRAN e suas alterações: 36/1998; 432/2013; 602/2016; 819/2021; 882/2021; 913/2022 e anexo; 918/2022; 951/2022 e anexos; 955/2022 e anexos; 960/2022 e anexos; 965/2022 (com alterações da Resolução 1.012/2024); 985/2022 (exceto as fichas); 996/2023; 1004/2023 e anexo. 2. Legislação do Município de Elesbão Veloso-PI: Lei Orgânica do Município e atualizações; Lei Municipal nº 881/2026 (estrutura administrativa municipal e Gerência Municipal de Trânsito). 3. Noções de Direito Constitucional: Direitos e Garantias Fundamentais: Direitos e Deveres Individuais e Coletivos, Direitos Sociais. Administração Pública: Disposições Gerais; Servidores Públicos. Segurança Pública. 4. Noções de Direito Administrativo: Princípios expressos e implícitos da Administração Pública. Organização Administrativa: Centralização, descentralização, concentração e desconcentração; Administração direta e indireta. Poderes administrativos: hierárquico, disciplinar, regulamentar e de polícia; Uso e abuso do poder. Atos Administrativos; Conceito, requisitos, atributos, classificação e espécies. 5. Noções de Direito Penal: Princípios Básicos. Lugar do crime. Territorialidade e Extraterritorialidade. Tipicidade: Crime doloso; Crime culposo; Erro de tipo; Crime consumado e tentado. Ilicitude: Causas de exclusão da ilicitude; Excesso punível. Culpabilidade: Exclusão da culpabilidade; Imputabilidade penal; Erro de proibição. Crimes: Crimes contra a Administração Pública; Crimes de Trânsito. Abuso de Autoridade – Lei nº 13.869/2019. 6. Conhecimentos locais: Aspectos econômicos, sociais, históricos, geográficos e culturais do Município de Elesbão Veloso-PI."
+  },
+  {
+   "codigo": 23,
+   "nome": "Fiscal de Obras",
+   "nivel": "medio",
+   "vagas": 1,
+   "vagasTexto": "01 + CR",
+   "salario": "R$ 1.810,00",
+   "carga": "40h semanais",
+   "taxa": "R$ 115,00",
+   "requisitos": [
+    "Ensino médio completo."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 21/02/2027 (data prevista), à tarde. 40 questões com até 5 alternativas, 3h30. Para passar: 60 dos 100 pontos no total e 36 dos 60 pontos de Conhecimentos Específicos e Locais."
+    }
+   ],
+   "prova": "medio",
+   "area": "administrativo",
+   "profissoes": [
+    "fiscal_obras"
+   ],
+   "especificos": "Poder de polícia administrativa: conceito, atributos e limites. Noções de direito administrativo: princípios da administração pública, ato administrativo, processo administrativo e sanções. Fiscalização de obras: licenciamento de obras e edificações, alvará de construção, aprovação de projetos, habite-se, reforma, demolição e regularização de edificações. Noções de Código de Obras municipal e normas técnicas de edificações. Embargo, interdição, notificação, intimação e auto de infração. Fiscalização de posturas: comércio ambulante e eventual, feiras, bancas e ocupação de vias e logradouros públicos, engenhos de publicidade, horários de funcionamento, poluição sonora e visual, terrenos baldios, muros, calçadas e passeios, animais em vias públicas. Noções de urbanismo e ordenamento territorial: plano diretor, zoneamento, uso e ocupação do solo, Estatuto da Cidade (Lei nº 10.257/2001) e parcelamento do solo urbano (Lei nº 6.766/1979). Noções de construção civil: etapas da obra, fundações, estruturas, alvenaria, cobertas e instalações, leitura e interpretação de projetos e plantas, medições e cálculo de áreas. Acessibilidade: NBR 9050 e Lei nº 13.146/2015. Segurança do trabalho na construção civil: noções da NR-18 e equipamentos de proteção. Meio ambiente urbano: arborização, resíduos da construção civil e áreas de preservação. Atendimento ao público, redação de relatórios e boletins de vistoria. Ética no serviço público e conduta funcional do fiscal. Aspectos econômicos, sociais, históricos, geográficos e culturais do Município de Elesbão Veloso-PI."
+  },
+  {
+   "codigo": 24,
+   "nome": "Fiscal de Tributos",
+   "nivel": "medio",
+   "vagas": 1,
+   "vagasTexto": "01 + CR",
+   "salario": "R$ 1.810,00",
+   "carga": "40h semanais",
+   "taxa": "R$ 115,00",
+   "requisitos": [
+    "Ensino médio completo."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 21/02/2027 (data prevista), à tarde. 40 questões com até 5 alternativas, 3h30. Para passar: 60 dos 100 pontos no total e 36 dos 60 pontos de Conhecimentos Específicos e Locais."
+    }
+   ],
+   "prova": "medio",
+   "area": "administrativo",
+   "profissoes": [
+    "fiscal_tributos"
+   ],
+   "especificos": "Sistema Tributário Nacional na Constituição Federal: princípios, competências, limitações ao poder de tributar, imunidades e repartição das receitas. Código Tributário Nacional - Lei nº 5.172/1966 e alterações: legislação tributária; vigência, aplicação, interpretação e integração; tributo e espécies tributárias; obrigação tributária; fato gerador; sujeitos ativo e passivo; solidariedade; capacidade; domicílio; responsabilidade tributária. Crédito tributário: constituição, lançamento, modalidades, revisão, suspensão, extinção, exclusão, garantias e privilégios. Administração tributária: fiscalização, sigilo fiscal, dívida ativa, certidões, cobrança e penalidades. Decadência e prescrição. Lei de Execução Fiscal - Lei nº 6.830/1980. Tributos municipais: Imposto sobre Serviços de Qualquer Natureza - ISS; Imposto sobre a Propriedade Predial e Territorial Urbana - IPTU; Imposto sobre a Transmissão de Bens Imóveis - ITBI; taxas; contribuição de melhoria e contribuição para custeio da iluminação pública. Lei Complementar nº 116/2003 e alterações. Simples Nacional - Lei Complementar nº 123/2006 e alterações. Emenda Constitucional nº 132/2023 e Lei Complementar nº 214/2025: reforma da tributação do consumo, Imposto sobre Bens e Serviços - IBS, Comitê Gestor, competências municipais e regras de transição. Nota fiscal, cadastro mobiliário e imobiliário, arbitramento, fiscalização de estabelecimentos, documentos fiscais e obrigações acessórias. Processo administrativo tributário, auto de infração, impugnação, recursos e garantias do contribuinte. Responsabilidade funcional, ética, atendimento ao contribuinte, proteção de dados e uso de sistemas informatizados. Código Tributário e demais legislação tributária vigente do Município de Elesbão Veloso-PI. Aspectos econômicos, sociais, históricos, geográficos e culturais do Município de Elesbão Veloso-PI."
+  },
+  {
+   "codigo": 25,
+   "nome": "Técnico em Enfermagem",
+   "nivel": "tecnico",
+   "vagas": 10,
+   "vagasTexto": "10 + CR (9 ampla, 1 PcD)",
+   "salario": "R$ 1.680,00 + complemento do piso",
+   "carga": "40h semanais",
+   "taxa": "R$ 115,00",
+   "requisitos": [
+    "Ensino médio completo, curso técnico em enfermagem e registro no conselho de classe."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 21/02/2027 (data prevista), à tarde. 40 questões com até 5 alternativas, 3h30. Para passar: 60 dos 100 pontos no total e 36 dos 60 pontos de Conhecimentos Específicos e Locais."
+    }
+   ],
+   "prova": "tecnico",
+   "area": "saude_medio",
+   "profissoes": [
+    "tecnico_enfermagem"
+   ],
+   "especificos": "Sistema Único de Saúde: evolução, princípios, diretrizes, organização, legislação, participação e controle social. Constituição Federal, arts. 196 a 200; Leis nº 8.080/1990 e nº 8.142/1990; Decreto nº 7.508/2011; Resolução CNS nº 453/2012. Atenção Primária, Estratégia Saúde da Família, redes de atenção, humanização e determinantes sociais da saúde. Lei nº 7.498/1986, Decreto nº 94.406/1987, Código de Ética dos Profissionais de Enfermagem - Resolução Cofen nº 564/2017 - e normas vigentes: atribuições, limites, supervisão, responsabilidade, sigilo e registros. Técnicas básicas: higiene, conforto, sinais vitais, antropometria, balanço hídrico, posicionamento, mobilização, coleta de materiais, sondagens, oxigenoterapia, nebulização, curativos, prevenção de lesões por pressão, administração de dietas e cuidados com eliminações. Administração segura de medicamentos: noções de farmacologia, cálculo, diluição, vias, cuidados e prevenção de erros. Biossegurança, precauções, assepsia, antissepsia, limpeza, desinfecção, esterilização, gerenciamento de resíduos e prevenção e controle de infecções. Segurança do paciente e identificação de riscos. Cuidados a pacientes com condições cardiovasculares, respiratórias, endócrinas, renais, digestivas, neurológicas, hematológicas, infecciosas, autoimunes e osteomusculares. Cuidados pré, intra e pós-operatórios. Urgências e emergências: suporte básico de vida, parada cardiorrespiratória, choque, convulsões, hemorragias, queimaduras, intoxicações, traumas e corpos estranhos. Saúde da mulher, gestante, parturiente e puérpera; cuidados ao recém-nascido, à criança e ao adolescente; crescimento, desenvolvimento, alimentação e aleitamento. Saúde do adulto, do homem e da pessoa idosa. Saúde mental e atenção às pessoas que fazem uso de álcool e outras drogas. Imunização, rede de frio, eventos adversos e Calendário Nacional de Vacinação. Vigilância epidemiológica, notificações compulsórias, doenças transmissíveis e parasitárias. Aspectos econômicos, sociais, históricos, geográficos e culturais do Município de Elesbão Veloso-PI."
+  },
+  {
+   "codigo": 26,
+   "nome": "Técnico em Saúde Bucal",
+   "nivel": "tecnico",
+   "vagas": 2,
+   "vagasTexto": "02 + CR",
+   "salario": "R$ 1.621,00",
+   "carga": "40h semanais",
+   "taxa": "R$ 115,00",
+   "requisitos": [
+    "Ensino médio completo, curso técnico em saúde bucal e registro no conselho de classe."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 21/02/2027 (data prevista), à tarde. 40 questões com até 5 alternativas, 3h30. Para passar: 60 dos 100 pontos no total e 36 dos 60 pontos de Conhecimentos Específicos e Locais."
+    }
+   ],
+   "prova": "tecnico",
+   "area": "saude_medio",
+   "profissoes": [
+    "saude_bucal"
+   ],
+   "especificos": "Exercício profissional do Técnico em Saúde Bucal: Lei Federal nº 11.889/2008, competências, atribuições e limites de atuação. Anatomia e fisiologia da cavidade bucal, anatomia dental, notação e cronologia de erupção dentária. Principais agravos em saúde bucal: cárie dentária, doença periodontal, má oclusão, fluorose, lesões de mucosa e câncer bucal. Biofilme dental e processo saúde-doença bucal. Promoção e prevenção em saúde bucal: educação em saúde, técnicas de escovação e uso do fio dental, evidenciação de placa, aplicação tópica de flúor, selantes e remoção de biofilme e cálculo supragengival. Odontologia em saúde coletiva: levantamentos epidemiológicos, índices CPO-D e ceo-d, Política Nacional de Saúde Bucal (Brasil Sorridente) e Equipe de Saúde Bucal na Estratégia Saúde da Família. Materiais, equipamentos e instrumentais odontológicos: características, manipulação, conservação e organização da bandeja clínica. Materiais restauradores, forradores e de moldagem, inserção e acabamento de restaurações diretas. Trabalho a quatro mãos, ergonomia e instrumentação. Biossegurança em odontologia: cadeia asséptica, limpeza, desinfecção e esterilização, EPI, imunização da equipe e prevenção de acidentes com perfurocortantes. Gerenciamento de resíduos de serviços de saúde. Noções de radiologia odontológica e proteção radiológica. Prontuário odontológico, odontograma e registro de procedimentos. Agendamento, acolhimento e humanização do atendimento. Urgências odontológicas: noções e suporte à equipe. Ética profissional e legislação do SUS (Leis nº 8.080/1990 e nº 8.142/1990). Aspectos econômicos, sociais, históricos, geográficos e culturais do Município de Elesbão Veloso-PI."
+  },
+  {
+   "codigo": 27,
+   "nome": "Auxiliar de Serviços Gerais",
+   "nivel": "fundamental",
+   "vagas": 3,
+   "vagasTexto": "03 + CR",
+   "salario": "R$ 1.621,00",
+   "carga": "40h semanais",
+   "taxa": "R$ 85,00",
+   "requisitos": [
+    "Ensino fundamental completo."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 21/02/2027 (data prevista), pela manhã. 40 questões com até 5 alternativas, 3h30. Para passar: 60 dos 100 pontos no total e 36 dos 60 pontos de Conhecimentos Específicos e Locais."
+    }
+   ],
+   "prova": "fundamental",
+   "area": "servicos_gerais",
+   "profissoes": [
+    "servicos_gerais"
+   ],
+   "especificos": "Noções de higiene, limpeza, conservação e organização de ambientes internos e externos. Tipos de sujeira, superfícies, utensílios, materiais e equipamentos de trabalho. Técnicas de varrição, lavagem, desinfecção, remoção de resíduos e conservação de pisos, paredes, móveis, sanitários, vidros e áreas comuns. Produtos de limpeza: finalidade, leitura de rótulos, diluição, dosagem, formas de utilização, incompatibilidades, riscos de misturas, armazenamento e validade. Uso, manuseio, higienização e conservação de eletrodomésticos, máquinas, ferramentas e equipamentos. Organização de materiais e controle básico de estoque. Higiene, saúde, postura e apresentação pessoal. Prevenção de contaminação e higiene das mãos. Meio ambiente, consumo consciente, coleta seletiva, separação e descarte de resíduos. Segurança no trabalho: prevenção de acidentes, sinalização de áreas, ergonomia e uso, guarda e conservação de Equipamentos de Proteção Individual - EPIs. Noções básicas de prevenção e combate a incêndios e primeiros socorros. Atendimento, comunicação, trabalho em equipe, relações humanas, hierarquia, disciplina, responsabilidade, ética, zelo pelo patrimônio e sigilo. Aspectos históricos, econômicos, sociais, culturais e geográficos do Município de Elesbão Veloso-PI."
+  },
+  {
+   "codigo": 28,
+   "nome": "Vigia",
+   "nivel": "fundamental",
+   "vagas": 1,
+   "vagasTexto": "01 + CR",
+   "salario": "R$ 1.621,00",
+   "carga": "40h semanais",
+   "taxa": "R$ 85,00",
+   "requisitos": [
+    "Ensino fundamental completo."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 21/02/2027 (data prevista), pela manhã. 40 questões com até 5 alternativas, 3h30. Para passar: 60 dos 100 pontos no total e 36 dos 60 pontos de Conhecimentos Específicos e Locais."
+    }
+   ],
+   "prova": "fundamental",
+   "area": "operacional",
+   "profissoes": [
+    "vigia"
+   ],
+   "especificos": "Direitos e garantias fundamentais previstos no art. 5º da Constituição Federal. Direitos humanos, dignidade da pessoa humana, igualdade, não discriminação, ética, cidadania e respeito à diversidade. Atribuições e limites da atuação do vigia: vigilância preventiva, rondas, observação, controle de acesso, identificação de pessoas, recepção e orientação, registro de entrada e saída, guarda de chaves, comunicação de ocorrências e zelo pelo patrimônio público. Diferenças entre vigia, vigilante privado e agentes dos órgãos de segurança pública. Segurança de instalações, portarias, prédios, depósitos, escolas e unidades públicas. Identificação de riscos, atitudes suspeitas, violações, danos, furtos, roubos e outras ocorrências, sem exercício indevido de poder policial. Preservação do local de ocorrência e acionamento das autoridades competentes. Noções sobre legítima defesa, estado de necessidade e crimes contra o patrimônio, exclusivamente para compreensão dos limites de atuação. Sistemas de segurança eletrônica: alarmes, câmeras, sensores, iluminação e controle de acesso. Técnicas básicas de observação, ronda, comunicação por rádio ou telefone, livro de ocorrências e elaboração de registros objetivos. Procedimentos em emergências, evacuação, prevenção e combate a princípios de incêndio e uso básico de extintores. Noções de primeiros socorros e acionamento dos serviços de emergência. Segurança no trabalho, prevenção de acidentes e Equipamentos de Proteção Individual - EPIs. Relações humanas, atendimento ao público, comunicação, hierarquia, disciplina, higiene, apresentação pessoal, sigilo, responsabilidade e trabalho em equipe. Meio ambiente, coleta seletiva e conservação dos espaços. Aspectos históricos, econômicos, sociais, culturais e geográficos do Município de Elesbão Veloso-PI."
+  }
+ ],
+ "comuns": {
+  "superior": {
+   "Língua Portuguesa": "1.Compreensão e interpretação de gêneros textuais variados: textos literários e não literários; tipologias narrativa, descritiva e argumentativa; organização interna e construção dos sentidos do texto. 2. Textualidade: coesão, coerência, intertextualidade, paralelismo e mecanismos de referenciação e sequenciação textual. 3. Semântica: sentido e emprego dos vocábulos; campos semânticos; sinonímia, antonímia, homonímia, paronímia, polissemia e seus efeitos discursivos. 4. Estrutura e formação das palavras: processos de derivação e composição; mecanismos de flexão nominal e verbal. 5. Classes de palavras e suas funções textual-discursivas: substantivo, artigo, numeral, adjetivo, pronome, verbo, advérbio, preposição, conjunção e interjeição; emprego dos tempos e modos verbais. 6. Estrutura morfossintática do período simples e composto: frase, oração e período; termos da oração; relações de coordenação e subordinação entre orações e termos da oração; transitividade verbal; concordância nominal e verbal; regência nominal e verbal; colocação pronominal. 7. Emprego do sinal indicativo de crase; funções e empregos das palavras “que” e “se”; emprego dos porquês. 8. Ortografia oficial, conforme o Acordo Ortográfico da Língua Portuguesa: emprego das letras e acentuação gráfica. 9. Pontuação. 10. Estilística: figuras de sintaxe, de som, de palavras e de pensamento. 11. Reescrita de frases e parágrafos: substituição, deslocamento e paralelismo. 12. Variação linguística e adequação à norma-padrão.",
+   "Noções de Informática": "1. Conceitos básicos de informática: hardware, software, componentes, periféricos e unidades de armazenamento e processamento. 2. Microsoft Windows 10 e 11: área de trabalho, configurações, contas de usuário e gerenciamento de arquivos, pastas, programas e atalhos. 3. Microsoft Office 2016 e versões superiores: Word — edição, formatação, tabelas, sumários, revisão, impressão e mala direta; Excel — células, fórmulas, funções, gráficos, filtros, formatação condicional, validação de dados e tabelas dinâmicas; PowerPoint — criação, edição, formatação, animações, transições e apresentação de slides. 4. LibreOffice: Writer, Calc e Impress; utilização e equivalência com o Microsoft Office. 5. Internet e intranet: navegadores, endereços eletrônicos, hiperlinks, mecanismos de busca, download, upload, favoritos e histórico. 6. Correio eletrônico: envio, resposta, encaminhamento, anexos, campos de destinatários e organização de mensagens. 7. Computação em nuvem e ferramentas colaborativas: Google Drive, OneDrive, Dropbox, Google Workspace e Microsoft Teams. 8. Inteligência artificial: conceitos básicos; inteligência artificial generativa; elaboração de comandos (prompts); aplicações na produção, revisão, resumo e análise de conteúdos; limitações, vieses, verificação das informações e uso ético e responsável. 9. Segurança da informação: princípios, ameaças virtuais, engenharia social, mecanismos de proteção, autenticação, certificação digital, backup e navegação segura. 10. Redes de computadores: conceitos, tipos de redes, equipamentos, meios de transmissão e compartilhamento de recursos. 11. Lei Geral de Proteção de Dados Pessoais — LGPD (Lei nº 13.709/2018): conceitos, princípios e direitos do titular. 12. Transformação digital no serviço público: governo eletrônico, plataforma Gov.br e assinatura eletrônica de documentos.",
+   "Raciocínio Lógico-Matemático": "1. Estruturas lógicas: proposições simples e compostas; conectivos lógicos; tabelas-verdade; tautologia, contradição e contingência; equivalências lógicas e leis de De Morgan; negação de proposições simples e compostas. 2. Lógica de argumentação: argumentos válidos e inválidos; silogismos; inferências, deduções e conclusões; analogias. 3. Lógica de primeira ordem: quantificadores universal e existencial e suas negações. 4. Diagramas lógicos e teoria dos conjuntos: operações, diagramas de Venn e problemas de contagem com conjuntos. 5. Sequências lógicas, numéricas, alfabéticas e figurativas; reconhecimento de padrões. 6. Problemas envolvendo relações entre pessoas, objetos, lugares e eventos fictícios, com dedução de novas informações a partir das condições apresentadas. 7. Princípios de contagem: princípio fundamental da contagem, arranjos, permutações e combinações. 8. Noções de probabilidade. 9. Conjuntos numéricos: números naturais, inteiros, racionais e reais; operações e propriedades; múltiplos e divisores; MMC e MDC. 10. Razão, proporção, divisão proporcional e regra de três simples e composta. 11. Porcentagem. 12. Matemática financeira: juros simples e compostos, descontos e taxas. 13. Equações e inequações de primeiro e segundo graus; sistemas de equações do primeiro grau. 14. Funções de primeiro e segundo graus. 15. Sistemas de medidas: comprimento, área, volume, massa, capacidade e tempo; conversões. 16. Geometria plana e espacial: perímetro, área, volume, ângulos e teorema de Pitágoras. 17. Estatística descritiva: leitura e interpretação de tabelas e gráficos; média, moda e mediana."
+  },
+  "medio": {
+   "Língua Portuguesa": "1. Compreensão e interpretação de gêneros textuais variados. 2. Tipologia textual: narração, descrição, dissertação, exposição e injunção. 3. Recursos de textualidade: coesão, coerência, intertextualidade e progressão textual. 4. Ortografia oficial, conforme o Acordo Ortográfico da Língua Portuguesa: emprego das letras, acentuação gráfica e pontuação. 5. Semântica: significação das palavras, sinonímia, antonímia, paronímia, homonímia, polissemia, denotação, conotação e efeitos de sentido. 6. Estrutura e formação das palavras. 7. Classes de palavras, flexões e emprego: substantivo, artigo, numeral, adjetivo, pronome, verbo, advérbio, preposição, conjunção e interjeição. 8. Estrutura morfossintática do período simples e composto: termos da oração e relações de coordenação e subordinação entre orações e termos da oração. 9. Concordância verbal e nominal. 10. Regência verbal e nominal. 11. Emprego do sinal indicativo de crase. 12. Colocação pronominal. 13. Funções e empregos das palavras “que” e “se”. 14. Emprego dos porquês. 15. Funções da linguagem. 16. Variação linguística e adequação da linguagem às diferentes situações comunicativas. 17. Reescrita de frases e parágrafos: substituição, deslocamento, paralelismo e manutenção do sentido. 18. Estilística: figuras de som, de sintaxe, de palavras e de pensamento.",
+   "Noções de Informática": "1. Conceitos básicos de informática: noções de hardware e software; componentes básicos de um computador; periféricos de entrada e saída; unidades de armazenamento. 2. Sistema operacional Microsoft Windows (versões 10 e 11): área de trabalho, área de transferência, ícones, janelas e menus; conceito de pastas, arquivos e atalhos; criação, cópia, movimentação, renomeação, exclusão e busca de arquivos e pastas; lixeira; compactação de arquivos. 3. Editor de textos Microsoft Word (versões 2016 e superiores): criação, edição, formatação e salvamento de documentos; formatação de fontes e parágrafos; marcadores e numeração; inserção de tabelas e imagens; cabeçalho e rodapé; numeração de páginas; verificação ortográfica; impressão. 4. Planilha eletrônica Microsoft Excel (versões 2016 e superiores): conceitos de células, linhas, colunas e pastas de trabalho; criação e formatação de planilhas; fórmulas e funções básicas (SOMA, MÉDIA, MÁXIMO, MÍNIMO, SE e CONT.SE); elaboração de gráficos; classificação e filtro de dados; impressão. 5. Editor de apresentações Microsoft PowerPoint (versões 2016 e superiores): criação e edição de apresentações; inserção de textos, imagens e objetos; animação e transição de slides; apresentação de slides. 6. Internet: conceitos básicos de navegação; navegadores (Google Chrome, Mozilla Firefox e Microsoft Edge); sites, links e mecanismos de busca; download de arquivos; favoritos. 7. Correio eletrônico: envio, recebimento, resposta e encaminhamento de mensagens; anexação de arquivos; campos Para, Cc e Cco; webmail. 8. Noções de armazenamento em nuvem: conceitos e principais serviços (Google Drive e Microsoft OneDrive). 9. Noções de segurança da informação: cuidados no uso da internet e do correio eletrônico; vírus e programas maliciosos; antivírus; senhas seguras; cópias de segurança (backup); golpes virtuais (phishing). 10. Noções básicas da Lei Geral de Proteção de Dados Pessoais — LGPD (Lei nº 13.709/2018). 11. Noções de inteligência artificial: conceitos básicos; assistentes virtuais e ferramentas de IA generativa; aplicações no cotidiano e no serviço público; cuidados e limites no uso de ferramentas de inteligência artificial (privacidade, veracidade das informações e uso responsável).",
+   "Raciocínio Lógico-Matemático": "1. Estruturas lógicas: proposições simples e compostas; conectivos lógicos; equivalências e negações de proposições. 2. Lógica de argumentação: analogias, inferências, deduções e conclusões. 3. Diagramas lógicos e operações com conjuntos. 4. Sequências lógicas e reconhecimento de padrões. 5. Raciocínio lógico-verbal, numérico e analítico. 6. Problemas envolvendo relações entre pessoas, objetos, lugares e eventos fictícios, com dedução de novas informações a partir das condições apresentadas. 7. Orientação espacial e temporal. 8. Princípios básicos de contagem. 9. Compreensão, análise e interpretação de situações que exijam a identificação de relações lógicas, a organização de informações e a formulação de conclusões válidas. 10. Operações com números reais. 11. Mínimo múltiplo comum e máximo divisor comum. 12. Razão, proporção e regra de três simples e composta. 13. Porcentagem. 14. Média aritmética simples e ponderada. 15. Juros simples e compostos. 16. Equações de primeiro e segundo graus e sistemas de equações do primeiro grau. 17. Relações entre grandezas e sistemas usuais de medidas. 18. Noções de geometria: formas geométricas, perímetro, área, volume, ângulos e teorema de Pitágoras."
+  },
+  "fundamental": {
+   "Língua Portuguesa": "1. Compreensão e interpretação de textos de uso prático no cotidiano, como avisos, bilhetes, cartas, notícias, anúncios, receitas, instruções, formulários, histórias e tirinhas. 2. Identificação do tema, da finalidade, das informações explícitas e implícitas e da ideia principal do texto. 3. Ortografia oficial, conforme o Acordo Ortográfico da Língua Portuguesa: emprego das letras, uso de maiúsculas e minúsculas e grafia correta das palavras. 4. Separação e classificação das palavras quanto ao número de sílabas. 5. Acentuação gráfica. 6. Pontuação e seus efeitos de sentido. 7. Estrutura e formação das palavras: radical, prefixo e sufixo; palavras primitivas, derivadas e compostas. 8. Classes de palavras, flexões e emprego: substantivo, artigo, adjetivo, numeral, pronome, verbo, advérbio, preposição, conjunção e interjeição. 9. Flexão dos substantivos e adjetivos em gênero e número; graus do substantivo e do adjetivo. 10. Emprego dos verbos nos tempos presente, passado e futuro. 11. Sintaxe do período simples: frase, oração e termos essenciais, integrantes e acessórios da oração. 12. Concordância nominal e verbal. 13. Semântica: significação das palavras; sinônimos, antônimos, homônimos, parônimos e polissemia. 14. Emprego dos porquês. 15. Variação linguística e adequação da linguagem às diferentes situações de comunicação.",
+   "Raciocínio Lógico-Matemático": "1. Números e operações: números naturais, inteiros e racionais. 2. Sistema de numeração decimal: unidade, dezena, centena e milhar. 3. Noções de dúzia e arroba. 4. Grandezas proporcionais: razão e proporção. 5. Regra de três simples e cálculo do valor desconhecido. 6. Geometria plana. 7. Sistemas de medidas: comprimento, capacidade, massa, superfície e volume. 8. Tratamento da informação: leitura e interpretação de gráficos e tabelas.",
+   "Atualidades": "Fatos políticos, econômicos, sociais e culturais, nacionais e internacionais, ocorridos entre janeiro de 2026 e a data de realização das provas, divulgados na mídia local, estadual e/ou nacional."
+  },
+  "professor": {
+   "Língua Portuguesa": "1.Compreensão e interpretação de gêneros textuais variados: textos literários e não literários; tipologias narrativa, descritiva e argumentativa; organização interna e construção dos sentidos do texto. 2. Textualidade: coesão, coerência, intertextualidade, paralelismo e mecanismos de referenciação e sequenciação textual. 3. Semântica: sentido e emprego dos vocábulos; campos semânticos; sinonímia, antonímia, homonímia, paronímia, polissemia e seus efeitos discursivos. 4. Estrutura e formação das palavras: processos de derivação e composição; mecanismos de flexão nominal e verbal. 5. Classes de palavras e suas funções textual-discursivas: substantivo, artigo, numeral, adjetivo, pronome, verbo, advérbio, preposição, conjunção e interjeição; emprego dos tempos e modos verbais. 6. Estrutura morfossintática do período simples e composto: frase, oração e período; termos da oração; relações de coordenação e subordinação entre orações e termos da oração; transitividade verbal; concordância nominal e verbal; regência nominal e verbal; colocação pronominal. 7. Emprego do sinal indicativo de crase; funções e empregos das palavras “que” e “se”; emprego dos porquês. 8. Ortografia oficial, conforme o Acordo Ortográfico da Língua Portuguesa: emprego das letras e acentuação gráfica. 9. Pontuação. 10. Estilística: figuras de sintaxe, de som, de palavras e de pensamento. 11. Reescrita de frases e parágrafos: substituição, deslocamento e paralelismo. 12. Variação linguística e adequação à norma-padrão.",
+   "Noções de Informática": "1. Conceitos básicos de informática: hardware, software, componentes, periféricos e unidades de armazenamento e processamento. 2. Microsoft Windows 10 e 11: área de trabalho, configurações, contas de usuário e gerenciamento de arquivos, pastas, programas e atalhos. 3. Microsoft Office 2016 e versões superiores: Word — edição, formatação, tabelas, sumários, revisão, impressão e mala direta; Excel — células, fórmulas, funções, gráficos, filtros, formatação condicional, validação de dados e tabelas dinâmicas; PowerPoint — criação, edição, formatação, animações, transições e apresentação de slides. 4. LibreOffice: Writer, Calc e Impress; utilização e equivalência com o Microsoft Office. 5. Internet e intranet: navegadores, endereços eletrônicos, hiperlinks, mecanismos de busca, download, upload, favoritos e histórico. 6. Correio eletrônico: envio, resposta, encaminhamento, anexos, campos de destinatários e organização de mensagens. 7. Computação em nuvem e ferramentas colaborativas: Google Drive, OneDrive, Dropbox, Google Workspace e Microsoft Teams. 8. Inteligência artificial: conceitos básicos; inteligência artificial generativa; elaboração de comandos (prompts); aplicações na produção, revisão, resumo e análise de conteúdos; limitações, vieses, verificação das informações e uso ético e responsável. 9. Segurança da informação: princípios, ameaças virtuais, engenharia social, mecanismos de proteção, autenticação, certificação digital, backup e navegação segura. 10. Redes de computadores: conceitos, tipos de redes, equipamentos, meios de transmissão e compartilhamento de recursos. 11. Lei Geral de Proteção de Dados Pessoais — LGPD (Lei nº 13.709/2018): conceitos, princípios e direitos do titular. 12. Transformação digital no serviço público: governo eletrônico, plataforma Gov.br e assinatura eletrônica de documentos.",
+   "Conhecimentos Específicos (Pedagógicos)": "1. Concepções contemporâneas de infância, criança e educação. Pedagogia da infância. Educação integral e desenvolvimento humano. Relação escola-família-comunidade. 2. Diretrizes Curriculares Nacionais para a Educação Infantil (DCNEI). Direitos de aprendizagem e desenvolvimento. Campos de experiências na Educação Infantil. Interações e brincadeira como eixos estruturantes. Ludicidade e culturas infantis. Organização dos tempos, espaços e materiais pedagógicos. 3. Desenvolvimento infantil: aspectos motores, cognitivos, linguísticos, afetivos, sociais e socioemocionais. Processos de aprendizagem e desenvolvimento na infância. 4. Alfabetização e letramento na perspectiva sociointeracionista. Consciência fonológica. Psicogênese da língua escrita (Emilia Ferreiro e Ana Teberosky). Oralidade, leitura, escrita e produção textual. Gêneros textuais. Práticas sociais de leitura e escrita. Formação de leitores. Literatura infantil. Multiletramentos, letramento digital e cultura digital. 5. Educação matemática nos Anos Iniciais: desenvolvimento do pensamento lógico-matemático. Numeracia. Resolução de problemas e situações-problema. Educação estatística. Pensamento computacional nos Anos Iniciais e fundamentos da BNCC da Computação. 6. Currículo, didática e avaliação: planejamento e organização do trabalho pedagógico. Currículo e interdisciplinaridade. Aprendizagem significativa. Metodologias ativas. Práticas investigativas. Projeto Político-Pedagógico. Avaliação diagnóstica, formativa e processual. Recomposição das aprendizagens e estratégias de intervenção pedagógica. Gestão da sala de aula, convivência escolar e mediação pedagógica. 7. Inclusão e diversidade: educação inclusiva na perspectiva da educação especial. Atendimento Educacional Especializado (AEE). Acessibilidade e Desenho Universal para a Aprendizagem (DUA). Transtornos do neurodesenvolvimento e estratégias pedagógicas de acompanhamento das aprendizagens. 8. Tecnologias e cultura digital: tecnologias digitais na educação. Ambientes virtuais de aprendizagem. Práticas pedagógicas mediadas por tecnologias. Cultura digital, inovação pedagógica e uso crítico, ético e responsável das tecnologias. 9. Direitos humanos, relações étnico-raciais e sustentabilidade: educação em direitos humanos, democracia e cidadania. Educação antirracista. História e cultura afro-brasileira, africana e indígena. Lei nº 10.639/2003 e Lei nº 11.645/2008. Diversidade sociocultural, identidade e contextos educacionais de Elesbão Veloso e do Piauí. Sustentabilidade, educação ambiental e cultura de paz. 10. Fundamentos históricos, filosóficos, sociológicos e psicológicos da educação. Educação, sociedade, cultura e trabalho. História da educação brasileira. Função social da escola pública. 11. Concepções e tendências pedagógicas contemporâneas: pedagogia tradicional, escolanovista, construtivista, sociointeracionista, histórico-crítica e libertadora. 12. Contribuições de autores e teóricos da educação, tais como Paulo Freire, Jean Piaget, Lev Vygotsky, Emilia Ferreiro, Henri Wallon, Dermeval Saviani, José Carlos Libâneo, Cipriano Luckesi, Maurice Tardif e Philippe Perrenoud, para a aprendizagem, o currículo, a avaliação e a formação docente. 13. Gestão democrática da educação. Projeto Político-Pedagógico. Planejamento educacional. Currículo e organização do trabalho pedagógico. 14. Políticas públicas educacionais: Constituição Federal de 1988 (direito à educação); Lei de Diretrizes e Bases da Educação Nacional – LDB nº 9.394/1996 e suas alterações; Plano Nacional de Educação – PNE (Lei nº 15.388/2026); regime de colaboração entre os entes federativos. 15. Financiamento da educação básica: FUNDEB. Formação inicial e continuada de professores. 16. Avaliação institucional e avaliação em larga escala: SAEB, IDEB, avaliações diagnósticas, monitoramento e indicadores educacionais. 17. Base Nacional Comum Curricular (BNCC)."
+  },
+  "tecnico": {
+   "Língua Portuguesa": "1. Compreensão e interpretação de gêneros textuais variados. 2. Tipologia textual: narração, descrição, dissertação, exposição e injunção. 3. Recursos de textualidade: coesão, coerência, intertextualidade e progressão textual. 4. Ortografia oficial, conforme o Acordo Ortográfico da Língua Portuguesa: emprego das letras, acentuação gráfica e pontuação. 5. Semântica: significação das palavras, sinonímia, antonímia, paronímia, homonímia, polissemia, denotação, conotação e efeitos de sentido. 6. Estrutura e formação das palavras. 7. Classes de palavras, flexões e emprego: substantivo, artigo, numeral, adjetivo, pronome, verbo, advérbio, preposição, conjunção e interjeição. 8. Estrutura morfossintática do período simples e composto: termos da oração e relações de coordenação e subordinação entre orações e termos da oração. 9. Concordância verbal e nominal. 10. Regência verbal e nominal. 11. Emprego do sinal indicativo de crase. 12. Colocação pronominal. 13. Funções e empregos das palavras “que” e “se”. 14. Emprego dos porquês. 15. Funções da linguagem. 16. Variação linguística e adequação da linguagem às diferentes situações comunicativas. 17. Reescrita de frases e parágrafos: substituição, deslocamento, paralelismo e manutenção do sentido. 18. Estilística: figuras de som, de sintaxe, de palavras e de pensamento.",
+   "Noções de Informática": "1. Conceitos básicos de informática: noções de hardware e software; componentes básicos de um computador; periféricos de entrada e saída; unidades de armazenamento. 2. Sistema operacional Microsoft Windows (versões 10 e 11): área de trabalho, área de transferência, ícones, janelas e menus; conceito de pastas, arquivos e atalhos; criação, cópia, movimentação, renomeação, exclusão e busca de arquivos e pastas; lixeira; compactação de arquivos. 3. Editor de textos Microsoft Word (versões 2016 e superiores): criação, edição, formatação e salvamento de documentos; formatação de fontes e parágrafos; marcadores e numeração; inserção de tabelas e imagens; cabeçalho e rodapé; numeração de páginas; verificação ortográfica; impressão. 4. Planilha eletrônica Microsoft Excel (versões 2016 e superiores): conceitos de células, linhas, colunas e pastas de trabalho; criação e formatação de planilhas; fórmulas e funções básicas (SOMA, MÉDIA, MÁXIMO, MÍNIMO, SE e CONT.SE); elaboração de gráficos; classificação e filtro de dados; impressão. 5. Editor de apresentações Microsoft PowerPoint (versões 2016 e superiores): criação e edição de apresentações; inserção de textos, imagens e objetos; animação e transição de slides; apresentação de slides. 6. Internet: conceitos básicos de navegação; navegadores (Google Chrome, Mozilla Firefox e Microsoft Edge); sites, links e mecanismos de busca; download de arquivos; favoritos. 7. Correio eletrônico: envio, recebimento, resposta e encaminhamento de mensagens; anexação de arquivos; campos Para, Cc e Cco; webmail. 8. Noções de armazenamento em nuvem: conceitos e principais serviços (Google Drive e Microsoft OneDrive). 9. Noções de segurança da informação: cuidados no uso da internet e do correio eletrônico; vírus e programas maliciosos; antivírus; senhas seguras; cópias de segurança (backup); golpes virtuais (phishing). 10. Noções básicas da Lei Geral de Proteção de Dados Pessoais — LGPD (Lei nº 13.709/2018). 11. Noções de inteligência artificial: conceitos básicos; assistentes virtuais e ferramentas de IA generativa; aplicações no cotidiano e no serviço público; cuidados e limites no uso de ferramentas de inteligência artificial (privacidade, veracidade das informações e uso responsável).",
+   "Raciocínio Lógico-Matemático": "1. Estruturas lógicas: proposições simples e compostas; conectivos lógicos; equivalências e negações de proposições. 2. Lógica de argumentação: analogias, inferências, deduções e conclusões. 3. Diagramas lógicos e operações com conjuntos. 4. Sequências lógicas e reconhecimento de padrões. 5. Raciocínio lógico-verbal, numérico e analítico. 6. Problemas envolvendo relações entre pessoas, objetos, lugares e eventos fictícios, com dedução de novas informações a partir das condições apresentadas. 7. Orientação espacial e temporal. 8. Princípios básicos de contagem. 9. Compreensão, análise e interpretação de situações que exijam a identificação de relações lógicas, a organização de informações e a formulação de conclusões válidas. 10. Operações com números reais. 11. Mínimo múltiplo comum e máximo divisor comum. 12. Razão, proporção e regra de três simples e composta. 13. Porcentagem. 14. Média aritmética simples e ponderada. 15. Juros simples e compostos. 16. Equações de primeiro e segundo graus e sistemas de equações do primeiro grau. 17. Relações entre grandezas e sistemas usuais de medidas. 18. Noções de geometria: formas geométricas, perímetro, área, volume, ângulos e teorema de Pitágoras."
+  }
+ }
+}

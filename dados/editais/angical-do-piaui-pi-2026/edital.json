@@ -1,0 +1,535 @@
+{
+ "slug": "angical-do-piaui-pi-2026",
+ "pasta": "angicalDoPiaui2026",
+ "constante": "ANGICAL_DO_PIAUI",
+ "municipio": "Angical do Piauí",
+ "dataProva": "2027-02-14",
+ "orgao": "Prefeitura Municipal de Angical do Piauí",
+ "numero": "Edital nº 02/2026",
+ "links": [
+  {
+   "titulo": "Página do concurso no Instituto Legatus",
+   "url": "https://www.legatus.org.br/concursos/167/municipio-de-angical-do-piaui-concurso-publico/"
+  },
+  {
+   "titulo": "Edital nº 02/2026",
+   "url": "https://www.legatus.org.br/concursos/3350/download/"
+  }
+ ],
+ "retificacoes": [],
+ "cronograma": [
+  {
+   "inicio": "2026-12-07",
+   "fim": "2027-01-08",
+   "texto": "Inscrições, pela internet"
+  },
+  {
+   "inicio": "2026-12-28",
+   "texto": "Resultado dos pedidos de isenção"
+  },
+  {
+   "inicio": "2026-12-29",
+   "fim": "2026-12-30",
+   "texto": "Recursos da isenção"
+  },
+  {
+   "inicio": "2027-01-04",
+   "texto": "Resultado dos recursos da isenção"
+  },
+  {
+   "inicio": "2027-01-11",
+   "texto": "Último dia para pagar a taxa"
+  },
+  {
+   "inicio": "2027-02-05",
+   "texto": "Locais de prova, no Cartão de Informação"
+  },
+  {
+   "inicio": "2027-02-14",
+   "texto": "Prova objetiva"
+  },
+  {
+   "inicio": "2027-02-15",
+   "texto": "Gabarito preliminar"
+  },
+  {
+   "inicio": "2027-02-16",
+   "fim": "2027-02-17",
+   "texto": "Recursos do gabarito"
+  },
+  {
+   "inicio": "2027-03-16",
+   "texto": "Resultado preliminar da prova objetiva"
+  },
+  {
+   "inicio": "2027-04-01",
+   "texto": "Resultado final"
+  }
+ ],
+ "inscricoes": {
+  "inicio": "2026-12-07",
+  "fim": "2027-01-08"
+ },
+ "uf": "PI",
+ "ano": 2026,
+ "camara": false,
+ "banca": "Legatus",
+ "cadastroReserva": true,
+ "regime": "Estatutário.",
+ "validade": "2 (dois) anos, contados da homologação do resultado final, prorrogável uma única vez pelo mesmo período.",
+ "provas": [
+  {
+   "nivel": "superior",
+   "materias": [
+    {
+     "nome": "Língua Portuguesa",
+     "questoes": 10,
+     "valor": 2,
+     "total": 20
+    },
+    {
+     "nome": "Raciocínio Lógico-Matemático",
+     "questoes": 5,
+     "valor": 2,
+     "total": 10
+    },
+    {
+     "nome": "Noções de Informática",
+     "questoes": 5,
+     "valor": 2,
+     "total": 10
+    },
+    {
+     "nome": "Conhecimentos Específicos e Locais",
+     "questoes": 20,
+     "valor": 3,
+     "total": 60
+    }
+   ]
+  },
+  {
+   "nivel": "medio",
+   "materias": [
+    {
+     "nome": "Língua Portuguesa",
+     "questoes": 10,
+     "valor": 2,
+     "total": 20
+    },
+    {
+     "nome": "Raciocínio Lógico-Matemático",
+     "questoes": 5,
+     "valor": 2,
+     "total": 10
+    },
+    {
+     "nome": "Noções de Informática",
+     "questoes": 5,
+     "valor": 2,
+     "total": 10
+    },
+    {
+     "nome": "Conhecimentos Específicos e Locais",
+     "questoes": 20,
+     "valor": 3,
+     "total": 60
+    }
+   ]
+  },
+  {
+   "nivel": "tecnico",
+   "materias": [
+    {
+     "nome": "Língua Portuguesa",
+     "questoes": 10,
+     "valor": 2,
+     "total": 20
+    },
+    {
+     "nome": "Raciocínio Lógico-Matemático",
+     "questoes": 5,
+     "valor": 2,
+     "total": 10
+    },
+    {
+     "nome": "Noções de Informática",
+     "questoes": 5,
+     "valor": 2,
+     "total": 10
+    },
+    {
+     "nome": "Conhecimentos Específicos e Locais",
+     "questoes": 20,
+     "valor": 3,
+     "total": 60
+    }
+   ]
+  },
+  {
+   "nivel": "fundamental",
+   "materias": [
+    {
+     "nome": "Língua Portuguesa",
+     "questoes": 10,
+     "valor": 2,
+     "total": 20
+    },
+    {
+     "nome": "Raciocínio Lógico-Matemático",
+     "questoes": 5,
+     "valor": 2,
+     "total": 10
+    },
+    {
+     "nome": "Atualidades",
+     "questoes": 5,
+     "valor": 2,
+     "total": 10
+    },
+    {
+     "nome": "Conhecimentos Específicos e Locais",
+     "questoes": 20,
+     "valor": 3,
+     "total": 60
+    }
+   ]
+  }
+ ],
+ "notaMinima": "60 dos 100 pontos da prova objetiva e 36 dos 60 pontos de Conhecimentos Específicos e Locais.",
+ "cargos": [
+  {
+   "codigo": 1,
+   "nome": "Assistente Social",
+   "nivel": "superior",
+   "vagas": 2,
+   "vagasTexto": "02 + CR",
+   "salario": "R$ 2.230,07",
+   "carga": "30h semanais",
+   "taxa": "R$ 140,00",
+   "requisitos": [
+    "Curso superior em Serviço Social e registro no conselho de classe."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 14/02/2027 (data prevista), pela manhã. 40 questões com até 5 alternativas, 3h30. Para passar: 60 dos 100 pontos no total e 36 dos 60 pontos de Conhecimentos Específicos e Locais."
+    }
+   ],
+   "prova": "superior",
+   "area": "social_juridico",
+   "profissoes": [
+    "servico_social"
+   ],
+   "especificos": "Fundamentos históricos, teóricos e metodológicos do Serviço Social. Movimento de reconceituação e projeto ético-político profissional. Questão social e suas expressões na sociedade brasileira contemporânea. Espaços sócio-ocupacionais, atribuições, competências, autonomia, limites e possibilidades da atuação profissional nas esferas pública e privada e nas organizações da sociedade civil. Instrumentalidade do Serviço Social: estudo social, visita domiciliar, entrevista, abordagem, acolhimento, parecer, laudo, relatório, prontuário, encaminhamento, trabalho com grupos, planejamento, monitoramento e avaliação. Pesquisa social e sistematização da prática profissional. Ética profissional e Código de Ética do Assistente Social. Lei nº 8.662/1993 e alterações. Resoluções do Conselho Federal de Serviço Social aplicáveis ao exercício profissional. Direitos humanos, cidadania, diversidade, relações étnico-raciais, gênero, família, território e trabalho em equipe interdisciplinar. Seguridade Social: saúde, previdência e assistência social. Lei nº 8.742/1993 e alterações - Lei Orgânica da Assistência Social. Política Nacional de Assistência Social - PNAS/2004. Sistema Único de Assistência Social - SUAS; NOB/SUAS; NOB-RH/SUAS; vigilância socioassistencial; gestão, financiamento, controle social e participação popular. Tipificação Nacional de Serviços Socioassistenciais. Proteção social básica e especial. CRAS, CREAS, PAIF, PAEFI, Serviço de Convivência e Fortalecimento de Vínculos, benefícios eventuais, Benefício de Prestação Continuada e Cadastro Único. Programa Bolsa Família, nos termos da Lei nº 14.601/2023 e alterações. Estatuto da Criança e do Adolescente - Lei nº 8.069/1990 e alterações. Estatuto da Pessoa Idosa - Lei nº 10.741/2003 e alterações. Lei Brasileira de Inclusão da Pessoa com Deficiência - Lei nº 13.146/2015. Lei nº 7.853/1989 e alterações. Lei Maria da Penha - Lei nº 11.340/2006. Reforma Psiquiátrica e proteção das pessoas com transtornos mentais - Lei nº 10.216/2001. Atuação do Serviço Social nas políticas de saúde, educação, habitação, trabalho, assistência social e sociojurídica. Aspectos econômicos, sociais, históricos, geográficos e culturais do Município de Angical do Piauí-PI."
+  },
+  {
+   "codigo": 2,
+   "nome": "Cirurgião Dentista",
+   "nivel": "superior",
+   "vagas": 1,
+   "vagasTexto": "01 + CR",
+   "salario": "R$ 2.500,00",
+   "carga": "40h semanais",
+   "taxa": "R$ 140,00",
+   "requisitos": [
+    "Curso superior em Odontologia e registro no conselho de classe."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 14/02/2027 (data prevista), pela manhã. 40 questões com até 5 alternativas, 3h30. Para passar: 60 dos 100 pontos no total e 36 dos 60 pontos de Conhecimentos Específicos e Locais."
+    }
+   ],
+   "prova": "superior",
+   "area": "saude_superior",
+   "profissoes": [
+    "odontologia"
+   ],
+   "especificos": "Sistema Único de Saúde: princípios, diretrizes, organização, controle social e legislação básica. Política Nacional de Atenção Básica. Estratégia Saúde da Família e organização da saúde bucal na Atenção Primária. Política Nacional de Saúde Bucal. Planejamento, territorialização, acolhimento, trabalho em equipe, referência e contrarreferência. Epidemiologia, vigilância e indicadores de saúde bucal. Promoção, prevenção e educação em saúde bucal nos ciclos de vida. Fluoretação das águas de abastecimento, uso racional do flúor e vigilância da qualidade da água. Anatomia e fisiologia do sistema estomatognático. Anamnese, exame clínico, exames complementares, diagnóstico, prognóstico e plano de tratamento. Cariologia; cárie na primeira infância; prevenção e tratamento da cárie dentária. Dentística restauradora e materiais odontológicos. Periodontia. Endodontia: morfologia interna, acesso coronário, microbiologia, patologias pulpares e periapicais, diagnóstico, tratamento conservador da polpa, preparo, irrigação, medicação intracanal e obturação dos canais radiculares. Estomatologia e patologia oral. Diagnóstico e manejo de lesões bucais, infecções e neoplasias. Cirurgia oral menor, exodontias, alveolite, hemorragias, traumatismos dentoalveolares e urgências odontológicas. Odontopediatria. Atenção odontológica à gestante, à pessoa idosa, à pessoa com deficiência e aos pacientes com condições sistêmicas. Oclusão e noções de deformidades dentofaciais. Farmacologia, anestesiologia, prescrição e uso racional de medicamentos em Odontologia. Biossegurança, prevenção e controle de infecções, esterilização, gerenciamento de resíduos e normas sanitárias. Segurança do paciente. Prontuário odontológico, sigilo e responsabilidade profissional. Lei nº 5.081/1966, Código de Ética Odontológica e normas vigentes do Conselho Federal de Odontologia. Aspectos econômicos, sociais, históricos, geográficos e culturais do Município de Angical do Piauí-PI."
+  },
+  {
+   "codigo": 3,
+   "nome": "Enfermeiro Plantonista",
+   "nivel": "superior",
+   "vagas": 2,
+   "vagasTexto": "02 + CR",
+   "salario": "R$ 1.800,00 + complemento do piso",
+   "carga": "40h semanais",
+   "taxa": "R$ 140,00",
+   "requisitos": [
+    "Curso superior em Enfermagem e registro no conselho de classe."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 14/02/2027 (data prevista), pela manhã. 40 questões com até 5 alternativas, 3h30. Para passar: 60 dos 100 pontos no total e 36 dos 60 pontos de Conhecimentos Específicos e Locais."
+    }
+   ],
+   "prova": "superior",
+   "area": "saude_superior",
+   "profissoes": [
+    "enfermagem"
+   ],
+   "especificos": "Sistema Único de Saúde: princípios, diretrizes, organização, legislação, regionalização, participação e controle social. Política Nacional de Atenção Básica. Estratégia Saúde da Família, territorialização, acolhimento, coordenação do cuidado, visita domiciliar, trabalho em equipe e atuação das equipes multiprofissionais na Atenção Primária à Saúde - eMulti. Política Nacional de Humanização. Vigilância epidemiológica, sanitária, ambiental e em saúde do trabalhador. Sistemas de informação em saúde, e-SUS APS, indicadores, notificações compulsórias e investigação epidemiológica. Processo de enfermagem, consulta de enfermagem, exame físico, registros, diagnósticos, planejamento, implementação e avaliação da assistência. Sinais vitais; administração e cálculo de medicamentos; farmacologia básica; oxigenoterapia; hemoterapia; terapia nutricional; coleta de material; sondagens; curativos; prevenção e tratamento de lesões; esterilização, desinfecção e biossegurança. Segurança do paciente, prevenção e controle de infecções e gerenciamento de resíduos de serviços de saúde. Saúde da criança e do adolescente: assistência ao recém-nascido, crescimento e desenvolvimento, alimentação, aleitamento materno, imunização, doenças prevalentes, violência e prevenção de agravos. Saúde da mulher: planejamento reprodutivo, pré-natal de risco habitual e alto risco, parto, puerpério, prevenção dos cânceres do colo do útero e da mama, climatério e violência. Saúde do adulto, do homem e da pessoa idosa: hipertensão, diabetes, condições cardiovasculares, respiratórias, renais, gastrointestinais, endócrinas, metabólicas, neurológicas, osteoarticulares e oncológicas; envelhecimento saudável e cuidados paliativos. Doenças transmissíveis e não transmissíveis; tuberculose, hanseníase, dengue, chikungunya, zika, influenza, covid-19, leishmaniose e Infecções Sexualmente Transmissíveis. Saúde mental, redução de danos, Rede de Atenção Psicossocial, CAPS e cuidado às pessoas que fazem uso de álcool e outras drogas. Urgências e emergências; suporte básico de vida; classificação de risco e assistência ao paciente clínico e cirúrgico. Gestão dos serviços de enfermagem, liderança, dimensionamento, supervisão, educação permanente, avaliação, auditoria e qualidade da atenção. Lei nº 7.498/1986, Decreto nº 94.406/1987, Código de Ética dos Profissionais de Enfermagem - Resolução Cofen nº 564/2017 - e demais normas vigentes. Política Nacional de Atenção às Urgências e Rede de Atenção às Urgências e Emergências – RUE/SAMU 192. Acolhimento com classificação de risco. Urgências e emergências clínicas e traumáticas: suporte avançado de vida, parada cardiorrespiratória, choque e politraumatismo. Assistência de enfermagem ao paciente crítico. Aspectos econômicos, sociais, históricos, geográficos e culturais do Município de Angical do Piauí-PI."
+  },
+  {
+   "codigo": 4,
+   "nome": "Farmacêutico",
+   "nivel": "superior",
+   "vagas": null,
+   "vagasTexto": "CR",
+   "salario": "R$ 2.500,00",
+   "carga": "40h semanais",
+   "taxa": "R$ 140,00",
+   "requisitos": [
+    "Curso superior em Farmácia e registro no conselho de classe."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 14/02/2027 (data prevista), pela manhã. 40 questões com até 5 alternativas, 3h30. Para passar: 60 dos 100 pontos no total e 36 dos 60 pontos de Conhecimentos Específicos e Locais."
+    }
+   ],
+   "prova": "superior",
+   "area": "saude_superior",
+   "profissoes": [
+    "farmacia"
+   ],
+   "especificos": "Farmacologia geral: farmacocinética, farmacodinâmica, vias de administração, biodisponibilidade e bioequivalência. Interações medicamentosas, reações adversas e intoxicações. Farmacologia dos principais grupos terapêuticos: antimicrobianos, analgésicos, anti-inflamatórios, anti-hipertensivos, hipoglicemiantes, psicofármacos e medicamentos que atuam nos grandes sistemas. Assistência farmacêutica no SUS: ciclo da assistência farmacêutica (seleção, programação, aquisição, armazenamento, distribuição e dispensação). Política Nacional de Medicamentos e Política Nacional de Assistência Farmacêutica. RENAME, REMUME e componentes básico, estratégico e especializado. Uso racional de medicamentos e dispensação farmacêutica. Medicamentos genéricos (Lei nº 9.787/1999). Medicamentos sujeitos a controle especial: Portaria SVS/MS nº 344/1998 e escrituração. Controle de antimicrobianos (RDC nº 471/2021). Cuidado farmacêutico, acompanhamento farmacoterapêutico e conciliação medicamentosa. Farmacotécnica e formas farmacêuticas. Cálculos farmacêuticos. Armazenamento, conservação, transporte e gestão de estoques de medicamentos. Farmacovigilância, tecnovigilância e notificações à ANVISA. Boas práticas farmacêuticas e legislação sanitária. Gerenciamento de resíduos de serviços de saúde. Biossegurança. Ética e legislação profissional farmacêutica. Legislação do SUS: Leis Federais nº 8.080/1990 e nº 8.142/1990, princípios, diretrizes, financiamento e controle social. Aspectos econômicos, sociais, históricos, geográficos e culturais do Município de Angical do Piauí-PI."
+  },
+  {
+   "codigo": 5,
+   "nome": "Fonoaudiólogo",
+   "nivel": "superior",
+   "vagas": 1,
+   "vagasTexto": "01 + CR",
+   "salario": "R$ 3.519,11",
+   "carga": "40h semanais",
+   "taxa": "R$ 140,00",
+   "requisitos": [
+    "Curso superior em Fonoaudiologia e registro no conselho de classe."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 14/02/2027 (data prevista), pela manhã. 40 questões com até 5 alternativas, 3h30. Para passar: 60 dos 100 pontos no total e 36 dos 60 pontos de Conhecimentos Específicos e Locais."
+    }
+   ],
+   "prova": "superior",
+   "area": "saude_superior",
+   "profissoes": [
+    "fonoaudiologia"
+   ],
+   "especificos": "Fundamentos, legislação, ética e exercício profissional da Fonoaudiologia. Atuação fonoaudiológica no Sistema Único de Saúde, na Atenção Primária, na escola, no hospital, na atenção domiciliar e em equipes multiprofissionais. Anatomia, fisiologia e desenvolvimento do sistema estomatognático: respiração, sucção, mastigação, deglutição e fala. Motricidade orofacial: avaliação, diagnóstico, prevenção e intervenção. Linguagem oral e escrita: aquisição, desenvolvimento, fonética, fonologia, morfossintaxe, semântica e pragmática; transtornos da linguagem, fala, fluência, aprendizagem e neurodesenvolvimento. Voz: anatomofisiologia da laringe, avaliação perceptivo-auditiva e acústica, disfonias, voz profissional, prevenção e reabilitação. Audiologia: anatomia e fisiologia da audição e do equilíbrio; psicoacústica; avaliação audiológica básica; triagens; diagnóstico, prognóstico, reabilitação e treinamento auditivo; saúde auditiva e processamento auditivo. Disfagia: avaliação clínica, prevenção de broncoaspiração, manejo e reabilitação nos ciclos de vida. Fonoaudiologia na infância, vida adulta e pessoa idosa. Comunicação suplementar e alternativa e tecnologia assistiva. Interpretação de laudos e exames de áreas afins. Promoção da saúde, prevenção de agravos, intervenção precoce, humanização, biossegurança, segurança do paciente, registros, referência e contrarreferência. Aspectos econômicos, sociais, históricos, geográficos e culturais do Município de Angical do Piauí-PI."
+  },
+  {
+   "codigo": 6,
+   "nome": "Médico",
+   "nivel": "superior",
+   "vagas": 2,
+   "vagasTexto": "02 + CR",
+   "salario": "R$ 6.000,00",
+   "carga": "40h semanais",
+   "taxa": "R$ 140,00",
+   "requisitos": [
+    "Curso superior em Medicina e registro no conselho de classe."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 14/02/2027 (data prevista), pela manhã. 40 questões com até 5 alternativas, 3h30. Para passar: 60 dos 100 pontos no total e 36 dos 60 pontos de Conhecimentos Específicos e Locais."
+    }
+   ],
+   "prova": "superior",
+   "area": "saude_superior",
+   "profissoes": [
+    "medicina"
+   ],
+   "especificos": "Sistema Único de Saúde: princípios, diretrizes, organização, legislação, redes de atenção, participação e controle social. Constituição Federal, arts. 196 a 200; Leis nº 8.080/1990 e nº 8.142/1990; Decreto nº 7.508/2011. Política Nacional de Atenção Básica, Estratégia Saúde da Família, territorialização, cuidado longitudinal, coordenação do cuidado, visita domiciliar, referência e contrarreferência. Política Nacional de Humanização. Epidemiologia, vigilância em saúde, notificações compulsórias, sistemas de informação e indicadores. Prevenção, promoção, rastreamento e manejo de condições prevalentes nos ciclos de vida. Método clínico centrado na pessoa e abordagem familiar e comunitária. Saúde da criança e do adolescente: crescimento e desenvolvimento, imunização, aleitamento, doenças prevalentes e situações de vulnerabilidade. Saúde da mulher: planejamento reprodutivo, pré-natal, parto e puerpério, climatério, Infecções Sexualmente Transmissíveis e rastreamento dos cânceres de colo uterino e mama. Saúde do adulto, do homem e da pessoa idosa. Hipertensão, diabetes, obesidade, dislipidemias, doenças cardiovasculares, respiratórias, gastrointestinais, hepáticas, renais, endócrinas, hematológicas, neurológicas, reumatológicas, dermatológicas e osteomusculares. Doenças infecciosas e parasitárias; tuberculose, hanseníase, arboviroses, influenza, covid-19, hepatites virais, HIV e outras IST. Uso racional de antimicrobianos. Saúde mental: depressão, ansiedade, transtornos psicóticos, risco de suicídio, álcool e outras drogas e cuidado em liberdade. Saúde do trabalhador. Atenção às pessoas com deficiência. Assistência ao paciente oncológico e cuidados paliativos. Urgências e emergências clínicas; suporte básico e avançado de vida; choque, insuficiência respiratória, dor torácica, acidente vascular cerebral, convulsões, anafilaxia, intoxicações, acidentes e violências. Interpretação de exames laboratoriais, eletrocardiograma e métodos diagnósticos usuais. Prescrição segura, farmacologia clínica e segurança do paciente. Ética médica, prontuário, sigilo, consentimento, responsabilidade profissional e Código de Ética Médica vigente. Aspectos econômicos, sociais, históricos, geográficos e culturais do Município de Angical do Piauí-PI."
+  },
+  {
+   "codigo": 7,
+   "nome": "Psicólogo – 30h",
+   "nivel": "superior",
+   "vagas": 1,
+   "vagasTexto": "01 + CR",
+   "salario": "R$ 2.230,07",
+   "carga": "30h semanais",
+   "taxa": "R$ 140,00",
+   "requisitos": [
+    "Curso superior em Psicologia e registro no conselho de classe."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 14/02/2027 (data prevista), pela manhã. 40 questões com até 5 alternativas, 3h30. Para passar: 60 dos 100 pontos no total e 36 dos 60 pontos de Conhecimentos Específicos e Locais."
+    }
+   ],
+   "prova": "superior",
+   "area": "saude_superior",
+   "profissoes": [
+    "psicologia"
+   ],
+   "especificos": "Fundamentos, ética, legislação e exercício profissional da Psicologia. Código de Ética Profissional do Psicólogo. Avaliação psicológica: fundamentos, métodos, técnicas, entrevistas, observação, testes psicológicos, escolha de instrumentos, evidências de validade, análise, interpretação, devolutiva e guarda de documentos. Resolução CFP nº 31/2022 e Sistema de Avaliação de Testes Psicológicos - SATEPSI. Elaboração de documentos escritos produzidos pelo psicólogo, conforme a Resolução CFP nº 6/2019. Estudo de caso, prontuário, sigilo, consentimento e trabalho em equipe. Teorias e técnicas psicoterápicas: abordagens psicanalítica, sistêmica, cognitivo-comportamental, comportamental, fenomenológico-existencial e humanista; psicoterapia individual, familiar e grupal. Desenvolvimento humano e processos de aprendizagem nos ciclos de vida. Psicopatologia e saúde mental: transtornos depressivos, bipolares, de ansiedade, relacionados a trauma e estressores, psicóticos, de personalidade, alimentares, por sintomas somáticos e relacionados ao uso de substâncias, segundo classificações diagnósticas atuais. Avaliação e manejo clínico sem reducionismo diagnóstico. Psicologia da saúde: modelo biopsicossocial, promoção, prevenção, adesão ao tratamento, enfrentamento, estresse, adoecimento crônico, hospitalização, luto e cuidados paliativos. Intervenção em crise, prevenção e manejo do risco de suicídio, automutilação, violência e uso problemático de álcool e outras drogas. Reforma Psiquiátrica, cuidado em liberdade, Rede de Atenção Psicossocial, CAPS e redução de danos. Atuação da Psicologia no SUS, SUAS, educação e políticas públicas. Proteção social básica e especial, trabalho com famílias, grupos, comunidade e situações de vulnerabilidade e violação de direitos. Interdisciplinaridade, intersetorialidade, direitos humanos, diversidade, relações étnico-raciais, gênero, sexualidade, deficiência e enfrentamento de preconceitos. Aspectos econômicos, sociais, históricos, geográficos e culturais do Município de Angical do Piauí-PI."
+  },
+  {
+   "codigo": 8,
+   "nome": "Psicólogo – 40h",
+   "nivel": "superior",
+   "vagas": 1,
+   "vagasTexto": "01 + CR",
+   "salario": "R$ 3.519,11",
+   "carga": "40h semanais",
+   "taxa": "R$ 140,00",
+   "requisitos": [
+    "Curso superior em Psicologia e registro no conselho de classe."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 14/02/2027 (data prevista), pela manhã. 40 questões com até 5 alternativas, 3h30. Para passar: 60 dos 100 pontos no total e 36 dos 60 pontos de Conhecimentos Específicos e Locais."
+    }
+   ],
+   "prova": "superior",
+   "area": "saude_superior",
+   "profissoes": [
+    "psicologia"
+   ],
+   "especificos": "Fundamentos, ética, legislação e exercício profissional da Psicologia. Código de Ética Profissional do Psicólogo. Avaliação psicológica: fundamentos, métodos, técnicas, entrevistas, observação, testes psicológicos, escolha de instrumentos, evidências de validade, análise, interpretação, devolutiva e guarda de documentos. Resolução CFP nº 31/2022 e Sistema de Avaliação de Testes Psicológicos - SATEPSI. Elaboração de documentos escritos produzidos pelo psicólogo, conforme a Resolução CFP nº 6/2019. Estudo de caso, prontuário, sigilo, consentimento e trabalho em equipe. Teorias e técnicas psicoterápicas: abordagens psicanalítica, sistêmica, cognitivo-comportamental, comportamental, fenomenológico-existencial e humanista; psicoterapia individual, familiar e grupal. Desenvolvimento humano e processos de aprendizagem nos ciclos de vida. Psicopatologia e saúde mental: transtornos depressivos, bipolares, de ansiedade, relacionados a trauma e estressores, psicóticos, de personalidade, alimentares, por sintomas somáticos e relacionados ao uso de substâncias, segundo classificações diagnósticas atuais. Avaliação e manejo clínico sem reducionismo diagnóstico. Psicologia da saúde: modelo biopsicossocial, promoção, prevenção, adesão ao tratamento, enfrentamento, estresse, adoecimento crônico, hospitalização, luto e cuidados paliativos. Intervenção em crise, prevenção e manejo do risco de suicídio, automutilação, violência e uso problemático de álcool e outras drogas. Reforma Psiquiátrica, cuidado em liberdade, Rede de Atenção Psicossocial, CAPS e redução de danos. Atuação da Psicologia no SUS, SUAS, educação e políticas públicas. Proteção social básica e especial, trabalho com famílias, grupos, comunidade e situações de vulnerabilidade e violação de direitos. Interdisciplinaridade, intersetorialidade, direitos humanos, diversidade, relações étnico-raciais, gênero, sexualidade, deficiência e enfrentamento de preconceitos. Aspectos econômicos, sociais, históricos, geográficos e culturais do Município de Angical do Piauí-PI."
+  },
+  {
+   "codigo": 9,
+   "nome": "Psicopedagogo",
+   "nivel": "superior",
+   "vagas": 1,
+   "vagasTexto": "01 + CR",
+   "salario": "R$ 3.788,55",
+   "carga": "40h semanais",
+   "taxa": "R$ 140,00",
+   "requisitos": [
+    "Curso superior completo, acrescido de especialização (pós-graduação lato sensu) em Psicopedagogia."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 14/02/2027 (data prevista), pela manhã. 40 questões com até 5 alternativas, 3h30. Para passar: 60 dos 100 pontos no total e 36 dos 60 pontos de Conhecimentos Específicos e Locais."
+    }
+   ],
+   "prova": "superior",
+   "area": "educacao",
+   "profissoes": [
+    "gestao_escolar"
+   ],
+   "especificos": "Fundamentos históricos e epistemológicos da psicopedagogia. Psicopedagogia institucional e clínica. Teorias do desenvolvimento e da aprendizagem: Piaget, Vygotsky, Wallon e Ausubel. Processos cognitivos: atenção, percepção, memória, linguagem e funções executivas. Dificuldades, distúrbios e transtornos de aprendizagem: dislexia, disgrafia, disortografia, discalculia, TDAH e Transtorno do Espectro Autista. Fatores intraescolares e extraescolares do fracasso escolar, evasão e distorção idade-série. Avaliação e diagnóstico psicopedagógico: instrumentos, técnicas, anamnese, provas operatórias e devolutiva. Intervenção psicopedagógica individual, em grupo e institucional. O jogo e o lúdico na aprendizagem. Psicomotricidade e aprendizagem. Alfabetização e letramento. Relações entre família, escola e comunidade. Educação inclusiva: Política Nacional de Educação Especial na Perspectiva da Educação Inclusiva, atendimento educacional especializado, salas de recursos multifuncionais, adaptações curriculares e Lei Brasileira de Inclusão (Lei nº 13.146/2015). Legislação educacional: Constituição Federal (educação), LDB (Lei nº 9.394/1996), Estatuto da Criança e do Adolescente (Lei nº 8.069/1990), Plano Nacional de Educação e Base Nacional Comum Curricular. Projeto político-pedagógico e conselho de classe. Trabalho em equipe multiprofissional na educação. Código de ética do psicopedagogo. Aspectos econômicos, sociais, históricos, geográficos e culturais do Município de Angical do Piauí-PI."
+  },
+  {
+   "codigo": 10,
+   "nome": "Técnico em Enfermagem",
+   "nivel": "tecnico",
+   "vagas": 5,
+   "vagasTexto": "05 + CR (4 ampla, 1 PcD)",
+   "salario": "R$ 1.621,00 + complemento do piso",
+   "carga": "40h semanais",
+   "taxa": "R$ 97,00",
+   "requisitos": [
+    "Curso técnico em Enfermagem e registro no conselho de classe."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 14/02/2027 (data prevista), à tarde. 40 questões com até 5 alternativas, 3h30. Para passar: 60 dos 100 pontos no total e 36 dos 60 pontos de Conhecimentos Específicos e Locais."
+    }
+   ],
+   "prova": "tecnico",
+   "area": "saude_medio",
+   "profissoes": [
+    "tecnico_enfermagem"
+   ],
+   "especificos": "Sistema Único de Saúde: evolução, princípios, diretrizes, organização, legislação, participação e controle social. Constituição Federal, arts. 196 a 200; Leis nº 8.080/1990 e nº 8.142/1990; Decreto nº 7.508/2011; Resolução CNS nº 453/2012. Atenção Primária, Estratégia Saúde da Família, redes de atenção, humanização e determinantes sociais da saúde. Lei nº 7.498/1986, Decreto nº 94.406/1987, Código de Ética dos Profissionais de Enfermagem - Resolução Cofen nº 564/2017 - e normas vigentes: atribuições, limites, supervisão, responsabilidade, sigilo e registros. Técnicas básicas: higiene, conforto, sinais vitais, antropometria, balanço hídrico, posicionamento, mobilização, coleta de materiais, sondagens, oxigenoterapia, nebulização, curativos, prevenção de lesões por pressão, administração de dietas e cuidados com eliminações. Administração segura de medicamentos: noções de farmacologia, cálculo, diluição, vias, cuidados e prevenção de erros. Biossegurança, precauções, assepsia, antissepsia, limpeza, desinfecção, esterilização, gerenciamento de resíduos e prevenção e controle de infecções. Segurança do paciente e identificação de riscos. Cuidados a pacientes com condições cardiovasculares, respiratórias, endócrinas, renais, digestivas, neurológicas, hematológicas, infecciosas, autoimunes e osteomusculares. Cuidados pré, intra e pós-operatórios. Urgências e emergências: suporte básico de vida, parada cardiorrespiratória, choque, convulsões, hemorragias, queimaduras, intoxicações, traumas e corpos estranhos. Saúde da mulher, gestante, parturiente e puérpera; cuidados ao recém-nascido, à criança e ao adolescente; crescimento, desenvolvimento, alimentação e aleitamento. Saúde do adulto, do homem e da pessoa idosa. Saúde mental e atenção às pessoas que fazem uso de álcool e outras drogas. Imunização, rede de frio, eventos adversos e Calendário Nacional de Vacinação. Vigilância epidemiológica, notificações compulsórias, doenças transmissíveis e parasitárias. Aspectos econômicos, sociais, históricos, geográficos e culturais do Município de Angical do Piauí-PI."
+  },
+  {
+   "codigo": 11,
+   "nome": "Auxiliar de Serviços Gerais",
+   "nivel": "fundamental",
+   "vagas": 10,
+   "vagasTexto": "10 + CR (9 ampla, 1 PcD)",
+   "salario": "R$ 1.621,00",
+   "carga": "40h semanais",
+   "taxa": "R$ 80,00",
+   "requisitos": [
+    "Ensino fundamental completo."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 14/02/2027 (data prevista), pela manhã. 40 questões com até 5 alternativas, 3h30. Para passar: 60 dos 100 pontos no total e 36 dos 60 pontos de Conhecimentos Específicos e Locais."
+    }
+   ],
+   "prova": "fundamental",
+   "area": "servicos_gerais",
+   "profissoes": [
+    "servicos_gerais"
+   ],
+   "especificos": "Noções de higiene, limpeza, conservação e organização de ambientes internos e externos. Tipos de sujeira, superfícies, utensílios, materiais e equipamentos de trabalho. Técnicas de varrição, lavagem, desinfecção, remoção de resíduos e conservação de pisos, paredes, móveis, sanitários, vidros e áreas comuns. Produtos de limpeza: finalidade, leitura de rótulos, diluição, dosagem, formas de utilização, incompatibilidades, riscos de misturas, armazenamento e validade. Uso, manuseio, higienização e conservação de eletrodomésticos, máquinas, ferramentas e equipamentos. Organização de materiais e controle básico de estoque. Higiene, saúde, postura e apresentação pessoal. Prevenção de contaminação e higiene das mãos. Meio ambiente, consumo consciente, coleta seletiva, separação e descarte de resíduos. Segurança no trabalho: prevenção de acidentes, sinalização de áreas, ergonomia e uso, guarda e conservação de Equipamentos de Proteção Individual - EPIs. Noções básicas de prevenção e combate a incêndios e primeiros socorros. Atendimento, comunicação, trabalho em equipe, relações humanas, hierarquia, disciplina, responsabilidade, ética, zelo pelo patrimônio e sigilo. Aspectos históricos, econômicos, sociais, culturais e geográficos do Município de Angical do Piauí-PI."
+  },
+  {
+   "codigo": 12,
+   "nome": "Auxiliar de Vigilância e Zeladoria",
+   "nivel": "fundamental",
+   "vagas": 5,
+   "vagasTexto": "05 + CR (4 ampla, 1 PcD)",
+   "salario": "R$ 1.621,00",
+   "carga": "40h semanais",
+   "taxa": "R$ 80,00",
+   "requisitos": [
+    "Ensino fundamental completo."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 14/02/2027 (data prevista), pela manhã. 40 questões com até 5 alternativas, 3h30. Para passar: 60 dos 100 pontos no total e 36 dos 60 pontos de Conhecimentos Específicos e Locais."
+    }
+   ],
+   "prova": "fundamental",
+   "area": "operacional",
+   "profissoes": [
+    "vigia"
+   ],
+   "especificos": "Direitos e garantias fundamentais previstos no art. 5º da Constituição Federal. Direitos humanos, dignidade da pessoa humana, igualdade, não discriminação, ética, cidadania e respeito à diversidade. Atribuições e limites da atuação do vigia: vigilância preventiva, rondas, observação, controle de acesso, identificação de pessoas, recepção e orientação, registro de entrada e saída, guarda de chaves, comunicação de ocorrências e zelo pelo patrimônio público. Diferenças entre vigia, vigilante privado e agentes dos órgãos de segurança pública. Segurança de instalações, portarias, prédios, depósitos, escolas e unidades públicas. Identificação de riscos, atitudes suspeitas, violações, danos, furtos, roubos e outras ocorrências, sem exercício indevido de poder policial. Preservação do local de ocorrência e acionamento das autoridades competentes. Noções sobre legítima defesa, estado de necessidade e crimes contra o patrimônio, exclusivamente para compreensão dos limites de atuação. Sistemas de segurança eletrônica: alarmes, câmeras, sensores, iluminação e controle de acesso. Técnicas básicas de observação, ronda, comunicação por rádio ou telefone, livro de ocorrências e elaboração de registros objetivos. Procedimentos em emergências, evacuação, prevenção e combate a princípios de incêndio e uso básico de extintores. Noções de primeiros socorros e acionamento dos serviços de emergência. Segurança no trabalho, prevenção de acidentes e Equipamentos de Proteção Individual - EPIs. Relações humanas, atendimento ao público, comunicação, hierarquia, disciplina, higiene, apresentação pessoal, sigilo, responsabilidade e trabalho em equipe. Meio ambiente, coleta seletiva e conservação dos espaços. Aspectos históricos, econômicos, sociais, culturais e geográficos do Município de Angical do Piauí-PI."
+  }
+ ],
+ "comuns": {
+  "superior": {
+   "Língua Portuguesa": "1. Compreensão e interpretação de gêneros textuais variados: textos literários e não literários; tipologias narrativa, descritiva e argumentativa; organização interna e construção dos sentidos do texto. 2. Textualidade: coesão, coerência, intertextualidade, paralelismo e mecanismos de referenciação e sequenciação textual. 3. Semântica: sentido e emprego dos vocábulos; campos semânticos; sinonímia, antonímia, homonímia, paronímia, polissemia e seus efeitos discursivos. 4. Estrutura e formação das palavras: processos de derivação e composição; mecanismos de flexão nominal e verbal. 5. Classes de palavras e suas funções textual-discursivas: substantivo, artigo, numeral, adjetivo, pronome, verbo, advérbio, preposição, conjunção e interjeição; emprego dos tempos e modos verbais. 6. Estrutura morfossintática do período simples e composto: frase, oração e período; termos da oração; relações de coordenação e subordinação entre orações e termos da oração; transitividade verbal; concordância nominal e verbal; regência nominal e verbal; colocação pronominal. 7. Emprego do sinal indicativo de crase; funções e empregos das palavras “que” e “se”; emprego dos porquês. 8. Ortografia oficial, conforme o Acordo Ortográfico da Língua Portuguesa: emprego das letras e acentuação gráfica. 9. Pontuação. 10. Estilística: figuras de sintaxe, de som, de palavras e de pensamento. 11. Reescrita de frases e parágrafos: substituição, deslocamento e paralelismo. 12. Variação linguística e adequação à norma-padrão.",
+   "Noções de Informática": "1. Conceitos básicos de informática: hardware, software, componentes, periféricos e unidades de armazenamento e processamento. 2. Microsoft Windows 10 e 11: área de trabalho, configurações, contas de usuário e gerenciamento de arquivos, pastas, programas e atalhos. 3. Microsoft Office 2016 e versões superiores: Word — edição, formatação, tabelas, sumários, revisão, impressão e mala direta; Excel — células, fórmulas, funções, gráficos, filtros, formatação condicional, validação de dados e tabelas dinâmicas; PowerPoint — criação, edição, formatação, animações, transições e apresentação de slides. 4. LibreOffice: Writer, Calc e Impress; utilização e equivalência com o Microsoft Office. 5. Internet e intranet: navegadores, endereços eletrônicos, hiperlinks, mecanismos de busca, download, upload, favoritos e histórico. 6. Correio eletrônico: envio, resposta, encaminhamento, anexos, campos de destinatários e organização de mensagens. 7. Computação em nuvem e ferramentas colaborativas: Google Drive, OneDrive, Dropbox, Google Workspace e Microsoft Teams. 8. Inteligência artificial: conceitos básicos; inteligência artificial generativa; elaboração de comandos (prompts); aplicações na produção, revisão, resumo e análise de conteúdos; limitações, vieses, verificação das informações e uso ético e responsável. 9. Segurança da informação: princípios, ameaças virtuais, engenharia social, mecanismos de proteção, autenticação, certificação digital, backup e navegação segura. 10. Redes de computadores: conceitos, tipos de redes, equipamentos, meios de transmissão e compartilhamento de recursos. 11. Lei Geral de Proteção de Dados Pessoais — LGPD (Lei nº 13.709/2018): conceitos, princípios e direitos do titular. 12. Transformação digital no serviço público: governo eletrônico, plataforma Gov.br e assinatura eletrônica de documentos.",
+   "Raciocínio Lógico-Matemático": "1. Estruturas lógicas: proposições simples e compostas; conectivos lógicos; tabelas-verdade; tautologia, contradição e contingência; equivalências lógicas e leis de De Morgan; negação de proposições simples e compostas. 2. Lógica de argumentação: argumentos válidos e inválidos; silogismos; inferências, deduções e conclusões; analogias. 3. Lógica de primeira ordem: quantificadores universal e existencial e suas negações. 4. Diagramas lógicos e teoria dos conjuntos: operações, diagramas de Venn e problemas de contagem com conjuntos. 5. Sequências lógicas, numéricas, alfabéticas e figurativas; reconhecimento de padrões. 6. Problemas envolvendo relações entre pessoas, objetos, lugares e eventos fictícios, com dedução de novas informações a partir das condições apresentadas. 7. Princípios de contagem: princípio fundamental da contagem, arranjos, permutações e combinações. 8. Noções de probabilidade. 9. Conjuntos numéricos: números naturais, inteiros, racionais e reais; operações e propriedades; múltiplos e divisores; MMC e MDC. 10. Razão, proporção, divisão proporcional e regra de três simples e composta. 11. Porcentagem. 12. Matemática financeira: juros simples e compostos, descontos e taxas. 13. Equações e inequações de primeiro e segundo graus; sistemas de equações do primeiro grau. 14. Funções de primeiro e segundo graus. 15. Sistemas de medidas: comprimento, área, volume, massa, capacidade e tempo; conversões. 16. Geometria plana e espacial: perímetro, área, volume, ângulos e teorema de Pitágoras. 17. Estatística descritiva: leitura e interpretação de tabelas e gráficos; média, moda e mediana."
+  },
+  "medio": {
+   "Língua Portuguesa": "1. Compreensão e interpretação de gêneros textuais variados. 2. Tipologia textual: narração, descrição, dissertação, exposição e injunção. 3. Recursos de textualidade: coesão, coerência, intertextualidade e progressão textual. 4. Ortografia oficial, conforme o Acordo Ortográfico da Língua Portuguesa: emprego das letras, acentuação gráfica e pontuação. 5. Semântica: significação das palavras, sinonímia, antonímia, paronímia, homonímia, polissemia, denotação, conotação e efeitos de sentido. 6. Estrutura e formação das palavras. 7. Classes de palavras, flexões e emprego: substantivo, artigo, numeral, adjetivo, pronome, verbo, advérbio, preposição, conjunção e interjeição. 8. Estrutura morfossintática do período simples e composto: termos da oração e relações de coordenação e subordinação entre orações e termos da oração. 9. Concordância verbal e nominal. 10. Regência verbal e nominal. 11. Emprego do sinal indicativo de crase. 12. Colocação pronominal. 13. Funções e empregos das palavras “que” e “se”. 14. Emprego dos porquês. 15. Funções da linguagem. 16. Variação linguística e adequação da linguagem às diferentes situações comunicativas. 17. Reescrita de frases e parágrafos: substituição, deslocamento, paralelismo e manutenção do sentido. 18. Estilística: figuras de som, de sintaxe, de palavras e de pensamento.",
+   "Noções de Informática": "1. Conceitos básicos de informática: noções de hardware e software; componentes básicos de um computador; periféricos de entrada e saída; unidades de armazenamento. 2. Sistema operacional Microsoft Windows (versões 10 e 11): área de trabalho, área de transferência, ícones, janelas e menus; conceito de pastas, arquivos e atalhos; criação, cópia, movimentação, renomeação, exclusão e busca de arquivos e pastas; lixeira; compactação de arquivos. 3. Editor de textos Microsoft Word (versões 2016 e superiores): criação, edição, formatação e salvamento de documentos; formatação de fontes e parágrafos; marcadores e numeração; inserção de tabelas e imagens; cabeçalho e rodapé; numeração de páginas; verificação ortográfica; impressão. 4. Planilha eletrônica Microsoft Excel (versões 2016 e superiores): conceitos de células, linhas, colunas e pastas de trabalho; criação e formatação de planilhas; fórmulas e funções básicas (SOMA, MÉDIA, MÁXIMO, MÍNIMO, SE e CONT.SE); elaboração de gráficos; classificação e filtro de dados; impressão. 5. Editor de apresentações Microsoft PowerPoint (versões 2016 e superiores): criação e edição de apresentações; inserção de textos, imagens e objetos; animação e transição de slides; apresentação de slides. 6. Internet: conceitos básicos de navegação; navegadores (Google Chrome, Mozilla Firefox e Microsoft Edge); sites, links e mecanismos de busca; download de arquivos; favoritos. 7. Correio eletrônico: envio, recebimento, resposta e encaminhamento de mensagens; anexação de arquivos; campos Para, Cc e Cco; webmail. 8. Noções de armazenamento em nuvem: conceitos e principais serviços (Google Drive e Microsoft OneDrive). 9. Noções de segurança da informação: cuidados no uso da internet e do correio eletrônico; vírus e programas maliciosos; antivírus; senhas seguras; cópias de segurança (backup); golpes virtuais (phishing). 10. Noções básicas da Lei Geral de Proteção de Dados Pessoais — LGPD (Lei nº 13.709/2018). 11. Noções de inteligência artificial: conceitos básicos; assistentes virtuais e ferramentas de IA generativa; aplicações no cotidiano e no serviço público; cuidados e limites no uso de ferramentas de inteligência artificial (privacidade, veracidade das informações e uso responsável).",
+   "Raciocínio Lógico-Matemático": "1. Estruturas lógicas: proposições simples e compostas; conectivos lógicos; equivalências e negações de proposições. 2. Lógica de argumentação: analogias, inferências, deduções e conclusões. 3. Diagramas lógicos e operações com conjuntos. 4. Sequências lógicas e reconhecimento de padrões. 5. Raciocínio lógico-verbal, numérico e analítico. 6. Problemas envolvendo relações entre pessoas, objetos, lugares e eventos fictícios, com dedução de novas informações a partir das condições apresentadas. 7. Orientação espacial e temporal. 8. Princípios básicos de contagem. 9. Compreensão, análise e interpretação de situações que exijam a identificação de relações lógicas, a organização de informações e a formulação de conclusões válidas. 10. Operações com números reais. 11. Mínimo múltiplo comum e máximo divisor comum. 12. Razão, proporção e regra de três simples e composta. 13. Porcentagem. 14. Média aritmética simples e ponderada. 15. Juros simples e compostos. 16. Equações de primeiro e segundo graus e sistemas de equações do primeiro grau. 17. Relações entre grandezas e sistemas usuais de medidas. 18. Noções de geometria: formas geométricas, perímetro, área, volume, ângulos e teorema de Pitágoras."
+  },
+  "fundamental": {
+   "Língua Portuguesa": "1. Compreensão e interpretação de textos de uso prático no cotidiano, como avisos, bilhetes, cartas, notícias, anúncios, receitas, instruções, formulários, histórias e tirinhas. 2. Identificação do tema, da finalidade, das informações explícitas e implícitas e da ideia principal do texto. 3. Ortografia oficial, conforme o Acordo Ortográfico da Língua Portuguesa: emprego das letras, uso de maiúsculas e minúsculas e grafia correta das palavras. 4. Separação e classificação das palavras quanto ao número de sílabas. 5. Acentuação gráfica. 6. Pontuação e seus efeitos de sentido. 7. Estrutura e formação das palavras: radical, prefixo e sufixo; palavras primitivas, derivadas e compostas. 8. Classes de palavras, flexões e emprego: substantivo, artigo, adjetivo, numeral, pronome, verbo, advérbio, preposição, conjunção e interjeição. 9. Flexão dos substantivos e adjetivos em gênero e número; graus do substantivo e do adjetivo. 10. Emprego dos verbos nos tempos presente, passado e futuro. 11. Sintaxe do período simples: frase, oração e termos essenciais, integrantes e acessórios da oração. 12. Concordância nominal e verbal. 13. Semântica: significação das palavras; sinônimos, antônimos, homônimos, parônimos e polissemia. 14. Emprego dos porquês. 15. Variação linguística e adequação da linguagem às diferentes situações de comunicação.",
+   "Raciocínio Lógico-Matemático": "1. Números e operações: números naturais, inteiros e racionais. 2. Sistema de numeração decimal: unidade, dezena, centena e milhar. 3. Noções de dúzia e arroba. 4. Grandezas proporcionais: razão e proporção. 5. Regra de três simples e cálculo do valor desconhecido. 6. Geometria plana. 7. Sistemas de medidas: comprimento, capacidade, massa, superfície e volume. 8. Tratamento da informação: leitura e interpretação de gráficos e tabelas.",
+   "Atualidades": "Fatos políticos, econômicos, sociais e culturais, nacionais e internacionais, ocorridos entre janeiro de 2026 e a data de realização das provas, divulgados na mídia local, estadual e/ou nacional."
+  },
+  "tecnico": {
+   "Língua Portuguesa": "1. Compreensão e interpretação de gêneros textuais variados. 2. Tipologia textual: narração, descrição, dissertação, exposição e injunção. 3. Recursos de textualidade: coesão, coerência, intertextualidade e progressão textual. 4. Ortografia oficial, conforme o Acordo Ortográfico da Língua Portuguesa: emprego das letras, acentuação gráfica e pontuação. 5. Semântica: significação das palavras, sinonímia, antonímia, paronímia, homonímia, polissemia, denotação, conotação e efeitos de sentido. 6. Estrutura e formação das palavras. 7. Classes de palavras, flexões e emprego: substantivo, artigo, numeral, adjetivo, pronome, verbo, advérbio, preposição, conjunção e interjeição. 8. Estrutura morfossintática do período simples e composto: termos da oração e relações de coordenação e subordinação entre orações e termos da oração. 9. Concordância verbal e nominal. 10. Regência verbal e nominal. 11. Emprego do sinal indicativo de crase. 12. Colocação pronominal. 13. Funções e empregos das palavras “que” e “se”. 14. Emprego dos porquês. 15. Funções da linguagem. 16. Variação linguística e adequação da linguagem às diferentes situações comunicativas. 17. Reescrita de frases e parágrafos: substituição, deslocamento, paralelismo e manutenção do sentido. 18. Estilística: figuras de som, de sintaxe, de palavras e de pensamento.",
+   "Noções de Informática": "1. Conceitos básicos de informática: noções de hardware e software; componentes básicos de um computador; periféricos de entrada e saída; unidades de armazenamento. 2. Sistema operacional Microsoft Windows (versões 10 e 11): área de trabalho, área de transferência, ícones, janelas e menus; conceito de pastas, arquivos e atalhos; criação, cópia, movimentação, renomeação, exclusão e busca de arquivos e pastas; lixeira; compactação de arquivos. 3. Editor de textos Microsoft Word (versões 2016 e superiores): criação, edição, formatação e salvamento de documentos; formatação de fontes e parágrafos; marcadores e numeração; inserção de tabelas e imagens; cabeçalho e rodapé; numeração de páginas; verificação ortográfica; impressão. 4. Planilha eletrônica Microsoft Excel (versões 2016 e superiores): conceitos de células, linhas, colunas e pastas de trabalho; criação e formatação de planilhas; fórmulas e funções básicas (SOMA, MÉDIA, MÁXIMO, MÍNIMO, SE e CONT.SE); elaboração de gráficos; classificação e filtro de dados; impressão. 5. Editor de apresentações Microsoft PowerPoint (versões 2016 e superiores): criação e edição de apresentações; inserção de textos, imagens e objetos; animação e transição de slides; apresentação de slides. 6. Internet: conceitos básicos de navegação; navegadores (Google Chrome, Mozilla Firefox e Microsoft Edge); sites, links e mecanismos de busca; download de arquivos; favoritos. 7. Correio eletrônico: envio, recebimento, resposta e encaminhamento de mensagens; anexação de arquivos; campos Para, Cc e Cco; webmail. 8. Noções de armazenamento em nuvem: conceitos e principais serviços (Google Drive e Microsoft OneDrive). 9. Noções de segurança da informação: cuidados no uso da internet e do correio eletrônico; vírus e programas maliciosos; antivírus; senhas seguras; cópias de segurança (backup); golpes virtuais (phishing). 10. Noções básicas da Lei Geral de Proteção de Dados Pessoais — LGPD (Lei nº 13.709/2018). 11. Noções de inteligência artificial: conceitos básicos; assistentes virtuais e ferramentas de IA generativa; aplicações no cotidiano e no serviço público; cuidados e limites no uso de ferramentas de inteligência artificial (privacidade, veracidade das informações e uso responsável).",
+   "Raciocínio Lógico-Matemático": "1. Estruturas lógicas: proposições simples e compostas; conectivos lógicos; equivalências e negações de proposições. 2. Lógica de argumentação: analogias, inferências, deduções e conclusões. 3. Diagramas lógicos e operações com conjuntos. 4. Sequências lógicas e reconhecimento de padrões. 5. Raciocínio lógico-verbal, numérico e analítico. 6. Problemas envolvendo relações entre pessoas, objetos, lugares e eventos fictícios, com dedução de novas informações a partir das condições apresentadas. 7. Orientação espacial e temporal. 8. Princípios básicos de contagem. 9. Compreensão, análise e interpretação de situações que exijam a identificação de relações lógicas, a organização de informações e a formulação de conclusões válidas. 10. Operações com números reais. 11. Mínimo múltiplo comum e máximo divisor comum. 12. Razão, proporção e regra de três simples e composta. 13. Porcentagem. 14. Média aritmética simples e ponderada. 15. Juros simples e compostos. 16. Equações de primeiro e segundo graus e sistemas de equações do primeiro grau. 17. Relações entre grandezas e sistemas usuais de medidas. 18. Noções de geometria: formas geométricas, perímetro, área, volume, ângulos e teorema de Pitágoras."
+  }
+ }
+}
