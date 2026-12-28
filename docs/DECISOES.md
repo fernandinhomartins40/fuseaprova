@@ -943,6 +943,7 @@ A Apostila Certa (R$ 97) aceita, além do Pix, o cartão em 1 a 3 parcelas sem j
 - **Política de privacidade:** a frase "não usamos anúncios de terceiros" saiu. O texto novo diz o que vai para a Meta (e-mail, celular e id em hash, IP, navegador, código do anúncio e valor) e o que não vai (nome, CPF, senha, cargo e respostas). Os termos da apostila ganharam versão própria (`VERSAO_TERMOS_APOSTILA`).
 - **Oposição (LGPD):** quem pedir pelo contato deve ser atendido à mão; não há botão para isso.
 - **Pixel pendente:** a Meta só cria um pixel por conta de anúncio pela API e negou o segundo (#10). Até ele ser criado à mão, `apostilacerta` está no painel com pixel "nenhum": os eventos ficam guardados na central, não vão à Meta e nunca usam o pixel do Fuse Aprova.
+- **Pixel ligado (28/12/2026):** criado pelo dono, id 3758120261009599, ligado à origem `apostilacerta` no painel.
 
 ## D93: painéis da equipe no Fuse Control (25/12/2026, decisão do dono)
 - `/api/fuse-admin/v1/internal/*` traz as mesmas rotas e handlers do `/super`, do `/admin` e do painel da Apostila Certa, atrás da assinatura HMAC do conector. Login e 2FA próprios do site ficam de fora.

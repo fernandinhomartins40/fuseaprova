@@ -53,13 +53,13 @@ https://business.facebook.com/latest/settings/events_dataset_and_pixel?business_
 | Atribuir o Instagram ao zapfuse | Não foi preciso | Só a Página |
 | Conectar a conta de anúncios depois, em "Ativos conectados" | Não foi preciso | A própria criação do pixel oferece |
 
-**Ainda não testado:** o pixel do Bora Marca não recebeu evento. Se o envio falhar por permissão, atribuir o pixel ao zapfuse (passo 5, em Conjuntos de dados).
+**Ainda não testado:** os pixels do Bora Marca e da Apostila Certa não receberam evento. Se o envio falhar por permissão, atribuir o pixel ao zapfuse (passo 5, em Conjuntos de dados).
 
 ## Situação
 | Startup | Página e Instagram | Pixel | Envio de cadastros e vendas |
 |---|---|---|---|
 | Fuse Aprova | ok | 1805580383878713 | ok |
 | Bora Marca | ok | 1680187407176461 | falta |
-| Apostila Certa | ok | falta criar | pronto, espera o pixel |
+| Apostila Certa | ok | 3758120261009599 | ligado em 28/12, falta o primeiro evento |
 | MercadoFlow | falta | falta | falta |
 | Rapidinho Entrega | falta | falta | falta |
