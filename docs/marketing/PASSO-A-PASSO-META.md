@@ -76,7 +76,7 @@ Só passar para a próxima com tudo marcado (regra do dono, 28/12/2026):
 |---|---|---|---|
 | Fuse Aprova | ok | 1805580383878713 | ok |
 | Bora Marca | Página completa; a API não mostra bio nem link do Instagram (conferir) | 1680187407176461 | enviado em 28/12 (só contas criadas pelo site), falta o primeiro evento |
-| Digiurban | Página completa (28/12); @digiurbanapp ligado, falta nome, foto, bio e link do Instagram | 1216956111009136 | falta: só o pedido de demonstração, depois do ok do dono para mudar a política de privacidade |
+| Digiurban | Página completa (28/12); @digiurbanapp ligado, falta nome, foto, bio e link do Instagram | 1216956111009136 | no ar em 28/12 (só o pedido de demonstração), falta o primeiro evento |
 | Apostila Certa | ok | 3758120261009599 | ligado em 28/12, falta o primeiro evento |
 | MercadoFlow | falta | falta | falta |
 | Rapidinho Entrega | falta | falta | falta |
