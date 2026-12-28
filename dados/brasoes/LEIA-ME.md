@@ -142,3 +142,4 @@ A licença continua a do arquivo de origem (tabelas acima). As versões de baixa
 | caparao-mg.png | Caparaó-MG | Logo oficial no site da Prefeitura, ampliada | Símbolo oficial do município |
 | campinas-sp.png | Campinas-SP | Wikimedia Commons, "Brasão da Cidade de Campinas.png" | Domínio público |
 | osasco-sp.png | Osasco-SP | Wikimedia Commons, "Brasão de Osasco.svg" (Prefeitura de Osasco), convertido para PNG | Domínio público |
+| jurema-pe.png | Jurema-PE | Logo oficial no site da Prefeitura, só o brasão, ampliado | Símbolo oficial do município |
