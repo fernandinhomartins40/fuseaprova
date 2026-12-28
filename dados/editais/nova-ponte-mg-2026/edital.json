@@ -1,0 +1,376 @@
+{
+ "slug": "nova-ponte-mg-2026",
+ "pasta": "novaPonte2026",
+ "constante": "NOVA_PONTE",
+ "municipio": "Nova Ponte",
+ "uf": "MG",
+ "ano": 2026,
+ "camara": false,
+ "banca": "APTA",
+ "dataProva": "2027-03-21",
+ "cadastroReserva": true,
+ "orgao": "Prefeitura Municipal de Nova Ponte",
+ "numero": "Concurso Público nº 02/2026",
+ "publicacao": "2026-11-17",
+ "regime": "Estatutário (Lei Complementar nº 239/2022, Estatuto do Magistério).",
+ "validade": "2 (dois) anos, contados da homologação, prorrogável uma única vez, por igual período.",
+ "links": [
+  {
+   "titulo": "Edital nº 02/2026 no site da Prefeitura",
+   "url": "https://www.novaponte.mg.gov.br/media/documentos/CONCURSO_P%C3%9ABLICO_02-2026.pdf"
+  },
+  {
+   "titulo": "Site da Prefeitura",
+   "url": "https://www.novaponte.mg.gov.br"
+  },
+  {
+   "titulo": "Site da banca, para a inscrição",
+   "url": "https://www.aptaconcursos.com.br"
+  }
+ ],
+ "cronograma": [
+  {
+   "inicio": "2026-11-17",
+   "texto": "Publicação do edital"
+  },
+  {
+   "inicio": "2027-01-18",
+   "fim": "2027-02-21",
+   "texto": "Inscrições, pela internet"
+  },
+  {
+   "inicio": "2027-01-18",
+   "fim": "2027-01-20",
+   "texto": "Pedido de isenção da taxa"
+  },
+  {
+   "inicio": "2027-02-02",
+   "texto": "Resultado definitivo dos pedidos de isenção"
+  },
+  {
+   "inicio": "2027-02-22",
+   "texto": "Último dia para pagar a taxa"
+  },
+  {
+   "inicio": "2027-03-03",
+   "texto": "Lista definitiva de inscritos"
+  },
+  {
+   "inicio": "2027-03-17",
+   "texto": "Convocação, com local e horário da prova"
+  },
+  {
+   "inicio": "2027-03-21",
+   "texto": "Prova objetiva"
+  },
+  {
+   "inicio": "2027-03-22",
+   "texto": "Gabarito preliminar"
+  },
+  {
+   "inicio": "2027-03-23",
+   "fim": "2027-03-25",
+   "texto": "Recursos do gabarito"
+  },
+  {
+   "inicio": "2027-03-30",
+   "texto": "Gabarito definitivo e classificação preliminar"
+  },
+  {
+   "inicio": "2027-03-31",
+   "fim": "2027-04-02",
+   "texto": "Recursos da classificação"
+  },
+  {
+   "inicio": "2027-04-07",
+   "texto": "Classificação final e homologação"
+  }
+ ],
+ "inscricoes": {
+  "inicio": "2027-01-18",
+  "fim": "2027-02-21"
+ },
+ "provas": [
+  {
+   "nivel": "superior",
+   "materias": [
+    {
+     "nome": "Língua Portuguesa",
+     "questoes": 10,
+     "valor": 2.5,
+     "total": 25.0
+    },
+    {
+     "nome": "Conhecimentos Específicos (Pedagógicos e Educacionais Comuns)",
+     "questoes": 15,
+     "valor": 2.5,
+     "total": 37.5
+    },
+    {
+     "nome": "Conhecimentos Específicos",
+     "questoes": 15,
+     "valor": 2.5,
+     "total": 37.5
+    }
+   ]
+  }
+ ],
+ "notaMinima": "50 dos 100 pontos da prova objetiva.",
+ "retificacoes": [],
+ "cargos": [
+  {
+   "codigo": 1,
+   "nome": "Docente",
+   "nivel": "superior",
+   "vagas": 77,
+   "vagasTexto": "77 (70 ampla, 7 PcD)",
+   "salario": "R$ 2.862,85",
+   "carga": "25 horas-aula semanais",
+   "taxa": "R$ 120,00",
+   "requisitos": [
+    "Habilitação específica obtida em curso superior de graduação, com licenciatura plena em Pedagogia."
+   ],
+   "prova": "superior",
+   "especificos": "2.1 Infância e Educação Infantil. Concepções de infância e de criança como sujeito de direitos. Desenvolvimento integral. Indissociabilidade entre educar, cuidar e brincar. Interações e brincadeiras como eixos da prática pedagógica. Acolhimento, vínculos, autonomia e participação infantil. 2.2 Direitos de aprendizagem e campos de experiências. Direitos de conviver, brincar, participar, explorar, expressar e conhecer-se. Campos de experiências da BNCC: o eu, o outro e o nós; corpo, gestos e movimentos; traços, sons, cores e formas; escuta, fala, pensamento e imaginação; espaços, tempos, quantidades, relações e transformações. Planejamento de experiências articuladas e adequadas aos grupos etários. 2.3 Organização do cotidiano na Educação Infantil. Tempos, espaços, materiais e ambientes de aprendizagem. Rotinas de cuidado e situações educativas. Escuta e observação das crianças. Exploração, investigação e expressão por meio de diferentes linguagens. Relação com as famílias e respeito às culturas infantis. 2.4 Linguagens e experiências na infância. Oralidade, narrativas, literatura infantil e contato significativo com a cultura escrita. Desenho, música, artes visuais, movimento e brincadeiras. Exploração de quantidades, relações espaciais e temporais. Conhecimento do ambiente natural e social por meio de experiências e investigações. 2.5 Avaliação e transição na Educação Infantil. Observação e documentação pedagógica. Registros descritivos e portfólios. Acompanhamento do desenvolvimento e das aprendizagens, sem finalidade de seleção, promoção ou classificação. Continuidade dos processos educativos na passagem para o Ensino Fundamental, respeitadas as especificidades de cada etapa. 2.6 Alfabetização e letramento. Aprendizagem do sistema de escrita alfabética e dos usos sociais da leitura e da escrita. Consciência fonológica, relações entre fonemas e grafemas e apropriação das convenções da escrita. Hipóteses e estratégias das crianças. Articulação entre alfabetização, leitura, produção de textos e oralidade. Planejamento de intervenções a partir do diagnóstico da aprendizagem. 2.7 Ensino de Língua Portuguesa nos anos iniciais. Práticas de oralidade, leitura, escuta e produção escrita. Compreensão leitora, fluência, inferência e ampliação do vocabulário. Gêneros textuais, literatura infantil e formação do leitor. Planejamento, produção, revisão e reescrita de textos. Ortografia, pontuação e reflexão sobre o funcionamento da língua em situações de uso. 2.8 Ensino de Matemática nos anos iniciais. Construção do conceito de número e sistema de numeração decimal. Operações e seus significados. Cálculo mental, algoritmos, estimativa e resolução de problemas. Frações e decimais em situações contextualizadas. Regularidades e pensamento algébrico inicial. Geometria, localização espacial, grandezas e medidas. Leitura de tabelas e gráficos e noções de probabilidade. 2.9 Ensino de Ciências nos anos iniciais. Alfabetização científica. Observação, formulação de perguntas, comparação, registro e comunicação de descobertas. Seres vivos, corpo humano, saúde e ambiente. Materiais, transformações e usos da energia no cotidiano. Terra, céu e fenômenos naturais. Investigação e experimentação com procedimentos seguros. 2.10 Ensino de História e Geografia nos anos iniciais. Identidade, memória, temporalidade e modos de vida. Fontes da história pessoal, familiar e da comunidade. Povos indígenas, população negra e diversidade cultural na formação da sociedade. Lugar, paisagem, território, relações sociedade e natureza e transformações dos espaços. Orientação, localização e iniciação cartográfica. 2.11 Práticas integradas e múltiplas linguagens. Projetos que articulem conhecimentos das diferentes áreas, manifestações artísticas, literatura, jogos e experiências corporais. Contextualização no cotidiano dos estudantes. Educação ambiental, cidadania e respeito à diversidade. Seleção de materiais, espaços e recursos acessíveis. 2.12 Acompanhamento das aprendizagens nos anos iniciais. Avaliação da leitura, escrita e conhecimentos matemáticos. Análise de produções dos estudantes, registros de progresso e identificação de necessidades de intervenção. Agrupamentos e estratégias diferenciadas. Recuperação e recomposição de aprendizagens. Articulação com as famílias, a coordenação e os profissionais de apoio. Continuidade entre os anos de escolarização.",
+   "area": "educacao",
+   "profissoes": [
+    "professor"
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 21/03/2027, de manhã; o horário exato sai na convocação de 17/03/2027. 40 questões com 4 alternativas, em até 3 horas. Para passar: 50 dos 100 pontos."
+    },
+    {
+     "nome": "Avaliação de títulos",
+     "carater": "classificatório",
+     "detalhe": "Até 3 pontos, para quem passar na objetiva: especialização 1, mestrado 2 ou doutorado 3. Vale só o título de maior pontuação."
+    }
+   ]
+  },
+  {
+   "codigo": 2,
+   "nome": "Docente Língua Portuguesa",
+   "nivel": "superior",
+   "vagas": 4,
+   "vagasTexto": "04",
+   "salario": "R$ 2.862,85",
+   "carga": "25 horas-aula semanais",
+   "taxa": "R$ 120,00",
+   "requisitos": [
+    "Habilitação específica obtida em curso superior de graduação, com licenciatura plena."
+   ],
+   "prova": "superior",
+   "especificos": "3.1 Língua e linguagem. Concepções de língua, linguagem, texto e discurso. Interação e práticas sociais de linguagem. Oralidade e escrita. Variação linguística, norma-padrão, adequação aos contextos de uso e preconceito linguístico. 3.2 Leitura e compreensão de textos. Leitura de textos verbais, não verbais e multissemióticos. Informações explícitas e implícitas, inferências, tema, tese e argumentos. Relações entre textos, intertextualidade e efeitos de sentido. Distinção entre fato e opinião, identificação de ponto de vista e avaliação crítica de informações e fontes. 3.3 Gêneros e organização textual. Gêneros textuais e discursivos e suas condições de produção, circulação e recepção. Sequências narrativas, descritivas, expositivas, argumentativas e injuntivas. Práticas de linguagem nos campos artístico-literário, jornalístico-midiático, da vida pública e das práticas de estudo e pesquisa. 3.4 Oralidade e produção de textos. Escuta, diálogo, debate, entrevista, exposição e apresentação oral. Planejamento, textualização, revisão, edição e reescrita de textos. Adequação ao gênero, aos interlocutores, à finalidade e ao suporte. Argumentação, autoria, coesão, coerência e progressão temática. 3.5 Fonologia e convenções da escrita. Fonemas e grafemas. Sílaba e tonicidade. Ortografia, acentuação gráfica e uso do hífen. Relações entre oralidade, variação e convenções da escrita. Pontuação e seus efeitos na organização do texto. 3.6 Morfologia e sintaxe. Estrutura e formação de palavras. Classes de palavras, flexões e emprego. Frase, oração e período. Termos da oração. Coordenação e subordinação. Concordância nominal e verbal, regência nominal e verbal, crase e colocação pronominal. Tempos, modos e vozes verbais. Análise dos recursos gramaticais em contextos de uso. 3.7 Semântica e recursos expressivos. Sinonímia, antonímia, polissemia e ambiguidade. Denotação e conotação. Figuras de linguagem. Discurso direto, indireto e indireto livre. Referenciação, conectivos, modalização e relações lógico-discursivas. Recursos verbais e visuais na construção dos sentidos. 3.8 Literatura e formação do leitor. Características do texto literário. Narrativa, poesia e texto dramático. Elementos da composição literária e relações entre texto e contexto. Literatura brasileira, africana, afro-brasileira, indígena e de tradição oral no trabalho escolar. Mediação da leitura e construção de repertório literário. 3.9 Letramentos e cultura digital. Letramento, multiletramentos e práticas de leitura e escrita em ambientes digitais. Hipertexto, multimodalidade e circulação de discursos. Educação midiática, análise da confiabilidade das informações e produção responsável de conteúdo. 3.10 Didática e avaliação em Língua Portuguesa. Articulação entre leitura, oralidade, produção textual e análise linguística e semiótica. Sequências didáticas, projetos de leitura e critérios para seleção de textos. Avaliação da compreensão, da oralidade e da escrita. Análise das produções dos estudantes, devolutivas e intervenção nas dificuldades. Acessibilidade das práticas e dos materiais.",
+   "area": "educacao",
+   "profissoes": [
+    "professor"
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 21/03/2027, à tarde; o horário exato sai na convocação de 17/03/2027. 40 questões com 4 alternativas, em até 3 horas. Para passar: 50 dos 100 pontos."
+    },
+    {
+     "nome": "Avaliação de títulos",
+     "carater": "classificatório",
+     "detalhe": "Até 3 pontos, para quem passar na objetiva: especialização 1, mestrado 2 ou doutorado 3. Vale só o título de maior pontuação."
+    }
+   ]
+  },
+  {
+   "codigo": 3,
+   "nome": "Docente Matemática",
+   "nivel": "superior",
+   "vagas": 2,
+   "vagasTexto": "02",
+   "salario": "R$ 2.862,85",
+   "carga": "25 horas-aula semanais",
+   "taxa": "R$ 120,00",
+   "requisitos": [
+    "Habilitação específica obtida em curso superior de graduação, com licenciatura plena."
+   ],
+   "prova": "superior",
+   "especificos": "4.1 Números e operações. Números naturais, inteiros, racionais, irracionais e reais. Representações, comparação, ordenação, operações e propriedades. Divisibilidade, números primos, múltiplos e divisores. Frações, decimais, potenciação, radiciação e notação científica. Estimativa e aproximação. 4.2 Proporcionalidade e educação financeira. Razão e proporção. Grandezas direta e inversamente proporcionais. Escalas. Porcentagem, variações percentuais, acréscimos e descontos. Juros simples e comparação de situações de consumo, orçamento e pagamento. Resolução de problemas contextualizados. 4.3 Álgebra. Padrões, sequências e generalização. Linguagem algébrica, variáveis e expressões. Operações com polinômios, produtos notáveis e fatoração em situações elementares. Equações do primeiro e do segundo graus. Inequações do primeiro grau e sistemas de equações do primeiro grau com duas incógnitas. 4.4 Relações funcionais. Dependência entre grandezas. Representações por tabelas, expressões algébricas e gráficos. Plano cartesiano, pares ordenados e interpretação de relações entre variáveis. Função afim em situações contextualizadas e distinção entre proporcionalidade e outras relações. 4.5 Geometria plana. Pontos, retas, segmentos, ângulos e posições relativas. Polígonos, triângulos e quadriláteros. Circunferência e círculo. Congruência, semelhança e transformações geométricas. Simetria, translação, rotação e ampliação. Teoremas de Tales e de Pitágoras e relações métricas no triângulo retângulo. 4.6 Geometria espacial. Reconhecimento e propriedades de prismas, pirâmides, cilindros, cones e esferas. Faces, arestas e vértices. Planificações e representações espaciais. Relações entre figuras planas e sólidos. Cálculo de volumes de prismas e cilindros e resolução de problemas de capacidade. 4.7 Grandezas e medidas. Sistemas e unidades de medida. Comprimento, área, volume, capacidade, massa, tempo e temperatura. Conversões, estimativas e precisão de medidas. Perímetros e áreas de figuras planas. Comprimento da circunferência e área do círculo. Aplicações no cotidiano. 4.8 Estatística e probabilidade. Questões de pesquisa, população e amostra. Coleta, organização e interpretação de dados. Tabelas e gráficos. Média, mediana, moda e amplitude. Leitura crítica de informações estatísticas. Princípio multiplicativo, espaço amostral, eventos e cálculo de probabilidades em situações elementares. 4.9 Ensino e aprendizagem de Matemática. Construção de conceitos, raciocínio, argumentação e comunicação matemática. Resolução e elaboração de problemas. Investigação, modelagem, jogos, história da Matemática e etnomatemática como recursos de ensino. Materiais manipuláveis, calculadora, planilhas e softwares de geometria. 4.10 Planejamento e avaliação em Matemática. Progressão das aprendizagens e articulação entre diferentes representações. Análise das estratégias e dos erros dos estudantes. Elaboração de atividades, sequências e instrumentos de avaliação. Intervenção e recuperação de aprendizagens. Recursos acessíveis e participação dos estudantes.",
+   "area": "educacao",
+   "profissoes": [
+    "professor"
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 21/03/2027, à tarde; o horário exato sai na convocação de 17/03/2027. 40 questões com 4 alternativas, em até 3 horas. Para passar: 50 dos 100 pontos."
+    },
+    {
+     "nome": "Avaliação de títulos",
+     "carater": "classificatório",
+     "detalhe": "Até 3 pontos, para quem passar na objetiva: especialização 1, mestrado 2 ou doutorado 3. Vale só o título de maior pontuação."
+    }
+   ]
+  },
+  {
+   "codigo": 4,
+   "nome": "Docente História",
+   "nivel": "superior",
+   "vagas": 2,
+   "vagasTexto": "02",
+   "salario": "R$ 2.862,85",
+   "carga": "25 horas-aula semanais",
+   "taxa": "R$ 120,00",
+   "requisitos": [
+    "Habilitação específica obtida em curso superior de graduação, com licenciatura plena ou Ciências Sociais."
+   ],
+   "prova": "superior",
+   "especificos": "5.1 Conhecimento histórico. História e produção do conhecimento. Fontes, documentos, narrativas e interpretação. Temporalidades, cronologia, duração, simultaneidade, permanências e mudanças. Memória, identidades e patrimônio cultural. Relações entre história local, regional, nacional e mundial. 5.2 Sociedades antigas e medievais. Formas de organização social, política, econômica e cultural das sociedades mesopotâmicas, egípcia, grega e romana. Povos e sociedades da África e das Américas. Europa medieval, feudalismo, Império Bizantino e mundo islâmico. Relações de poder, trabalho, religião e circulação cultural. 5.3 Formação do mundo moderno. Renascimento, reformas religiosas, formação dos Estados modernos, absolutismo e mercantilismo. Expansão marítima e encontros entre sociedades. Colonização das Américas, sistemas de exploração, escravização e resistências. Articulação entre Europa, África, Ásia e Américas. 5.4 Revoluções e transformações dos séculos XVII a XIX. Iluminismo. Revoluções Inglesas, Independência dos Estados Unidos e Revolução Francesa. Revolução Industrial, capitalismo, trabalho e movimentos sociais. Independências na América Latina, nacionalismos e imperialismo. 5.5 História da África e dos povos indígenas. Diversidade histórica, social e cultural dos povos africanos e indígenas. Formas de organização, conhecimentos, cosmologias e relações com os territórios. Tráfico atlântico, escravidão, diáspora africana, protagonismos e resistências. Presença e atuação dos povos indígenas e da população negra na formação e na vida social brasileira. 5.6 Brasil colonial. Ocupação e formação territorial. Administração, economia e sociedade colonial. Trabalho indígena e africano, escravidão e resistências. Cultura e religiosidades. Mineração e transformações em Minas Gerais. Movimentos de contestação e crise do sistema colonial. 5.7 Brasil imperial. Independência e construção do Estado nacional. Primeiro Reinado, Regências e Segundo Reinado. Disputas políticas e movimentos sociais. Economia, trabalho, escravidão e imigração. Abolicionismo, abolição, cidadania e transição para a República. 5.8 Brasil republicano. Primeira República, relações de poder e conflitos sociais. Era Vargas e transformações econômicas e trabalhistas. Experiência democrática de 1946 a 1964. Ditadura civil-militar, resistência, redemocratização e Constituição de 1988. Construção da cidadania, desigualdades e movimentos sociais. 5.9 Mundo contemporâneo. Primeira Guerra Mundial, Revolução Russa, crise de 1929 e regimes fascista e nazista. Segunda Guerra Mundial e Holocausto. Guerra Fria, descolonização da África e da Ásia, movimentos por direitos civis e transformações no final do século XX. Organismos internacionais, direitos humanos e globalização. 5.10 Didática e avaliação em História. Conhecimento histórico escolar e seleção de conteúdos. Trabalho com fontes escritas, orais, visuais, materiais e digitais. Narrativas, linguagens, educação patrimonial e relações étnico-raciais. Planejamento de atividades, avaliação da compreensão histórica, intervenção nas dificuldades e acessibilidade dos materiais.",
+   "area": "educacao",
+   "profissoes": [
+    "professor"
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 21/03/2027, à tarde; o horário exato sai na convocação de 17/03/2027. 40 questões com 4 alternativas, em até 3 horas. Para passar: 50 dos 100 pontos."
+    },
+    {
+     "nome": "Avaliação de títulos",
+     "carater": "classificatório",
+     "detalhe": "Até 3 pontos, para quem passar na objetiva: especialização 1, mestrado 2 ou doutorado 3. Vale só o título de maior pontuação."
+    }
+   ]
+  },
+  {
+   "codigo": 5,
+   "nome": "Docente Geografia",
+   "nivel": "superior",
+   "vagas": 1,
+   "vagasTexto": "01",
+   "salario": "R$ 2.862,85",
+   "carga": "25 horas-aula semanais",
+   "taxa": "R$ 120,00",
+   "requisitos": [
+    "Habilitação específica obtida em curso superior de graduação, com licenciatura plena ou Ciências Sociais."
+   ],
+   "prova": "superior",
+   "especificos": "6.1 Conceitos e raciocínio geográfico. Espaço geográfico, lugar, paisagem, território, região, redes e escala. Relações sociedade e natureza. Localização, distribuição, conexão, diferenciação e organização dos fenômenos espaciais. Articulação entre o cotidiano dos estudantes e diferentes escalas de análise. 6.2 Cartografia e representação do espaço. Orientação, localização, coordenadas geográficas e fusos horários. Escalas, legendas e convenções cartográficas. Leitura e produção de mapas, plantas e croquis. Interpretação de gráficos, tabelas, fotografias e imagens de satélite. Cartografia temática, recursos digitais e alfabetização cartográfica. 6.3 Dinâmicas da natureza. Estrutura e dinâmica da Terra. Relevo, agentes internos e externos e formação dos solos. Tempo atmosférico, clima e fatores climáticos. Hidrografia, ciclo da água e bacias hidrográficas. Formações vegetais e biomas. Interações entre os componentes naturais das paisagens. 6.4 População e sociedade. Distribuição, crescimento e estrutura da população. Indicadores demográficos, transição demográfica e migrações. Diversidade cultural, identidades e territorialidades. Desigualdades sociais e espaciais, relações de trabalho e condições de vida. 6.5 Espaço agrário e urbanização. Organização do espaço rural, estrutura fundiária, produção agropecuária e relações de trabalho. Agricultura familiar, agronegócio e impactos socioambientais. Urbanização, redes urbanas, metropolização, segregação, moradia, saneamento e mobilidade. Relações entre campo e cidade. 6.6 Atividades econômicas e redes. Industrialização, recursos minerais, fontes de energia, comércio e serviços. Transportes, comunicações e circulação de pessoas, mercadorias e informações. Transformações técnicas e organização das atividades produtivas. Consumo e divisão territorial do trabalho. 6.7 Geografia do Brasil e de Minas Gerais. Formação e organização do território brasileiro. Regionalizações e desigualdades regionais. Características naturais, demográficas, urbanas e econômicas. Diversidade de povos e territorialidades. Inserção de Minas Gerais no território nacional e relações entre suas atividades produtivas, redes urbanas e condições ambientais. 6.8 Organização do espaço mundial. Globalização, divisão internacional do trabalho e redes produtivas. Estados, fronteiras, blocos econômicos e organismos internacionais. Desigualdades entre países e regiões. Características e transformações territoriais das Américas, África, Europa, Ásia e Oceania. Disputas por territórios e recursos e movimentos populacionais. 6.9 Questões socioambientais. Uso e conservação da água, do solo, da vegetação e de recursos energéticos. Mudanças climáticas, poluição, resíduos e perda de biodiversidade. Riscos, desastres e vulnerabilidade socioambiental. Desenvolvimento sustentável, justiça ambiental e responsabilidade coletiva. 6.10 Didática e avaliação em Geografia. Construção de conceitos e desenvolvimento do pensamento espacial. Leitura da paisagem, estudo do meio e trabalho de campo. Uso de mapas, dados, imagens e tecnologias. Planejamento de atividades, avaliação do raciocínio geográfico, intervenção nas dificuldades e materiais acessíveis.",
+   "area": "educacao",
+   "profissoes": [
+    "professor"
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 21/03/2027, à tarde; o horário exato sai na convocação de 17/03/2027. 40 questões com 4 alternativas, em até 3 horas. Para passar: 50 dos 100 pontos."
+    },
+    {
+     "nome": "Avaliação de títulos",
+     "carater": "classificatório",
+     "detalhe": "Até 3 pontos, para quem passar na objetiva: especialização 1, mestrado 2 ou doutorado 3. Vale só o título de maior pontuação."
+    }
+   ]
+  },
+  {
+   "codigo": 6,
+   "nome": "Docente Ciências",
+   "nivel": "superior",
+   "vagas": 1,
+   "vagasTexto": "01",
+   "salario": "R$ 2.862,85",
+   "carga": "25 horas-aula semanais",
+   "taxa": "R$ 120,00",
+   "requisitos": [
+    "Habilitação específica obtida em curso superior de graduação em Ciências Biológicas ou Biologia."
+   ],
+   "prova": "superior",
+   "especificos": "7.1 Natureza da ciência e investigação. Conhecimento científico como construção histórica e social. Observação, formulação de problemas e hipóteses, investigação, interpretação de dados, argumentação e comunicação de resultados. Evidências, modelos e limites das explicações científicas. Relações entre ciência, tecnologia, sociedade e ambiente. 7.2 Matéria e transformações. Propriedades da matéria e dos materiais. Estados físicos e mudanças de estado. Substâncias, misturas e métodos de separação. Transformações físicas e químicas. Noções de átomos, elementos, moléculas e organização da matéria. Conservação da massa em transformações e aplicações no cotidiano. 7.3 Movimento e energia. Movimento, forças e máquinas simples em situações cotidianas. Formas, fontes, conservação e transformação de energia. Fontes renováveis e não renováveis, impactos ambientais e uso responsável. Calor, temperatura, equilíbrio térmico e propagação do calor. 7.4 Luz som e eletricidade. Propagação da luz, reflexão, refração e formação de imagens em situações elementares. Visão e cuidados com a saúde visual. Produção e propagação do som e audição. Circuitos elétricos simples, potência e consumo de energia. Segurança no uso da eletricidade e aplicações de tecnologias de comunicação. 7.5 Organização e diversidade da vida. Célula e níveis de organização dos seres vivos. Características e diversidade dos organismos. Classificação biológica e relações evolutivas. Microrganismos e suas relações com o ambiente e a saúde. Reprodução, hereditariedade, DNA e noções de biotecnologia. Evolução, adaptação e biodiversidade. 7.6 Corpo humano e saúde. Organização e integração dos sistemas do corpo humano. Alimentação, nutrição, respiração, circulação, excreção, sustentação, movimento e coordenação. Puberdade, reprodução, sexualidade e prevenção de infecções sexualmente transmissíveis. Vacinação, saneamento, prevenção de doenças e saúde coletiva. Promoção da saúde no contexto escolar. 7.7 Ecologia e ambiente. Ecossistemas, fatores bióticos e abióticos, cadeias e teias alimentares. Fluxo de energia, ciclos da matéria e relações ecológicas. Biomas brasileiros, conservação e uso da biodiversidade. Poluição, resíduos, desmatamento, mudanças climáticas e impactos das atividades humanas. Sustentabilidade e consumo responsável. 7.8 Terra e processos naturais. Estrutura da Terra, rochas, solos e transformações da superfície. Tectônica, vulcanismo e terremotos em abordagem introdutória. Atmosfera, composição do ar, efeito estufa, tempo e clima. Água, ciclo hidrológico, disponibilidade, tratamento e conservação. Interações entre geosfera, hidrosfera, atmosfera e biosfera. 7.9 Astronomia. Sistema Solar e noções sobre estrelas e galáxias. Movimentos da Terra e da Lua, alternância de dias e noites, estações do ano, fases da Lua e eclipses. Observação do céu, escalas de espaço e tempo e modelos explicativos. Conhecimentos astronômicos em diferentes culturas e tecnologias de observação. 7.10 Didática e avaliação em Ciências. Alfabetização científica e ensino por investigação. Problematização, conhecimentos prévios e construção de explicações. Experimentação, observação de campo, modelos e recursos digitais. Planejamento e segurança das atividades práticas. Avaliação de conhecimentos, procedimentos e argumentação. Intervenção nas dificuldades e acessibilidade das situações de aprendizagem.",
+   "area": "educacao",
+   "profissoes": [
+    "professor"
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 21/03/2027, à tarde; o horário exato sai na convocação de 17/03/2027. 40 questões com 4 alternativas, em até 3 horas. Para passar: 50 dos 100 pontos."
+    },
+    {
+     "nome": "Avaliação de títulos",
+     "carater": "classificatório",
+     "detalhe": "Até 3 pontos, para quem passar na objetiva: especialização 1, mestrado 2 ou doutorado 3. Vale só o título de maior pontuação."
+    }
+   ]
+  },
+  {
+   "codigo": 7,
+   "nome": "Docente Educação Física",
+   "nivel": "superior",
+   "vagas": 1,
+   "vagasTexto": "01",
+   "salario": "R$ 2.862,85",
+   "carga": "25 horas-aula semanais",
+   "taxa": "R$ 120,00",
+   "requisitos": [
+    "Habilitação específica obtida em curso superior de graduação, com licenciatura plena, e registro no CREF."
+   ],
+   "prova": "superior",
+   "especificos": "Conhecimentos específicos. Recorte proposto do Ensino Fundamental, com ênfase nos anos finais, abrangendo a cultura corporal de movimento, os conhecimentos sobre o corpo, as práticas corporais e suas dimensões pedagógicas. 8.1 Fundamentos da Educação Física escolar. História e evolução da Educação Física. Concepções e tendências pedagógicas da Educação Física brasileira. Cultura corporal e cultura corporal de movimento. Educação Física como componente curricular da área de Linguagens. Objetivos educacionais, formação integral e desenvolvimento da autonomia. Competências e habilidades previstas na Base Nacional Comum Curricular (BNCC). 8.2 Desenvolvimento motor e aprendizagem motora. Crescimento e desenvolvimento humano. Desenvolvimento motor na infância e na adolescência. Habilidades motoras fundamentais e especializadas. Capacidades físicas e coordenativas. Esquema corporal, lateralidade, equilíbrio, orientação espacial e temporal. Aprendizagem motora, controle motor e fatores que influenciam a aquisição e o aperfeiçoamento das habilidades motoras. 8.3 Jogos e brincadeiras. Jogos e brincadeiras como manifestações da cultura corporal. Jogos populares, tradicionais, cooperativos, competitivos e eletrônicos. Jogos de matriz indígena e africana. Regras, estratégias, organização e adaptação das atividades. Ludicidade, socialização, cooperação e resolução de conflitos. Aplicações pedagógicas dos jogos e brincadeiras no contexto escolar. 8.4 Esportes e práticas esportivas. Conceitos, características e classificações dos esportes: marca, precisão, técnico-combinatórios, campo e taco, rede e parede, invasão e combate. Fundamentos técnicos e princípios táticos das modalidades esportivas. Regras básicas e organização das práticas esportivas. Esporte educacional, participação, inclusão e cooperação. Diferenças entre esporte escolar e esporte de rendimento. Problematização da competição e dos valores associados ao esporte. 8.5 Ginásticas e práticas corporais. Ginástica geral, ginástica de condicionamento físico e ginástica de conscientização corporal. Capacidades físicas: força, resistência, velocidade, flexibilidade e coordenação. Exercícios corporais e princípios básicos de organização das atividades. Consciência corporal, postura e movimento. Segurança, prevenção de lesões e adequação das atividades às características dos estudantes. 8.6 Danças e manifestações rítmicas. Danças populares, regionais, brasileiras e de diferentes culturas. Danças de matriz indígena e africana, danças urbanas e danças de salão. Ritmo, expressão corporal, criatividade e comunicação pelo movimento. Aspectos históricos, sociais e culturais das manifestações rítmicas. Planejamento de experiências pedagógicas com danças, valorização da diversidade cultural e respeito às diferentes formas de expressão. 8.7 Lutas e práticas corporais de combate. Conceitos, fundamentos e características das lutas. Lutas brasileiras e de diferentes culturas. Capoeira, judô, karatê e outras manifestações corporais de combate. Princípios de oposição, equilíbrio, controle corporal e respeito ao adversário. Distinção entre luta e violência. Adaptação das práticas ao ambiente escolar e procedimentos de segurança. 8.8 Práticas corporais de aventura. Práticas corporais de aventura urbanas e na natureza. Características, possibilidades educativas e relação com o meio ambiente. Orientação, deslocamento, equilíbrio e superação de desafios motores. Identificação e prevenção de riscos. Adaptação de equipamentos, espaços e materiais. Educação ambiental, sustentabilidade, cooperação e responsabilidade nas atividades. 8.9 Corpo, saúde e qualidade de vida. Noções de anatomia e fisiologia aplicadas ao movimento humano. Sistemas muscular, esquelético, cardiovascular e respiratório. Relações entre atividade física, exercício físico, aptidão física, saúde e qualidade de vida. Sedentarismo, hábitos saudáveis, alimentação, hidratação e descanso. Imagem corporal, padrões estéticos e influência da mídia. Promoção da saúde, prevenção de acidentes e cuidados básicos nas atividades físicas escolares. 8.10 Didática, inclusão e avaliação em Educação Física. Planejamento das aulas e organização de objetivos, conteúdos, estratégias e recursos. Abordagens metodológicas do ensino das práticas corporais. Sequências didáticas e projetos interdisciplinares. Educação Física inclusiva, acessibilidade e adaptações para estudantes com deficiência e diferentes necessidades de aprendizagem. Avaliação diagnóstica, formativa e somativa. Observação, registros, participação, autoavaliação e acompanhamento do desenvolvimento dos estudantes. Intervenção pedagógica e recuperação das aprendizagens.",
+   "area": "educacao",
+   "profissoes": [
+    "educacao_fisica"
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 21/03/2027, à tarde; o horário exato sai na convocação de 17/03/2027. 40 questões com 4 alternativas, em até 3 horas. Para passar: 50 dos 100 pontos."
+    },
+    {
+     "nome": "Avaliação de títulos",
+     "carater": "classificatório",
+     "detalhe": "Até 3 pontos, para quem passar na objetiva: especialização 1, mestrado 2 ou doutorado 3. Vale só o título de maior pontuação."
+    }
+   ]
+  },
+  {
+   "codigo": 8,
+   "nome": "Docente Língua Inglesa",
+   "nivel": "superior",
+   "vagas": 1,
+   "vagasTexto": "01",
+   "salario": "R$ 2.862,85",
+   "carga": "25 horas-aula semanais",
+   "taxa": "R$ 120,00",
+   "requisitos": [
+    "Habilitação específica obtida em curso superior de graduação, com licenciatura plena em Letras/Inglês."
+   ],
+   "prova": "superior",
+   "especificos": "Conhecimentos específicos. Recorte proposto dos anos finais do Ensino Fundamental, abrangendo conhecimentos linguísticos, compreensão e produção de textos, práticas comunicativas, aspectos interculturais e metodologias de ensino da Língua Inglesa. 9.1 Língua inglesa e ensino escolar. Concepções de língua, linguagem e comunicação. Língua inglesa como língua franca e instrumento de interação entre diferentes culturas. Ensino de inglês na Educação Básica. Competências e habilidades previstas na Base Nacional Comum Curricular (BNCC). Práticas sociais de linguagem e desenvolvimento da competência comunicativa. Multilinguismo, diversidade linguística e respeito às variedades da língua inglesa. 9.2 Leitura e interpretação de textos em língua inglesa. Compreensão de textos escritos de diferentes gêneros e finalidades comunicativas. Identificação de tema, ideias principais e secundárias, informações explícitas e implícitas. Inferências e reconhecimento de relações de sentido. Estratégias de leitura: skimming, scanning, identificação de palavras-chave e uso de pistas contextuais. Cognatos e falsos cognatos. Interpretação de textos verbais, não verbais e multimodais. 9.3 Oralidade e compreensão da língua inglesa. Práticas de interação oral em situações comunicativas cotidianas. Cumprimentos, apresentações, perguntas, respostas, solicitações e troca de informações. Estratégias de compreensão oral e de construção de sentidos. Pronúncia, entonação, ritmo e acentuação. Relações entre sons e grafias. Características da comunicação formal e informal. Desenvolvimento da escuta, da expressão oral e da interação em atividades escolares. 9.4 Produção escrita e gêneros textuais. Planejamento, elaboração, revisão e reescrita de textos em língua inglesa. Organização de frases, períodos e parágrafos. Coesão e coerência textual. Adequação da linguagem ao gênero, ao interlocutor e à finalidade comunicativa. Produção de mensagens, bilhetes, descrições, convites, e-mails, relatos, narrativas e textos de opinião. Uso de recursos linguísticos na construção dos sentidos. Escrita colaborativa e produção textual em ambientes digitais. 9.5 Estruturas gramaticais da língua inglesa. Classes gramaticais e funções das palavras na oração. Substantivos, artigos, adjetivos, pronomes, verbos, advérbios, preposições e conjunções. Estrutura das frases afirmativas, negativas e interrogativas. Verbos auxiliares e modais. Tempos verbais e seus usos: Simple Present, Present Continuous, Simple Past, Past Continuous, Present Perfect e formas de expressão do futuro. Verbos regulares e irregulares. Comparativos, superlativos, quantificadores, possessivos, demonstrativos, pronomes relativos e estruturas condicionais. Relações entre forma, significado e uso. 9.6 Vocabulário e relações semânticas. Desenvolvimento do repertório lexical em situações comunicativas. Vocabulário relacionado à identificação pessoal, família, escola, trabalho, alimentação, saúde, lazer, esportes, tecnologia, meio ambiente, cultura e cotidiano. Sinônimos, antônimos, polissemia e relações de significado. Formação de palavras por prefixação e sufixação. Expressões idiomáticas e verbos frasais de uso frequente. Uso contextualizado do vocabulário. 9.7 Fonética, fonologia e aspectos linguísticos. Relações entre grafia e pronúncia. Alfabeto, sons vocálicos e consonantais e padrões básicos de pronúncia. Sílaba tônica, ritmo e entonação. Diferenças de pronúncia em variedades da língua inglesa. Contrações e formas reduzidas de uso frequente. Reconhecimento de características fonológicas relevantes para a compreensão e a comunicação oral. 9.8 Dimensão intercultural e cultura digital. Língua inglesa e intercâmbio cultural. Diversidade cultural dos países e comunidades falantes de inglês. Língua, identidade, valores e manifestações culturais. Relações entre culturas locais e globais. Estereótipos, preconceitos e respeito à diversidade. Circulação da língua inglesa na mídia, na ciência, na tecnologia e nas redes digitais. Leitura crítica de informações, multiletramentos, cidadania digital e comunicação intercultural. 9.9 Metodologias de ensino de Língua Inglesa. Abordagens e métodos de ensino de línguas estrangeiras e adicionais. Abordagem comunicativa, ensino baseado em tarefas, aprendizagem colaborativa e metodologias contextualizadas. Integração de leitura, escrita, oralidade, conhecimentos linguísticos e dimensão intercultural. Ensino de gramática e vocabulário em situações de uso. Sequências didáticas, projetos e atividades interdisciplinares. Utilização pedagógica de textos autênticos, músicas, vídeos, jogos, recursos digitais e materiais multimodais. 9.10 Planejamento, inclusão e avaliação em Língua Inglesa. Planejamento curricular e elaboração de planos de aula alinhados à BNCC. Definição de objetivos, seleção de conteúdos e organização de atividades adequadas à faixa etária e aos conhecimentos prévios dos estudantes. Avaliação diagnóstica, formativa e somativa das práticas de linguagem. Instrumentos de avaliação da leitura, escrita, oralidade e conhecimentos linguísticos. Critérios de acompanhamento da aprendizagem e devolutivas pedagógicas. Estratégias de recuperação e recomposição de aprendizagens. Diferenciação pedagógica, acessibilidade, adaptações razoáveis e inclusão de estudantes com diferentes necessidades de aprendizagem.",
+   "area": "educacao",
+   "profissoes": [
+    "professor"
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 21/03/2027, à tarde; o horário exato sai na convocação de 17/03/2027. 40 questões com 4 alternativas, em até 3 horas. Para passar: 50 dos 100 pontos."
+    },
+    {
+     "nome": "Avaliação de títulos",
+     "carater": "classificatório",
+     "detalhe": "Até 3 pontos, para quem passar na objetiva: especialização 1, mestrado 2 ou doutorado 3. Vale só o título de maior pontuação."
+    }
+   ]
+  }
+ ],
+ "comuns": {
+  "superior": {
+   "Língua Portuguesa": "1. Compreensão e interpretação de textos. Leitura e interpretação de textos de diferentes gêneros e finalidades. Identificação do tema, das ideias principais e secundárias e da finalidade comunicativa. Localização de informações explícitas e compreensão de informações implícitas. Inferências, pressupostos e subentendidos. Distinção entre fatos e opiniões. Identificação de teses, argumentos e conclusões. 2. Organização e construção dos textos. Gêneros textuais e suas características. Tipologias textuais: narração, descrição, exposição, argumentação e injunção. Coesão e coerência. Progressão temática. Relações de sentido entre palavras, orações, períodos e parágrafos. Emprego de conectivos e mecanismos de referenciação e substituição. 3. Significação das palavras e efeitos de sentido. Sentido de palavras e expressões no contexto. Sinonímia, antonímia, homonímia, paronímia e polissemia. Denotação e conotação. Ambiguidade, ironia e humor. Figuras de linguagem e seus efeitos na construção do sentido. 4. Ortografia e acentuação gráfica. Ortografia oficial. Emprego de letras. Uso de letras maiúsculas e minúsculas. Acentuação gráfica. Emprego do hífen. 5. Classes de palavras. Reconhecimento, flexão e emprego de substantivos, adjetivos, artigos, numerais, pronomes, verbos, advérbios, preposições, conjunções e interjeições. Tempos e modos verbais. Correlação verbal. Vozes verbais. Emprego e colocação dos pronomes. 6. Sintaxe da oração e do período. Termos da oração e suas funções sintáticas. Período simples e composto. Coordenação e subordinação. Relações sintáticas e semânticas estabelecidas entre as orações. 7. Concordância, regência e crase. Concordância nominal e verbal. Regência nominal e verbal. Emprego do acento indicativo de crase. 8. Pontuação. Emprego dos sinais de pontuação e suas relações com a estrutura sintática, a organização textual e a produção de efeitos de sentido. 9. Reescrita e adequação linguística. Reescrita de frases e períodos com preservação ou alteração de sentido. Substituição de palavras e expressões. Reorganização de estruturas sintáticas. Equivalência entre construções. Identificação e correção de inadequações à norma-padrão. Variação linguística e adequação da linguagem à situação comunicativa.",
+   "Conhecimentos Específicos (Pedagógicos e Educacionais Comuns)": "1.1 Educação e direito à aprendizagem. Função social da escola pública. Educação, cidadania e formação integral. Igualdade de acesso, permanência, participação e aprendizagem. Princípios e organização da Educação Básica. Responsabilidades da escola, dos docentes, das famílias e do poder público. Legislação educacional e direitos de crianças, adolescentes, jovens e adultos, conforme as referências normativas indicadas nesta proposta. 1.2 Projeto político pedagógico e gestão democrática. Construção, implementação, acompanhamento e avaliação do projeto político-pedagógico. Diagnóstico da realidade escolar, definição de prioridades e metas de aprendizagem. Participação docente nos colegiados, nas normas de convivência e na definição de prioridades para utilização dos recursos materiais e financeiros da escola. 1.3 Currículo e organização do ensino. Relações entre currículo, cultura e conhecimento escolar. Base Nacional Comum Curricular e contextualização curricular. Competências, habilidades e direitos de aprendizagem. Seleção, organização e progressão dos conhecimentos. Articulação entre etapas, componentes e modalidades de ensino. Interdisciplinaridade e contextualização. 1.4 Planejamento do trabalho docente. Articulação entre projeto político-pedagógico, plano de ensino e plano de aula. Objetivos de aprendizagem, conteúdos, procedimentos didáticos, recursos e avaliação. Sequências didáticas e projetos. Organização do tempo, dos espaços e dos agrupamentos. Planejamento de atividades em diferentes ambientes educativos e replanejamento a partir dos resultados. 1.5 Desenvolvimento e aprendizagem. Contribuições de Piaget, Vigotski e Wallon para a compreensão do desenvolvimento e da aprendizagem. Dimensões cognitivas, afetivas, sociais, motoras e linguísticas. Mediação, interação e construção de conhecimentos. Conhecimentos prévios, autonomia, participação e diferenças nos percursos de aprendizagem. 1.6 Didática e mediação pedagógica. Relações entre ensino, aprendizagem, objetivos e conteúdos. Articulação das experiências dos estudantes com o conhecimento sistematizado. Estratégias de problematização, investigação, colaboração e sistematização. Seleção de materiais didáticos. Diferenciação de estratégias e intervenções para assegurar oportunidades de aprendizagem. 1.7 Avaliação da aprendizagem. Avaliação diagnóstica, formativa e somativa. Definição de critérios e elaboração de instrumentos coerentes com os objetivos de ensino. Observação, registros, atividades escritas e práticas, portfólios e autoavaliação. Análise dos erros e das estratégias dos estudantes. Devolutivas, acompanhamento do progresso e utilização dos resultados no replanejamento. 1.8 Avaliações externas e indicadores educacionais. Finalidades e características do Sistema de Avaliação da Educação Básica e do Índice de Desenvolvimento da Educação Básica. Relações entre aprendizagem, desempenho e fluxo escolar. Leitura pedagógica de resultados, indicadores e metas. Possibilidades e limites de sua utilização no diagnóstico da turma e na definição de ações de melhoria. 1.9 Recuperação e recomposição das aprendizagens. Identificação de aprendizagens consolidadas e de dificuldades. Recuperação contínua e paralela. Recomposição de conhecimentos essenciais e acompanhamento individual e coletivo. Elaboração de intervenções, diversificação de atividades, avaliação dos avanços e replanejamento. Atividades pedagógicas relativas às ausências, conforme as normas do sistema de ensino. 1.10 Educação inclusiva. Direito à escolarização e à participação dos estudantes com deficiência, transtorno do espectro autista e altas habilidades ou superdotação. Identificação de barreiras e necessidades de apoio. Acessibilidade curricular, comunicacional, atitudinal e digital. Adaptações razoáveis, desenho universal para a aprendizagem e tecnologias assistivas. Articulação entre professor da classe comum, coordenação pedagógica, atendimento educacional especializado e famílias. Planejamento e avaliação acessíveis. 1.11 Educação de jovens e adultos. Sujeitos, trajetórias escolares, experiências de vida e saberes da EJA. Relações entre educação, trabalho, cultura e cidadania. Alfabetização, letramento e aprendizagem ao longo da vida. Planejamento, recursos, linguagem e avaliação adequados a jovens, adultos e idosos. Reconhecimento de conhecimentos prévios e organização de situações de aprendizagem contextualizadas. 1.12 Registros e acompanhamento da vida escolar. Documentação do planejamento, das atividades realizadas, da frequência, das aprendizagens e das intervenções pedagógicas. Diários, relatórios e registros descritivos. Comunicação dos resultados aos estudantes e responsáveis. Acompanhamento da frequência e atuação articulada para prevenir abandono e exclusão escolar. Ética, confidencialidade e cuidado no tratamento das informações dos estudantes. 1.13 Convivência e relação com as famílias. Participação dos estudantes e das famílias na vida escolar. Comunicação, escuta e acompanhamento compartilhado das aprendizagens. Respeito à diversidade cultural, étnico-racial, religiosa, geracional e de gênero. Educação antirracista. Prevenção do preconceito, da discriminação, do bullying e de outras violências. Mediação pedagógica de conflitos e articulação com a rede de proteção. 1.14 Tecnologias e recursos educacionais. Seleção e uso pedagógico de tecnologias digitais e de recursos impressos, audiovisuais e manipuláveis. Cultura digital, educação midiática e leitura crítica de informações. Acessibilidade dos materiais e das atividades. Uso responsável de imagens e dados no contexto escolar. Integração das tecnologias ao planejamento e à avaliação. 1.15 Trabalho coletivo e desenvolvimento profissional. Ética e responsabilidade docente. Colaboração com a equipe escolar. Participação em programas e projetos educacionais. Formação continuada, reflexão sobre a prática e utilização de registros e evidências para aprimorar o ensino. Planejamento, execução e avaliação de ações pedagógicas coletivas."
+  }
+ }
+}

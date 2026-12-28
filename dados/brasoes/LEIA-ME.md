@@ -158,3 +158,4 @@ A licença continua a do arquivo de origem (tabelas acima). As versões de baixa
 | franca-sp.png | Franca-SP | Wikimedia Commons, "Brasão de Franca.gif" (Thiagoleal1993), fundo retirado e ampliado | CC BY-SA 4.0 |
 | sorocaba-sp.png | Sorocaba-SP | Wikimedia Commons, "BrasaoSorocaba.svg" (Prefeitura de Sorocaba), convertido para PNG | Domínio público |
 | sao-jose-do-divino-mg.png | São José do Divino-MG | Cabeçalho do Edital nº 01/2026 (Diário Oficial do Município, 03/11/2026), fundo retirado | Símbolo público municipal |
+| nova-ponte-mg.png | Nova Ponte-MG | Cabeçalho do Edital nº 02/2026 (Prefeitura), fundo retirado | Símbolo público municipal |
