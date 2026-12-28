@@ -1,0 +1,663 @@
+{
+ "slug": "sorocaba-sp-2026",
+ "pasta": "sorocaba2026",
+ "constante": "SOROCABA",
+ "municipio": "Sorocaba",
+ "uf": "SP",
+ "ano": 2026,
+ "camara": false,
+ "banca": "FCC",
+ "dataProva": "2027-04-04",
+ "cadastroReserva": false,
+ "orgao": "Prefeitura Municipal de Sorocaba",
+ "numero": "Concurso Público, Edital nº 02/2026",
+ "publicacao": "2026-12-18",
+ "regime": "Estatutário (Lei nº 3.800/1991)",
+ "validade": "2 anos, prorrogável uma vez por igual período",
+ "links": [
+  {
+   "titulo": "Site da FCC (inscrição)",
+   "url": "https://www.concursosfcc.com.br"
+  },
+  {
+   "titulo": "Edital nº 02/2026 no Jornal do Município",
+   "url": "https://noticias.sorocaba.sp.gov.br/wp-content/uploads/2026/12/4101-18-DE-DEZEMBRO-DE-2026-Edital-no-02_2026-Abertura-de-Inscricoes.pdf"
+  }
+ ],
+ "cronograma": [
+  {
+   "inicio": "2026-12-18",
+   "texto": "Publicação do edital"
+  },
+  {
+   "inicio": "2027-01-06",
+   "fim": "2027-02-12",
+   "texto": "Inscrições (das 10h do primeiro dia às 23h59 do último)"
+  },
+  {
+   "inicio": "2027-01-06",
+   "fim": "2027-01-08",
+   "texto": "Pedido de isenção da taxa"
+  },
+  {
+   "inicio": "2027-02-15",
+   "texto": "Último dia para pagar a taxa"
+  },
+  {
+   "inicio": "2027-03-17",
+   "texto": "Convocação para as provas"
+  },
+  {
+   "inicio": "2027-04-04",
+   "texto": "Provas objetivas e discursiva (domingo)"
+  },
+  {
+   "inicio": "2027-04-05",
+   "texto": "Gabarito e questões das provas"
+  },
+  {
+   "inicio": "2027-04-05",
+   "fim": "2027-04-06",
+   "texto": "Recursos contra gabarito e questões"
+  },
+  {
+   "inicio": "2027-05-18",
+   "texto": "Resultado preliminar"
+  },
+  {
+   "inicio": "2027-05-19",
+   "fim": "2027-05-20",
+   "texto": "Recursos contra o resultado preliminar"
+  },
+  {
+   "inicio": "2027-06-29",
+   "fim": "2027-06-30",
+   "texto": "Envio dos títulos (Controlador Interno)"
+  },
+  {
+   "inicio": "2027-07-03",
+   "fim": "2027-07-04",
+   "texto": "Avaliação psicológica (Agente de Trânsito)"
+  }
+ ],
+ "inscricoes": {
+  "inicio": "2027-01-06",
+  "fim": "2027-02-12"
+ },
+ "provas": [
+  {
+   "nivel": "medio",
+   "materias": [
+    {
+     "nome": "Conhecimentos Gerais (Língua Portuguesa e Raciocínio Lógico-Matemático)",
+     "questoes": 25,
+     "valor": 1,
+     "total": 25
+    },
+    {
+     "nome": "Conhecimentos Específicos",
+     "questoes": 25,
+     "valor": 2,
+     "total": 50
+    }
+   ],
+   "divisao": [
+    {
+     "nome": "Língua Portuguesa",
+     "questoes": 13,
+     "valor": 1,
+     "total": 13
+    },
+    {
+     "nome": "Raciocínio Lógico-Matemático",
+     "questoes": 12,
+     "valor": 1,
+     "total": 12
+    },
+    {
+     "nome": "Conhecimentos Específicos",
+     "questoes": 25,
+     "valor": 2,
+     "total": 50
+    }
+   ]
+  },
+  {
+   "nivel": "superior",
+   "materias": [
+    {
+     "nome": "Conhecimentos Gerais (Língua Portuguesa e Raciocínio Lógico-Matemático)",
+     "questoes": 25,
+     "valor": 1,
+     "total": 25
+    },
+    {
+     "nome": "Conhecimentos Específicos",
+     "questoes": 25,
+     "valor": 2,
+     "total": 50
+    }
+   ],
+   "divisao": [
+    {
+     "nome": "Língua Portuguesa",
+     "questoes": 13,
+     "valor": 1,
+     "total": 13
+    },
+    {
+     "nome": "Raciocínio Lógico-Matemático",
+     "questoes": 12,
+     "valor": 1,
+     "total": 12
+    },
+    {
+     "nome": "Conhecimentos Específicos",
+     "questoes": 25,
+     "valor": 2,
+     "total": 50
+    }
+   ]
+  }
+ ],
+ "notaMinima": "150 pontos na soma das notas padronizadas de Conhecimentos Gerais e Conhecimentos Específicos.",
+ "retificacoes": [],
+ "cargos": [
+  {
+   "codigo": 1,
+   "nome": "Agente de Fiscalização",
+   "nivel": "medio",
+   "vagas": 1,
+   "vagasTexto": "01",
+   "salario": "R$ 4.384,84",
+   "carga": "40h semanais",
+   "taxa": "R$ 67,00",
+   "requisitos": [
+    "Ensino Médio Completo ou equivalente.",
+    "Curso de Planilha Eletrônica e Editor de Texto.",
+    "Carteira Nacional de Habilitação categoria \"B\"."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 04/04/2027, no período da manhã, com 3h de duração. 50 questões de múltipla escolha, com cinco alternativas."
+    }
+   ],
+   "area": "administrativo",
+   "profissoes": [
+    "fiscal_obras"
+   ],
+   "especificos": "Constituição República Federativa do Brasil: Artigo 5º, inciso XXXII; Artigo 24, VIII; Da Administração Pública: Disposições Gerais; Dos Servidores Públicos; Artigo 150, § 5.º; e Artigo 170, inciso V. Lei Federal nº 8.078/1990 (Código de Defesa do Consumidor): Título I - Capítulos I, II, III, IV, V, VI, V-A e Capítulo VII (Artigos 55 a 57 e Artigo 59, §3º); Lei Federal nº 10.962/2004 e Decreto Federal nº 5.903/2006 (Oferta e afixação de preços de produtos e serviços); Decreto Federal nº 2.181/1997 (Sistema Nacional de Defesa do Consumidor – SNDC): Capítulos I, II e III; Lei Federal n.º 7.347/1985 (Lei da Ação Civil Pública) Lei Federal n.º 8.137/1990 (crimes contra as relações de consumo) Produtos e Serviços para o Consumidor; Lei Estadual nº 10.858/2001 (Meia-entrada para professores da rede pública estadual); Lei Municipal nº 7.391/2005 (Atendimento em tempo razoável em agências bancárias); Lei Municipal nº 11.405/2016 (Tempo de espera em prontos-socorros privados/conveniados); Decreto Municipal nº 23.483/2018 (Regulamenta o Processo Administrativo Sancionatório no âmbito do PROCON Sorocaba)."
+  },
+  {
+   "codigo": 2,
+   "nome": "Agente de Trânsito",
+   "nivel": "medio",
+   "vagas": 20,
+   "vagasTexto": "20 (14 ampla, 2 PcD e 4 negros)",
+   "salario": "R$ 3.915,24",
+   "carga": "40h semanais",
+   "taxa": "R$ 77,00",
+   "requisitos": [
+    "Ensino Médio Completo ou equivalente.",
+    "Ter, no mínimo, 21 (vinte e um) anos de idade até a data da posse no cargo público.",
+    "Carteira Nacional de Habilitação (CNH), categoria A e C ou superior.",
+    "Habilitação profissional válida como Condutor de Veículos de Emergência, nos termos estabelecidos pelo Contran."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 04/04/2027, no período da manhã, com 3h de duração. 50 questões de múltipla escolha, com cinco alternativas."
+    },
+    {
+     "nome": "Avaliação psicológica",
+     "carater": "eliminatório",
+     "detalhe": "Prevista para 03 e 04/07/2027, para os classificados até a 175ª posição na ampla concorrência, 50ª entre candidatos negros e 25ª entre candidatos com deficiência."
+    }
+   ],
+   "area": "administrativo",
+   "profissoes": [
+    "administrativo"
+   ],
+   "especificos": "Lei nº 9.503/1997. Os limites temáticos abaixo prevalecem sobre a simples indicação do capítulo. Capítulos I e II Disposições preliminares, Sistema Nacional de Trânsito, competências municipais e JARI. Artigos 1º a 9º; 12; 16 e 17; 21 a 25, incluindo o art. 24 funções do CONTRAN relacionadas à regulamentação e à fiscalização. Capítulos III e IV Normas de circulação e conduta; pedestres e condutores de veículos não motorizados. Artigos 26 a 71. O Capítulo III- A, sobre motoristas profissionais, não está incluído. Capítulos V e VI Participação do cidadão e educação para o trânsito. Capítulo VII Sinalização de trânsito e sua ordem de prevalência. Artigos 80 a 90, em conjunto com os temas selecionados da Resolução nº 973/2022. Capítulo VIII Operação, obras, obstáculos e eventos nas vias. Artigos 91, 94 e 95. Não inclui cálculos ou dimensionamento de engenharia. Capítulos IX e XI Classificação, identificação e registro de veículos. Artigos 96, 100, 115, 120, 121, 123 e 124. Cobrar as regras legais, sem especificações de fabricação, homologação ou produção de placas. Capítulo XII Licenciamento e documentação. Artigos 130, 131, 133, 134 e 135. Regras legais de regularidade, porte e dispensa de porte dos documentos, sem operação de sistemas. Capítulo XIII Condução de escolares. Art. 136, caput e incisos I, II, III inspeção prevista em lei, identificação, lotação, requisitos do condutor e competência municipal. Não cobrar funcionamento ou especificações de equipamentos. Capítulo XIV Habilitação. Artigos 140, 143, 144 e 159. Requis documento de habilitação, porte e dispensa de porte. Não incluir processos de formação, exames especializados ou operação de sistemas. Capítulos XV a XVII Infrações, penalidades e medidas administrativas. Art. 279-A, observados os limites do item 1. Compreensão das condutas, responsabilidades e consequências legais, com atenção às competências municipais e concorrentes. Não exigir procedimentos técnicos de medição, calibração ou operação de aparelhos. Capítulo XVIII Processo administrativo. Artigos 280 a 290 defesa, penalidades, recursos e prazos previstos no Código. Capítulo XIX Crimes de trânsito. Artigos 302 a 312, somente lei e diferenciá-las das infrações administrativas. Não cobrar cálculo de penas, procedimentos penais ou execução da pena. Anexo I do CTB Conceitos e definições ligados aos assuntos selecionados. Não cobrar o anexo forma independente. O Capítulo X, sobre circulação internacional, e os demais capítulos e dispositivos não relacionados ficam fora desta proposta. A legislação municipal sobre transporte escolar não entra automaticamente pela referência ao art. 2 Resoluções do CONTRAN Cobrar apenas os temas abaixo e as alterações que incidam sobre eles. Não se propõe cobrança integral das resoluções ou de todos os volumes de seus manuais. Resolução 985 de 2022 Manual Brasileiro de Fiscalização de Trânsito Autoridade de Trânsito; Infração de Trânsito; Responsabilidade pela Infração; Autuação; Medidas Administrativas; Aplicação de Penalidades. Avaliar conceitos, limites de atuação e providências gerais da fiscalização p enquadramento e procedimentos de operação de equipamentos. Resolução 973 de 2022 Regulamento de Sinalização Viária. Volumes I, II e III: reconhecimento e significado dos sinais verticais de regulamentação, significado da sinalização horizontal. Volume VII: noções de sinalização temporária em obras e eventos. Excluir projetos, cálculos, dimensionamento e especificações de implantação. Os Volumes V, VI, VIII e IX não integram a seleção. Resolução 965 de 2022 Áreas de segurança e estacionamentos específicos. Áreas de segurança; vagas para pessoas idosas e pessoas com deficiência; carga e descarga; estacionamento rotativo e de curta duração; condições de utilização das vagas. Incluir validade e uso das credenciais físicas e digitais, inclusive as regras de apresentação ou dispensa de exposição. Não cobrar emissão em aplicativos, cadastro, configuração ou operação de sistemas. Excluir vagas de recarga de veículos."
+  },
+  {
+   "codigo": 3,
+   "nome": "Agente de Vigilância Sanitária I",
+   "nivel": "medio",
+   "vagas": 1,
+   "vagasTexto": "01",
+   "salario": "R$ 3.346,41",
+   "carga": "40h semanais",
+   "taxa": "R$ 67,00",
+   "requisitos": [
+    "Ensino Médio Completo ou equivalente."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 04/04/2027, no período da manhã, com 3h de duração. 50 questões de múltipla escolha, com cinco alternativas."
+    }
+   ],
+   "area": "saude_medio",
+   "profissoes": [
+    "vigilancia_saude"
+   ],
+   "especificos": "Lei Municipal nº 9.551, de 04 de maio de 2011; Decreto nº 22.450, de 26 de outubro de 2016: Capítulo II – Dos Conceitos e Definições; Capítulo III – Do Programa de Controle Populacional de Cães e Gatos; Capítulo V – Do Programa de Educação Ambiental Animal; Capítulo VI – Da adoção, criação, manutenção, adestramento, trânsito, condução, transporte, comércio e maus-tratos de animais domésticos (Art. 15 a 30) e Capítulo X – Das Autoridades Ambientais; Programa de Controle de Populações de Cães e Gatos do Estado de São Paulo / Secretaria de Estado da Saúde de São Paulo – Coordenadoria de Controle de Doenças – Maio de 2009; Zoonoses: etiologia, vetores, prevenção e controle. Controle de roedores, escorpiões e outros animais sinantrópicos; Controle de Populações de Cães e Gatos Ações de inspeção zoossanitária, saneamento ambiental para o controle de vetores e animais peçonhentos; Ações integradas de educação em saúde, comunicação e mobilização social. Medidas de Proteção à Saúde do Trabalhador em Vigilância Sanitária.Conceitos: epidemia, surto, pandemia, endemia. Cães, gatos, animais sinantrópicos e/ou peçonhentos: doenças associadas, amostras para análise laboratorial e métodos de captura. Vigilância e controle de vetores. Vigilância entomológica. Manejo integrado de vetores. Agentes químicos, físicos e biológicos para controle de vetores. Medidas de controle mecânico e alternativo (produtos caseiros) dos criadouros de vetores. Equipamentos de nebulização e desinsetização: tipos e utilização correta. Aedes aegypti: ciclo de vida e doenças associadas. Dengue, chikungunya , Zika: vigilância ambiental Inseticidas, larvicidas, repelentes: conceitos e indicações de uso. Resíduos do Serviço de Saúde: conceitos e legislação. Vacinação em animais: doenças preveníveis. instituído em 24 de julho de 2002. Brasília: Ministério da Saúde; Funasa, 2002. https://www.gov.br/saude/pt- br/centrais-de-conteudo/publicacoes/svsa/dengue/pncd_2002.pdf/view. Lei nº 6.437/1977 e suas atualizações (define as infrações à legislaçãosanitária, fixa as penalidades administrativas e regula o processo de fiscalização e defesa); Portaria MS/GM nº 2.142, de 09 de outubro de 2008, trata de normas específicas para direcionar atividades da vigilância sanitária (Visa) em ações de prevenção e controle da dengue, em particular na gestão de atividades como ferros-velhos e similares. Brasil. Ministério da Saúde. Secretaria de Vigilância em Saúde. Departamento de Doenças Transmissíveis. Manual de vigilância e controle da leishmaniose visceral [recurso eletrônico] / Ministério da Saúde, Secretaria de Vigilância em Saúde e Ambiente, Departamento de Doenças Transmissíveis. – 2. ed. – Brasília: Ministério da Saúde, 2026. 137 p.: il. https://bvsms.saude.gov.br/bvs/publicacoes/manual_vigilancia_controle_leishmaniose_ visceral_2ed.pdf ISBN 978- 85-334-2913-0 Brasil. Ministério da Saúde. Secretaria de Vigilância em Saúde. Departamento de Vigilância das Doenças Transmissíveis. Manual de vigilância da leishmaniose tegumentar [recurso eletrônico] / Ministério da Saúde, Secretaria de Vigilância em Saúde, Departamento de Vigilância das Doenças Transmissíveis. – Brasília : Ministério da Saúde, 2017. 189 p. : il. Edição eletrônica da 2ª edição do livro: Manual de Vigilância da Leishmaniose Tegumentar Americana, atualizado. &lt;http://bvsms.saude.gov.br/bvs/publicacoes/manual_vigilancia_leishman iose_ tegumentar.pdf&gt; ISBN 978-85-334-2474- Manual de Saneamento / Ministério da Saúde, Fundação Nacional de Saúde. – 4. ed. – Brasília : Funasa, 2015. 642 p. il. ISBN 978-85-7346-049-0"
+  },
+  {
+   "codigo": 4,
+   "nome": "Agente Social",
+   "nivel": "medio",
+   "vagas": 1,
+   "vagasTexto": "01",
+   "salario": "R$ 3.076,86",
+   "carga": "40h semanais",
+   "taxa": "R$ 67,00",
+   "requisitos": [
+    "Ensino Médio Completo ou equivalente."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 04/04/2027, no período da manhã, com 3h de duração. 50 questões de múltipla escolha, com cinco alternativas."
+    }
+   ],
+   "area": "social_juridico",
+   "profissoes": [
+    "educador_social"
+   ],
+   "especificos": "Constituição Federal de 1988: Seguridade Social e Assistência Social (Arts. 194, 203 e 204). Noções gerais da Política de Assistência Social e Legislação do SUAS: Lei Orgânica da Assistência Social (LOAS): Lei Federal nº 8.742/1993 e suas alterações vigentes (Princípios, Diretrizes, Organização, Gestão, Benefícios, Serviços, Programas e Projetos de Assistência Social). Política Nacional de Assistência Social (PNAS/2004): Princípios, diretrizes, objetivos, usuários e níveis de proteção social (Básica e Especial de Média e Alta Complexidade). Norma Operacional Básica do SUAS (NOB/SUAS – Resolução CNAS nº 33/2012): Princípios organizativos, seguranças afiançadas e gestão do trabalho no SUAS. Tipificação Nacional de Serviços Socioassistenciais (Resolução CNAS nº 109/2009 e alterações): Serviços da Proteção Social Básica e da Proteção Social Especial (Média e Alta Complexidade). Orientações Técnicas sobre o CRAS (MDS): Papel do CRAS no território, equipe de referência, Serviço de Proteção e Atendimento Integral à Família (PAIF) e Serviço de Convivência e Fortalecimento de Vínculos (SCFV). Orientações Técnicas sobre o CREAS (MDS): Papel do CREAS no SUAS, competências, equipe de referência e Serviço de Proteção e Atendimento Especializado a Famílias e Indivíduos (PAEFI). Noções gerais da Legislação de Proteção a Públicos Específicos: Estatuto da Criança e do Adolescente (ECA – Lei nº 8.069/1990 e alterações): Disposições Preliminares (Arts. 1º ao 6º), Direitos Fundamentais (Arts. 7º ao 69) e Medidas de Proteção (Arts. 98 ao 102). Estatuto da Pessoa Idosa (Lei nº 10.741/2003 e alterações): Disposições Preliminares e Direitos Fundamentais. Estatuto da Pessoa com Deficiência (Lei nº 13.146/2015 e alterações): Disposições Gerais e Igualdade e Não Discriminação. Rotinas Administrativas e Atendimento ao Público: Atendimento na Recepção e Acolhida Inicial: Recepção humanizada nos equipamentos do SUAS; postura profissional, empatia e comunicação assertiva; identificação de demandas iniciais, triagem de fluxo e encaminhamento interno à equipe técnica; orientação básica ao público sobre serviços, programas e documentação necessária; atendimento prioritário (gestantes, lactantes, pessoas idosas, pessoas com deficiência e pessoas com transtorno do espectro autista). Rotinas Administrativas e Registros: Elaboração de relatórios descritivos de atividades e visitas; controle de agendamentos e fluxo de atendimento na recepção; preenchimento de formulários e prontuários (Prontuário SUAS); controle básico de estoque, materiais e organização de espaços físicos. Relações Interpessoais: Ética no serviço público, sigilo das informações dos usuários, gestão de conflitos no atendimento ao público e trabalho em equipe multidisciplinar. Trabalho Social com Família e Comunidade: Noções: de escuta qualificada, de abordagem social, de mobilização comunitária, de planejamento e execução de atividades coletivas, oficinas e cursos, sempre acompanhados e supervisionados pela equipe técnica de referência. Noções sobre a visita domiciliar, objetivos, diretrizes e registros, sempre monitorados pela equipe técnica."
+  },
+  {
+   "codigo": 5,
+   "nome": "Assistente de Almoxarife",
+   "nivel": "medio",
+   "vagas": 1,
+   "vagasTexto": "01",
+   "salario": "R$ 2.448,26",
+   "carga": "40h semanais",
+   "taxa": "R$ 67,00",
+   "requisitos": [
+    "Ensino Médio Completo ou equivalente."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 04/04/2027, no período da manhã, com 3h de duração. 50 questões de múltipla escolha, com cinco alternativas."
+    }
+   ],
+   "area": "administrativo",
+   "profissoes": [
+    "almoxarife"
+   ],
+   "especificos": "Secretaria de Recursos Humanos: Conceitos e noções gerais de almoxarifado: finalidade, funções, objetivos e importância do almoxarifado na administração de materiais. Administração de depósitos: organização, planejamento e funcionamento; procedimentos de recebimento, conferência, armazenamento, conservação e expedição de materiais. Atividades de um depósito: recebimento, identificação, registro, guarda, movimentação, separação, distribuição e expedição de materiais. Registros de estoque: controle de entradas e saídas; fichas de estoque e de prateleira; registros manuais e informatizados; controle de saldos e movimentações. Precisão dos registros: conferência entre registros e quantidades físicas; identificação, apuração e correção de divergências; atualização e confiabilidade das informações de estoque. Modelos e formulários de controle: requisições, fichas de controle, comprovantes de recebimento e entrega, relatórios de movimentação e demais documentos utilizados na gestão de materiais. Codificação e classificação de materiais: identificação, especificação, padronização, classificação, catalogação e codificação de materiais. Controle do almoxarifado: procedimentos de controle de entrada, saída e saldo de materiais; acompanhamento do consumo; prevenção de perdas, desperdícios, avarias e extravios. Controle físico e de segurança: proteção e conservação dos materiais; controle de acesso; prevenção de furtos, danos e perdas; segurança nas operações de armazenamento e movimentação. Inventário de materiais: conceitos, finalidades, tipos e procedimentos; contagem física; conferência dos registros; identificação e apuração de divergências. Estocagem de materiais: técnicas e critérios de armazenamento; organização e rotatividade dos estoques; controle de validade; níveis de estoque; estoque mínimo, máximo e de segurança; métodos PEPS (primeiro que entra, primeiro que sai) e PVPS (primeiro que vence, primeiro que sai), quando aplicáveis. Conservação e tipos de embalagens de materiais: tipos, finalidades e características das embalagens; acondicionamento, identificação, proteção, transporte e conservação dos materiais. Requisição de materiais: finalidade, preenchimento, autorização, atendimento, registro e controle da entrega de materiais aos setores requisitantes. Recepção, armazenamento e distribuição de materiais: procedimentos de recebimento e conferência quantitativa e qualitativa; verificação de documentos; armazenamento adequado; separação, entrega e distribuição de materiais. Localização e movimentação de materiais: sistemas de localização e endereçamento; organização de prateleiras e áreas de armazenamento; técnicas e equipamentos de movimentação; prevenção de danos e acidentes. Arranjo físico, higiene e segurança em depósitos: organização do espaço físico; disposição de corredores, prateleiras e áreas de circulação; limpeza, higiene e conservação; sinalização; prevenção de incêndios; equipamentos de proteção individual (EPIs) e prevenção de acidentes de trabalho."
+  },
+  {
+   "codigo": 6,
+   "nome": "Motorista",
+   "nivel": "medio",
+   "vagas": 1,
+   "vagasTexto": "01",
+   "salario": "R$ 3.052,93",
+   "carga": "40h semanais",
+   "taxa": "R$ 67,00",
+   "requisitos": [
+    "Ensino Médio Completo ou equivalente.",
+    "Carteira Nacional de Habilitação (CNH), categoria “D”.",
+    "Habilitação profissional como Condutor de Veículos de Emergência, de acordo com a legislação em vigor."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 04/04/2027, no período da manhã, com 3h de duração. 50 questões de múltipla escolha, com cinco alternativas."
+    }
+   ],
+   "area": "operacional",
+   "profissoes": [
+    "motorista"
+   ],
+   "especificos": "Legislação de trânsito: Código de Trânsito Brasileiro (Lei Federal nº 9.503/1997) e suas atualizações; Normas gerais de circulação e conduta; Sinalização de trânsito e regras de circulação; Infrações, penalidades e medidas administrativas; Categorias de habilitação e requisitos legais para condução de veículos; Direção defensiva e prevenção de acidentes; Noções de primeiros socorros; Noções de mecânica básica, manutenção preventiva e conservação de veículos; Verificação das condições de funcionamento e segurança dos veículos; Transporte de passageiros, cargas e pacientes, incluindo procedimentos de embarque e desembarque; Normas de circulação de veículos oficiais e de emergência; Utilização de equipamentos e sistemas de comunicação instalados nos veículos; Noções de leitura e interpretação de mapas e localização de endereços; Proteção ao meio ambiente, condução econômica e cidadania; Ética profissional, responsabilidade e zelo pelo patrimônio público; Rotinas relacionadas à documentação, ordens de serviço e preenchimento de relatórios."
+  },
+  {
+   "codigo": 7,
+   "nome": "Telefonista Atendente",
+   "nivel": "medio",
+   "vagas": 1,
+   "vagasTexto": "01",
+   "salario": "R$ 2.816,26",
+   "carga": "30h semanais",
+   "taxa": "R$ 67,00",
+   "requisitos": [
+    "Ensino Médio Completo ou equivalente.",
+    "Curso de Planilha Eletrônica e Editor de Texto."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 04/04/2027, no período da manhã, com 3h de duração. 50 questões de múltipla escolha, com cinco alternativas."
+    }
+   ],
+   "area": "administrativo",
+   "profissoes": [
+    "administrativo"
+   ],
+   "especificos": "Atendimento telefônico (princípios básicos). Definição de termos telefônicos. Registro de chamadas. Equipamentos: Siglas e operações. Técnicas de conversação no telefone. Atuação da telefonista: voz, interesse, calma e sigilo. A voz e suas funções. Postura de comunicação. Eficácia nas comunicações administrativas: elementos básicos no processo de comunicação, barreiras à comunicação, bloqueios e distorções. Atendimento de chamadas: fraseologias adequadas. Procedimentos adequados quanto ao recebimento de chamadas. Conhecimentos de intercomunicadores e rádios. Ética e consulta profissional no serviço público. Responsabilidade no tratamento de informações e dados pessoais. Noções de Informática. Noções de atendimento ao público."
+  },
+  {
+   "codigo": 8,
+   "nome": "Analista de Sistemas I",
+   "nivel": "superior",
+   "vagas": 1,
+   "vagasTexto": "01",
+   "salario": "R$ 7.163,38",
+   "carga": "30h semanais",
+   "taxa": "R$ 93,00",
+   "requisitos": [
+    "Ensino Superior Completo em Análise de Sistemas ou Sistemas de Informação ou Ciências da Computação ou Engenharia da Computação ou Engenharia de Software ou Engenharia Mecatrônica ou Tecnologia da Informação."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 04/04/2027, no período da tarde, com 3h de duração. 50 questões de múltipla escolha, com cinco alternativas."
+    }
+   ],
+   "area": "administrativo",
+   "profissoes": [
+    "ti"
+   ],
+   "especificos": "Projeto e Arquitetura de Sistemas: Modelos de qualidade e maturidade para desenvolvimento de software (CMMI, MPS.BR). Metodologias de desenvolvimento. Arquitetura de sistemas (cliente-servidor, multicamada, monolítica, microsserviços e APIs REST/SOAP; formatos JSON e XML). Engenharia de requisitos. Prototipação de interfaces, noções de UX/UI e acessibilidade digital (e-MAG). Análise e projeto orientados a objetos; UML. Teste e validação de sistemas (testes unitários, de integração e automatizados). Conceitos de desenvolvimento ágil (Scrum, Kanban e XP) e práticas de DevOps (CI/CD). Conceitos de Gerenciamento de Projetos: Iniciação, Planejamento, Execução, Monitoramento e Controle, Encerramento; Gestão de Escopo, Gestão de Tempo, Gestão de Custos, Gestão de Qualidade, Gestão de Riscos, Gestão de Aquisições, Gestão de Mudanças, Ciclo de Vida do projeto (preditivo, ágil e híbrido). Conceitos para estimativa de pontos de função e métricas ágeis. Modelagem de Processos: Conhecimentos da notação BPMN 2.0; Atributos de um processo de negócio, mapeamento e modelagem de processos, análise de processos, definição de métricas de desempenho (KPIs), melhoria contínua de processos. Banco de Dados: Fundamentos. Modelos de dados com ênfase no modelo de Entidade-Relacionamento (MER). Modelagem de banco de dados. Projeto de banco de dados e normalização. Arquitetura de sistemas de gerenciamento de banco de dados relacionais e noções de bancos NoSQL. Linguagem de Consulta: SQL e PL/SQL. Principais Funções dos SGBDs: Oracle 19c (ou superior), MS SQL Server 2019 (ou superior), MySQL 8 (ou superior), MariaDB 10.11 (ou superior), PostgreSQL 15 (ou superior). Segurança. Integridade. Gerenciamento de transações. Concorrência. Recuperação após falha. Conceitos de Data Warehouse, Data Lake, Processo de ETL/ELT, modelagem dimensional e projetos de Business Intelligence (BI). Gestão e Governança de TI: Fundamentos e principais práticas da ITIL 4 (Sistema de Valor de Serviço, Cadeia de Valor de Serviço e práticas de gerenciamento). Fiscalização e gestão de contratos de serviços de TI no setor público (noções da Lei nº 14.133/2021 aplicadas à TI). Noções gerais de Inteligência Artificial e IA Generativa. Linguagens e Ferramentas: Java, C#, HTML5, CSS3, JavaScript/TypeScript, Python 3 (ou superior), Docker e noções de Kubernetes, React, React Native, Flutter. Controle de versão com Git. Servidores de Aplicação e Balanceamento: Principais funções dos servidores web e de aplicação IIS (Windows Server 2019 ou superior), Apache Tomcat 9 (ou superior), Apache HTTP Server 2.4 (ou superior), Nginx 1.24 (ou superior). Conceitos de alta disponibilidade, balanceamento de carga (Load Balancing) e monitoramento de ambiente produtivo. Planejamento de capacidade e dimensionamento de recursos computacionais: análise de utilização de CPU, memória, armazenamento e rede; identificação de gargalos; escalabilidade vertical e horizontal; monitoramento de recursos e desempenho (Zabbix, Prometheus e Grafana); testes de carga e desempenho (Apache JMeter). Virtualização de Servidores: Conceitos de virtualização e conteinerização. Redes de Dados, Voz e Acesso Remoto: Principais funções do Windows Server 2019 (ou superior), protocolos de rede (TCP/IP, IPv4 e IPv6); redes wireless (Wi-Fi 6). Fibra óptica. Proxy. Firewall. DMZ. Serviços de acesso remoto (RDS / Terminal Server) e VPN (IPsec e SSL). Sistemas Operacionais: Fundamentos de sistemas operacionais. Gerenciamento de processos e fluxos de execução (threads). Gerenciamento de memória. Sistemas de entrada e saída. Virtualização e Administração de Ambientes: Criação e gerenciamento de máquinas virtuais. Ambiente Linux (Debian e Ubuntu) e Windows (11 e Server 2019/2022): gerenciamento de sistemas de arquivos; administração de usuários, grupos, permissões, controle de acesso (LDAP, Microsoft Active Directory), implementação e gerenciamento de serviço Microsoft Active Directory. Virtualização e Cloud Computing: Conceitos básicos e modelos de serviço (IaaS, PaaS, SaaS). VMware vSphere 8 (ou superior): fundamentos, configuração e administração. Protocolos Common Internet File System (CIFS/SMB) e Network File System (NFS). Armazenamento e Backup: Redundant Array of Independent Disks (RAID): principais níveis, políticas de backup; tipos de backup (completo, incremental, diferencial e snapshots) e arquiteturas. Conceitos de Storage Area Network (SAN), Network Attached Storage (NAS), Direct Attached Storage (DAS) e Software Defined Storage (SDS); Fibre Channel (FC): protocolo Fibre Channel Protocol (FCP), camadas e topologias padrão. Redes de Computadores: Tipos e meios de transmissão; tecnologias de redes locais e de longa distância (LAN, MAN, WAN e VLAN); gerenciamento e monitoramento de dispositivos e serviços de rede; servidores e aplicações, tipos de serviço; níveis de serviço (SLA) e Qualidade de Serviço (QoS); métricas de desempenho em redes de computadores, métodos de avaliação de desempenho de redes. Segurança da Informação: Confidencialidade, disponibilidade, integridade, autenticidade e não repúdio; Política de Segurança da Informação; Plano de Continuidade de Negócios (PCN). Gestão de Riscos e Segurança de Rede: Sistemas de proteção (Firewall, DMZ, Proxy, NAC, VPN, VLANs, Antivírus/EDR e Antispam); Monitoramento de tráfego; sniffer de rede, tráfego de dados de serviços e programas usados na internet; criptografia assimétrica e simétrica; certificados digitais; assinaturas digitais; hashes criptográficos. Controle de Acesso: Autenticação, autorização e auditoria (AAA), autenticação forte / multifator (MFA). Legislação Aplicada à TI Pública e Privacidade: Lei Geral de Proteção de Dados Pessoais (LGPD – Lei nº 13.709/2018), Lei de Acesso à Informação (LAI – Lei nº 12.527/2011) e Lei do Governo Digital (Lei nº 14.129/2021), e respectivas alterações posteriores. Suporte Técnico ao Usuário: Diagnóstico e resolução de problemas de hardware e software; elaboração de documentação técnica, manuais e procedimentos operacionais; treinamento de usuários. Ferramentas de Produtividade: Utilização de editores de texto e planilhas eletrônicas em ambientes locais e em nuvem: Microsoft Office 2024 / Office LTSC 2024 (ou superior) - Word e Excel; LibreOffice 26.8 (ou superior) - Writer e Calc; Microsoft 365 - Word e Excel para a Web; Google Workspace - Google Docs (Documentos Google) e Google Sheets (Planilhas Google). Inglês técnico."
+  },
+  {
+   "codigo": 9,
+   "nome": "Arquiteto I",
+   "nivel": "superior",
+   "vagas": 1,
+   "vagasTexto": "01",
+   "salario": "R$ 8.731,05",
+   "carga": "30h semanais",
+   "taxa": "R$ 93,00",
+   "requisitos": [
+    "Curso Superior Completo em Arquitetura.",
+    "Registro no respectivo Conselho.",
+    "Carteira Nacional de Habilitação (CNH), categoria “B”."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 04/04/2027, no período da tarde, com 3h de duração. 50 questões de múltipla escolha, com cinco alternativas."
+    }
+   ],
+   "area": "administrativo",
+   "profissoes": [
+    "arquitetura"
+   ],
+   "especificos": "Técnicas e metodologias necessárias para a concepção de estudos, análises projetos e planos em arquitetura, urbanismo e paisagismo. Teoria e história da arquitetura, do urbanismo, das artes e da estética: conhecimentos relevantes para a qualidade do trabalho do arquiteto. Concepção, desenvolvimento de projetos de arquitetura, urbanismo e paisagismo, com as respectivas especificações técnicas: adequação ao uso, aspectos construtivos, fatores de custo, de durabilidade e de manutenção; conhecimento de noções de espécies vegetais, plantio e manejo aplicáveis a projetos de paisagismo. Conhecimento de projetos de equipamentos públicos educacionais, administrativos, esportivos, culturais e de saúde. Condicionantes físicas e ambientais do planejamento e do projeto em arquitetura e urbanismo: topografia, drenagem, aspectos geotécnicos, vegetação, cobertura vegetal. Conforto ambiental e habitabilidade em arquitetura e urbanismo. Adequação do projeto a condições climáticas, acústicas e lumínicas. Preservação, conservação, restauração, reconstrução, reabilitação e reutilização de edificações, conjuntos e cidades. Patrimônio Histórico-Cultural Urbano: conhecimento geral, noções de preservação e restauro; cartas patrimoniais (acrescentar o Decreto-Lei 25/1937 e as noções de bem tombado e de área envoltória nas esferas federal (IPHAN), estadual (CONDEPHAAT) e municipal). Normatização técnica aplicável às atividades de projeto, construção, e manutenção de edificações, espaços livres e infraestrutura, no âmbito da atuação do arquiteto. Habitação de Interesse Social (HIS); programas de intervenção em áreas de assentamento precário: urbanização de favelas; provisão habitacional: planos e programas habitacionais; políticas de regularização fundiária. Projetos arquitetônicos e urbanísticos, loteamentos e conjuntos residenciais, compreendendo licenciamento e regularização fundiária: Constituição Federal; Constituição Estadual (Constituição Federal e Constituição Estadual: delimitar os capítulos de política urbana (arts. 182 e 183 da Constituição Federal) e de patrimônio cultural (art. 216 da Constituição Federal), com os correspondentes da Constituição Estadual); Lei Federal 6.766/1979 (Parcelamento de Solo); Lei Federal 10.257/2001 (Estatuto das Cidades); Lei Federal 13.465/2017 (Regularização Fundiária Rural e Urbana), Decreto Federal 9.310/2018 (Normas gerais e os procedimentos para a Regularização Fundiária Urbana -Reurb); Lei Estadual 10.083/1998 (Código Sanitário Estadual); Decreto Estadual 12.342/1978. Decreto Estadual 12.372/1978 (Regulamenta a promoção, preservação e recuperação da saúde); Lei Orgânica do Município de Sorocaba; Lei 1.417/1966 (Código de Arruamento e Loteamento) Lei Municipal 1.417/1966 (Código de Arruamento e Loteamento); Lei Federal 6.766/1979. Lei 8.451/2008 (Plano de Urbanização e de Regularização Fundiária e Urbanística); Lei 13.123/2025 (Plano Diretor); Lei 13.193/2025 (Código de Obras); NBR 9050 (acessibilidade). Noções de Sistemas estruturais: concepção do projeto estrutural e sua relação com a arquitetura; conhecimentos básicos de resistência dos materiais e estabilidade das construções, noções de tipologia, dimensionamento, aspectos construtivos e aplicabilidade de fundações e sistemas construtivos aplicados à produção de edificações, áreas verdes e obras de infraestrutura urbana. Informática aplicada à arquitetura, ao urbanismo, ao paisagismo e ao planejamento urbano e regional: domínio de aplicações de desenho técnico auxiliado por computador (AutoCAD), modelagem da informação da construção (BIM) e noções básicas de Sistemas de Informações Georreferenciadas, aplicações de topografia e cartografia, de aerofotogrametria, fotointerpretação e sensoriamento remoto. Decreto Estadual 52.053/2007 (GRAPROHAB), que rege a aprovação estadual de loteamentos e conjuntos habitacionais e completa o item de licenciamento de loteamentos e conjuntos residenciais. Lei Federal 12.651/2012 (Código Florestal), quanto às Áreas de Preservação Permanente em área urbana, com a Lei Federal 14.285/2021, que trata das faixas marginais de cursos d'água em área urbana consolidada. Lei Estadual 13.577/2009 e Decreto Estadual 59.263/2013 (gerenciamento de áreas contaminadas), aplicáveis ao licenciamento de edificações e parcelamentos em terrenos com uso anterior que seja considerado potencialmente contaminante. Conceitos fundamentais sobre arquitetura, urbanismo, paisagismo e sua relação com sociedade e cultura - teoria e história da arquitetura."
+  },
+  {
+   "codigo": 10,
+   "nome": "Assistente Social I",
+   "nivel": "superior",
+   "vagas": 1,
+   "vagasTexto": "01",
+   "salario": "R$ 6.423,71",
+   "carga": "30h semanais",
+   "taxa": "R$ 93,00",
+   "requisitos": [
+    "Ensino Superior Completo em Serviço Social.",
+    "Registro no respectivo Conselho."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 04/04/2027, no período da tarde, com 3h de duração. 50 questões de múltipla escolha, com cinco alternativas."
+    }
+   ],
+   "area": "social_juridico",
+   "profissoes": [
+    "servico_social"
+   ],
+   "especificos": "1. Fundamentos Histórico-Teórico-Metodológicos do Serviço Social: 1.1. Ontologia do Ser Social e Centralidade do Trabalho; 1.2. Economia Política e Sociedade Burguesa; 1.3. Matrizes Teórico-Metodológicas e Teoria do Conhecimento; 1.4. Gênese e Trajetória Histórico-Metodológica do Serviço Social; 1.5. Serviço Social na Contemporaneidade e Práxis Profissional. 2. Fundamentos da Formação Sócio-Histórica da Sociedade Brasileira: 2.1. Formação Sócio-Histórica e Econômica do Brasil; 2.2. Mundo do Trabalho, Estado e Políticas Sociais; 2.3. A Questão Social no Brasil; 2.4. Classes Subalternas, Movimentos Sociais e Controle Social; 2.5. Transversalidades e Interseccionalidades na Realidade Social: 2.5.1. Classe, Gênero e Diversidade: Violência doméstica, de gênero e direitos da população LGBTQIAPN+. 2.5.2. Raça, Etnia e Igualdade Racial: Enfrentamento ao racismo estrutural e institucional; Estatuto da Igualdade Racial (Lei nº 12.288/2010); Política Nacional de Saúde Integral da População Negra (Portaria MS nº 992/2009) e obrigatoriedade do quesito raça/cor (Portaria MS nº 344/2017). 2.5.3. Gerações e Território: Infância, juventude, envelhecimento e dinâmicas socioespaciais. 3. Trabalho Profissional do Assistente Social, Políticas Públicas e Legislações: 3.1. Serviço Social e Práxis Profissional: significado social e caráter contraditório da profissão na sociedade capitalista; projetos societários e projeto ético-político profissional; relação entre teoria e prática; mediações e desafios contemporâneos do exercício profissional nos diferentes espaços sócio ocupacionais. 3.2. Regulamentação Profissional e Ética: Lei Federal nº 8.662/1993 (com alterações); Código de Ética do/a Assistente Social (Resolução CFESS nº 273/1993 e alterações. 3.3. Competências, Atribuições Privativas e Normativas do Exercício Profissional: competências profissionais e atribuições privativas; emissão de pareceres, laudos e opiniões técnicas conjuntas e atuação em equipes multiprofissionais (Resolução CFESS nº 557/2009); salvaguarda de documentos técnicos e documentos técnicos sigilosos (Resolução CFESS nº 1.098/2025); condições éticas e técnicas para o exercício profissional, incluindo acessibilidade e contextos digitais (Resolução CFESS nº 1.114/2025). 3.4. Dimensões Profissionais: Articulação entre as dimensões teórico-metodológica, ético-política e técnico-operativa no exercício profissional. 3.5. Serviço Social e Trabalho Coletivo: Inserção na divisão social e técnica do trabalho, relações com organismos empregadores (públicos e privados) e atuação interprofissional. 3.6. Processo de Trabalho: Objeto (múltiplas expressões da questão social e apreensão do cotidiano dos usuários), meios/instrumentos (dimensão intelectiva e operativa), finalidades e produto do trabalho. 3.7. Instrumentalidade e Intervenção Profissional. 3.8. Documentos Técnicos: Redação, finalidades, fundamentos e especificidades do Estudo Social, Relatório Social, Laudo Social e Parecer Social. 3.9. Planejamento, Gestão e Pesquisa Social: fundamentos e métodos da pesquisa social; investigação da realidade e produção de conhecimento; planejamento, elaboração, gestão, execução, monitoramento e avaliação de planos, programas, projetos, serviços e benefícios sociais; indicadores sociais, diagnóstico socioterritorial, orçamento, financiamento e avaliação de resultados. 3.10. Atuação Territorial, Intersetorialidade, Interdisciplinaridade e Trabalho com Famílias. 3.11. Constituição Federal de 1988 e Seguridade Social: Constituição Federal de 1988 e suas alterações; direitos e garantias fundamentais; direitos sociais e Ordem Social; princípios da Administração Pública; organização do Estado; Seguridade Social e suas políticas; proteção à família, à criança, ao adolescente, à pessoa idosa e à pessoa com deficiência; financiamento, gestão, participação e controle social das políticas públicas, incluindo conselhos e conferências. 3.12. Política Pública de Saúde – Sistema Único de Saúde (SUS) e Atenção Psicossocial: 3.12.1. Reforma Sanitária Brasileira; Leis Federais nº 8.080/1990 e nº 8142/1990 e suas alterações; princípios, diretrizes, organização, regionalização, hierarquização, financiamento e participação social no SUS; níveis de atenção à saúde; Atenção Primária à Saúde; Estratégia Saúde da Família (ESF); Política Nacional de Humanização (HumanizaSUS); saúde do trabalhador e saúde ocupacional. 3.12.2. Reforma Psiquiátrica Brasileira: política de saúde mental; Rede de Atenção Psicossocial (RAPS); Atenção às pessoas com necessidades decorrentes do uso de álcool e outras drogas; política sobre drogas; Estratégias de cuidado, atenção comunitária e redução de danos. 3.12.3. Serviço Social e Saúde: fundamentos, competências, atribuições e estratégias de intervenção profissional. 3.13. Política Pública de Assistência Social – Sistema Único de Assistência Social (SUAS) e Políticas Setoriais: 3.13.1. Lei Orgânica da Assistência Social (LOAS) – Lei Federal nº 8.742/1993 e suas alterações, incluindo a Lei nº 12.435/2011; Política Nacional de Assistência Social (PNAS/2004); Norma Operacional Básica do SUAS (NOB/SUAS/2012); Norma Operacional Básica de Recursos Humanos do SUAS (NOB-RH/SUAS/2006); Política Nacional de Educação Permanente do SUAS (PNEP/SUAS); Resolução CNAS nº 17/2011 e normativas complementares aplicáveis. 3.13.2. Tipificação Nacional dos Serviços Socioassistenciais (Resolução CNAS nº 109/2009 e alterações da Resolução CNAS nº 13/2014); Orientações Técnicas do PAIF (Vol. I e II) e do PAEFI (Cadernos de Orientações Técnicas); Equipamentos Socioassistenciais: CRAS e CREAS; Serviços de Acolhimento Institucional e Familiar, incluindo o SAICA, Família Acolhedora, Instituição de Longa Permanência para Pessoas Idosas (ILPI), Residência Inclusiva e Repúblicas. 3.13.3. Normativas do SUAS referentes a financiamento, cofinanciamento, execução financeira, orçamento e prestação de contas dos serviços socioassistenciais; Portaria Interministerial MDS/MS nº 38/2026; Resolução CIT nº 30/2025; Atuação da Assistência Social em situações de emergência e calamidades públicas; Parâmetros e critérios para a concessão de Benefícios Eventuais no SUAS (Resolução CNAS nº 213/2025). 3.13.4. Criança e Adolescente: Estatuto da Criança e do Adolescente – ECA (Lei Federal nº 8.069/1990 e suas alterações); Plano Nacional de Convivência Familiar e Comunitária; SINASE (Lei Federal nº 12.594/2012 e suas alterações); enfrentamento ao trabalho infantil e à exploração sexual. 3.13.5. Pessoa Idosa e Pessoa com Deficiência: Estatuto da Pessoa Idosa (Lei Federal nº 10.741/2003 e suas alterações); Estatuto da Pessoa com Deficiência / Lei Brasileira de Inclusão — LBI (Lei Federal nº 13.146/2015 e suas alterações). 3.13.6. Mulher, População em Situação de Rua e Juventude: Lei Maria da Penha (Lei Federal nº 11.340/2006 e suas alterações); Política Nacional para a População em Situação de Rua (Decreto Federal nº 7.053/2009) e Política Nacional de Trabalho Digno e Cidadania para a População em Situação de Rua – PNTC PopRua (Lei Federal nº 14.821/2024 e suas alterações); Estatuto da Juventude (Lei Federal nº 12.852/2013 e suas alterações). 3.14. Outras Políticas e Espaços Sócio-ocupacionais: 3.14.1. Educação: atribuições e competências na educação básica; 3.14.2. Habitação e Gestão Urbana: interesse social e regularização fundiária; 3.14.3. Saúde do Trabalhador e Gestão de Pessoas em matéria do Serviço Social."
+  },
+  {
+   "codigo": 11,
+   "nome": "Auditor Fiscal de Tributos Municipais",
+   "nivel": "superior",
+   "vagas": 1,
+   "vagasTexto": "01",
+   "salario": "R$ 8.144,93",
+   "carga": "30h semanais",
+   "taxa": "R$ 93,00",
+   "requisitos": [
+    "Ensino Superior Completo em Ciências Contábeis, Economia, Administração de Empresas e Direito.",
+    "Conhecimento em Micro Informática.",
+    "CNH e registro no respectivo Conselho de Classe."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 04/04/2027, no período da tarde, com 3h de duração. 50 questões de múltipla escolha, com cinco alternativas."
+    }
+   ],
+   "area": "administrativo",
+   "profissoes": [
+    "fiscal_tributos"
+   ],
+   "especificos": "Direito Constitucional: Constituição Federal de 1988: Normas constitucionais, aplicabilidade; Dos direitos e garantias fundamentais; Estado federado brasileiro: União, Estados, Distrito Federal e Municípios; Administração Pública; Fiscalização contábil, financeira e orçamentária; Controle de constitucionalidade; Ordem econômica e financeira; Emenda constitucional nº 132/2023. Direito Administrativo: Administração Pública: poderes e dever do administrador público, uso e abuso de poder; Administração Pública direta, indireta: autarquias, sociedade de economia mista, fundações, empresa pública; Agentes e servidores públicos: administrativos: conceito; atos nulos e anuláveis; atos revogáveis e convalidáveis; Poderes administrativos: vinculado, discricionário, hierárquico, disciplinar, regulamentar, Poder de polícia administrativa; Responsabilidade civil do município; Improbidade administrativa. Direito Tributário: 1. DO SISTEMA TRIBUTÁRIO NACIONAL NA CONSTITUIÇÃO FEDERAL: 1.1 Dos Princípios Gerais; 1.2 Das Limitações do Poder de Tributar; 1.3 Dos Impostos da União; 1.4 Dos Impostos dos Estados e do Distrito Federal; 1.5 Dos Impostos dos Municípios; 1.6 Do Imposto de Competência Compartilhada entre Estados, Distrito Federal e Municípios; 1.7 Da Repartição das Receitas Tributárias; 2. Emenda Constitucional nº 132/2023; 3. Código Tributário Nacional (Lei nº 5.172/1966 atualizada); 3. LEIS COMPLEMENTARES FEDERAIS: 3.1 Lei Complementar nº 87/1996 e alterações; 3.2 Lei Complementar nº 101/2000 e alterações; 3.3 Lei Complementar nº 105/2001 e alterações; 3.4 Lei Complementar nº 116/2003 e alterações; 3.5 Lei Complementar nº 123/2006 e alterações; 3.6 Lei Complementar nº 214/2025 e alterações; 3.7 Lei Complementar nº 227/2026 e alterações; 3.8 Lei Complementar nº 236/2026 e alterações; 4. Resolução CGSN nº 140/2018 e alterações posteriores. 5. Lei federal Nº 6.830/80 (Lei das Execuções Fiscais). Legislação Municipal: LEIS MUNICIPAIS: 1 Lei Orgânica do Município de Sorocaba e atualizações (Promulgada em 05/04/1990.); 2 Lei municipal nº 1.444/1966 e atualizações (Dispõe sobre o Sistema Tributário do Município e dá outras providências.); 3. Lei municipal nº 3.185/1989 e atualizações (Dispõe Sobre a instituição do ITBI.) 4 Lei municipal nº 3.436/1990 e atualizações (Dispõe sobre a isenção e remissão do Imposto Predial e Territorial Urbano e dá outras providências.); 5. Lei municipal nº 3.444/1990 e atualizações (Dispõe sobre a Taxa de Fiscalização de Instalação e de Funcionamento e dá outras providências.) 6 Lei municipal nº 4.994/1995 e atualizações (Dispõe sobre o Imposto sobre Serviços de Qualquer Natureza e dá outras providências.) 7. Lei municipal nº 11.482/2016 e atualizações (Dispõe sobre o Processo Administrativo Tributário decorrente de lançamento de ofício, cria o Conselho Municipal de Tributos e dá outras providências.) 8. Lei municipal nº 12.400/2021 e atualizações (Institui as diretrizes na área de atuação tributária, em ações de reparação e ressarcimento e especificações de atos e procedimentos administrativos no Centro Municipal de Prevenção e Conciliação de Conflitos - Concilia Sorocaba e dá outras providências.) DECRETOS MUNICIPAIS: 1 Decreto municipal nº 14.121/2004 e atualizações (Dispõe sobre o regime de recolhimento do Imposto sobre Serviços de Qualquer Natureza - ISSQN de que trata o artigo 23, § 2º, da lei nº 4.994, de 13 de novembro de 1995, com redação dada pela lei nº 6.954, de 15 de dezembro de 2003 e dá outras providências.) 2 Decreto municipal nº 19.175/2011 e atualizações (Dispõe sobre a regulamentação do artigo 3º, VI, e de sua alínea \"a\", da lei nº 3.185/1989, com redação dada pela lei nº 9.430/2010 e dá outras providências.) 3 Decreto municipal nº 27.034/2022 e atualizações (Regulamenta o disposto no § 1º, do artigo 24-A, da Lei nº 4.994, de 13 de novembro de 1995 e dá outras providências.), Lei Municipal nº 12.099/2019 (Estabelece diretrizes e incentivos fiscais para o desenvolvimento econômico do Município e dá outras providências), Decreto Municipal nº 25.826/2020 (Dispõe sobre a regulamentação da Lei nº 12.099, de 22 de outubro de 2019, que estabelece diretrizes e incentivos fiscais para o desenvolvimento econômico do Município e dá outras providências), Lei Municipal nº 11.771/2018 (Autoriza o Poder Executivo a conceder incentivos fiscais para as empresas, universidades e intuições de pesquisas, públicas ou privadas, instaladas nas áreas da Empresa Municipal Parque Tecnológico de Sorocaba e dá outras providências) e Decreto Municipal nº 24.924/2019 (Dispõe sobre a regulamentação da Lei Municipal nº 11.771, de 31 de julho de 2018, que autoriza o Poder Executivo a conceder incentivos fiscais para as empresas, universidades e instituições de pesquisas, públicas ou privadas, instaladas nas áreas da Empresa Municipal Parque Tecnológico de Sorocaba e dá outras providências). Contabilidade Geral: Contabilidade Geral: conceito, objetivos, campos de atuação; Normas Brasileiras de Contabilidade (NBC) e pronunciamentos do Comitê de Pronunciamentos Contábeis – CPC; Ativo, Passivo e Patrimônio Líquido: conceitos, critérios de mensuração, classificação e formas de apresentação; Receitas e despesas: conceitos, mensuração e contabilização; Demonstrações contábeis: balanço patrimonial, sua estrutura e a classificação; Demonstração do Resultado do Exercício: estrutura e classificação; Demonstração das mutações do patrimônio líquido. Auditoria: Auditoria interna, auditoria independente e perícia contábil: conceitos, distinções e campos de aplicação; Papéis de trabalho e documentação de auditoria; Evidências em auditoria; Fraude e erro; Riscos de auditoria; amostragem, tamanho, tipos e avaliação de resultados; Procedimentos de auditoria. Testes de observância; Estimativas contábeis; Pareceres de Auditoria."
+  },
+  {
+   "codigo": 12,
+   "nome": "Biólogo I",
+   "nivel": "superior",
+   "vagas": 1,
+   "vagasTexto": "01",
+   "salario": "R$ 5.746,46",
+   "carga": "30h semanais",
+   "taxa": "R$ 93,00",
+   "requisitos": [
+    "Curso Superior Completo em Biologia.",
+    "Registro no respectivo Conselho de Classe."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 04/04/2027, no período da tarde, com 3h de duração. 50 questões de múltipla escolha, com cinco alternativas."
+    }
+   ],
+   "area": "administrativo",
+   "profissoes": [
+    "meio_ambiente"
+   ],
+   "especificos": "Constituição da República Federativa do Brasil: TÍTULO VIII - Da Ordem Social. Capítulo VI - Do Meio Ambiente. Art. 225. Estratégia Global de Conservação em Zoológico. Legislação de Fauna Silvestre Legislação de Crimes Ambientais. Fauna Ameaçada de Extinção do Estado de São Paulo. Lista de Fauna Brasileira Ameaçada de Extinção. Manejo de Fauna selvagem em cativeiro (enriquecimento ambiental, condicionamento, nutrição, contenção de animais, bem- estar) Biossegurança aplicada ao manejo de animais selvagens. Anatomia e Fisiologia de animais selvagens. Comportamento de animais selvagens (reprodução, cuidado parental, comportamento social). Biologia de animais selvagens brasileiros e exóticos. Taxonomia e Sistemática de Vertebrados e Invertebrados. Fundamentos legais e institucionais da Vigilância em Saúde - (Portaria MS/GM nº 1.138, de 23 de maio de 2014, Lei Municipal de Sorocaba nº 8.354/2007. Apenas os artigos: 5, 10, 13,14, 15, 16, 17, 20, 25, 35 e do 38 ao 60 e Ministério da Saúde. Nota Técnica nº 13/2024-CGZV/DEDT/SVSA/MS) Vigilância epidemiológica e saúde pública (Conceitos fundamentais de epidemiologia; processo saúde-doença; história natural das doenças; cadeia epidemiológica; agentes etiológicos, hospedeiros, reservatórios, vetores e fontes de infecção; modos de transmissão; fatores de risco; distribuição temporal, espacial e populacional dos agravos; incidência, prevalência, mortalidade, letalidade e demais indicadores epidemiológicos; vigilância ativa e passiva; investigação de casos e surtos; definição de casos; busca ativa; análise e interpretação de dados). Vigilância de zoonoses (Conceitos, classificação, importância epidemiológica e sanitária das zoonoses; competências das Unidades de Vigilância de Zoonoses; vigilância, prevenção e controle de doenças e agravos de interesse da saúde pública relacionados animais; identificação de reservatórios, hospedeiros e vetores; investigação de ocorrências e áreas de risco; avaliação das condições ambientais; planejamento de ações de campo; coleta e encaminhamento de amostras; monitoramento de resultados; articulação entre vigilância epidemiológica, vigilância ambiental, laboratório e demais serviços públicos; educação em saúde e comunicação de risco; princípios de Saúde Única (One Health). Epidemiologia, biologia, e prevenção de zoonoses (agentes etiológicos, reservatórios, vetores, ciclo de transmissão, manifestações clínicas, diagnóstico, vigilância epidemiológica e entomológica e medidas de prevenção e controle.): Protozoologia de importância em saúde pública - Leishmanioses, Doença de Chagas, Malária; Esquistossomose; Leptospirose; Raiva; Arboviroses (Dengue, Chikungunya, Febre Amarela, Zika); Febre Maculosa; Esporotricose humana e animal. Aspectos biológicos e formas de controle de animais sinantrópicos e peçonhentos de relevância para saúde pública. Vigilância da fauna de interesse sanitário: Biologia, ecologia e identificação de vertebrados e invertebrados envolvidos na transmissão de zoonoses; reservatórios, hospedeiros e animais sentinelas; vigilância de morcegos e primatas não humanos; investigação de epizootias; procedimentos de captura e contenção quando autorizados e necessários; coleta, acondicionamento e transporte de amostras; biossegurança; legislação de proteção da fauna aplicável à vigilância em saúde."
+  },
+  {
+   "codigo": 13,
+   "nome": "Controlador Interno",
+   "nivel": "superior",
+   "vagas": 1,
+   "vagasTexto": "01",
+   "salario": "R$ 9.842,77",
+   "carga": "40h semanais",
+   "taxa": "R$ 97,00",
+   "requisitos": [
+    "Curso Superior bacharelado em Administração, Ciências Contábeis, Direito, Economia ou Gestão Pública.",
+    "Registro no respectivo Conselho de Classe."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 04/04/2027, no período da manhã, com 3h de duração. 50 questões de múltipla escolha, com cinco alternativas."
+    },
+    {
+     "nome": "Prova discursiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Em 04/04/2027, à tarde, com 4h de duração. Um estudo de caso (50 pontos) e duas questões dissertativas (25 pontos cada). Mínimo de 50 pontos."
+    },
+    {
+     "nome": "Prova de títulos",
+     "carater": "classificatório",
+     "detalhe": "Envio previsto para 29 e 30/06/2027."
+    }
+   ],
+   "area": "administrativo",
+   "profissoes": [
+    "controle_interno"
+   ],
+   "especificos": "1. Direito Constitucional e Sistemas de Controle da Administração: Constituição Federal: Título II - Dos Direitos e Garantias Fundamentais: Capítulo I (Dos Direitos e Deveres Individuais e Coletivos) e Capítulo IV (Dos Direitos Políticos); Título III - Da Organização do Estado: Capítulo VII (Da Administração Pública), Seção I (Disposições Gerais, artigos 37 e 38) e Seção II (Dos Servidores Públicos, artigos 39 a 41); Título IV - Da Organização dos Poderes: Capítulo I (Do Poder Legislativo), Seção IX (Da Fiscalização Contábil, Financeira e Orçamentária, artigos 70 a 75). Sistema de Controle Interno e Externo: Conceitos, objetivos, tipos e formas de controle (prévio, concomitante e posterior). Constituição Federal (artigo 31). Papel institucional dos Tribunais de Contas no controle da gestão pública municipal. Lei Complementar Estadual nº 709/1993 (Lei Orgânica do Tribunal de Contas do Estado de São Paulo TCESP): Competências do Tribunal e parecer sobre as contas anuais municipais (artigos 2º e 24); inspeções, acesso a documentos e utilização de elementos do controle interno (artigos 25 e 26); irregularidades e julgamento das contas dos responsáveis (artigos 30 a 36); comunicação pela autoridade administrativa e certificação da tomada de contas pelo controle interno (artigos 37 e 38). Atendimento a requisições do Tribunal pelo Controlador Interno (Lei Municipal nº 13.240/2025, Anexo ). 2. Direito Administrativo, Licitações e Parcerias: Administração Pública: Conceito, estrutura, órgãos públicos e agentes públicos; princípios expressos da Administração Pública (art. 37, caput, da Constituição Federal) e princípios implícitos. Atos Administrativos: Conceito, requisitos/elementos, atributos, classificação, espécies, anulação por ilegalidade, revogação por conveniência ou oportunidade e convalidação; Lei Federal nº 9.784/1999, como referência do regime federal para o estudo comparado de princípios e motivação (artigos 2º e 50), autotutela, decadência e convalidação (artigos 53 a 55); Lei Federal nº 4.717/1965 (artigo 2º, parágrafo único); Decreto-Lei nº 4.657/1942 LINDB (artigos 20 a 24); Súmulas do Supremo Tribunal Federal nº 346 e nº 473. Processo Administrativo: Lei Municipal nº 10.964/2014, com as alterações da Lei Municipal nº 11.181/2015, no âmbito da Administração Municipal Direta e Indireta; comparação com os dispositivos da Lei Federal nº 9.784/1999 indicados em Atos Administrativos. Licitações e Contratos Administrativos: Lei Federal nº 14.133/2021 (Lei de Licitações e Contratos): Título I (Disposições Preliminares); Título II (Das Licitações), fases, modalidades, critérios de julgamento e contratação direta por dispensa ou inexigibilidade; Título III (Dos Contratos Administrativos), alteração, execução e extinção; Título IV (Das Irregularidades), Capítulo I (Das Infrações e Sanções Administrativas, artigos 155 a 163) e Capítulo III (Do Controle das Contratações, artigos 169 a 173), com as atribuições do controle interno nas linhas de defesa do artigo 169. Parcerias e Convênios: Lei Federal nº 13.019/2014 (Marco Regulatório das Organizações da Sociedade Civil - MROSC): Âmbito das parcerias com organizações da sociedade civil e hipóteses de convênios (artigos 1º, 3º, 84 e 84-A); Capítulo I (Disposições Preliminares); Capítulo II, chamamento público e requisitos para celebração das parcerias (artigos 23 e 24, 26 a 36, inclusive o artigo 35-A, e 38, em suas disposições vigentes); Capítulo III (Da Formalização e da Execução), com monitoramento e avaliação (artigos 58 a 60); Capítulo IV (Da Prestação de Contas, artigos 63 a 72). 3. Corregedoria, Ética, Integridade e Repressão à Corrupção: Responsabilidade e Direito Disciplinar: Sindicância e Processo Administrativo Disciplinar; deveres, vedações, infrações e penalidades. Lei de Improbidade Administrativa: Lei Federal nº 8.429/1992, com alterações da Lei Federal nº 14.230/2021: Capítulo I (Das Disposições Gerais); Capítulo II (Dos Atos de Improbidade Administrativa, artigos 9º, 10 e 11); Capítulo III (Das Penas); Capítulo V (Do Procedimento Administrativo e do Processo Judicial). Lei Anticorrupção: Lei Federal nº 12.846/2013: Capítulo I (Disposições Gerais); Capítulo II, atos lesivos à Administração Pública (artigo 5º); Capítulo III (Da Responsabilização Administrativa), sanções e critérios de aplicação; programas de integridade e compliance como critério de aplicação das sanções (artigo 7º, inciso VIII); Capítulo IV (Do Processo Administrativo de Responsabilização PAR, artigos 8º a 15); Capítulo V (Do Acordo de Leniência, artigos 16 e 17). Transparência, Ouvidoria e Proteção de Dados: Lei Federal nº 12.527/2011 (Lei de Acesso à Informação): Capítulo I (Disposições Gerais); Capítulo II (Do Acesso a Informações e da sua Divulgação); Capítulo III (Do Procedimento de Acesso à Informação); Capítulo V (Das Responsabilidades). Lei Federal nº 13.709/2018 (Lei Geral de Proteção de Dados Pessoais - LGPD): Capítulo I (Disposições Preliminares) e Capítulo IV (Do Tratamento de Dados Pessoais pelo Poder Público). Lei Federal nº 13.460/2017: Normas sobre participação, proteção e defesa dos direitos dos usuários dos serviços públicos da Administração Pública. 4. Administração Financeira e Orçamentária (AFO) e Contabilidade Pública: Instrumentos de Planejamento Orçamentário: Plano Plurianual (PPA), Lei de Diretrizes Orçamentárias (LDO) e Lei Orçamentária Anual (LOA) no artigo 165 da Constituição Federal; planejamento e execução orçamentária nos artigos 165 a 169, quanto às emendas e transferências ao Município, às vedações orçamentárias e aos limites fiscais, aos repasses duodecimais e à despesa com pessoal, nas disposições aplicáveis aos Municípios. Execução Orçamentária e Financeira: Lei Federal nº 4.320/1964: Título I (Da Lei de Orçamento), Capítulos I a III (Disposições Gerais, Da Receita e Da Despesa, artigos 2º a 21); Título IV (Do Exercício Financeiro), restos a pagar (artigo 36) e dívida ativa (artigo 39); Título VI (Da Execução do Orçamento), empenho, liquidação e pagamento (artigos 58 a 65); Título VIII (Do Controle da Execução Orçamentária, artigos 75 a 82), controle interno e externo, com a prestação anual de contas do Poder Executivo no artigo 82; Título IX (Da Contabilidade). Responsabilidade Fiscal: Lei Complementar Federal nº 101/2000 (Lei de Responsabilidade Fiscal - LRF): Capítulo I (Disposições Preliminares); Capítulo II (Do Planejamento), LDO e LOA (artigos 4º e 5º); Capítulo III (Da Receita Pública), renúncia de receita (artigos 14 e 14-A); Capítulo IV (Da Despesa Pública), despesa total com pessoal (artigos 18 a 23) e despesa obrigatória de caráter continuado (artigo 17); Capítulo IX (Da Transparência, Controle e Fiscalização), Relatório Resumido da Execução Orçamentária (artigos 52 e 53) e Relatório de Gestão Fiscal (artigos 54 e 55); Capítulo X (Disposições Finais e Transitórias), responsabilização pelas infrações à LRF (artigo 73). Contabilidade Aplicada ao Setor Público - CASP: Plano de Contas Aplicado ao Setor Público (PCASP), estrutura e interpretação das classes de contas; leitura e interpretação das Demonstrações Contábeis Aplicadas ao Setor Público (DCASP): Balanço Orçamentário, Balanço Financeiro, Balanço Patrimonial e Demonstração das Variações Patrimoniais (DVP). 5. Auditoria Governamental e Gestão de Riscos: Normas Técnicas e Profissionais de Auditoria: Normas Brasileiras de Auditoria do Setor Público (NBASP), do Instituto Rui Barbosa (IRB), e sua correspondência com as normas internacionais de auditoria (ISSAI) da INTOSAI; conceitos fundamentais, princípios de auditoria e ética do auditor. Etapas e Procedimentos de Auditoria Governamental: Planejamento de auditoria, matriz de riscos, papel de trabalho, testes de observância e substantivos, técnicas de amostragem, evidências de auditoria, achados de auditoria, relatório final, matriz de recomendações e monitoramento, com base nas normas NBASP 100, NBASP 3000 e NBASP 4000. Manifestações técnicas e consultoria em controle interno: Análise de expedientes e emissão de parecer conclusivo; fundamentação em critérios e evidências, definição do destinatário e comunicação das conclusões por ofícios e notificações; gestão de prazos e acompanhamento de providências. Estruturas Internacionais de Controle e Riscos: Estrutura Integrada de Controle Interno (COSO, 2013) e Gerenciamento de Riscos Corporativos integrado à estratégia e ao desempenho (COSO ERM, 2017); Modelo das Três Linhas no Gerenciamento de Riscos e Controles (IIA The Institute of Internal Auditors), segundo a Declaração de Posicionamento de 2026: supervisão pelo órgão de governança; na gestão, a primeira linha administra os riscos e a segunda oferece apoio e monitoramento; a auditoria interna presta avaliação independente na terceira linha. 6. Legislação Municipal de Sorocaba: Lei Orgânica do Município de Sorocaba: Título III (Do Governo Municipal), Capítulo II, Seção VII (Das Atribuições da Câmara Municipal, artigos 33 e 34), fiscalização financeira, orçamentária, operacional e patrimonial, controle dos atos do Executivo, julgamento das contas anuais e tomada de contas pela Câmara (artigo 34, incisos IV, V, X e XI); Capítulo III, Seção I (Do Prefeito Municipal), auxílio ao Prefeito pelos Secretários Municipais e respectivas atribuições (artigo 54, §§ 1º e 2º); Seção II (Das Atribuições do Prefeito, artigo 61); Título IV (Da Administração Municipal), Capítulo V (Dos Orçamentos), Seção I (Disposições Gerais, artigos 91 a 93, inclusive o artigo 92-A em sua redação vigente), Seção III (Das Emendas aos Projetos Orçamentários, artigo 95), apreciação dos projetos orçamentários e respectivas emendas, Seção IV (Da Execução Orçamentária, artigos 96 a 104), inclusive a prestação de contas do artigo 103, Seção V (Das Contas Municipais, artigos 105 e 106), inclusive o sistema de controle interno. Estatuto dos Servidores Públicos Municipais de Sorocaba (Lei nº 3.800/1991 e alterações posteriores): Título V (Do Regime Disciplinar), Capítulos I a III, deveres, proibições e responsabilidade (artigos 153 a 169); Capítulo IV (Do Procedimento Disciplinar), disposições gerais (artigo 170), sindicância (Seção II, artigos 171 a 174) e processo administrativo disciplinar (Seção IV, artigos 176 a 195). Estrutura e Organização da Controladoria-Geral do Município de Sorocaba: Lei Municipal nº 12.473/2021, artigo 50-A, §§ 2º e 3º, e artigos 51 a 62, com as alterações das Leis Municipais nº 12.526/2022, nº 12.991/2024, nº 13.127/2025 e nº 13.237/2025; competências da CGM, da Auditoria-Geral, da Corregedoria-Geral e da Ouvidoria-Geral; estrutura da Auditoria-Geral (artigo 53, parágrafo único) e da Ouvidoria-Geral (artigo 62); gestão da transparência pública e coordenação do Serviço de Informações ao Cidadão pela Coordenadoria-Geral de Tratamento de Dados Pessoais do Município (artigo 57, caput e incisos X e XI); planejamento anual de auditoria e priorização por risco, objetivos da auditoria e designação por ordem de serviço (Decreto Municipal nº 25.980/2020, artigos 10, caput e § 2º, 12, caput, e 17); Sistema Municipal de Controle Interno: funções da unidade central e dos controles internos setoriais (Lei nº 12.473/2021, artigos 51, 52 e 54, e Portaria CGM nº 05/2026, artigos 1º e 2º). Carreira de Controlador Interno: Lei Municipal nº 13.240/2025, criação da carreira (artigo 1º) e súmula de atribuições (Anexo I); interfaces do cargo efetivo com Auditoria-Geral, a Corregedoria-Geral e a Ouvidoria-Geral, segundo as competências de cada órgão; atividades de repressão à corrupção e à ocultação de bens, direitos e valores, observadas as normas procedimentais."
+  },
+  {
+   "codigo": 14,
+   "nome": "Economista I",
+   "nivel": "superior",
+   "vagas": 1,
+   "vagasTexto": "01",
+   "salario": "R$ 5.764,46",
+   "carga": "30h semanais",
+   "taxa": "R$ 93,00",
+   "requisitos": [
+    "Curso Superior Completo em Economia.",
+    "Registro no respectivo Conselho de Classe."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 04/04/2027, no período da tarde, com 3h de duração. 50 questões de múltipla escolha, com cinco alternativas."
+    }
+   ],
+   "area": "administrativo",
+   "profissoes": [
+    "administracao"
+   ],
+   "especificos": "Noções básicas de regulação: Fundamentos da regulação dos serviços públicos. O sistema de concessões de serviços públicos no Brasil. Lei nº 8.987/1995 e alterações (artigos 1º ao 13). Entidades reguladoras. Origem e contexto no Brasil. Lei nº 13.848/2019 (artigos 3º ao 13). Características. Atividades típicas das agências reguladoras: normatização, fiscalização, mediação e análise econômico-tarifária. As questões do regulador independente: autonomia, independência funcional e financeira, teoria da captura. Dos servidores públicos: Constituição Federal: Título III - Da Organização do Estado: Capítulo VII - Da Administração Pública (artigos 37 ao 41). Microeconomia: O problema econômico; escassez e escolha; bens econômicos; alocação de recursos; a tecnologia; a questão ambiental; demanda do consumidor e demanda do mercado; a teoria da produção; a função de produto neoclássica; a lei da oferta; teorema de Euler; a teoria marginalista da distribuição; a teoria dos custos; custos contábeis e custos econômicos; o mercado em concorrência perfeita; equilíbrio parcial e equilíbrio geral; mecanismos de ajustamento, concorrência imperfeita; as falhas do mercado; teoria do bem-estar social. Elementos de estatística e econometria: Estatística descritiva; medidas de tendência central e medidas de dispersão; probabilidade; independência de eventos; principais teoremas da probabilidade; variáveis aleatórias; funções de distribuição e densidade de probabilidade; esperança matemática, variância, covariância e correlação; distribuições conjunta e marginal; distribuições condicionais, independência estatística; principais distribuições discretas e contínuas; inferência estatística; métodos de estimação; propriedades dos estimadores; análise de regressão linear simples; pressupostos básicos da regressão linear simples e sua violação; intervalos de confiança; teste de hipóteses; previsão; regressão múltipla; análise de séries temporais; números índices. Avaliações econômicas de projetos: Projeto de investimento: conceitos, importância, características e limitações da elaboração e análise de projetos; etapas na elaboração de projetos; metodologias de avaliação e seleção de projetos; taxa mínima de atratividade; parâmetros para análise de projetos (vida econômica, depreciação, valor residual, capital de giro); indicadores econômicos de projetos e sua utilização para tomada de decisão; análise de sensibilidade e cenários; incorporação da análise de risco e incerteza na avaliação e seleção de projetos; análise de projetos sociais; modelagem de Estrutura a Termo de Taxa de Juros (ETTJ); Duration; noções de Administração de Risco de Mercado (Value at Risk). Conhecimento em concessões: Revisão tarifária; modelos de serviços concedidos; Cost Plus; Price Cap; análise de impacto regulatório; contratos de concessão e lei das concessões (Lei nº 8.987/1995). Contabilidade empresarial: Noções básicas de contabilidade; análise das demonstrações contábeis; indicadores (liquidez, endividamento, atividade e rentabilidade); orçamento, centro de lucro e preço de transferências; padrões de comportamento de custos; centro de custo. Administração financeira: Conceitos básicos; princípios gerais de alavancagem operacional e financeira; planejamento financeiro de curto prazo e de longo prazo; alavancagem total. Regulação Econômica: Fundamentos da regulação econômica; monopólios naturais; equilíbrio econômico-financeiro dos contratos; modicidade tarifária; subsídios; e defesa da concorrência. Big Data e Analytics; estatística aplicada à regulação; uso de softwares (Python, R, Power BI, Stata, EViews); Plataformas de dados setoriais; padrões de integração (APIs, webservices); uso de bases de dados públicas para auditoria regulatória e projeções. Modelagem econométrica para revisão tarifária; previsão de demanda. Metodologias de análise de impacto regulatório (AIR); avaliação socioeconômica de tarifas; indicadores ESG aplicados a serviços públicos. Legislação: Constituição Federal. Da Ordem Econômica e Financeira: dos princípios gerais da atividade econômica. Governança, integridade, proteção de dados, transparência e accountability no setor público."
+  },
+  {
+   "codigo": 15,
+   "nome": "Engenheiro Civil I",
+   "nivel": "superior",
+   "vagas": 1,
+   "vagasTexto": "01",
+   "salario": "R$ 8.731,05",
+   "carga": "30h semanais",
+   "taxa": "R$ 93,00",
+   "requisitos": [
+    "Curso Superior Completo em Engenharia Civil.",
+    "Registro no respectivo Conselho de Classe.",
+    "Carteira Nacional de Habilitação (CNH), categoria “B”."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 04/04/2027, no período da tarde, com 3h de duração. 50 questões de múltipla escolha, com cinco alternativas."
+    }
+   ],
+   "area": "administrativo",
+   "profissoes": [
+    "engenharia_civil"
+   ],
+   "especificos": "Conhecimento de tecnologias e sistemas construtivos: convencionais, pré-fabricados em concreto, steel-frame, modular em aço e construções industrializadas. Projeto de estruturas: cálculo estrutural, dimensionamento de estruturas convencionais, conhecimento de sistemas estruturais e suas características, especificações e normas técnicas (concreto, madeira e aço), elaboração de laudos de estrutura. Projeto de fundações: conhecimento dos tipos de fundação e sua melhor adequação ao solo e às superestruturas, conhecimento de laudos de sondagem e de pareceres geotécnicos, projeto de blocos de fundação e baldrames, especificações e normas técnicas. Projeto de instalações hidráulicas: dimensionamento de instalações e demanda de consumo, projeto de hidráulica e de esgotamento sanitário (coleta, tratamento e lançamento). Rede de gases. Projeto de prevenção de combate a incêndio, especificações e normas técnicas (projeto de Bombeiro). Projeto de drenagem. Infraestrutura de urbanização como abertura de vias, abastecimento de água, esgoto sanitário, pavimentação e (especificação e dimensionamento de pavimentos), terraplenagem (corte e aterro, equipamento para transporte, desmonte e compactação de solo), drenagem (macrodrenagem e microdrenagem e seu dimensionamento), rede de distribuição de energia e iluminação pública. Projetos de arquitetura: conhecimento de projetos de equipamentos públicos educacionais, administrativos, esportivos, culturais e de saúde. Conhecimento dos critérios de sustentabilidade e gestão de resíduos em projeto: formação sobre eficiência energética e uso de fontes alternativas, reuso de água, gestão de resíduos (coleta, tratamento e disposição de resíduos sólidos). Legislação urbanística federal, estadual e municipal e instrumentos urbanísticos aplicáveis a intervenções e projetos urbanos, loteamentos e conjuntos residenciais, compreendendo licenciamento e regularização fundiária: Constituição Federal; Constituição Estadual; Lei Federal 6.766/1979 (Parcelamento de Solo); Lei Federal 10.257/2001 (Estatuto das Cidades); Lei Estadual 10.083/1998 (Código Sanitário Estadual); Lei Orgânica do Município de Sorocaba; Lei 13.123/2025 (Plano Diretor); Lei 1.417/1966 (Código de Arruamento e Loteamento); Lei 13.193/2025 (Código de Obras); ABNT NBR 9050:2020 – Acessibilidade a edificações, mobiliário, espaços e equipamentos urbanos. Lei Federal nº 6.496/1977 (Anotação de Responsabilidade Técnica - ART) Levantamento de quantidades e orçamentação: levantamento e quantificação de serviços e materiais de obras públicas. Orçamento e composição de custos unitários, parciais e totais. Memória de cálculo de quantitativos, BDI e encargos sociais em obras. Realização de cronograma físico-financeiro. Curva ABC. Pert-CPM. Lei Federal nº 14.133/2021 (Licitações e Contratos Administrativos) Planejamento e acompanhamento de obras: contratos; programação de obras; planejamento de fluxos e instalações do canteiro de obras. Acompanhamento e fiscalização de obras; controle de materiais e de execução de serviços; vistoria e elaboração de pareceres, sistema de gestão da qualidade e segurança; gestão e tipos de manutenção (preditiva, preventiva, corretiva). Orçamento de obras. Composição de custos. Cronogramas físico-financeiros. Planejamento e acompanhamento da execução de contratos de obras e serviços de engenharia. Manutenção e conservação de cemitérios, edificações públicas, muros de arrimo, pavimentação, drenagem e infraestrutura urbana. Informática aplicada à engenharia: normas da representação técnica de estruturas e instalações; domínio de aplicações de desenho técnico auxiliado por computador (AutoCAD), conhecimento em Modelagem da Informação da Construção (BIM) e noções básicas de Sistemas de Informações Georreferenciadas, aplicações de topografia, de cartografia, de aerofotogrametria, fotointerpretação e sensoriamento remoto (QGIS). Materiais de Construção Civil e Tecnologia do Concreto: Materiais de Construção: Aglomerantes: gesso, cal, cimento Portland; Agregados; Aço, madeira, materiais cerâmicos, vidros, tintas e vernizes; Materiais não convencionais; Tecnologia do Concreto e Argamassas: Argamassas e dosagem de concreto; Tecnologia do concreto; Controle tecnológico e controle de materiais (cimento, agregados, aditivos, concreto usinado, aço, madeira, cerâmicos, vidro, etc.). Execução de Edificações e Processos Construtivos: Serviços Preliminares e Canteiro de Obras: Organização do canteiro de obras, instalações provisórias, depósitos, armazenamento de materiais, equipamentos e ferramentas; Locação de obras, sondagens, escavações e escoramentos. Revestimentos e Acabamentos: Alvenarias, revestimentos, argamassas, esquadrias, pisos, coberturas e pinturas; Sistemas de impermeabilização. Topografia e Terraplenagem: Planimetria, altimetria e planialtimetria; Serviços de topografia e terraplenagem. Patologia, Manutenção e Desempenho das Construções: Patologia das Edificações: Causas, prevenção e recuperação de manifestações patológicas em obras civis; Patologia das fundações e do concreto. Acessibilidade: Normas Gerais da ABNT: Aplicação geral das Normas Técnicas Brasileiras à Engenharia Civil. Segurança do Trabalho, Meio Ambiente e Sustentabilidade: Saúde e Segurança Ocupacional: Segurança e higiene do trabalho no canteiro de obras; Norma Regulamentadora 18 (NR 18) e suas alterações – Segurança e Saúde no Trabalho na Indústria da Construção."
+  },
+  {
+   "codigo": 16,
+   "nome": "Psicólogo I",
+   "nivel": "superior",
+   "vagas": 1,
+   "vagasTexto": "01",
+   "salario": "R$ 6.423,71",
+   "carga": "30h semanais",
+   "taxa": "R$ 93,00",
+   "requisitos": [
+    "Ensino Superior Completo em Psicologia.",
+    "Registro no respectivo Conselho de Classe."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 04/04/2027, no período da tarde, com 3h de duração. 50 questões de múltipla escolha, com cinco alternativas."
+    }
+   ],
+   "area": "saude_superior",
+   "profissoes": [
+    "psicologia"
+   ],
+   "especificos": "Avaliação Psicológica e Psicodiagnóstico. Fundamentos teóricos e metodológicos da avaliação psicológica. Entrevista psicológica (diagnóstica, de triagem, e devolutiva). Aplicação, correção e interpretação de testes psicológicos aprovados pelo SATEPSI (Conselho Federal de Psicologia - CFP). Elaboração de documentos psicológicos (laudos, pareceres, relatórios e declarações) segundo as resoluções vigentes do CFP. Psicopatologia e Classificações Nosológicas. Psicopatologia geral e estruturação dos transtornos mentais. Critérios diagnósticos baseados no DSM-5 e na CID-11. Psicofarmacologia básica e interface com o atendimento psicológico. Legislação em Saúde Mental (Lei Federal 10.216/01, Portaria 336/02, Portaria 3.088/11) Teorias e Técnicas Psicoterápicas / Abordagens Teóricas. Psicanálise, Psicologia Analítica, Terapia Cognitivo-Comportamental (TCC), Gestalt-terapia ou Abordagem Centrada na Pessoa. Dinâmica de grupos e intervenções psicoterápicas individuais e grupais. Psicologia do Desenvolvimento e da Aprendizagem. Teorias do desenvolvimento humano (Piaget, Vygotsky, Winnicott, Erikson, entre outros). Processos de aprendizagem e influências socioculturais e afetivas. Psicologia Social, Institucional e Políticas Públicas. Psicologia Social e o papel do psicólogo em instituições e equipes multidisciplinares. Conhecimento das grandes redes de proteção e políticas públicas: SUS (Sistema Único de Saúde), SUAS (Sistema Único de Assistência Social), ECA (Estatuto da Criança e do Adolescente) e Estatuto da Pessoa Idosa. Questões de violência, exclusão social, direitos humanos e vulnerabilidade social. Ética Profissional e Legislação do Psicólogo Código de Ética Profissional do Psicólogo. Resoluções normativas do CFP e dos Conselhos Regionais (CRP). Psicologia Organizacional e do Trabalho: Gestão de pessoas no serviço público, clima e cultura organizacional, avaliação de desempenho, Desenvolvimento de Liderança e de equipes de trabalho, além da saúde do trabalhador (síndrome de burnout, psicodinâmica do trabalho e NR1)."
+  },
+  {
+   "codigo": 17,
+   "nome": "Técnico de Esportes I",
+   "nivel": "superior",
+   "vagas": 1,
+   "vagasTexto": "01",
+   "salario": "R$ 6.089,29",
+   "carga": "30h semanais",
+   "taxa": "R$ 93,00",
+   "requisitos": [
+    "Ensino Superior Completo em Educação Física com formação em bacharelado (Resoluções do Conselho Nacional de Educação/Câmara de Educação Superior - CNE/CES nº 7 de 31/03/2004 ou nº 6 de 18/12/2018 e/ou na antiga licenciatura plena (Resolução do Conselho Federal de Educação - CFE nº 3 de 16/06/1987 - Licenciado/Bacharel).",
+    "Registro no Sistema do Conselho de Educação Física - CONFEF/Conselhos Regionais de Educação Física - CREFs."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 04/04/2027, no período da tarde, com 3h de duração. 50 questões de múltipla escolha, com cinco alternativas."
+    }
+   ],
+   "area": "educacao",
+   "profissoes": [
+    "educacao_fisica"
+   ],
+   "especificos": "Fundamentos da atividade física, do esporte e do lazer: conceitos de atividade física, exercício físico, esporte, jogo, recreação, lazer, saúde e qualidade de vida; princípios fundamentais da atividade física e do esporte na infância, adolescência, idade adulta e pessoas idosas; desenvolvimento motor ao longo da vida; aprendizagem motora e controle motor; biomecânica e cinesiologia; fisiologia do exercício; esporte, educação, inclusão social, participação comunitária e representações sociais do esporte. Pedagogia do esporte: modelos teóricos de pedagogia do esporte; fundamentos pedagógicos do ensino das modalidades esportivas; iniciação esportiva; métodos de ensino e aprendizagem das habilidades motoras; desenvolvimento técnico e tático; formação esportiva. Treinamento esportivo: teoria e metodologia do treinamento esportivo; princípios do treinamento; planejamento e organização de treinamentos; preparação física, técnica e tática; treinamento de equipes esportivas; formação e desenvolvimento de atletas em diferentes faixas etárias e níveis de competição. Avaliação física e motora: fundamentos e procedimentos básicos de avaliação física e motora de crianças, adolescentes, adultos e idosos; avaliação das capacidades físicas e das habilidades motoras; acompanhamento do desenvolvimento físico e motor para o planejamento e a orientação das atividades físicas e esportivas. Organização e desenvolvimento de atividades esportivas: planejamento, organização, execução e acompanhamento de atividades físicas, esportivas, recreativas e competitivas; organização de treinamentos, festivais, torneios, campeonatos e demais eventos esportivos; gestão de projetos e organização de eventos esportivos. Esporte inclusivo: fundamentos da inclusão e da participação nas atividades físicas, esportivas e recreativas; adaptação de atividades e modalidades esportivas às características e necessidades dos participantes, inclusive pessoas com deficiência. Segurança e primeiros socorros: noções básicas de primeiros socorros em atividades físicas, treinamentos e eventos esportivos; reconhecimento de situações de emergência e procedimentos iniciais de atendimento; prevenção de acidentes e cuidados básicos com a segurança dos participantes. Gestão pública do esporte: políticas públicas setoriais de esporte e lazer; gestão pública do esporte; planejamento, acompanhamento e avaliação de programas e projetos esportivos; indicadores, relatórios, planilhas e estudos relacionados às atividades esportivas. Legislação aplicada ao esporte e à gestão pública: Lei Federal nº 14.597/2023 - Lei Geral do Esporte; Lei Federal nº 13.019/2014 - Marco Regulatório das Organizações da Sociedade Civil (MROSC); Decreto Municipal nº 26.317/2021, do Município de Sorocaba, referente à celebração de ajustes com entidades privadas sem fins lucrativos no âmbito municipal."
+  },
+  {
+   "codigo": 18,
+   "nome": "Terapeuta Ocupacional",
+   "nivel": "superior",
+   "vagas": 1,
+   "vagasTexto": "01",
+   "salario": "R$ 6.423,71",
+   "carga": "30h semanais",
+   "taxa": "R$ 93,00",
+   "requisitos": [
+    "Curso Superior Completo em Terapia Ocupacional.",
+    "Registro no Respectivo Conselho."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 04/04/2027, no período da tarde, com 3h de duração. 50 questões de múltipla escolha, com cinco alternativas."
+    }
+   ],
+   "area": "saude_superior",
+   "profissoes": [
+    "terapia_ocupacional"
+   ],
+   "especificos": "Fundamentos históricos e teórico-metodológicos da Terapia Ocupacional. Modelos, métodos, práticas e campos de atuação. Atividade humana, ocupação, cotidiano, autonomia, independência e participação social. Ética, bioética, responsabilidade profissional, sigilo e documentação. Processos de avaliação e intervenção: perfil e história ocupacional; análise de atividades, ambientes e contextos; desempenho e papéis ocupacionais; instrumentos de avaliação; raciocínio profissional e prática baseada em evidências; definição de objetivos, planejamento, acompanhamento, reavaliação e alta. Classificação Internacional de Funcionalidade, Incapacidade e Saúde — CIF. Atividades de Vida Diária — AVD e Atividades Instrumentais de Vida Diária — AIVD. Educação, trabalho, brincar, lazer, descanso, sono e participação social. Seleção, adaptação e graduação de atividades. Intervenções individuais, grupais, coletivas e comunitárias. Tecnologia assistiva, comunicação aumentativa e alternativa, órteses, próteses, posicionamento, meios auxiliares de locomoção e adaptações de utensílios, mobiliários e ambientes. Orientação a usuários, familiares e cuidadores. Terapia Ocupacional no SUS: promoção da saúde, prevenção de agravos, Atenção Primária à Saúde, Política Nacional de Atenção Básica, Estratégia Saúde da Família e equipes multiprofissionais — eMulti. Determinantes sociais da saúde, territorialização, Redes de Atenção à Saúde, acolhimento, apoio matricial, referência e contrarreferência, Projeto Terapêutico Singular — PTS, participação e controle social. Saúde do trabalhador. Terapia Ocupacional em saúde mental: Reforma Psiquiátrica, política de saúde mental, Rede de Atenção Psicossocial — RAPS, Centros de Atenção Psicossocial — CAPS, noções de psicopatologia, atenção às pessoas com necessidades decorrentes do uso de álcool e outras drogas, redução de danos, grupos e oficinas, reabilitação psicossocial, desinstitucionalização e inclusão social. Desenvolvimento humano e neuropsicomotor. Terapia Ocupacional na infância e adolescência: avaliação e intervenção precoce, brincar, condições do neurodesenvolvimento, transtorno do espectro autista, cuidado centrado na família e articulação com a rede de proteção. Terapia Ocupacional e pessoa com deficiência: modelo biopsicossocial, habilitação e reabilitação, alterações motoras, cognitivas, perceptivas e sensoriais, acessibilidade, desenho universal, adaptações razoáveis e enfrentamento ao capacitismo. Política Nacional de Atenção Integral à Saúde da Pessoa com Deficiência e Rede de Cuidados à Pessoa com Deficiência. Terapia Ocupacional no contexto escolar: educação especial inclusiva, avaliação do desempenho ocupacional do estudante, barreiras à participação e à aprendizagem, adaptações de atividades e ambientes, tecnologia assistiva, articulação com o Atendimento Educacional Especializado — AEE e colaboração no Plano Educacional Individualizado — PEI e no Plano de Atendimento Educacional Especializado — PAEE, respeitadas as responsabilidades pedagógicas. Terapia Ocupacional em geriatria e gerontologia: envelhecimento, transição demográfica e epidemiológica, avaliação funcional e ocupacional, fragilidade, prevenção de quedas, alterações cognitivas, demências, participação comunitária e apoio aos cuidadores. Terapia Ocupacional Social e atuação no SUAS: proteção social básica e especial, CRAS, CREAS, PAIF, PAEFI, convivência e fortalecimento de vínculos, trabalho social com famílias, redes de suporte, autonomia e acesso a direitos. Atenção à população em situação de rua e às pessoas em situação de vulnerabilidade, violência ou violação de direitos. Economia solidária, geração de renda e cooperativismo social. Caráter não clínico dos serviços do CRAS e do PAIF. Atenção domiciliar, contextos hospitalares, recursos lúdicos e brinquedoteca hospitalar. Cuidados paliativos, perdas e luto. Trabalho multiprofissional, interdisciplinar e interprofissional. Articulação intersetorial, planejamento e avaliação de serviços, registros, relatórios, indicadores, sistemas de informação, telessaúde e educação permanente em saúde."
+  }
+ ],
+ "comuns": {
+  "medio": {
+   "Língua Portuguesa": "Domínio da ortografia oficial. Emprego da acentuação gráfica. Emprego dos sinais de pontuação. Emprego do sinal indicativo de crase. Emprego das classes de palavras. Flexão nominal e verbal. Pronomes: emprego, formas de tratamento e colocação. Domínio dos mecanismos de coesão e coerência textual. Emprego de tempos e modos verbais. Vozes do verbo. Concordância nominal e verbal. Regência nominal e verbal. Estrutura morfossintática da oração e do período. Relações de coordenação e subordinação. Reescrita de frases e parágrafos, observadas a correção gramatical e a preservação do sentido. Compreensão e interpretação de textos de gêneros variados. Reconhecimento de tipos e gêneros textuais. Significação de palavras e expressões no contexto. Discurso direto, indireto e indireto livre. Adequação da linguagem ao tipo de documento. Redação oficial: adequação da linguagem ao tipo de documento.",
+   "Raciocínio Lógico-Matemático": "Raciocínio Lógico: estrutura lógica de relações arbitrárias entre pessoas, lugares, objetos ou eventos fictícios; deduzir novas informações das relações fornecidas e avaliar as condições usadas para estabelecer a estrutura daquelas relações. Compreensão e elaboração da lógica das situações por meio de: raciocínio verbal, raciocínio matemático, raciocínio sequencial, orientação espacial e temporal, formação de conceitos, discriminação de elementos. Compreensão do processo lógico que, a partir de um conjunto de hipóteses, conduz, de forma válida, a conclusões determinadas. Lógica proposicional: proposições, conectivos lógicos, negações, equivalências e tabelas-verdade. Noções de teoria dos conjuntos. Números inteiros e racionais: operações (adição, subtração, multiplicação, divisão, potenciação); expressões numéricas; múltiplos e divisores de números naturais; problemas. Frações e operações com frações. Números e grandezas proporcionais: razões e proporções; divisão em partes proporcionais; regra de três; porcentagem problemas envolvendo regra de três simples, cálculos de porcentagem, acréscimos e descontos. Noções de Estatística: medidas de tendência central (moda, mediana, média aritmética simples e ponderada) e de dispersão (amplitude); leitura e interpretação de gráficos, infográficos e tabelas."
+  },
+  "superior": {
+   "Língua Portuguesa": "Domínio da ortografia oficial. Emprego da acentuação gráfica. Emprego dos sinais de pontuação. Emprego do sinal indicativo de crase. Emprego das classes de palavras. Flexão nominal e verbal. Pronomes: emprego, formas de tratamento e colocação. Domínio dos mecanismos de coesão e coerência textual. Emprego de tempos e modos verbais. Vozes do verbo. Concordância nominal e verbal. Regência nominal e verbal. Estrutura morfossintática da oração e do período. Relações de coordenação e subordinação. Reescrita de frases e parágrafos, observadas a correção gramatical e a preservação do sentido. Compreensão e interpretação de textos de gêneros variados. Reconhecimento de tipos e gêneros textuais. Significação de palavras e expressões no contexto. Discurso direto, indireto e indireto livre. Adequação da linguagem ao tipo de documento. Redação oficial: adequação da linguagem ao tipo de documento.",
+   "Raciocínio Lógico-Matemático": "Raciocínio Lógico: estrutura lógica de relações arbitrárias entre pessoas, lugares, objetos ou eventos fictícios; deduzir novas informações das relações fornecidas e avaliar as condições usadas para estabelecer a estrutura daquelas relações. Compreensão e elaboração da lógica das situações por meio de: raciocínio verbal, raciocínio matemático, raciocínio sequencial, orientação espacial e temporal, formação de conceitos, discriminação de elementos. Compreensão do processo lógico que, a partir de um conjunto de hipóteses, conduz, de forma válida, a conclusões determinadas. Lógica proposicional: proposições, conectivos lógicos, negações, equivalências e tabelas-verdade. Noções de teoria dos conjuntos. Números inteiros e racionais: operações (adição, subtração, multiplicação, divisão, potenciação); expressões numéricas; múltiplos e divisores de números naturais; problemas. Frações e operações com frações. Números e grandezas proporcionais: razões e proporções; divisão em partes proporcionais; regra de três; porcentagem problemas envolvendo regra de três simples, cálculos de porcentagem, acréscimos e descontos. Noções de Estatística: medidas de tendência central (moda, mediana, média aritmética simples e ponderada) e de dispersão (amplitude); leitura e interpretação de gráficos, infográficos e tabelas."
+  }
+ }
+}

@@ -397,6 +397,13 @@ export const CONCURSOS_COM_BIBLIOTECA: ReadonlySet<string> = new Set([
   'sao-miguel-arcanjo-sp-2026',
   'santana-de-parnaiba-sp-2026',
   'parintins-am-2026',
+  'custodia-pe-2026',
+  'capela-do-alto-sp-2026',
+  'aracati-ce-2026',
+  'jaquirana-rs-2026',
+  'lages-sc-2026-ps',
+  'franca-sp-2026',
+  'sorocaba-sp-2026',
 ]);
 
 /** O pacote com os assuntos da biblioteca das profissões dos seus cargos (a regra do pacote vence). */

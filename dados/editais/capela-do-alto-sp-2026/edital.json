@@ -1,0 +1,1092 @@
+{
+ "slug": "capela-do-alto-sp-2026",
+ "pasta": "capelaDoAlto2026",
+ "constante": "CAPELA_DO_ALTO",
+ "municipio": "Capela do Alto",
+ "uf": "SP",
+ "ano": 2026,
+ "camara": false,
+ "banca": "Consulpam",
+ "dataProva": "2027-02-21",
+ "cadastroReserva": true,
+ "orgao": "Prefeitura Municipal de Capela do Alto",
+ "numero": "Concurso Público, Editais nº 002/2026 (cargos gerais) e nº 003/2026 (ACS)",
+ "publicacao": "2026-12-18",
+ "regime": "Celetista (CLT) e legislação municipal. Enfermeiro e Técnico em Enfermagem podem receber complemento da União até o piso nacional (Lei 14.434/2022).",
+ "validade": "2 anos a partir da homologação, prorrogável uma vez por igual período.",
+ "links": [
+  {
+   "titulo": "Página de inscrição no Instituto Consulpam",
+   "url": "https://www.consulpam.com.br/"
+  },
+  {
+   "titulo": "Edital nº 002/2026, cargos gerais (site da Prefeitura)",
+   "url": "https://www.capeladoalto.sp.gov.br/edital/edital-concurso-publico-02-2026"
+  },
+  {
+   "titulo": "Edital nº 003/2026, ACS (site da Prefeitura)",
+   "url": "https://www.capeladoalto.sp.gov.br/edital/edital-concurso-publico-03-2026"
+  }
+ ],
+ "cronograma": [
+  {
+   "inicio": "2026-12-18",
+   "texto": "Publicação dos editais"
+  },
+  {
+   "inicio": "2026-12-18",
+   "fim": "2027-01-08",
+   "texto": "Inscrições"
+  },
+  {
+   "inicio": "2026-12-21",
+   "fim": "2026-12-22",
+   "texto": "Pedido de isenção da taxa"
+  },
+  {
+   "inicio": "2027-01-13",
+   "texto": "Resultado preliminar das inscrições"
+  },
+  {
+   "inicio": "2027-02-18",
+   "texto": "Cartão de identificação com local e horário da prova"
+  },
+  {
+   "inicio": "2027-02-21",
+   "texto": "Prova objetiva (domingo)"
+  },
+  {
+   "inicio": "2027-02-22",
+   "texto": "Gabarito preliminar"
+  },
+  {
+   "inicio": "2027-02-23",
+   "fim": "2027-02-24",
+   "texto": "Recursos contra o gabarito"
+  },
+  {
+   "inicio": "2027-03-15",
+   "fim": "2027-03-16",
+   "texto": "Resultado preliminar da prova objetiva (15/03; ACS em 16/03)"
+  },
+  {
+   "inicio": "2027-03-22",
+   "fim": "2027-03-23",
+   "texto": "Resultado definitivo da prova objetiva (22/03; ACS em 23/03)"
+  },
+  {
+   "inicio": "2027-04-03",
+   "fim": "2027-04-04",
+   "texto": "Prova prática"
+  },
+  {
+   "inicio": "2027-04-14",
+   "fim": "2027-04-16",
+   "texto": "Envio dos títulos (nível superior)"
+  },
+  {
+   "inicio": "2027-04-19",
+   "texto": "Resultado final do edital de ACS"
+  },
+  {
+   "inicio": "2027-05-03",
+   "texto": "Resultado final do edital de cargos gerais"
+  }
+ ],
+ "inscricoes": {
+  "inicio": "2026-12-18",
+  "fim": "2027-01-08"
+ },
+ "provas": [
+  {
+   "nivel": "fundamental",
+   "materias": [
+    {
+     "nome": "Língua Portuguesa",
+     "questoes": 10,
+     "valor": 2.5,
+     "total": 25.0
+    },
+    {
+     "nome": "Matemática e Raciocínio Lógico",
+     "questoes": 10,
+     "valor": 2.5,
+     "total": 25.0
+    },
+    {
+     "nome": "Conhecimentos Específicos",
+     "questoes": 20,
+     "valor": 2.5,
+     "total": 50.0
+    }
+   ]
+  },
+  {
+   "nivel": "medio",
+   "materias": [
+    {
+     "nome": "Língua Portuguesa",
+     "questoes": 10,
+     "valor": 2.5,
+     "total": 25.0
+    },
+    {
+     "nome": "Noções de Informática e Noções de Direito Administrativo e Constitucional",
+     "questoes": 10,
+     "valor": 2.5,
+     "total": 25.0,
+     "nota": "10 questões para todas as disciplinas deste grupo; o edital não divide."
+    },
+    {
+     "nome": "Conhecimentos Específicos",
+     "questoes": 20,
+     "valor": 2.5,
+     "total": 50.0
+    }
+   ]
+  },
+  {
+   "nivel": "superior",
+   "materias": [
+    {
+     "nome": "Língua Portuguesa",
+     "questoes": 10,
+     "valor": 2.5,
+     "total": 25.0
+    },
+    {
+     "nome": "Noções de Informática, Matemática e Raciocínio Lógico e Noções de Direito Administrativo e Constitucional",
+     "questoes": 10,
+     "valor": 2.5,
+     "total": 25.0,
+     "nota": "10 questões para todas as disciplinas deste grupo; o edital não divide."
+    },
+    {
+     "nome": "Conhecimentos Específicos",
+     "questoes": 20,
+     "valor": 2.5,
+     "total": 50.0
+    }
+   ],
+   "divisao": [
+    {
+     "nome": "Língua Portuguesa",
+     "questoes": 10,
+     "valor": 2.5,
+     "total": 25.0
+    },
+    {
+     "nome": "Noções de Informática",
+     "questoes": 4,
+     "valor": 2.5,
+     "total": 10.0
+    },
+    {
+     "nome": "Matemática e Raciocínio Lógico",
+     "questoes": 3,
+     "valor": 2.5,
+     "total": 7.5
+    },
+    {
+     "nome": "Noções de Direito",
+     "questoes": 3,
+     "valor": 2.5,
+     "total": 7.5
+    },
+    {
+     "nome": "Conhecimentos Específicos",
+     "questoes": 20,
+     "valor": 2.5,
+     "total": 50.0
+    }
+   ]
+  },
+  {
+   "nivel": "acs",
+   "materias": [
+    {
+     "nome": "Língua Portuguesa",
+     "questoes": 10,
+     "valor": 2.5,
+     "total": 25.0
+    },
+    {
+     "nome": "Noções de Informática, Matemática e Raciocínio Lógico, Noções de Direito Administrativo e Constitucional e Conhecimentos sobre o Município",
+     "questoes": 10,
+     "valor": 2.5,
+     "total": 25.0,
+     "nota": "10 questões para todas as disciplinas deste grupo; o edital não divide."
+    },
+    {
+     "nome": "Conhecimentos Específicos",
+     "questoes": 20,
+     "valor": 2.5,
+     "total": 50.0
+    }
+   ],
+   "divisao": [
+    {
+     "nome": "Língua Portuguesa",
+     "questoes": 10,
+     "valor": 2.5,
+     "total": 25.0
+    },
+    {
+     "nome": "Noções de Informática",
+     "questoes": 3,
+     "valor": 2.5,
+     "total": 7.5
+    },
+    {
+     "nome": "Matemática e Raciocínio Lógico",
+     "questoes": 2,
+     "valor": 2.5,
+     "total": 5.0
+    },
+    {
+     "nome": "Noções de Direito e Município",
+     "questoes": 5,
+     "valor": 2.5,
+     "total": 12.5
+    },
+    {
+     "nome": "Conhecimentos Específicos",
+     "questoes": 20,
+     "valor": 2.5,
+     "total": 50.0
+    }
+   ]
+  }
+ ],
+ "notaMinima": "50% da pontuação máxima da prova, com pelo menos 1 acerto em conhecimentos gerais e 1 em específicos.",
+ "retificacoes": [],
+ "cargos": [
+  {
+   "codigo": 1,
+   "nome": "Operador de Máquina",
+   "nivel": "fundamental",
+   "vagas": 5,
+   "vagasTexto": "05 + 15 CR",
+   "salario": "R$ 3.242,00",
+   "carga": "40h semanais",
+   "taxa": "R$ 30,00",
+   "requisitos": [
+    "Ensino Fundamental incompleto, carteira nacional de habilitação categoria C ou superior.",
+    "Idade mínima de 18 anos na posse.",
+    "Aprovação em concurso público."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 21/02/2027, das 9h às 12h. 40 questões com 4 alternativas."
+    },
+    {
+     "nome": "Prova prática",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Prevista para 03 e 04/04/2027. São chamados os 18 primeiros da ampla concorrência e 2 pessoas com deficiência."
+    }
+   ],
+   "area": "operacional",
+   "profissoes": [
+    "operador_maquinas"
+   ],
+   "especificos": "Higiene e segurança no trabalho. Uso de EPI’s. SISTEMA DE SUSPENSÃO. Inspeção de pré-uso da máquina rodoviária ou agrícola; Símbolos de segurança; Área de trabalho; Isolamento de Área de trabalho. Regras para movimentar a máquina, escavação e cuidados para segurança do operador, da máquina e dos operários que trabalham em volta da máquina, Regras de segurança para isolar a área de trabalho do trator; Trator de Lâmina: Identificação e troca de implementos, acessórios; Reabastecimento do equipamento; Relato de anomalias. Tipos de óleo lubrificante e hidráulico para máquinas rodoviárias e agrícolas; Valor de leitura em relógios e marcadores de: nível de óleo lubrificante, óleo hidráulico, carga de bateria, pressão de óleo do motor diesel, temperatura da água do motor, nível de combustível; Ferramentas básicas para uso em máquinas rodoviárias e agrícolas e instalação de britagem. (Correia transportadora); Diferenças e aplicações de máquinas rodoviárias e agrícolas. Princípios de funcionamento de motor diesel, principais falhas, nomes de peças, manutenção; Motor e sistemas auxiliares; Sistema de Transmissão; Cabine, comandos e instrumentos; Estabilizadores (Extensores e Patolas); Sistema Hidráulico; Sistema Elétrico. Conhecimentos sobre pneus e rodas. Sistema de esteiras. Sistema hidráulico. Relações com o meio ambiente (política ambiental). Segurança na operação e normas de segurança. Uso de uniforme e equipamentos de proteção individual e equipamento de proteção coletiva. Segurança na manutenção. Dos Crimes de Trânsito. Sinalização de regulamentação. Sinalização de advertência. Legislação em geral aplicável ao cargo. Ética profissional. Legislação de Trânsito: Código de Trânsito Brasileiro (Lei n.º 9.503/1997); Lei Federal n.º 12.619 de 30 de abril de 2012; Lei Federal n.º 12.971 de 09 de maio de 2014; Lei Federal n.º 13.103 de 02 de março de 2015 e resoluções do CONTRAN pertinentes à condução de veículos."
+  },
+  {
+   "codigo": 2,
+   "nome": "Trabalhador Braçal",
+   "nivel": "fundamental",
+   "vagas": 1,
+   "vagasTexto": "01 + 3 CR",
+   "salario": "R$ 1.637,18",
+   "carga": "40h semanais",
+   "taxa": "R$ 30,00",
+   "requisitos": [
+    "Ensino fundamental incompleto.",
+    "Idade mínima de 18 anos na posse.",
+    "Aprovação em concurso público."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 21/02/2027, das 9h às 12h. 40 questões com 4 alternativas."
+    },
+    {
+     "nome": "Prova prática",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Prevista para 03 e 04/04/2027. São chamados os 20 primeiros da ampla concorrência e 2 pessoas com deficiência."
+    }
+   ],
+   "area": "servicos_gerais",
+   "profissoes": [
+    "servicos_gerais"
+   ],
+   "especificos": "Noções de limpeza e conservação de vias e espaços públicos. Serviços de capina, roçagem, varrição e remoção de resíduos. Abertura, limpeza e conservação de valas, galerias, fossas sépticas, esgotos, caixas de areia, poços e tanques. Noções de saneamento básico e limpeza de redes de esgoto pluvial e cloacal. Noções de construção civil: preparo de argamassa e concreto, nivelamento de superfícies, pavimentação, calcetaria e execução de serviços auxiliares de obras. Noções de construção e manutenção de palanques, andaimes, caixas de inspeção e bocas de lobo. Transporte, carga, descarga e armazenamento de materiais, equipamentos, ferramentas e mobiliários. Manuseio, conservação, limpeza e armazenamento de ferramentas e equipamentos de trabalho. Coleta, acondicionamento, transporte e destinação de resíduos sólidos. Noções de segurança no trabalho, utilização de equipamentos de proteção individual (EPIs), prevenção de acidentes e cuidados no manuseio de materiais e ferramentas. Organização e conservação do local de trabalho. Responsabilidade no uso e controle de materiais, instrumentos e equipamentos públicos. Ética, disciplina e responsabilidade no serviço público."
+  },
+  {
+   "codigo": 3,
+   "nome": "Tratorista",
+   "nivel": "fundamental",
+   "vagas": 2,
+   "vagasTexto": "02 + 6 CR",
+   "salario": "R$ 1.681,84",
+   "carga": "40h semanais",
+   "taxa": "R$ 30,00",
+   "requisitos": [
+    "Ensino Fundamental incompleto, e carteira nacional de habilitação categoria C ou superior.",
+    "Idade mínima de 18 anos na posse.",
+    "Aprovação em concurso público."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 21/02/2027, das 9h às 12h. 40 questões com 4 alternativas."
+    },
+    {
+     "nome": "Prova prática",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Prevista para 03 e 04/04/2027. São chamados os 15 primeiros da ampla concorrência e 2 pessoas com deficiência."
+    }
+   ],
+   "area": "operacional",
+   "profissoes": [
+    "operador_maquinas"
+   ],
+   "especificos": "Legislação e Regras de Circulação: Legislação e Sinalização e Trânsito; Normas gerais de circulação e conduta; Sinalização de Trânsito; Direção defensiva; Primeiros Socorros; Proteção ao Meio Ambiente; Cidadania; Noções de mecânica básica de autos; Código de Trânsito Brasileiro e seus Anexos, Decreto n° 62.127 de 16/01/68 e Decreto n° 2.327 de 23/09/97."
+  },
+  {
+   "codigo": 4,
+   "nome": "Coletor de Lixo",
+   "nivel": "fundamental",
+   "vagas": null,
+   "vagasTexto": "CR",
+   "salario": "R$ 1.652,06",
+   "carga": "40h semanais",
+   "taxa": "R$ 30,00",
+   "requisitos": [
+    "Ensino Fundamental incompleto.",
+    "Idade mínima de 18 anos na posse.",
+    "Aprovação em concurso público."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 21/02/2027, das 9h às 12h. 40 questões com 4 alternativas."
+    },
+    {
+     "nome": "Prova prática",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Prevista para 03 e 04/04/2027. São chamados os 20 primeiros da ampla concorrência e 2 pessoas com deficiência."
+    }
+   ],
+   "area": "servicos_gerais",
+   "profissoes": [
+    "coletor",
+    "servicos_gerais"
+   ],
+   "especificos": "Noções básicas de higiene: corporal, da habitação, dos hábitos; Noções básicas de preservação da natureza; primeiros socorros; Doenças comuns e contagiosas e sua prevenção; Noções básicas do comportamento como servidor público; Noções básicas de segurança no trabalho e equipamentos de segurança; Varrição de calçadas; Bom relacionamento com o pessoal de trabalho e público em geral; Remoção de lixos e detritos. Segurança e higiene do trabalho. Equipamentos de Segurança (E.P.I. e E.P.C.). Ferramentas e equipamentos da área. Limpeza de equipamentos e conservação de materiais. Coleta de lixo e tipos de recipientes. Assuntos relacionados à sua área de atuação e ética no trabalho. Organização do local de trabalho. Comportamento no local de trabalho. Noções básicas de trabalho de acordo com as atribuições do cargo."
+  },
+  {
+   "codigo": 5,
+   "nome": "Coveiro",
+   "nivel": "fundamental",
+   "vagas": null,
+   "vagasTexto": "CR",
+   "salario": "R$ 1.652,06",
+   "carga": "40h semanais",
+   "taxa": "R$ 30,00",
+   "requisitos": [
+    "Ensino Fundamental incompleto.",
+    "Idade mínima de 18 anos na posse.",
+    "Aprovação em concurso público."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 21/02/2027, das 9h às 12h. 40 questões com 4 alternativas."
+    },
+    {
+     "nome": "Prova prática",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Prevista para 03 e 04/04/2027. São chamados os 15 primeiros da ampla concorrência e 2 pessoas com deficiência."
+    }
+   ],
+   "area": "servicos_gerais",
+   "profissoes": [
+    "servicos_gerais"
+   ],
+   "especificos": "Regras básicas para realizar abertura e fechamento de covas. Noções para auxiliar na exumação de corpos; Normas de higiene e proteção à saúde e a segurança no trabalho; Limpeza, conservação de jardins, canteiros, vasos, floreiras e outros; Conservação, guarda e manutenção de ferramentas. Relacionamento no Ambiente de Trabalho: com os superiores, com os colegas e com o público em geral. utilização, guarda e manutenção dos equipamentos de proteção individual (EPIs). Ética. Finalidades da limpeza. Racionalização do trabalho. Seleção e organização das atividades: ergonomia aplicada ao trabalho. As técnicas de uso, limpeza, conservação, utilização e guarda dos materiais, equipamentos, estrutura física, produto de limpeza, ferramentas, instrumentos e equipamentos peculiares ao trabalho. Ética."
+  },
+  {
+   "codigo": 6,
+   "nome": "Pedreiro",
+   "nivel": "fundamental",
+   "vagas": null,
+   "vagasTexto": "CR",
+   "salario": "R$ 2.371,06",
+   "carga": "40h semanais",
+   "taxa": "R$ 30,00",
+   "requisitos": [
+    "Ensino fundamental incompleto.",
+    "Idade mínima de 18 anos na posse.",
+    "Aprovação em concurso público."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 21/02/2027, das 9h às 12h. 40 questões com 4 alternativas."
+    },
+    {
+     "nome": "Prova prática",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Prevista para 03 e 04/04/2027. São chamados os 15 primeiros da ampla concorrência e 2 pessoas com deficiência."
+    }
+   ],
+   "area": "operacional",
+   "profissoes": [
+    "pedreiro"
+   ],
+   "especificos": "Equipamentos de Proteção Individual. Conhecimentos sobre equipamentos e materiais de trabalho. Noções de fundações e estruturas de alvenaria. Racionalização do trabalho. Seleção e organização das atividades: ergonomia aplicada ao trabalho. As técnicas de uso, limpeza, conservação, utilização e guarda dos materiais, equipamentos. Cumprimento das normas fixadas pela segurança do trabalho. Primeiros socorros. Responsabilidade dos profissionais na obra. Nivelamento, Alinhamento, Esquadro, Prumada, Unidades de medida. Argamassa, concreto, Traços. Leitura e interpretação de projetos, plantas, corte. Tipos de materiais de construção, aglomerantes, cuidados quanto ao estoque de cimento, tipos de tijolos. Ferramentas: Colher de pedreiro, Alicate, alavanca, bandeja, tesoura etc. Locação da Obra: Referência do lote no terreno, locação dos alinhamentos, esquadro, gabaritos com cavaletes, gabarito contínuo, gabarito completo. Escavação da obra: Escavação com valas, escavação com furos. Fundação: Fundação em estaca broca, viga baldrame, construção da camada de concreto magro, construção de sapatas corridas, construção de fundação em alvenaria de pedra etc. Parede: Alvenaria de bloco cerâmico, alinhamento da fiada, cantos de parede, encontro de paredes, cruzamento de paredes. Acabamentos: Revestimento, reboco, arestamento, pavimentação, contrapiso em solo cimento."
+  },
+  {
+   "codigo": 7,
+   "nome": "Servente de Limpeza",
+   "nivel": "fundamental",
+   "vagas": 1,
+   "vagasTexto": "01 + 3 CR",
+   "salario": "R$ 1.637,18",
+   "carga": "40h semanais",
+   "taxa": "R$ 30,00",
+   "requisitos": [
+    "Ensino fundamental incompleto.",
+    "Idade mínima de 18 anos na posse.",
+    "Aprovação em concurso público."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 21/02/2027, das 9h às 12h. 40 questões com 4 alternativas."
+    }
+   ],
+   "area": "servicos_gerais",
+   "profissoes": [
+    "servicos_gerais"
+   ],
+   "especificos": "Finalidades da limpeza. Racionalização do trabalho. Seleção e organização das atividades: ergonomia aplicada ao trabalho. As técnicas de uso, limpeza, conservação, utilização e guarda dos materiais, equipamentos, estrutura física, produto de limpeza, ferramentas, instrumentos e equipamentos peculiares ao trabalho, conservação, organização e limpeza dos alimentos, cozinha e despensa; orientar e distribuir as atividades de preparação de alimentos; controlar o estoque de todos os materiais de consumo, bens duráveis e patrimoniais serviços de limpeza e faxina em sua unidade de trabalho, varrição, lavagem e higienização das instalações, salas, pátios, banheiros e os equipamentos; cumprimento das normas fixadas pela segurança do trabalho, utilização, guarda e manutenção dos equipamentos de proteção individual (EPIs)."
+  },
+  {
+   "codigo": 8,
+   "nome": "Auxiliar de Serviços",
+   "nivel": "fundamental",
+   "vagas": 1,
+   "vagasTexto": "01 + 3 CR",
+   "salario": "R$ 1.637,18",
+   "carga": "40h semanais",
+   "taxa": "R$ 30,00",
+   "requisitos": [
+    "Ensino fundamental incompleto.",
+    "Idade mínima de 18 anos na posse.",
+    "Aprovação em concurso público."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 21/02/2027, das 9h às 12h. 40 questões com 4 alternativas."
+    }
+   ],
+   "area": "servicos_gerais",
+   "profissoes": [
+    "servicos_gerais"
+   ],
+   "especificos": "Finalidades da limpeza. Racionalização do trabalho. Seleção e organização das atividades: ergonomia aplicada ao trabalho. As técnicas de uso, limpeza, conservação, utilização e guarda dos materiais, equipamentos, estrutura física, produto de limpeza, ferramentas, instrumentos e equipamentos peculiares ao trabalho, conservação, organização e limpeza dos alimentos, cozinha e despensa. Varrição, lavagem e higienização das instalações, salas, pátios, banheiros e os equipamentos. Segurança do trabalho, guarda e manutenção dos Equipamentos de Proteção Individual (EPIs). Ética Profissional. Noções de Primeiros Socorros. Noções sobre a prática do trabalho. Relações interpessoais. Noções de higiene e limpeza, conservação, organização interna e externa. Controle de estoque de materiais de consumo, bens duráveis e patrimoniais. Destinação do lixo. Equipamentos para a segurança e higiene. Normas de segurança. Noções básicas sobre auxílio nos trabalhos ligados à área de capina, construção civil, pintura e outras correlatas às atribuições do cargo."
+  },
+  {
+   "codigo": 9,
+   "nome": "Atendente",
+   "nivel": "fundamental",
+   "vagas": null,
+   "vagasTexto": "CR",
+   "salario": "R$ 1.652,06",
+   "carga": "40h semanais e/ou plantão de 12 x 36, diurno e/ou noturno, quando na área de saúde",
+   "taxa": "R$ 30,00",
+   "requisitos": [
+    "Ensino fundamental completo.",
+    "Idade mínima de 18 anos na posse.",
+    "Aprovação em concurso público."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 21/02/2027, das 9h às 12h. 40 questões com 4 alternativas."
+    },
+    {
+     "nome": "Prova prática",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Prevista para 03 e 04/04/2027. São chamados os 25 primeiros da ampla concorrência e 2 pessoas com deficiência."
+    }
+   ],
+   "area": "administrativo",
+   "profissoes": [
+    "administrativo"
+   ],
+   "especificos": "Técnicas de Comunicação. Qualidade no atendimento ao público. Formas de atendimento ao público e ao telefone. Noções de Protocolo. O Arquivo e as técnicas de arquivamento. Transferência de chamadas telefônicas em PABX. Telefones úteis e de emergência. Conhecimento de documentos oficiais como relatório, ofício, memorando, aviso, ata, atestado, declaração, despacho, portaria, moção, pedido de providência, requerimento, circular, etc. Conhecimentos básicos em MS-Windows: MS-Word e MS-Excel, Correio Eletrônico e Internet. Imagem profissional. Sigilo profissional."
+  },
+  {
+   "codigo": 10,
+   "nome": "Motorista",
+   "nivel": "fundamental",
+   "vagas": 1,
+   "vagasTexto": "01 + 3 CR",
+   "salario": "R$ 1.726,47",
+   "carga": "40h semanais e/ou plantão de 12 x 36, diurno e/ou noturno, quando na área de saúde",
+   "taxa": "R$ 30,00",
+   "requisitos": [
+    "Ensino Fundamental Completo e habilitação na categoria “D” ou superior.",
+    "Idade mínima de 18 anos na posse.",
+    "Aprovação em concurso público."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 21/02/2027, das 9h às 12h. 40 questões com 4 alternativas."
+    },
+    {
+     "nome": "Prova prática",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Prevista para 03 e 04/04/2027. São chamados os 25 primeiros da ampla concorrência e 2 pessoas com deficiência."
+    }
+   ],
+   "area": "operacional",
+   "profissoes": [
+    "motorista"
+   ],
+   "especificos": "Legislação de Trânsito: Código de Trânsito Brasileiro (Lei n.º 9.503/1997); Lei Federal n.º 12.619 de 30 de abril de 2012; Lei Federal n.º 12.971 de 09 de maio de 2014; Lei Federal n.º 13.103 de 02 de março de 2015 e resoluções do CONTRAN pertinentes à condução de veículos. Funcionamento de veículos automotores: conhecimentos básicos de mecânica e de elétrica de automóveis. Manutenção de automóveis. Combustíveis. Noções de segurança individual, coletiva e de instalações. Direção defensiva. Noções de primeiros socorros. Respeito ao meio ambiente. Educação no trânsito. Tacógrafos: conceitos básicos. Responsabilidade civil e criminal dos operadores. Noções de sistema de rastreamento e gerenciamento de riscos. Noções de gestão de pneus. Percepção de riscos. Comportamento seguro no trânsito. Manutenção preventiva de motores à diesel. Gestão de resíduos. Noções de ergonomia no transporte. Dicas de atendimento a pessoas com restrição de mobilidade."
+  },
+  {
+   "codigo": 11,
+   "nome": "Auxiliar em Saúde Bucal",
+   "nivel": "medio",
+   "vagas": 1,
+   "vagasTexto": "01 + 3 CR",
+   "salario": "R$ 2.117,56",
+   "carga": "40h semanais",
+   "taxa": "R$ 40,00",
+   "requisitos": [
+    "Ensino Médio Completo acrescido de Curso de Auxiliar em Saúde Bucal, com registro no Conselho Regional de Odontologia.",
+    "Idade mínima de 18 anos na posse.",
+    "Aprovação em concurso público."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 21/02/2027, das 15h às 18h. 40 questões com 4 alternativas."
+    }
+   ],
+   "area": "saude_medio",
+   "profissoes": [
+    "saude_bucal"
+   ],
+   "especificos": "Formas anatômicas dos dentes, posições na boca e suas relações recíprocas. Dentições, arcos dentais e maxilas. Dimensão, cargo e classificação dos dentes. Notação dentária: convencional e FDI. Classificação das cavidades do dente. Etiologia da cárie e cronologia da erupção dentária. Principais patologias da cavidade bucal. Aplicação de métodos de prevenção das doenças bucais, identificando as substâncias utilizadas. Princípios ergonômicos e da segurança do trabalho. Funções e responsabilidades dos membros da equipe de trabalho, dispositivos legais que regem o trabalho do profissional de nível médio na área de saúde bucal. Equipamentos, materiais e instrumentais utilizados em uma unidade odontológica. Identificação de estruturas dentais através de radiografias bucais. Noções de administração de uma unidade de trabalho, organização de fluxo, cadastro, arquivo e agendamento de clientes. Ações de atenção e promoção à saúde bucal. Programas específicos na comunidade, identificação dos principais problemas bucais, através dos recursos epidemiológicos e outros instrumentos de diagnóstico. Técnicas de comunicação em grupo, adequadas à educação para a saúde bucal. Código de ética profissional do Conselho Regional de Odontologia: parte específica para auxiliares odontológicos. Montagem de bandejas para atendimento odontológico: exames, dentística, endodontia, cirurgia, prótese (moldagem), periodontia e outros. Flúor na odontologia. Legislação do Sistema Único de Saúde (SUS). Legislação SUS: Constituição da República Federativa do Brasil - Título VIII – Da ordem social – Capítulo I e II – Seção I e II. Lei Federal n.º 8.080/1990 - Dispõe sobre as condições para a promoção, proteção e recuperação da saúde, a organização e o funcionamento dos serviços correspondentes e dá outras providências. Sistema único de Saúde (SUS): princípios, diretrizes, organização e legislação básica. Lei Federal n.º 8142/1990 - Dispõe sobre a participação da comunidade na gestão do Sistema Único de Saúde (SUS) e sobre as transferências intergovernamentais de recursos financeiros na área da saúde e dá outras providências. Decreto 7.508 de 28 de junho de 2011. Decreto Federal n.º 1232/1994 - Dispõe sobre as condições e a forma de repasse regular e automático de recursos do Fundo Nacional de Saúde para os fundos de saúde estaduais, municipais e do Distrito Federal, e dá outras providências. Portaria GM/MS 399/2006 – Divulga o Pacto pela Saúde - Consolidação do SUS e aprova as Diretrizes Operacionais do Referido Pacto. Pacto pela Saúde 2006 e seus três componentes: Pacto pela Vida, Pacto em Defesa do SUS e Pacto de Gestão do SUS. Portaria GM/MS n.º 699/2006 - Regulamenta as Diretrizes Operacionais dos Pactos Pela Vida e de Gestão. Portaria GM/MS n.º 372/2007 - Altera a Portaria 699/GM, que Regulamenta as Diretrizes dos Pactos pela Vida e de Gestão; Portaria GM/MS n.º 3916/1998 - Aprova a Política Nacional de Medicamentos. Política Nacional de Humanização - Humaniza-SUS: princípios norteadores, estratégias, diretrizes gerais, parâmetros para acompanhamento da implementação, visita aberta e direito a acompanhante. Doenças e Agravos de Notificação Compulsória. Determinantes sociais da saúde no Brasil: produção social da saúde e da doença, transição demográfica, transição epidemiológica, condições de vida e perfil de morbimortalidade. Política Nacional de Promoção da Saúde: objetivos, diretrizes, estratégias, responsabilidades das esferas de gestão, promoção da saúde e determinantes sociais, práticas educativas no SUS e empoderamento para promoção da saúde e ações específicas. Princípios da Atenção primária em Saúde. Controle Social: Carta dos direitos e deveres dos usuários da saúde. Biblioteca Virtual em Saúde (BVS): histórico, definição, objetivos, modelos de documentos, materiais educacionais e interfaces de pesquisa."
+  },
+  {
+   "codigo": 12,
+   "nome": "Agente de Defesa Civil",
+   "nivel": "medio",
+   "vagas": 2,
+   "vagasTexto": "02 + 6 CR",
+   "salario": "R$ 2.371,06",
+   "carga": "40h semanais",
+   "taxa": "R$ 40,00",
+   "requisitos": [
+    "Ensino Médio Completo e carteira nacional de habilitação categoria A e B ou superior.",
+    "Idade mínima de 18 anos na posse.",
+    "Aprovação em concurso público."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 21/02/2027, das 15h às 18h. 40 questões com 4 alternativas."
+    }
+   ],
+   "area": "administrativo",
+   "profissoes": [
+    "administrativo"
+   ],
+   "especificos": "Sistema Nacional de Defesa Civil; Departamento da Defesa Civil e suas responsabilidades, planos de contingência; Segurança e Saúde ocupacional; Noções de geologia, meteorologia e hidrologia (micro bacias, acidentes geográficos, escorregamentos, influência das chuvas, enchentes); Atitudes de Liderança; Desastres e riscos ambientais; Interpretação de plantas e acidentes geográficos, topografia, croquis, mapas; Tipos de solos e peculiaridade dos solos; Comunicação persuasiva; Introdução Informática, mapas/GPS para saber buscar no sistema; Esferas do poder, relacionamento intersetorial; Interpretação de leis, conhecimentos de legislação pública; Legislação ambiental; Gestão de conflitos; Recursos e Projetos dos Ministérios das Cidades, políticas públicas; Questões sociais, psicológicas (comportamental); primeiros socorros; técnica de utilização de equipamentos de segurança contra incêndio e ao pânico; técnicas de primeira resposta no Atendimento de Emergência."
+  },
+  {
+   "codigo": 13,
+   "nome": "Técnico em Enfermagem",
+   "nivel": "tecnico",
+   "vagas": 1,
+   "vagasTexto": "01 + 3 CR",
+   "salario": "R$ 2.117,56",
+   "carga": "40h semanais e/ou plantão de 12h/36h, diurno e/ou noturno, quando na área de saúde",
+   "taxa": "R$ 40,00",
+   "requisitos": [
+    "Ensino Médio Completo acrescido de Técnico em Enfermagem e registro no COREN.",
+    "Idade mínima de 18 anos na posse.",
+    "Aprovação em concurso público."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 21/02/2027, das 15h às 18h. 40 questões com 4 alternativas."
+    }
+   ],
+   "area": "saude_medio",
+   "profissoes": [
+    "tecnico_enfermagem"
+   ],
+   "especificos": "Diretrizes e bases da implantação do SUS. Organização da Atenção Básica no Sistema Único de Saúde. Leis Federais nº 8.080/90 e nº 8.142/90. Decreto Federal nº 7.508/2011. Doenças de Notificação Compulsória. Indicadores do nível de saúde da população. Controle de abastecimento e estoque de materiais médico-hospitalares e medicamentos. Admissão, transferência, alta, óbito. Centro cirúrgico, central de material e esterilização. Prevenção e controle de infecção hospitalar. Assepsia da unidade e do paciente. Medidas de conforto. Assistência de enfermagem aos pacientes graves e agonizantes e preparo do corpo após a morte. Assistência de enfermagem em urgência e emergências: politraumatismo, procedimentos em parada cardiorrespiratória, estado de choque, acidente vascular encefálico, estado de coma, infarto agudo do miocárdio e angina no peito, edema agudo no pulmão, crise hipertensiva, queimaduras, hemorragia digestiva, intoxicação exógena. Enfermagem médico-cirúrgica: sinais e sintomas. Cuidados Gerais no Pré e Pós-Operatório; Assistência Clínica e Obstétrica. Fundamentos de enfermagem. Lei do exercício profissional. Ética profissional. Noções de farmacologia. Assistência de enfermagem ao exame físico. Enfermagem nos exames complementares. Prontuário médico, anotações e registros. Sinais vitais. Higiene corporal. Medidas terapêuticas. Tratamento por via respiratória. Noções de primeiros socorros. Tratamento e assistência em: clínica médica, doenças transmissíveis. Humanização da Assistência. Pressão Arterial. IRA: Diagnóstico, Caracterização, Procedimento, Classificação; Assistência Materno Infantil. Esterilização. Cuidados gerais de enfermagem. Técnicas básicas de enfermagem: nebulização, peso - mensuração, aplicações de medicações (vias e técnicas), curativos, posição para exames, alimentações e coleta de material para exames. Assistência de Enfermagem à mulher: prevenção e detecção precoce do câncer ginecológico (colo de útero e mama), acompanhamento à gestante, acompanhamento de enfermagem no pré-natal, acompanhamento à mulher no puerpério (normal ou patológico) e no abortamento; atenção à mulher vítima de violência doméstica e sexista. Assistência de enfermagem à saúde da mulher; Assistência de enfermagem na atenção à saúde da criança e adolescente. Assistência de enfermagem ao adulto: controle de pacientes e de comunicantes em doenças transmissíveis (tuberculose, hanseníase, cólera, infecção pelo HIV, hepatite, meningite, dengue e leptospirose), paciente portador de: hipertensão arterial, diabetes, outras doenças crônicas, abordagem do paciente acamado (cuidados no acidente vascular cerebral). Atenção à pessoa com deficiência; Saúde mental: projeto terapêutico singular, acolhimento, clínica ampliada, matriciamento, visitas domiciliares e outras formas de busca do paciente e atenção à família. Imunizações: esquema básico de vacinação. Legislação SUS: Constituição da República Federativa do Brasil - Título VIII – Da ordem social – Capítulo I e II – Seção I e II. Lei Federal n.º 8.080/1990 - Dispõe sobre as condições para a promoção, proteção e recuperação da saúde, a organização e o funcionamento dos serviços correspondentes e dá outras providências. Sistema único de Saúde (SUS): princípios, diretrizes, organização e legislação básica. Lei Federal n.º 8142/1990 - Dispõe sobre a participação da comunidade na gestão do Sistema Único de Saúde (SUS) e sobre as transferências intergovernamentais de recursos financeiros na área da saúde e dá outras providências. Decreto 7.508 de 28 de junho de 2011. Decreto Federal n.º 1232/1994 - Dispõe sobre as condições e a forma de repasse regular e automático de recursos do Fundo Nacional de Saúde para os fundos de saúde estaduais, municipais e do Distrito Federal, e dá outras providências. Portaria GM/MS 399/2006 – Divulga o Pacto pela Saúde - Consolidação do SUS e aprova as Diretrizes Operacionais do Referido Pacto. Pacto pela Saúde 2006 e seus três componentes: Pacto pela Vida, Pacto em Defesa do SUS e Pacto de Gestão do SUS. Portaria GM/MS n.º 699/2006 - Regulamenta as Diretrizes Operacionais dos Pactos Pela Vida e de Gestão. Portaria GM/MS n.º 372/2007 - Altera a Portaria 699/GM, que Regulamenta as Diretrizes dos Pactos pela Vida e de Gestão; Portaria GM/MS n.º 3916/1998 - Aprova a Política Nacional de Medicamentos. Política Nacional de Humanização - Humaniza-SUS: princípios norteadores, estratégias, diretrizes gerais, parâmetros para acompanhamento da implementação, visita aberta e direito a acompanhante. Doenças e Agravos de Notificação Compulsória. Determinantes sociais da saúde no Brasil: produção social da saúde e da doença, transição demográfica, transição epidemiológica, condições de vida e perfil de morbimortalidade. Política Nacional de Promoção da Saúde: objetivos, diretrizes, estratégias, responsabilidades das esferas de gestão, promoção da saúde e determinantes sociais, práticas educativas no SUS e empoderamento para promoção da saúde e ações específicas. Princípios da Atenção primária em Saúde. Controle Social: Carta dos direitos e deveres dos usuários da saúde. Biblioteca Virtual em Saúde (BVS): histórico, definição, objetivos, modelos de documentos, materiais educacionais e interfaces de pesquisa.",
+   "prova": "medio",
+   "comuns": "medio"
+  },
+  {
+   "codigo": 14,
+   "nome": "Supervisor de Merenda Escolar",
+   "nivel": "medio",
+   "vagas": 1,
+   "vagasTexto": "01 + 3 CR",
+   "salario": "R$ 1.726,47",
+   "carga": "40h semanais",
+   "taxa": "R$ 40,00",
+   "requisitos": [
+    "Ensino Médio Completo e carteira nacional de habilitação categoria C ou superior.",
+    "Idade mínima de 18 anos na posse.",
+    "Aprovação em concurso público."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 21/02/2027, das 15h às 18h. 40 questões com 4 alternativas."
+    }
+   ],
+   "area": "servicos_gerais",
+   "profissoes": [
+    "merenda"
+   ],
+   "especificos": "Conhecimento em manipulação de alimentos. Noções básicas de uma alimentação saudável. Noções básicas sobre higiene e limpeza: noções de higiene, saúde corporal e cuidado pessoal no ambiente de trabalho. Higiene e limpeza da cozinha, do refeitório e áreas afins. Higiene e limpeza dos utensílios e dos equipamentos. Higiene dos alimentos. Higiene na manipulação dos alimentos. Regulamento Técnico de Boas Práticas para Serviços de Alimentação (Resolução RDC ANVISA nº 216/2004). Programa Nacional de Alimentação Escolar — PNAE (Lei Federal nº 11.947/2009 e Resoluções do FNDE). Recebimento, armazenamento, conservação e controle de validade dos gêneros alimentícios (métodos PEPS/PVPS). Controle de estoque, almoxarifado e logística de distribuição de alimentos. Acompanhamento e cumprimento de cardápios escolares e programas de educação alimentar. Fiscalização das condições higiênico-sanitárias das cozinhas escolares e equipamentos utilizados. Elaboração de relatórios técnicos de acompanhamento das unidades escolares e economicidade na utilização dos recursos públicos destinados à merenda escolar. Segurança no ambiente de trabalho: segurança individual e coletiva no ambiente de trabalho; utilização de equipamentos de proteção individual (EPI); manuseio e segurança no uso de utensílios e equipamentos; noções básicas de prevenção de acidentes no trabalho. Ética profissional, relações interpessoais, hierarquia funcional, direitos e deveres do funcionário."
+  },
+  {
+   "codigo": 15,
+   "nome": "Diretor de Unidade Escolar",
+   "nivel": "superior",
+   "vagas": 1,
+   "vagasTexto": "01 + 3 CR",
+   "salario": "R$ 5.905,07",
+   "carga": "200h mensais",
+   "taxa": "R$ 60,00",
+   "requisitos": [
+    "Licenciatura plena em pedagogia, com habilitação em Administração escolar ou pós-graduação em Gestão Escolar e experiência docente de, no mínimo, 5 (cinco) anos.",
+    "Idade mínima de 18 anos na posse.",
+    "Aprovação em concurso público."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 21/02/2027, das 9h às 12h. 40 questões com 4 alternativas."
+    },
+    {
+     "nome": "Prova de títulos",
+     "carater": "classificatório",
+     "detalhe": "Até 10 pontos: especialização (1 cada, até 2), mestrado (3) e doutorado (5). Envio de 14 a 16/04/2027."
+    }
+   ],
+   "area": "educacao",
+   "profissoes": [
+    "gestao_escolar"
+   ],
+   "especificos": "Os Conteúdos de Ensino; Papel da Didática na Formação de Educadores; A Revisão da Didática; O Processo de Ensino; Os Componentes do Processo Didático: Ensino e Aprendizagem; Tendências Pedagógicas no Brasil e a Didática; A didática e o processo de ensino-aprendizagem; Aspectos Fundamentais da Pedagogia; Didática e Metodologia; Desenvolvimento da aprendizagem; A Relação Objetivo-Conteúdo - Método; Avaliação da Aprendizagem; Funções da Avaliação; Princípios Básicos da Avaliação; O Professor: formação e profissão. Relações contextuais e intertextuais entre gêneros textuais, épocas, autores e mídias na literatura brasileira. Educação, Escola, Professores e Comunidade; Disciplina: uma questão de autoridade ou de participação? O Relacionamento na Sala de Aula; O Processo de Ensinar e Aprender; O Compromisso Social e Ético dos professores; O Currículo e seu Planejamento; O Projeto Pedagógico da Escola; O Plano de Ensino e Plano de Aula; Relações Professor Aluno: Competências e habilidades propostas pelos Parâmetros Curriculares Nacionais do Ensino Fundamental para a disciplina de Língua Portuguesa; A atuação do Professor como incentivador e aspectos sócio emocionais; O Planejamento Escolar: Importância; Requisitos Gerais; A Relação Objetivo-Conteúdo - Método; Gestão do currículo na escola; Avaliação da Aprendizagem; Funções da Avaliação; Princípios Básicos da Avaliação; Superação da Reprovação Escolar; Lei de Diretrizes e Bases da Educação Nacional Lei Nº 9.394/96, de 20/12/96; Do Ensino Fundamental; Da Educação de Jovens e Adultos; Da Educação Especial; A LDB e a Formação dos Profissionais da Educação. Temas contemporâneos: bullying, o papel da escola, a escolha da profissão. Teorias do currículo. Acesso, permanência com sucesso do aluno na escola. Gestão da aprendizagem. Planejamento e gestão educacional. Avaliação institucional, de desempenho e de aprendizagem. O Professor: formação e profissão. Administração Pública Brasileira: Conceitos e Legislação; Democracia, direito e políticas públicas; Liderança organizacional; Liderança educacional e gestão escolar; Liderança e gestão para a diversidade; Gestão do currículo na escola; Diretrizes curriculares do Ensino Fundamental;; Avaliações de desempenho acadêmico: Índice de desenvolvimento da educação (IDEB), Sistema de avaliação da Educação Básica (SAEB), Programa Internacional de avaliação de alunos (PISA), Avaliação de Projetos, programas e políticas educacionais; Proposta do novo Plano Nacional de Educação (PNE); Dados, indicadores sociais e educacionais; Financiamento da educação pública; Metodologias participativas e aprendizagem cooperativa; Protagonismo estudantil; A gestão escolar e as novas tecnologias; Escola, família e comunidade; Gestão de pessoas no contexto educacional; Gestão financeira e Patrimonial; Redes de aprendizagem em Gestão escolar; Plano Municipal de Educação; Orientações Curriculares Municipais da Educação Infantil; Função político-social da escola; Políticas educacionais, estaduais e municipais; Características chaves das escolas eficazes; Planejamento pedagógico; Coordenação do trabalho pedagógico: do projeto político pedagógico ao cotidiano da sala de aula; Legislações referentes ao currículo e às diretrizes para a Educação Básica (nacionais e municipais); A Educação e as novas tecnologias da informação e da comunicação; Saberes e práticas voltadas para o desenvolvimento de competências cognitivas, afetivas, sociais e culturais; O desenvolvimento da competência leitora e os saberes escolares das diversas áreas de conhecimento; Educação e diversidade: justiça social, inclusão e direitos humanos; A educação na escola inclusiva; Protagonismo na educação escolar."
+  },
+  {
+   "codigo": 16,
+   "nome": "Vice-Diretor de Unidade Escolar",
+   "nivel": "superior",
+   "vagas": 1,
+   "vagasTexto": "01 + 3 CR",
+   "salario": "R$ 5.373,98",
+   "carga": "200h mensais",
+   "taxa": "R$ 60,00",
+   "requisitos": [
+    "Licenciatura plena em pedagogia, com habilitação em Administração Escolar ou Pós-Graduação em Gestão Escolar e experiência docente de, no mínimo, 5 (cinco) anos.",
+    "Idade mínima de 18 anos na posse.",
+    "Aprovação em concurso público."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 21/02/2027, das 9h às 12h. 40 questões com 4 alternativas."
+    },
+    {
+     "nome": "Prova de títulos",
+     "carater": "classificatório",
+     "detalhe": "Até 10 pontos: especialização (1 cada, até 2), mestrado (3) e doutorado (5). Envio de 14 a 16/04/2027."
+    }
+   ],
+   "area": "educacao",
+   "profissoes": [
+    "gestao_escolar"
+   ],
+   "especificos": "Estatuto da Criança e do Adolescente; - Resolução CNE/CP nº 02/2017 – Institui e orienta a implantação da Base Nacional Comum Curricular, a ser respeitada obrigatoriamente ao longo das etapas e respectivas modalidades no âmbito da Educação Básica. Disponível em http://basenalcionalcomum.mec.gov.br/wp- - Nova BNCC (Base Nacional Comum Curricular homologada no dia 20/12/2017); - Plano Nacional de Educação: LEI Nº13.005, DE 25 DE JUNHO DE 2014; - Plano Municipal de Educação: Lei nº 5.707, de 11 de novembro de 2015; - Constituição da República Federativa do Brasil – Artigo 5º, Artigos 37 ao 41, 205 a 214 e 227 ao 229; - Lei Federal nº. 9394, de 20/12/1996 - Estabelece as Diretrizes e Bases da Educação Nacional; - Parecer CNE/CEB 17/2001, publicado DOU de 17/08/2001 - Diretrizes Nacionais para a Educação Especial na Educação Básica; - Resolução CNE/CEB nº. 02, de 11 de setembro de 2001 – Institui Diretrizes Nacionais para a Educação Especial na Educação Básica; - Resolução nº. 3 – CNE-CEB, de 03 de agosto de 2005 – Define normas nacionais para a ampliação do Ensino fundamental para nove anos de duração; - Resolução CNE/CEB nº 5, de 17 de dezembro de 2009 - Fixa as Diretrizes Curriculares Nacionais para a Educação Infantil; - Parecer CNE/CEB nº 11/2010, aprovado em 7 de julho de 2010 publicado no DOU 09/12/2010 - Diretrizes Curriculares Nacionais para o Ensino Fundamental de 9 (nove) anos; - Resolução CNE/CP nº 04/2010 – Define Diretrizes Curriculares Nacionais Gerais para a Educação Básica. Disponível em: http://portal.mec.gov.br/dmdocuments/rceb004 10.pdf."
+  },
+  {
+   "codigo": 17,
+   "nome": "Enfermeiro",
+   "nivel": "superior",
+   "vagas": 1,
+   "vagasTexto": "01 + 3 CR",
+   "salario": "R$ 4.452,53",
+   "carga": "40h semanais ou escala 12h/36h",
+   "taxa": "R$ 60,00",
+   "requisitos": [
+    "Ensino Superior Completo em Enfermagem e Registro junto ao COREN - Conselho Regional de Enfermagem.",
+    "Idade mínima de 18 anos na posse.",
+    "Aprovação em concurso público."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 21/02/2027, das 9h às 12h. 40 questões com 4 alternativas."
+    },
+    {
+     "nome": "Prova de títulos",
+     "carater": "classificatório",
+     "detalhe": "Até 10 pontos: especialização (1 cada, até 2), mestrado (3) e doutorado (5). Envio de 14 a 16/04/2027."
+    }
+   ],
+   "area": "saude_superior",
+   "profissoes": [
+    "enfermagem"
+   ],
+   "especificos": "Sistema Único de Saúde (SUS): princípios, diretrizes, estrutura e organização; participação e controle social; ações e programas do SUS; legislação básica do SUS. Constituição Federal 1988, Título VIII - artigos de 194 a 200. Lei Orgânica da Saúde - Lei n º 8.080/1990, Lei nº 8.142/1990 e Decreto Presidencial nº 7.508, de 28 de junho de 2011. Política Nacional de Humanização (PNH). Lei do exercício profissional. Atribuições da equipe de Enfermagem conforme a lei. Funções privativas do enfermeiro. Conduta profissional segundo a Lei e o Código de Ética. Biossegurança. A vigilância epidemiológica no contexto da Enfermagem. Precaução- padrão e precauções por forma de transmissão das doenças. Doenças infecciosas. Sistematização da Assistência de Enfermagem (SAE). Teorias e processo de enfermagem: taxonomias de diagnósticos de enfermagem. Programas de Saúde da Criança, Saúde da Mulher, Saúde do Adulto e Saúde do Idoso. Princípios da administração de medicamentos. Assistência de enfermagem a pacientes com alterações da função cardiovascular e circulatória; digestiva e gastrointestinal; metabólica e endócrina; renal e do trato urinário; tegumentar; neurológica; musculoesquelética. Política Nacional de Segurança do Paciente (PNSP) e protocolos de segurança do paciente; Intervenções de enfermagem aos pacientes em situações de urgências e emergências: psiquiátricas; suporte básico e avançado de vida; abordagem ao paciente politraumatizado; atendimento na parada cardiorrespiratória; Atendimento a múltiplas vítimas - pré-hospitalar (suporte avançado de vida); Assistência de Enfermagem a pacientes com lesões por queimaduras. Acidentes com animais peçonhentos - suporte básico de vida/ suporte avançado de vida. Assistência de Enfermagem ao paciente com trauma: torácico, trauma abdominal, trauma cranioencefálico, trauma raqui-medular, trauma músculo-esquelético, trauma térmico. Assistência de enfermagem ao paciente crítico (UTI) com distúrbios hidroeletrolíticos, ácido-básicos, insuficiência respiratória e ventilação mecânica; insuficiência renal e métodos dialíticos; insuficiência hepática. Assistência de Enfermagem em doenças infecciosas. Anatomia e fisiologia da mulher. Assistência de enfermagem à gestante, parturiente e puérpera. Assistência de enfermagem à mulher no climatério e menopausa. Assistência de Enfermagem no Pré-Natal de Baixo Risco. Métodos anticoncepcionais: classificação, indicações e contraindicações. Infecções Sexualmente Transmissíveis (IST). Urgências e Emergências Obstétricas. Abortamento, gravidez ectópica – Mecanismo do parto – Assistência ao parto normal – fases Clínicas do parto. Enfermagem em Neonatologia. Assistência de enfermagem ao recém-nascido: modelos de atenção ao recém-nascido. Cuidados do RN no parto e no nascimento. Indicadores de mortalidade infantil. Assistência de enfermagem à criança sadia: crescimento, desenvolvimento, aleitamento materno, alimentação; Assistência de enfermagem a crianças com doenças respiratórias, diarreia e desnutrição. Doenças prevalentes na infância e na adolescência. Programa Nacional de Imunização. Centro Cirúrgico e Central de material. Gerenciamento dos resíduos de serviços de saúde. Métodos de esterilização. Assistência de enfermagem perioperatória. Período pré-operatório. Período intra-operatório. Período pós-operatório e complicações. Assistência de enfermagem ao adulto com transtorno mental. unidades de atenção à saúde mental: ambulatório de saúde mental, centro de atenção psicossocial e hospital psiquiátrico; instrumentos de intervenção de enfermagem em saúde mental: relacionamento interpessoal, comunicação terapêutica. Projeto Terapêutico Singular. Legislação SUS: Constituição da República Federativa do Brasil - Título VIII – Da ordem social – Capítulo I e II – Seção I e II. Lei Federal n.º 8.080/1990 - Dispõe sobre as condições para a promoção, proteção e recuperação da saúde, a organização e o funcionamento dos serviços correspondentes e dá outras providências. Sistema único de Saúde (SUS): princípios, diretrizes, organização e legislação básica. Lei Federal n.º 8142/1990 - Dispõe sobre a participação da comunidade na gestão do Sistema Único de Saúde (SUS) e sobre as transferências intergovernamentais de recursos financeiros na área da saúde e dá outras providências. Decreto 7.508 de 28 de junho de 2011. Decreto Federal n.º 1232/1994 - Dispõe sobre as condições e a forma de repasse regular e automático de recursos do Fundo Nacional de Saúde para os fundos de saúde estaduais, municipais e do Distrito Federal, e dá outras providências. Portaria GM/MS 399/2006 – Divulga o Pacto pela Saúde - Consolidação do SUS e aprova as Diretrizes Operacionais do Referido Pacto. Pacto pela Saúde 2006 e seus três componentes: Pacto pela Vida, Pacto em Defesa do SUS e Pacto de Gestão do SUS. Portaria GM/MS n.º 699/2006 - Regulamenta as Diretrizes Operacionais dos Pactos Pela Vida e de Gestão. Portaria GM/MS n.º 372/2007 - Altera a Portaria 699/GM, que Regulamenta as Diretrizes dos Pactos pela Vida e de Gestão; Portaria GM/MS n.º 3916/1998 - Aprova a Política Nacional de Medicamentos. Política Nacional de Humanização - Humaniza-SUS: princípios norteadores, estratégias, diretrizes gerais, parâmetros para acompanhamento da implementação, visita aberta e direito a acompanhante. Doenças e Agravos de Notificação Compulsória. Determinantes sociais da saúde no Brasil: produção social da saúde e da doença, transição demográfica, transição epidemiológica, condições de vida e perfil de morbimortalidade. Política Nacional de Promoção da Saúde: objetivos, diretrizes, estratégias, responsabilidades das esferas de gestão, promoção da saúde e determinantes sociais, práticas educativas no SUS e empoderamento para promoção da saúde e ações específicas. Princípios da Atenção primária em Saúde. Controle Social: Carta dos direitos e deveres dos usuários da saúde. Biblioteca Virtual em Saúde (BVS): histórico, definição, objetivos, modelos de documentos, materiais educacionais e interfaces de pesquisa."
+  },
+  {
+   "codigo": 18,
+   "nome": "Fonoaudiólogo",
+   "nivel": "superior",
+   "vagas": 1,
+   "vagasTexto": "01 + 3 CR",
+   "salario": "R$ 4.452,53",
+   "carga": "30h semanais",
+   "taxa": "R$ 60,00",
+   "requisitos": [
+    "Ensino Superior Completo em Fonoaudiologia e registro no CRFa.",
+    "Idade mínima de 18 anos na posse.",
+    "Aprovação em concurso público."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 21/02/2027, das 9h às 12h. 40 questões com 4 alternativas."
+    },
+    {
+     "nome": "Prova de títulos",
+     "carater": "classificatório",
+     "detalhe": "Até 10 pontos: especialização (1 cada, até 2), mestrado (3) e doutorado (5). Envio de 14 a 16/04/2027."
+    }
+   ],
+   "area": "saude_superior",
+   "profissoes": [
+    "fonoaudiologia"
+   ],
+   "especificos": "Anatomofisiologia da audição , Desenvolvimento da Audição, Avaliação e Treinamento do Processamento Auditivo Central, Diagnóstico Audiológico, Prótese Auditiva, Implante Coclear, Otoneurologia, Reabilitação Vestibular, Anatomofisiologia da fonação e sistema estomatognático, Noções Básicas de neurologia, Desenvolvimento da Linguagem infantil, Transtornos do Desenvolvimento da Linguagem (TDL), Prevenção dos distúrbios da comunicação humana, Distúrbios e alterações da linguagem oral e escrita, fala, voz, audição, fluência e deglutição, Avaliação, classificação e tratamento dos distúrbios da voz, fluência, audição, transtornos da motricidade oral e linguagem, Atuação fonoaudiológica na saúde materno‐infantil, Transtornos da Comunicação associados a lesões neurológicas, Atuação fonoaudiológica no ambiente hospitalar. Legislação SUS: Constituição da República Federativa do Brasil - Título VIII – Da ordem social – Capítulo I e II – Seção I e II. Lei Federal n.º 8.080/1990 - Dispõe sobre as condições para a promoção, proteção e recuperação da saúde, a organização e o funcionamento dos serviços correspondentes e dá outras providências. Sistema único de Saúde (SUS): princípios, diretrizes, organização e legislação básica. Lei Federal n.º 8142/1990 - Dispõe sobre a participação da comunidade na gestão do Sistema Único de Saúde (SUS) e sobre as transferências intergovernamentais de recursos financeiros na área da saúde e dá outras providências. Decreto 7.508 de 28 de junho de 2011. Decreto Federal n.º 1232/1994 - Dispõe sobre as condições e a forma de repasse regular e automático de recursos do Fundo Nacional de Saúde para os fundos de saúde estaduais, municipais e do Distrito Federal, e dá outras providências. Portaria GM/MS 399/2006 – Divulga o Pacto pela Saúde - Consolidação do SUS e aprova as Diretrizes Operacionais do Referido Pacto. Pacto pela Saúde 2006 e seus três componentes: Pacto pela Vida, Pacto em Defesa do SUS e Pacto de Gestão do SUS. Portaria GM/MS n.º 699/2006 - Regulamenta as Diretrizes Operacionais dos Pactos Pela Vida e de Gestão. Portaria GM/MS n.º 372/2007 - Altera a Portaria 699/GM, que Regulamenta as Diretrizes dos Pactos pela Vida e de Gestão; Portaria GM/MS n.º 3916/1998 - Aprova a Política Nacional de Medicamentos. Política Nacional de Humanização - Humaniza-SUS: princípios norteadores, estratégias, diretrizes gerais, parâmetros para acompanhamento da implementação, visita aberta e direito a acompanhante. Doenças e Agravos de Notificação Compulsória. Determinantes sociais da saúde no Brasil: produção social da saúde e da doença, transição demográfica, transição epidemiológica, condições de vida e perfil de morbimortalidade. Política Nacional de Promoção da Saúde: objetivos, diretrizes, estratégias, responsabilidades das esferas de gestão, promoção da saúde e determinantes sociais, práticas educativas no SUS e empoderamento para promoção da saúde e ações específicas. Princípios da Atenção primária em Saúde. Controle Social: Carta dos direitos e deveres dos usuários da saúde. Biblioteca Virtual em Saúde (BVS): histórico, definição, objetivos, modelos de documentos, materiais educacionais e interfaces de pesquisa."
+  },
+  {
+   "codigo": 19,
+   "nome": "Arquiteto e Urbanista",
+   "nivel": "superior",
+   "vagas": 1,
+   "vagasTexto": "01 + 3 CR",
+   "salario": "R$ 4.452,53",
+   "carga": "30h semanais",
+   "taxa": "R$ 60,00",
+   "requisitos": [
+    "Ensino Superior Completo em Arquitetura e Urbanismo e possuir registro profissional ativo perante o Conselho de Arquitetura e Urbanismo – CAU.",
+    "Idade mínima de 18 anos na posse.",
+    "Aprovação em concurso público."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 21/02/2027, das 9h às 12h. 40 questões com 4 alternativas."
+    },
+    {
+     "nome": "Prova de títulos",
+     "carater": "classificatório",
+     "detalhe": "Até 10 pontos: especialização (1 cada, até 2), mestrado (3) e doutorado (5). Envio de 14 a 16/04/2027."
+    }
+   ],
+   "area": "administrativo",
+   "profissoes": [
+    "arquitetura"
+   ],
+   "especificos": "História da Arquitetura. Lei Federal nº 10.257, de 10 de julho de 2001. Noções de topografia. Levantamento arquitetônico e urbanístico. Locação de obras. Dados geoclimáticos e ambientais. Legislação arquitetônica e urbanística Federal, Estadual e Municipal. Instalações de obras e construções auxiliares. Materiais de Construção Civil: Comportamento mecânico e propriedades físicas dos materiais. Metais e ligas. Materiais e produtos cerâmicos. Vidros. Tintas e vernizes. Polímeros. Madeiras e derivados. Aglomerantes. Pedras naturais. Agregados. Argamassas. Concretos hidráulicos: dosagem, aditivos, produção, transporte, aplicação, cura e controle tecnológico. Construção Civil: Instalação das obras e construções auxiliares. Fundações: blocos, sapatas isoladas, sapatas “corridas”, tubulões e estacas. Construções em madeira. Construções em aço. Construções em concreto armado: fôrmas, cimbres, preparo das armações, lançamento do concreto, cura, desmonte de formas. Construções em alvenaria. Telhados. Escadas. Esquadrias. Pintura. Quantificações, orçamentos, cronogramas e controle. Instalações Hidráulicas e Sanitárias: Instalações hidráulicas: componentes e materiais das instalações. Instalações prediais de água fria, de água quente, proteção e combate a incêndio e estações prediais de recalque. Instalações sanitárias: esgoto, ventilação, águas pluviais. Teoria das Estruturas e Resistência dos Materiais: Estática das Estruturas: sistemas de forças, equilíbrio, graus de liberdade, apoios, estaticidade e estabilidade, cargas, esforços simples, vigas engastadas, vigas simplesmente apoiadas, vigas simplesmente apoiadas com balanços, vigas inclinadas, pórticos simples, treliças isostáticas. Resistência dos Materiais: tensão normal, tensão de cisalhamento, tensão em um plano oblíquo, deformação linear, deformação linear específica, diagrama tensão deformação, Lei de Hooke. Comportamento elástico e comportamento plástico dos materiais usuais, deformações e tensões em barras tracionadas e em barras comprimidas, torção em barra cilíndrica, flexão pura, flexão simples, flexão composta normal, deslocamentos em vigas, flambagem. Elementos de Sistemas Estruturais: Estruturas de Madeira: propriedades das madeiras, caracterização das propriedades das madeiras, dimensionamento de elementos comprimidos, dimensionamento de elementos tracionados, dimensionamento de vigas, ligações dos elementos estruturais. Estruturas de Concreto Armado: propriedades do concreto, aços para concreto, ação conjunta do aço e do concreto, aderência, ancoragens, dimensionamento de peças no estado limite último solicitações normais e tangenciais, detalhamento de vigas, pilares e lajes. Estruturas de Aço: produtos siderúrgicos destinados à construção. Noções de instalação elétrica. Serviços preliminares. Canteiro de obras. Marcação de obras. Movimentos de terra. Escoramentos. Fases e etapas de desenvolvimento do projeto de arquitetura. Análise e escolha do sítio. Adequação do edifício às características geoclimáticas do sítio e do entorno urbano. Sistemas construtivos. Especificação de materiais e acabamentos. Sistemas prediais de redes. Acessibilidade para portadores de deficiências físicas. Projeto urbanístico: desenho urbano; morfologia urbana: análise visual; redes de infraestrutura urbana: circulação viária, espaços livres e percursos de pedestres; renovação e preservação urbana. Meio ambiente. Projeto paisagístico: arborização urbana, equipamentos e mobiliário urbanos. Projetos de reforma, revitalização e restauração de edifícios. Fiscalização e gerenciamento: acompanhamento, coordenação e supervisão de obras. Aceitação dos serviços. Administração de contratos de execução de projetos e obras. Caderno de encargos. Atividades e serviços adicionais: estimativas de custos. Orçamentos. laudos e pareceres técnicos. Noções de computação gráfica: AutoCAD. Ética profissional."
+  },
+  {
+   "codigo": 20,
+   "nome": "Engenheiro Civil",
+   "nivel": "superior",
+   "vagas": 1,
+   "vagasTexto": "01 + 3 CR",
+   "salario": "R$ 4.452,53",
+   "carga": "30h semanais",
+   "taxa": "R$ 60,00",
+   "requisitos": [
+    "Ensino Superior Completo em Engenharia Civil e Registro no Conselho Regional de Engenharia, Arquitetura e Agronomia – CREA.",
+    "Idade mínima de 18 anos na posse.",
+    "Aprovação em concurso público."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 21/02/2027, das 9h às 12h. 40 questões com 4 alternativas."
+    },
+    {
+     "nome": "Prova de títulos",
+     "carater": "classificatório",
+     "detalhe": "Até 10 pontos: especialização (1 cada, até 2), mestrado (3) e doutorado (5). Envio de 14 a 16/04/2027."
+    }
+   ],
+   "area": "administrativo",
+   "profissoes": [
+    "engenharia_civil"
+   ],
+   "especificos": "Estruturas: resolução de estruturas isostáticas e hiperestáticas (reações de apoio, esforços, linhas de estado e de influência). Dimensionamento e verificação de estabilidade de peças de madeira, metálicas e de concreto armado e protendido. Pontes. Resistência dos materiais. Fundações e Obras de Terra: propriedades e classificação dos solos, movimentos de água no solo, distribuição de pressões no solo, empuxos de terra, exploração do subsolo, sondagem. Barragens de terra. Fundações superficiais e profundas (estudos de viabilidade e dimensionamento). Hidráulica, Hidrologia e Saneamento Básico: escoamento em condutos forçados e com superfície livre (canais), dimensionamento. Máquinas hidráulicas, bombas e turbinas. Ciclo hidrológico, recursos hídricos superficiais e subterrâneos, hidrogramas, vazões de enchente. Captação, tratamento e abastecimento de água, redes de esgotos, tratamentos de esgotos, tratamentos de águas residuárias, instalações prediais, sistemas de drenagem pluvial, limpeza urbana. Materiais de Construção, Tecnologia das Construções e Planejamento e Controle de Obras: madeira, materiais cerâmicos e vidros, metais e produtos siderúrgicos, asfaltos e alcatrões, aglomerantes e cimento, agregados, tecnologia do concreto e controle tecnológico, ensaios. Construção de edifícios, processos construtivos, preparo do terreno, instalação do canteiro de obras, locação da obra, execução de escavações e fundações, formas, concretagem, alvenaria, esquadrias, revestimentos, pavimentações, coberturas, impermeabilizações, instalações, pintura e limpeza da obra. Licitação, edital, projeto, especificações, contratos, planejamento, análise do projeto, levantamento de quantidades, plano de trabalho, levantamento de recursos, orçamento, composição de custos, cronogramas, diagramas de GANTT, PERT/CPM e NEOPERT, curva S, Código de Obras. Estradas e Transportes: estudo e planejamento de transportes, operação, custos e técnicas de integração modal, Normas Técnicas (rodovias e ferrovias), fases do projeto, escolha do traçado, projeto geométrico, topografia, desapropriação, terraplanagem, drenagem, pavimentação, obras complementares, sinalização."
+  },
+  {
+   "codigo": 21,
+   "nome": "Cirurgião-Dentista",
+   "nivel": "superior",
+   "vagas": 1,
+   "vagasTexto": "01 + 3 CR",
+   "salario": "R$ 4.452,53",
+   "carga": "20h semanais",
+   "taxa": "R$ 60,00",
+   "requisitos": [
+    "Ensino Superior Completo em Odontologia e Registro junto ao CRO – Conselho Regional de Odontologia.",
+    "Idade mínima de 18 anos na posse.",
+    "Aprovação em concurso público."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 21/02/2027, das 9h às 12h. 40 questões com 4 alternativas."
+    },
+    {
+     "nome": "Prova de títulos",
+     "carater": "classificatório",
+     "detalhe": "Até 10 pontos: especialização (1 cada, até 2), mestrado (3) e doutorado (5). Envio de 14 a 16/04/2027."
+    }
+   ],
+   "area": "saude_superior",
+   "profissoes": [
+    "odontologia"
+   ],
+   "especificos": "Diretrizes e bases da implantação do SUS. Organização da Atenção Básica no Sistema Único de Saúde. Leis 8080/90 e 8142/90. Decreto Federal nº 7.508, de 28/06/2011. Doenças de Notificação Compulsória. Indicadores do nível de saúde da população. Saúde Pública: índices, sistema de atendimento; Semiologia em Saúde Bucal: exame clínico, anamnese, exames complementares e diagnóstico das afecções da boca; AIDS: consequências na cavidade oral; Procedimentos básicos de dentística operatória e restauradora: técnica e tipos de preparo, materiais dentários; Oclusão; Prevenção: higiene dental, selantes, técnica invasiva e aplicação de flúor (tópico e sistêmico); Farmacologia: anestésicos, anti-inflamatórios e antibioticoterapia; Periodontia: tipo e classificação das doenças, raspagem e procedimentos básicos; Pediatria: tipos de preparo, material forrador e restaurador, traumatologia; Cirurgia, Pronto atendimento: urgência e emergência; Endodontia: diagnóstico e tratamento das lesões endodônticas; Métodos de desinfecção e esterilização; Noções de biossegurança em odontologia. Código de Ética. Legislação SUS: Constituição da República Federativa do Brasil - Título VIII – Da ordem social – Capítulo I e II – Seção I e II. Lei Federal n.º 8.080/1990 - Dispõe sobre as condições para a promoção, proteção e recuperação da saúde, a organização e o funcionamento dos serviços correspondentes e dá outras providências. Sistema único de Saúde (SUS): princípios, diretrizes, organização e legislação básica. Lei Federal n.º 8142/1990 - Dispõe sobre a participação da comunidade na gestão do Sistema Único de Saúde (SUS) e sobre as transferências intergovernamentais de recursos financeiros na área da saúde e dá outras providências. Decreto 7.508 de 28 de junho de 2011. Decreto Federal n.º 1232/1994 - Dispõe sobre as condições e a forma de repasse regular e automático de recursos do Fundo Nacional de Saúde para os fundos de saúde estaduais, municipais e do Distrito Federal, e dá outras providências. Portaria GM/MS 399/2006 – Divulga o Pacto pela Saúde - Consolidação do SUS e aprova as Diretrizes Operacionais do Referido Pacto. Pacto pela Saúde 2006 e seus três componentes: Pacto pela Vida, Pacto em Defesa do SUS e Pacto de Gestão do SUS. Portaria GM/MS n.º 699/2006 - Regulamenta as Diretrizes Operacionais dos Pactos Pela Vida e de Gestão. Portaria GM/MS n.º 372/2007 - Altera a Portaria 699/GM, que Regulamenta as Diretrizes dos Pactos pela Vida e de Gestão; Portaria GM/MS n.º 3916/1998 - Aprova a Política Nacional de Medicamentos. Política Nacional de Humanização - Humaniza-SUS: princípios norteadores, estratégias, diretrizes gerais, parâmetros para acompanhamento da implementação, visita aberta e direito a acompanhante. Doenças e Agravos de Notificação Compulsória. Determinantes sociais da saúde no Brasil: produção social da saúde e da doença, transição demográfica, transição epidemiológica, condições de vida e perfil de morbimortalidade. Política Nacional de Promoção da Saúde: objetivos, diretrizes, estratégias, responsabilidades das esferas de gestão, promoção da saúde e determinantes sociais, práticas educativas no SUS e empoderamento para promoção da saúde e ações específicas. Princípios da Atenção primária em Saúde. Controle Social: Carta dos direitos e deveres dos usuários da saúde. Biblioteca Virtual em Saúde (BVS): histórico, definição, objetivos, modelos de documentos, materiais educacionais e interfaces de pesquisa."
+  },
+  {
+   "codigo": 22,
+   "nome": "Fisioterapeuta",
+   "nivel": "superior",
+   "vagas": null,
+   "vagasTexto": "CR",
+   "salario": "R$ 4.452,53",
+   "carga": "30h semanais",
+   "taxa": "R$ 60,00",
+   "requisitos": [
+    "Ensino Superior Completo em Fisioterapia e Registro no Conselho Regional de Fisioterapia – CREFITO.",
+    "Idade mínima de 18 anos na posse.",
+    "Aprovação em concurso público."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 21/02/2027, das 9h às 12h. 40 questões com 4 alternativas."
+    },
+    {
+     "nome": "Prova de títulos",
+     "carater": "classificatório",
+     "detalhe": "Até 10 pontos: especialização (1 cada, até 2), mestrado (3) e doutorado (5). Envio de 14 a 16/04/2027."
+    }
+   ],
+   "area": "saude_superior",
+   "profissoes": [
+    "fisioterapia"
+   ],
+   "especificos": "Sinais vitais. Avaliação musculoesquelética. Avaliação sensorial. Avaliação da coordenação. Avaliação da função motora. Eletromiografia e testes de velocidade de condução nervosa. Análise da marcha. Avaliação funcional. Pré-deambulação e treino de marcha. Disfunção pulmonar crônica. Doença cardíaca. Acidente vascular encefálico. Doença vascular periférica e tratamento de feridas. Avaliação e tratamento após amputação de membro inferior. Avaliação e controle de próteses. Avaliação e controle de órteses. Artrite. Esclerose múltipla. Doença de Parkinson. Traumatismo cranioencefálico. Reabilitação vestibular. Queimaduras. Lesão medular traumática. Dor crônica. Biofeedback. Semiologia respiratória. Produção de muco. Macroscopia e viscosimetria do muco brônquico. Tosse. Úlceras de pressão. Atelectasia. Diagnóstico por imagem. Endoscopia das vias respiratórias. Monitorização com oximetria de pulso e capnografia. Terapia com PEEP. Expansão e reexpansão pulmonar. Recrutamento alveolar. Fisioterapia na saúde do trabalhador: conceito de ergonomia, doenças ocupacionais relacionadas ao trabalho, práticas preventivas no ambiente de trabalho. Legislação SUS: Constituição da República Federativa do Brasil - Título VIII – Da ordem social – Capítulo I e II – Seção I e II. Lei Federal n.º 8.080/1990 - Dispõe sobre as condições para a promoção, proteção e recuperação da saúde, a organização e o funcionamento dos serviços correspondentes e dá outras providências. Sistema único de Saúde (SUS): princípios, diretrizes, organização e legislação básica. Lei Federal n.º 8142/1990 - Dispõe sobre a participação da comunidade na gestão do Sistema Único de Saúde (SUS) e sobre as transferências intergovernamentais de recursos financeiros na área da saúde e dá outras providências. Decreto 7.508 de 28 de junho de 2011. Decreto Federal n.º 1232/1994 - Dispõe sobre as condições e a forma de repasse regular e automático de recursos do Fundo Nacional de Saúde para os fundos de saúde estaduais, municipais e do Distrito Federal, e dá outras providências. Portaria GM/MS 399/2006 – Divulga o Pacto pela Saúde - Consolidação do SUS e aprova as Diretrizes Operacionais do Referido Pacto. Pacto pela Saúde 2006 e seus três componentes: Pacto pela Vida, Pacto em Defesa do SUS e Pacto de Gestão do SUS. Portaria GM/MS n.º 699/2006 - Regulamenta as Diretrizes Operacionais dos Pactos Pela Vida e de Gestão. Portaria GM/MS n.º 372/2007 - Altera a Portaria 699/GM, que Regulamenta as Diretrizes dos Pactos pela Vida e de Gestão; Portaria GM/MS n.º 3916/1998 - Aprova a Política Nacional de Medicamentos. Política Nacional de Humanização - Humaniza-SUS: princípios norteadores, estratégias, diretrizes gerais, parâmetros para acompanhamento da implementação, visita aberta e direito a acompanhante. Doenças e Agravos de Notificação Compulsória. Determinantes sociais da saúde no Brasil: produção social da saúde e da doença, transição demográfica, transição epidemiológica, condições de vida e perfil de morbimortalidade. Política Nacional de Promoção da Saúde: objetivos, diretrizes, estratégias, responsabilidades das esferas de gestão, promoção da saúde e determinantes sociais, práticas educativas no SUS e empoderamento para promoção da saúde e ações específicas. Princípios da Atenção primária em Saúde. Controle Social: Carta dos direitos e deveres dos usuários da saúde. Biblioteca Virtual em Saúde (BVS): histórico, definição, objetivos, modelos de documentos, materiais educacionais e interfaces de pesquisa."
+  },
+  {
+   "codigo": 23,
+   "nome": "Tesoureiro",
+   "nivel": "superior",
+   "vagas": 1,
+   "vagasTexto": "01 + 3 CR",
+   "salario": "R$ 2.371,06",
+   "carga": "40h semanais",
+   "taxa": "R$ 60,00",
+   "requisitos": [
+    "Ensino Superior completo em Ciências Contábeis, Administração ou Economia. Conhecimentos de contabilidade aplicada ao setor público, legislação orçamentária e financeira e normas da Administração Pública.",
+    "Idade mínima de 18 anos na posse.",
+    "Aprovação em concurso público."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 21/02/2027, das 9h às 12h. 40 questões com 4 alternativas."
+    },
+    {
+     "nome": "Prova de títulos",
+     "carater": "classificatório",
+     "detalhe": "Até 10 pontos: especialização (1 cada, até 2), mestrado (3) e doutorado (5). Envio de 14 a 16/04/2027."
+    }
+   ],
+   "area": "administrativo",
+   "profissoes": [
+    "contabilidade"
+   ],
+   "especificos": "Lançamento; Receitas; Despesas; Tributos; Tipos de arquivo, Tipos de documentos, Arquivo morto e corrente, Materiais utilizados para o armazenamento, Cadastro, Planos de classificação, Processo, Arquivo eletrônico, Arquivo permanente; Noções sobre Sistemas Operacionais (Windows e Linux); Conhecimentos de Teclado; Conhecimentos sobre: Word, Excel e Power Point; Internet; Uso do correio eletrônico (Outlook)."
+  },
+  {
+   "codigo": 24,
+   "nome": "Contador",
+   "nivel": "superior",
+   "vagas": null,
+   "vagasTexto": "CR",
+   "salario": "R$ 4.452,53",
+   "carga": "40h semanais",
+   "taxa": "R$ 60,00",
+   "requisitos": [
+    "Ensino Superior completo em Ciências Contábeis e Registro ativo no Conselho Regional de Contabilidade – CRC.",
+    "Idade mínima de 18 anos na posse.",
+    "Aprovação em concurso público."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 21/02/2027, das 9h às 12h. 40 questões com 4 alternativas."
+    },
+    {
+     "nome": "Prova de títulos",
+     "carater": "classificatório",
+     "detalhe": "Até 10 pontos: especialização (1 cada, até 2), mestrado (3) e doutorado (5). Envio de 14 a 16/04/2027."
+    }
+   ],
+   "area": "administrativo",
+   "profissoes": [
+    "contabilidade"
+   ],
+   "especificos": "Patrimônio: Conceito, bens, direitos e obrigações, patrimônio líquido. Conta: determinação dos débitos e dos créditos, contas correntes. Escrituração: livros obrigatórios, métodos de escrituração, partidas dobradas. Fórmulas de lançamentos. Elaboração das demonstrações financeiras exigidas pela Lei nº 6.404/76, suas alterações e legislação complementar: conceito, obrigatoriedade, conteúdo, forma de apresentação, elaboração e critérios de contabilização. Levantamento de balancetes periódicos. Análise das demonstrações financeiras: índices de liquidez, endividamento, rotação de estoques. CONTABILIDADE PÚBLICA: Conceituação, objeto e campo de aplicação. Composição do patrimônio público. Variações patrimoniais do setor público: qualitativas, quantitativas. Receita e despesa sob o enfoque patrimonial. Mensuração de ativos. Ativo imobilizado. Ativo Intangível. Reavaliação e redução ao valor recuperável. Depreciação, amortização e exaustão. Mensuração de 39 passivos. Provisões. Passivos contingentes. Despesa Pública: conceito, estágios e classificações. Receita Pública: conceito, estágios e classificações. Execução orçamentária e financeira. Regime Contábil. Lei Federal nº 4.320, de 17/03/64 (Normas Gerais de Direito Financeiro para Elaboração e Controle dos Orçamentos e Balanços da União, Estados e Municípios). Manual de Contabilidade Aplicada ao Setor Público (MCASP) – edição atualizada."
+  },
+  {
+   "codigo": 25,
+   "nome": "Fiscal de Obras e Posturas",
+   "nivel": "medio",
+   "vagas": null,
+   "vagasTexto": "CR",
+   "salario": "R$ 2.117,56",
+   "carga": "40h semanais",
+   "taxa": "R$ 40,00",
+   "requisitos": [
+    "Ensino médio completo e Carteira Nacional de Habilitação Categoria A e B/C/D/E.",
+    "Idade mínima de 18 anos na posse.",
+    "Aprovação em concurso público."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 21/02/2027, das 15h às 18h. 40 questões com 4 alternativas."
+    }
+   ],
+   "area": "administrativo",
+   "profissoes": [
+    "fiscal_obras"
+   ],
+   "especificos": "Noções sobre Administração Pública: Princípio da legalidade, publicidade, moralidade, impessoalidade, isonomia, razoabilidade, proporcionalidade, segurança jurídica, autotutela, eficiência. Legislação ambiental e urbanística; Normas técnicas; Gestão urbana e instrumentos de gestão (Plano Diretor; Lei de Uso e Ocupação do Solo; Código de Posturas; Código de Obras; Lei de Parcelamento do Solo; Normas para Construção de Edificações Residenciais Multifamiliares e suas alterações); Vistoria e elaboração de relatórios e pareceres; Controle e fiscalização de obras, aplicando as sanções fiscais previstas na legislação vigentes; Fiscalização de loteamentos, calçamentos e logradouros públicos; Fiscalização da indústria, comércio e prestadores de serviços de uma forma preventiva e corretiva; Fiscalização de calçadas e muros, para atender quando obstrução não legal, dentro da legislação vigente; Conhecimentos básicos de informática: Sistema Operacional Microsoft Windows; Microsoft Office: Editor de textos Word e Planilha Excel; Internet e ferramentas Microsoft Office; Desempenhar tarefas combatíveis com a função; Demais conhecimentos compatíveis com as atribuições do emprego. Ética profissional."
+  },
+  {
+   "codigo": 301,
+   "nome": "Agente Comunitário de Saúde",
+   "nivel": "medio",
+   "vagas": 2,
+   "vagasTexto": "02 + 6 CR (Bairro Iperó: 1 + 3 CR; Bairro Nova Capela: 1 + 3 CR)",
+   "salario": "R$ 3.242,00",
+   "carga": "40h semanais",
+   "taxa": "R$ 40,00",
+   "requisitos": [
+    "Ensino médio completo.",
+    "Residir na área da comunidade em que for atuar (Bairro Iperó ou Bairro Nova Capela) desde a data da publicação do edital.",
+    "Curso introdutório de formação inicial e continuada de 40 horas, concluído com aproveitamento (gratuito no AVASUS).",
+    "Idade mínima de 18 anos na posse.",
+    "Aprovação em concurso público."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 21/02/2027, das 15h às 18h. 40 questões com 4 alternativas."
+    },
+    {
+     "nome": "Verificação de endereço",
+     "carater": "eliminatório",
+     "detalhe": "Envio eletrônico do comprovante de residência, conforme convocação a partir de 24/03/2027."
+    }
+   ],
+   "area": "saude_medio",
+   "profissoes": [
+    "acs"
+   ],
+   "especificos": "Biologia e hábitos do vetor (Aedes Aegypti). Doença: definição, agente causador, sinais e sintomas, modo de transmissão, períodos de incubação e transmissibilidade, diagnóstico e tratamento. Atividades Educativas: segurança no trabalho - prevenção de acidentes. Biologia e hábitos do vetor (Lutzomyalongipalpis - Mosquito Palha). Doença (no homem e no cão): definição, agente causador, modo de transmissão, períodos de incubação e de transmissibilidade, diagnóstico e tratamento. Reservatórios. Medidas Preventivas. Conceito de vigilância sanitária, epidemiologia, biologia, mecanismo de transmissão, patologia, medidas preventivas e controle de zoonoses - dengue, zika vírus, chikungunya, febre amarela, teníase, cisticercose, leptospirose, raiva, toxoplasmose, leishmaniose, (visceral e cutânea), febre tifoide, difteria, cólera, febre maculosa, hantaviroses, doença de chagas, malária, controle de roedores, reservatórios e animais peçonhentos. Padrões de potabilidade de água para consumo humano, sistema público de abastecimento de água, inspeções para sistema de abastecimentos de água. Noções gerais de saúde pública. Noções sobre a transmissão de doenças e respectivo tratamento. Políticas de saúde. Diretrizes e bases da implantação do SUS. Constituição da República Federativa do Brasil - dispositivos relacionados à Saúde. Organização da atenção básica no Sistema Único de Saúde. Portaria de Consolidação n.º 6, de 28 de setembro de 2017. Diretrizes nacionais para prevenção e controle de epidemias de dengue. Tratamento adequado do lixo, reciclagem do lixo, classificação do lixo. Poluição ambiental e Desmatamento. Decreto n.º 9.013, de 29 de março de 2017. Regulamenta a Lei n.º 1.283, de 18 de dezembro de 1950, e a Lei n.º 7.889, de 23 de novembro de 1989, que dispõem sobre a inspeção industrial e sanitária de produtos de origem animal. Portaria n.º 2.436, de 21 de setembro de 2017. Aprova a Política Nacional de Atenção Básica, estabelecendo a revisão de diretrizes para a organização da Atenção Básica, no âmbito do Sistema Único de Saúde (SUS). Cadastramento familiar e territorial: finalidade e instrumentos, interpretação demográfica, conceito de territorialização, micro-área, área de abrangência, visita domiciliar. Política Nacional de Humanização (PNH). Vigilância em Saúde – epidemiológica, sanitária, ambiental e do trabalhador. Conceitos básicos: endemia, epidemia, pandemia, hospedeiro, reservatório, vetor de doença. Doenças de Notificação Compulsória no Estado. Doenças: verminoses, tracoma, hanseníase, diarreia, tuberculose, hantavirose, leishmaniose, raiva, toxoplasmose, leptospirose, esquistossomose, doença de chagas: definições, agente etiológico, reservatório/vetor/hospedeiro, sinais e sintomas, modos de transmissão, períodos de incubação e transmissibilidade, diagnóstico e tratamento, medidas de prevenção e controle. Animais peçonhentos: medidas de controle para escorpionismo e ofidismo.",
+   "prova": "acs"
+  }
+ ],
+ "comuns": {
+  "fundamental": {
+   "Língua Portuguesa": "Compreensão e interpretação de textos. Tipos e gêneros textuais. Frase e oração. Língua padrão: ortografia, acentuação gráfica, pontuação, classes de palavras, concordância nominal e verbal, regência verbal e nominal, sintaxe de colocação. Produção Textual. Formação de palavras. Palavras primitivas e derivadas. Variação linguística.",
+   "Matemática e Raciocínio Lógico": "Raciocínio lógico matemático. Conjuntos. Sistema de numeração decimal. Números racionais. Medida de tempo. Operações Fundamentais: adição, subtração, multiplicação e divisão. Resolução de Problemas. Regra de três simples e porcentagem."
+  },
+  "medio": {
+   "Língua Portuguesa": "Compreensão e interpretação de textos: situação comunicativa, pressuposição, inferência, ambiguidade, ironia, figurativização, polissemia, intertextualidade, linguagem não-verbal. Tipos e gêneros textuais: narrativo, descritivo, expositivo, argumentativo, instrucional, propaganda, editorial, cartaz, anúncio, artigo de opinião, artigo de divulgação científica, ofício, carta e outros. Estrutura textual: progressão temática, parágrafo, frase, oração, período, enunciado, pontuação, coesão e coerência. Variedade linguística, formalidade e informalidade, formas de tratamento, propriedade lexical, adequação comunicativa. Norma culta: ortografia, acentuação, emprego do sinal indicativo de crase. Pontuação. Formação de palavras, prefixo, sufixo, classes de palavras, regência, concordância nominal e verbal, flexão verbal e nominal, sintaxe de colocação. Produção textual. Semântica: sentido e emprego dos vocábulos; campos semânticos. Emprego de tempos e modos dos verbos em português. Fonologia: conceitos básicos, classificação dos fonemas, sílabas, encontros vocálicos, encontros consonantais, dígrafos, divisão silábica. Morfologia: reconhecimento, emprego e sentido das classes gramaticais. Termos da oração. Processos de coordenação e subordinação. Transitividade e regência de nomes e verbos. Padrões gerais de colocação pronominal no português. Estilística: figuras de linguagem. Reescrita de frases: substituição, deslocamento, paralelismo. Norma culta.",
+   "Noções de Informática": "Noções de Sistema Operacional: fundamentos e operação, organização e gerenciamento de informações, arquivos, pastas e programas, arquitetura de computadores, procedimento de backup e recuperação contra desastres, sistemas operacionais modernos (Ubuntu Linux e Windows 11). Aplicativos para Escritório: edição de textos, planilhas, apresentações, comunicações, banco de dados e demais programas (Microsoft Office e Google Workspace). Rede de Computadores: fundamentos e conceitos básicos, ferramentas, aplicativos, endereçamento e procedimentos de Internet e Intranet. Internet: uso e navegação, sites de busca e pesquisa, grupos de discussão, redes sociais, aplicativos de navegação (Microsoft Edge, Mozilla Firefox e Google Chrome). Correio Eletrônico: fundamentos, funcionamento e aplicativos (Email do Windows, Mozilla Thunderbird e similares). Soluções de Comunicação: tecnologias, aplicativos de mensageria e comunicação (WhatsApp, Telegram, Skype, Discord, etc.). Computação em Nuvem: fundamentos de cloud computing, tipos de oferta de serviço (IaaS, PaaS, SaaS), modelos de implementação, serviços e provedoras (Google, Amazon, Microsoft etc.). Segurança da Informação: fundamentos e princípios, procedimentos de segurança, malware (vírus, worms, trojan etc.), aplicativos de segurança (antivírus, firewall, anti-spyware etc.).",
+   "Noções de Direito Administrativo e Constitucional": "A Administração Pública: princípios da Administração Pública. Poderes administrativos. Atos administrativos. Licitações e contratos administrativos. Serviços públicos. Servidores públicos: regime especial, regime trabalhista, expediente funcional e organizacional. Cargo, emprego e cargo público. Órgãos públicos. Improbidade administrativa. Processo administrativo. Constituição da República Federativa do Brasil: dos Princípios Fundamentais – arts. 1º ao 4º; dos Direitos e Deveres Individuais e Coletivos - art. 5º; dos Direitos Sociais - arts. 6º ao 11º; da Nacionalidade – arts. 12º e 13º; dos Direitos Políticos – arts. 14º ao 16º; da Organização Político-Administrativa – arts. 18º e 19º; dos Municípios – arts. 29º ao 31º; da Administração Pública – arts. 37º ao 41º."
+  },
+  "superior": {
+   "Língua Portuguesa": "Compreensão e interpretação de textos: situação comunicativa, pressuposição, inferência, ambiguidade, ironia, figurativização, polissemia, intertextualidade, linguagem não-verbal. Tipos e gêneros textuais: narrativo, descritivo, expositivo, argumentativo, instrucionais, propaganda, editorial, cartaz, anúncio, artigo de opinião, artigo de divulgação científica, ofício, carta. Estrutura textual: progressão temática, parágrafo, frase, oração, período, enunciado, pontuação, coesão e coerência. Variedade linguística, formalidade e informalidade, formas de tratamento, propriedade lexical, adequação comunicativa. Norma culta: ortografia, acentuação, emprego do sinal indicativo de crase. Pontuação. Formação de palavras, prefixo, sufixo, classes de palavras, regência, concordância nominal e verbal, flexão verbal e nominal, sintaxe de colocação. Produção textual. Semântica: sentido e emprego dos vocábulos; campos semânticos. Emprego de tempos e modos dos verbos em português. Fonologia: conceitos básicos, classificação dos fonemas, sílabas, encontros vocálicos, encontros consonantais, dígrafos, divisão silábica. Morfologia: reconhecimento, emprego e sentido das classes gramaticais. Termos da oração. Processos de coordenação e subordinação. Transitividade e regência de nomes e verbos. Padrões gerais de colocação pronominal no português. Estilística: figuras de linguagem. Reescrita de frases: substituição, deslocamento, paralelismo. Norma culta.",
+   "Noções de Informática": "Algoritmos e Programação de Computadores: fundamentos, construção e análise de algoritmos, pseudocódigos, fluxogramas, programação estruturada (Python, JavaScript, etc.). Noções de Sistema Operacional: fundamentos e operação, organização e gerenciamento de informações, arquivos, pastas e programas, arquitetura de computadores, procedimento de backup e recuperação contra desastres, sistemas operacionais modernos (Ubuntu Linux e Windows 11). Dispositivos de Entrada e Saída: conceitos, tipos, funcionamento, instalação. Aplicativos para Escritório: edição de textos, planilhas, apresentações, comunicações, banco de dados e demais programas (Microsoft Office e Google Workspace). Importação e Exportação de Dados: tipos de documentos e formatos, conversões, importação e exportação. Rede de Computadores: fundamentos e conceitos básicos, ferramentas, aplicativos, endereçamento e procedimentos de Internet e Intranet. Internet: uso e navegação, sites de busca e pesquisa, grupos de discussão, redes sociais, aplicativos de navegação (Microsoft Edge, Mozilla Firefox e Google Chrome). Correio Eletrônico: fundamentos, funcionamento e aplicativos (Email do Windows, Mozilla Thunderbird e similares). Soluções de Comunicação: tecnologias, aplicativos de mensageria e comunicação (WhatsApp, Telegram, Skype, Discord, etc.). Computação em Nuvem: fundamentos de cloud computing, tipos de oferta de serviço (IaaS, PaaS, SaaS), modelos de implementação, serviços e provedoras (Google, Amazon, Microsoft, etc.). Segurança da Informação: fundamentos e princípios, procedimentos de segurança, malware (vírus, worms, trojan, etc.), aplicativos de segurança (antivírus, firewall, anti-spyware, etc.). Ambientes Corporativos: serviços de rede, autenticação e autorização, domínio, compartilhamento de pastas e recursos.",
+   "Matemática e Raciocínio Lógico": "Raciocínio lógico. Conjuntos numéricos: números naturais, inteiros e racionais. Operações fundamentais: adição, subtração, multiplicação e divisão. Resolução de problemas. Regra de três simples e porcentagem. Geometria básica. Sistema monetário brasileiro. Noções de lógica. Sistema de medidas: comprimento, superfície, volume, massa, capacidade e tempo. Fundamentos de Estatística.",
+   "Noções de Direito Administrativo e Constitucional": "A Administração Pública: princípios da Administração Pública. Poderes administrativos. Atos administrativos. Licitações e contratos administrativos. Serviços públicos. Servidores públicos: regime especial, regime trabalhista, expediente funcional e organizacional. Cargo, emprego e cargo público. Órgãos públicos. Improbidade administrativa. Processo administrativo. Constituição da República Federativa do Brasil: dos Princípios Fundamentais – arts. 1º ao 4º; dos Direitos e Deveres Individuais e Coletivos - art. 5º; dos Direitos Sociais - arts. 6º ao 11º; da Nacionalidade – arts. 12º e 13º; dos Direitos Políticos – arts. 14º ao 16º; da Organização Político-Administrativa – arts. 18º e 19º; dos Municípios – arts. 29º ao 31º; da Administração Pública – arts. 37º ao 41º."
+  },
+  "acs": {
+   "Língua Portuguesa": "Compreensão e interpretação de textos: situação comunicativa, pressuposição, inferência, ambiguidade, ironia, figurativização, polissemia, intertextualidade, linguagem não-verbal. Tipos e gêneros textuais: narrativo, descritivo, expositivo, argumentativo, instrucional, propaganda, editorial, cartaz, anúncio, artigo de opinião, artigo de divulgação científica, ofício, carta e outros. Estrutura textual: progressão temática, parágrafo, frase, oração, período, enunciado, pontuação, coesão e coerência. Variedade linguística, formalidade e informalidade, formas de tratamento, propriedade lexical, adequação comunicativa. Norma culta: ortografia, acentuação, emprego do sinal indicativo de crase. Pontuação. Formação de palavras, prefixo, sufixo, classes de palavras, regência, concordância nominal e verbal, flexão verbal e nominal, sintaxe de colocação. Produção textual. Semântica: sentido e emprego dos vocábulos; campos semânticos. Emprego de tempos e modos dos verbos em português. Fonologia: conceitos básicos, classificação dos fonemas, sílabas, encontros vocálicos, encontros consonantais, dígrafos, divisão silábica. Morfologia: reconhecimento, emprego e sentido das classes gramaticais. Termos da oração. Processos de coordenação e subordinação. Transitividade e regência de nomes e verbos. Padrões gerais de colocação pronominal no português. Estilística: figuras de linguagem. Reescrita de frases: substituição, deslocamento, paralelismo. Norma culta.",
+   "Noções de Informática": "Noções de Sistema Operacional: fundamentos e operação, organização e gerenciamento de informações, arquivos, pastas e programas, arquitetura de computadores, procedimento de backup e recuperação contra desastres, sistemas operacionais modernos (Ubuntu Linux e Windows 11). Aplicativos para Escritório: edição de textos, planilhas, apresentações, comunicações, banco de dados e deais programas (Microsoft Office e Google Workspace). Rede de Computadores: fundamentos e conceitos básicos, ferramentas, aplicativos, endereçamento e procedimentos de Internet e Intranet. Internet: uso e navegação, sites de busca e pesquisa, grupos de discussão, redes sociais, aplicativos de navegação (Microsoft Edge, Mozilla Firefox e Google Chrome). Correio Eletrônico: fundamentos, funcionamento e aplicativos (Email do Windows, Mozilla Thunderbird e similares). Soluções de Comunicação: tecnologias, aplicativos de mensageria e comunicação (WhatsApp, Telegram, Skype, Discord, etc.). Computação em Nuvem: fundamentos de cloud computing, tipos de oferta de serviço (IaaS, PaaS, SaaS), modelos de implementação, serviços e provedoras (Google, Amazon, Microsoft, etc.). Segurança da Informação: fundamentos e princípios, procedimentos de segurança, malware (vírus, worms, trojan, etc.), aplicativos de segurança (antivírus, firewall, anti-spyware, etc.).",
+   "Matemática e Raciocínio Lógico": "Raciocínio lógico. Conjuntos numéricos: números naturais, inteiros e racionais. Operações fundamentais: adição, subtração, multiplicação e divisão. Resolução de problemas. Regra de três simples e porcentagem. Geometria básica. Sistema monetário brasileiro. Noções de lógica. Sistema de medidas: comprimento, superfície, volume, massa, capacidade e tempo. Fundamentos de Estatística.",
+   "Noções de Direito Administrativo e Constitucional": "A Administração Pública: princípios da Administração Pública. Poderes administrativos. Atos administrativos. Licitações e contratos administrativos. Serviços públicos. Servidores públicos: regime especial, regime trabalhista, expediente funcional e organizacional. Cargo, emprego e função pública. Órgãos públicos. Improbidade administrativa. Processo administrativo. Constituição da República Federativa do Brasil: dos Princípios Fundamentais – arts. 1º ao 4º; dos Direitos e Deveres Individuais e Coletivos - art. 5º; dos Direitos Sociais - arts. 6º ao 11º; da Nacionalidade - arts. 12º e 13º; dos Direitos Políticos - arts. 14º ao 16º; da Organização Político-Administrativa – arts. 18º e 19º; dos Municípios – arts. 29º ao 31º; da Administração Pública – arts. 37º ao 41º.",
+   "Conhecimentos sobre o Município": "História de Capela do Alto. Aspectos geográficos e Municípios circunvizinhos. Emancipação e Fundação da Cidade. Promulgação da Lei Orgânica da Cidade. Administração Municipal. Fatores Econômicos da Cidade. Estatuto do Servidor."
+  }
+ }
+}

@@ -123,6 +123,13 @@ import { PACOTE_APARECIDA_2026 } from './aparecida2026/pacote.js';
 import { PACOTE_SAO_MIGUEL_ARCANJO_2026 } from './saoMiguelArcanjo2026/pacote.js';
 import { PACOTE_SANTANA_DE_PARNAIBA_2026 } from './santanaDeParnaiba2026/pacote.js';
 import { PACOTE_PARINTINS_2026 } from './parintins2026/pacote.js';
+import { PACOTE_CUSTODIA_2026 } from './custodia2026/pacote.js';
+import { PACOTE_CAPELA_DO_ALTO_2026 } from './capelaDoAlto2026/pacote.js';
+import { PACOTE_ARACATI_2026 } from './aracati2026/pacote.js';
+import { PACOTE_JAQUIRANA_2026 } from './jaquirana2026/pacote.js';
+import { PACOTE_LAGES_PS_2026 } from './lagesPs2026/pacote.js';
+import { PACOTE_FRANCA_2026 } from './franca2026/pacote.js';
+import { PACOTE_SOROCABA_2026 } from './sorocaba2026/pacote.js';
 
 export * from './biblioteca.js';
 export * from './pacote.js';
@@ -248,6 +255,13 @@ export const EDITAIS: readonly PacoteEdital[] = [
   PACOTE_SAO_MIGUEL_ARCANJO_2026,
   PACOTE_SANTANA_DE_PARNAIBA_2026,
   PACOTE_PARINTINS_2026,
+  PACOTE_CUSTODIA_2026,
+  PACOTE_CAPELA_DO_ALTO_2026,
+  PACOTE_ARACATI_2026,
+  PACOTE_JAQUIRANA_2026,
+  PACOTE_LAGES_PS_2026,
+  PACOTE_FRANCA_2026,
+  PACOTE_SOROCABA_2026,
 ].map(comBiblioteca);
 
 /** Pacote do concurso pelo `concursos.slug` (null = concurso ainda sem pacote). */

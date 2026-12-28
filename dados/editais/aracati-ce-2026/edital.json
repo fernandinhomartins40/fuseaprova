@@ -1,0 +1,241 @@
+{
+ "slug": "aracati-ce-2026",
+ "pasta": "aracati2026",
+ "constante": "ARACATI",
+ "municipio": "Aracati",
+ "uf": "CE",
+ "ano": 2026,
+ "camara": false,
+ "banca": "FCPC",
+ "dataProva": "2027-02-28",
+ "cadastroReserva": false,
+ "orgao": "Prefeitura Municipal de Aracati",
+ "numero": "Editais nº 03/ARACATI/FCPC (Agente Comunitário de Saúde) e nº 04/ARACATI/FCPC (Libras)",
+ "publicacao": "2026-10-02",
+ "regime": "Estatutário (Lei Municipal nº 055/2001).",
+ "validade": "2 anos a partir da homologação, prorrogável uma vez por igual período.",
+ "links": [
+  {
+   "titulo": "Página do concurso na Central de Concursos da FCPC/UFC",
+   "url": "https://centraldeconcursos.fcpc.ufc.br"
+  }
+ ],
+ "cronograma": [
+  {
+   "inicio": "2026-10-02",
+   "texto": "Publicação dos editais"
+  },
+  {
+   "inicio": "2026-11-24",
+   "fim": "2027-01-07",
+   "texto": "Inscrições"
+  },
+  {
+   "inicio": "2027-01-08",
+   "texto": "Último dia para pagar a taxa"
+  },
+  {
+   "inicio": "2027-01-15",
+   "texto": "Inscrições confirmadas e indeferidas"
+  },
+  {
+   "inicio": "2027-01-18",
+   "fim": "2027-01-19",
+   "texto": "Recurso e regularização das inscrições"
+  },
+  {
+   "inicio": "2027-01-26",
+   "texto": "Lista final dos inscritos"
+  },
+  {
+   "inicio": "2027-02-24",
+   "texto": "Local de aplicação da prova"
+  },
+  {
+   "inicio": "2027-02-28",
+   "texto": "Prova objetiva (domingo)"
+  },
+  {
+   "inicio": "2027-03-01",
+   "texto": "Gabarito preliminar e caderno de questões"
+  },
+  {
+   "inicio": "2027-03-02",
+   "fim": "2027-03-03",
+   "texto": "Recursos contra o gabarito"
+  },
+  {
+   "inicio": "2027-03-16",
+   "texto": "Resultado definitivo da prova objetiva"
+  },
+  {
+   "inicio": "2027-04-01",
+   "fim": "2027-04-02",
+   "texto": "Prova prática de Libras; envio dos comprovantes de endereço do ACS"
+  },
+  {
+   "inicio": "2027-04-19",
+   "texto": "Resultado preliminar da prova prática e da verificação de endereço"
+  },
+  {
+   "inicio": "2027-04-30",
+   "texto": "Resultado final do concurso"
+  }
+ ],
+ "inscricoes": {
+  "inicio": "2026-11-24",
+  "fim": "2027-01-07"
+ },
+ "provas": [
+  {
+   "nivel": "medio",
+   "materias": [
+    {
+     "nome": "Língua Portuguesa",
+     "questoes": 10,
+     "valor": 2,
+     "total": 20
+    },
+    {
+     "nome": "Noções de Administração Pública",
+     "questoes": 10,
+     "valor": 1,
+     "total": 10
+    },
+    {
+     "nome": "Aspectos Históricos, Geográficos e Administrativos do Município de Aracati",
+     "questoes": 10,
+     "valor": 1,
+     "total": 10
+    },
+    {
+     "nome": "Conhecimentos Específicos",
+     "questoes": 20,
+     "valor": 4,
+     "total": 80
+    }
+   ]
+  },
+  {
+   "nivel": "tecnico",
+   "materias": [
+    {
+     "nome": "Língua Portuguesa",
+     "questoes": 10,
+     "valor": 2,
+     "total": 20
+    },
+    {
+     "nome": "Noções de Administração Pública",
+     "questoes": 10,
+     "valor": 1,
+     "total": 10
+    },
+    {
+     "nome": "Aspectos Históricos, Geográficos e Administrativos do Município de Aracati",
+     "questoes": 10,
+     "valor": 1,
+     "total": 10
+    },
+    {
+     "nome": "Conhecimentos Específicos",
+     "questoes": 20,
+     "valor": 4,
+     "total": 80
+    }
+   ]
+  }
+ ],
+ "notaMinima": "50% dos pontos em cada área (Português 10, Administração Pública 5, Município 5 e Específicos 40), o que dá no mínimo 60 dos 120 pontos.",
+ "retificacoes": [
+  {
+   "data": "2026-11-05",
+   "titulo": "Aditivo nº 01/2026 (Edital nº 03, ACS)",
+   "resumo": "Troca a microárea Abengruta II por Aterro, com as mesmas 3 vagas; aceita declaração de residência do proprietário do imóvel; inclui no cronograma a etapa das cotas, em 23/03/2027; tira a Lei nº 14.681 do programa de Administração Pública; e refaz a delimitação das microáreas."
+  },
+  {
+   "data": "2026-11-05",
+   "titulo": "Aditivo nº 01/2026 (Edital nº 04, Libras)",
+   "resumo": "Inclui no cronograma os procedimentos de comprovação da autodeclaração e da deficiência, em 23/03/2027. As outras datas não mudam."
+  }
+ ],
+ "cargos": [
+  {
+   "codigo": 1,
+   "nome": "Agente Comunitário de Saúde",
+   "nivel": "medio",
+   "vagas": 58,
+   "vagasTexto": "58",
+   "salario": "R$ 3.242,00",
+   "carga": "40h semanais",
+   "taxa": "R$ 120,00",
+   "requisitos": [
+    "Ensino médio completo.",
+    "Residir, desde a data de publicação do edital, na microárea territorial em que concorrer.",
+    "Curso de formação inicial para Agente Comunitário de Saúde, de no mínimo 40 horas (Lei 11.350/2006).",
+    "Vagas por microárea: Abengruta I (2), Aterro (3), Campo Verde (3), Farias Brito (4), Fátima I (2), Fátima II (3), São Cristóvão (3), São Rafael I (3), São Rafael II (3), Várzea da Matriz I (1), Várzea da Matriz II (2), Alto da Cheia (1), Cacimba Funda (2), Cajazeiras (2), Cajueiro (1), São Chico (1), Canoa Quebrada I (3), Canoa Quebrada II (3), Córrego dos Rodrigues (2), Majorlândia (1), Quixaba (2), Córrego dos Fernandes (1), Santa Tereza I (1), Cantinho de Cima (1), Outeiro (2), Baixio (1), Pedregal I (2), Pedregal II (3).",
+    "Aprovação em concurso público."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 28/02/2027, das 9h às 13h. 50 questões com 4 alternativas."
+    },
+    {
+     "nome": "Verificação de endereço",
+     "carater": "eliminatório",
+     "detalhe": "Envio dos comprovantes pela internet em 01 e 02/04/2027. São chamados até 3 candidatos por vaga da microárea."
+    }
+   ],
+   "area": "saude_medio",
+   "profissoes": [
+    "acs"
+   ],
+   "especificos": "Sistema Único de Saúde (SUS): princípios, diretrizes, organização e funcionamento; Atenção Primária à Saúde e Estratégia Saúde da Família; territorialização, adscrição, cadastramento e diagnóstico territorial; atribuições e processo de trabalho do Agente Comunitário de Saúde; visita domiciliar, acompanhamento de famílias e indivíduos, identificação de riscos e vulnerabilidades e busca ativa; promoção da saúde, prevenção de doenças e agravos e educação popular em saúde; vigilância em saúde e participação do ACS nas ações de vigilância epidemiológica, ambiental e sanitária; acompanhamento de gestantes, puérperas, crianças, adolescentes, idosos, pessoas com deficiência, pessoas acamadas e indivíduos com doenças crônicas; imunização e busca ativa de faltosos; saúde da mulher, da criança, do adolescente, do adulto e da pessoa idosa; doenças crônicas não transmissíveis, doenças transmissíveis e agravos prevalentes no território; arboviroses e outras doenças relacionadas às condições ambientais; saúde mental, uso de álcool e outras drogas e situações de violência; saneamento básico, higiene, alimentação saudável e condições ambientais; determinantes sociais da saúde e promoção da equidade; mobilização e participação comunitária; trabalho em equipe, articulação intersetorial e integração entre comunidade e serviços de saúde; acolhimento, comunicação e orientação dos usuários quanto aos serviços e fluxos da rede de atenção à saúde; registros, sistemas de informação e uso de dados para planejamento das ações, incluindo e-SUS APS e ferramentas de gestão territorial; ética, sigilo, privacidade, direitos dos usuários e proteção de dados; Legislação e normas aplicáveis à atuação do ACS: Lei nº 8.080/1990, Lei nº 8.142/1990, Lei nº 11.350/2006 e suas alterações, Política Nacional de Atenção Básica."
+  },
+  {
+   "codigo": 2,
+   "nome": "Tradutor e Intérprete de Libras",
+   "nivel": "tecnico",
+   "vagas": 2,
+   "vagasTexto": "02",
+   "salario": "R$ 2.300,00",
+   "carga": "30h semanais",
+   "taxa": "R$ 120,00",
+   "requisitos": [
+    "Uma destas formações (art. 4º da Lei 12.319/2010): curso técnico de nível médio em Tradução e Interpretação em Libras; bacharelado em Tradução e Interpretação em Libras–Língua Portuguesa ou Letras com essa habilitação ou Letras–Libras; ou outro curso superior mais extensão, formação continuada ou especialização de no mínimo 360 horas e aprovação em exame de proficiência.",
+    "Aprovação em concurso público."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 28/02/2027, das 9h às 13h. 50 questões com 4 alternativas."
+    },
+    {
+     "nome": "Prova prática",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Em 01 e 02/04/2027. Até 30 minutos de interpretação simultânea: do português oral para a Libras e da Libras para o português oral. São chamados até 5 candidatos por vaga."
+    }
+   ],
+   "area": "educacao",
+   "profissoes": [
+    "libras"
+   ],
+   "especificos": "Fundamentos da tradução e interpretação em línguas de sinais: conceitos, modalidades e técnicas de tradução e interpretação; interpretação simultânea e consecutiva; tradução e interpretação entre Libras e Língua Portuguesa; competência tradutória e interpretativa nas modalidades Libras–Português e Português–Libras; produção oral em Língua Portuguesa no processo interpretativo; processos cognitivos e estratégias de tradução e interpretação; equivalência, fidelidade, adequação e qualidade. Estudos da tradução e interpretação: principais teorias, abordagens, estratégias e procedimentos tradutórios e interpretativos; terminologia e elaboração de glossários. Linguística da Libras: características das línguas de sinais; fonologia, morfologia, sintaxe, semântica e pragmática; variação linguística; uso do espaço de sinalização; classificadores; expressões não manuais e demais recursos linguísticos da Libras. Atuação profissional e ética: atribuições, responsabilidades e limites profissionais; imparcialidade, fidelidade, sigilo e relações profissionais; formação continuada e condições de trabalho. Educação, cultura e identidade surda: história e concepções da educação de surdos; oralismo, comunicação total e bilinguismo; comunidade, cultura e identidade surda; direitos linguísticos e participação social. Acessibilidade e inclusão: barreiras comunicacionais; tecnologias assistivas; acessibilidade nos serviços públicos, na educação, na saúde, na justiça e nos demais espaços sociais; comunicação institucional e audiovisual acessível. Legislação e normas aplicáveis: Lei nº 10.436/2002; Decreto nº 5.626/2005; Lei nº 12.319/2010, com as alterações promovidas pela Lei nº 14.704/2023; Lei nº 13.146/2015; Lei nº 14.191/2021."
+  }
+ ],
+ "comuns": {
+  "medio": {
+   "Língua Portuguesa": "Fatores de textualidade: coerência, coesão (referencial e sequencial), situacionalidade e intertextualidade. Semântica: sinonímia/antonímia; hiponímia/hiperonímia; homonímia/paronímia/polissemia; ambiguidade; denotação/conotação; sentido próprio e figurado; implícitos. Constituição, organização, funções e características linguísticas de tipos e gêneros textuais, inclusive, os documentos oficiais (documentos do padrão ofício, ata, atestado, certidão, convocação, edital, parecer, portaria, requerimento, relatório). Propósito comunicativo do texto. Reescrita de frases e parágrafos do texto e de textos de diferentes gêneros e níveis de formalidade. Convenções gráficas: ortografia conforme normas oficiais vigentes; abreviações, siglas e símbolos; acentuação, inclusive sinal indicativo de crase; pontuação. Morfologia: elementos mórficos e processos de formação de palavras; classes de palavras (caracterização morfossintática e emprego); flexão de nomes e verbos, de acordo com as normas da língua padrão; uso dos pronomes e expressões de tratamento; emprego das categorias nominais (gênero e número) e verbais (tempo, modo, voz, aspecto). Sintaxe: concordância verbal e nominal; regência verbal e nominal; termos da oração; relações sintático-semânticas entre orações, períodos ou parágrafos; colocação dos termos no sintagma e na oração e das orações no período.",
+   "Noções de Administração Pública": "Constituição da República Federativa do Brasil de 1988; Lei nº 12.527/2011 – Lei de acesso à informação; Lei nº 13.709/2018 – Lei Geral de Proteção de Dados Pessoais; Redação Oficial: normas e princípios segundo o Manual de Redação da Presidência da República e o Decreto nº 9.758/2019; Declaração Universal dos Direitos Humanos (ONU, 1948).",
+   "Aspectos Históricos, Geográficos e Administrativos do Município de Aracati": "Lei Orgânica do Município de Aracati; estrutura organizacional da Administração Pública Municipal; competências dos Poderes Executivo e Legislativo Municipais; políticas públicas e indicadores socioeconômicos do Município. Formação histórica do Município de Aracati. Processo de ocupação e povoamento. Evolução política, econômica, social e cultural. Patrimônio histórico, arquitetônico, cultural e ambiental. Aspectos geográficos: localização, limites territoriais, divisão político-administrativa, relevo, clima, hidrografia, vegetação e características ambientais. Aspectos demográficos e socioeconômicos. Símbolos municipais. Estrutura e competências da Administração Pública Municipal. Desenvolvimento local, atividades econômicas, potencialidades, turismo, cultura e sustentabilidade."
+  },
+  "tecnico": {
+   "Língua Portuguesa": "Fatores de textualidade: coerência, coesão (referencial e sequencial), situacionalidade e intertextualidade. Semântica: sinonímia/antonímia; hiponímia/hiperonímia; homonímia/paronímia/polissemia; ambiguidade; denotação/conotação; sentido próprio e figurado; implícitos. Constituição, organização, funções e características linguísticas de tipos e gêneros textuais, inclusive, os documentos oficiais (documentos do padrão ofício, ata, atestado, certidão, convocação, edital, parecer, portaria, requerimento, relatório). Propósito comunicativo do texto. Reescrita de frases e parágrafos do texto e de textos de diferentes gêneros e níveis de formalidade. Convenções gráficas: ortografia conforme normas oficiais vigentes; abreviações, siglas e símbolos; acentuação, inclusive sinal indicativo de crase; pontuação. Morfologia: elementos mórficos e processos de formação de palavras; classes de palavras (caracterização morfossintática e emprego); flexão de nomes e verbos, de acordo com as normas da língua padrão; uso dos pronomes e expressões de tratamento; emprego das categorias nominais (gênero e número) e verbais (tempo, modo, voz, aspecto). Sintaxe: concordância verbal e nominal; regência verbal e nominal; termos da oração; relações sintático-semânticas entre orações, períodos ou parágrafos; colocação dos termos no sintagma e na oração e das orações no período.",
+   "Noções de Administração Pública": "Constituição da República Federativa do Brasil de 1988; Lei nº 12.527/2011 – Lei de acesso à informação; Lei nº 13.709/2018 – Lei Geral de Proteção de Dados Pessoais; Lei nº 14.681 - Política de Bem-Estar, Saúde e Qualidade de Vida no Trabalho e Valorização dos Profissionais da Educação. Redação Oficial: normas e princípios segundo o Manual de Redação da Presidência da República e o Decreto nº 9.758/2019; Declaração Universal dos Direitos Humanos (ONU, 1948).",
+   "Aspectos Históricos, Geográficos e Administrativos do Município de Aracati": "Lei Orgânica do Município de Aracati; estrutura organizacional da Administração Pública Municipal; competências dos Poderes Executivo e Legislativo Municipais; políticas públicas e indicadores socioeconômicos do Município. Formação histórica do Município de Aracati. Processo de ocupação e povoamento. Evolução política, econômica, social e cultural. Patrimônio histórico, arquitetônico, cultural e ambiental. Aspectos geográficos: localização, limites territoriais, divisão político-administrativa, relevo, clima, hidrografia, vegetação e características ambientais. Aspectos demográficos e socioeconômicos. Símbolos municipais. Estrutura e competências da Administração Pública Municipal. Desenvolvimento local, atividades econômicas, potencialidades, turismo, cultura e sustentabilidade."
+  }
+ }
+}

@@ -1,0 +1,3300 @@
+{
+ "slug": "custodia-pe-2026",
+ "pasta": "custodia2026",
+ "constante": "CUSTODIA",
+ "municipio": "Custódia",
+ "uf": "PE",
+ "ano": 2026,
+ "camara": false,
+ "banca": "Igeduc",
+ "dataProva": "2027-01-24",
+ "cadastroReserva": true,
+ "orgao": "Prefeitura Municipal de Custódia",
+ "numero": "Concurso Público Unificado, Edital nº 002/2026",
+ "publicacao": "2026-11-17",
+ "regime": "Estatutário. Enfermeiro e Técnico de Enfermagem têm o piso nacional da enfermagem (Lei 14.434/2022) observado.",
+ "validade": "2 anos a partir da homologação, prorrogável uma vez por igual período.",
+ "links": [
+  {
+   "titulo": "Página do concurso no Instituto Igeduc",
+   "url": "https://igeduc.selecao.net.br/informacoes/192/"
+  },
+  {
+   "titulo": "Edital atualizado em 18/12/2026 (site da Prefeitura)",
+   "url": "https://custodia.pe.gov.br/wp-content/uploads/2026/11/Edital-Custodia-PE-002.2026-18.12.26.pdf"
+  }
+ ],
+ "cronograma": [
+  {
+   "inicio": "2026-11-17",
+   "texto": "Publicação do edital"
+  },
+  {
+   "inicio": "2026-11-18",
+   "fim": "2027-01-08",
+   "texto": "Inscrições (até as 14h de 08/01)"
+  },
+  {
+   "inicio": "2026-11-18",
+   "fim": "2027-01-15",
+   "texto": "Envio dos documentos da avaliação de títulos"
+  },
+  {
+   "inicio": "2027-01-06",
+   "texto": "Resultado definitivo da isenção de Assistente Social e Professor de Ciências"
+  },
+  {
+   "inicio": "2027-01-08",
+   "texto": "Último dia para pagar a taxa (até as 23h59)"
+  },
+  {
+   "inicio": "2027-01-12",
+   "texto": "Lista de inscritos e concorrência por cargo"
+  },
+  {
+   "inicio": "2027-01-15",
+   "texto": "Cartão de confirmação com o local e o horário da prova"
+  },
+  {
+   "inicio": "2027-01-24",
+   "texto": "Prova objetiva (domingo) e gabarito preliminar"
+  },
+  {
+   "inicio": "2027-01-25",
+   "fim": "2027-01-27",
+   "texto": "Recursos contra o gabarito"
+  },
+  {
+   "inicio": "2027-02-03",
+   "texto": "Gabarito definitivo e resultado preliminar da prova"
+  },
+  {
+   "inicio": "2027-02-12",
+   "texto": "Resultado definitivo da prova objetiva"
+  },
+  {
+   "inicio": "2027-02-17",
+   "texto": "Resultado preliminar dos títulos e do concurso"
+  },
+  {
+   "inicio": "2027-02-23",
+   "texto": "Resultado definitivo do concurso"
+  },
+  {
+   "inicio": "2027-02-25",
+   "texto": "Homologação (até esta data)"
+  }
+ ],
+ "inscricoes": {
+  "inicio": "2026-11-18",
+  "fim": "2027-01-08"
+ },
+ "provas": [
+  {
+   "nivel": "fundamental",
+   "materias": [
+    {
+     "nome": "Língua Portuguesa: Interpretação de Texto",
+     "questoes": 10,
+     "valor": 1.25,
+     "total": 12.5
+    },
+    {
+     "nome": "Matemática Básica",
+     "questoes": 10,
+     "valor": 1.25,
+     "total": 12.5
+    },
+    {
+     "nome": "Conhecimentos Específicos: Conhecimentos Profissionais",
+     "questoes": 15,
+     "valor": 2.5,
+     "total": 37.5
+    },
+    {
+     "nome": "Conhecimentos Específicos: segunda disciplina, conforme o cargo",
+     "questoes": 15,
+     "valor": 2.5,
+     "total": 37.5
+    }
+   ]
+  },
+  {
+   "nivel": "medio",
+   "materias": [
+    {
+     "nome": "Língua Portuguesa",
+     "questoes": 10,
+     "valor": 1.25,
+     "total": 12.5
+    },
+    {
+     "nome": "Noções de Informática",
+     "questoes": 10,
+     "valor": 1.25,
+     "total": 12.5
+    },
+    {
+     "nome": "Conhecimentos Específicos: Conhecimentos Profissionais",
+     "questoes": 15,
+     "valor": 2.5,
+     "total": 37.5
+    },
+    {
+     "nome": "Conhecimentos Específicos: segunda disciplina, conforme o cargo",
+     "questoes": 15,
+     "valor": 2.5,
+     "total": 37.5
+    }
+   ]
+  },
+  {
+   "nivel": "superior",
+   "materias": [
+    {
+     "nome": "Língua Portuguesa: Linguística e Interpretação de Texto",
+     "questoes": 10,
+     "valor": 1.25,
+     "total": 12.5
+    },
+    {
+     "nome": "Direitos e Deveres do Servidor Público",
+     "questoes": 10,
+     "valor": 1.25,
+     "total": 12.5
+    },
+    {
+     "nome": "Conhecimentos Específicos: Conhecimentos Profissionais",
+     "questoes": 15,
+     "valor": 2.5,
+     "total": 37.5
+    },
+    {
+     "nome": "Conhecimentos Específicos: segunda disciplina, conforme o cargo",
+     "questoes": 15,
+     "valor": 2.5,
+     "total": 37.5
+    }
+   ]
+  }
+ ],
+ "notaMinima": "70 dos 100 pontos da prova objetiva, sem zerar nenhuma disciplina.",
+ "retificacoes": [
+  {
+   "data": "2026-12-03",
+   "titulo": "Atualizações de 22/11 e 03/12/2026",
+   "resumo": "Prorroga o pedido de isenção da taxa, aceita formação de nível médio na modalidade Normal (Magistério) para Professor de Educação Infantil e Anos Iniciais e reabre a isenção para esse cargo."
+  },
+  {
+   "data": "2026-12-18",
+   "titulo": "Atualização de 18/12/2026",
+   "resumo": "Prorroga as inscrições até 08/01/2027 e o envio de títulos até 15/01, aceita Licenciatura em Física e Química para Professor de Ciências e passa a carga do Assistente Social para 30 horas semanais, com a mesma remuneração."
+  }
+ ],
+ "cargos": [
+  {
+   "codigo": 1,
+   "nome": "Auxiliar de Serviços Gerais",
+   "nivel": "fundamental",
+   "vagas": 55,
+   "vagasTexto": "55 + 128 CR",
+   "salario": "R$ 1.700,00",
+   "carga": "40h semanais",
+   "taxa": "R$ 86,00",
+   "requisitos": [
+    "Ensino Fundamental completo.",
+    "Idade mínima de 18 anos na posse.",
+    "Aprovação em concurso público."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 24/01/2027, das 14h às 18h. 50 questões com 5 alternativas."
+    }
+   ],
+   "area": "servicos_gerais",
+   "profissoes": [
+    "servicos_gerais"
+   ],
+   "materias": [
+    {
+     "nome": "Língua Portuguesa: Interpretação de Texto",
+     "questoes": 10,
+     "valor": 1.25,
+     "total": 12.5
+    },
+    {
+     "nome": "Matemática Básica",
+     "questoes": 10,
+     "valor": 1.25,
+     "total": 12.5
+    },
+    {
+     "nome": "Conhecimentos Específicos: Conhecimentos Profissionais",
+     "questoes": 15,
+     "valor": 2.5,
+     "total": 37.5
+    },
+    {
+     "nome": "Conhecimentos Específicos: Limpeza e Conservação de Espaços Públicos",
+     "questoes": 15,
+     "valor": 2.5,
+     "total": 37.5
+    }
+   ],
+   "comuns": "fundamental",
+   "especificos": "Conhecimentos Profissionais: Técnicas de varrição de pisos internos. Limpeza de mobiliário e superfícies de uso comum. Limpeza de banheiros e sanitários. Lavagem e secagem de pisos. Limpeza de vidros e portas. Retirada de poeira de equipamentos e objetos. Preparação e diluição de soluções de limpeza segundo orientações. Uso de vassouras, rodos, panos e escovas. Operação básica de equipamentos de limpeza. Reposição de papel higiênico, sabonete e materiais de consumo. Organização de depósitos de materiais de limpeza. Sequência de execução de serviços por ambiente. Limpeza de salas, corredores e áreas administrativas. Limpeza de pátios internos e áreas de circulação. Remoção de manchas em superfícies comuns. Cuidados com pisos cerâmicos e cimentados. Arrumação e conservação de móveis e utensílios. Apoio à preparação de salas para reuniões e eventos. Identificação e comunicação de defeitos em instalações. Controle simples de consumo e reposição de materiais. Limpeza e Conservação de Espaços Públicos: Fundamentos da limpeza e conservação de ambientes públicos. Higiene e conservação dos espaços coletivos. Saneamento básico e saúde ambiental. Resíduos sólidos: conceitos e classificação. Coleta seletiva e reciclagem de resíduos. Segregação e acondicionamento adequado de resíduos. Destinação ambientalmente adequada dos resíduos. Política Nacional de Resíduos Sólidos. Educação ambiental e responsabilidade coletiva. Biossegurança nas atividades de limpeza e conservação. Prevenção de acidentes em ambientes de trabalho. Equipamentos de proteção individual e coletiva. Uso seguro e armazenamento de produtos de limpeza. Sustentabilidade e uso racional de água e materiais. Preservação e conservação do patrimônio público."
+  },
+  {
+   "codigo": 2,
+   "nome": "Coveiro",
+   "nivel": "fundamental",
+   "vagas": 1,
+   "vagasTexto": "01 + 1 CR",
+   "salario": "R$ 1.700,00",
+   "carga": "40h semanais",
+   "taxa": "R$ 86,00",
+   "requisitos": [
+    "Ensino Fundamental completo.",
+    "Idade mínima de 18 anos na posse.",
+    "Aprovação em concurso público."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 24/01/2027, das 14h às 18h. 50 questões com 5 alternativas."
+    }
+   ],
+   "area": "servicos_gerais",
+   "profissoes": [
+    "servicos_gerais"
+   ],
+   "materias": [
+    {
+     "nome": "Língua Portuguesa: Interpretação de Texto",
+     "questoes": 10,
+     "valor": 1.25,
+     "total": 12.5
+    },
+    {
+     "nome": "Matemática Básica",
+     "questoes": 10,
+     "valor": 1.25,
+     "total": 12.5
+    },
+    {
+     "nome": "Conhecimentos Específicos: Conhecimentos Profissionais",
+     "questoes": 15,
+     "valor": 2.5,
+     "total": 37.5
+    },
+    {
+     "nome": "Conhecimentos Específicos: Serviços Funerários e Conservação de Cemitérios",
+     "questoes": 15,
+     "valor": 2.5,
+     "total": 37.5
+    }
+   ],
+   "comuns": "fundamental",
+   "especificos": "Conhecimentos Profissionais: Preparação de sepulturas para inumação. Abertura e fechamento de covas. Uso de pás, enxadas, picaretas e ferramentas manuais. Medidas e profundidades de sepulturas conforme normas locais. Identificação de quadras, ruas e jazigos. Localização de sepulturas por registros do cemitério. Preparação de jazigos para cerimônias de sepultamento. Auxílio na movimentação e posicionamento do caixão. Assentamento e fechamento de tampas de jazigos. Nivelamento e recomposição do solo após sepultamento. Identificação de necessidade de reparos em sepulturas. Conservação prática de túmulos e estruturas de jazigos. Registro de sepultamentos realizados. Conferência de autorização de sepultamento. Identificação de lotes e espaços disponíveis. Apoio aos procedimentos de exumação autorizada. Organização de ossuários conforme procedimentos estabelecidos. Transporte interno de materiais e utensílios funerários. Preparação de ferramentas e materiais antes dos serviços. Comunicação de irregularidades nos registros e na localização de jazigos. Serviços Funerários e Conservação de Cemitérios: Organização e funcionamento dos cemitérios públicos. Serviços funerários e sua importância social. Direitos e respeito à dignidade humana nos serviços funerários. Legislação sanitária aplicada aos cemitérios. Saúde pública e prevenção de riscos sanitários em cemitérios. Biossegurança nos ambientes funerários. Riscos biológicos e medidas preventivas. Equipamentos de proteção individual e coletiva. Segurança e prevenção de acidentes em cemitérios. Conservação e manutenção das instalações cemiteriais. Higiene e limpeza dos espaços comuns. Gestão e descarte adequado de resíduos cemiteriais. Preservação ambiental e prevenção da contaminação do solo e da água. Ética, acolhimento e respeito às famílias enlutadas. Respeito à diversidade religiosa e às tradições funerárias."
+  },
+  {
+   "codigo": 3,
+   "nome": "Eletricista",
+   "nivel": "fundamental",
+   "vagas": 1,
+   "vagasTexto": "01",
+   "salario": "R$ 1.700,00",
+   "carga": "40h semanais",
+   "taxa": "R$ 86,00",
+   "requisitos": [
+    "Ensino Fundamental completo e capacitação em segurança em instalações e serviços com eletricidade, conforme a Norma Regulamentadora nº 10 (NR-10) e as exigências aplicáveis às atividades do cargo.",
+    "Idade mínima de 18 anos na posse.",
+    "Aprovação em concurso público."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 24/01/2027, das 14h às 18h. 50 questões com 5 alternativas."
+    }
+   ],
+   "area": "operacional",
+   "profissoes": [
+    "eletricista"
+   ],
+   "materias": [
+    {
+     "nome": "Língua Portuguesa: Interpretação de Texto",
+     "questoes": 10,
+     "valor": 1.25,
+     "total": 12.5
+    },
+    {
+     "nome": "Matemática Básica",
+     "questoes": 10,
+     "valor": 1.25,
+     "total": 12.5
+    },
+    {
+     "nome": "Conhecimentos Específicos: Conhecimentos Profissionais",
+     "questoes": 15,
+     "valor": 2.5,
+     "total": 37.5
+    },
+    {
+     "nome": "Conhecimentos Específicos: Segurança no Trabalho",
+     "questoes": 15,
+     "valor": 2.5,
+     "total": 37.5
+    }
+   ],
+   "comuns": "fundamental",
+   "especificos": "Conhecimentos Profissionais: Fundamentos de tensão, corrente e resistência elétrica. Lei de Ohm e cálculos elétricos básicos. Potência elétrica e consumo de energia. Circuitos elétricos em corrente alternada e contínua. Associação de resistores e circuitos simples. Leitura de esquemas e diagramas elétricos prediais. Identificação de condutores, cabos e conexões. Dimensionamento básico de cabos elétricos. Instalação de tomadas e interruptores. Montagem e manutenção de quadros de distribuição. Disjuntores e dispositivos de proteção de circuitos. Identificação de curto-circuitos e sobrecargas. Uso de multímetro, alicate amperímetro e instrumentos de medição. Instalação e substituição de luminárias. Circuitos de iluminação pública e comando de lâmpadas. Relés, contatores e dispositivos de comando. Aterramento elétrico e continuidade dos condutores. Manutenção de instalações elétricas em prédios públicos. Localização de defeitos em circuitos e equipamentos. Interpretação de simbologia e identificação de materiais elétricos. Segurança no Trabalho: Fundamentos da segurança e saúde no trabalho. Princípios de prevenção de acidentes de trabalho. Normas Regulamentadoras de Segurança e Saúde no Trabalho. Identificação de perigos e avaliação de riscos ocupacionais. Gerenciamento de Riscos Ocupacionais (GRO). Programa de Gerenciamento de Riscos (PGR). Equipamentos de Proteção Individual (EPI). Equipamentos de Proteção Coletiva (EPC). Riscos físicos, químicos, biológicos, ergonômicos e de acidentes. Medidas de prevenção e controle de riscos ocupacionais. Sinalização de segurança nos ambientes de trabalho. Ergonomia e prevenção de doenças ocupacionais. Prevenção e combate a princípios de incêndio. Procedimentos de emergência e primeiros socorros. Comunicação, registro e investigação de acidentes de trabalho."
+  },
+  {
+   "codigo": 4,
+   "nome": "Gari",
+   "nivel": "fundamental",
+   "vagas": 17,
+   "vagasTexto": "17 + 38 CR",
+   "salario": "R$ 1.700,00",
+   "carga": "40h semanais",
+   "taxa": "R$ 86,00",
+   "requisitos": [
+    "Ensino Fundamental completo.",
+    "Idade mínima de 18 anos na posse.",
+    "Aprovação em concurso público."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 24/01/2027, das 14h às 18h. 50 questões com 5 alternativas."
+    }
+   ],
+   "area": "servicos_gerais",
+   "profissoes": [
+    "coletor",
+    "servicos_gerais"
+   ],
+   "materias": [
+    {
+     "nome": "Língua Portuguesa: Interpretação de Texto",
+     "questoes": 10,
+     "valor": 1.25,
+     "total": 12.5
+    },
+    {
+     "nome": "Matemática Básica",
+     "questoes": 10,
+     "valor": 1.25,
+     "total": 12.5
+    },
+    {
+     "nome": "Conhecimentos Específicos: Conhecimentos Profissionais",
+     "questoes": 15,
+     "valor": 2.5,
+     "total": 37.5
+    },
+    {
+     "nome": "Conhecimentos Específicos: Limpeza e Conservação de Espaços Públicos",
+     "questoes": 15,
+     "valor": 2.5,
+     "total": 37.5
+    }
+   ],
+   "comuns": "fundamental",
+   "especificos": "Conhecimentos Profissionais: Técnicas de varrição manual de ruas. Varrição de calçadas e praças. Recolhimento de resíduos em sarjetas. Uso de vassourões, pás e carrinhos coletores. Organização de rotas de varrição. Capinação manual de áreas públicas. Roçagem de vegetação em vias e terrenos públicos. Limpeza de meios-fios e canteiros. Retirada de resíduos de bocas de lobo superficiais. Recolhimento de resíduos após feiras livres. Limpeza de áreas de realização de eventos municipais. Remoção de folhas e pequenos galhos em logradouros. Acondicionamento operacional de resíduos em sacos e recipientes. Transporte manual de resíduos até ponto de coleta. Identificação de resíduos perfurocortantes encontrados nas vias. Procedimentos de limpeza em períodos chuvosos. Conservação de vassouras e utensílios de varrição. Limpeza de parques e áreas de lazer. Comunicação de pontos com acúmulo recorrente de lixo. Registro de trechos e serviços concluídos. Limpeza e Conservação de Espaços Públicos: Fundamentos da limpeza e conservação de ambientes públicos. Higiene e conservação dos espaços coletivos. Saneamento básico e saúde ambiental. Resíduos sólidos: conceitos e classificação. Coleta seletiva e reciclagem de resíduos. Segregação e acondicionamento adequado de resíduos. Destinação ambientalmente adequada dos resíduos. Política Nacional de Resíduos Sólidos. Educação ambiental e responsabilidade coletiva. Biossegurança nas atividades de limpeza e conservação. Prevenção de acidentes em ambientes de trabalho. Equipamentos de proteção individual e coletiva. Uso seguro e armazenamento de produtos de limpeza. Sustentabilidade e uso racional de água e materiais. Preservação e conservação do patrimônio público."
+  },
+  {
+   "codigo": 5,
+   "nome": "Mecânico",
+   "nivel": "fundamental",
+   "vagas": 1,
+   "vagasTexto": "01 + 2 CR",
+   "salario": "R$ 1.900,00",
+   "carga": "40h semanais",
+   "taxa": "R$ 86,00",
+   "requisitos": [
+    "Ensino Fundamental completo e certificado de curso de qualificação profissional em Mecânica Automotiva, admitidos cursos com denominações equivalentes ou formação técnica ou superior na área, desde que com conteúdo compatível com a qualificação exigida para o cargo.",
+    "Idade mínima de 18 anos na posse.",
+    "Aprovação em concurso público."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 24/01/2027, das 14h às 18h. 50 questões com 5 alternativas."
+    }
+   ],
+   "area": "operacional",
+   "profissoes": [
+    "mecanico"
+   ],
+   "materias": [
+    {
+     "nome": "Língua Portuguesa: Interpretação de Texto",
+     "questoes": 10,
+     "valor": 1.25,
+     "total": 12.5
+    },
+    {
+     "nome": "Matemática Básica",
+     "questoes": 10,
+     "valor": 1.25,
+     "total": 12.5
+    },
+    {
+     "nome": "Conhecimentos Específicos: Conhecimentos Profissionais",
+     "questoes": 15,
+     "valor": 2.5,
+     "total": 37.5
+    },
+    {
+     "nome": "Conhecimentos Específicos: Manutenção de Máquinas e Veículos",
+     "questoes": 15,
+     "valor": 2.5,
+     "total": 37.5
+    }
+   ],
+   "comuns": "fundamental",
+   "especificos": "Conhecimentos Profissionais: Funcionamento de motores de combustão interna. Componentes do motor ciclo Otto e ciclo Diesel. Sistema de alimentação e injeção de combustível. Sistema de lubrificação do motor. Sistema de arrefecimento. Sistema de ignição de motores a gasolina. Diagnóstico de falhas de partida. Funcionamento de embreagem e câmbio. Transmissão por eixos e juntas homocinéticas. Componentes do sistema de suspensão. Componentes do sistema de direção. Funcionamento de freios hidráulicos. Verificação de discos, pastilhas e lonas de freio. Diagnóstico de falhas em alternador e motor de partida. Noções de sensores e atuadores automotivos. Leitura de indicadores e códigos de falha automotivos. Substituição de correias e mangueiras. Troca de filtros e fluidos automotivos. Desmontagem e montagem de conjuntos mecânicos. Uso de torquímetro, paquímetro e ferramentas de oficina. Manutenção de Máquinas e Veículos: Fundamentos da manutenção de máquinas e veículos. Manutenção preventiva: conceitos e objetivos. Manutenção corretiva: conceitos e aplicações. Manutenção preditiva e monitoramento das condições de uso. Planejamento e organização dos serviços de manutenção. Controle e registro do histórico de manutenção. Ordens de serviço e documentação de manutenção. Gestão de ferramentas, materiais e peças. Identificação e prevenção de falhas operacionais. Inspeções periódicas e conservação de equipamentos. Segurança do trabalho em oficinas e áreas de manutenção. Organização, limpeza e conservação do ambiente de trabalho. Qualidade e padronização dos serviços de manutenção. Gestão de resíduos e sustentabilidade em oficinas. Uso eficiente e conservação da frota e dos equipamentos públicos."
+  },
+  {
+   "codigo": 6,
+   "nome": "Mecânico de Veículo Pesado",
+   "nivel": "fundamental",
+   "vagas": 1,
+   "vagasTexto": "01",
+   "salario": "R$ 2.000,00",
+   "carga": "40h semanais",
+   "taxa": "R$ 86,00",
+   "requisitos": [
+    "Ensino Fundamental completo e certificado de curso de qualificação profissional em Mecânica de Veículos Pesados ou em manutenção de motores diesel aplicável a veículos pesados, admitidos cursos com denominações equivalentes ou formação técnica ou superior na área, desde que com conteúdo compatível com a qualificação exigida para o cargo.",
+    "Idade mínima de 18 anos na posse.",
+    "Aprovação em concurso público."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 24/01/2027, das 14h às 18h. 50 questões com 5 alternativas."
+    }
+   ],
+   "area": "operacional",
+   "profissoes": [
+    "mecanico"
+   ],
+   "materias": [
+    {
+     "nome": "Língua Portuguesa: Interpretação de Texto",
+     "questoes": 10,
+     "valor": 1.25,
+     "total": 12.5
+    },
+    {
+     "nome": "Matemática Básica",
+     "questoes": 10,
+     "valor": 1.25,
+     "total": 12.5
+    },
+    {
+     "nome": "Conhecimentos Específicos: Conhecimentos Profissionais",
+     "questoes": 15,
+     "valor": 2.5,
+     "total": 37.5
+    },
+    {
+     "nome": "Conhecimentos Específicos: Manutenção de Máquinas e Veículos",
+     "questoes": 15,
+     "valor": 2.5,
+     "total": 37.5
+    }
+   ],
+   "comuns": "fundamental",
+   "especificos": "Conhecimentos Profissionais: Funcionamento de motores diesel de alta cilindrada. Sistemas de injeção eletrônica diesel. Diagnóstico de falhas em motores de caminhões. Sistemas de arrefecimento de veículos pesados. Sistemas de lubrificação de motores diesel. Compressores de ar e circuito pneumático. Válvulas e câmaras dos freios pneumáticos. Sistemas de freio de estacionamento de veículos pesados. Transmissão manual e automatizada de caminhões. Diferencial e redução de eixo. Árvores de transmissão e cardãs. Suspensão por feixes de molas e bolsas pneumáticas. Sistemas de direção hidráulica de caminhões. Sistemas hidráulicos de basculantes. Diagnóstico de falhas em alternadores de veículos pesados. Verificação de rodas, cubos e rolamentos. Manutenção de embreagens e acoplamentos pesados. Ferramentas e equipamentos de desmontagem de conjuntos pesados. Interpretação de indicadores eletrônicos do painel. Testes básicos em circuitos de alimentação e partida diesel. Manutenção de Máquinas e Veículos: Fundamentos da manutenção de máquinas e veículos. Manutenção preventiva: conceitos e objetivos. Manutenção corretiva: conceitos e aplicações. Manutenção preditiva e monitoramento das condições de uso. Planejamento e organização dos serviços de manutenção. Controle e registro do histórico de manutenção. Ordens de serviço e documentação de manutenção. Gestão de ferramentas, materiais e peças. Identificação e prevenção de falhas operacionais. Inspeções periódicas e conservação de equipamentos. Segurança do trabalho em oficinas e áreas de manutenção. Organização, limpeza e conservação do ambiente de trabalho. Qualidade e padronização dos serviços de manutenção. Gestão de resíduos e sustentabilidade em oficinas. Uso eficiente e conservação da frota e dos equipamentos públicos."
+  },
+  {
+   "codigo": 7,
+   "nome": "Merendeira",
+   "nivel": "fundamental",
+   "vagas": 30,
+   "vagasTexto": "30 + 70 CR",
+   "salario": "R$ 1.700,00",
+   "carga": "40h semanais",
+   "taxa": "R$ 86,00",
+   "requisitos": [
+    "Ensino Fundamental incompleto, com conclusão do 5º ano do Ensino Fundamental.",
+    "Idade mínima de 18 anos na posse.",
+    "Aprovação em concurso público."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 24/01/2027, das 14h às 18h. 50 questões com 5 alternativas."
+    }
+   ],
+   "area": "servicos_gerais",
+   "profissoes": [
+    "merenda"
+   ],
+   "materias": [
+    {
+     "nome": "Língua Portuguesa: Interpretação de Texto",
+     "questoes": 10,
+     "valor": 1.25,
+     "total": 12.5
+    },
+    {
+     "nome": "Matemática Básica",
+     "questoes": 10,
+     "valor": 1.25,
+     "total": 12.5
+    },
+    {
+     "nome": "Conhecimentos Específicos: Conhecimentos Profissionais",
+     "questoes": 15,
+     "valor": 2.5,
+     "total": 37.5
+    },
+    {
+     "nome": "Conhecimentos Específicos: Segurança Alimentar e Boas Práticas",
+     "questoes": 15,
+     "valor": 2.5,
+     "total": 37.5
+    }
+   ],
+   "comuns": "fundamental",
+   "especificos": "Conhecimentos Profissionais: Leitura e execução de cardápios da alimentação escolar. Pré-preparo de verduras, legumes e frutas. Técnicas de corte e porcionamento de ingredientes. Preparo de arroz, feijão e outros acompanhamentos. Preparo de carnes conforme o cardápio. Preparo de sopas, caldos e mingaus. Técnicas de cocção: fervura, assamento e refogado. Preparo de lanches e refeições para diferentes faixas etárias. Substituição orientada de ingredientes quando autorizada. Uso de receitas e fichas técnicas de preparo. Medição de ingredientes com utensílios domésticos. Cálculo simples de porções e rendimento. Organização da sequência de preparo das refeições. Uso de fogões, fornos e panelas industriais. Montagem de bandejas e serviço de distribuição. Ajuste prático de consistências alimentares conforme orientação técnica. Identificação de refeições destinadas a restrições alimentares informadas. Contagem de refeições produzidas e servidas. Registro de faltas de ingredientes para solicitação de reposição. Aproveitamento culinário de alimentos conforme orientação da nutricionista. Segurança Alimentar e Boas Práticas: Fundamentos da segurança alimentar e nutricional. Boas práticas de manipulação de alimentos. Higiene pessoal dos manipuladores de alimentos. Contaminação física, química e biológica dos alimentos. Contaminação cruzada e medidas preventivas. Doenças transmitidas por alimentos (DTA). Higienização de instalações, equipamentos e utensílios. Conservação e armazenamento seguro de alimentos. Controle de temperatura e cadeia de frio. Rotulagem, identificação e prazo de validade dos alimentos. Controle integrado de vetores e pragas. Qualidade da água utilizada nos serviços de alimentação. Gestão e descarte de resíduos alimentares. Legislação sanitária e fiscalização de alimentos. Procedimentos Operacionais Padronizados (POP) e controle higiênico-sanitário."
+  },
+  {
+   "codigo": 8,
+   "nome": "Mestre de Obras",
+   "nivel": "fundamental",
+   "vagas": 1,
+   "vagasTexto": "01",
+   "salario": "R$ 1.900,00",
+   "carga": "40h semanais",
+   "taxa": "R$ 86,00",
+   "requisitos": [
+    "Ensino Fundamental completo.",
+    "Idade mínima de 18 anos na posse.",
+    "Aprovação em concurso público."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 24/01/2027, das 14h às 18h. 50 questões com 5 alternativas."
+    }
+   ],
+   "area": "operacional",
+   "profissoes": [
+    "pedreiro"
+   ],
+   "materias": [
+    {
+     "nome": "Língua Portuguesa: Interpretação de Texto",
+     "questoes": 10,
+     "valor": 1.25,
+     "total": 12.5
+    },
+    {
+     "nome": "Matemática Básica",
+     "questoes": 10,
+     "valor": 1.25,
+     "total": 12.5
+    },
+    {
+     "nome": "Conhecimentos Específicos: Conhecimentos Profissionais",
+     "questoes": 15,
+     "valor": 2.5,
+     "total": 37.5
+    },
+    {
+     "nome": "Conhecimentos Específicos: Obras e Construção Civil",
+     "questoes": 15,
+     "valor": 2.5,
+     "total": 37.5
+    }
+   ],
+   "comuns": "fundamental",
+   "especificos": "Conhecimentos Profissionais: Distribuição diária de tarefas entre frentes de serviço. Sequenciamento prático de fundações, alvenaria e acabamento. Conferência de locação de eixos e níveis. Marcação de paredes e vãos. Acompanhamento da execução de formas e armações. Conferência de traços de argamassa e concreto. Orientação da execução de alvenaria. Verificação de prumo, nível e esquadro. Supervisão de chapisco, emboço e reboco. Supervisão de assentamento de pisos e revestimentos. Conferência de impermeabilizações executadas. Acompanhamento de concretagem e cura do concreto. Conferência de escoramento e desforma. Registro diário de serviços executados. Verificação de etapas concluídas antes do início da seguinte. Controle prático de equipes e produtividade. Identificação de erros de execução em campo. Orientação de correções de serviços construtivos. Conferência da qualidade final de acabamentos. Comunicação de necessidades técnicas ao responsável pela obra. Obras e Construção Civil: Fundamentos da construção civil. Etapas e fases de execução de obras. Planejamento e organização dos serviços de construção. Noções de leitura e interpretação de projetos. Materiais de construção: propriedades e aplicações gerais. Organização e segurança dos canteiros de obras. Controle de qualidade na construção civil. Noções de orçamento e quantitativos de materiais. Planejamento de recursos e controle de desperdícios. Conservação e manutenção de edificações públicas. Acessibilidade em edificações e espaços públicos. Sustentabilidade na construção civil. Gestão de resíduos da construção civil. Normas de segurança aplicáveis às atividades de construção. Fiscalização e acompanhamento de obras públicas."
+  },
+  {
+   "codigo": 9,
+   "nome": "Operário",
+   "nivel": "fundamental",
+   "vagas": 16,
+   "vagasTexto": "16 + 35 CR",
+   "salario": "R$ 1.700,00",
+   "carga": "40h semanais",
+   "taxa": "R$ 86,00",
+   "requisitos": [
+    "Ensino Fundamental completo.",
+    "Idade mínima de 18 anos na posse.",
+    "Aprovação em concurso público."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 24/01/2027, das 14h às 18h. 50 questões com 5 alternativas."
+    }
+   ],
+   "area": "servicos_gerais",
+   "profissoes": [
+    "servicos_gerais"
+   ],
+   "materias": [
+    {
+     "nome": "Língua Portuguesa: Interpretação de Texto",
+     "questoes": 10,
+     "valor": 1.25,
+     "total": 12.5
+    },
+    {
+     "nome": "Matemática Básica",
+     "questoes": 10,
+     "valor": 1.25,
+     "total": 12.5
+    },
+    {
+     "nome": "Conhecimentos Específicos: Conhecimentos Profissionais",
+     "questoes": 15,
+     "valor": 2.5,
+     "total": 37.5
+    },
+    {
+     "nome": "Conhecimentos Específicos: Limpeza e Conservação de Espaços Públicos",
+     "questoes": 15,
+     "valor": 2.5,
+     "total": 37.5
+    }
+   ],
+   "comuns": "fundamental",
+   "especificos": "Conhecimentos Profissionais: Abertura manual de pequenas valetas e canais. Carregamento e descarregamento manual de materiais. Escavação manual e movimentação de terra. Aterro e compactação manual de solo. Apoio à recuperação de estradas vicinais. Reparo simples de acostamentos e caminhos de pedestres. Desobstrução manual de pequenas drenagens superficiais. Preparação de massa para serviços simples de manutenção. Transporte de areia, brita e cimento em carrinhos. Auxílio à execução de pequenas obras públicas. Apoio à instalação de cercas e mourões. Retirada de vegetação em áreas de serviço. Operação de ferramentas manuais de obra. Organização de materiais junto às frentes de trabalho. Apoio à conservação de praças e equipamentos urbanos. Recomposição simples de terrenos após serviços. Remoção de entulhos produzidos em manutenção urbana. Nivelamento manual de pequenas áreas. Apoio à montagem e desmontagem de estruturas simples. Limpeza operacional de ferramentas e materiais de obra. Limpeza e Conservação de Espaços Públicos: Fundamentos da limpeza e conservação de ambientes públicos. Higiene e conservação dos espaços coletivos. Saneamento básico e saúde ambiental. Resíduos sólidos: conceitos e classificação. Coleta seletiva e reciclagem de resíduos. Segregação e acondicionamento adequado de resíduos. Destinação ambientalmente adequada dos resíduos. Política Nacional de Resíduos Sólidos. Educação ambiental e responsabilidade coletiva. Biossegurança nas atividades de limpeza e conservação. Prevenção de acidentes em ambientes de trabalho. Equipamentos de proteção individual e coletiva. Uso seguro e armazenamento de produtos de limpeza. Sustentabilidade e uso racional de água e materiais. Preservação e conservação do patrimônio público."
+  },
+  {
+   "codigo": 10,
+   "nome": "Pedreiro",
+   "nivel": "fundamental",
+   "vagas": 3,
+   "vagasTexto": "03 + 7 CR",
+   "salario": "R$ 1.900,00",
+   "carga": "40h semanais",
+   "taxa": "R$ 86,00",
+   "requisitos": [
+    "Ensino Fundamental incompleto, com conclusão do 5º ano do Ensino Fundamental.",
+    "Idade mínima de 18 anos na posse.",
+    "Aprovação em concurso público."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 24/01/2027, das 14h às 18h. 50 questões com 5 alternativas."
+    }
+   ],
+   "area": "operacional",
+   "profissoes": [
+    "pedreiro"
+   ],
+   "materias": [
+    {
+     "nome": "Língua Portuguesa: Interpretação de Texto",
+     "questoes": 10,
+     "valor": 1.25,
+     "total": 12.5
+    },
+    {
+     "nome": "Matemática Básica",
+     "questoes": 10,
+     "valor": 1.25,
+     "total": 12.5
+    },
+    {
+     "nome": "Conhecimentos Específicos: Conhecimentos Profissionais",
+     "questoes": 15,
+     "valor": 2.5,
+     "total": 37.5
+    },
+    {
+     "nome": "Conhecimentos Específicos: Obras e Construção Civil",
+     "questoes": 15,
+     "valor": 2.5,
+     "total": 37.5
+    }
+   ],
+   "comuns": "fundamental",
+   "especificos": "Conhecimentos Profissionais: Preparo de argamassas e concretos simples. Dosagem de materiais em traços de obra. Levantamento de alvenaria de vedação. Assentamento de blocos cerâmicos e de concreto. Marcação de paredes com linha e nível. Execução de chapisco, emboço e reboco. Aplicação de revestimentos argamassados. Assentamento de pisos e azulejos. Execução de contrapisos e regularizações. Construção e reparo de calçadas. Assentamento de meios-fios e guias. Execução de pequenas fundações. Montagem simples de formas para concreto. Concretagem de peças não estruturais conforme orientação. Execução de pequenas rampas e degraus. Reparo de fissuras em revestimentos. Reparos em muros e paredes. Utilização de prumo, nível e esquadro. Corte e ajuste de peças de alvenaria e revestimento. Acabamento e rejuntamento de pisos e revestimentos. Obras e Construção Civil: Fundamentos da construção civil. Etapas e fases de execução de obras. Planejamento e organização dos serviços de construção. Noções de leitura e interpretação de projetos. Materiais de construção: propriedades e aplicações gerais. Organização e segurança dos canteiros de obras. Controle de qualidade na construção civil. Noções de orçamento e quantitativos de materiais. Planejamento de recursos e controle de desperdícios. Conservação e manutenção de edificações públicas. Acessibilidade em edificações e espaços públicos. Sustentabilidade na construção civil. Gestão de resíduos da construção civil. Normas de segurança aplicáveis às atividades de construção. Fiscalização e acompanhamento de obras públicas."
+  },
+  {
+   "codigo": 11,
+   "nome": "Pintor",
+   "nivel": "fundamental",
+   "vagas": 1,
+   "vagasTexto": "01 + 1 CR",
+   "salario": "R$ 1.700,00",
+   "carga": "40h semanais",
+   "taxa": "R$ 86,00",
+   "requisitos": [
+    "Ensino Fundamental completo.",
+    "Idade mínima de 18 anos na posse.",
+    "Aprovação em concurso público."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 24/01/2027, das 14h às 18h. 50 questões com 5 alternativas."
+    }
+   ],
+   "area": "operacional",
+   "profissoes": [
+    "pedreiro"
+   ],
+   "materias": [
+    {
+     "nome": "Língua Portuguesa: Interpretação de Texto",
+     "questoes": 10,
+     "valor": 1.25,
+     "total": 12.5
+    },
+    {
+     "nome": "Matemática Básica",
+     "questoes": 10,
+     "valor": 1.25,
+     "total": 12.5
+    },
+    {
+     "nome": "Conhecimentos Específicos: Conhecimentos Profissionais",
+     "questoes": 15,
+     "valor": 2.5,
+     "total": 37.5
+    },
+    {
+     "nome": "Conhecimentos Específicos: Obras e Construção Civil",
+     "questoes": 15,
+     "valor": 2.5,
+     "total": 37.5
+    }
+   ],
+   "comuns": "fundamental",
+   "especificos": "Conhecimentos Profissionais: Preparação de paredes para pintura. Limpeza e raspagem de superfícies antigas. Correção de pequenas imperfeições com massa. Aplicação de selador e fundo preparador. Aplicação de massa corrida e massa acrílica. Lixamento de paredes e tetos. Preparação e diluição de tintas conforme fabricante. Pintura de paredes internas. Pintura de fachadas e muros. Pintura de portas e esquadrias. Pintura em superfícies metálicas. Tratamento básico de superfícies com ferrugem. Pintura em madeira e aplicação de verniz. Uso de rolos, trinchas e pincéis. Aplicação de tinta com equipamentos de pulverização. Técnicas de recorte em cantos e acabamentos. Seleção de tintas conforme tipo de substrato. Identificação de bolhas, descascamento e outras falhas. Execução de demãos e observação do intervalo de secagem. Preparação e proteção de mobiliário antes da pintura. Obras e Construção Civil: Fundamentos da construção civil. Etapas e fases de execução de obras. Planejamento e organização dos serviços de construção. Noções de leitura e interpretação de projetos. Materiais de construção: propriedades e aplicações gerais. Organização e segurança dos canteiros de obras. Controle de qualidade na construção civil. Noções de orçamento e quantitativos de materiais. Planejamento de recursos e controle de desperdícios. Conservação e manutenção de edificações públicas. Acessibilidade em edificações e espaços públicos. Sustentabilidade na construção civil. Gestão de resíduos da construção civil. Normas de segurança aplicáveis às atividades de construção. Fiscalização e acompanhamento de obras públicas."
+  },
+  {
+   "codigo": 12,
+   "nome": "Porteiro",
+   "nivel": "fundamental",
+   "vagas": 7,
+   "vagasTexto": "07 + 16 CR",
+   "salario": "R$ 1.700,00",
+   "carga": "40h semanais",
+   "taxa": "R$ 86,00",
+   "requisitos": [
+    "Ensino Fundamental completo.",
+    "Idade mínima de 18 anos na posse.",
+    "Aprovação em concurso público."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 24/01/2027, das 14h às 18h. 50 questões com 5 alternativas."
+    }
+   ],
+   "area": "servicos_gerais",
+   "profissoes": [
+    "vigia"
+   ],
+   "materias": [
+    {
+     "nome": "Língua Portuguesa: Interpretação de Texto",
+     "questoes": 10,
+     "valor": 1.25,
+     "total": 12.5
+    },
+    {
+     "nome": "Matemática Básica",
+     "questoes": 10,
+     "valor": 1.25,
+     "total": 12.5
+    },
+    {
+     "nome": "Conhecimentos Específicos: Conhecimentos Profissionais",
+     "questoes": 15,
+     "valor": 2.5,
+     "total": 37.5
+    },
+    {
+     "nome": "Conhecimentos Específicos: Atendimento ao Público",
+     "questoes": 15,
+     "valor": 2.5,
+     "total": 37.5
+    }
+   ],
+   "comuns": "fundamental",
+   "especificos": "Conhecimentos Profissionais: Controle de entrada e saída de pessoas em prédios públicos. Conferência de autorizações de ingresso. Cadastro de visitantes conforme orientações do órgão. Conferência de identificação para acesso a setores restritos. Entrega e recolhimento de crachás de visitante. Controle de entrada de prestadores de serviço. Registro de circulação de veículos nas instalações. Recebimento e encaminhamento de correspondências. Controle de chaves e acesso a salas autorizadas. Abertura e fechamento de portões e acessos. Conferência de horários de funcionamento das unidades. Orientação sobre setores e dependências do prédio. Registro de entradas excepcionais fora do expediente. Comunicação de alterações no fluxo habitual de visitantes. Observação de portas e portões ao iniciar o turno. Controle de entrada de materiais e equipamentos. Encaminhamento de entregas aos setores responsáveis. Registro de ocorrências na portaria. Organização de livros e planilhas de acesso. Procedimentos de passagem de turno entre porteiros. Atendimento ao Público: Princípios e fundamentos do atendimento ao público. Qualidade e eficiência no atendimento ao cidadão. Comunicação verbal e não verbal. Comunicação clara, objetiva e respeitosa. Atendimento presencial e telefônico. Atendimento digital e comunicação eletrônica. Atendimento prioritário e direitos dos usuários. Acessibilidade e atendimento inclusivo. Ética e postura profissional no atendimento. Sigilo profissional e proteção de informações pessoais. Técnicas de escuta ativa e acolhimento. Administração de conflitos e atendimento a situações difíceis. Organização do fluxo de atendimento e encaminhamento de demandas. Relações interpessoais e trabalho em equipe. Humanização do atendimento e respeito à diversidade."
+  },
+  {
+   "codigo": 13,
+   "nome": "Soldador",
+   "nivel": "fundamental",
+   "vagas": 1,
+   "vagasTexto": "01",
+   "salario": "R$ 1.900,00",
+   "carga": "40h semanais",
+   "taxa": "R$ 86,00",
+   "requisitos": [
+    "Ensino Fundamental completo e certificado de curso de qualificação profissional em Soldagem, admitidos cursos com denominações equivalentes ou formação técnica ou superior na área, desde que com conteúdo compatível com a qualificação exigida para o cargo.",
+    "Idade mínima de 18 anos na posse.",
+    "Aprovação em concurso público."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 24/01/2027, das 14h às 18h. 50 questões com 5 alternativas."
+    }
+   ],
+   "area": "operacional",
+   "profissoes": [
+    "mecanico"
+   ],
+   "materias": [
+    {
+     "nome": "Língua Portuguesa: Interpretação de Texto",
+     "questoes": 10,
+     "valor": 1.25,
+     "total": 12.5
+    },
+    {
+     "nome": "Matemática Básica",
+     "questoes": 10,
+     "valor": 1.25,
+     "total": 12.5
+    },
+    {
+     "nome": "Conhecimentos Específicos: Conhecimentos Profissionais",
+     "questoes": 15,
+     "valor": 2.5,
+     "total": 37.5
+    },
+    {
+     "nome": "Conhecimentos Específicos: Segurança no Trabalho",
+     "questoes": 15,
+     "valor": 2.5,
+     "total": 37.5
+    }
+   ],
+   "comuns": "fundamental",
+   "especificos": "Conhecimentos Profissionais: Fundamentos dos processos de soldagem. Identificação de eletrodos e consumíveis de solda. Soldagem por eletrodo revestido. Regulagem de corrente em máquinas de solda. Preparação de juntas e bordas para soldagem. Limpeza de superfícies metálicas antes da solda. Soldagem em posições plana, horizontal e vertical. Fundamentos do processo MIG/MAG. Fundamentos do processo TIG. Regulagem de tensão e velocidade de alimentação de arame. Identificação de metais ferrosos e não ferrosos. Corte de metais com ferramentas apropriadas. Preparação de peças para montagem e ponteamento. União de chapas e perfis metálicos. Inspeção visual de cordões de solda. Reconhecimento de porosidade, trincas e falta de fusão. Correção de defeitos usuais de soldagem. Operação de esmerilhadeira em acabamento de soldas. Leitura básica de símbolos de soldagem em desenhos. Fabricação e reparo de grades, portões e estruturas metálicas simples. Segurança no Trabalho: Fundamentos da segurança e saúde no trabalho. Princípios de prevenção de acidentes de trabalho. Normas Regulamentadoras de Segurança e Saúde no Trabalho. Identificação de perigos e avaliação de riscos ocupacionais. Gerenciamento de Riscos Ocupacionais (GRO). Programa de Gerenciamento de Riscos (PGR). Equipamentos de Proteção Individual (EPI). Equipamentos de Proteção Coletiva (EPC). Riscos físicos, químicos, biológicos, ergonômicos e de acidentes. Medidas de prevenção e controle de riscos ocupacionais. Sinalização de segurança nos ambientes de trabalho. Ergonomia e prevenção de doenças ocupacionais. Prevenção e combate a princípios de incêndio. Procedimentos de emergência e primeiros socorros. Comunicação, registro e investigação de acidentes de trabalho."
+  },
+  {
+   "codigo": 14,
+   "nome": "Supervisor de Conservação de Açougue",
+   "nivel": "fundamental",
+   "vagas": 1,
+   "vagasTexto": "01",
+   "salario": "R$ 1.700,00",
+   "carga": "40h semanais",
+   "taxa": "R$ 86,00",
+   "requisitos": [
+    "Ensino Fundamental completo.",
+    "Idade mínima de 18 anos na posse.",
+    "Aprovação em concurso público."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 24/01/2027, das 14h às 18h. 50 questões com 5 alternativas."
+    }
+   ],
+   "area": "servicos_gerais",
+   "profissoes": [
+    "merenda",
+    "servicos_gerais"
+   ],
+   "materias": [
+    {
+     "nome": "Língua Portuguesa: Interpretação de Texto",
+     "questoes": 10,
+     "valor": 1.25,
+     "total": 12.5
+    },
+    {
+     "nome": "Matemática Básica",
+     "questoes": 10,
+     "valor": 1.25,
+     "total": 12.5
+    },
+    {
+     "nome": "Conhecimentos Específicos: Conhecimentos Profissionais",
+     "questoes": 15,
+     "valor": 2.5,
+     "total": 37.5
+    },
+    {
+     "nome": "Conhecimentos Específicos: Segurança Alimentar e Boas Práticas",
+     "questoes": 15,
+     "valor": 2.5,
+     "total": 37.5
+    }
+   ],
+   "comuns": "fundamental",
+   "especificos": "Conhecimentos Profissionais: Organização operacional de boxes e áreas de açougue municipal. Acompanhamento do funcionamento de balcões refrigerados. Verificação do desempenho de câmaras frias. Identificação de defeitos em equipamentos de refrigeração. Conferência de condições de conservação de bancadas. Organização de áreas de recebimento de produtos cárneos. Verificação de integridade de embalagens no recebimento. Controle operacional de entrada e saída de produtos. Identificação de alterações perceptíveis de cor e odor de carnes. Verificação de registros e identificação de lotes de mercadorias. Organização de equipamentos de corte e utensílios do setor. Inspeção visual da conservação de pisos e paredes do açougue. Identificação de necessidades de reparo hidráulico no estabelecimento. Identificação de necessidades de reparo elétrico no estabelecimento. Organização de cronograma de serviços de conservação predial. Solicitação de manutenção de balcões e câmaras frias. Controle de funcionamento de portas e vedação de equipamentos. Conferência de instrumentos de pesagem e sua integridade. Registro de falhas de infraestrutura e equipamentos. Comunicação de irregularidades ao responsável técnico ou à fiscalização competente. Segurança Alimentar e Boas Práticas: Fundamentos da segurança alimentar e nutricional. Boas práticas de manipulação de alimentos. Higiene pessoal dos manipuladores de alimentos. Contaminação física, química e biológica dos alimentos. Contaminação cruzada e medidas preventivas. Doenças transmitidas por alimentos (DTA). Higienização de instalações, equipamentos e utensílios. Conservação e armazenamento seguro de alimentos. Controle de temperatura e cadeia de frio. Rotulagem, identificação e prazo de validade dos alimentos. Controle integrado de vetores e pragas. Qualidade da água utilizada nos serviços de alimentação. Gestão e descarte de resíduos alimentares. Legislação sanitária e fiscalização de alimentos. Procedimentos Operacionais Padronizados (POP) e controle higiênico-sanitário."
+  },
+  {
+   "codigo": 15,
+   "nome": "Supervisor de Conservação de Obras",
+   "nivel": "fundamental",
+   "vagas": 1,
+   "vagasTexto": "01 + 2 CR",
+   "salario": "R$ 1.900,00",
+   "carga": "40h semanais",
+   "taxa": "R$ 86,00",
+   "requisitos": [
+    "Ensino Fundamental completo.",
+    "Idade mínima de 18 anos na posse.",
+    "Aprovação em concurso público."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 24/01/2027, das 14h às 18h. 50 questões com 5 alternativas."
+    }
+   ],
+   "area": "operacional",
+   "profissoes": [
+    "pedreiro"
+   ],
+   "materias": [
+    {
+     "nome": "Língua Portuguesa: Interpretação de Texto",
+     "questoes": 10,
+     "valor": 1.25,
+     "total": 12.5
+    },
+    {
+     "nome": "Matemática Básica",
+     "questoes": 10,
+     "valor": 1.25,
+     "total": 12.5
+    },
+    {
+     "nome": "Conhecimentos Específicos: Conhecimentos Profissionais",
+     "questoes": 15,
+     "valor": 2.5,
+     "total": 37.5
+    },
+    {
+     "nome": "Conhecimentos Específicos: Obras e Construção Civil",
+     "questoes": 15,
+     "valor": 2.5,
+     "total": 37.5
+    }
+   ],
+   "comuns": "fundamental",
+   "especificos": "Conhecimentos Profissionais: Inspeção de defeitos em prédios e equipamentos municipais. Identificação de infiltrações em paredes e coberturas. Avaliação visual de fissuras em revestimentos. Inspeção de desgaste de pisos e calçadas. Levantamento de serviços de reparo necessários. Programação de equipes de manutenção predial. Distribuição de ordens de serviço de conservação. Supervisão de reparos de alvenaria e revestimentos. Acompanhamento de troca de telhas e reparos de cobertura. Inspeção de calhas e condutores pluviais. Verificação do estado de portas e esquadrias. Supervisão de pequenos serviços de pintura. Acompanhamento de reposição de pisos e revestimentos. Conferência de serviços de vedação e impermeabilização. Diagnóstico de problemas aparentes em passeios públicos. Controle de conclusão de pequenos serviços de reparo. Registro fotográfico de defeitos e correções. Priorização de intervenções conforme condição de uso do imóvel. Vistoria de entrega de serviços de manutenção. Comunicação de problemas estruturais à equipe técnica habilitada. Obras e Construção Civil: Fundamentos da construção civil. Etapas e fases de execução de obras. Planejamento e organização dos serviços de construção. Noções de leitura e interpretação de projetos. Materiais de construção: propriedades e aplicações gerais. Organização e segurança dos canteiros de obras. Controle de qualidade na construção civil. Noções de orçamento e quantitativos de materiais. Planejamento de recursos e controle de desperdícios. Conservação e manutenção de edificações públicas. Acessibilidade em edificações e espaços públicos. Sustentabilidade na construção civil. Gestão de resíduos da construção civil. Normas de segurança aplicáveis às atividades de construção. Fiscalização e acompanhamento de obras públicas."
+  },
+  {
+   "codigo": 16,
+   "nome": "Vigilante",
+   "nivel": "fundamental",
+   "vagas": 22,
+   "vagasTexto": "22 + 49 CR",
+   "salario": "R$ 1.700,00",
+   "carga": "40h semanais",
+   "taxa": "R$ 86,00",
+   "requisitos": [
+    "Ensino Fundamental completo.",
+    "Idade mínima de 18 anos na posse.",
+    "Aprovação em concurso público."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 24/01/2027, das 14h às 18h. 50 questões com 5 alternativas."
+    }
+   ],
+   "area": "servicos_gerais",
+   "profissoes": [
+    "vigia"
+   ],
+   "materias": [
+    {
+     "nome": "Língua Portuguesa: Interpretação de Texto",
+     "questoes": 10,
+     "valor": 1.25,
+     "total": 12.5
+    },
+    {
+     "nome": "Matemática Básica",
+     "questoes": 10,
+     "valor": 1.25,
+     "total": 12.5
+    },
+    {
+     "nome": "Conhecimentos Específicos: Conhecimentos Profissionais",
+     "questoes": 15,
+     "valor": 2.5,
+     "total": 37.5
+    },
+    {
+     "nome": "Conhecimentos Específicos: Segurança Patrimonial",
+     "questoes": 15,
+     "valor": 2.5,
+     "total": 37.5
+    }
+   ],
+   "comuns": "fundamental",
+   "especificos": "Conhecimentos Profissionais: Rondas periódicas em prédios municipais. Inspeção de portas, janelas e acessos durante rondas. Verificação de travamento de entradas e saídas. Monitoramento visual de pátios e estacionamentos. Operação de sistemas de videomonitoramento. Observação de alarmes e sensores patrimoniais. Registro de anormalidades em livro de ocorrências. Comunicação de movimentações suspeitas à chefia. Preservação de local de ocorrência até chegada da autoridade. Procedimentos de entrega e recebimento de posto. Conferência de materiais sob guarda do posto. Fiscalização visual de áreas externas no turno noturno. Identificação de iluminação defeituosa em pontos sensíveis. Verificação de bens e ambientes ao encerrar expediente. Acompanhamento de prestadores autorizados em áreas restritas. Registro de danos e sinais de arrombamento. Procedimento de acionamento da guarda ou polícia quando necessário. Observação de entrada indevida fora do expediente. Verificação de travamento de veículos e depósitos públicos. Preparação de relatório de ronda e comunicação de ocorrências. Segurança Patrimonial: Fundamentos da segurança patrimonial. Proteção e conservação do patrimônio público. Segurança preventiva em instalações públicas. Identificação de riscos e situações de vulnerabilidade. Princípios de controle e organização de acesso. Segurança de pessoas e instalações. Prevenção de ocorrências e situações de risco. Comunicação e registro de ocorrências. Procedimentos gerais de segurança em prédios públicos. Prevenção e combate a princípios de incêndio. Procedimentos de emergência e evacuação de ambientes. Mediação de conflitos e comunicação interpessoal. Direitos humanos e respeito à dignidade das pessoas. Ética, responsabilidade e postura profissional. Cooperação com os órgãos de segurança e serviços de emergência."
+  },
+  {
+   "codigo": 17,
+   "nome": "Agente Administrativo I e II",
+   "nivel": "medio",
+   "vagas": 22,
+   "vagasTexto": "22 + 51 CR",
+   "salario": "R$ 1.900,00",
+   "carga": "40h semanais",
+   "taxa": "R$ 126,00",
+   "requisitos": [
+    "Ensino Médio completo.",
+    "Idade mínima de 18 anos na posse.",
+    "Aprovação em concurso público."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 24/01/2027, das 8h às 12h. 50 questões com 5 alternativas."
+    }
+   ],
+   "area": "administrativo",
+   "profissoes": [
+    "administrativo"
+   ],
+   "materias": [
+    {
+     "nome": "Língua Portuguesa",
+     "questoes": 10,
+     "valor": 1.25,
+     "total": 12.5
+    },
+    {
+     "nome": "Noções de Informática",
+     "questoes": 10,
+     "valor": 1.25,
+     "total": 12.5
+    },
+    {
+     "nome": "Conhecimentos Específicos: Conhecimentos Profissionais",
+     "questoes": 15,
+     "valor": 2.5,
+     "total": 37.5
+    },
+    {
+     "nome": "Conhecimentos Específicos: Gestão Pública",
+     "questoes": 15,
+     "valor": 2.5,
+     "total": 37.5
+    }
+   ],
+   "comuns": "medio",
+   "especificos": "Conhecimentos Profissionais: Redação e elaboração de ofícios e memorandos. Produção de despachos e comunicações administrativas. Técnicas de redação oficial. Registro e tramitação de processos administrativos. Protocolo e distribuição de correspondências. Classificação, organização e arquivamento de processos. Controle de prazos e pendências administrativas. Organização de agendas e reuniões de trabalho. Elaboração de atas e registros de reuniões. Confecção de planilhas de controle de serviços. Uso de processadores de texto nas rotinas de expediente. Elaboração de relatórios administrativos simples. Controle de material de expediente e almoxarifado. Inventário básico e controle de bens patrimoniais. Conferência de notas fiscais e documentos de entrega. Atendimento e encaminhamento interno de solicitações administrativas. Rotinas de compras e requisições de materiais. Organização de cadastros e bancos de dados de usuários. Operação de sistemas administrativos e de protocolo. Conferência e instrução documental de processos. Gestão Pública: Princípios constitucionais da Administração Pública. Administração pública direta e indireta. Organização administrativa dos municípios. Atos administrativos: conceitos, elementos e atributos. Poderes e deveres da Administração Pública. Poder de polícia administrativa. Processo administrativo e seus princípios. Ética e responsabilidade no serviço público. Transparência e acesso à informação pública. Controle interno e externo da Administração Pública. Planejamento e gestão de serviços públicos municipais. Políticas públicas e prestação de serviços à população. Gestão de recursos públicos e eficiência administrativa. Responsabilização e integridade na gestão pública. Participação popular e controle social da Administração Pública."
+  },
+  {
+   "codigo": 18,
+   "nome": "Auxiliar de Contabilidade",
+   "nivel": "medio",
+   "vagas": 3,
+   "vagasTexto": "03 + 5 CR",
+   "salario": "R$ 1.900,00",
+   "carga": "40h semanais",
+   "taxa": "R$ 126,00",
+   "requisitos": [
+    "Ensino Médio completo.",
+    "Idade mínima de 18 anos na posse.",
+    "Aprovação em concurso público."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 24/01/2027, das 8h às 12h. 50 questões com 5 alternativas."
+    }
+   ],
+   "area": "administrativo",
+   "profissoes": [
+    "contabilidade"
+   ],
+   "materias": [
+    {
+     "nome": "Língua Portuguesa",
+     "questoes": 10,
+     "valor": 1.25,
+     "total": 12.5
+    },
+    {
+     "nome": "Noções de Informática",
+     "questoes": 10,
+     "valor": 1.25,
+     "total": 12.5
+    },
+    {
+     "nome": "Conhecimentos Específicos: Conhecimentos Profissionais",
+     "questoes": 15,
+     "valor": 2.5,
+     "total": 37.5
+    },
+    {
+     "nome": "Conhecimentos Específicos: Contabilidade Pública",
+     "questoes": 15,
+     "valor": 2.5,
+     "total": 37.5
+    }
+   ],
+   "comuns": "medio",
+   "especificos": "Conhecimentos Profissionais: Escrituração contábil básica de fatos administrativos. Classificação contábil de documentos de despesa. Conferência de notas fiscais e recibos para pagamento. Lançamentos contábeis em sistemas informatizados. Conciliação bancária de contas municipais. Controle de saldos e movimentações financeiras. Preparação de documentos para empenho. Conferência de liquidações de despesas. Organização documental de ordens de pagamento. Controle de adiantamentos e suprimentos de fundos. Identificação de retenções tributárias usuais em pagamentos. Conferência de folha de pagamento para registro contábil. Controle de bens móveis e registros patrimoniais. Procedimentos auxiliares de inventário patrimonial. Conciliação de contas do ativo e passivo. Organização de comprovantes para prestação de contas. Conferência de extratos e demonstrativos financeiros. Apoio ao encerramento contábil mensal. Uso do Plano de Contas Aplicado ao Setor Público nos lançamentos. Operação de sistemas de execução orçamentária e financeira. Contabilidade Pública: Conceitos e princípios da contabilidade aplicada ao setor público. Estrutura e organização do orçamento público. Plano Plurianual (PPA). Lei de Diretrizes Orçamentárias (LDO). Lei Orçamentária Anual (LOA). Princípios orçamentários. Receita pública: conceitos e classificações. Despesa pública: conceitos e classificações. Estágios da receita e da despesa pública. Créditos adicionais e alterações orçamentárias. Restos a pagar e despesas de exercícios anteriores. Patrimônio público e variações patrimoniais. Demonstrações contábeis aplicadas ao setor público. Lei de Responsabilidade Fiscal e equilíbrio das contas públicas. Transparência, prestação de contas e controle da gestão fiscal."
+  },
+  {
+   "codigo": 19,
+   "nome": "Digitador",
+   "nivel": "medio",
+   "vagas": 9,
+   "vagasTexto": "09 + 20 CR",
+   "salario": "R$ 1.700,00",
+   "carga": "40h semanais",
+   "taxa": "R$ 126,00",
+   "requisitos": [
+    "Ensino Médio completo.",
+    "Idade mínima de 18 anos na posse.",
+    "Aprovação em concurso público."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 24/01/2027, das 8h às 12h. 50 questões com 5 alternativas."
+    }
+   ],
+   "area": "administrativo",
+   "profissoes": [
+    "administrativo"
+   ],
+   "materias": [
+    {
+     "nome": "Língua Portuguesa",
+     "questoes": 10,
+     "valor": 1.25,
+     "total": 12.5
+    },
+    {
+     "nome": "Noções de Informática",
+     "questoes": 10,
+     "valor": 1.25,
+     "total": 12.5
+    },
+    {
+     "nome": "Conhecimentos Específicos: Conhecimentos Profissionais",
+     "questoes": 15,
+     "valor": 2.5,
+     "total": 37.5
+    },
+    {
+     "nome": "Conhecimentos Específicos: Informática e Gestão Documental",
+     "questoes": 15,
+     "valor": 2.5,
+     "total": 37.5
+    }
+   ],
+   "comuns": "medio",
+   "especificos": "Conhecimentos Profissionais: Técnicas de digitação alfanumérica. Precisão e velocidade em entrada de dados. Operação de teclados e atalhos de produtividade. Inserção de dados em formulários eletrônicos. Revisão ortográfica de textos digitados. Conferência de consistência entre documentos e lançamentos. Formatação básica de textos administrativos. Utilização de tabelas em editores de texto. Criação e preenchimento de planilhas eletrônicas. Fórmulas básicas de planilha: soma, média e contagem. Ordenação e filtragem de registros. Padronização de cadastros de cidadãos e servidores. Importação e exportação de dados tabulares. Leitura de documentos digitalizados para transcrição. Tratamento de erros de preenchimento de cadastros. Atualização de bases de dados de sistemas municipais. Conferência de campos obrigatórios e validação de entradas. Preparação de etiquetas, relações e relatórios de cadastro. Utilização de scanners e equipamentos de entrada de dados. Produção de relatórios simples a partir de dados digitados. Informática e Gestão Documental: Fundamentos da gestão de documentos na Administração Pública. Produção, recebimento e tramitação de documentos. Classificação e organização documental. Arquivamento de documentos físicos e digitais. Gestão eletrônica de documentos. Digitalização e organização de arquivos. Sistemas informatizados de protocolo e tramitação. Padronização e nomenclatura de documentos digitais. Controle de versões e atualização de documentos. Segurança da informação na gestão documental. Confidencialidade, integridade e disponibilidade da informação. Lei Geral de Proteção de Dados Pessoais (LGPD). Preservação digital e recuperação de informações. Tabelas de temporalidade e destinação de documentos. Transparência administrativa e acesso à informação pública."
+  },
+  {
+   "codigo": 20,
+   "nome": "Educador Social",
+   "nivel": "medio",
+   "vagas": 3,
+   "vagasTexto": "03 + 5 CR",
+   "salario": "R$ 1.700,00",
+   "carga": "40h semanais",
+   "taxa": "R$ 126,00",
+   "requisitos": [
+    "Ensino Médio completo.",
+    "Idade mínima de 18 anos na posse.",
+    "Aprovação em concurso público."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 24/01/2027, das 8h às 12h. 50 questões com 5 alternativas."
+    }
+   ],
+   "area": "social_juridico",
+   "profissoes": [
+    "educador_social"
+   ],
+   "materias": [
+    {
+     "nome": "Língua Portuguesa",
+     "questoes": 10,
+     "valor": 1.25,
+     "total": 12.5
+    },
+    {
+     "nome": "Noções de Informática",
+     "questoes": 10,
+     "valor": 1.25,
+     "total": 12.5
+    },
+    {
+     "nome": "Conhecimentos Específicos: Conhecimentos Profissionais",
+     "questoes": 15,
+     "valor": 2.5,
+     "total": 37.5
+    },
+    {
+     "nome": "Conhecimentos Específicos: Noções de Políticas Públicas e Assistência Social",
+     "questoes": 15,
+     "valor": 2.5,
+     "total": 37.5
+    }
+   ],
+   "comuns": "medio",
+   "especificos": "Conhecimentos Profissionais: Planejamento de oficinas socioeducativas. Organização de atividades de convivência por faixa etária. Dinâmicas de grupo e práticas de integração. Oficinas de expressão artística e cultural. Atividades lúdicas com crianças e adolescentes. Apoio à participação de adolescentes em projetos comunitários. Condução de rodas de conversa sobre situações cotidianas. Estímulo a habilidades de comunicação e cooperação. Acompanhamento de frequência em atividades socioeducativas. Registro de atividades e evolução dos participantes. Identificação de demandas que exigem encaminhamento à equipe técnica. Estratégias práticas para engajamento de usuários nos serviços. Desenvolvimento de atividades de educação para cidadania. Elaboração de materiais educativos acessíveis. Organização de eventos de integração comunitária. Apoio às atividades de convivência com pessoas idosas. Condução de atividades para fortalecimento de autonomia no cotidiano. Manejo de comportamento e combinados de convivência em grupos. Acompanhamento de participantes em atividades externas autorizadas. Avaliação participativa das oficinas socioeducativas. Noções de Políticas Públicas e Assistência Social: Direitos sociais previstos na Constituição Federal. Noções de direitos humanos e cidadania. Conceitos básicos de políticas públicas e assistência social. Noções sobre o Sistema Único de Assistência Social (SUAS). Proteção social básica e especial. Principais funções dos CRAS e CREAS. Vulnerabilidade e risco social. Direitos da criança, do adolescente, da pessoa idosa e da pessoa com deficiência. Proteção à família e convivência comunitária. Rede de proteção social. Participação da comunidade. Ética, sigilo e atendimento humanizado ao cidadão."
+  },
+  {
+   "codigo": 21,
+   "nome": "Fiscal de Obras",
+   "nivel": "medio",
+   "vagas": 2,
+   "vagasTexto": "02 + 4 CR",
+   "salario": "R$ 1.800,00",
+   "carga": "40h semanais",
+   "taxa": "R$ 126,00",
+   "requisitos": [
+    "Ensino Médio completo.",
+    "Idade mínima de 18 anos na posse.",
+    "Aprovação em concurso público."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 24/01/2027, das 8h às 12h. 50 questões com 5 alternativas."
+    }
+   ],
+   "area": "administrativo",
+   "profissoes": [
+    "fiscal_obras"
+   ],
+   "materias": [
+    {
+     "nome": "Língua Portuguesa",
+     "questoes": 10,
+     "valor": 1.25,
+     "total": 12.5
+    },
+    {
+     "nome": "Noções de Informática",
+     "questoes": 10,
+     "valor": 1.25,
+     "total": 12.5
+    },
+    {
+     "nome": "Conhecimentos Específicos: Conhecimentos Profissionais",
+     "questoes": 15,
+     "valor": 2.5,
+     "total": 37.5
+    },
+    {
+     "nome": "Conhecimentos Específicos: Planejamento e Acompanhamento de Projetos",
+     "questoes": 15,
+     "valor": 2.5,
+     "total": 37.5
+    }
+   ],
+   "comuns": "medio",
+   "especificos": "Conhecimentos Profissionais: Verificação de alvarás e licenças de construção. Vistoria de obras particulares em execução. Identificação de construções sem autorização municipal. Conferência de recuos e alinhamento predial. Fiscalização de ocupação irregular de calçadas. Conferência de afastamentos e gabaritos construtivos. Fiscalização de reformas e ampliações. Leitura básica de plantas aprovadas. Verificação de conformidade da obra com o projeto licenciado. Inspeção de obras em áreas de restrição urbanística. Elaboração de relatórios fotográficos de vistorias. Lavratura de notificações administrativas de obras. Elaboração de autos de infração urbanística. Procedimentos de embargo de obra irregular. Procedimentos de interdição por risco constatado. Fiscalização de demolições e movimentações de terra. Vistoria para emissão de habite-se, quando atribuída ao cargo. Verificação de acessibilidade em obras licenciadas. Registro de denúncias e diligências de fiscalização. Redação de termos de vistoria e relatórios técnicos de fiscalização. Planejamento e Acompanhamento de Projetos: Conceitos básicos de projetos. Etapas de um projeto: início, planejamento, execução e conclusão. Definição de objetivos e atividades. Noções de planejamento e organização de tarefas. Elaboração e acompanhamento de cronogramas. Noções de custos e utilização de recursos. Organização de equipes e divisão de responsabilidades. Identificação de dificuldades e riscos. Comunicação e trabalho em equipe. Acompanhamento das atividades e dos prazos. Verificação de resultados e cumprimento de metas. Conclusão e avaliação de projetos."
+  },
+  {
+   "codigo": 22,
+   "nome": "Fiscal de Serviços Urbanos",
+   "nivel": "medio",
+   "vagas": 2,
+   "vagasTexto": "02 + 2 CR",
+   "salario": "R$ 1.800,00",
+   "carga": "40h semanais",
+   "taxa": "R$ 126,00",
+   "requisitos": [
+    "Ensino Médio completo.",
+    "Idade mínima de 18 anos na posse.",
+    "Aprovação em concurso público."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 24/01/2027, das 8h às 12h. 50 questões com 5 alternativas."
+    }
+   ],
+   "area": "administrativo",
+   "profissoes": [
+    "fiscal_obras"
+   ],
+   "materias": [
+    {
+     "nome": "Língua Portuguesa",
+     "questoes": 10,
+     "valor": 1.25,
+     "total": 12.5
+    },
+    {
+     "nome": "Noções de Informática",
+     "questoes": 10,
+     "valor": 1.25,
+     "total": 12.5
+    },
+    {
+     "nome": "Conhecimentos Específicos: Conhecimentos Profissionais",
+     "questoes": 15,
+     "valor": 2.5,
+     "total": 37.5
+    },
+    {
+     "nome": "Conhecimentos Específicos: Gestão Pública",
+     "questoes": 15,
+     "valor": 2.5,
+     "total": 37.5
+    }
+   ],
+   "comuns": "medio",
+   "especificos": "Conhecimentos Profissionais: Fiscalização de uso irregular de calçadas e logradouros. Verificação de ocupação de vias por comércio e materiais. Inspeção das condições de limpeza de terrenos particulares. Acompanhamento de serviços de varrição urbana contratados. Fiscalização de descarte irregular de entulho. Inspeção de pontos de descarte clandestino de resíduos. Verificação de obstruções de sarjetas e bocas de lobo. Inspeção de condições de manutenção de praças públicas. Fiscalização do uso de áreas públicas por eventos. Vistoria de feiras livres e comércio ambulante quanto à ocupação urbana. Controle de publicidade e anúncios em espaços públicos. Vistoria de terrenos com vegetação excessiva. Verificação de perturbações relacionadas ao uso de espaços urbanos. Registro fotográfico e descrição objetiva de irregularidades. Emissão de notificações por infrações de postura municipal. Lavratura de autos de infração administrativa. Acompanhamento de prazos concedidos para regularização. Atendimento de denúncias relativas a serviços urbanos. Elaboração de relatórios de diligências externas. Aplicação prática de códigos municipais de posturas e limpeza urbana. Gestão Pública: Princípios constitucionais da Administração Pública. Administração pública direta e indireta. Organização administrativa dos municípios. Atos administrativos: conceitos, elementos e atributos. Poderes e deveres da Administração Pública. Poder de polícia administrativa. Processo administrativo e seus princípios. Ética e responsabilidade no serviço público. Transparência e acesso à informação pública. Controle interno e externo da Administração Pública. Planejamento e gestão de serviços públicos municipais. Políticas públicas e prestação de serviços à população. Gestão de recursos públicos e eficiência administrativa. Responsabilização e integridade na gestão pública. Participação popular e controle social da Administração Pública."
+  },
+  {
+   "codigo": 23,
+   "nome": "Motorista",
+   "nivel": "medio",
+   "vagas": 4,
+   "vagasTexto": "04 + 8 CR",
+   "salario": "R$ 1.900,00",
+   "carga": "40h semanais",
+   "taxa": "R$ 126,00",
+   "requisitos": [
+    "Ensino Médio completo, Carteira Nacional de Habilitação (CNH) válida, na categoria B ou superior, compatível com os veículos a serem conduzidos, com registro de exercício de atividade remunerada (EAR).",
+    "Idade mínima de 18 anos na posse.",
+    "Aprovação em concurso público."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 24/01/2027, das 8h às 12h. 50 questões com 5 alternativas."
+    }
+   ],
+   "area": "operacional",
+   "profissoes": [
+    "motorista"
+   ],
+   "materias": [
+    {
+     "nome": "Língua Portuguesa",
+     "questoes": 10,
+     "valor": 1.25,
+     "total": 12.5
+    },
+    {
+     "nome": "Noções de Informática",
+     "questoes": 10,
+     "valor": 1.25,
+     "total": 12.5
+    },
+    {
+     "nome": "Conhecimentos Específicos: Conhecimentos Profissionais",
+     "questoes": 15,
+     "valor": 2.5,
+     "total": 37.5
+    },
+    {
+     "nome": "Conhecimentos Específicos: Legislação de Trânsito",
+     "questoes": 15,
+     "valor": 2.5,
+     "total": 37.5
+    }
+   ],
+   "comuns": "medio",
+   "especificos": "Conhecimentos Profissionais: Inspeção diária de pneus, freios e iluminação do veículo. Verificação de níveis de óleo e líquido de arrefecimento. Utilização correta do painel e dos instrumentos do veículo. Procedimentos de partida e desligamento do motor. Operação de câmbio e embreagem na condução. Controle do consumo e abastecimento de combustível. Condução econômica e redução de desgaste mecânico. Organização de itinerários de serviço municipal. Registro de quilometragem, viagens e abastecimentos. Checklists de saída e retorno à garagem. Identificação de ruídos e falhas perceptíveis no veículo. Cuidados com o transporte de servidores e usuários. Embarque e desembarque de passageiros com segurança. Organização e fixação de pequenas cargas transportadas. Conservação e limpeza do veículo oficial. Cuidados na circulação em vias rurais não pavimentadas. Procedimentos de condução em chuva e baixa visibilidade. Providências administrativas em caso de pane mecânica. Comunicação de avarias à manutenção da frota. Responsabilidade pelo uso e guarda de veículos oficiais. Legislação de Trânsito: Código de Trânsito Brasileiro (CTB). Sistema Nacional de Trânsito. Normas gerais de circulação e conduta. Classificação das vias públicas. Sinalização vertical, horizontal, luminosa e gestual. Regras de preferência de passagem. Limites de velocidade e circulação nas vias. Normas de ultrapassagem e mudança de direção. Regras de parada e estacionamento. Habilitação de condutores e categorias da CNH. Documentação obrigatória de condutores e veículos. Infrações de trânsito e suas classificações. Penalidades e medidas administrativas de trânsito. Direção defensiva e prevenção de acidentes. Procedimentos gerais em acidentes de trânsito e primeiros socorros."
+  },
+  {
+   "codigo": 24,
+   "nome": "Motorista de Veículo Pesado",
+   "nivel": "medio",
+   "vagas": 6,
+   "vagasTexto": "06 + 11 CR",
+   "salario": "R$ 1.900,00",
+   "carga": "40h semanais",
+   "taxa": "R$ 126,00",
+   "requisitos": [
+    "Ensino Médio completo, Carteira Nacional de Habilitação (CNH) válida, na categoria D, compatível com os veículos a serem conduzidos, com registro de exercício de atividade remunerada (EAR).",
+    "Idade mínima de 18 anos na posse.",
+    "Aprovação em concurso público."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 24/01/2027, das 8h às 12h. 50 questões com 5 alternativas."
+    }
+   ],
+   "area": "operacional",
+   "profissoes": [
+    "motorista"
+   ],
+   "materias": [
+    {
+     "nome": "Língua Portuguesa",
+     "questoes": 10,
+     "valor": 1.25,
+     "total": 12.5
+    },
+    {
+     "nome": "Noções de Informática",
+     "questoes": 10,
+     "valor": 1.25,
+     "total": 12.5
+    },
+    {
+     "nome": "Conhecimentos Específicos: Conhecimentos Profissionais",
+     "questoes": 15,
+     "valor": 2.5,
+     "total": 37.5
+    },
+    {
+     "nome": "Conhecimentos Específicos: Legislação de Trânsito",
+     "questoes": 15,
+     "valor": 2.5,
+     "total": 37.5
+    }
+   ],
+   "comuns": "medio",
+   "especificos": "Conhecimentos Profissionais: Inspeção de caminhões e veículos de grande porte. Funcionamento básico de motores diesel. Verificação de freios pneumáticos. Operação de sistemas de transmissão em veículos pesados. Controle de pressão e desgaste de pneus de carga. Verificação de suspensão e direção de caminhões. Distribuição do peso e equilíbrio da carga. Fixação e amarração de materiais transportados. Controle de peso bruto e capacidade de carga. Manobras de ré e posicionamento em espaços restritos. Operação básica de equipamentos auxiliares do veículo, quando habilitado. Inspeção de sistemas hidráulicos de basculamento. Procedimentos de carga e descarga em serviços municipais. Condução com veículo carregado em aclives e declives. Uso correto de marcha e freio- motor. Cuidados na condução em estradas de terra e obras. Checklists operacionais de veículos pesados. Registro de viagens, consumo e horas de operação. Reconhecimento de sinais de falha no sistema pneumático. Conservação de implementos e carrocerias de caminhões. Legislação de Trânsito: Código de Trânsito Brasileiro (CTB). Sistema Nacional de Trânsito. Normas gerais de circulação e conduta. Classificação das vias públicas. Sinalização vertical, horizontal, luminosa e gestual. Regras de preferência de passagem. Limites de velocidade e circulação nas vias. Normas de ultrapassagem e mudança de direção. Regras de parada e estacionamento. Habilitação de condutores e categorias da CNH. Documentação obrigatória de condutores e veículos. Infrações de trânsito e suas classificações. Penalidades e medidas administrativas de trânsito. Direção defensiva e prevenção de acidentes. Procedimentos gerais em acidentes de trânsito e primeiros socorros."
+  },
+  {
+   "codigo": 25,
+   "nome": "Operador de Máquinas",
+   "nivel": "medio",
+   "vagas": 1,
+   "vagasTexto": "01 + 2 CR",
+   "salario": "R$ 2.000,00",
+   "carga": "40h semanais",
+   "taxa": "R$ 126,00",
+   "requisitos": [
+    "Ensino Médio completo, Carteira Nacional de Habilitação (CNH) válida, na categoria C, D ou E, conforme as características dos equipamentos conduzidos em vias públicas e as exigências da legislação de trânsito.",
+    "Idade mínima de 18 anos na posse.",
+    "Aprovação em concurso público."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 24/01/2027, das 8h às 12h. 50 questões com 5 alternativas."
+    }
+   ],
+   "area": "operacional",
+   "profissoes": [
+    "operador_maquinas"
+   ],
+   "materias": [
+    {
+     "nome": "Língua Portuguesa",
+     "questoes": 10,
+     "valor": 1.25,
+     "total": 12.5
+    },
+    {
+     "nome": "Noções de Informática",
+     "questoes": 10,
+     "valor": 1.25,
+     "total": 12.5
+    },
+    {
+     "nome": "Conhecimentos Específicos: Conhecimentos Profissionais",
+     "questoes": 15,
+     "valor": 2.5,
+     "total": 37.5
+    },
+    {
+     "nome": "Conhecimentos Específicos: Legislação de Trânsito",
+     "questoes": 15,
+     "valor": 2.5,
+     "total": 37.5
+    }
+   ],
+   "comuns": "medio",
+   "especificos": "Conhecimentos Profissionais: Identificação de componentes de tratores e máquinas municipais. Funcionamento de motor diesel e sistemas auxiliares. Verificação de fluidos e lubrificantes da máquina. Operação de comandos e painéis de máquinas. Acoplamento de implementos e acessórios. Operação de tratores em atividades municipais. Uso de roçadeiras mecanizadas e implementos compatíveis. Regulagem de profundidade e altura de implementos. Operação de máquinas em terrenos irregulares. Planejamento prático da sequência de passadas de trabalho. Identificação de limitações do solo para operação. Manobras de posicionamento junto a valas e taludes. Uso de marchas e faixas de velocidade de operação. Procedimentos de partida a frio e parada da máquina. Verificação básica de sistemas hidráulicos. Reconhecimento de falhas visíveis ou sonoras. Checklists diários de funcionamento da máquina. Registro de horímetro e consumo de combustível. Rotinas de troca e acoplamento de ferramentas de trabalho. Técnicas básicas de execução de serviços mecanizados rurais. Legislação de Trânsito: Código de Trânsito Brasileiro (CTB). Sistema Nacional de Trânsito. Normas gerais de circulação e conduta. Classificação das vias públicas. Sinalização vertical, horizontal, luminosa e gestual. Regras de preferência de passagem. Limites de velocidade e circulação nas vias. Normas de ultrapassagem e mudança de direção. Regras de parada e estacionamento. Habilitação de condutores e categorias da CNH. Documentação obrigatória de condutores e veículos. Infrações de trânsito e suas classificações. Penalidades e medidas administrativas de trânsito. Direção defensiva e prevenção de acidentes. Procedimentos gerais em acidentes de trânsito e primeiros socorros."
+  },
+  {
+   "codigo": 26,
+   "nome": "Operador de Máquinas Pesadas",
+   "nivel": "medio",
+   "vagas": 1,
+   "vagasTexto": "01 + 2 CR",
+   "salario": "R$ 3.000,00",
+   "carga": "40h semanais",
+   "taxa": "R$ 126,00",
+   "requisitos": [
+    "Ensino Médio completo e Carteira Nacional de Habilitação (CNH) válida, na categoria C, D ou E, exigida para a condução de motoniveladora (Patrol), pá mecânica e retroescavadeira em vias públicas, nos termos do art. 144 da Lei Federal nº 9.503/1997 (Código de Trânsito Brasileiro).",
+    "Idade mínima de 18 anos na posse.",
+    "Aprovação em concurso público."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 24/01/2027, das 8h às 12h. 50 questões com 5 alternativas."
+    }
+   ],
+   "area": "operacional",
+   "profissoes": [
+    "operador_maquinas"
+   ],
+   "materias": [
+    {
+     "nome": "Língua Portuguesa",
+     "questoes": 10,
+     "valor": 1.25,
+     "total": 12.5
+    },
+    {
+     "nome": "Noções de Informática",
+     "questoes": 10,
+     "valor": 1.25,
+     "total": 12.5
+    },
+    {
+     "nome": "Conhecimentos Específicos: Conhecimentos Profissionais",
+     "questoes": 15,
+     "valor": 2.5,
+     "total": 37.5
+    },
+    {
+     "nome": "Conhecimentos Específicos: Legislação de Trânsito",
+     "questoes": 15,
+     "valor": 2.5,
+     "total": 37.5
+    }
+   ],
+   "comuns": "medio",
+   "especificos": "Conhecimentos Profissionais: Identificação e aplicação de motoniveladoras (Patrol). Operação prática de retroescavadeiras. Operação prática de pás mecânicas. Comandos hidráulicos de lança, braço e caçamba. Técnicas básicas de escavação e abertura de valas. Técnicas de carregamento de caminhões. Nivelamento e regularização de terrenos. Execução de cortes e aterros em vias. Conformação de taludes e valetas de drenagem. Distribuição de material em serviços de terraplenagem. Controle de profundidade, alcance e raio de giro. Estabilidade operacional em terrenos inclinados. Reconhecimento da capacidade de carga dos equipamentos. Procedimentos de deslocamento e posicionamento em obra. Operação de lâminas, conchas e implementos específicos. Verificação de esteiras, pneus e estabilizadores. Identificação de falhas em circuitos hidráulicos de trabalho. Controle de horas de máquina e produção operacional. Procedimentos de transporte e imobilização de equipamentos pesados. Legislação de Trânsito: Código de Trânsito Brasileiro (CTB). Sistema Nacional de Trânsito. Normas gerais de circulação e conduta. Classificação das vias públicas. Sinalização vertical, horizontal, luminosa e gestual. Regras de preferência de passagem. Limites de velocidade e circulação nas vias. Normas de ultrapassagem e mudança de direção. Regras de parada e estacionamento. Habilitação de condutores e categorias da CNH. Documentação obrigatória de condutores e veículos. Infrações de trânsito e suas classificações. Penalidades e medidas administrativas de trânsito. Direção defensiva e prevenção de acidentes. Procedimentos gerais em acidentes de trânsito e primeiros socorros."
+  },
+  {
+   "codigo": 27,
+   "nome": "Recepcionista",
+   "nivel": "medio",
+   "vagas": 9,
+   "vagasTexto": "09 + 19 CR",
+   "salario": "R$ 1.700,00",
+   "carga": "40h semanais",
+   "taxa": "R$ 126,00",
+   "requisitos": [
+    "Ensino Médio completo.",
+    "Idade mínima de 18 anos na posse.",
+    "Aprovação em concurso público."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 24/01/2027, das 8h às 12h. 50 questões com 5 alternativas."
+    }
+   ],
+   "area": "administrativo",
+   "profissoes": [
+    "administrativo"
+   ],
+   "materias": [
+    {
+     "nome": "Língua Portuguesa",
+     "questoes": 10,
+     "valor": 1.25,
+     "total": 12.5
+    },
+    {
+     "nome": "Noções de Informática",
+     "questoes": 10,
+     "valor": 1.25,
+     "total": 12.5
+    },
+    {
+     "nome": "Conhecimentos Específicos: Conhecimentos Profissionais",
+     "questoes": 15,
+     "valor": 2.5,
+     "total": 37.5
+    },
+    {
+     "nome": "Conhecimentos Específicos: Atendimento ao Público",
+     "questoes": 15,
+     "valor": 2.5,
+     "total": 37.5
+    }
+   ],
+   "comuns": "medio",
+   "especificos": "Conhecimentos Profissionais: Operação de central telefônica e transferência de chamadas. Agendamento de serviços e compromissos municipais. Cadastro inicial de usuários em sistemas de atendimento. Registro de entrada de visitantes. Conferência de horários de atendimento e agendas. Distribuição de senhas e organização de filas. Organização de balcão e área de recepção. Prestação de informações sobre localização dos setores. Recebimento de documentos destinados aos departamentos. Encaminhamento físico de correspondências recebidas. Registro de recados para servidores e unidades. Atualização de listas telefônicas e ramais. Utilização de sistemas de agendamento eletrônico. Confirmação de consultas e serviços previamente marcados. Orientação sobre documentos exigidos em atendimentos. Preparação de listas de comparecimento. Controle de entrega e recebimento de crachás de visitante. Manutenção de formulários e materiais da recepção. Registro de solicitações não resolvidas para retorno. Organização de agendas compartilhadas de atendimento. Atendimento ao Público: Princípios e fundamentos do atendimento ao público. Qualidade e eficiência no atendimento ao cidadão. Comunicação verbal e não verbal. Comunicação clara, objetiva e respeitosa. Atendimento presencial e telefônico. Atendimento digital e comunicação eletrônica. Atendimento prioritário e direitos dos usuários. Acessibilidade e atendimento inclusivo. Ética e postura profissional no atendimento. Sigilo profissional e proteção de informações pessoais. Técnicas de escuta ativa e acolhimento. Administração de conflitos e atendimento a situações difíceis. Organização do fluxo de atendimento e encaminhamento de demandas. Relações interpessoais e trabalho em equipe. Humanização do atendimento e respeito à diversidade."
+  },
+  {
+   "codigo": 28,
+   "nome": "Técnico Agrícola",
+   "nivel": "tecnico",
+   "vagas": 1,
+   "vagasTexto": "01",
+   "salario": "R$ 1.900,00",
+   "carga": "40h semanais",
+   "taxa": "R$ 126,00",
+   "requisitos": [
+    "Ensino Médio completo, formação técnica em Agricultura, Agropecuária ou habilitação técnica legalmente equivalente, e registro profissional ativo e regular no Conselho Regional dos Técnicos Agrícolas (CRTA) competente.",
+    "Idade mínima de 18 anos na posse.",
+    "Aprovação em concurso público."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 24/01/2027, das 8h às 12h. 50 questões com 5 alternativas."
+    }
+   ],
+   "area": "administrativo",
+   "profissoes": [
+    "tecnico_agricola"
+   ],
+   "materias": [
+    {
+     "nome": "Língua Portuguesa",
+     "questoes": 10,
+     "valor": 1.25,
+     "total": 12.5
+    },
+    {
+     "nome": "Noções de Informática",
+     "questoes": 10,
+     "valor": 1.25,
+     "total": 12.5
+    },
+    {
+     "nome": "Conhecimentos Específicos: Conhecimentos Profissionais",
+     "questoes": 15,
+     "valor": 2.5,
+     "total": 37.5
+    },
+    {
+     "nome": "Conhecimentos Específicos: Agricultura e Desenvolvimento Rural",
+     "questoes": 15,
+     "valor": 2.5,
+     "total": 37.5
+    }
+   ],
+   "comuns": "medio",
+   "especificos": "Conhecimentos Profissionais: Identificação das principais características de solos agrícolas. Coleta de amostras de solo para análise. Interpretação básica de laudos de fertilidade do solo. Preparação do solo para plantio. Correção da acidez e adubação do solo. Sistemas de plantio e semeadura. Produção e manejo de mudas. Práticas de irrigação e drenagem agrícola. Manejo integrado de pragas e doenças de culturas. Identificação de deficiências nutricionais em plantas. Planejamento de rotação e consorciação de culturas. Técnicas de cultivo de hortaliças e frutíferas. Implantação de hortas escolares e comunitárias. Sistemas de compostagem para uso agrícola. Manutenção básica de equipamentos agrícolas. Regulagem de pulverizadores e equipamentos de aplicação. Colheita e manejo pós-colheita de produtos vegetais. Identificação de plantas daninhas e métodos de controle. Orientação técnica para pequenas criações, quando pertinente. Registro de visitas técnicas e recomendações agronômicas. Agricultura e Desenvolvimento Rural: Agricultura familiar e sua importância socioeconômica. Desenvolvimento rural sustentável. Políticas públicas de desenvolvimento rural. Assistência técnica e extensão rural (ATER). Cooperativismo e associativismo rural. Crédito rural e instrumentos de fomento à produção. Segurança alimentar e abastecimento local. Comercialização de produtos da agricultura familiar. Agroecologia e práticas sustentáveis no meio rural. Conservação dos recursos naturais no meio rural. Uso racional da água e preservação de nascentes. Planejamento territorial e infraestrutura rural. Educação ambiental no meio rural. Inclusão produtiva e fortalecimento das comunidades rurais. Mudanças climáticas e adaptação das atividades rurais."
+  },
+  {
+   "codigo": 29,
+   "nome": "Cuidador de Idosos",
+   "nivel": "medio",
+   "vagas": 3,
+   "vagasTexto": "03 + 5 CR",
+   "salario": "R$ 1.700,00",
+   "carga": "40h semanais",
+   "taxa": "R$ 126,00",
+   "requisitos": [
+    "Ensino Médio completo.",
+    "Idade mínima de 18 anos na posse.",
+    "Aprovação em concurso público."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 24/01/2027, das 8h às 12h. 50 questões com 5 alternativas."
+    }
+   ],
+   "area": "social_juridico",
+   "profissoes": [
+    "educador_social"
+   ],
+   "materias": [
+    {
+     "nome": "Língua Portuguesa",
+     "questoes": 10,
+     "valor": 1.25,
+     "total": 12.5
+    },
+    {
+     "nome": "Legislação em Saúde Pública",
+     "questoes": 10,
+     "valor": 1.25,
+     "total": 12.5
+    },
+    {
+     "nome": "Conhecimentos Específicos: Conhecimentos Profissionais",
+     "questoes": 15,
+     "valor": 2.5,
+     "total": 37.5
+    },
+    {
+     "nome": "Conhecimentos Específicos: Noções de Saúde Coletiva",
+     "questoes": 15,
+     "valor": 2.5,
+     "total": 37.5
+    }
+   ],
+   "comuns": "saude",
+   "especificos": "Conhecimentos Profissionais: Auxílio ao banho e à higiene corporal. Troca de roupas e cuidados com a apresentação pessoal. Apoio à alimentação e hidratação do idoso. Cuidados básicos com idosos com dificuldade de deglutição. Auxílio na mobilização e nas transferências entre cama e cadeira. Mudança de decúbito e conforto no leito. Identificação de sinais de desidratação. Observação de alterações de comportamento e consciência. Verificação e registro de sinais vitais conforme orientação da equipe. Organização de rotinas diárias de repouso e atividades. Apoio à locomoção com bengalas e andadores. Cuidados cotidianos com pessoas com mobilidade reduzida. Apoio a idosos com comprometimento de memória. Organização de medicações previamente prescritas, sem alteração de doses. Comunicação de intercorrências à equipe de saúde. Prevenção prática de quedas durante deslocamentos. Atenção a lesões de pele e alterações observáveis. Troca e cuidados com fraldas geriátricas. Registro diário das atividades e intercorrências do cuidado. Acompanhamento seguro a consultas e atividades externas. Noções de Saúde Coletiva: Sistema Único de Saúde (SUS): princípios e diretrizes. Promoção da saúde e prevenção de doenças. Vigilância sanitária, ambiental e saúde do trabalhador. Educação em saúde: conceitos e objetivos. Ações educativas para promoção da saúde e prevenção de doenças. Participação comunitária nas ações de saúde coletiva. Humanização do atendimento e respeito à dignidade do usuário. Acolhimento, escuta ativa e comunicação nos serviços de saúde. Epidemiologia básica e indicadores de saúde. Notificação compulsória de doenças e agravos."
+  },
+  {
+   "codigo": 30,
+   "nome": "Inspetor de Vigilância",
+   "nivel": "medio",
+   "vagas": 1,
+   "vagasTexto": "01",
+   "salario": "R$ 2.000,00",
+   "carga": "40h semanais",
+   "taxa": "R$ 126,00",
+   "requisitos": [
+    "Ensino Médio completo.",
+    "Idade mínima de 18 anos na posse.",
+    "Aprovação em concurso público."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 24/01/2027, das 8h às 12h. 50 questões com 5 alternativas."
+    }
+   ],
+   "area": "saude_medio",
+   "profissoes": [
+    "vigilancia_saude"
+   ],
+   "materias": [
+    {
+     "nome": "Língua Portuguesa",
+     "questoes": 10,
+     "valor": 1.25,
+     "total": 12.5
+    },
+    {
+     "nome": "Legislação em Saúde Pública",
+     "questoes": 10,
+     "valor": 1.25,
+     "total": 12.5
+    },
+    {
+     "nome": "Conhecimentos Específicos: Conhecimentos Profissionais",
+     "questoes": 15,
+     "valor": 2.5,
+     "total": 37.5
+    },
+    {
+     "nome": "Conhecimentos Específicos: Noções de Saúde Coletiva",
+     "questoes": 15,
+     "valor": 2.5,
+     "total": 37.5
+    }
+   ],
+   "comuns": "saude",
+   "especificos": "Conhecimentos Profissionais: Inspeção sanitária de estabelecimentos comerciais. Inspeção de mercados, açougues e feiras. Verificação de condições sanitárias em restaurantes e lanchonetes. Inspeção de serviços de beleza e estética. Inspeção das condições sanitárias de escolas e creches. Inspeção de serviços de saúde e consultórios, conforme competência. Verificação de condições de armazenamento de produtos. Conferência de validade e procedência de mercadorias. Verificação de higiene de instalações e equipamentos. Coleta e registro de evidências em inspeções sanitárias. Elaboração de roteiros e checklists de inspeção. Lavratura de relatórios e termos de inspeção. Emissão de notificações por irregularidades sanitárias. Lavratura de autos de infração sanitária. Procedimentos administrativos de apreensão de produtos irregulares. Orientação ao estabelecimento sobre adequações exigidas. Acompanhamento de cumprimento de exigências sanitárias. Atendimento de denúncias sobre riscos sanitários. Noções de interdição cautelar e providências administrativas. Aplicação de normas sanitárias específicas à atividade fiscalizada. Noções de Saúde Coletiva: Sistema Único de Saúde (SUS): princípios e diretrizes. Promoção da saúde e prevenção de doenças. Vigilância sanitária, ambiental e saúde do trabalhador. Educação em saúde: conceitos e objetivos. Ações educativas para promoção da saúde e prevenção de doenças. Participação comunitária nas ações de saúde coletiva. Humanização do atendimento e respeito à dignidade do usuário. Acolhimento, escuta ativa e comunicação nos serviços de saúde. Epidemiologia básica e indicadores de saúde. Notificação compulsória de doenças e agravos."
+  },
+  {
+   "codigo": 31,
+   "nome": "Técnico de Enfermagem",
+   "nivel": "tecnico",
+   "vagas": 20,
+   "vagasTexto": "20 + 45 CR",
+   "salario": "R$ 1.900,00",
+   "carga": "40h semanais",
+   "taxa": "R$ 126,00",
+   "requisitos": [
+    "Ensino Médio completo, formação técnica em Enfermagem e registro ativo e regular no Conselho Regional de Enfermagem (COREN).",
+    "Idade mínima de 18 anos na posse.",
+    "Aprovação em concurso público."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 24/01/2027, das 8h às 12h. 50 questões com 5 alternativas."
+    }
+   ],
+   "area": "saude_medio",
+   "profissoes": [
+    "tecnico_enfermagem"
+   ],
+   "materias": [
+    {
+     "nome": "Língua Portuguesa",
+     "questoes": 10,
+     "valor": 1.25,
+     "total": 12.5
+    },
+    {
+     "nome": "Legislação em Saúde Pública",
+     "questoes": 10,
+     "valor": 1.25,
+     "total": 12.5
+    },
+    {
+     "nome": "Conhecimentos Específicos: Conhecimentos Profissionais",
+     "questoes": 15,
+     "valor": 2.5,
+     "total": 37.5
+    },
+    {
+     "nome": "Conhecimentos Específicos: Noções de Saúde Coletiva",
+     "questoes": 15,
+     "valor": 2.5,
+     "total": 37.5
+    }
+   ],
+   "comuns": "saude",
+   "especificos": "Conhecimentos Profissionais: Aferição de pressão arterial e demais sinais vitais. Verificação de glicemia capilar. Preparo e administração de medicamentos prescritos. Cálculo e conferência de doses sob supervisão. Preparo de pacientes para exames e procedimentos. Punção venosa e coleta de amostras conforme protocolo. Cuidados com acesso venoso periférico. Realização de curativos simples sob supervisão. Higiene e conforto de pacientes dependentes. Posicionamento e transporte de pacientes. Administração de oxigênio conforme prescrição. Cuidados com sondas e dispositivos assistenciais. Preparo e assistência em nebulização. Preparação de materiais para esterilização. Limpeza e desinfecção de superfícies assistenciais. Aplicação e registro de vacinas conforme habilitação e supervisão. Verificação de condições de armazenamento de imunobiológicos. Organização de sala de procedimentos. Registros de enfermagem em prontuário. Reconhecimento de sinais de agravamento e comunicação imediata à equipe. Noções de Saúde Coletiva: Sistema Único de Saúde (SUS): princípios e diretrizes. Promoção da saúde e prevenção de doenças. Vigilância sanitária, ambiental e saúde do trabalhador. Educação em saúde: conceitos e objetivos. Ações educativas para promoção da saúde e prevenção de doenças. Participação comunitária nas ações de saúde coletiva. Humanização do atendimento e respeito à dignidade do usuário. Acolhimento, escuta ativa e comunicação nos serviços de saúde. Epidemiologia básica e indicadores de saúde. Notificação compulsória de doenças e agravos."
+  },
+  {
+   "codigo": 32,
+   "nome": "Técnico em Raio X",
+   "nivel": "tecnico",
+   "vagas": 1,
+   "vagasTexto": "01 + 1 CR",
+   "salario": "R$ 2.000,00",
+   "carga": "24h semanais",
+   "taxa": "R$ 126,00",
+   "requisitos": [
+    "Ensino Médio completo, formação técnica em Radiologia e registro ativo e regular no Conselho Regional de Técnicos em Radiologia (CRTR).",
+    "Idade mínima de 18 anos na posse.",
+    "Aprovação em concurso público."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 24/01/2027, das 8h às 12h. 50 questões com 5 alternativas."
+    }
+   ],
+   "area": "saude_medio",
+   "profissoes": [
+    "radiologia"
+   ],
+   "materias": [
+    {
+     "nome": "Língua Portuguesa",
+     "questoes": 10,
+     "valor": 1.25,
+     "total": 12.5
+    },
+    {
+     "nome": "Legislação em Saúde Pública",
+     "questoes": 10,
+     "valor": 1.25,
+     "total": 12.5
+    },
+    {
+     "nome": "Conhecimentos Específicos: Conhecimentos Profissionais",
+     "questoes": 15,
+     "valor": 2.5,
+     "total": 37.5
+    },
+    {
+     "nome": "Conhecimentos Específicos: Noções de Saúde Coletiva",
+     "questoes": 15,
+     "valor": 2.5,
+     "total": 37.5
+    }
+   ],
+   "comuns": "saude",
+   "especificos": "Conhecimentos Profissionais: Anatomia radiológica do tórax. Anatomia radiológica de membros superiores e inferiores. Anatomia radiológica do crânio e da coluna vertebral. Posicionamento radiográfico de tórax. Posicionamento radiográfico de extremidades. Posicionamento radiográfico da coluna. Posicionamento radiográfico do abdome. Preparação do paciente para exame radiográfico. Identificação e conferência de requisições de exames. Seleção de parâmetros técnicos de exposição. Formação da imagem em radiografia convencional. Sistemas de radiografia digital e processamento de imagens. Identificação de artefatos radiográficos. Avaliação técnica da qualidade da imagem produzida. Colimação e centralização do feixe radiográfico. Utilização de grades antidifusoras. Imobilização do paciente durante a aquisição de imagens. Controle de repetição de exames e suas causas. Organização de sala e acessórios radiológicos. Arquivamento e transmissão de imagens em sistemas PACS. Noções de Saúde Coletiva: Sistema Único de Saúde (SUS): princípios e diretrizes. Promoção da saúde e prevenção de doenças. Vigilância sanitária, ambiental e saúde do trabalhador. Educação em saúde: conceitos e objetivos. Ações educativas para promoção da saúde e prevenção de doenças. Participação comunitária nas ações de saúde coletiva. Humanização do atendimento e respeito à dignidade do usuário. Acolhimento, escuta ativa e comunicação nos serviços de saúde. Epidemiologia básica e indicadores de saúde. Notificação compulsória de doenças e agravos."
+  },
+  {
+   "codigo": 33,
+   "nome": "Assistente Administrativo e de Apoio Técnico Educacional (A.T.E.)",
+   "nivel": "medio",
+   "vagas": 3,
+   "vagasTexto": "03 + 6 CR",
+   "salario": "R$ 1.650,00",
+   "carga": "40h semanais",
+   "taxa": "R$ 126,00",
+   "requisitos": [
+    "Ensino Médio completo.",
+    "Idade mínima de 18 anos na posse.",
+    "Aprovação em concurso público."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 24/01/2027, das 8h às 12h. 50 questões com 5 alternativas."
+    }
+   ],
+   "area": "educacao",
+   "profissoes": [
+    "administrativo",
+    "apoio_escolar"
+   ],
+   "materias": [
+    {
+     "nome": "Língua Portuguesa",
+     "questoes": 10,
+     "valor": 1.25,
+     "total": 12.5
+    },
+    {
+     "nome": "Legislação em Educação Pública",
+     "questoes": 10,
+     "valor": 1.25,
+     "total": 12.5
+    },
+    {
+     "nome": "Conhecimentos Específicos: Conhecimentos Profissionais",
+     "questoes": 15,
+     "valor": 2.5,
+     "total": 37.5
+    },
+    {
+     "nome": "Conhecimentos Específicos: Gestão Escolar e Apoio Educacional",
+     "questoes": 15,
+     "valor": 2.5,
+     "total": 37.5
+    }
+   ],
+   "comuns": "educacao",
+   "especificos": "Conhecimentos Profissionais: Apoio operacional ao planejamento das atividades escolares. Preparação e distribuição de materiais didáticos. Organização de recursos para atividades pedagógicas. Acompanhamento operacional de projetos educacionais. Apoio à realização de reuniões pedagógicas. Preparação de salas para atividades e eventos escolares. Organização de equipamentos multimídia para aulas. Verificação das condições de uso dos recursos pedagógicos. Apoio à aplicação de avaliações institucionais. Organização logística de atividades extraclasse. Apoio a professores na disponibilização de materiais. Conferência de instrumentos de apoio às atividades de ensino. Acompanhamento de rotinas de bibliotecas e espaços de aprendizagem. Apoio à utilização de laboratórios pedagógicos. Organização de materiais para oficinas e apresentações. Preparação de materiais adaptados conforme orientação pedagógica. Apoio à execução de atividades do contraturno escolar. Monitoramento operacional de demandas de equipamentos escolares. Registro de solicitações de apoio técnico pedagógico. Organização de inventário de materiais de uso pedagógico. Gestão Escolar e Apoio Educacional: Organização e funcionamento da educação pública municipal. Estrutura administrativa das instituições de ensino. Princípios da gestão democrática escolar. Projeto Político-Pedagógico (PPP) e organização institucional. Regimento escolar e normas de funcionamento. Gestão de documentos e registros escolares. Matrícula, transferência e documentação da vida escolar. Calendário escolar e organização das atividades institucionais. Controle de frequência e registros administrativos escolares. Atendimento à comunidade escolar. Comunicação institucional e relações interpessoais na escola. Gestão de materiais, patrimônio e recursos escolares. Inclusão, acessibilidade e atendimento educacional. Sigilo, ética e proteção de dados no ambiente escolar. Participação da família e da comunidade na gestão escolar."
+  },
+  {
+   "codigo": 34,
+   "nome": "Auxiliar Administrativo Educacional (A.A.E.)",
+   "nivel": "medio",
+   "vagas": 22,
+   "vagasTexto": "22 + 50 CR",
+   "salario": "R$ 1.650,00",
+   "carga": "40h semanais",
+   "taxa": "R$ 126,00",
+   "requisitos": [
+    "Ensino Médio completo.",
+    "Idade mínima de 18 anos na posse.",
+    "Aprovação em concurso público."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 24/01/2027, das 8h às 12h. 50 questões com 5 alternativas."
+    }
+   ],
+   "area": "educacao",
+   "profissoes": [
+    "administrativo",
+    "apoio_escolar"
+   ],
+   "materias": [
+    {
+     "nome": "Língua Portuguesa",
+     "questoes": 10,
+     "valor": 1.25,
+     "total": 12.5
+    },
+    {
+     "nome": "Legislação em Educação Pública",
+     "questoes": 10,
+     "valor": 1.25,
+     "total": 12.5
+    },
+    {
+     "nome": "Conhecimentos Específicos: Conhecimentos Profissionais",
+     "questoes": 15,
+     "valor": 2.5,
+     "total": 37.5
+    },
+    {
+     "nome": "Conhecimentos Específicos: Gestão Escolar e Apoio Educacional",
+     "questoes": 15,
+     "valor": 2.5,
+     "total": 37.5
+    }
+   ],
+   "comuns": "educacao",
+   "especificos": "Conhecimentos Profissionais: Procedimentos de secretaria escolar. Emissão de declarações e comprovantes escolares. Escrituração de históricos escolares. Organização de diários de classe e registros acadêmicos. Conferência de documentos pessoais para cadastro escolar. Operação de sistemas de gestão acadêmica. Lançamento e conferência de informações de alunos. Expedição e conferência de certificados e documentos escolares. Organização de processos de regularização da vida escolar. Controle de solicitações de segunda via de documentos. Apuração e consolidação de dados escolares para relatórios. Elaboração de comunicados administrativos escolares. Controle de requerimentos e processos de secretaria. Preparação de listas e relações nominais de turmas. Conferência de registros de notas e resultados finais. Atendimento de solicitações formais da direção escolar. Organização de acervo físico de arquivos escolares. Elaboração de mapas de movimentação escolar. Conferência de transferências e equivalências documentais. Utilização de formulários e modelos padronizados de secretaria. Gestão Escolar e Apoio Educacional: Organização e funcionamento da educação pública municipal. Estrutura administrativa das instituições de ensino. Princípios da gestão democrática escolar. Projeto Político-Pedagógico (PPP) e organização institucional. Regimento escolar e normas de funcionamento. Gestão de documentos e registros escolares. Matrícula, transferência e documentação da vida escolar. Calendário escolar e organização das atividades institucionais. Controle de frequência e registros administrativos escolares. Atendimento à comunidade escolar. Comunicação institucional e relações interpessoais na escola. Gestão de materiais, patrimônio e recursos escolares. Inclusão, acessibilidade e atendimento educacional. Sigilo, ética e proteção de dados no ambiente escolar. Participação da família e da comunidade na gestão escolar."
+  },
+  {
+   "codigo": 35,
+   "nome": "Monitor",
+   "nivel": "medio",
+   "vagas": 2,
+   "vagasTexto": "02 + 3 CR",
+   "salario": "R$ 1.900,00",
+   "carga": "40h semanais",
+   "taxa": "R$ 126,00",
+   "requisitos": [
+    "Ensino Médio completo.",
+    "Idade mínima de 18 anos na posse.",
+    "Aprovação em concurso público."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 24/01/2027, das 8h às 12h. 50 questões com 5 alternativas."
+    }
+   ],
+   "area": "educacao",
+   "profissoes": [
+    "apoio_escolar"
+   ],
+   "materias": [
+    {
+     "nome": "Língua Portuguesa",
+     "questoes": 10,
+     "valor": 1.25,
+     "total": 12.5
+    },
+    {
+     "nome": "Legislação em Educação Pública",
+     "questoes": 10,
+     "valor": 1.25,
+     "total": 12.5
+    },
+    {
+     "nome": "Conhecimentos Específicos: Conhecimentos Profissionais",
+     "questoes": 15,
+     "valor": 2.5,
+     "total": 37.5
+    },
+    {
+     "nome": "Conhecimentos Específicos: Desenvolvimento Infantil e Apoio Educacional",
+     "questoes": 15,
+     "valor": 2.5,
+     "total": 37.5
+    }
+   ],
+   "comuns": "educacao",
+   "especificos": "Conhecimentos Profissionais: Recepção e organização de alunos na entrada da escola. Acompanhamento de alunos nos corredores e pátios. Supervisão de recreios e intervalos escolares. Acompanhamento de deslocamentos entre salas e setores. Organização de filas e entrada em salas de aula. Apoio a atividades recreativas orientadas por professores. Auxílio nas rotinas de alimentação escolar das crianças. Apoio às rotinas de higiene e autocuidado infantil. Observação de situações de risco no ambiente escolar. Orientação prática sobre regras de convivência escolar. Apoio a alunos com deficiência conforme orientações da equipe. Acompanhamento de alunos no embarque e desembarque escolar. Procedimentos de entrega de alunos a responsáveis autorizados. Apoio à organização de materiais de atividades escolares. Registro e comunicação de ocorrências à equipe gestora. Acompanhamento de turmas em atividades e eventos escolares. Cuidados de supervisão em áreas de recreação. Identificação e comunicação de sinais de indisposição dos alunos. Encaminhamento de demandas de alunos aos profissionais responsáveis. Organização de rotinas de entrada, saída e troca de turnos. Desenvolvimento Infantil e Apoio Educacional: Fundamentos do desenvolvimento infantil. Desenvolvimento físico, cognitivo, emocional e social da criança. Estatuto da Criança e do Adolescente (ECA). Direitos da criança no ambiente escolar. Fundamentos da educação infantil. Base Nacional Comum Curricular (BNCC) na educação infantil. Interações e brincadeiras no desenvolvimento infantil. Socialização e convivência no ambiente escolar. Educação inclusiva e respeito às diferenças. Desenvolvimento da autonomia infantil. Educação socioemocional e habilidades sociais. Mediação de conflitos e convivência escolar. Prevenção do bullying, da violência e da discriminação. Relação entre escola, família e comunidade. Proteção integral, acolhimento e bem-estar da criança."
+  },
+  {
+   "codigo": 36,
+   "nome": "Assistente Social",
+   "nivel": "superior",
+   "vagas": 3,
+   "vagasTexto": "03 + 4 CR",
+   "salario": "R$ 2.000,00",
+   "carga": "30h semanais",
+   "taxa": "R$ 150,00",
+   "requisitos": [
+    "Ensino Superior completo em Serviço Social e registro ativo e regular no Conselho Regional de Serviço Social (CRESS).",
+    "Idade mínima de 18 anos na posse.",
+    "Aprovação em concurso público."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 24/01/2027, das 14h às 18h. 50 questões com 5 alternativas."
+    },
+    {
+     "nome": "Avaliação de títulos",
+     "carater": "classificatório",
+     "detalhe": "Até 5 pontos e no máximo 2 títulos: especialização (1), residência (1), mestrado (3) e doutorado (5). Envio pela Área do Candidato até 15/01/2027."
+    }
+   ],
+   "area": "social_juridico",
+   "profissoes": [
+    "servico_social"
+   ],
+   "materias": [
+    {
+     "nome": "Língua Portuguesa: Linguística e Interpretação de Texto",
+     "questoes": 10,
+     "valor": 1.25,
+     "total": 12.5
+    },
+    {
+     "nome": "Direitos e Deveres do Servidor Público",
+     "questoes": 10,
+     "valor": 1.25,
+     "total": 12.5
+    },
+    {
+     "nome": "Conhecimentos Específicos: Conhecimentos Profissionais",
+     "questoes": 15,
+     "valor": 2.5,
+     "total": 37.5
+    },
+    {
+     "nome": "Conhecimentos Específicos: Gestão, Políticas Públicas e Direitos Sociais",
+     "questoes": 15,
+     "valor": 2.5,
+     "total": 37.5
+    }
+   ],
+   "comuns": "superior",
+   "especificos": "Conhecimentos Profissionais: Entrevista social e estudo socioeconômico. Elaboração de estudo social para acesso a benefícios. Construção de relatório social e parecer social. Registro de atendimentos em prontuário socioassistencial. Planejamento do acompanhamento individual e familiar. Realização de visitas domiciliares com finalidade técnica. Avaliação de necessidades e demandas apresentadas pelo usuário. Escuta qualificada nas intervenções do Serviço Social. Orientação sobre documentação civil e acesso a benefícios. Atendimento social de famílias em situação de violência. Abordagem social a pessoas em situação de rua. Elaboração de encaminhamentos fundamentados para serviços especializados. Planejamento de ações coletivas com famílias. Condução de reuniões e entrevistas com responsáveis familiares. Técnicas de acompanhamento de casos socioassistenciais. Identificação de barreiras de acesso a benefícios e serviços. Elaboração de registros de visitas e atendimentos externos. Estudos sociais em situações de guarda e acolhimento, quando cabíveis ao serviço. Avaliação social em situações de calamidade e emergência. Sistematização de informações e indicadores de atendimentos. Gestão, Políticas Públicas e Direitos Sociais: Direitos sociais previstos na Constituição Federal. Direitos humanos e cidadania. Formulação, implementação e avaliação de políticas públicas sociais. Política Nacional de Assistência Social (PNAS). Sistema Único de Assistência Social (SUAS). Proteção social básica e proteção social especial. Organização e funcionamento dos CRAS e CREAS. Vulnerabilidade social, risco social e exclusão. Direitos da criança e do adolescente. Direitos da pessoa idosa e da pessoa com deficiência. Proteção à família e fortalecimento de vínculos comunitários. Articulação intersetorial das políticas públicas. Participação popular e controle social. Rede de proteção social e garantia de direitos. Ética, sigilo profissional e respeito à dignidade humana."
+  },
+  {
+   "codigo": 37,
+   "nome": "Engenheiro Civil",
+   "nivel": "superior",
+   "vagas": 1,
+   "vagasTexto": "01",
+   "salario": "R$ 2.200,00",
+   "carga": "40h semanais",
+   "taxa": "R$ 150,00",
+   "requisitos": [
+    "Ensino superior completo em Engenharia Civil e registro ativo e regular no Conselho Regional de Engenharia e Agronomia (CREA).",
+    "Idade mínima de 18 anos na posse.",
+    "Aprovação em concurso público."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 24/01/2027, das 14h às 18h. 50 questões com 5 alternativas."
+    },
+    {
+     "nome": "Avaliação de títulos",
+     "carater": "classificatório",
+     "detalhe": "Até 5 pontos e no máximo 2 títulos: especialização (1), residência (1), mestrado (3) e doutorado (5). Envio pela Área do Candidato até 15/01/2027."
+    }
+   ],
+   "area": "administrativo",
+   "profissoes": [
+    "engenharia_civil"
+   ],
+   "materias": [
+    {
+     "nome": "Língua Portuguesa: Linguística e Interpretação de Texto",
+     "questoes": 10,
+     "valor": 1.25,
+     "total": 12.5
+    },
+    {
+     "nome": "Direitos e Deveres do Servidor Público",
+     "questoes": 10,
+     "valor": 1.25,
+     "total": 12.5
+    },
+    {
+     "nome": "Conhecimentos Específicos: Conhecimentos Profissionais",
+     "questoes": 15,
+     "valor": 2.5,
+     "total": 37.5
+    },
+    {
+     "nome": "Conhecimentos Específicos: Gestão de Projetos",
+     "questoes": 15,
+     "valor": 2.5,
+     "total": 37.5
+    }
+   ],
+   "comuns": "superior",
+   "especificos": "Conhecimentos Profissionais: Leitura e interpretação de projetos arquitetônicos e complementares. Topografia aplicada à implantação de edificações e vias. Levantamento de quantitativos de serviços de engenharia. Composição de custos unitários de obras públicas. Orçamento de obras com referências SINAPI e SICRO. Sondagens e investigação geotécnica básica. Fundações superficiais e profundas. Dimensionamento e execução de elementos de concreto armado. Estruturas metálicas e suas aplicações em edificações. Sistemas de alvenaria e revestimentos. Instalações elétricas prediais: interfaces com a engenharia civil. Instalações prediais hidrossanitárias. Drenagem pluvial e manejo de águas urbanas. Pavimentação de vias urbanas e conservação viária. Sistemas de abastecimento de água e esgotamento sanitário. Patologias das construções e diagnóstico de manifestações. Laudos, vistorias e perícias de edificações. Medições de serviços e atestação de execução em obras públicas. Fiscalização técnica de obras e recebimento de serviços. Regularização de edificações e observância das normas técnicas aplicáveis. Gestão de Projetos: Conceitos e fundamentos da gestão de projetos. Ciclo de vida dos projetos. Planejamento e definição de objetivos. Identificação das partes interessadas. Definição e gerenciamento do escopo. Estrutura Analítica do Projeto (EAP). Elaboração e acompanhamento de cronogramas. Planejamento e controle de custos. Gestão de recursos materiais e humanos. Identificação e gerenciamento de riscos. Gestão da qualidade em projetos. Comunicação e fluxo de informações em projetos. Monitoramento e avaliação de resultados. Indicadores de desempenho e controle de projetos. Encerramento de projetos e avaliação das entregas."
+  },
+  {
+   "codigo": 38,
+   "nome": "Bioquímico",
+   "nivel": "superior",
+   "vagas": 1,
+   "vagasTexto": "01 + 1 CR",
+   "salario": "R$ 2.000,00",
+   "carga": "40h semanais",
+   "taxa": "R$ 150,00",
+   "requisitos": [
+    "Ensino Superior completo em Farmácia ou Biomedicina, com habilitação profissional para atuação em Análises Clínicas e registro ativo e regular no respectivo Conselho Regional de Farmácia (CRF) ou Conselho Regional de Biomedicina (CRBM), conforme a formação.",
+    "Idade mínima de 18 anos na posse.",
+    "Aprovação em concurso público."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 24/01/2027, das 14h às 18h. 50 questões com 5 alternativas."
+    },
+    {
+     "nome": "Avaliação de títulos",
+     "carater": "classificatório",
+     "detalhe": "Até 5 pontos e no máximo 2 títulos: especialização (1), residência (1), mestrado (3) e doutorado (5). Envio pela Área do Candidato até 15/01/2027."
+    }
+   ],
+   "area": "saude_superior",
+   "profissoes": [
+    "farmacia"
+   ],
+   "materias": [
+    {
+     "nome": "Língua Portuguesa: Linguística e Interpretação de Texto",
+     "questoes": 10,
+     "valor": 1.25,
+     "total": 12.5
+    },
+    {
+     "nome": "Legislação e Políticas Públicas de Saúde",
+     "questoes": 10,
+     "valor": 1.25,
+     "total": 12.5
+    },
+    {
+     "nome": "Conhecimentos Específicos: Conhecimentos Profissionais",
+     "questoes": 15,
+     "valor": 2.5,
+     "total": 37.5
+    },
+    {
+     "nome": "Conhecimentos Específicos: Saúde Pública",
+     "questoes": 15,
+     "valor": 2.5,
+     "total": 37.5
+    }
+   ],
+   "comuns": "supsaude",
+   "especificos": "Conhecimentos Profissionais: Coleta e recebimento de amostras biológicas para análises clínicas. Identificação e rastreabilidade de amostras laboratoriais. Preparo e conservação de sangue, urina e outras amostras. Técnicas de centrifugação e separação de materiais biológicos. Hemograma e interpretação de parâmetros hematológicos básicos. Dosagem de glicose e avaliação do metabolismo glicídico. Determinação de perfil lipídico. Dosagens para avaliação das funções renal e hepática. Exame físico, químico e microscópico da urina. Exames coproparasitológicos de rotina. Identificação microscópica de microrganismos. Princípios de culturas microbiológicas e antibiograma. Testes imunológicos e sorológicos de rotina. Avaliação de marcadores inflamatórios e infecciosos. Preparo de soluções e reagentes laboratoriais. Calibração e verificação do funcionamento dos analisadores. Controle analítico interno e externo em laboratório clínico. Interpretação de valores de referência e resultados críticos. Registro e emissão de laudos laboratoriais. Biossegurança e descarte de materiais biológicos em laboratório. Saúde Pública: Sistema Único de Saúde (SUS): princípios e diretrizes. Organização e funcionamento do SUS. Lei nº 8.080/1990 e Lei nº 8.142/1990. Atenção Primária à Saúde (APS). Estratégia Saúde da Família (ESF). Redes de Atenção à Saúde (RAS). Promoção da saúde e prevenção de doenças. Vigilância epidemiológica e controle de agravos. Vigilância sanitária, ambiental e saúde do trabalhador. Determinantes sociais do processo saúde- doença. Educação em saúde e participação comunitária. Humanização e acolhimento nos serviços de saúde. Epidemiologia básica e indicadores de saúde. Notificação compulsória de doenças e agravos. Participação popular e controle social no SUS."
+  },
+  {
+   "codigo": 39,
+   "nome": "Enfermeiro",
+   "nivel": "superior",
+   "vagas": 1,
+   "vagasTexto": "01",
+   "salario": "R$ 3.000,00",
+   "carga": "40h semanais",
+   "taxa": "R$ 150,00",
+   "requisitos": [
+    "Ensino superior completo em Enfermagem e registro ativo e regular no Conselho Regional de Enfermagem.",
+    "Idade mínima de 18 anos na posse.",
+    "Aprovação em concurso público."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 24/01/2027, das 14h às 18h. 50 questões com 5 alternativas."
+    },
+    {
+     "nome": "Avaliação de títulos",
+     "carater": "classificatório",
+     "detalhe": "Até 5 pontos e no máximo 2 títulos: especialização (1), residência (1), mestrado (3) e doutorado (5). Envio pela Área do Candidato até 15/01/2027."
+    }
+   ],
+   "area": "saude_superior",
+   "profissoes": [
+    "enfermagem"
+   ],
+   "materias": [
+    {
+     "nome": "Língua Portuguesa: Linguística e Interpretação de Texto",
+     "questoes": 10,
+     "valor": 1.25,
+     "total": 12.5
+    },
+    {
+     "nome": "Legislação e Políticas Públicas de Saúde",
+     "questoes": 10,
+     "valor": 1.25,
+     "total": 12.5
+    },
+    {
+     "nome": "Conhecimentos Específicos: Conhecimentos Profissionais",
+     "questoes": 15,
+     "valor": 2.5,
+     "total": 37.5
+    },
+    {
+     "nome": "Conhecimentos Específicos: Saúde Pública",
+     "questoes": 15,
+     "valor": 2.5,
+     "total": 37.5
+    }
+   ],
+   "comuns": "supsaude",
+   "especificos": "Conhecimentos Profissionais: Processo de Enfermagem e registro da assistência. Consulta de enfermagem e coleta de histórico clínico. Avaliação e monitoramento dos sinais vitais. Classificação inicial de queixas e sinais de gravidade. Preparo e administração de medicamentos. Cálculo de doses e diluição de medicamentos. Punção venosa periférica e terapia intravenosa. Técnicas de curativos e avaliação de feridas. Prevenção e cuidado de lesões por pressão. Sondagem vesical e cuidados com cateteres. Cuidados de enfermagem em oxigenoterapia. Atendimento de enfermagem a pacientes com diabetes. Atendimento de enfermagem a pacientes com hipertensão. Cuidados no pré-natal de risco habitual no âmbito da enfermagem. Consulta de puericultura e acompanhamento do crescimento infantil. Administração e registro de imunobiológicos. Manutenção e monitoramento da rede de frio de vacinas. Precauções, assepsia e prevenção de infecções assistenciais. Suporte básico de vida e ressuscitação cardiopulmonar. Supervisão técnica e organização da equipe de enfermagem. Saúde Pública: Sistema Único de Saúde (SUS): princípios e diretrizes. Organização e funcionamento do SUS. Lei nº 8.080/1990 e Lei nº 8.142/1990. Atenção Primária à Saúde (APS). Estratégia Saúde da Família (ESF). Redes de Atenção à Saúde (RAS). Promoção da saúde e prevenção de doenças. Vigilância epidemiológica e controle de agravos. Vigilância sanitária, ambiental e saúde do trabalhador. Determinantes sociais do processo saúde- doença. Educação em saúde e participação comunitária. Humanização e acolhimento nos serviços de saúde. Epidemiologia básica e indicadores de saúde. Notificação compulsória de doenças e agravos. Participação popular e controle social no SUS."
+  },
+  {
+   "codigo": 40,
+   "nome": "Farmacêutico",
+   "nivel": "superior",
+   "vagas": 2,
+   "vagasTexto": "02 + 2 CR",
+   "salario": "R$ 2.000,00",
+   "carga": "40h semanais",
+   "taxa": "R$ 150,00",
+   "requisitos": [
+    "Ensino Superior completo em Farmácia e registro ativo e regular no Conselho Regional de Farmácia (CRF).",
+    "Idade mínima de 18 anos na posse.",
+    "Aprovação em concurso público."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 24/01/2027, das 14h às 18h. 50 questões com 5 alternativas."
+    },
+    {
+     "nome": "Avaliação de títulos",
+     "carater": "classificatório",
+     "detalhe": "Até 5 pontos e no máximo 2 títulos: especialização (1), residência (1), mestrado (3) e doutorado (5). Envio pela Área do Candidato até 15/01/2027."
+    }
+   ],
+   "area": "saude_superior",
+   "profissoes": [
+    "farmacia"
+   ],
+   "materias": [
+    {
+     "nome": "Língua Portuguesa: Linguística e Interpretação de Texto",
+     "questoes": 10,
+     "valor": 1.25,
+     "total": 12.5
+    },
+    {
+     "nome": "Legislação e Políticas Públicas de Saúde",
+     "questoes": 10,
+     "valor": 1.25,
+     "total": 12.5
+    },
+    {
+     "nome": "Conhecimentos Específicos: Conhecimentos Profissionais",
+     "questoes": 15,
+     "valor": 2.5,
+     "total": 37.5
+    },
+    {
+     "nome": "Conhecimentos Específicos: Saúde Pública",
+     "questoes": 15,
+     "valor": 2.5,
+     "total": 37.5
+    }
+   ],
+   "comuns": "supsaude",
+   "especificos": "Conhecimentos Profissionais: Seleção e programação de medicamentos essenciais na rede municipal. Organização e funcionamento da farmácia básica. Recebimento e conferência de medicamentos e insumos. Armazenamento de produtos farmacêuticos e controle de estoque. Dispensação de medicamentos mediante prescrição válida. Orientação ao usuário sobre posologia e modo de uso. Avaliação técnica de prescrições farmacoterapêuticas. Interações medicamentosas e incompatibilidades. Farmacocinética e farmacodinâmica aplicadas à dispensação. Farmacologia dos anti-hipertensivos e antidiabéticos. Farmacologia dos antimicrobianos de uso ambulatorial. Uso racional de medicamentos e adesão ao tratamento. Controle de medicamentos sujeitos a controle especial. Gestão de medicamentos termolábeis e cadeia de frio. Controle de validade, perdas e devoluções de medicamentos. Assistência farmacêutica no componente básico. Farmacovigilância e suspeitas de reações adversas. Conciliação medicamentosa e acompanhamento farmacoterapêutico. Registro de dispensações em sistemas informatizados. Cálculos farmacêuticos e preparo de soluções. Saúde Pública: Sistema Único de Saúde (SUS): princípios e diretrizes. Organização e funcionamento do SUS. Lei nº 8.080/1990 e Lei nº 8.142/1990. Atenção Primária à Saúde (APS). Estratégia Saúde da Família (ESF). Redes de Atenção à Saúde (RAS). Promoção da saúde e prevenção de doenças. Vigilância epidemiológica e controle de agravos. Vigilância sanitária, ambiental e saúde do trabalhador. Determinantes sociais do processo saúde- doença. Educação em saúde e participação comunitária. Humanização e acolhimento nos serviços de saúde. Epidemiologia básica e indicadores de saúde. Notificação compulsória de doenças e agravos. Participação popular e controle social no SUS."
+  },
+  {
+   "codigo": 41,
+   "nome": "Fisioterapeuta",
+   "nivel": "superior",
+   "vagas": 1,
+   "vagasTexto": "01",
+   "salario": "R$ 2.000,00",
+   "carga": "30h semanais",
+   "taxa": "R$ 150,00",
+   "requisitos": [
+    "Ensino superior completo em Fisioterapia e registro ativo e regular no Conselho Regional de Fisioterapia e Terapia Ocupacional.",
+    "Idade mínima de 18 anos na posse.",
+    "Aprovação em concurso público."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 24/01/2027, das 14h às 18h. 50 questões com 5 alternativas."
+    },
+    {
+     "nome": "Avaliação de títulos",
+     "carater": "classificatório",
+     "detalhe": "Até 5 pontos e no máximo 2 títulos: especialização (1), residência (1), mestrado (3) e doutorado (5). Envio pela Área do Candidato até 15/01/2027."
+    }
+   ],
+   "area": "saude_superior",
+   "profissoes": [
+    "fisioterapia"
+   ],
+   "materias": [
+    {
+     "nome": "Língua Portuguesa: Linguística e Interpretação de Texto",
+     "questoes": 10,
+     "valor": 1.25,
+     "total": 12.5
+    },
+    {
+     "nome": "Legislação e Políticas Públicas de Saúde",
+     "questoes": 10,
+     "valor": 1.25,
+     "total": 12.5
+    },
+    {
+     "nome": "Conhecimentos Específicos: Conhecimentos Profissionais",
+     "questoes": 15,
+     "valor": 2.5,
+     "total": 37.5
+    },
+    {
+     "nome": "Conhecimentos Específicos: Saúde Pública",
+     "questoes": 15,
+     "valor": 2.5,
+     "total": 37.5
+    }
+   ],
+   "comuns": "supsaude",
+   "especificos": "Conhecimentos Profissionais: Avaliação fisioterapêutica e exame físico-funcional. Testes de força muscular e amplitude de movimento. Avaliação postural e análise da marcha. Cinesioterapia aplicada às disfunções musculoesqueléticas. Exercícios terapêuticos de fortalecimento e alongamento. Recursos de eletroterapia e termoterapia. Técnicas de terapia manual e mobilização articular. Reabilitação de pacientes com lombalgia. Fisioterapia nas doenças osteoarticulares. Reabilitação funcional após fraturas e cirurgias ortopédicas. Avaliação e reabilitação de pacientes pós-AVC. Atendimento fisioterapêutico na paralisia cerebral. Treinamento de equilíbrio e prevenção funcional de quedas. Fisioterapia respiratória e higiene brônquica. Exercícios ventilatórios e reabilitação pulmonar. Reabilitação cardiovascular funcional. Prescrição e orientação de dispositivos auxiliares de marcha. Atendimento fisioterapêutico domiciliar. Registro de evolução e elaboração de plano terapêutico fisioterapêutico. Critérios clínicos de alta e reavaliação funcional. Saúde Pública: Sistema Único de Saúde (SUS): princípios e diretrizes. Organização e funcionamento do SUS. Lei nº 8.080/1990 e Lei nº 8.142/1990. Atenção Primária à Saúde (APS). Estratégia Saúde da Família (ESF). Redes de Atenção à Saúde (RAS). Promoção da saúde e prevenção de doenças. Vigilância epidemiológica e controle de agravos. Vigilância sanitária, ambiental e saúde do trabalhador. Determinantes sociais do processo saúde- doença. Educação em saúde e participação comunitária. Humanização e acolhimento nos serviços de saúde. Epidemiologia básica e indicadores de saúde. Notificação compulsória de doenças e agravos. Participação popular e controle social no SUS."
+  },
+  {
+   "codigo": 42,
+   "nome": "Médico Plantonista",
+   "nivel": "superior",
+   "vagas": 3,
+   "vagasTexto": "03 + 6 CR",
+   "salario": "R$ 8.000,00",
+   "carga": "1 plantão de 24h por semana",
+   "taxa": "R$ 150,00",
+   "requisitos": [
+    "Ensino superior completo em Medicina e registro ativo e regular no Conselho Regional de Medicina (CRM).",
+    "Idade mínima de 18 anos na posse.",
+    "Aprovação em concurso público."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 24/01/2027, das 14h às 18h. 50 questões com 5 alternativas."
+    },
+    {
+     "nome": "Avaliação de títulos",
+     "carater": "classificatório",
+     "detalhe": "Até 5 pontos e no máximo 2 títulos: especialização (1), residência (1), mestrado (3) e doutorado (5). Envio pela Área do Candidato até 15/01/2027."
+    }
+   ],
+   "area": "saude_superior",
+   "profissoes": [
+    "medicina"
+   ],
+   "materias": [
+    {
+     "nome": "Língua Portuguesa: Linguística e Interpretação de Texto",
+     "questoes": 10,
+     "valor": 1.25,
+     "total": 12.5
+    },
+    {
+     "nome": "Legislação e Políticas Públicas de Saúde",
+     "questoes": 10,
+     "valor": 1.25,
+     "total": 12.5
+    },
+    {
+     "nome": "Conhecimentos Específicos: Conhecimentos Profissionais",
+     "questoes": 15,
+     "valor": 2.5,
+     "total": 37.5
+    },
+    {
+     "nome": "Conhecimentos Específicos: Saúde Pública",
+     "questoes": 15,
+     "valor": 2.5,
+     "total": 37.5
+    }
+   ],
+   "comuns": "supsaude",
+   "especificos": "Conhecimentos Profissionais: Classificação de risco e avaliação inicial no pronto atendimento. Abordagem ABCDE do paciente grave. Parada cardiorrespiratória e suporte avançado de vida. Manejo inicial da síndrome coronariana aguda. Avaliação e conduta inicial no acidente vascular cerebral. Atendimento inicial ao politraumatizado. Diagnóstico e conduta no choque circulatório. Manejo de insuficiência respiratória aguda. Avaliação e tratamento de crises asmáticas. Atendimento à crise hipertensiva e suas complicações. Diagnóstico e manejo inicial da sepse. Distúrbios hidroeletrolíticos de urgência. Hipoglicemia e emergências hiperglicêmicas. Convulsões e estado de mal epiléptico. Abordagem de dor abdominal aguda. Emergências obstétricas no atendimento inicial. Atendimento inicial de intoxicações exógenas. Prescrição de fluidoterapia e medicamentos de urgência. Interpretação inicial de eletrocardiograma e exames de urgência. Regulação, estabilização e transferência segura de pacientes. Saúde Pública: Sistema Único de Saúde (SUS): princípios e diretrizes. Organização e funcionamento do SUS. Lei nº 8.080/1990 e Lei nº 8.142/1990. Atenção Primária à Saúde (APS). Estratégia Saúde da Família (ESF). Redes de Atenção à Saúde (RAS). Promoção da saúde e prevenção de doenças. Vigilância epidemiológica e controle de agravos. Vigilância sanitária, ambiental e saúde do trabalhador. Determinantes sociais do processo saúde- doença. Educação em saúde e participação comunitária. Humanização e acolhimento nos serviços de saúde. Epidemiologia básica e indicadores de saúde. Notificação compulsória de doenças e agravos. Participação popular e controle social no SUS."
+  },
+  {
+   "codigo": 43,
+   "nome": "Nutricionista",
+   "nivel": "superior",
+   "vagas": 1,
+   "vagasTexto": "01",
+   "salario": "R$ 2.000,00",
+   "carga": "40h semanais",
+   "taxa": "R$ 150,00",
+   "requisitos": [
+    "Ensino Superior completo em Nutrição e registro ativo e regular no Conselho Regional de Nutricionistas (CRN).",
+    "Idade mínima de 18 anos na posse.",
+    "Aprovação em concurso público."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 24/01/2027, das 14h às 18h. 50 questões com 5 alternativas."
+    },
+    {
+     "nome": "Avaliação de títulos",
+     "carater": "classificatório",
+     "detalhe": "Até 5 pontos e no máximo 2 títulos: especialização (1), residência (1), mestrado (3) e doutorado (5). Envio pela Área do Candidato até 15/01/2027."
+    }
+   ],
+   "area": "saude_superior",
+   "profissoes": [
+    "nutricao"
+   ],
+   "materias": [
+    {
+     "nome": "Língua Portuguesa: Linguística e Interpretação de Texto",
+     "questoes": 10,
+     "valor": 1.25,
+     "total": 12.5
+    },
+    {
+     "nome": "Legislação e Políticas Públicas de Saúde",
+     "questoes": 10,
+     "valor": 1.25,
+     "total": 12.5
+    },
+    {
+     "nome": "Conhecimentos Específicos: Conhecimentos Profissionais",
+     "questoes": 15,
+     "valor": 2.5,
+     "total": 37.5
+    },
+    {
+     "nome": "Conhecimentos Específicos: Saúde Pública",
+     "questoes": 15,
+     "valor": 2.5,
+     "total": 37.5
+    }
+   ],
+   "comuns": "supsaude",
+   "especificos": "Conhecimentos Profissionais: Avaliação nutricional por indicadores antropométricos. Anamnese alimentar e recordatório de 24 horas. Cálculo de necessidades energéticas e nutricionais. Planejamento de cardápios para unidades municipais. Elaboração de fichas técnicas de preparação. Acompanhamento nutricional de gestantes e crianças. Manejo dietoterápico da obesidade. Dietoterapia no diabetes mellitus. Dietoterapia na hipertensão arterial. Condutas nutricionais na desnutrição. Avaliação nutricional da pessoa idosa. Diagnóstico alimentar de escolares. Planejamento de cardápios da alimentação escolar. Adequação de preparações a restrições e alergias alimentares. Educação alimentar com recursos práticos e culinários. Cálculo de porções, per capita e fator de correção. Especificação técnica para aquisição de gêneros alimentícios. Supervisão técnica da produção de refeições. Registro de evolução nutricional em prontuário. Avaliação da aceitação de cardápios e do consumo alimentar. Saúde Pública: Sistema Único de Saúde (SUS): princípios e diretrizes. Organização e funcionamento do SUS. Lei nº 8.080/1990 e Lei nº 8.142/1990. Atenção Primária à Saúde (APS). Estratégia Saúde da Família (ESF). Redes de Atenção à Saúde (RAS). Promoção da saúde e prevenção de doenças. Vigilância epidemiológica e controle de agravos. Vigilância sanitária, ambiental e saúde do trabalhador. Determinantes sociais do processo saúde- doença. Educação em saúde e participação comunitária. Humanização e acolhimento nos serviços de saúde. Epidemiologia básica e indicadores de saúde. Notificação compulsória de doenças e agravos. Participação popular e controle social no SUS."
+  },
+  {
+   "codigo": 44,
+   "nome": "Odontólogo",
+   "nivel": "superior",
+   "vagas": 4,
+   "vagasTexto": "04 + 8 CR",
+   "salario": "R$ 3.636,00",
+   "carga": "40h semanais",
+   "taxa": "R$ 150,00",
+   "requisitos": [
+    "Ensino Superior completo em Odontologia e registro ativo e regular no Conselho Regional de Odontologia (CRO).",
+    "Idade mínima de 18 anos na posse.",
+    "Aprovação em concurso público."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 24/01/2027, das 14h às 18h. 50 questões com 5 alternativas."
+    },
+    {
+     "nome": "Avaliação de títulos",
+     "carater": "classificatório",
+     "detalhe": "Até 5 pontos e no máximo 2 títulos: especialização (1), residência (1), mestrado (3) e doutorado (5). Envio pela Área do Candidato até 15/01/2027."
+    }
+   ],
+   "area": "saude_superior",
+   "profissoes": [
+    "odontologia"
+   ],
+   "materias": [
+    {
+     "nome": "Língua Portuguesa: Linguística e Interpretação de Texto",
+     "questoes": 10,
+     "valor": 1.25,
+     "total": 12.5
+    },
+    {
+     "nome": "Legislação e Políticas Públicas de Saúde",
+     "questoes": 10,
+     "valor": 1.25,
+     "total": 12.5
+    },
+    {
+     "nome": "Conhecimentos Específicos: Conhecimentos Profissionais",
+     "questoes": 15,
+     "valor": 2.5,
+     "total": 37.5
+    },
+    {
+     "nome": "Conhecimentos Específicos: Saúde Pública",
+     "questoes": 15,
+     "valor": 2.5,
+     "total": 37.5
+    }
+   ],
+   "comuns": "supsaude",
+   "especificos": "Conhecimentos Profissionais: Anamnese e exame clínico odontológico. Diagnóstico de cárie dentária e risco de cárie. Diagnóstico e tratamento de gengivite e periodontite. Técnica de raspagem e alisamento radicular. Procedimentos de profilaxia e controle de biofilme. Aplicação tópica de flúor e selantes. Restaurações diretas em resina composta. Tratamento restaurador atraumático (ART). Anestesia local em odontologia. Exodontias simples e manejo do pós-operatório. Atendimento de urgência odontológica. Diagnóstico de infecções odontogênicas. Prescrição de analgésicos e antimicrobianos em odontologia. Diagnóstico clínico de lesões de mucosa oral. Identificação de lesões suspeitas de câncer bucal. Atendimento odontológico de gestantes. Atendimento odontológico de crianças. Manejo odontológico de pacientes com doenças crônicas. Esterilização e processamento de instrumentais odontológicos. Registro clínico, odontograma e plano de tratamento. Saúde Pública: Sistema Único de Saúde (SUS): princípios e diretrizes. Organização e funcionamento do SUS. Lei nº 8.080/1990 e Lei nº 8.142/1990. Atenção Primária à Saúde (APS). Estratégia Saúde da Família (ESF). Redes de Atenção à Saúde (RAS). Promoção da saúde e prevenção de doenças. Vigilância epidemiológica e controle de agravos. Vigilância sanitária, ambiental e saúde do trabalhador. Determinantes sociais do processo saúde- doença. Educação em saúde e participação comunitária. Humanização e acolhimento nos serviços de saúde. Epidemiologia básica e indicadores de saúde. Notificação compulsória de doenças e agravos. Participação popular e controle social no SUS."
+  },
+  {
+   "codigo": 45,
+   "nome": "Psicólogo",
+   "nivel": "superior",
+   "vagas": 1,
+   "vagasTexto": "01 + 2 CR",
+   "salario": "R$ 2.000,00",
+   "carga": "40h semanais",
+   "taxa": "R$ 150,00",
+   "requisitos": [
+    "Ensino Superior completo em Psicologia e registro ativo e regular no Conselho Regional de Psicologia (CRP).",
+    "Idade mínima de 18 anos na posse.",
+    "Aprovação em concurso público."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 24/01/2027, das 14h às 18h. 50 questões com 5 alternativas."
+    },
+    {
+     "nome": "Avaliação de títulos",
+     "carater": "classificatório",
+     "detalhe": "Até 5 pontos e no máximo 2 títulos: especialização (1), residência (1), mestrado (3) e doutorado (5). Envio pela Área do Candidato até 15/01/2027."
+    }
+   ],
+   "area": "saude_superior",
+   "profissoes": [
+    "psicologia"
+   ],
+   "materias": [
+    {
+     "nome": "Língua Portuguesa: Linguística e Interpretação de Texto",
+     "questoes": 10,
+     "valor": 1.25,
+     "total": 12.5
+    },
+    {
+     "nome": "Legislação e Políticas Públicas de Saúde",
+     "questoes": 10,
+     "valor": 1.25,
+     "total": 12.5
+    },
+    {
+     "nome": "Conhecimentos Específicos: Conhecimentos Profissionais",
+     "questoes": 15,
+     "valor": 2.5,
+     "total": 37.5
+    },
+    {
+     "nome": "Conhecimentos Específicos: Práticas Psicossociais",
+     "questoes": 15,
+     "valor": 2.5,
+     "total": 37.5
+    }
+   ],
+   "comuns": "supsaude",
+   "especificos": "Conhecimentos Profissionais: Entrevista psicológica e anamnese clínica. Avaliação psicológica e formulação de hipóteses clínicas. Psicodiagnóstico e devolutiva ao usuário. Aplicação e interpretação de instrumentos psicológicos autorizados. Técnicas de escuta clínica e estabelecimento de vínculo terapêutico. Psicoterapia breve e intervenções focais. Intervenções cognitivo-comportamentais de base. Identificação de sintomas de ansiedade e depressão. Avaliação de risco de suicídio e conduta inicial. Manejo clínico de crises emocionais. Atendimento psicológico individual de crianças e adolescentes. Atendimento psicológico a adultos e pessoas idosas. Orientação a responsáveis em demandas infantojuvenis. Acompanhamento de dificuldades de aprendizagem e comportamento. Avaliação de queixas relacionadas ao desenvolvimento neuropsicológico. Condução técnica de grupos terapêuticos. Registro clínico e elaboração de prontuário psicológico. Elaboração de relatórios e documentos psicológicos. Encaminhamento clínico mediante avaliação de necessidade. Monitoramento de resultados de intervenções psicológicas. Práticas Psicossociais: Fundamentos da atenção psicossocial. Políticas públicas de saúde mental. Rede de Atenção Psicossocial (RAPS). Promoção da saúde mental e prevenção do sofrimento psíquico. Determinantes sociais da saúde mental. Acolhimento e humanização no atendimento psicossocial. Abordagem comunitária e territorial em saúde mental. Direitos humanos e proteção das pessoas em sofrimento psíquico. Prevenção do estigma e da discriminação. Redes de apoio familiar e comunitário. Trabalho interdisciplinar e atuação em rede. Articulação entre saúde, educação e assistência social. Prevenção da violência e promoção da convivência social. Ética, sigilo e respeito à autonomia dos usuários. Participação social e fortalecimento de vínculos comunitários."
+  },
+  {
+   "codigo": 46,
+   "nome": "Veterinário",
+   "nivel": "superior",
+   "vagas": 1,
+   "vagasTexto": "01 + 1 CR",
+   "salario": "R$ 2.000,00",
+   "carga": "40h semanais",
+   "taxa": "R$ 150,00",
+   "requisitos": [
+    "Ensino Superior completo em Medicina Veterinária e registro ativo e regular no Conselho Regional de Medicina Veterinária (CRMV).",
+    "Idade mínima de 18 anos na posse.",
+    "Aprovação em concurso público."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 24/01/2027, das 14h às 18h. 50 questões com 5 alternativas."
+    },
+    {
+     "nome": "Avaliação de títulos",
+     "carater": "classificatório",
+     "detalhe": "Até 5 pontos e no máximo 2 títulos: especialização (1), residência (1), mestrado (3) e doutorado (5). Envio pela Área do Candidato até 15/01/2027."
+    }
+   ],
+   "area": "saude_superior",
+   "profissoes": [
+    "veterinaria"
+   ],
+   "materias": [
+    {
+     "nome": "Língua Portuguesa: Linguística e Interpretação de Texto",
+     "questoes": 10,
+     "valor": 1.25,
+     "total": 12.5
+    },
+    {
+     "nome": "Legislação e Políticas Públicas de Saúde",
+     "questoes": 10,
+     "valor": 1.25,
+     "total": 12.5
+    },
+    {
+     "nome": "Conhecimentos Específicos: Conhecimentos Profissionais",
+     "questoes": 15,
+     "valor": 2.5,
+     "total": 37.5
+    },
+    {
+     "nome": "Conhecimentos Específicos: Saúde Pública",
+     "questoes": 15,
+     "valor": 2.5,
+     "total": 37.5
+    }
+   ],
+   "comuns": "supsaude",
+   "especificos": "Conhecimentos Profissionais: Exame clínico de pequenos e grandes animais. Anamnese veterinária e semiologia animal. Coleta e interpretação de exames laboratoriais veterinários. Diagnóstico diferencial de enfermidades infecciosas animais. Vacinação e esquemas de imunização animal. Controle clínico de ectoparasitas e endoparasitas. Diagnóstico e abordagem da raiva em animais suspeitos. Investigação veterinária de leishmaniose canina. Abordagem sanitária de esporotricose animal. Esterilização cirúrgica e manejo pré e pós-operatório. Sedação e anestesia em procedimentos veterinários. Tratamento de ferimentos e pequenos procedimentos. Atendimento inicial de emergências veterinárias. Avaliação de condição corporal e nutrição animal. Princípios de manejo populacional ético de cães e gatos. Inspeção veterinária de produtos de origem animal. Identificação de alterações macroscópicas em carnes e vísceras. Colheita de amostras em inspeção de alimentos de origem animal. Verificação da procedência de produtos de origem animal. Elaboração de laudos e relatórios técnicos veterinários. Saúde Pública: Sistema Único de Saúde (SUS): princípios e diretrizes. Organização e funcionamento do SUS. Lei nº 8.080/1990 e Lei nº 8.142/1990. Atenção Primária à Saúde (APS). Estratégia Saúde da Família (ESF). Redes de Atenção à Saúde (RAS). Promoção da saúde e prevenção de doenças. Vigilância epidemiológica e controle de agravos. Vigilância sanitária, ambiental e saúde do trabalhador. Determinantes sociais do processo saúde- doença. Educação em saúde e participação comunitária. Humanização e acolhimento nos serviços de saúde. Epidemiologia básica e indicadores de saúde. Notificação compulsória de doenças e agravos. Participação popular e controle social no SUS."
+  },
+  {
+   "codigo": 47,
+   "nome": "Professor - Ciências",
+   "nivel": "superior",
+   "vagas": 3,
+   "vagasTexto": "03 + 7 CR",
+   "salario": "R$ 3.847,98",
+   "carga": "150h/aula mensais",
+   "taxa": "R$ 150,00",
+   "requisitos": [
+    "Licenciatura em Ciências Biológicas, Ciências da Natureza, Física ou Química.",
+    "Idade mínima de 18 anos na posse.",
+    "Aprovação em concurso público."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 24/01/2027, das 8h às 12h. 50 questões com 5 alternativas."
+    },
+    {
+     "nome": "Avaliação de títulos",
+     "carater": "classificatório",
+     "detalhe": "Até 5 pontos e no máximo 2 títulos: especialização (1), residência (1), mestrado (3) e doutorado (5). Envio pela Área do Candidato até 15/01/2027."
+    }
+   ],
+   "area": "educacao",
+   "profissoes": [
+    "professor"
+   ],
+   "materias": [
+    {
+     "nome": "Tecnologia na Educação",
+     "questoes": 10,
+     "valor": 1.25,
+     "total": 12.5
+    },
+    {
+     "nome": "Legislação e Políticas Públicas de Educação",
+     "questoes": 10,
+     "valor": 1.25,
+     "total": 12.5
+    },
+    {
+     "nome": "Conhecimentos Específicos: Conhecimentos Profissionais",
+     "questoes": 15,
+     "valor": 2.5,
+     "total": 37.5
+    },
+    {
+     "nome": "Conhecimentos Específicos: Conhecimentos Pedagógicos",
+     "questoes": 15,
+     "valor": 2.5,
+     "total": 37.5
+    }
+   ],
+   "comuns": "magisterio",
+   "especificos": "Conhecimentos Profissionais: Organização celular dos seres vivos. Diferenças entre células procarióticas e eucarióticas. Tecidos, órgãos e sistemas do corpo humano. Sistemas digestório, respiratório e circulatório. Sistema nervoso e órgãos dos sentidos. Reprodução humana e puberdade. Alimentação, nutrientes e metabolismo. Microrganismos e doenças infecciosas. Vacinação e mecanismos básicos de imunidade. Ecossistemas, cadeias e teias alimentares. Relações ecológicas e equilíbrio ambiental. Ciclos da água, carbono e nitrogênio. Transformações de energia e fontes energéticas. Matéria: estados físicos e propriedades. Misturas e métodos de separação. Transformações físicas e químicas. Força, movimento e máquinas simples. Eletricidade e circuitos elétricos básicos. Sistema Solar e movimentos da Terra. Experimentos investigativos simples de Ciências. Conhecimentos Pedagógicos: Fundamentos e tendências pedagógicas da educação brasileira. Teorias do desenvolvimento e da aprendizagem. Lei de Diretrizes e Bases da Educação Nacional (LDB). Base Nacional Comum Curricular (BNCC). Diretrizes Curriculares Nacionais da Educação Básica. Organização e planejamento do trabalho pedagógico. Projeto Político-Pedagógico (PPP). Currículo escolar e organização curricular. Avaliação da aprendizagem e avaliação formativa. Metodologias de ensino e estratégias de aprendizagem. Educação inclusiva e atendimento à diversidade. Gestão da sala de aula e mediação de conflitos. Tecnologias digitais aplicadas à educação. Gestão democrática e participação da comunidade escolar. Interdisciplinaridade e práticas pedagógicas integradas."
+  },
+  {
+   "codigo": 48,
+   "nome": "Professor - Educação Física",
+   "nivel": "superior",
+   "vagas": 4,
+   "vagasTexto": "04 + 9 CR",
+   "salario": "R$ 3.847,98",
+   "carga": "150h/aula mensais",
+   "taxa": "R$ 150,00",
+   "requisitos": [
+    "Licenciatura em Educação Física e registro ativo e regular no Conselho Regional de Educação Física (CREF).",
+    "Idade mínima de 18 anos na posse.",
+    "Aprovação em concurso público."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 24/01/2027, das 8h às 12h. 50 questões com 5 alternativas."
+    },
+    {
+     "nome": "Avaliação de títulos",
+     "carater": "classificatório",
+     "detalhe": "Até 5 pontos e no máximo 2 títulos: especialização (1), residência (1), mestrado (3) e doutorado (5). Envio pela Área do Candidato até 15/01/2027."
+    }
+   ],
+   "area": "educacao",
+   "profissoes": [
+    "educacao_fisica"
+   ],
+   "materias": [
+    {
+     "nome": "Tecnologia na Educação",
+     "questoes": 10,
+     "valor": 1.25,
+     "total": 12.5
+    },
+    {
+     "nome": "Legislação e Políticas Públicas de Educação",
+     "questoes": 10,
+     "valor": 1.25,
+     "total": 12.5
+    },
+    {
+     "nome": "Conhecimentos Específicos: Conhecimentos Profissionais",
+     "questoes": 15,
+     "valor": 2.5,
+     "total": 37.5
+    },
+    {
+     "nome": "Conhecimentos Específicos: Conhecimentos Pedagógicos",
+     "questoes": 15,
+     "valor": 2.5,
+     "total": 37.5
+    }
+   ],
+   "comuns": "magisterio",
+   "especificos": "Conhecimentos Profissionais: Fundamentos do movimento humano. Capacidades físicas: força, velocidade e resistência. Coordenação motora, equilíbrio e agilidade. Habilidades motoras fundamentais. Jogos populares e tradicionais. Jogos cooperativos e competitivos. Esportes de invasão e princípios básicos. Esportes de rede e parede. Esportes de marca e precisão. Esportes de campo e taco. Fundamentos técnicos de futebol e futsal. Fundamentos técnicos de voleibol e handebol. Ginástica geral e movimentos ginásticos. Danças populares e manifestações corporais regionais. Lutas como manifestação da cultura corporal. Atividades rítmicas e expressivas. Desenvolvimento da aptidão física relacionada à saúde. Exercícios de aquecimento e retorno à calma. Avaliação prática de habilidades motoras. Adaptações de jogos e atividades corporais às faixas etárias. Conhecimentos Pedagógicos: Fundamentos e tendências pedagógicas da educação brasileira. Teorias do desenvolvimento e da aprendizagem. Lei de Diretrizes e Bases da Educação Nacional (LDB). Base Nacional Comum Curricular (BNCC). Diretrizes Curriculares Nacionais da Educação Básica. Organização e planejamento do trabalho pedagógico. Projeto Político-Pedagógico (PPP). Currículo escolar e organização curricular. Avaliação da aprendizagem e avaliação formativa. Metodologias de ensino e estratégias de aprendizagem. Educação inclusiva e atendimento à diversidade. Gestão da sala de aula e mediação de conflitos. Tecnologias digitais aplicadas à educação. Gestão democrática e participação da comunidade escolar. Interdisciplinaridade e práticas pedagógicas integradas."
+  },
+  {
+   "codigo": 49,
+   "nome": "Professor - Educação Infantil e Anos Iniciais",
+   "nivel": "superior",
+   "vagas": 60,
+   "vagasTexto": "60 + 139 CR",
+   "salario": "R$ 3.847,98",
+   "carga": "150h/aula mensais",
+   "taxa": "R$ 150,00",
+   "requisitos": [
+    "Licenciatura em Pedagogia ou formação em Nível Médio, na modalidade Normal (Magistério) (conforme disposto no art. 62 da Lei Federal nº 9.394/1996).",
+    "Idade mínima de 18 anos na posse.",
+    "Aprovação em concurso público."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 24/01/2027, das 8h às 12h. 50 questões com 5 alternativas."
+    },
+    {
+     "nome": "Avaliação de títulos",
+     "carater": "classificatório",
+     "detalhe": "Até 5 pontos e no máximo 2 títulos: especialização (1), residência (1), mestrado (3) e doutorado (5). Envio pela Área do Candidato até 15/01/2027."
+    }
+   ],
+   "area": "educacao",
+   "profissoes": [
+    "professor"
+   ],
+   "materias": [
+    {
+     "nome": "Tecnologia na Educação",
+     "questoes": 10,
+     "valor": 1.25,
+     "total": 12.5
+    },
+    {
+     "nome": "Legislação e Políticas Públicas de Educação",
+     "questoes": 10,
+     "valor": 1.25,
+     "total": 12.5
+    },
+    {
+     "nome": "Conhecimentos Específicos: Conhecimentos Profissionais",
+     "questoes": 15,
+     "valor": 2.5,
+     "total": 37.5
+    },
+    {
+     "nome": "Conhecimentos Específicos: Conhecimentos Pedagógicos",
+     "questoes": 15,
+     "valor": 2.5,
+     "total": 37.5
+    }
+   ],
+   "comuns": "magisterio",
+   "especificos": "Conhecimentos Profissionais: Consciência fonológica e desenvolvimento da oralidade. Relações entre fonemas e grafemas. Princípio alfabético e sistema de escrita. Hipóteses de escrita na alfabetização. Leitura de palavras, frases e textos curtos. Fluência e compreensão leitora inicial. Produção de textos nos anos iniciais. Gêneros textuais do cotidiano escolar. Literatura infantil e contação de histórias. Numeramento e construção do conceito de número. Sistema de numeração decimal nos anos iniciais. Adição e subtração em situações-problema. Multiplicação e divisão em situações-problema. Geometria e noções espaciais. Grandezas e medidas no cotidiano. Noções de probabilidade e interpretação de gráficos. Observação de fenômenos naturais com crianças. Corpo humano, higiene e hábitos de saúde. Relações familiares, comunidade e identidade local. Noções de tempo histórico e espaço geográfico. Conhecimentos Pedagógicos: Fundamentos e tendências pedagógicas da educação brasileira. Teorias do desenvolvimento e da aprendizagem. Lei de Diretrizes e Bases da Educação Nacional (LDB). Base Nacional Comum Curricular (BNCC). Diretrizes Curriculares Nacionais da Educação Básica. Organização e planejamento do trabalho pedagógico. Projeto Político-Pedagógico (PPP). Currículo escolar e organização curricular. Avaliação da aprendizagem e avaliação formativa. Metodologias de ensino e estratégias de aprendizagem. Educação inclusiva e atendimento à diversidade. Gestão da sala de aula e mediação de conflitos. Tecnologias digitais aplicadas à educação. Gestão democrática e participação da comunidade escolar. Interdisciplinaridade e práticas pedagógicas integradas."
+  },
+  {
+   "codigo": 50,
+   "nome": "Professor - Geografia",
+   "nivel": "superior",
+   "vagas": 3,
+   "vagasTexto": "03 + 7 CR",
+   "salario": "R$ 3.847,98",
+   "carga": "150h/aula mensais",
+   "taxa": "R$ 150,00",
+   "requisitos": [
+    "Licenciatura em Geografia.",
+    "Idade mínima de 18 anos na posse.",
+    "Aprovação em concurso público."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 24/01/2027, das 8h às 12h. 50 questões com 5 alternativas."
+    },
+    {
+     "nome": "Avaliação de títulos",
+     "carater": "classificatório",
+     "detalhe": "Até 5 pontos e no máximo 2 títulos: especialização (1), residência (1), mestrado (3) e doutorado (5). Envio pela Área do Candidato até 15/01/2027."
+    }
+   ],
+   "area": "educacao",
+   "profissoes": [
+    "professor"
+   ],
+   "materias": [
+    {
+     "nome": "Tecnologia na Educação",
+     "questoes": 10,
+     "valor": 1.25,
+     "total": 12.5
+    },
+    {
+     "nome": "Legislação e Políticas Públicas de Educação",
+     "questoes": 10,
+     "valor": 1.25,
+     "total": 12.5
+    },
+    {
+     "nome": "Conhecimentos Específicos: Conhecimentos Profissionais",
+     "questoes": 15,
+     "valor": 2.5,
+     "total": 37.5
+    },
+    {
+     "nome": "Conhecimentos Específicos: Conhecimentos Pedagógicos",
+     "questoes": 15,
+     "valor": 2.5,
+     "total": 37.5
+    }
+   ],
+   "comuns": "magisterio",
+   "especificos": "Conhecimentos Profissionais: Conceitos de espaço geográfico, paisagem e território. Lugar, região e redes geográficas. Representações cartográficas e escalas. Coordenadas geográficas e orientação espacial. Fusos horários e movimentos terrestres. Estrutura geológica e formas de relevo. Climas e dinâmica atmosférica. Bacias hidrográficas e recursos hídricos. Biomas brasileiros e conservação ambiental. Dinâmica populacional e indicadores demográficos. Migrações e mobilidade populacional. Urbanização brasileira e problemas urbanos. Rede urbana e hierarquia das cidades. Industrialização e organização do espaço produtivo. Agricultura e estrutura fundiária brasileira. Globalização e fluxos econômicos. Geopolítica contemporânea e blocos econômicos. Regionalização do território brasileiro. Geografia do Nordeste e do semiárido. Geografia de Pernambuco e suas dinâmicas territoriais. Conhecimentos Pedagógicos: Fundamentos e tendências pedagógicas da educação brasileira. Teorias do desenvolvimento e da aprendizagem. Lei de Diretrizes e Bases da Educação Nacional (LDB). Base Nacional Comum Curricular (BNCC). Diretrizes Curriculares Nacionais da Educação Básica. Organização e planejamento do trabalho pedagógico. Projeto Político-Pedagógico (PPP). Currículo escolar e organização curricular. Avaliação da aprendizagem e avaliação formativa. Metodologias de ensino e estratégias de aprendizagem. Educação inclusiva e atendimento à diversidade. Gestão da sala de aula e mediação de conflitos. Tecnologias digitais aplicadas à educação. Gestão democrática e participação da comunidade escolar. Interdisciplinaridade e práticas pedagógicas integradas."
+  },
+  {
+   "codigo": 51,
+   "nome": "Professor - História",
+   "nivel": "superior",
+   "vagas": 3,
+   "vagasTexto": "03 + 7 CR",
+   "salario": "R$ 3.847,98",
+   "carga": "150h/aula mensais",
+   "taxa": "R$ 150,00",
+   "requisitos": [
+    "Licenciatura em História.",
+    "Idade mínima de 18 anos na posse.",
+    "Aprovação em concurso público."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 24/01/2027, das 8h às 12h. 50 questões com 5 alternativas."
+    },
+    {
+     "nome": "Avaliação de títulos",
+     "carater": "classificatório",
+     "detalhe": "Até 5 pontos e no máximo 2 títulos: especialização (1), residência (1), mestrado (3) e doutorado (5). Envio pela Área do Candidato até 15/01/2027."
+    }
+   ],
+   "area": "educacao",
+   "profissoes": [
+    "professor"
+   ],
+   "materias": [
+    {
+     "nome": "Tecnologia na Educação",
+     "questoes": 10,
+     "valor": 1.25,
+     "total": 12.5
+    },
+    {
+     "nome": "Legislação e Políticas Públicas de Educação",
+     "questoes": 10,
+     "valor": 1.25,
+     "total": 12.5
+    },
+    {
+     "nome": "Conhecimentos Específicos: Conhecimentos Profissionais",
+     "questoes": 15,
+     "valor": 2.5,
+     "total": 37.5
+    },
+    {
+     "nome": "Conhecimentos Específicos: Conhecimentos Pedagógicos",
+     "questoes": 15,
+     "valor": 2.5,
+     "total": 37.5
+    }
+   ],
+   "comuns": "magisterio",
+   "especificos": "Conhecimentos Profissionais: Fontes históricas e construção do conhecimento histórico. Tempo histórico, memória e patrimônio. Povos indígenas no território brasileiro. Civilizações da Antiguidade oriental. Grécia e Roma antigas. Feudalismo e sociedade medieval. Expansão marítima europeia. Colonização portuguesa do Brasil. Escravidão indígena e africana no Brasil. Economia açucareira no Nordeste colonial. Independência do Brasil e Primeiro Reinado. Período regencial e Segundo Reinado. Abolição da escravidão e formação da República. República Oligárquica e movimentos sociais. Era Vargas e transformações políticas. Ditadura militar brasileira. Redemocratização e Constituição de 1988. Revoluções Industrial e Francesa. Primeira e Segunda Guerras Mundiais. História de Pernambuco e movimentos políticos regionais. Conhecimentos Pedagógicos: Fundamentos e tendências pedagógicas da educação brasileira. Teorias do desenvolvimento e da aprendizagem. Lei de Diretrizes e Bases da Educação Nacional (LDB). Base Nacional Comum Curricular (BNCC). Diretrizes Curriculares Nacionais da Educação Básica. Organização e planejamento do trabalho pedagógico. Projeto Político-Pedagógico (PPP). Currículo escolar e organização curricular. Avaliação da aprendizagem e avaliação formativa. Metodologias de ensino e estratégias de aprendizagem. Educação inclusiva e atendimento à diversidade. Gestão da sala de aula e mediação de conflitos. Tecnologias digitais aplicadas à educação. Gestão democrática e participação da comunidade escolar. Interdisciplinaridade e práticas pedagógicas integradas."
+  },
+  {
+   "codigo": 52,
+   "nome": "Professor - Língua Inglesa",
+   "nivel": "superior",
+   "vagas": 2,
+   "vagasTexto": "02 + 4 CR",
+   "salario": "R$ 3.847,98",
+   "carga": "150h/aula mensais",
+   "taxa": "R$ 150,00",
+   "requisitos": [
+    "Licenciatura em Letras, com habilitação em Língua Inglesa.",
+    "Idade mínima de 18 anos na posse.",
+    "Aprovação em concurso público."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 24/01/2027, das 8h às 12h. 50 questões com 5 alternativas."
+    },
+    {
+     "nome": "Avaliação de títulos",
+     "carater": "classificatório",
+     "detalhe": "Até 5 pontos e no máximo 2 títulos: especialização (1), residência (1), mestrado (3) e doutorado (5). Envio pela Área do Candidato até 15/01/2027."
+    }
+   ],
+   "area": "educacao",
+   "profissoes": [
+    "professor"
+   ],
+   "materias": [
+    {
+     "nome": "Tecnologia na Educação",
+     "questoes": 10,
+     "valor": 1.25,
+     "total": 12.5
+    },
+    {
+     "nome": "Legislação e Políticas Públicas de Educação",
+     "questoes": 10,
+     "valor": 1.25,
+     "total": 12.5
+    },
+    {
+     "nome": "Conhecimentos Específicos: Conhecimentos Profissionais",
+     "questoes": 15,
+     "valor": 2.5,
+     "total": 37.5
+    },
+    {
+     "nome": "Conhecimentos Específicos: Conhecimentos Pedagógicos",
+     "questoes": 15,
+     "valor": 2.5,
+     "total": 37.5
+    }
+   ],
+   "comuns": "magisterio",
+   "especificos": "Conhecimentos Profissionais: Estratégias de leitura de textos em língua inglesa. Identificação de ideia central e informações específicas. Vocabulário de situações cotidianas. Formação de palavras e cognatos. Pronomes pessoais e possessivos. Artigos definidos e indefinidos. Substantivos contáveis e incontáveis. Adjetivos e graus de comparação. Presente simples e presente contínuo. Passado simples e passado contínuo. Futuro com will e going to. Present perfect: usos principais. Verbos modais e seus sentidos. Perguntas e respostas com auxiliares. Preposições de tempo e lugar. Advérbios de frequência. Conectivos e relações de sentido. Voz passiva em textos usuais. Gêneros textuais em língua inglesa. Produção de pequenos diálogos e textos em inglês. Conhecimentos Pedagógicos: Fundamentos e tendências pedagógicas da educação brasileira. Teorias do desenvolvimento e da aprendizagem. Lei de Diretrizes e Bases da Educação Nacional (LDB). Base Nacional Comum Curricular (BNCC). Diretrizes Curriculares Nacionais da Educação Básica. Organização e planejamento do trabalho pedagógico. Projeto Político-Pedagógico (PPP). Currículo escolar e organização curricular. Avaliação da aprendizagem e avaliação formativa. Metodologias de ensino e estratégias de aprendizagem. Educação inclusiva e atendimento à diversidade. Gestão da sala de aula e mediação de conflitos. Tecnologias digitais aplicadas à educação. Gestão democrática e participação da comunidade escolar. Interdisciplinaridade e práticas pedagógicas integradas."
+  },
+  {
+   "codigo": 53,
+   "nome": "Professor - Língua Portuguesa",
+   "nivel": "superior",
+   "vagas": 7,
+   "vagasTexto": "07 + 16 CR",
+   "salario": "R$ 3.847,98",
+   "carga": "150h/aula mensais",
+   "taxa": "R$ 150,00",
+   "requisitos": [
+    "Licenciatura em Letras, com habilitação em Língua Portuguesa.",
+    "Idade mínima de 18 anos na posse.",
+    "Aprovação em concurso público."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 24/01/2027, das 8h às 12h. 50 questões com 5 alternativas."
+    },
+    {
+     "nome": "Avaliação de títulos",
+     "carater": "classificatório",
+     "detalhe": "Até 5 pontos e no máximo 2 títulos: especialização (1), residência (1), mestrado (3) e doutorado (5). Envio pela Área do Candidato até 15/01/2027."
+    }
+   ],
+   "area": "educacao",
+   "profissoes": [
+    "professor"
+   ],
+   "materias": [
+    {
+     "nome": "Tecnologia na Educação",
+     "questoes": 10,
+     "valor": 1.25,
+     "total": 12.5
+    },
+    {
+     "nome": "Legislação e Políticas Públicas de Educação",
+     "questoes": 10,
+     "valor": 1.25,
+     "total": 12.5
+    },
+    {
+     "nome": "Conhecimentos Específicos: Conhecimentos Profissionais",
+     "questoes": 15,
+     "valor": 2.5,
+     "total": 37.5
+    },
+    {
+     "nome": "Conhecimentos Específicos: Conhecimentos Pedagógicos",
+     "questoes": 15,
+     "valor": 2.5,
+     "total": 37.5
+    }
+   ],
+   "comuns": "magisterio",
+   "especificos": "Conhecimentos Profissionais: Leitura e interpretação de diferentes gêneros textuais. Tipologia textual e sequências discursivas. Coesão textual e mecanismos referenciais. Coerência e progressão temática. Variação linguística e adequação comunicativa. Fonética e fonologia da língua portuguesa. Ortografia oficial e acentuação gráfica. Estrutura e formação de palavras. Classes de palavras e seus empregos. Flexão nominal e verbal. Sintaxe da oração e do período. Concordância verbal e nominal. Regência verbal e nominal. Colocação pronominal e emprego da crase. Pontuação e efeitos de sentido. Semântica: polissemia, sinonímia e antonímia. Figuras de linguagem e recursos expressivos. Literatura brasileira: escolas literárias. Produção, revisão e reescrita textual. Argumentação e gêneros da esfera pública. Conhecimentos Pedagógicos: Fundamentos e tendências pedagógicas da educação brasileira. Teorias do desenvolvimento e da aprendizagem. Lei de Diretrizes e Bases da Educação Nacional (LDB). Base Nacional Comum Curricular (BNCC). Diretrizes Curriculares Nacionais da Educação Básica. Organização e planejamento do trabalho pedagógico. Projeto Político-Pedagógico (PPP). Currículo escolar e organização curricular. Avaliação da aprendizagem e avaliação formativa. Metodologias de ensino e estratégias de aprendizagem. Educação inclusiva e atendimento à diversidade. Gestão da sala de aula e mediação de conflitos. Tecnologias digitais aplicadas à educação. Gestão democrática e participação da comunidade escolar. Interdisciplinaridade e práticas pedagógicas integradas."
+  },
+  {
+   "codigo": 54,
+   "nome": "Professor - Matemática",
+   "nivel": "superior",
+   "vagas": 8,
+   "vagasTexto": "08 + 18 CR",
+   "salario": "R$ 3.847,98",
+   "carga": "150h/aula mensais",
+   "taxa": "R$ 150,00",
+   "requisitos": [
+    "Licenciatura Plena em Matemática.",
+    "Idade mínima de 18 anos na posse.",
+    "Aprovação em concurso público."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 24/01/2027, das 8h às 12h. 50 questões com 5 alternativas."
+    },
+    {
+     "nome": "Avaliação de títulos",
+     "carater": "classificatório",
+     "detalhe": "Até 5 pontos e no máximo 2 títulos: especialização (1), residência (1), mestrado (3) e doutorado (5). Envio pela Área do Candidato até 15/01/2027."
+    }
+   ],
+   "area": "educacao",
+   "profissoes": [
+    "professor"
+   ],
+   "materias": [
+    {
+     "nome": "Tecnologia na Educação",
+     "questoes": 10,
+     "valor": 1.25,
+     "total": 12.5
+    },
+    {
+     "nome": "Legislação e Políticas Públicas de Educação",
+     "questoes": 10,
+     "valor": 1.25,
+     "total": 12.5
+    },
+    {
+     "nome": "Conhecimentos Específicos: Conhecimentos Profissionais",
+     "questoes": 15,
+     "valor": 2.5,
+     "total": 37.5
+    },
+    {
+     "nome": "Conhecimentos Específicos: Conhecimentos Pedagógicos",
+     "questoes": 15,
+     "valor": 2.5,
+     "total": 37.5
+    }
+   ],
+   "comuns": "magisterio",
+   "especificos": "Conhecimentos Profissionais: Conjuntos numéricos e operações. Divisibilidade, múltiplos e divisores. Razão, proporção e regra de três. Porcentagem e juros simples. Expressões algébricas e produtos notáveis. Equações e inequações de primeiro grau. Equações de segundo grau. Sistemas de equações lineares. Funções afim e quadrática. Funções exponenciais e logarítmicas. Progressões aritméticas e geométricas. Geometria plana e propriedades de polígonos. Teorema de Pitágoras e relações métricas. Semelhança de triângulos. Circunferência, círculo e suas medidas. Geometria espacial: áreas e volumes. Trigonometria no triângulo retângulo. Estatística descritiva e gráficos. Probabilidade e análise combinatória básica. Resolução de problemas matemáticos contextualizados. Conhecimentos Pedagógicos: Fundamentos e tendências pedagógicas da educação brasileira. Teorias do desenvolvimento e da aprendizagem. Lei de Diretrizes e Bases da Educação Nacional (LDB). Base Nacional Comum Curricular (BNCC). Diretrizes Curriculares Nacionais da Educação Básica. Organização e planejamento do trabalho pedagógico. Projeto Político-Pedagógico (PPP). Currículo escolar e organização curricular. Avaliação da aprendizagem e avaliação formativa. Metodologias de ensino e estratégias de aprendizagem. Educação inclusiva e atendimento à diversidade. Gestão da sala de aula e mediação de conflitos. Tecnologias digitais aplicadas à educação. Gestão democrática e participação da comunidade escolar. Interdisciplinaridade e práticas pedagógicas integradas."
+  },
+  {
+   "codigo": 55,
+   "nome": "Professor - Música",
+   "nivel": "superior",
+   "vagas": 1,
+   "vagasTexto": "01",
+   "salario": "R$ 3.847,98",
+   "carga": "150h/aula mensais",
+   "taxa": "R$ 150,00",
+   "requisitos": [
+    "Licenciatura em Música ou Licenciatura em Artes com habilitação em Música, reconhecida pelo órgão competente do sistema de ensino.",
+    "Idade mínima de 18 anos na posse.",
+    "Aprovação em concurso público."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 24/01/2027, das 8h às 12h. 50 questões com 5 alternativas."
+    },
+    {
+     "nome": "Avaliação de títulos",
+     "carater": "classificatório",
+     "detalhe": "Até 5 pontos e no máximo 2 títulos: especialização (1), residência (1), mestrado (3) e doutorado (5). Envio pela Área do Candidato até 15/01/2027."
+    }
+   ],
+   "area": "educacao",
+   "profissoes": [
+    "professor"
+   ],
+   "materias": [
+    {
+     "nome": "Tecnologia na Educação",
+     "questoes": 10,
+     "valor": 1.25,
+     "total": 12.5
+    },
+    {
+     "nome": "Legislação e Políticas Públicas de Educação",
+     "questoes": 10,
+     "valor": 1.25,
+     "total": 12.5
+    },
+    {
+     "nome": "Conhecimentos Específicos: Conhecimentos Profissionais",
+     "questoes": 15,
+     "valor": 2.5,
+     "total": 37.5
+    },
+    {
+     "nome": "Conhecimentos Específicos: Conhecimentos Pedagógicos",
+     "questoes": 15,
+     "valor": 2.5,
+     "total": 37.5
+    }
+   ],
+   "comuns": "magisterio",
+   "especificos": "Conhecimentos Profissionais: Elementos da linguagem musical: altura, duração, intensidade e timbre. Propriedades do som e percepção auditiva. Pulsação, ritmo e métrica. Figuras rítmicas e pausas. Notação musical em pauta e clave. Leitura melódica elementar. Escalas maiores e menores. Intervalos musicais e sua identificação. Formação básica de acordes e tríades. Harmonia funcional elementar. Melodia, frase e forma musical. Canto coletivo e técnica vocal básica. Técnica elementar de regência de grupos. Prática instrumental coletiva. Instrumentos de percussão e acompanhamento rítmico. Criação e improvisação musical. Apreciação e escuta de obras musicais. Música popular brasileira e manifestações regionais. Música pernambucana e tradições do Nordeste. Arranjos simples para grupos vocais e instrumentais. Conhecimentos Pedagógicos: Fundamentos e tendências pedagógicas da educação brasileira. Teorias do desenvolvimento e da aprendizagem. Lei de Diretrizes e Bases da Educação Nacional (LDB). Base Nacional Comum Curricular (BNCC). Diretrizes Curriculares Nacionais da Educação Básica. Organização e planejamento do trabalho pedagógico. Projeto Político-Pedagógico (PPP). Currículo escolar e organização curricular. Avaliação da aprendizagem e avaliação formativa. Metodologias de ensino e estratégias de aprendizagem. Educação inclusiva e atendimento à diversidade. Gestão da sala de aula e mediação de conflitos. Tecnologias digitais aplicadas à educação. Gestão democrática e participação da comunidade escolar. Interdisciplinaridade e práticas pedagógicas integradas."
+  }
+ ],
+ "comuns": {
+  "fundamental": {
+   "Língua Portuguesa: Interpretação de Texto": "Leitura, compreensão e interpretação de texto.",
+   "Matemática Básica": "Adição, subtração, divisão e multiplicação de números naturais. Grandezas e medidas. Porcentagem. Problemas envolvendo as quatro operações. Sistema monetário brasileiro."
+  },
+  "medio": {
+   "Língua Portuguesa": "Acentuação gráfica. Adjetivo. Compreensão e interpretação de texto. Concordância nominal e verbal. Pontuação. Pronomes. Substantivo. Uso da crase. Uso de letras (s, ss, c, ç, z, x). Uso do hífen. Verbos.",
+   "Noções de Informática": "Aplicativos de edição de texto. Correio eletrônico (e-mail). Ferramentas de planilhas eletrônicas. Formatação de documentos. Internet e navegação em navegadores. Noções de segurança da informação. Sistema operacional Windows. Teclas de atalho. Vírus e malware."
+  },
+  "saude": {
+   "Língua Portuguesa": "Acentuação gráfica. Adjetivo. Compreensão e interpretação de texto. Concordância nominal e verbal. Pontuação. Pronomes. Substantivo. Uso da crase. Uso de letras (s, ss, c, ç, z, x). Uso do hífen. Verbos.",
+   "Legislação em Saúde Pública": "Lei nº 8.080/1990 – Lei Orgânica da Saúde. Lei nº 8.142/1990 – Participação social e financiamento do SUS. Lei Complementar nº 141/2012 – Financiamento da saúde pública. Lei nº 9.782/1999 – Vigilância sanitária."
+  },
+  "educacao": {
+   "Língua Portuguesa": "Acentuação gráfica. Adjetivo. Compreensão e interpretação de texto. Concordância nominal e verbal. Pontuação. Pronomes. Substantivo. Uso da crase. Uso de letras (s, ss, c, ç, z, x). Uso do hífen. Verbos.",
+   "Legislação em Educação Pública": "Lei nº 9.394/1996 (LDB) – Diretrizes e Bases da Educação Nacional. Lei nº 8.069/1990 (ECA) – Estatuto da Criança e do Adolescente e direito à educação (Art. 53 ao Art. 59-A). Lei nº 15.388/2026 – Plano Nacional de Educação (PNE) 2026–2036. Lei nº 14.113/2020 – Fundo de Manutenção e Desenvolvimento da Educação Básica (Fundeb)."
+  },
+  "superior": {
+   "Língua Portuguesa: Linguística e Interpretação de Texto": "Acentuação gráfica. Adjetivo. Alfabeto e ordem alfabética. Antônimos e sinônimos. Compreensão e interpretação de texto. Concordância nominal e verbal. Pontuação. Pronomes. Separação silábica. Sílaba tônica. Substantivo. Uso da crase. Uso de letras (s, ss, c, ç, z, x). Uso do hífen. Verbos.",
+   "Direitos e Deveres do Servidor Público": "Constituição Federal de 1988 (art. 37, caput e §§ 4º e 6º, e art. 41) – Princípios da Administração Pública, responsabilidade dos agentes públicos e perda do cargo público. Decreto Federal nº 1.171/1994 (art. 1º e Anexo, Capítulo I, Seções I, II e III, incisos I a XV) – Código de Ética Profissional do Servidor Público Civil do Poder Executivo Federal: regras deontológicas, deveres fundamentais e vedações. Lei nº 13.460/2017 (arts. 4º e 5º) – Deveres dos agentes públicos na prestação dos serviços e no atendimento aos usuários. Lei nº 13.709/2018 (arts. 6º, 23 e 42) – Lei Geral de Proteção de Dados Pessoais (LGPD): deveres de proteção de dados, tratamento pelo poder público e responsabilidade por danos. Lei nº 13.869/2019 (arts. 1º e 2º e Capítulo VI) – Lei de Abuso de Autoridade: condutas ilícitas e responsabilidade penal dos agentes públicos."
+  },
+  "supsaude": {
+   "Língua Portuguesa: Linguística e Interpretação de Texto": "Acentuação gráfica. Adjetivo. Alfabeto e ordem alfabética. Antônimos e sinônimos. Compreensão e interpretação de texto. Concordância nominal e verbal. Pontuação. Pronomes. Separação silábica. Sílaba tônica. Substantivo. Uso da crase. Uso de letras (s, ss, c, ç, z, x). Uso do hífen. Verbos.",
+   "Legislação e Políticas Públicas de Saúde": "Lei nº 8.080/1990 – Lei Orgânica da Saúde: organização, princípios e funcionamento do SUS. Lei nº 8.142/1990 – Participação da comunidade na gestão do SUS e transferências de recursos financeiros. Lei Complementar nº 141/2012 – Financiamento da saúde pública, aplicação mínima de recursos e fiscalização. Lei nº 9.782/1999 – Sistema Nacional de Vigilância Sanitária e criação da Anvisa. Lei nº 6.259/1975 – Vigilância epidemiológica, Programa Nacional de Imunizações e notificação compulsória de doenças. Lei nº 10.216/2001 – Proteção dos direitos das pessoas com transtornos mentais e assistência em saúde mental. Lei nº 12.401/2011 – Assistência terapêutica e incorporação de tecnologias em saúde no SUS. Lei nº 14.758/2023 – Política Nacional de Prevenção e Controle do Câncer no âmbito do SUS."
+  },
+  "magisterio": {
+   "Tecnologia na Educação": "Ambientes virtuais de aprendizagem. Aprendizagem híbrida. Competências digitais na educação. Cultura digital na educação. Educação a distância. Ferramentas digitais para ensino. Gamificação na educação. Inclusão digital na educação. Letramento digital. Metodologias ativas com tecnologia. Plataformas educacionais digitais. Recursos educacionais digitais. Segurança digital no ambiente escolar. Tecnologias da informação e comunicação na educação. Uso pedagógico da internet.",
+   "Legislação e Políticas Públicas de Educação": "Lei nº 9.394/1996 (LDB) – Diretrizes e Bases da Educação Nacional. Lei nº 8.069/1990 (ECA) – Estatuto da Criança e do Adolescente e direito à educação (Art. 53 ao Art. 59-A). Lei nº 15.388/2026 (PNE) – Plano Nacional de Educação 2026–2036: diretrizes, metas e estratégias da política educacional. Lei Complementar nº 220/2025 – Sistema Nacional de Educação (SNE) e regime de colaboração entre os entes federativos. Lei nº 14.113/2020 – Fundo de Manutenção e Desenvolvimento da Educação Básica e de Valorização dos Profissionais da Educação (Fundeb). Lei nº 11.738/2008 – Piso Salarial Profissional Nacional dos Profissionais do Magistério Público da Educação Básica. Lei nº 13.146/2015 (LBI) – Lei Brasileira de Inclusão da Pessoa com Deficiência, com destaque para a educação inclusiva. Lei nº 11.645/2008 – Obrigatoriedade do ensino de História e Cultura Afro-Brasileira e Indígena nos currículos escolares. Lei nº 14.945/2024 – Diretrizes para o Ensino Médio, organização curricular e formação geral básica. Lei nº 13.935/2019 – Prestação de serviços de Psicologia e Serviço Social nas redes públicas de Educação Básica."
+  }
+ }
+}

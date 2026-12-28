@@ -66,17 +66,19 @@ describe('EditalPublico (D77)', () => {
     );
   });
 
-  it('D94: todo concurso tem de 1 a 2 páginas de inscrição (uma por edital em Campina Grande, Itaitinga, Jandira e Duartina), específicas e em https', () => {
+  it('D94: todo concurso tem de 1 a 2 páginas de inscrição (uma por edital em Campina Grande, Itaitinga, Jandira, Duartina e Franca), específicas e em https', () => {
     for (const p of EDITAIS) {
       const links = linksDeInscricao(p.edital!);
       // Campina Grande: geral, Guarda e Trânsito são três editais, cada um com a sua página de inscrição.
-      // Itaitinga: idem, com os editais 01, 02 e 03. Jandira: quatro concursos na Vunesp. Duartina: três.
+      // Itaitinga: idem, com os editais 01, 02 e 03. Jandira: quatro concursos na Vunesp. Duartina: três. Franca: a banca e a página
+      // de cada um dos quatro editais na Prefeitura.
       const paginas: Record<string, number> = {
         'campina-grande-pb-2026': 3,
         'itaitinga-ce-2026': 3,
         'jandira-sp-2026': 4,
         'jandira-sp-2026-medio': 3,
         'duartina-sp-2026': 3,
+        'franca-sp-2026': 5,
       };
       const maximo = paginas[p.slug] ?? 2;
       expect(links.length, p.slug).toBeGreaterThanOrEqual(1);

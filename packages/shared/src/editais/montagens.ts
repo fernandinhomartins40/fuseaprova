@@ -120,6 +120,13 @@ import { MONTAGEM_APARECIDA_2026 } from './aparecida2026/montagem.js';
 import { MONTAGEM_SAO_MIGUEL_ARCANJO_2026 } from './saoMiguelArcanjo2026/montagem.js';
 import { MONTAGEM_SANTANA_DE_PARNAIBA_2026 } from './santanaDeParnaiba2026/montagem.js';
 import { MONTAGEM_PARINTINS_2026 } from './parintins2026/montagem.js';
+import { MONTAGEM_CUSTODIA_2026 } from './custodia2026/montagem.js';
+import { MONTAGEM_CAPELA_DO_ALTO_2026 } from './capelaDoAlto2026/montagem.js';
+import { MONTAGEM_ARACATI_2026 } from './aracati2026/montagem.js';
+import { MONTAGEM_JAQUIRANA_2026 } from './jaquirana2026/montagem.js';
+import { MONTAGEM_LAGES_PS_2026 } from './lagesPs2026/montagem.js';
+import { MONTAGEM_FRANCA_2026 } from './franca2026/montagem.js';
+import { MONTAGEM_SOROCABA_2026 } from './sorocaba2026/montagem.js';
 
 export type { CargoDaMontagem, MontagemConcurso } from './montagem.js';
 
@@ -241,4 +248,11 @@ export const MONTAGENS: readonly MontagemConcurso[] = [
   MONTAGEM_SAO_MIGUEL_ARCANJO_2026,
   MONTAGEM_SANTANA_DE_PARNAIBA_2026,
   MONTAGEM_PARINTINS_2026,
+  MONTAGEM_CUSTODIA_2026,
+  MONTAGEM_CAPELA_DO_ALTO_2026,
+  MONTAGEM_ARACATI_2026,
+  MONTAGEM_JAQUIRANA_2026,
+  MONTAGEM_LAGES_PS_2026,
+  MONTAGEM_FRANCA_2026,
+  MONTAGEM_SOROCABA_2026,
 ];

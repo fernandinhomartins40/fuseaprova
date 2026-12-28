@@ -1,0 +1,1824 @@
+{
+ "slug": "lages-sc-2026-ps",
+ "pasta": "lagesPs2026",
+ "constante": "LAGES_PS",
+ "municipio": "Lages",
+ "uf": "SC",
+ "ano": 2026,
+ "camara": false,
+ "banca": "IBAM",
+ "nomeConcurso": "Processo Seletivo da Prefeitura de Lages-SC 2026/27",
+ "dataProva": "2027-02-14",
+ "cadastroReserva": true,
+ "orgao": "Prefeitura Municipal de Lages",
+ "numero": "Processo Seletivo, Edital nº 005/2026",
+ "publicacao": "2026-12-04",
+ "regime": "Contratação temporária (Lei Complementar Municipal nº 497/2017).",
+ "validade": "12 meses, prorrogável uma vez por igual período.",
+ "links": [
+  {
+   "titulo": "Página do processo seletivo no IBAM",
+   "url": "https://www.ibam-concursos.org.br/documento.asp?cod=388"
+  },
+  {
+   "titulo": "Edital de Abertura",
+   "url": "https://www.ibam-concursos.org.br/documento/editg.pslag26.pdf"
+  },
+  {
+   "titulo": "Anexo I (funções e vagas)",
+   "url": "https://www.ibam-concursos.org.br/documento/an1g.1pslag26.pdf"
+  },
+  {
+   "titulo": "Anexo III (conteúdos)",
+   "url": "https://www.ibam-concursos.org.br/documento/an3g.pslag26.pdf"
+  }
+ ],
+ "cronograma": [
+  {
+   "inicio": "2026-12-04",
+   "texto": "Edital assinado"
+  },
+  {
+   "inicio": "2026-12-07",
+   "fim": "2027-01-14",
+   "texto": "Inscrições (até as 18h do último dia)"
+  },
+  {
+   "inicio": "2027-01-14",
+   "texto": "Último dia para pagar a taxa"
+  },
+  {
+   "inicio": "2027-01-18",
+   "texto": "Lista dos inscritos"
+  },
+  {
+   "inicio": "2027-02-04",
+   "texto": "Locais de prova"
+  },
+  {
+   "inicio": "2027-02-14",
+   "texto": "Prova objetiva (domingo)"
+  },
+  {
+   "inicio": "2027-02-15",
+   "texto": "Gabarito preliminar"
+  },
+  {
+   "inicio": "2027-02-16",
+   "fim": "2027-02-17",
+   "texto": "Recursos contra questões e gabarito"
+  },
+  {
+   "inicio": "2027-02-21",
+   "texto": "Prova prática"
+  },
+  {
+   "inicio": "2027-02-25",
+   "texto": "Gabarito definitivo e classificação preliminar"
+  },
+  {
+   "inicio": "2027-02-26",
+   "fim": "2027-02-27",
+   "texto": "Recursos contra a pontuação"
+  },
+  {
+   "inicio": "2027-03-05",
+   "texto": "Classificação final (até esta data)"
+  }
+ ],
+ "inscricoes": {
+  "inicio": "2026-12-07",
+  "fim": "2027-01-14"
+ },
+ "provas": [
+  {
+   "nivel": "superior",
+   "materias": [
+    {
+     "nome": "Conhecimentos Técnico-profissionais (específicos)",
+     "questoes": 10,
+     "valor": 10,
+     "total": 100
+    },
+    {
+     "nome": "Conhecimentos Gerais",
+     "questoes": 10,
+     "valor": 10,
+     "total": 100
+    },
+    {
+     "nome": "Português",
+     "questoes": 10,
+     "valor": 10,
+     "total": 100
+    }
+   ]
+  },
+  {
+   "nivel": "medio",
+   "materias": [
+    {
+     "nome": "Conhecimentos Técnico-profissionais (específicos)",
+     "questoes": 10,
+     "valor": 10,
+     "total": 100
+    },
+    {
+     "nome": "Conhecimentos Gerais",
+     "questoes": 10,
+     "valor": 10,
+     "total": 100
+    },
+    {
+     "nome": "Português",
+     "questoes": 10,
+     "valor": 10,
+     "total": 100
+    }
+   ]
+  },
+  {
+   "nivel": "fundamental",
+   "materias": [
+    {
+     "nome": "Conhecimentos Técnico-profissionais (específicos)",
+     "questoes": 10,
+     "valor": 10,
+     "total": 100
+    },
+    {
+     "nome": "Matemática/Português",
+     "questoes": 10,
+     "valor": 10,
+     "total": 100
+    }
+   ],
+   "divisao": [
+    {
+     "nome": "Conhecimentos Técnico-profissionais (específicos)",
+     "questoes": 10,
+     "valor": 10,
+     "total": 100
+    },
+    {
+     "nome": "Português",
+     "questoes": 5,
+     "valor": 10,
+     "total": 50
+    },
+    {
+     "nome": "Matemática",
+     "questoes": 5,
+     "valor": 10,
+     "total": 50
+    }
+   ]
+  }
+ ],
+ "notaMinima": "Superior e médio: 40 pontos nos específicos, 30 em Conhecimentos Gerais e 30 em Português. Fundamental e alfabetizado: 10 pontos em cada núcleo.",
+ "retificacoes": [
+  {
+   "data": "2026-12-08",
+   "titulo": "Errata 01",
+   "resumo": "Historiador passa a só cadastro de reserva, e as funções de séries iniciais passam a pedir as séries iniciais do ensino fundamental."
+  },
+  {
+   "data": "2026-12-22",
+   "titulo": "Errata 02",
+   "resumo": "No nível médio, o segundo núcleo da prova é Conhecimentos Gerais, e não Matemática."
+  }
+ ],
+ "cargos": [
+  {
+   "codigo": 1,
+   "nome": "Analista de Sistemas de Tecnologia da Informação",
+   "nivel": "superior",
+   "vagas": 0,
+   "vagasTexto": "CR",
+   "salario": "R$ 6.996,73",
+   "carga": "40h semanais",
+   "taxa": "R$ 120,00",
+   "requisitos": [
+    "Curso Superior em Ciências da Computação, Rede de Computadores ou área afim, fornecido por instituição de ensino superior reconhecida pelo MEC."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 14/02/2027, às 9h, com 2h30 de duração. 30 questões de múltipla escolha."
+    }
+   ],
+   "area": "administrativo",
+   "profissoes": [
+    "ti"
+   ],
+   "especificos": "Engenharia de Software e Arquitetura: Modelagem ágil (Scrum, Kanban), metodologias tradicionais (PMBOK), arquitetura de microsserviços, padrões MVC e REST, e desenvolvimento seguro. Banco de Dados: Linguagem SQL (DDL, DML, DCL), modelagem de dados conceitual/lógica/física, bancos NoSQL, e conceitos de Data Warehouse e modelagem dimensional. Infraestrutura e Redes: Arquitetura de redes de computadores, protocolos TCP/IP, serviços de diretório (Active Directory), sistemas operacionais (Linux e Windows), e virtualização/conteinerização (Docker e Kubernetes). Segurança da Informação: Políticas de segurança, criptografia, VPN, firewall, normas ISO 27001/27002, e a Lei Geral de Proteção de Dados (LGPD). Gestão e Governança: Cobit, ITIL v4, TOGAF, e legislações aplicadas a TI (Lei do Software - Lei nº 9.609/1998 e Lei de Acesso à Informação - Lei nº 12.527/2011). Dados e Inteligência Artificial: Processos de ETL, mineração de dados, Big Data, conceitos de Machine Learning, e algoritmos de linguagem natural."
+  },
+  {
+   "codigo": 2,
+   "nome": "Analista de Redes e Comunicação de Dados",
+   "nivel": "superior",
+   "vagas": 0,
+   "vagasTexto": "CR",
+   "salario": "R$ 6.996,73",
+   "carga": "40h semanais",
+   "taxa": "R$ 120,00",
+   "requisitos": [
+    "Curso Superior em informática; Ciências da Computação ou área afim, fornecido por instituição de ensino superior reconhecida pelo MEC."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 14/02/2027, às 9h, com 2h30 de duração. 30 questões de múltipla escolha."
+    }
+   ],
+   "area": "administrativo",
+   "profissoes": [
+    "ti"
+   ],
+   "especificos": "Engenharia de Software e Arquitetura: Modelagem ágil (Scrum, Kanban), metodologias tradicionais (PMBOK), arquitetura de microsserviços, padrões MVC e REST, e desenvolvimento seguro. Banco de Dados: Linguagem SQL (DDL, DML, DCL), modelagem de dados conceitual/lógica/física, bancos NoSQL, e conceitos de Data Warehouse e modelagem dimensional. Infraestrutura e Redes: Arquitetura de redes de computadores, protocolos TCP/IP, serviços de diretório (Active Directory), sistemas operacionais (Linux e Windows), e virtualização/conteinerização (Docker e Kubernetes). Segurança da Informação: Políticas de segurança, criptografia, VPN, firewall, normas ISO 27001/27002, e a Lei Geral de Proteção de Dados (LGPD). Gestão e Governança: Cobit, ITIL v4, TOGAF, e legislações aplicadas a TI (Lei do Software - Lei nº 9.609/1998 e Lei de Acesso à Informação - Lei nº 12.527/2011). Dados e Inteligência Artificial: Processos de ETL, mineração de dados, Big Data, conceitos de Machine Learning, e algoritmos de linguagem natural. Noções de Licitações e Contratos: Nova Lei de Licitações e Contratos Administrativos (Lei nº 14.133/2021). Regras de pregão eletrônico e elaboração de Termo de Referência (TR) e Projeto Básico. Direito Administrativo Básico: Princípios da Administração Pública (Art. 37 da Constituição Federal). A Lei de Improbidade Administrativa. Responsabilidade civil do Estado e atribuições do agente público."
+  },
+  {
+   "codigo": 3,
+   "nome": "Arquiteto",
+   "nivel": "superior",
+   "vagas": 0,
+   "vagasTexto": "CR",
+   "salario": "R$ 8.608,26",
+   "carga": "40h semanais",
+   "taxa": "R$ 120,00",
+   "requisitos": [
+    "Diploma de conclusão de graduação em Arquitetura/Urbanismo, certificado de registro no CAU, com certidão de regularidade profissional junto ao órgão fiscalizador."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 14/02/2027, às 9h, com 2h30 de duração. 30 questões de múltipla escolha."
+    }
+   ],
+   "area": "administrativo",
+   "profissoes": [
+    "arquitetura"
+   ],
+   "especificos": "1. Linguagem de projetos: Métodos e técnicas de Projeto de Arquitetura e de Desenho Urbano; Representação técnica de projetos arquitetônicos e urbanísticos; Programas de necessidades; Ergonomia; Acessibilidade; Sistemas estruturais: noções de comportamento e desempenho; Clima urbano e conforto ambiental nas edificações; Controle térmico, acústico e luminoso das edificações; Noções de design de interiores, ambientação e layout de escritórios; Sinalização comunicação e programação visual; Planejamento Territorial Urbano: Índices Urbanísticos; Parcelamento do solo; Desenho e Reestruturação Urbana; Impactos Ambientais Urbanos; Mobiliário Urbano; Urbanização de logradouros e paisagismo; Projeto de espaços abertos; Paisagismo. 2. Noções dos projetos complementares: Instalações elétricas e hidro–sanitárias; Especificação de serviços e materiais; Sistemas de segurança nas edificações; Prevenção contra incêndio; Especificação de materiais e serviços e dimensionamento básico. 3. Viabilidade técnico–financeira: Memoriais descritivos; Cadernos de encargos; Orçamento; Composição de custos; Técnicas de gerenciamento de atividades e recursos; Acompanhamento e fiscalização, controle e programação de obras; Composição orçamento e custos, projetos quantitativos; programas e controles físico e financeiro de obras; Organização e construção de canteiro de obras. 4. Patrimônio Histórico e Cultural; Patrimônio Ambiental: legislação; Cartas Patrimoniais; conceitos e técnicas. 5. Tecnologias: AutoCAD 3D, ou Sketch Up ou Revit, maquetes eletrônicas. Cartografia – escalas, sistemas de coordenadas e projeção cartográfica. Sistemas de informação geográfica: conceituação, requisitos e funcionalidades; os principais sistemas em geoprocessamento SIG e CAD. Geoprocessamento: dados e informações geográficas; ferramentas de análises espaciais básicas; consulta e armazenamento de geodados e informações geoespaciais em ambiente de banco de dados. 6. Legislação: Legislação urbanística e ambiental; Competências do Poder Executivo Municipal no controle do uso e ocupação de seu território. Propriedade urbana e solo urbano. Planejamento Urbano no Brasil; Plano Diretor de Lages e legislação complementar. Ordenação do solo: sistema viário, uso e ocupação do solo, paisagem urbana; Instrumentos da política urbana e intervenções urbanísticas. Limitações e restrições ao direito de propriedade, servidão urbanística, desapropriações. Direito de construir: limites, restrições de vizinhança, limitações administrativas. Controle da construção. Contratos; Responsabilidades decorrentes da construção. Ações de vizinhança e perícias judiciais. Avaliação de imóveis urbanos; Acessibilidade a edificações, mobiliário, espaços e equipamentos urbanos – NBR 9050. Diretrizes nacionais para o Saneamento Básico. Política Nacional de Mobilidade Urbana; Mobilidade urbana sustentável. Regularização fundiária urbana. 7. Nova Agenda Urbana (ONU-Habitat, 2016); Agenda 2030 (ONU) / Objetivos de Desenvolvimento Sustentável (ODS). Noções de Licitações e Contratos: Nova Lei de Licitações e Contratos Administrativos (Lei nº 14.133/2021). Regras de pregão eletrônico e elaboração de Termo de Referência (TR) e Projeto Básico. Direito Administrativo Básico: Princípios da Administração Pública (Art. 37 da Constituição Federal). A Lei de Improbidade Administrativa. Responsabilidade civil do Estado e atribuições do agente público."
+  },
+  {
+   "codigo": 4,
+   "nome": "Arquivista",
+   "nivel": "superior",
+   "vagas": 1,
+   "vagasTexto": "01 + CR",
+   "salario": "R$ 1.611,53",
+   "carga": "20h semanais",
+   "taxa": "R$ 120,00",
+   "requisitos": [
+    "Curso Superior de Arquivologia e Registro na Delegacia Regional do Trabalho do Ministério do Trabalho."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 14/02/2027, às 9h, com 2h30 de duração. 30 questões de múltipla escolha."
+    }
+   ],
+   "area": "administrativo",
+   "profissoes": [
+    "administrativo"
+   ],
+   "especificos": "Arquivística: Conceitos Fundamentais. Classificação de documentos: espécie, gênero, tipo, assunto, forma e formato. Classificação dos arquivos: mantenedores, estágios de evolução e natureza do documento. Legislação arquivística. Política de acesso aos documentos de arquivo. Lei de Acesso à Informação (Lei 12.527/2011). Documentos Sigilosos. Graus de sigilo. Gestão de documentos. Código de classificação de documentos. Arquivamento e ordenação dos documentos. Preservação, conservação e restauração de documentos."
+  },
+  {
+   "codigo": 5,
+   "nome": "Assistente Social",
+   "nivel": "superior",
+   "vagas": 0,
+   "vagasTexto": "CR",
+   "salario": "R$ 3.155,92",
+   "carga": "40h semanais",
+   "taxa": "R$ 120,00",
+   "requisitos": [
+    "Diploma de conclusão de graduação em Serviço Social, certificado de registro no CRESS, com certidão de regularidade profissional junto ao órgão fiscalizador."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 14/02/2027, às 9h, com 2h30 de duração. 30 questões de múltipla escolha."
+    }
+   ],
+   "area": "social_juridico",
+   "profissoes": [
+    "servico_social"
+   ],
+   "especificos": "Políticas Sociais Públicas no Brasil. A evolução histórica do Serviço Social no Brasil. Construção do conhecimento na trajetória histórica da profissão. Serviço Social e Assistência Social: trajetória, história e debate contemporâneo. Planejamento e administração no Serviço Social: tendências, os aspectos da prática profissional e a prática institucional. O processo de trabalho no Serviço Social. Interdisciplinaridade. Movimentos sociais. Terceiro Setor. Lei Federal N.º 8.662/93 (Lei que regulamenta a profissão do Assistente Social). Questão Social. Controle Social. Código de Ética Profissional do Assistente Social. As dimensões ético-políticas, técnico-operativas e teórico-metodológicas do Serviço Social. Lei nº. 8.742/1993. Lei Orgânica da Assistência Social e suas alterações. Política Nacional de Assistência Social – PNAS/2004. Sistema Único de Assistência Social – SUAS. Cadastro Único – Decreto 11.016/2022. NOB RH/SUAS 2013. - Parâmetros para Atuação de Assistentes Sociais na Política de Assistência Social CFESS/2011. PROCAD/SUAS - Programa de Fortalecimento Emergencial do Atendimento do Cadastro Único no Sistema Único de Assistência Social. Resolução CNAS/MDS N.145/ 2024. Resolução CNAS nº. 109/2009 – Tipificação Nacional de Serviços Socioassistenciais. Cadastro Único – Decreto 11.016/2022. NOB RH/SUAS 2013. Parâmetros para Atuação de Assistentes Sociais na Política de Assistência Social CFESS/2011. Parâmetros para a Atuação de Assistentes Sociais na Política de Saúde CFESS/2010. Lei nº. 8.212/1991 – Lei Orgânica da Seguridade Social: Títulos I, II e III. Estatuto da Pessoa Idosa – Lei nº 14.423/ 2022. Lei nº. 11.340/2006 – Lei Maria da Penha. Estatuto da Criança e do Adolescente – Lei 8.069/90."
+  },
+  {
+   "codigo": 6,
+   "nome": "Bibliotecário",
+   "nivel": "superior",
+   "vagas": 0,
+   "vagasTexto": "CR",
+   "salario": "R$ 3.155,92",
+   "carga": "40h semanais",
+   "taxa": "R$ 120,00",
+   "requisitos": [
+    "Diploma de conclusão de graduação em Biblioteconomia, certificado de registro no CRB, com certidão de regularidade profissional junto ao órgão fiscalizador."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 14/02/2027, às 9h, com 2h30 de duração. 30 questões de múltipla escolha."
+    }
+   ],
+   "area": "administrativo",
+   "profissoes": [
+    "administrativo"
+   ],
+   "especificos": "Biblioteca Pública: ação cultural e educativa; formação e informação profissional, legislação e ética. História, conceitos e definições. Processos técnicos: Sistemas de classificação, teoria e prática. Norma de catalogação, aspectos teóricos, aplicação prática. Catálogos e fichas catalográficas: principais tipos e sua utilização nas bibliotecas. Normalização bibliográfica. Organização e administração de bibliotecas, formação e desenvolvimento de coleções; planejamento bibliotecário. Documentação e informação: conceito, desenvolvimento e estrutura de documentação; serviço de referência: fontes de informação e disseminação da informação; novas tecnologias - internet, intranet, bibliotecas automatizadas, uso e acesso à base de dados e fontes de informação on line, informática aplicada à biblioteconomia. Conservação e pequenos reparos em documentos. Gestão de bibliotecas: princípios e funções administrativas, planejamento, organização, avaliação de serviços e produtos, instrumentos de coleta de dados, planejamento estratégico, marketing em unidades de informação. Desenvolvimento de coleções: conceitos, processos e políticas, direitos autorais, seleção, aquisição e avaliação de coleções, descarte, desbastamento, desfazimento. Controle bibliográfico. Indexação: definição, linguagens de indexação tipos, processo de indexação; vocabulários controlados, tesauros, cabeçalhos de assuntos, técnicas de resumo. A profissão do bibliotecário: perfil da profissão, código de ética, legislação."
+  },
+  {
+   "codigo": 7,
+   "nome": "Biólogo",
+   "nivel": "superior",
+   "vagas": 0,
+   "vagasTexto": "CR",
+   "salario": "R$ 3.155,92",
+   "carga": "40h semanais",
+   "taxa": "R$ 120,00",
+   "requisitos": [
+    "Diploma de conclusão de graduação em Biologia, registro no conselho profissional (CRBio), com certidão de regularidade profissional junto ao órgão fiscalizador."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 14/02/2027, às 9h, com 2h30 de duração. 30 questões de múltipla escolha."
+    }
+   ],
+   "area": "administrativo",
+   "profissoes": [
+    "meio_ambiente"
+   ],
+   "especificos": "Virologia, Bacteriologia e Micologia. Biologia Molecular e Citologia ou Biologia Celular. Imunologia. Fundamentos de Ecologia. Tratamento de água; características físicas, químicas e biológicas da água; padrões de potabilidade. Legislação Brasileira: Constituição Federal, Título II – Dos Direitos e Garantias Fundamentais. Título III – Da Organização do Estado. Título VIII – Da Ordem Social (Capítulo VI Do Meio Ambiente). Legislação ambiental (Federal, Estadual e Municipal). Constituição Estadual. Lei Federal n.º 6.938/81 - Política Nacional de Meio Ambiente; Lei Federal n.º 9.605/98, suas alterações e regulamentações - Lei de Crimes Ambientais; Lei Federal nº. 9433/97 - Política Nacional de Recursos Hídricos. Resoluções CONAMA. Portaria Ministério da Saúde Nº 2.914/2011; Código Florestal (Lei Federal Nº 12.651/2012 e suas alterações). Política Nacional de Educação Ambiental (Lei Federal Nº 9.795 de 1999 e Decreto Federal Nº 4.281 de 2002); Sistema Nacional de Unidades de Conservação (Lei Federal Nº 9.985 de 2000). Política Nacional de Resíduos Sólidos (Lei Federal Nº 12.305, de 2010 e seus regulamentos). Leis Estaduais - Política Estadual de Recursos Hídricos. Marco regulatório do saneamento Lei nº 14.026/2020 e suas regulamentações. Política Estadual de Educação Ambiental (Lei Estadual Nº 13.558 de 2005). Lei Orgânica do Município de Lages. Licenciamento Ambiental. Instrumentos de controle e licenciamento. Sistema de Licenciamento Ambiental. Instruções normativas do IMA para o licenciamento ambiental, em especial IN-03, IN- 06, IN-24, IN-33, IN-34, IN-57, entre outras. Resoluções do CONSEMA (Conselho Estadual de Meio Ambiente) em especial Resolução nº 250/2024, 251/2024 e nº 309/2026; Lei Complementar 140/2011. Lei nº 11.428/2006 (Lei da Mata Atlântica) e Decreto 6.660 (regulamenta dispositivos da Lei 11.428/2006); Lei de Parcelamento do Solo 6.766/1979; Cadastro Ambiental Rural; Lei Código Estadual de Meio Ambiente 14.675/2009 e suas alterações."
+  },
+  {
+   "codigo": 8,
+   "nome": "Dentista: Cirurgião Bucomaxilofacial",
+   "nivel": "superior",
+   "vagas": 0,
+   "vagasTexto": "CR",
+   "salario": "R$ 4.727,16",
+   "carga": "20h semanais",
+   "taxa": "R$ 120,00",
+   "requisitos": [
+    "Diploma/Certificado de Curso Superior em Odontologia, Certificado de Registro da Graduação e da especialização no CFO, com certidão de regularidade profissional junto ao órgão fiscalizador."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 14/02/2027, às 9h, com 2h30 de duração. 30 questões de múltipla escolha."
+    }
+   ],
+   "area": "saude_superior",
+   "profissoes": [
+    "odontologia"
+   ],
+   "especificos": "Saúde Pública: Modelos de atenção e cuidados em saúde. Níveis de prevenção, de atenção e de aplicação. Organização dos serviços de saúde no Brasil. Pacto pela Saúde. Política Nacional de Atenção Básica no SUS. Política Nacional de Humanização. Programa Brasil Sorridente e suas respectivas portarias. Promoção de Saúde. Sistema Único de Saúde (Lei 8.080/1990, Lei 8.142/1990). Sistemas de informação em saúde. Plano de Gerenciamento de resíduos de serviços odontológicos. Prevenção e controle de riscos. Caderno de Atenção Básica /número 17. Específico da área: Acessos cirúrgicos. Ambiente cirúrgico. Anamnese. Anatomia buco maxilo facial. Anestesiologia. Aparelho para bloqueio maxilo mandibular. Articulação têmporo mandibular (ATM). Bioética e ética na odontologia. Cirurgia dos Dentes Inclusos. Cirurgias e procedimentos na região buco maxilo facial. Controle de infecção, biossegurança na clínica e ambiente hospitalar, destino de materiais infectantes. Cuidados pós e pré- operatórios. Diagnóstico, prognóstico e tratamento de agravos, traumas e doenças da região buco maxilo facial. Mioartropatias do sistema estomatognático e dores orofaciais. Emergências Médicas em Odontologia. Epidemiologia em saúde bucal. Exame clínico, histopatológico, e complementares. Excisão e sutura buco maxilo facial. Farmacologia e terapêutica aplicada à cirurgia buco maxilo facial. Ficha clínica. Fraturas buco maxilo facial. Laçada, tunelização, Contenção (splintagem). Lesões traumáticas dos tecidos moles e tratamento. Mesa cirúrgica. Nefralgias faciais. Neuralgia do trigêmeo. Patologia e diagnóstico oral. Preparo da equipe cirúrgica. Prevenção e tratamento dos acidentes e comunicações em cirurgia bucal. Princípios de cirurgia e de tratamentos odontológicos sob anestesia geral. Princípios de Técnica Cirúrgica: Diérese, Hemostasia, Síntese, instrumentais, tipos de sutura e fios. Processos infecciosos do complexo buco maxilo facial. Radiologia. Reconstruções. Redução cruenta e incruenta de fratura alvéolo dentária. Reparação Tecidual. Traumatismo dental, dento alveolar e buco maxilo facial. Tumores benignos e malignos da cavidade oral. Urgências e emergências em odontologia. Doenças gerais com sintomatologia oral."
+  },
+  {
+   "codigo": 9,
+   "nome": "Dentista Endodontista",
+   "nivel": "superior",
+   "vagas": 0,
+   "vagasTexto": "CR",
+   "salario": "R$ 4.727,16",
+   "carga": "20h semanais",
+   "taxa": "R$ 120,00",
+   "requisitos": [
+    "Diploma/Certificado de Curso Superior em Odontologia, Certificado de Registro da Graduação e da especialização no CFO, com certidão de regularidade profissional junto ao órgão fiscalizador."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 14/02/2027, às 9h, com 2h30 de duração. 30 questões de múltipla escolha."
+    }
+   ],
+   "area": "saude_superior",
+   "profissoes": [
+    "odontologia"
+   ],
+   "especificos": "Saúde Pública: Modelos de atenção e cuidados em saúde. Níveis de prevenção, de atenção e de aplicação. Organização dos serviços de saúde no Brasil. Pacto pela Saúde. Política Nacional de Atenção Básica no SUS. Política Nacional de Humanização. Programa Brasil Sorridente e suas respectivas portarias. Promoção de Saúde. Sistema Único de Saúde (Lei 8.080/1990, Lei 8.142/1990). Sistemas de informação em saúde. Plano de Gerenciamento de resíduos de serviços odontológicos. Prevenção e controle de riscos. Caderno de Atenção Básica /número 17. Específico da área: Abertura coronária. Acidentes e complicações em endodontia. Alterações inflamatórias Pulpares e Periapicais. Anamnese. Anatomia dental, das cavidades pulpares, dos canais radiculares e suas implicações no tratamento endodôntico. Anestesiologia. Autotransplante Dental. Bio, necro e retratamento. Bioética e ética na odontologia. Ergonomia. Cirurgia de Acesso. Cirurgia Parendodôntica. Como minimizar riscos no tratamento endodôntico. Controle de infecção, biossegurança na clínica, destino de materiais infectantes. Dentes com Abscesso Recorrente. Emergência em odontologia. Epidemiologia em saúde bucal. Etiopatogenia, diagnóstico e tratamento dos problemas endodônticos e periodontais de interesse comum. Exame clínico e complementar. Farmacologia e terapêutica sistêmica aplicada a lesões dental e dento alveolar. Ficha Clinica. Fisiologia dos tecidos pulpar e periapical. Instrumentação dos canais radiculares. Instrumentais e materiais endodônticos. Interrelações da Endodontia no atendimento odontológico integral à saúde individual. Irrigação dos canais radiculares. Isolamento absoluto. Lesões endoperio. Medicação Intracanal. Microbiologia e Microscopia Endodôntica. Obturação do sistema de canais radiculares. Odontometria. Orientação pré e pós-operatória. Preparo do canal radicular. Radiologia aplicada à endodontia. Retratamento Endodôntico. Soluções irrigantes. Tratamentos endodônticos, de perfurações. Traumatismo dental e dento alveolar. Urgência e emergência em endodontia."
+  },
+  {
+   "codigo": 10,
+   "nome": "Dentista Odontopediatra",
+   "nivel": "superior",
+   "vagas": 0,
+   "vagasTexto": "CR",
+   "salario": "R$ 4.727,16",
+   "carga": "20h semanais",
+   "taxa": "R$ 120,00",
+   "requisitos": [
+    "Diploma/Certificado de Curso Superior em Odontologia e Especialização em Odontopediatria e registro da graduação e da Qualificação de Especialista em Odontopediatria no Órgão Fiscalizador da Profissão, com certidão de regularidade profissional junto ao órgão fiscalizador."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 14/02/2027, às 9h, com 2h30 de duração. 30 questões de múltipla escolha."
+    }
+   ],
+   "area": "saude_superior",
+   "profissoes": [
+    "odontologia"
+   ],
+   "especificos": "Específico: Anamnese. Anatomia dental e da cavidade oral. Anestesia em odontologia. Atendimento odontopediátrico hospitalar e clínico. Avaliação Clínica, Diagnóstico e Prognóstico das Patologias Pulpares e Periapicais. Bioética e ética na odontologia. Biossegurança, controle de infecção. Cárie dental, cariologia. Cefalometria. Cirurgia em Odontopediatria. Classificação e etiologia das Maloclusões. Crescimento e desenvolvimento cranio-facial. Crianças com necessidades especiais. Cuidado em saúde bucal. Cuidados pré e pós- operatório. Dentição humana, cronologia, biogênese. Dentística operatória. Doenças gerais com sintomatologia oral. Epidemiologia em saúde bucal. Exame clínico e complementar. Exodontia. Farmacologia e Terapêutica aplicada na odontologia. Fluoretos. Frenectomia. Gengivite e periodontite. Hábitos deletérios. Lesões de tecidos duros e moles em Odontopediatria. Manejo do paciente infantil. Materiais Dentários. Métodos de contenção físicos e químicos. Métodos preventivos. Nutrição, dieta e cárie dentária. Prevenção de doenças bucais e promoção de saúde; Procedimentos clínico-integrados. Radiologia em Odontopediatria. Sistema estomatognático. Terapia medicamentosa em Odontopediatria; Tratamento endodôntico. Traumatismo: dento alveolar. Urgências em Odontologia. Saúde Pública: Modelos de atenção e cuidados em saúde. Níveis de prevenção, de atenção e de aplicação. Organização dos serviços de saúde no Brasil. Pacto pela Saúde. Política Nacional de Atenção Básica no SUS. Política Nacional de Humanização. Programa Brasil Sorridente e suas respectivas portarias. Promoção de Saúde. Sistema Único de Saúde (Lei 8.080/1990, Lei 8.142/1990). Sistemas de informação em saúde. Plano de Gerenciamento de resíduos de serviços odontológicos. Prevenção e controle de riscos. Caderno de Atenção Básica /número 17."
+  },
+  {
+   "codigo": 11,
+   "nome": "Dentista: Pacientes com Necessidades Especiais",
+   "nivel": "superior",
+   "vagas": 0,
+   "vagasTexto": "CR",
+   "salario": "R$ 4.727,16",
+   "carga": "20h semanais",
+   "taxa": "R$ 120,00",
+   "requisitos": [
+    "Diploma/Certificado de Curso Superior em Odontologia, Certificado de Registro da Graduação e da especialização no CFO, com certidão de regularidade profissional junto ao órgão fiscalizador."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 14/02/2027, às 9h, com 2h30 de duração. 30 questões de múltipla escolha."
+    }
+   ],
+   "area": "saude_superior",
+   "profissoes": [
+    "odontologia"
+   ],
+   "especificos": "Saúde Pública: Modelos de atenção e cuidados em saúde. Níveis de prevenção, de atenção e de aplicação. Organização dos serviços de saúde no Brasil. Pacto pela Saúde. Política Nacional de Atenção Básica no SUS. Política Nacional de Humanização. Programa Brasil Sorridente e suas respectivas portarias. Promoção de Saúde. Sistema Único de Saúde (Lei 8.080/1990, Lei 8.142/1990). Sistemas de informação em saúde. Plano de Gerenciamento de resíduos de serviços odontológicos. Prevenção e controle de riscos. Caderno de Atenção Básica /número 17. Específico da área: Alterações hematológicas de interesse odontológico. Anamnese. Anatomia bucal e dental. Atendimento hospitalar e clínico. Atuação multidisciplinar nos pacientes portadores de necessidades especiais. Bioética e ética na odontologia. Conceito e classificação de pacientes com necessidades especiais. Controle de infecção, biossegurança na clínica e ambiente hospitalar, destino de materiais infectantes. Crescimento e desenvolvimento intrauterino e suas repercussões patológicas. Cuidados pós e pré-operatórios. Diagnóstico, prognóstico e tratamento de doenças bucais. Distúrbios endócrino-metabólico. Doenças relacionadas à odontologia. Doenças sistêmicas crônicas. Epidemiologia em saúde bucal. Exame clínico e complementar. Farmacologia e terapêutica na odontologia. Ficha clínica. Paralisia Cerebral. Prevenção Pré-natal e pós-natal. Primeiros Socorros no atendimento ao paciente especial. Tratamento Ambulatorial e métodos de contenção. Urgências e emergências em odontologia. Anestesia. Radiologia odontológica. Cuidado da Saúde Bucal da Pessoa com Deficiência."
+  },
+  {
+   "codigo": 12,
+   "nome": "Educador Físico em Programas Sociais",
+   "nivel": "superior",
+   "vagas": 1,
+   "vagasTexto": "01 + CR",
+   "salario": "R$ 4.243,70",
+   "carga": "40h semanais",
+   "taxa": "R$ 120,00",
+   "requisitos": [
+    "Diploma de Curso Superior de Bacharel em Educação Física (Resolução 3/87 CFE e Resoluções CNE/CES nº 7/2004 ou CNE 6/2018) e registro no Conselho Profissional, com certidão de regularidade profissional junto ao órgão fiscalizador."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 14/02/2027, às 9h, com 2h30 de duração. 30 questões de múltipla escolha."
+    }
+   ],
+   "area": "educacao",
+   "profissoes": [
+    "educacao_fisica"
+   ],
+   "especificos": "Atividades físicas e práticas corporais junto à comunidade. Prevenção, e minimização dos riscos psicossomatização. O autocuidado. Conceituação e estratégias de promoção do lazer: ampliar o sentimento de pertinência social, através de práticas corporais que visem a Educação Permanente. Noções de práticas corporais. Noções de fisiologia e neuropsicologia. Ciclo vital: da gênese à retrogênese psicomotora. Noções básicas de nutrição e saúde. Formas de coparticipação, discussão de caso e demais metodologias da acompanhamento de casos. Utilização dos espaços públicos de convivência como proposta de inclusão social através de práticas corporais. Sistema Único de Assistência Social – SUAS. Plano Nacional de Enfrentamento da Violência Sexual às crianças e adolescentes. Violência doméstica. Direitos Humanos - princípios e diretrizes da Educação popular para políticas públicas."
+  },
+  {
+   "codigo": 13,
+   "nome": "Educador Social",
+   "nivel": "superior",
+   "vagas": 0,
+   "vagasTexto": "CR",
+   "salario": "R$ 4.001,97",
+   "carga": "40h semanais",
+   "taxa": "R$ 120,00",
+   "requisitos": [
+    "Diploma de curso superior em Pedagogia ou Sociologia, com certidão de regularidade profissional junto ao órgão fiscalizador."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 14/02/2027, às 9h, com 2h30 de duração. 30 questões de múltipla escolha."
+    }
+   ],
+   "area": "social_juridico",
+   "profissoes": [
+    "educador_social"
+   ],
+   "especificos": "Serviço de Abordagem Social: Diretrizes e fundamentos; Política Nacional para a População em Situação de Rua - Decreto nº 7.053 de 23 de dezembro de 2009; Política nacional para inclusão social de população em situação de rua (ações estratégicas). Serviço de Proteção e Atendimento Integral à Família – PAIF. Sistema Único de Assistência Social – SUAS. Plano Nacional de Enfrentamento da Violência Sexual às crianças e adolescentes. Violência doméstica. Direitos Humanos - princípios e diretrizes da Educação popular para políticas públicas. Concepções de Infância: A importância do Brincar. Conselho Tutelar: Conceito e Responsabilidades. Sistema de Garantia de Direitos da criança e adolescente: Eixos estratégicos. Fracasso escolar: Explicações Possíveis. Lei de Diretrizes e Bases da Educação - princípios e diretrizes. Sistema Único de Saúde – SUS: princípios e diretrizes. ECA – Estatuto da Criança e do Adolescente."
+  },
+  {
+   "codigo": 14,
+   "nome": "Engenheiro Agrônomo",
+   "nivel": "superior",
+   "vagas": 0,
+   "vagasTexto": "CR",
+   "salario": "R$ 8.608,26",
+   "carga": "40h semanais",
+   "taxa": "R$ 120,00",
+   "requisitos": [
+    "Diploma de conclusão de graduação em Engenharia Agronômica e certificado de registro no CREA, com certidão de regularidade profissional junto ao órgão fiscalizador."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 14/02/2027, às 9h, com 2h30 de duração. 30 questões de múltipla escolha."
+    }
+   ],
+   "area": "administrativo",
+   "profissoes": [
+    "agronomia"
+   ],
+   "especificos": "Agrometeorologia e Climatologia; Avaliação e Perícias; Biotecnologia, Fisiologia Vegetal e Animal; Cartografia, Geoprocessamento e Georreferenciamento; Legislação, Extensão e Sociologia Rural; Construções Rurais, Paisagismo, Floricultura, Parques e Jardins; Economia, Administração Agroindustrial, Política e Desenvolvimento Rural; Energia, Máquinas, Mecanização Agrícola e Logística; Genética de Melhoramento; Manejo e Produção Florestal, Zootecnia e Fitotecnia; Gestão Empresarial, Marketing e Agronegócio; Hidráulica, Hidrologia, Manejo de Bacias Hidrográficas, Sistemas de Irrigação e Drenagem; Manejo e Gestão Ambiental; Microbiologia e Fitossanidade; Sistemas Agroindustriais; Solos, Manejo e Conservação do Solo e da Água, Nutrição de Plantas e Adubação; Técnicas e Análises Experimentais; Tecnologia de Produção, Controle de Qualidade e Pós - Colheita de Produtos Agropecuários. Ética profissional."
+  },
+  {
+   "codigo": 15,
+   "nome": "Engenheiro Civil",
+   "nivel": "superior",
+   "vagas": 0,
+   "vagasTexto": "CR",
+   "salario": "R$ 8.608,26",
+   "carga": "40h semanais",
+   "taxa": "R$ 120,00",
+   "requisitos": [
+    "Diploma de conclusão de graduação em Engenharia Civil e certificado de registro no CREA, com certidão de regularidade profissional junto ao órgão fiscalizador."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 14/02/2027, às 9h, com 2h30 de duração. 30 questões de múltipla escolha."
+    }
+   ],
+   "area": "administrativo",
+   "profissoes": [
+    "engenharia_civil"
+   ],
+   "especificos": "Etapas Preliminares e Obras de Infraestrutura: Aspectos legais, Legislação vigente, Estudo do terreno, Sondagens, Topografia, Demarcação da obra, Fundações diretas, Fundações indiretas. 2. Obras de Supraestrutura: Formas, Armaduras, Tecnologia do concreto, Concreto, Alvenaria. 3. Instalações Prediais. 3.1. Instalações hidráulicas: Instalações prediais de água fria. a) Sistemas de alimentação predial e distribuição de água fria. b) Dimensionamento do sistema de alimentação. c) Dimensionamento da estação elevatória. d) Dimensionamento do sistema de distribuição de água fria. 3.2. Instalações prediais de esgoto sanitário. a) Partes constituintes e funcionamento das instalações prediais de esgotos sanitários. b) Dimensionamento das canalizações de esgoto e ventilação. 3.3. Instalações prediais de esgotos pluviais. a) Dimensionamento das instalações prediais de esgotos pluviais. 3.4. Instalações hidráulico-prediais contra incêndio. a) Sistemas de proteção contra incêndio por extintores manuais. 4. Instalações Elétricas. a) Alimentação predial. PC. b) Quadros corta-circuitos. c) Tubulações, condutores, dimensionamento. d) Pontos de utilização / dimensionamento. 5. Instalações de Gás. a) Medidores. PI. b) Reguladores de pressão. c) Tubulação, dimensionamento. d) Pontos de utilização. e) Aquecimento e exaustão. 6. Instalações de Telefone. a) Quadros de distribuição. b) Tubulação interna e rede interna. c) Cabeamento. 7. Rede Lógica. a) Quadros de distribuição. b) Tubulação interna e rede interna. c) Cabeamento. 8. Esquadrias: a) Madeira. b) Metálica. c) PVC. 9. Serviços de Acabamento: a) Revestimento. b) Pavimentação. 10. Coberturas e Tratamento: a) Impermeabilização. b) Telhados – Madeiramento e telhas. 11. Louças e Metais. 12. Equipamentos Eletromecânicos. 13. Vidros: a) Lisos. b) Temperados. 14. Pavimentação: a) Projetos de vias urbanas. b) Obras de arte. c) Ensaios tecnológicos. d) Sinalização e controle de tráfego urbano. 15. Prestação de assistência técnico-gerencial à administração pública; 16. Emissão de laudos e pareceres; 17. Fiscalização e responsabilização de obras em andamento; 18. Termos de referências para contratação de serviços, projetos e equipamentos; 19. Análise de projetos. 20. Drenagem Urbana: Determinação de vazão de projeto para os sistemas de drenagem como: sarjetas, galerias de águas pluviais e bueiros; 21. Topografia e Sistema de Informação Geográfica: planimetria, altimetria, equipamentos, cartografia digital, softwares; 22.Sistemas de Abastecimento de Água: tratamento, sistema de distribuição, manutenção de redes; 23. Sistemas de Esgotamento Sanitário: tratamento, sistema de coleta, manutenção de redes; 24.Resíduos Sólidos: noções de resíduos sólidos, quanto à origem e classificação, formas de tratamento: reciclagem, aterro sanitário e compostagem; 25.Serviços de limpeza urbana: varrição e capina de vias públicas, acondicionamento e transporte de resíduos; 26. Segurança do Trabalho."
+  },
+  {
+   "codigo": 16,
+   "nome": "Engenheiro de Meio Ambiente",
+   "nivel": "superior",
+   "vagas": 0,
+   "vagasTexto": "CR",
+   "salario": "R$ 8.608,26",
+   "carga": "40h semanais",
+   "taxa": "R$ 120,00",
+   "requisitos": [
+    "Diploma de conclusão de graduação em Engenharia Sanitária ou Engenharia Química ou Engenharia Ambiental, registro no respectivo Conselho Profissional e certidão de regularidade profissional junto ao órgão fiscalizador."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 14/02/2027, às 9h, com 2h30 de duração. 30 questões de múltipla escolha."
+    }
+   ],
+   "area": "administrativo",
+   "profissoes": [
+    "meio_ambiente"
+   ],
+   "especificos": "Meio Ambiente – Preservação Ambiental e Controle da Poluição. Ecologia e biomas brasileiros. Conceito de poluição ambiental. A importância da água, do solo e do ar como componentes dos biomas brasileiros. Transporte e dispersão de poluentes; princípios dos tratamentos de resíduos gasosos, líquidos e sólidos: mecanismos físicos, químicos e biológicos; fenômeno de autodepuração. Processos de controle da poluição. Monitoramento ambiental de solo, água e ar. Remediação de áreas degradadas. Noções de educação ambiental. Gestão integrada de meio ambiente, saúde e segurança industrial. Legislação Brasileira. Legislação ambiental (Federal, Estadual e Municipal). Lei Federal n.º 6.938/81 - Política Nacional de Meio Ambiente; Lei Federal n.º 9.605/98 - Lei de Crimes Ambientais; Lei Federal no. 9433/97 - Política Nacional de Recursos Hídricos. Resoluções CONAMA. Normativa do Ministério da Saúde (Anexo XX da Portaria de Consolidação nº 05/2017); Leis Estaduais - Política Estadual de Recursos Hídricos. Marco regulatório do saneamento e suas regulamentações (Lei nº 11.445/2007 e suas alterações). Lei 11.428/2006 (Lei da Mata Atlântica). Lei 12.305/2010 (Política Nacional de Resíduos Sólidos) e Lei 12.651/2022 (Código Florestal). Leis Municipais – Lei Orgânica do Município de lages; Plano Diretor do Município de Lages. Licenciamento Ambiental. Instrumentos de controle e licenciamento. Sistema de Licenciamento Ambiental. Recursos Hídricos. Noções de hidrologia; ciclo hidrológico; bacias hidrográficas; águas superficiais; águas subterrâneas. Avaliação de planos de gestão de bacias hidrográficas; manejo de bacias hidrográficas. Classificação das Águas. Sistemas de Abastecimento de Água. Consumo de água; partes constituintes dos sistemas de abastecimento de água; critérios gerais de dimensionamento. Adução de água; adutoras por gravidade em condutos livres e forçados; adutoras por recalque; órgãos acessórios; dimensionamento; bombas e estações elevatórias; Transientes hidráulicos. Tratamento de água; características físicas, químicas e biológicas da água; padrões de potabilidade; principais processos de tratamento; estações de tratamento de água. Sistemas de Coleta e Tratamento de Efluentes Líquidos. Qualidade da água, poluição hídrica e tecnologias de tratamento dos efluentes. Redes coletoras de esgotos sanitários e industriais; classificação; partes constituintes; dimensionamento. Tratamento de efluentes líquidos; processos de tratamento; estações de tratamento de efluentes líquidos; lodos ativados; lagoas de estabilização; reatores anaeróbios; valos de oxidação; filtração biológica. Autodepuração de cursos d’água; carga orgânica; demanda bioquímica de oxigênio; redução da concentração bacteriana. Sistemas de Tratamento de Óleo. Geoprocessamento aplicado a sistemas de Coleta e Tratamento de Efluentes Líquidos. Agrometeorologia e Climatologia; Avaliação e Perícias; Biotecnologia, Fisiologia Vegetal e Animal; Cartografia, Geoprocessamento e Georreferenciamento; Legislação, Extensão e Sociologia Rural; Construções Rurais, Paisagismo, Floricultura, Parques e Jardins; Economia, Administração Agroindustrial, Política e Desenvolvimento Rural; Energia, Máquinas, Mecanização Agrícola e Logística; Genética de Melhoramento; Manejo e Produção Florestal, Zootecnia e Fitotecnia; Gestão Empresarial, Marketing e Agronegócio; Hidráulica, Hidrologia, Manejo de Bacias Hidrográficas, Sistemas de Irrigação e Drenagem; Manejo e Gestão Ambiental; Microbiologia e Fitossanidade; Sistemas Agroindustriais; Solos, Manejo e Conservação do Solo e da Água, Nutrição de Plantas e Adubação; Técnicas e Análises Experimentais; Tecnologia de Produção, Controle de Qualidade e Pós - Colheita de Produtos Agropecuários. Gestão Administrativa e Ambiental. Planejamento, controle, fiscalização e execução de obras; orçamento e composição de custos; levantamento de quantitativos; controle físico/financeiro. Acompanhamento e aplicação de recursos; medições; emissão de faturas; controle de materiais. Sistemas de Gestão Ambiental e Auditoria Ambiental. Certificação ISO 14.000. Instruções Normativas da FUNASA. Ética profissional. Noções de Licitações e Contratos: Nova Lei de Licitações e Contratos Administrativos (Lei nº 14.133/2021). Regras de pregão eletrônico e elaboração de Termo de Referência (TR) e Projeto Básico. Direito Administrativo Básico: Princípios da Administração Pública (Art. 37 da Constituição Federal). A Lei de Improbidade Administrativa. Responsabilidade civil do Estado e atribuições do agente público."
+  },
+  {
+   "codigo": 17,
+   "nome": "Engenheiro Eletricista",
+   "nivel": "superior",
+   "vagas": 0,
+   "vagasTexto": "CR",
+   "salario": "R$ 8.608,26",
+   "carga": "40h semanais",
+   "taxa": "R$ 120,00",
+   "requisitos": [
+    "Diploma de conclusão de graduação em Engenharia Elétrica com registro no respectivo Conselho profissional, e certidão de regularidade profissional junto ao órgão fiscalizador."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 14/02/2027, às 9h, com 2h30 de duração. 30 questões de múltipla escolha."
+    }
+   ],
+   "area": "administrativo",
+   "profissoes": [
+    "engenharia_civil"
+   ],
+   "especificos": "Instalações Elétricas de Baixa e Média Tensão: Norma NBR 5410 (Instalações elétricas de baixa tensão). Sistemas de Proteção contra Descargas Atmosféricas (SPDA conforme NBR 5419). Esquemas de aterramento (TN-S, TN-C, TT, IT) e Aterramento NBR 5410/2004. Projetos, Orçamentação e Obras Públicas: Elaboração de diagramas unifilares, plantas de iluminação e tomadas. Composição de custos unitários, tabelas de referência (SINAPI / SICRO) e elaboração de BDI (Benefícios e Despesas Indiretas). Fiscalização e gestão de contratos de obras e serviços de engenharia. Máquinas Elétricas e Transformadores: Princípios de funcionamento de motores de indução trifásicos, geradores e transformadores. Ensaios, perdas e rendimento. Fundamentos de Eletricidade e Circuitos: Circuitos de Corrente Contínua (CC) e Corrente Alternada (CA). Análise de sistemas trifásicos, potência ativa, reativa e aparente, além de correção do fator de potência. Luminotécnica e Eficiência Energética: Projetos de iluminação pública e predial, tipos de lâmpadas e conceitos de conservação de energia em prédios públicos. Noções de Licitações e Contratos: Nova Lei de Licitações e Contratos Administrativos (Lei nº 14.133/2021). Regras de pregão eletrônico e elaboração de Termo de Referência (TR) e Projeto Básico. Direito Administrativo Básico: Princípios da Administração Pública (Art. 37 da Constituição Federal). A Lei de Improbidade Administrativa. Responsabilidade civil do Estado e atribuições do agente público."
+  },
+  {
+   "codigo": 18,
+   "nome": "Engenheiro de Segurança no Trabalho",
+   "nivel": "superior",
+   "vagas": 1,
+   "vagasTexto": "01 + CR",
+   "salario": "R$ 8.608,26",
+   "carga": "40h semanais",
+   "taxa": "R$ 120,00",
+   "requisitos": [
+    "Diploma de conclusão de graduação em Engenharia ou Arquitetura com certificado de especialização em Engenharia de Segurança do Trabalho e registro no CREA, com certidão de regularidade profissional junto ao órgão fiscalizador."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 14/02/2027, às 9h, com 2h30 de duração. 30 questões de múltipla escolha."
+    }
+   ],
+   "area": "administrativo",
+   "profissoes": [
+    "engenharia_civil"
+   ],
+   "especificos": "Terminologia Técnica (Desvio, Incidente, Perigo, Risco, Acidente); Acidentes de Trabalho (Definição: técnica e legal, Aspectos sociais e ambientais, Consequências: Trabalhador, família, empresa, Análise de acidentes, Reabilitação Profissional, Causas, Definição, Condição Insegura, Fator humano ou pessoal, Investigação, Comunicação de Acidentes do Trabalho, Relatórios); Princípios Prevencionistas; Teoria de Frank Bird; Legislação e Normas (CLT, OIT, Constituição Federal, Hierarquia das Leis, Normas Regulamentadoras de Segurança e Saúde no Trabalho do MTE, Código civil e penal, Legislação ambiental, Normas municipais e estaduais); Leiaute de Ambientes (Mapa de abandono de área, Mapa de risco, Croquis de equipamentos de proteção, Simbologia de cores aplicada em saúde e segurança do trabalho, Símbolos utilizados em segurança do trabalho); Ações educativas e divulgação de informações em saúde e segurança do trabalho; Higiene Ocupacional; Riscos (Arranjo físico, Espaço confinado, Ruído, Elétricos, Químico, Físico, Biológico, Acidentes, Ergonômicos, Calor, Frio, Radiação, Vibração, Incêndio e Explosão, Ventilação, Máquinas e ferramentas, Trabalho em altura, Transporte, armazenamento e movimentação de cargas, Animais peçonhentos, Efeitos da exposição, Limites de tolerância, Controle, Medidas Preventivas); Análise de medidas de eliminação e neutralização de riscos; Sinalização; Equipamentos de Proteção; Atribuições e competências (SESMT, CIPA e Órgãos oficiais); Programas de Saúde e Segurança do Trabalho (PPRA, PCMSO, PCMAT, PCA, PPR, Planilha de Aspectos e Impactos Ambientais) , Fundamentos de Gestão (Ferramentas de qualidade, Melhoria contínua, Políticas de saúde e segurança do trabalho, Sistemas de gestão, ISO e suas aplicações, 5Ss, Gestão de Segurança e Saúde do Trabalho)."
+  },
+  {
+   "codigo": 19,
+   "nome": "Farmacêutico Bioquímico",
+   "nivel": "superior",
+   "vagas": 1,
+   "vagasTexto": "01 + CR",
+   "salario": "R$ 3.155,92",
+   "carga": "40h semanais",
+   "taxa": "R$ 120,00",
+   "requisitos": [
+    "Diploma de curso superior em Farmácia Bioquímica ou Farmácia (Resolução nº 02, do CNE/CES/2002) e certificado de registro no CRF, com certidão de regularidade profissional junto ao órgão fiscalizador."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 14/02/2027, às 9h, com 2h30 de duração. 30 questões de múltipla escolha."
+    }
+   ],
+   "area": "saude_superior",
+   "profissoes": [
+    "farmacia"
+   ],
+   "especificos": "Políticas de medicamentos do Sistema Único de Saúde; Assistência Farmacêutica; Farmácia Clínica e Atenção Farmacêutica; Seguimento Farmacoterapêutico de Paciente; Medicamentos como insumos de saúde; Serviços Farmacêuticos; Interpretação de exames clínicos laboratoriais; Farmacoepidemiologia; Farmacovigilância; Estudo de Utilização de Medicamentos; Farmacoeconomia; Uso Racional de Medicamentos; Pesquisa Clínica; Farmacoterapia Baseada em Evidências; Farmacologia Geral e Clínica; Farmacocinética e Farmacodinâmica; Agentes Farmacêuticos e medicinais; Receptores e mecanismos de ação; Classes Toxicidade, efeitos adversos e interações; Educação Sanitária; Assistência Domiciliar; Formas Farmacêuticas Estéreis e Não Estéreis; Cálculo Farmacêutico; Biossegurança e Gestão Ambiental de Resíduos nos Serviços de Saúde; Código de Ética da profissão; Leis, Decretos, RDCs, Portarias, Resoluções, Normatizações e Códigos relacionados ao desenvolvimento da Farmácia; Regulação de medicamentos; Componente básico e especializado da Assistência Farmacêutica; Microbiologia, Imunologia, Bioquímica, Micologia, Hematologia e Citologia; Fisiopatologia; Química Farmacêutica; Farmacotécnica; Fitoterapia; Homeopatia."
+  },
+  {
+   "codigo": 20,
+   "nome": "Fisioterapeuta",
+   "nivel": "superior",
+   "vagas": 1,
+   "vagasTexto": "01 + CR",
+   "salario": "R$ 3.155,92",
+   "carga": "30h semanais",
+   "taxa": "R$ 120,00",
+   "requisitos": [
+    "Diploma/Certificado de nível superior em Fisioterapia devidamente registrado no órgão competente registro no órgão fiscalizador da profissão, com certidão de regularidade profissional junto ao órgão fiscalizador."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 14/02/2027, às 9h, com 2h30 de duração. 30 questões de múltipla escolha."
+    }
+   ],
+   "area": "saude_superior",
+   "profissoes": [
+    "fisioterapia"
+   ],
+   "especificos": "Saúde Pública: leis e diretrizes. Políticas públicas de saúde. Sistema único de saúde. Prevenção de doenças e promoção da saúde. Educação em saúde. Atenção Básica a Saúde. Anatomia e Fisiologia: anatomia e fisiologia dos diferentes sistemas e órgãos do corpo humano. Avaliação fisioterapêutica. Cinesiologia e biomecânica do movimento humano. Saúde do trabalhador e Fisioterapia preventiva. Fisioterapia em Neurologia no adulto e na criança. Fisioterapia em reumatologia. Fisioterapia em geriatria e gerontologia. Políticas Públicas de Atenção ao Idoso. Fisioterapia no esporte. Fisioterapia ortopédica e traumatológica. Fisioterapia na saúde da mulher. Locomoção e Deambulação: Técnicas de treinamento em locomoção e deambulação. Próteses e Órteses: indicações e tipos. Recursos eletrotermofototerapêuticos. Cinesioterapia. Terapia manual. Fisioterapia cardiovascular. Fisioterapia respiratória e intensivismo. Ética em Fisioterapia. Leis e Resoluções do COFFITO."
+  },
+  {
+   "codigo": 21,
+   "nome": "Fonoaudiólogo",
+   "nivel": "superior",
+   "vagas": 1,
+   "vagasTexto": "01 + CR",
+   "salario": "R$ 3.155,92",
+   "carga": "40h semanais",
+   "taxa": "R$ 120,00",
+   "requisitos": [
+    "Diploma de curso superior em Fonoaudiologia e certificado de registro no CREFONO, com certidão de regularidade profissional junto ao órgão fiscalizador."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 14/02/2027, às 9h, com 2h30 de duração. 30 questões de múltipla escolha."
+    }
+   ],
+   "area": "saude_superior",
+   "profissoes": [
+    "fonoaudiologia"
+   ],
+   "especificos": "Ética e Legislação Profissional. Noções de Biossegurança. Aquisição e Desenvolvimento da Linguagem oral e escrita. Linguagem e Psiquismo. Alterações Específicas do Desenvolvimento da Linguagem oral: diagnóstico e intervenção. Avaliação e Tratamento dos Distúrbios da Comunicação. Atuação fonoaudiológica nas alterações de fala. Distúrbios Fonológicos: diagnóstico e intervenção. Atuação fonoaudiológica nos quadros afásicos. Transtorno do Espectro Autista (TEA) e a Fonoterapia. Linguagem Escrita: Desenvolvimento da linguagem escrita. Etapas de aquisição da linguagem escrita. Distúrbios de aprendizagem e Dislexia. Patologia do Sistema Nervoso Central: Patologia do SNC e suas implicações na comunicação: Encefalopatias não progressivas. Encefalopatia Crônica Infantil Fixa (Paralisia Cerebral), Disartrias, Dispraxias, Apraxias, Dislexia. Deficiência Mental. Distúrbios Psiquiátricos. Sistema Fonatório/O Processo Vocal Básico. Avaliação de Voz Clínica. Tratamento em Voz Clínica. Voz e Disfonia nos Ciclos de Vida: da Infância à Senescência. Promoção de Saúde, Qualidade de Vida e Voz. Características vocais e terapia de voz para indivíduos com surdez. Atuação fonoaudiológica nas funções orofaciais. Atuação fonoaudiológica nas disfunções da articulação temporomandibular. Atuação Fonoaudiológica na Fissura Labiopalatina. Aleitamento materno. Distúrbios de deglutição. Atuação fonoaudiológica em disfagia orofaríngea neurogênica. Atuação fonoaudiológica: ação em disfagia orofaríngea mecânica. Audiologia: Desenvolvimento da audição. Avaliação audiológica completa. Triagem auditiva neonatal e acompanhamento do desenvolvimento da audição. Processamento Auditivo Central."
+  },
+  {
+   "codigo": 22,
+   "nome": "Historiador",
+   "nivel": "superior",
+   "vagas": 0,
+   "vagasTexto": "CR",
+   "salario": "R$ 1.611,53",
+   "carga": "20h semanais",
+   "taxa": "R$ 120,00",
+   "requisitos": [
+    "Diploma de conclusão de graduação em História."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 14/02/2027, às 9h, com 2h30 de duração. 30 questões de múltipla escolha."
+    }
+   ],
+   "area": "administrativo",
+   "profissoes": [
+    "administrativo"
+   ],
+   "especificos": "Teoria e metodologia da História: o fato histórico, o processo histórico e a questão da objetividade; Caminhos da História Ocidental; historiografia brasileira; tendências e debates; das comunidades primitivas às sociedades medievais; a comunidade primitiva; caracterização e desagregação; História da sociedade brasileira; o Brasil antes da colonização; as sociedades indígenas; a organização do sistema colonial no Brasil; a economia açucareira e as economias de subsistência; a expansão territorial brasileira; Entradas e Bandeiras, a ocupação da Amazônia, a pecuária e a mineração; a crise dos sistema colonial e o processo de independência; a formação do Estado Nacional brasileiro; o Segundo Reinado e a integração ao mercado mundial; o processo de Proclamação da República; a República Oligárquica."
+  },
+  {
+   "codigo": 23,
+   "nome": "Médico em Programas da Saúde",
+   "nivel": "superior",
+   "vagas": 0,
+   "vagasTexto": "CR",
+   "salario": "R$ 21.487,18",
+   "carga": "40h semanais",
+   "taxa": "R$ 120,00",
+   "requisitos": [
+    "Diploma/Certificado de Curso Superior em Medicina e certidão de regularidade profissional junto ao órgão fiscalizador."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 14/02/2027, às 9h, com 2h30 de duração. 30 questões de múltipla escolha."
+    }
+   ],
+   "area": "saude_superior",
+   "profissoes": [
+    "medicina"
+   ],
+   "especificos": "Conhecimentos básicos de Medicina: Semiologia médica na prática clínica; Radiologia Básica na prática clínica; Patologia Geral; Epidemiologia Geral; Farmacologia básica; Ética Médica. Específico: Específico: 1. Diagnóstico e tratamento das afecções mais prevalentes em Atenção Primária em Saúde. 2. Promoção e proteção à saúde da criança, da mulher, do adolescente, do adulto e idoso. 3. Identificação das fases evolutivas e assistência aos transtornos adaptativos da infância, adolescência, do adulto e da velhice. 4. Assistência à gestação normal, identificando os diferentes tipos de risco. 5. Cuidados ao recém-nascido normal e condução da puericultura. 6. Tratamento das afecções mais frequentes na infância, na adolescência, na idade adulta e na velhice. 7. Interpretação de exames complementares de apoio diagnóstico na atividade clínica diária. 8. Diagnostico das patologias cirúrgicas mais frequentes e encaminhamentos necessários. 9. Técnicas e cuidados relativos às cirurgias ambulatoriais mais simples. 10. Diagnóstico dos problemas mais frequentes de saúde ocupacional. 11. Conhecimento sobre o ciclo vital, a estrutura e a dinâmica familiar. 12. Promoção de ações de educação em saúde e ações em parceria com a comunidade. 13. Identificação dos problemas de saúde da comunidade, particularizando grupos mais vulneráveis. 14. Gerenciamento de serviços de saúde. 15. Montagem e operação de sistemas de informação na Atenção Primária à Saúde. 16. Montagem, orientação e avaliação de sistema de referência e contra referência. 17. Estudos de prevalência e incidência de morbimortalidade e de indicadores de saúde na população sob sua responsabilidade. 18. Implementação, controle e avaliação do programa de imunização da unidade. 19. Orientação e implementação de atividades de treinamento de pessoal e educação continuada para a equipe de saúde."
+  },
+  {
+   "codigo": 24,
+   "nome": "Médico Regulador",
+   "nivel": "superior",
+   "vagas": 0,
+   "vagasTexto": "CR",
+   "salario": "R$ 10.716,68",
+   "carga": "20h semanais",
+   "taxa": "R$ 120,00",
+   "requisitos": [
+    "Diploma / Certificado de Curso Superior em Medicina com registro no CRM e no mínimo 01 (um) ano de experiência profissional como médico regulador, com certidão de regularidade profissional junto ao órgão fiscalizador."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 14/02/2027, às 9h, com 2h30 de duração. 30 questões de múltipla escolha."
+    }
+   ],
+   "area": "saude_superior",
+   "profissoes": [
+    "medicina"
+   ],
+   "especificos": "Conhecimentos básicos de Medicina: Semiologia médica na prática clínica; Radiologia Básica na prática clínica; Patologia Geral; Epidemiologia Geral; Farmacologia básica; Específico: Processo de Regulação Médica: O papel do TARM (Telefonista Auxiliar de Regulação Médica), do rádio-operador e do médico regulador. Julgamento de gravidade à distância e classificação de risco por telefone. Gestão de Recursos: Critérios de priorização para envio de Unidade de Suporte Básico (USB) vs. Unidade de Suporte Avançado (USA). Vaga Zero e Redirecionamento: Prerrogativa legal da \"Vaga Zero\", responsabilidade do médico regulador sobre o destino do paciente e preceitos éticos em transferências. Ética Médica e Sigilo: Responsabilidade civil e criminal do médico regulador, preenchimento de fichas e prontuários de atendimento, e resoluções do CFM sobre telemedicina e regulação. Diretrizes do SUS: Leis Orgânicas da Saúde (Lei nº 8.080/90 e Lei nº 8.142/90), determinantes sociais de saúde, descentralização e regionalização. Política Nacional de Atenção às Urgências: Portaria GM/MS nº 2.026/2011 (atendimento móvel de urgência). Política Nacional de Regulação do SUS: Portaria de Consolidação nº 2/2017 e suas alterações. Portaria GM/MS nº 9.262/2025 - Política Nacional de Regulação em Saúde do Sistema Único de Saúde (PNR-SUS). Redes de Atenção à Saúde (RAS): Funcionamento da Rede de Atenção às Urgências e Emergências (RUE) e articulação com a Atenção Primária."
+  },
+  {
+   "codigo": 25,
+   "nome": "Médico Veterinário",
+   "nivel": "superior",
+   "vagas": 0,
+   "vagasTexto": "CR",
+   "salario": "R$ 3.155,92",
+   "carga": "40h semanais",
+   "taxa": "R$ 120,00",
+   "requisitos": [
+    "Diploma de conclusão de graduação em Medicina Veterinária e certificado de registro no CRMV, com certidão de regularidade profissional junto ao órgão fiscalizador."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 14/02/2027, às 9h, com 2h30 de duração. 30 questões de múltipla escolha."
+    }
+   ],
+   "area": "saude_superior",
+   "profissoes": [
+    "veterinaria"
+   ],
+   "especificos": "Fundamentos teóricos de Bem Estar Animal e de Bioética. Diretrizes gerais para a Erradicação e a Prevenção da Febre Aftosa. Zoonoses: Brucelose, Febre Amarela, Febre Maculosa, Gripe Aviária, Larva Migrans, Leishmaniose, Leptospirose, Raiva, Toxoplasmose, Tuberculose e Leishmaniose (agente, espécies acometidas, sintomas nos seres humanos, sinais clínicos nos animais, formas de transmissão, diagnóstico, notificação). Principais doenças infecciosas e parasitárias dos animais domésticos: aspectos clínicos, de vigilância epidemiológica e de controle. Reprodução Animal: Ciclo estral dos animais domésticos. Sincronização de cios em bovinos. Inseminação artificial de bovinos. Características anatômicas e fisiologia do aparelho reprodutor de machos e fêmeas. Principais patologias do aparelho reprodutor de animais domésticos e seus tratamentos. Formação, manejo e lotação de pastagens. Farmacologia e terapêutica veterinária: antimicrobianos, antinflamátorios, endectocidas e inseticidas para grandes e pequenos animais. Código de ética profissional e Legislação Veterinária."
+  },
+  {
+   "codigo": 26,
+   "nome": "Museólogo",
+   "nivel": "superior",
+   "vagas": 1,
+   "vagasTexto": "01 + CR",
+   "salario": "R$ 1.611,53",
+   "carga": "20h semanais",
+   "taxa": "R$ 120,00",
+   "requisitos": [
+    "Diploma de conclusão de graduação em Museologia, com registro no Conselho ou Órgão Fiscalizador do Exercício da Profissão, com certidão de regularidade profissional junto ao órgão fiscalizador."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 14/02/2027, às 9h, com 2h30 de duração. 30 questões de múltipla escolha."
+    }
+   ],
+   "area": "administrativo",
+   "profissoes": [
+    "administrativo"
+   ],
+   "especificos": "Museologia: princípios teóricos, práticos e metodológicos. História do pensamento museológico. Pensamento Contemporâneo em Museologia. História do colecionismo e dos museus. História e museus no Brasil. Estética e Teoria da Arte Moderna e Contemporânea; História da Arte. Políticas culturais no Brasil. Papel social dos museus na contemporaneidade. Educação em museus. Museu e turismo. Arte e Percepção Visual. Cultura e patrimônio cultural. Educação patrimonial. Preservação da memória. Comunicação museológica, exposições, exibições e mostras. Curadorias. Público de museus: perspectivas de acesso, recepção e avaliação. Museologia e museus: documentos referenciais. Planejamento museológico. Pesquisa em museus. Funcionamento e Criação de museus. Instalações, espaços e iluminação de museus. Gestão do acervo e do Museu. Arquivos, arquivamento e inventário de acervos museológicos. Documentação de acervos museológicos. Preservação, conservação, restauração, manuseio, guarda e higienização do acervo. Segurança e conservação em museus. Aquisições. Sustentabilidade e financiamento. Gestão do Pessoal. Acessibilidade em Museus. Arquivologia. Direito do Patrimônio. Código de Ética para Museus. Código de Ética Profissional do Museólogo. Lei nº 11. 904/2009 – Estatuto de Museus. Lei 7.287/1984 - Regulamentação da Profissão de Museólogo. Sistema de Museus de Santa Catarina."
+  },
+  {
+   "codigo": 27,
+   "nome": "Nutricionista",
+   "nivel": "superior",
+   "vagas": 2,
+   "vagasTexto": "02 + CR",
+   "salario": "R$ 3.155,92",
+   "carga": "40h semanais",
+   "taxa": "R$ 120,00",
+   "requisitos": [
+    "Diploma de conclusão de graduação em Nutrição e certificado de registro no CRN, com certidão de regularidade profissional junto ao órgão fiscalizador."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 14/02/2027, às 9h, com 2h30 de duração. 30 questões de múltipla escolha."
+    }
+   ],
+   "area": "saude_superior",
+   "profissoes": [
+    "nutricao"
+   ],
+   "especificos": "Políticas Públicas de Saúde: Bases de Estratégia da Saúde da Família (ESF); Segurança Alimentar e Nutricional (SAN); Controle Social em Saúde. Programa Nacional de Alimentação Escolar. 2. Código de ética do nutricionista. 3. Educação Alimentar e Nutricional: Objetivos e possibilidades de ação; Guias alimentares; Promoção e educação em saúde; Alimentação saudável; Hábitos e práticas alimentares. 4. Avaliação Nutricional de coletividades: Vigilância Nutricional – SISVAN; Métodos e técnicas de avaliação do estado nutricional e consumo alimentar de populações; Determinantes socioculturais do estado nutricional do consumo de alimentos. 5. Nutrição básica: Conceitos e propriedades; Nutrientes (definição, função, digestão, absorção, metabolismo, interação, biodisponibilidade e fontes alimentares). 6. Nutrição humana nos ciclos de vida: Avaliação Nutricional (critérios e métodos); DRI’s – Recomendações nutricionais; Crianças (Pré-escolar e escolar); Adolescentes; 7. Distúrbios do metabolismo (diabetes mellitus e obesidade); Distúrbios do trato digestório; Doenças cardiovasculares; Câncer; Síndrome da Imunodeficiência Adquirida (SIDA/AIDS); Doenças hepáticas."
+  },
+  {
+   "codigo": 28,
+   "nome": "Psicólogo",
+   "nivel": "superior",
+   "vagas": 1,
+   "vagasTexto": "01 + CR",
+   "salario": "R$ 3.155,92",
+   "carga": "40h semanais",
+   "taxa": "R$ 120,00",
+   "requisitos": [
+    "Diploma de conclusão da graduação em Psicologia e registro no CRP, com certidão de regularidade profissional junto ao órgão fiscalizador."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 14/02/2027, às 9h, com 2h30 de duração. 30 questões de múltipla escolha."
+    }
+   ],
+   "area": "saude_superior",
+   "profissoes": [
+    "psicologia"
+   ],
+   "especificos": "Conhecimento gerais de psicologia: Psicologia Clínica; Teorias e Técnicas Psicoterápicas; Psicodiagnóstico; Teorias da Personalidade; Psicopatologia; Psicologia do Desenvolvimento (infância, adolescência e velhice); Medicalização da existência; Entrevista Psicológica; Teoria e Prática dos Processos Grupais. Psicologia no contexto da Saúde: Política de Saúde Mental; Reforma Psiquiátrica; Conceito de Doença Mental; Reabilitação Psicossocial; Saúde coletiva; Política Nacional de Humanização; Política Nacional de Atenção Básica; Legislação do SUS: princípios e diretrizes; Núcleo de Apoio a Saúde da Família; Multidisciplinaridade e Interdisciplinaridade no trabalho em Saúde; Violência; Prevenção e Promoção em saúde. Psicologia no contexto da Assistência Social: Sistema Único de Assistência Social (SUAS); o Centro de Referência de Assistência Social (CRAS) e Centro de Referência Especializado de Assistência Social (CREAS). Estatuto da Criança e do Adolescente. Estatuto do Idoso. Casa de passagem."
+  },
+  {
+   "codigo": 29,
+   "nome": "Psicopedagogo",
+   "nivel": "superior",
+   "vagas": 1,
+   "vagasTexto": "01 + CR",
+   "salario": "R$ 3.155,92",
+   "carga": "40h semanais",
+   "taxa": "R$ 120,00",
+   "requisitos": [
+    "Diploma de curso superior em Psicopedagogia ou Diploma de Curso Superior em Pedagogia ou liceciatura com pós graduação em psiscopedagogia clínica e institucional."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 14/02/2027, às 9h, com 2h30 de duração. 30 questões de múltipla escolha."
+    }
+   ],
+   "area": "educacao",
+   "profissoes": [
+    "gestao_escolar"
+   ],
+   "especificos": "Dificuldades de aprendizagem e sua relação com o desenvolvimento infantil; Diagnóstico e tratamento dos problemas de aprendizagem; Necessidades educacionais especiais e aprendizagem; Teorias da aprendizagem; Conceitos fundamentais em neurociências e sua relação com a aprendizagem escolar; A Psicopedagogia no Brasil; Desenvolvimento psicológico da criança. Sistema Único de Saúde – SUS: Princípios, diretrizes, leis e regulamentação. Participação e Controle Social; Estratégia de Saúde da Família - ESF: conceitos, legislações."
+  },
+  {
+   "codigo": 30,
+   "nome": "Técnico Desportivo (20h)",
+   "nivel": "superior",
+   "vagas": 0,
+   "vagasTexto": "CR",
+   "salario": "R$ 1.577,96",
+   "carga": "20h semanais",
+   "taxa": "R$ 120,00",
+   "requisitos": [
+    "Diploma de Curso Superior de Bacharel em Educação Física (Resolução 3/87 CFE e Resoluções CNE/CES nº 7/2004 ou CNE 6/2018) e registro no Conselho Profissional, com certidão de regularidade profissional junto ao órgão fiscalizador."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 14/02/2027, às 9h, com 2h30 de duração. 30 questões de múltipla escolha."
+    }
+   ],
+   "area": "educacao",
+   "profissoes": [
+    "educacao_fisica"
+   ],
+   "especificos": "A História da Educação Física. Metodologia para o ensino da Educação Física. Função social da Educação Física. Educação Física adaptada: como trabalhar o conceito de inclusão. Concepções psicomotoras na Educação Física. Educação Física e o desenvolvimento humano. Alternativas de trabalhos didáticos com jovens e adultos. Treinamento e rendimento esportivo. Biomecânica. Fisiologia. Esporte e regras: Atletismo, Futebol, Futsal, Voleibol, Basquetebol, Handebol. Ginástica – Ginástica Geral; Ginástica Artística; Ginástica Rítmica. Recreação: Jogos e recreação. Psicomotricidade. Organização de eventos esportivos."
+  },
+  {
+   "codigo": 31,
+   "nome": "Técnico Desportivo (40h)",
+   "nivel": "superior",
+   "vagas": 0,
+   "vagasTexto": "CR",
+   "salario": "R$ 3.155,92",
+   "carga": "40h semanais",
+   "taxa": "R$ 120,00",
+   "requisitos": [
+    "Diploma de Curso Superior de Bacharel em Educação Física (Resolução 3/87 CFE e Resoluções CNE/CES nº 7/2004 ou CNE 6/2018) e registro no Conselho Profissional, com certidão de regularidade profissional junto ao órgão fiscalizador."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 14/02/2027, às 9h, com 2h30 de duração. 30 questões de múltipla escolha."
+    }
+   ],
+   "area": "educacao",
+   "profissoes": [
+    "educacao_fisica"
+   ],
+   "especificos": "A História da Educação Física. Metodologia para o ensino da Educação Física. Função social da Educação Física. Educação Física adaptada: como trabalhar o conceito de inclusão. Concepções psicomotoras na Educação Física. Educação Física e o desenvolvimento humano. Alternativas de trabalhos didáticos com jovens e adultos. Treinamento e rendimento esportivo. Biomecânica. Fisiologia. Esporte e regras: Atletismo, Futebol, Futsal, Voleibol, Basquetebol, Handebol. Ginástica – Ginástica Geral; Ginástica Artística; Ginástica Rítmica. Recreação: Jogos e recreação. Psicomotricidade. Organização de eventos esportivos."
+  },
+  {
+   "codigo": 32,
+   "nome": "Terapeuta Ocupacional",
+   "nivel": "superior",
+   "vagas": 1,
+   "vagasTexto": "01 + CR",
+   "salario": "R$ 3.155,92",
+   "carga": "30h semanais",
+   "taxa": "R$ 120,00",
+   "requisitos": [
+    "Diploma de nível superior em Terapia Ocupacional, devidamente registrado no órgão competente, e registro no CREFITO, com certidão de regularidade profissional junto ao órgão fiscalizador."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 14/02/2027, às 9h, com 2h30 de duração. 30 questões de múltipla escolha."
+    }
+   ],
+   "area": "saude_superior",
+   "profissoes": [
+    "terapia_ocupacional"
+   ],
+   "especificos": "Conteúdos básicos das ciências biológicas: anatomia humana; bioquímica; citologia; histologia e embriologia. Prática da Terapia Ocupacional. Fundamentos da Terapia Ocupacional. Saúde e Qualidade de Vida; Sistema Único de Saúde - Histórico e Princípios; Níveis de Atenção à Saúde; Fundamentos da Humanização. Princípios da Terapia Ocupacional: Perspectivas Teóricas e Práticas da Terapia Ocupacional; Métodos de Avaliação em Terapia Ocupacional; Processos Criativos em Terapia Ocupacional; Técnicas Corporais em Terapia Ocupacional. Tecnologias Assistivas: definição, prescrição e aplicação. Próteses e Órteses: conceito, prescrição, avaliação e confecção. Terapia Ocupacional e abordagens no cotidiano da pessoa com deficiência. Atividades e recursos terapêuticos em terapia ocupacional. Reabilitação psicossocial e a prática da Terapia Ocupacional em saúde mental. A prática da Terapia Ocupacional nos processos neurológicos, traumato-ortopédicos, e reumatológicos. Terapia Ocupacional aplicada à gerontologia e geriatria. Políticas Públicas da Pessoa Idosa; Patologias na Velhice; Oficina de Memória para Idosos; Reabilitação Cognitiva. Terapia Ocupacional no contexto escolar e na atenção à crianças e adolescentes. Ética em terapia ocupacional. Leis e Resoluções do COFFITO."
+  },
+  {
+   "codigo": 33,
+   "nome": "Agente Administrativo",
+   "nivel": "medio",
+   "vagas": 2,
+   "vagasTexto": "02 + CR",
+   "salario": "R$ 2.014,41",
+   "carga": "40h semanais",
+   "taxa": "R$ 110,00",
+   "requisitos": [
+    "Diploma ou Certificado de conclusão do Ensino Médio."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 14/02/2027, às 14h, com 2h30 de duração. 30 questões de múltipla escolha."
+    }
+   ],
+   "area": "administrativo",
+   "profissoes": [
+    "administrativo"
+   ],
+   "especificos": "1. Administração Pública Municipal: Conceitos básicos sobre Prefeitura e Câmara: poderes, funções, membros, características gerais. Estrutura organizacional do Poder Executivo Municipal: organização interna e relação entre os Setores. Características e atribuições dos órgãos municipais. Impostos e taxas. 2. Administração e ambiente de trabalho: Atendimento e comunicação. Técnicas administrativas. Teorias de administração geral. Organograma, fluxograma. Relações humanas no trabalho. Organização de reuniões e eventos. Rotinas e controles e administrativos, emissão de relatórios, desempenho, produtividade, qualidade. Organização do local de trabalho. Apresentação e atitude no ambiente de trabalho. Clientes internos e externos. Relacionamento interpessoal. Gerenciamento do tempo. Ética no exercício profissional. Organograma e fluxograma. Pessoas físicas e jurídicas. Protocolo e arquivo de documentos. 3. Comunicação oficial: atributos básicos, siglas e abreviaturas, formas de tratamento. Definição, características e finalidade dos seguintes atos de comunicação: ata, atestado, certidão, declaração, decreto, despacho, edital, estatuto, instrução normativa, lei, memorando, ofício, ordem de serviço, parecer, portaria, procuração, relatório, requerimento, resolução. 4. Informática Básica: Conceitos de Microinformática. Conceitos. Hardware: componentes e funções, siglas, tipos, características, barramentos e interfaces, conexões, equipamentos, mídias, conectores. Dispositivos de armazenamento, de entrada, de entrada/saída e de saída de dados. Software básico e aplicativo. Sistemas Operacionais: conceitos, Windows 7, Windows 10, BR e Linux – tipos, características, ícones, atalhos de teclado e emprego de recursos. Microsoft Word 2016, Microsoft Excel 2016, Microsoft PowerPoint 2016 - atalhos, conceitos e funções. Conceito de pastas, diretórios, arquivos e atalhos, área de trabalho, área de transferência, manipulação de arquivos e pastas, uso dos menus, programas e aplicativos, painel de controles, exclusão e recuperação de arquivos ou pastas. Internet: E-mail, Segurança na internet, vírus e antivírus. Dispositivos de armazenamento. Backup e proteção de dados. Redes: Topologias e protocolos. 5. Matemática: Proporcionalidade: razão, proporção, regra de três simples e composta. Noções de Matemática Financeira: porcentagem, juros simples e compostos."
+  },
+  {
+   "codigo": 34,
+   "nome": "Agente de Segurança",
+   "nivel": "medio",
+   "vagas": 0,
+   "vagasTexto": "CR",
+   "salario": "R$ 1.879,96",
+   "carga": "40h semanais (pode ser em plantão 12/36h)",
+   "taxa": "R$ 110,00",
+   "requisitos": [
+    "Certificado de conclusão do Ensino Médio e certificado de, no mínimo, 50 horas de curso de capacitação na área de atuação – Idade mínima 21 anos."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 14/02/2027, às 14h, com 2h30 de duração. 30 questões de múltipla escolha."
+    }
+   ],
+   "area": "operacional",
+   "profissoes": [
+    "vigia"
+   ],
+   "especificos": "Regras de Segurança. Relações interpessoais. Dos Crimes contra a Vida. Crimes contra o patrimônio. Crimes contra a Administração Pública. Artigo 144 da Constituição Federal, Título V - Da Defesa do Estado e das Instituições Democráticas Capítulo III: da Segurança Pública. Estatuto do Desarmamento - Lei nº 10.826/2003 e Decreto Nº 11.615/2023. Lei de tortura - Lei nº 9.455/97. 10. Lei de drogas - Lei nº 11.343/06. Crimes resultantes de preconceito de raça ou de cor - Lei nº 7.716/89. Lei Maria da Penha - Lei nº 11.340/2006, Lei nº 13.827/2019. Estatuto da Criança e do Adolescente - Lei nº 8.069/1990. Estatuto do Idoso - Lei Federal nº 10.741/2003. Telefones de emergência."
+  },
+  {
+   "codigo": 35,
+   "nome": "Assistente de Tecnologia da Informação",
+   "nivel": "medio",
+   "vagas": 0,
+   "vagasTexto": "CR",
+   "salario": "R$ 2.551,59",
+   "carga": "40h semanais",
+   "taxa": "R$ 110,00",
+   "requisitos": [
+    "Diploma de conclusão de curso Técnico em nível de Ensino Médio na área de Tecnologia da Informação."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 14/02/2027, às 14h, com 2h30 de duração. 30 questões de múltipla escolha."
+    }
+   ],
+   "area": "administrativo",
+   "profissoes": [
+    "ti"
+   ],
+   "especificos": "Microinformática. Conceitos. Hardware: componentes e funções, siglas, tipos, características, barramentos e interfaces, conexões, equipamentos, mídias, conectores. Dispositivos de armazenamento, de entrada, de entrada/saída e de saída de dados. Software básico e aplicativo. Sistemas Operacionais: conceitos, Windows 7, Windows 10, BR e Linux – tipos, características, ícones, atalhos de teclado e emprego de recursos. Formatos de arquivos e extensões. Interface Gráfica – Windows Explorer/Computador, KDE e GNOME. Utilização dos recursos. Especificação Técnica, Configuração e Operação de microcomputadores. Execução de procedimentos operacionais de rotina, utilizando software ou aplicativos instalados nas áreas de atuação. MSOffice 2016 BR (Word, Excel, Powerpoint), OpenOffice/BROffice/LibreOffice (Writer, Calc e Impress), MS Visio - conceitos, características, ícones, atalhos de teclado, uso do software e emprego dos recursos. UML e BPMN, conceitos e aplicabilidade. Redes de Computadores e Web. Conceitos, características, meios de transmissão, conectores, tecnologias, topologias, terminologia, protocolos, Internet - Intranet - Extranet, modalidades e técnicas de acesso, browsers, Internet Explorer - Mozilla Firefox - Google Chrome - Safari, navegação, imagens e formatos, pesquisa, atalhos de teclado, e-mail, WebMail, MSOffice Outlook, Mozilla Thunderbird, significados, uso e emprego dos recursos. Redes Sociais. Proteção e Segurança. Conceitos. Backup. Segurança de equipamentos, de sistemas, de redes e na internet, vírus, antivírus, firewall, cuidados e medidas de proteção. Áudio - Noções de áudio analógico e digital; Ligação, operação e manutenção de equipamentos. Microfones: tipos, posicionamento correto, técnicas de microfonação."
+  },
+  {
+   "codigo": 36,
+   "nome": "Cuidador",
+   "nivel": "medio",
+   "vagas": 8,
+   "vagasTexto": "08 + CR",
+   "salario": "R$ 1.879,96",
+   "carga": "40h semanais (pode ser em plantão 12/36h)",
+   "taxa": "R$ 110,00",
+   "requisitos": [
+    "Diploma ou Certificado de conclusão do Ensino Médio, com disponibilidade para atuar em regime de plantão.",
+    "Vagas: 4 femininas e 4 masculinas."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 14/02/2027, às 14h, com 2h30 de duração. 30 questões de múltipla escolha."
+    }
+   ],
+   "area": "social_juridico",
+   "profissoes": [
+    "educador_social"
+   ],
+   "especificos": "Direitos Humanos - princípios e diretrizes da Educação popular para políticas públicas. Violência doméstica (Lei 11340/2006). Serviço de Abordagem Social: Diretrizes e fundamentos; Política Nacional para a População em Situação de Rua - Decreto nº 7.053 de 23 de dezembro de 2009; Política nacional para inclusão social de população em situação de rua (ações estratégicas). Serviço de Proteção e Atendimento Integral à Família – PAIF. Sistema Único de Assistência Social – SUAS. Plano Nacional de Enfrentamento da Violência Sexual às crianças e adolescentes. Conselho Tutelar: Conceito e Responsabilidades. Sistema de Garantia de Direitos da criança e adolescente. Sistema Único de Saúde – SUS: princípios e diretrizes. ECA – Estatuto da Criança e do Adolescente. Estatuto do Idoso – Lei 10.741/2003. Noções básicas de cuidados com higiene a alimentação."
+  },
+  {
+   "codigo": 38,
+   "nome": "Cuidador Social de Criança e Adolescente",
+   "nivel": "medio",
+   "vagas": 8,
+   "vagasTexto": "08 + CR",
+   "salario": "R$ 1.879,96",
+   "carga": "Plantão, escala 12/36h",
+   "taxa": "R$ 110,00",
+   "requisitos": [
+    "Diploma ou Certificado de conclusão do Ensino Médio, com disponibilidade para atuar em regime de plantão.",
+    "Vagas: 4 masculinas e 4 femininas."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 14/02/2027, às 14h, com 2h30 de duração. 30 questões de múltipla escolha."
+    }
+   ],
+   "area": "social_juridico",
+   "profissoes": [
+    "educador_social"
+   ],
+   "especificos": "Serviço de Abordagem Social: Diretrizes e fundamentos; Política Nacional para a População em Situação de Rua - Decreto nº 7.053 de 23 de dezembro de 2009; Política nacional para inclusão social de população em situação de rua (ações estratégicas). Serviço de Proteção e Atendimento Integral à Família – PAIF. Sistema Único de Assistência Social – SUAS. Plano Nacional de Enfrentamento da Violência Sexual às crianças e adolescentes. Violência doméstica. Direitos Humanos - princípios e diretrizes da Educação popular para políticas públicas. Concepções de Infância: A importância do Brincar. Conselho Tutelar: Conceito e Responsabilidades. Sistema de Garantia de Direitos da criança e adolescente: Eixos estratégicos. Fracasso escolar: Explicações Possíveis. Lei de Diretrizes e Bases da Educação - princípios e diretrizes. Sistema Único de Saúde – SUS. –princípios e diretrizes. ECA – Estatuto da Criança e do Adolescente. Higiene corporal: uniforme e hábitos pessoais. Higiene e organização do ambiente de trabalho. Higiene de utensílios e equipamentos. Higiene dos alimentos em diversas etapas: recebimento, armazenamento, descongelamento, pré-preparo e preparo de alimentos, distribuição. Contaminação de alimentos. Comportamento dentro do ambiente de produção de alimentos. Noções básicas de armazenamento de alimentos e produtos de limpeza. Cuidados no uso de produtos de limpeza. Relação interpessoal e ética profissional. Resolução – RDC nº 216, de 15 de setembro de 2004 – Regulamento Técnico Sobre Boas Práticas para serviços de Alimentação. Saúde e Segurança no Trabalho. Atendimento e qualidade. Uso adequado de EPIs."
+  },
+  {
+   "codigo": 40,
+   "nome": "Instrutor de Panificação",
+   "nivel": "medio",
+   "vagas": 0,
+   "vagasTexto": "CR",
+   "salario": "R$ 2.551,59",
+   "carga": "40h semanais",
+   "taxa": "R$ 110,00",
+   "requisitos": [
+    "Diploma de conclusão do Ensino Médio e comprovada experiência na área de panificação de no mínimo 06 (seis) meses e certificado de curso profissionalizante."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 14/02/2027, às 14h, com 2h30 de duração. 30 questões de múltipla escolha."
+    }
+   ],
+   "area": "servicos_gerais",
+   "profissoes": [
+    "merenda"
+   ],
+   "especificos": "Panificação: Tecnologia de Panificação. Panetone e Massinha. Esfirra e massa de pizza. Massa folhada e Croissant. Pães: de forma (caseiro, de centeio, etc.), pão francês e pão de hambúrguer. Boas Práticas de Fabricação. Higiene: corporal, uniforme e hábitos pessoais. Higiene e organização do ambiente de trabalho. Higiene de utensílios e equipamentos. Higiene dos alimentos em diversas etapas: recebimento, armazenamento, descongelamento, pré- preparo e preparo de alimentos, distribuição. Contaminação de alimentos. Comportamento dentro do ambiente de produção de alimentos. Noções básicas de armazenamento de alimentos e produtos de limpeza. Cuidados no uso de produtos de limpeza. Resolução – RDC nº 216, de 15 de setembro de 2004 – Regulamento Técnico Sobre Boas Práticas para serviços de Alimentação."
+  },
+  {
+   "codigo": 41,
+   "nome": "Técnico em Agropecuária",
+   "nivel": "medio",
+   "vagas": 0,
+   "vagasTexto": "CR",
+   "salario": "R$ 2.551,59",
+   "carga": "40h semanais",
+   "taxa": "R$ 110,00",
+   "requisitos": [
+    "Diploma de conclusão de Curso Técnico em nível de Ensino Médio na área de atuação, registro no respectivo conselho profissional e certidão de regularidade profissional junto ao órgão fiscalizador."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 14/02/2027, às 14h, com 2h30 de duração. 30 questões de múltipla escolha."
+    }
+   ],
+   "area": "administrativo",
+   "profissoes": [
+    "tecnico_agricola"
+   ],
+   "especificos": "Solos: Fertilidade, correção (calagem e gessagem), adubação, compactação e amostragem de solo. Fitotecnia (Culturas e Grandes Culturas): Manejo, plantio, tratos culturais e colheita de culturas anuais (milho, soja, feijão) e perenes (fruticultura, olericultura e silvicultura). Defesa Agropecuária e Sanidade: Controle de pragas, doenças, plantas daninhas (fitossanidade) e uso correto de defensivos agrícolas, além de noções de inspeção animal e vegetal. Zootecnia: Manejo, alimentação, reprodução e sanidade de bovinos (corte e leite), suínos, aves e pequenos ruminantes (ovinos/caprinos). Mecanização Agrícola: Operação, manutenção e regulagem de tratores, implementos e máquinas agrícolas. Construções Rurais e Topografia: Noções básicas de medição de áreas, leitura de plantas, cercas e instalações zootécnicas. Administração e Extensão Rural: Gestão de propriedades rurais, cooperativismo e políticas públicas agrícolas."
+  },
+  {
+   "codigo": 42,
+   "nome": "Técnico de Contabilidade",
+   "nivel": "medio",
+   "vagas": 0,
+   "vagasTexto": "CR",
+   "salario": "R$ 2.551,59",
+   "carga": "40h semanais",
+   "taxa": "R$ 110,00",
+   "requisitos": [
+    "Diploma de conclusão de curso Técnico em nível de Ensino Médio em Contabilidade."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 14/02/2027, às 14h, com 2h30 de duração. 30 questões de múltipla escolha."
+    }
+   ],
+   "area": "administrativo",
+   "profissoes": [
+    "contabilidade"
+   ],
+   "especificos": "Contabilidade Geral: Patrimônio: componentes patrimoniais: ativo, passivo e patrimônio líquido. Fatos contábeis e respectivas variações patrimoniais. Escrituração. Sistema de partidas dobradas. Escrituração de operações típicas. Livros de escrituração: diário e razão. Erros de escrituração e suas correções. Balancete de verificação. Apuração de resultados; controle de estoques e do custo das vendas. Balanço patrimonial: obrigatoriedade e apresentação; conteúdo dos grupos e subgrupos. Classificação das contas; critérios de avaliação do ativo e do passivo; levantamento do balanço de acordo com a Lei 6.404/76 (Lei das Sociedades por Ações). Demonstração do resultado do exercício: estrutura, características e elaboração de acordo com a Lei 6.404/76. Teoria da Contabilidade: Conceito e objetivos da Contabilidade. Usuários e suas necessidades de informação. Os Princípios de Contabilidade (aprovados pelo conselho Federal de Contabilidade, e alterações). Reconhecimento e mensuração de ativos, passivos, receitas e despesas, ganhos e perdas. Patrimônio Líquido e suas teorias. Contabilidade Pública: Normas Brasileiras de Contabilidade Aplicadas ao Setor Público (aprovados pelo Conselho Federal de Contabilidade, e respectivas alterações). Princípios fundamentais de Contabilidade na Perspectiva do Setor Público (aprovados pelo conselho Federal de Contabilidade, e alterações). Íntegra do Manual de Contabilidade Aplicada ao Setor Público – MCASP 11ª Edição, incluindo o Plano de Contas Aplicado ao Setor Público (PCASP), o Ementário da Receita, Tabela de Fonte e Tabela de Função e Subfunção. Íntegra do Manual de Demonstrativos Fiscais – MDF, 15ª edição. Portaria Interministerial STN – Secretaria do Tesouro Nacional e Secretaria de Orçamento e Finanças nº 163/01 e alterações. Portaria nº 42/99, do MOG – Ministério de Orçamento e Gestão, e alterações. A Lei nº 4.320/64 que Estatui Normas Gerais de Direito Financeiro para elaboração e controle dos orçamentos e balanços da União, dos Estados, dos Municípios e do Distrito Federal. A Lei Complementar Federal nº101/00 – LRF – Lei de Responsabilidade Fiscal e alterações."
+  },
+  {
+   "codigo": 43,
+   "nome": "Técnico de Edificações",
+   "nivel": "medio",
+   "vagas": 0,
+   "vagasTexto": "CR",
+   "salario": "R$ 2.551,59",
+   "carga": "40h semanais",
+   "taxa": "R$ 110,00",
+   "requisitos": [
+    "Diploma de conclusão de curso Técnico em nível de Ensino Médio em Edificações e registro no Conselho Profissional."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 14/02/2027, às 14h, com 2h30 de duração. 30 questões de múltipla escolha."
+    }
+   ],
+   "area": "administrativo",
+   "profissoes": [
+    "engenharia_civil",
+    "fiscal_obras"
+   ],
+   "especificos": "Estruturas metálicas. Restauração de Edificações. Computação Gráfica. Desenho de Construção Civil. Projeto Arquitetônico. Instalações domiciliares. Instalações industriais. Concreto armado. Concorrência pública. Terraplanagem e contenção de encostas. Avaliação de obras em risco. Elaboração de esquemas e planos de serviços de obras de engenharia. Quantificações e estimativas de preços sobre materiais e mão-de-obra. Desenhos e esboços técnicos estruturais, com o auxílio de softwares. Especificações e inspeções de materiais. Programas de trabalho e fiscalização de obras. Inspeções técnicas e relatórios técnicos. Conceitos e aplicação dos seguintes atos administrativos: alvará, ata, auto de infração, atestado, aviso, certidão, circular, contrato, decreto, despacho, edital, informação, memorando, ofício, ordem de serviço, parecer, portaria, regulamento, relatório e requerimento. Conhecimento de AutoCad."
+  },
+  {
+   "codigo": 44,
+   "nome": "Técnico de Laboratório",
+   "nivel": "medio",
+   "vagas": 0,
+   "vagasTexto": "CR",
+   "salario": "R$ 2.551,59",
+   "carga": "40h semanais",
+   "taxa": "R$ 110,00",
+   "requisitos": [
+    "Diploma de conclusão de curso Técnico em nível de Ensino Médio em Química."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 14/02/2027, às 14h, com 2h30 de duração. 30 questões de múltipla escolha."
+    }
+   ],
+   "area": "saude_medio",
+   "profissoes": [
+    "farmacia_tecnico"
+   ],
+   "especificos": "1. Noções sobre biossegurança em laboratório clínico. 2. Medidas de proteção anti-infecciosa. 3. Preparo do paciente para exame. 4. Coleta de material e preparo de amostras biológicas. 5. Coleta de material e preparo de secreções vaginal e uretral. 6. Técnicas de coloração. 7.Principais técnicas laboratoriais utilizadas no diagnóstico e monitoramento da AIDS. 8. Principais técnicas laboratoriais utilizadas no diagnóstico de DST. 9. Principais técnicas laboratoriais utilizadas no diagnóstico de SARS-CoV-2. Registro de resultados, interpretação e relatórios."
+  },
+  {
+   "codigo": 45,
+   "nome": "Técnico de Turismo",
+   "nivel": "medio",
+   "vagas": 0,
+   "vagasTexto": "CR",
+   "salario": "R$ 2.551,59",
+   "carga": "40h semanais",
+   "taxa": "R$ 110,00",
+   "requisitos": [
+    "Diploma de conclusão de curso técnico em nível de Ensino Médio na área de atuação."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 14/02/2027, às 14h, com 2h30 de duração. 30 questões de múltipla escolha."
+    }
+   ],
+   "area": "administrativo",
+   "profissoes": [
+    "administrativo"
+   ],
+   "especificos": "Teoria do Turismo: Conceitos básicos, tipologias, classificação de turistas, a cadeia produtiva do turismo e a relação entre turismo, lazer e hospitalidade. Planejamento e Gestão Turística: Regionalização do turismo, elaboração de planos municipais ou estaduais de turismo, inventário de oferta turística e atrativos culturais e naturais. Legislação e Políticas Públicas: Leis gerais do turismo no Brasil, atribuições do Ministério do Turismo, EMBRATUR, conselhos municipais de turismo (COMTUR) e fundos de turismo. Marketing e Promoção de Destinos: Marketing turístico, criação de produtos turísticos, eventos geradores de fluxo turístico e atendimento de excelência ao visitante. Patrimônio Cultural e Natural: Noções de preservação de patrimônios históricos (Iphan) e unidades de conservação ambiental aplicadas ao ecoturismo."
+  },
+  {
+   "codigo": 46,
+   "nome": "Topógrafo",
+   "nivel": "medio",
+   "vagas": 1,
+   "vagasTexto": "01 + CR",
+   "salario": "R$ 2.551,59",
+   "carga": "40h semanais",
+   "taxa": "R$ 110,00",
+   "requisitos": [
+    "Diploma ou Certificado de Conclusão de curso Técnico em nível de Ensino Médio em Agrimensura ou Topografia e comprovante de registro no CREA, com certidão de regularidade profissional junto ao órgão fiscalizador."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 14/02/2027, às 14h, com 2h30 de duração. 30 questões de múltipla escolha."
+    }
+   ],
+   "area": "administrativo",
+   "profissoes": [
+    "engenharia_civil"
+   ],
+   "especificos": "Conceitos Básicos e Divisão da Topografia. Planimetria: Medição de ângulos e distâncias no plano horizontal (cálculo de áreas, coordenadas e perímetro). Altimetria: Medição de desníveis e alturas (nivelamentos geométrico e trigonométrico). Planialtimetria: A junção de planimetria e altimetria com o uso de curvas de nível. 2. Instrumentos e Métodos de Medida. Equipamentos: Uso, calibração e leitura de teodolitos, estações totais, níveis ópticos/digitais e trenas (aço e fibra). Erros de Medição: Identificação e eliminação de erros sistemáticos, acidentais e grosseiros nas leituras angulares e lineares. Orientação: Azimutes, rumos, ângulos internos e externos, e declinação magnética. 3. Normas Técnicas (ABNT) NBR 13133: Execução de levantamento topográfico (padrões de exatidão, classificação e tolerâncias). NBR 14166: Rede cadastral municipal e o sistema geodésico brasileiro (SIRGAS2000). Aplicações no Serviço Público. Loteamentos e Regularização Fundiária: Diretrizes para desmembramentos, remembramentos e confrontações. Locação de Obras: Marcação de ruas, redes de esgoto, água e alinhamentos prediais."
+  },
+  {
+   "codigo": 47,
+   "nome": "Mecânico de Manutenção de Veículos",
+   "nivel": "fundamental",
+   "vagas": 1,
+   "vagasTexto": "01 + CR",
+   "salario": "R$ 2.014,41",
+   "carga": "40h semanais",
+   "taxa": "R$ 90,00",
+   "requisitos": [
+    "Certificado de conclusão do Ensino Fundamental."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 14/02/2027, às 9h, com 2h30 de duração. 20 questões de múltipla escolha."
+    }
+   ],
+   "area": "operacional",
+   "profissoes": [
+    "mecanico"
+   ],
+   "especificos": "1. Utilização de instrumentos de medição, tais como: paquímetro, especímetro, micrômetro, relógio comparador, goniômetro, torquímetro, manômetro, vacuômetro voltímetro, amperímetro e multímetro automotivo. 2. Conhecimentos técnicos sobre lubrificantes utilizados em automóveis e utilitários leves. 3. Manutenção, diagnóstico e correção de defeitos em motores de automóveis e utilitários leves, ciclos Otto e Diesel, seus órgãos periféricos e sistemas de lubrificação e arrefecimento. 4. Manutenção, diagnóstico e correção de defeitos em sistemas de transmissão, suspensão, direção, freios e elétrico de automóveis e utilitários leves. 5. Manutenção, diagnóstico e correção de defeitos de equipamentos e dispositivos eletromecânicos. 6. Manutenção, diagnóstico e correção de defeitos em implementos e acessórios de utilitários e máquinas pesadas."
+  },
+  {
+   "codigo": 48,
+   "nome": "Motorista",
+   "nivel": "fundamental",
+   "vagas": 0,
+   "vagasTexto": "CR",
+   "salario": "R$ 2.014,41",
+   "carga": "40h semanais",
+   "taxa": "R$ 90,00",
+   "requisitos": [
+    "Certificado de conclusão do Ensino Fundamental e Carteira Nacional de Habilitação, categoria “B”."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 14/02/2027, às 9h, com 2h30 de duração. 20 questões de múltipla escolha."
+    }
+   ],
+   "area": "operacional",
+   "profissoes": [
+    "motorista"
+   ],
+   "especificos": "Legislação brasileira de trânsito. Normas gerais de circulação e conduta, penalidades e medidas administrativas. Direção defensiva. Métodos e técnicas de condução segura e direção defensiva de veículos automotores visando a segurança dos passageiros e a prevenção de acidentes de trânsito. Conhecimentos sobre funcionamento, manutenção preventiva, diagnóstico e correção de pequenos defeitos em motores de combustão interna, ciclo Otto (gasolina e álcool), ciclo Diesel e dos sistemas de transmissão, suspensão, freios (hidráulicos e pneumáticos), direção e elétrico de veículos para transporte de passageiros."
+  },
+  {
+   "codigo": 49,
+   "nome": "Motorista de Ônibus",
+   "nivel": "fundamental",
+   "vagas": 0,
+   "vagasTexto": "CR",
+   "salario": "R$ 2.551,59",
+   "carga": "40h semanais",
+   "taxa": "R$ 90,00",
+   "requisitos": [
+    "Certificado de conclusão do Ensino Fundamental e Carteira Nacional de Habilitação, categoria “D”, ser maior de 21 anos e demais exigências previstas no CTB.",
+    "Curso de transporte coletivo de passageiros, de no mínimo 50 horas (ou de transporte escolar, se for a pedido da Secretaria de Educação)."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 14/02/2027, às 9h, com 2h30 de duração. 20 questões de múltipla escolha."
+    }
+   ],
+   "area": "operacional",
+   "profissoes": [
+    "motorista"
+   ],
+   "especificos": "Legislação brasileira de trânsito. Normas gerais de circulação e conduta, penalidades e medidas administrativas. Direção defensiva. Métodos e técnicas de condução segura e direção defensiva de veículos automotores visando a segurança dos passageiros e a prevenção de acidentes de trânsito. Conhecimentos sobre funcionamento, manutenção preventiva, diagnóstico e correção de pequenos defeitos em motores de combustão interna, ciclo Otto (gasolina e álcool), ciclo Diesel e dos sistemas de transmissão, suspensão, freios (hidráulicos e pneumáticos), direção e elétrico de veículos pesados para transporte de passageiros."
+  },
+  {
+   "codigo": 50,
+   "nome": "Motorista de Veículos de Emergência",
+   "nivel": "fundamental",
+   "vagas": 0,
+   "vagasTexto": "CR",
+   "salario": "R$ 2.551,59",
+   "carga": "Plantão, escala 12/36h",
+   "taxa": "R$ 90,00",
+   "requisitos": [
+    "Certificado de conclusão do Ensino Fundamental, ser maior de 21 anos e Carteira Nacional de Habilitação, categoria “E” e demais exigências do CTB.",
+    "Curso para condutores de veículos de emergência, de no mínimo 50 horas."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 14/02/2027, às 9h, com 2h30 de duração. 20 questões de múltipla escolha."
+    }
+   ],
+   "area": "operacional",
+   "profissoes": [
+    "motorista"
+   ],
+   "especificos": "Legislação brasileira de trânsito. Normas gerais de circulação e conduta, penalidades e medidas administrativas. Direção defensiva. Métodos e técnicas de condução segura e direção defensiva de veículos automotores visando a segurança dos passageiros e a prevenção de acidentes de trânsito. Conhecimentos sobre funcionamento, manutenção preventiva, diagnóstico e correção de pequenos defeitos em motores de combustão interna, ciclo Otto (gasolina e álcool), ciclo Diesel e dos sistemas de transmissão, suspensão, freios (hidráulicos e pneumáticos), direção e elétrico de veículos pesados para transporte de passageiros."
+  },
+  {
+   "codigo": 51,
+   "nome": "Motorista de Veículos Pesados",
+   "nivel": "fundamental",
+   "vagas": 0,
+   "vagasTexto": "CR",
+   "salario": "R$ 2.551,59",
+   "carga": "40h semanais",
+   "taxa": "R$ 90,00",
+   "requisitos": [
+    "Certificado de conclusão do Ensino Fundamental, ser maior de 21 anos e Carteira Nacional de Habilitação, categoria “C” ou superior e curso específico compatível com a função a ser desempenhada."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 14/02/2027, às 9h, com 2h30 de duração. 20 questões de múltipla escolha."
+    },
+    {
+     "nome": "Prova prática",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Em 21/02/2027, com caminhão/caçamba. É preciso levar a CNH da categoria exigida."
+    }
+   ],
+   "area": "operacional",
+   "profissoes": [
+    "motorista"
+   ],
+   "especificos": "1. Legislação brasileira de trânsito. 2. Normas gerais de circulação e conduta, penalidades e medidas administrativas. 3. Direção defensiva. 4. Métodos e técnicas de condução segura e direção defensiva de veículos automotores visando a segurança dos passageiros e transeuntes e a prevenção de acidentes de trânsito. 5. Conhecimentos sobre funcionamento, manutenção preventiva, diagnóstico e correção de pequenos defeitos em motores de combustão interna, ciclo Otto (gasolina e álcool), ciclo Diesel e dos sistemas de transmissão, suspensão, freios (hidráulicos e pneumáticos), direção e elétrico de veículos pesados para carga."
+  },
+  {
+   "codigo": 52,
+   "nome": "Carpinteiro",
+   "nivel": "fundamental",
+   "vagas": 1,
+   "vagasTexto": "01 + CR",
+   "salario": "R$ 1.879,96",
+   "carga": "40h semanais",
+   "taxa": "R$ 90,00",
+   "requisitos": [
+    "Séries Iniciais do Ensino Fundamental."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 14/02/2027, às 9h, com 2h30 de duração. 20 questões de múltipla escolha."
+    }
+   ],
+   "area": "operacional",
+   "profissoes": [
+    "pedreiro"
+   ],
+   "especificos": "Tipos de madeira: seleção de madeira; Estrutura dos móveis; Dicas de colagem; Uso adequado de lixa; Manutenção da madeira; Trabalhando com chapas; Acabamento dos móveis; Traçagem; Ferramentas e maquinaria: uso e função; Material utilizado; Prevenção de acidentes - EPIs; Meio ambiente e uso racional dos materiais."
+  },
+  {
+   "codigo": 53,
+   "nome": "Eletricista",
+   "nivel": "fundamental",
+   "vagas": 0,
+   "vagasTexto": "CR",
+   "salario": "R$ 1.879,96",
+   "carga": "40h semanais",
+   "taxa": "R$ 90,00",
+   "requisitos": [
+    "Séries Iniciais do Ensino Fundamental."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 14/02/2027, às 9h, com 2h30 de duração. 20 questões de múltipla escolha."
+    }
+   ],
+   "area": "operacional",
+   "profissoes": [
+    "eletricista"
+   ],
+   "especificos": "Montagens elétricas, manutenção corretiva em instalação elétrica. Confecção de instalações elétricas em prédios públicos. Equipamentos e materiais: conhecimento e finalidades. Noções de Segurança do trabalho: acidentes do trabalho, causas e prevenção. Normas de segurança: conceito e equipamentos - EPIs. Normas de higiene."
+  },
+  {
+   "codigo": 54,
+   "nome": "Marceneiro",
+   "nivel": "fundamental",
+   "vagas": 0,
+   "vagasTexto": "CR",
+   "salario": "R$ 1.879,96",
+   "carga": "40h semanais",
+   "taxa": "R$ 90,00",
+   "requisitos": [
+    "Séries Iniciais do Ensino Fundamental."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 14/02/2027, às 9h, com 2h30 de duração. 20 questões de múltipla escolha."
+    }
+   ],
+   "area": "operacional",
+   "profissoes": [
+    "pedreiro"
+   ],
+   "especificos": "Tipos de madeira: seleção de madeira; Estrutura dos móveis; Dicas de colagem; Uso adequado de lixa; Manutenção da madeira; Trabalhando com chapas; Acabamento dos móveis; Traçagem; Ferramentas e maquinaria: uso e função; Material utilizado; Meio ambiente; Normas de segurança: conceito e equipamentos - EPIs. Normas de higiene."
+  },
+  {
+   "codigo": 55,
+   "nome": "Operador de Máquinas Pesadas",
+   "nivel": "fundamental",
+   "vagas": 4,
+   "vagasTexto": "04 + CR",
+   "salario": "R$ 2.551,59",
+   "carga": "40h semanais",
+   "taxa": "R$ 90,00",
+   "requisitos": [
+    "Séries Iniciais do Ensino Fundamental e, ser maior de 21 anos, Carteira Nacional de Habilitação – CNH, categoria “D” e curso específico compatível com a função a ser desempenhada."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 14/02/2027, às 9h, com 2h30 de duração. 20 questões de múltipla escolha."
+    },
+    {
+     "nome": "Prova prática",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Em 21/02/2027, com retroescavadeira e motoniveladora. É preciso levar a CNH da categoria exigida."
+    }
+   ],
+   "area": "operacional",
+   "profissoes": [
+    "operador_maquinas"
+   ],
+   "especificos": "Conhecimentos sobre operação de máquina pesadas (niveladora, trator de esteira, retroescavadeira e pá carregadeira): precauções e regras de segurança; leitura dos instrumentos do painel, manutenção básica e verificações de rotina, lubrificação e cuidados operacionais; ajustes, regulagens, acoplamento, desacoplamento, limpeza e conservação de implementos. Conhecimentos sobre legislação de trânsito e direção defensiva. Uso adequado de EPIs. Saúde e Segurança no Trabalho."
+  },
+  {
+   "codigo": 56,
+   "nome": "Operador de Máquina de Pintar Asfalto",
+   "nivel": "fundamental",
+   "vagas": 0,
+   "vagasTexto": "CR",
+   "salario": "R$ 1.879,96",
+   "carga": "40h semanais",
+   "taxa": "R$ 90,00",
+   "requisitos": [
+    "Séries Iniciais do Ensino Fundamental."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 14/02/2027, às 9h, com 2h30 de duração. 20 questões de múltipla escolha."
+    }
+   ],
+   "area": "operacional",
+   "profissoes": [
+    "operador_maquinas"
+   ],
+   "especificos": "Conhecimentos sobre operação de máquinas de pintar asfalto: precauções e regras de segurança; leitura dos instrumentos do painel, manutenção básica e verificações de rotina, lubrificação e cuidados operacionais; ajustes, regulagens, acoplamento, desacoplamento, limpeza e conservação de implementos. Conhecimentos sobre legislação de trânsito e direção defensiva. Uso adequado de EPIs. Saúde e Segurança no Trabalho. Conhecimentos sobre diferentes métodos, tintas e equipamentos para pintura de asfalto."
+  },
+  {
+   "codigo": 57,
+   "nome": "Pedreiro",
+   "nivel": "fundamental",
+   "vagas": 0,
+   "vagasTexto": "CR",
+   "salario": "R$ 1.879,96",
+   "carga": "40h semanais",
+   "taxa": "R$ 90,00",
+   "requisitos": [
+    "Séries Iniciais do Ensino Fundamental."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 14/02/2027, às 9h, com 2h30 de duração. 20 questões de múltipla escolha."
+    }
+   ],
+   "area": "operacional",
+   "profissoes": [
+    "pedreiro"
+   ],
+   "especificos": "Conhecimentos das ferramentas; Conhecimentos da Função; Conhecimentos do sistema de metragem linear; Cubicagem; Conhecimentos dos materiais; Concretagem; Preparação de massas; Noções de interpretação de plantas de projetos; preparação do terreno, fundações, assentamento de tijolos e acabamentos em alvenaria. Normas de segurança: conceito e equipamentos - EPIs. Normas de higiene."
+  },
+  {
+   "codigo": 58,
+   "nome": "Pintor",
+   "nivel": "fundamental",
+   "vagas": 0,
+   "vagasTexto": "CR",
+   "salario": "R$ 1.879,96",
+   "carga": "40h semanais",
+   "taxa": "R$ 90,00",
+   "requisitos": [
+    "Séries Iniciais do Ensino Fundamental."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 14/02/2027, às 9h, com 2h30 de duração. 20 questões de múltipla escolha."
+    }
+   ],
+   "area": "operacional",
+   "profissoes": [
+    "pedreiro"
+   ],
+   "especificos": "Preparação de Superfícies. Tintas e vernizes para pintura. Conhecimento sobre o manuseio das tintas. Técnicas de Calefação. Técnicas de raspagens, amassamento e cobertura. Normas de segurança: conceito e equipamentos - EPIs. Normas de higiene."
+  },
+  {
+   "codigo": 59,
+   "nome": "Vigia",
+   "nivel": "fundamental",
+   "vagas": 2,
+   "vagasTexto": "02 + CR",
+   "salario": "R$ 1.879,96",
+   "carga": "40h semanais (pode ser em plantão 12/36h)",
+   "taxa": "R$ 90,00",
+   "requisitos": [
+    "Séries Iniciais do Ensino Fundamental."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 14/02/2027, às 9h, com 2h30 de duração. 20 questões de múltipla escolha."
+    }
+   ],
+   "area": "operacional",
+   "profissoes": [
+    "vigia"
+   ],
+   "especificos": "Vigilância patrimonial preventiva em prédios públicos (escolas, postos de saúde, secretarias). Controle de acesso (identificação, cadastro e liberação de entrada de visitantes e servidores). Prevenção e combate a princípio de incêndios e noções de primeiros socorros. Preenchimento de livro de ocorrências (relatórios de plantão claros, objetivos e verídicos). Relações interpessoais. Telefones de emergência. Atribuições da função."
+  },
+  {
+   "codigo": 60,
+   "nome": "Ajudante de Serviços Gerais (Masculino)",
+   "nivel": "fundamental",
+   "vagas": 3,
+   "vagasTexto": "03 + CR",
+   "salario": "R$ 1.879,96",
+   "carga": "40h semanais",
+   "taxa": "R$ 90,00",
+   "requisitos": [
+    "Alfabetizado (capacidade de leitura e escrita)."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 14/02/2027, às 9h, com 2h30 de duração. 20 questões de múltipla escolha."
+    }
+   ],
+   "area": "servicos_gerais",
+   "profissoes": [
+    "servicos_gerais"
+   ],
+   "especificos": "Organização do local de trabalho. Atividades específicas teóricas inerentes à função. Carregamento e descarregamento de mercadorias de veículos em geral. Serviços de capina em geral. Limpeza de vias públicas e praças municipais. Tarefas de construção. Instrumentos agrícolas. Aplicação de inseticidas e fungicidas. Lavagem de máquinas e veículos. Coleta de lixo e tipos de recipientes. Higiene pessoal e com todo o material mantido sobre a sua responsabilidade. Conhecimentos gerais em ferramentaria. Materiais de construção. Limpeza de ambientes e equipamentos. Jardinagem. Uso adequado de EPIs. Saúde e Segurança no Trabalho."
+  },
+  {
+   "codigo": 61,
+   "nome": "Artesão",
+   "nivel": "fundamental",
+   "vagas": 0,
+   "vagasTexto": "CR",
+   "salario": "R$ 1.879,96",
+   "carga": "40h semanais",
+   "taxa": "R$ 90,00",
+   "requisitos": [
+    "Alfabetizado, com experiência comprovada de pelo menos 01 (um) ano e possuir cursos totalizando no mínimo 100 horas/aula, na área de artesanato."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 14/02/2027, às 9h, com 2h30 de duração. 20 questões de múltipla escolha."
+    }
+   ],
+   "area": "educacao",
+   "profissoes": [
+    "professor"
+   ],
+   "especificos": "Tipos de materiais para artesanato; Artesanato regional brasileiro; Materiais recicláveis para artesanato; Legislação Municipal para exposição de Artesanato; Materiais Tóxicos; Soma e subtração de cores; Tipos de tintas para diferentes fins artesanais; Manipulação e diferenciação de ferramentas básicas para artesanato. Economia Criativa. Arte e Cidadania. Arte e sustentabilidade. Relacionamento interpessoal."
+  },
+  {
+   "codigo": 62,
+   "nome": "Auxiliar de Serviços Gerais",
+   "nivel": "fundamental",
+   "vagas": 0,
+   "vagasTexto": "CR",
+   "salario": "R$ 1.879,96",
+   "carga": "40h semanais",
+   "taxa": "R$ 90,00",
+   "requisitos": [
+    "Alfabetizado (capacidade de leitura e escrita).",
+    "Cadastro de reserva separado para feminino, masculino e as localidades Rancho de Tábuas/Macacos, Índios/Lambedor/Pedras Brancas, Cajuru/Coxilha Rica, Fazenda do Baú, Fazenda São Sebastião e Salto Caveiras."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 14/02/2027, às 9h, com 2h30 de duração. 20 questões de múltipla escolha."
+    }
+   ],
+   "area": "servicos_gerais",
+   "profissoes": [
+    "servicos_gerais"
+   ],
+   "especificos": "Conhecimentos gerais em zeladoria. Limpeza de ambientes e equipamentos. Jardinagem. Pequenos reparos de hidráulica, elétrica e alvenaria. Materiais de limpeza. Equipamento de proteção individual. Relação interpessoal e ética profissional."
+  },
+  {
+   "codigo": 70,
+   "nome": "Calceteiro",
+   "nivel": "fundamental",
+   "vagas": 1,
+   "vagasTexto": "01 + CR",
+   "salario": "R$ 1.879,96",
+   "carga": "40h semanais",
+   "taxa": "R$ 90,00",
+   "requisitos": [
+    "Alfabetizado (capacidade de leitura e escrita)."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 14/02/2027, às 9h, com 2h30 de duração. 20 questões de múltipla escolha."
+    }
+   ],
+   "area": "operacional",
+   "profissoes": [
+    "pedreiro"
+   ],
+   "especificos": "Conhecimentos gerais das atividades relacionadas à função, noções e normas de segurança do trabalho, higiene e comportamento. Prevenção de riscos no ambiente de trabalho; medidas de proteção individual, Condições sanitárias e de conforto nos locais de trabalho, coleta e armazenamento do lixo. Conhecimentos gerais de uso e manuseio de instrumentos/ferramentas de trabalho. Preparo e materiais utilizados. Calçadas - Características - Técnicas utilizadas - técnicas de assentamento de pedra – restauração, nivelamento. Noções básicas de perímetro de figuras geométricas."
+  },
+  {
+   "codigo": 71,
+   "nome": "Cozinheiro",
+   "nivel": "fundamental",
+   "vagas": 0,
+   "vagasTexto": "CR",
+   "salario": "R$ 1.879,96",
+   "carga": "40h semanais (pode ser em plantão 12/36h)",
+   "taxa": "R$ 90,00",
+   "requisitos": [
+    "Alfabetizado (capacidade de leitura e escrita).",
+    "Cadastro de reserva separado para a sede e as localidades Rancho de Tábuas/Macacos, Índios/Lambedor/Pedras Brancas, Cajuru/Coxilha Rica e Salto Caveiras."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 14/02/2027, às 9h, com 2h30 de duração. 20 questões de múltipla escolha."
+    }
+   ],
+   "area": "servicos_gerais",
+   "profissoes": [
+    "merenda"
+   ],
+   "especificos": "Higiene corporal: uniforme e hábitos pessoais. Higiene e organização do ambiente de trabalho. Higiene de utensílios e equipamentos. Higiene dos alimentos em diversas etapas: recebimento, armazenamento, descongelamento, pré- preparo e preparo de alimentos, distribuição. Contaminação de alimentos. Comportamento dentro do ambiente de produção de alimentos. Noções básicas de armazenamento de alimentos e produtos de limpeza. Cuidados no uso de produtos de limpeza. Relação interpessoal e ética profissional. Resolução – RDC nº 216, de 15 de setembro de 2004 – Regulamento Técnico Sobre Boas Práticas para serviços de Alimentação. Saúde e Segurança no Trabalho. Atendimento e qualidade. Uso adequado de EPIs."
+  },
+  {
+   "codigo": 76,
+   "nome": "Operador de Máquinas Leves",
+   "nivel": "fundamental",
+   "vagas": 0,
+   "vagasTexto": "CR",
+   "salario": "R$ 1.879,96",
+   "carga": "40h semanais",
+   "taxa": "R$ 90,00",
+   "requisitos": [
+    "Alfabetizado (capacidade de leitura e escrita)."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 14/02/2027, às 9h, com 2h30 de duração. 20 questões de múltipla escolha."
+    }
+   ],
+   "area": "operacional",
+   "profissoes": [
+    "operador_maquinas"
+   ],
+   "especificos": "Conhecimentos sobre operação de roçadeiras elétricas e motosserras: precauções e regras de segurança; manutenção básica e verificações de rotina, lubrificação e cuidados operacionais; ajustes, regulagens, acoplamento, desacoplamento, limpeza e conservação de implementos. Uso adequado de EPIs. Saúde e Segurança no Trabalho."
+  },
+  {
+   "codigo": 77,
+   "nome": "Padeiro",
+   "nivel": "fundamental",
+   "vagas": 0,
+   "vagasTexto": "CR",
+   "salario": "R$ 1.879,96",
+   "carga": "40h semanais",
+   "taxa": "R$ 90,00",
+   "requisitos": [
+    "Alfabetizado com experiência comprovada de, pelo menos, 01 (um) ano."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 14/02/2027, às 9h, com 2h30 de duração. 20 questões de múltipla escolha."
+    }
+   ],
+   "area": "servicos_gerais",
+   "profissoes": [
+    "merenda"
+   ],
+   "especificos": "Panificação: Tecnologia de Panificação. Panetone e Massinha. Esfirra e massa de pizza. Massa folhada e Croissant. Pães: de forma (caseiro, de centeio, etc.), pão francês e pão de hambúrguer. Boas Práticas de Fabricação. Higiene: corporal, uniforme e hábitos pessoais. Higiene e organização do ambiente de trabalho. Higiene de utensílios e equipamentos. Higiene dos alimentos em diversas etapas: recebimento, armazenamento, descongelamento, pré- preparo e preparo de alimentos, distribuição. Contaminação de alimentos. Comportamento dentro do ambiente de produção de alimentos. Noções básicas de armazenamento de alimentos e produtos de limpeza. Cuidados no uso de produtos de limpeza. Resolução – RDC nº 216, de 15 de setembro de 2004 – Regulamento Técnico Sobre Boas Práticas para serviços de Alimentação."
+  }
+ ],
+ "comuns": {
+  "superior": {
+   "Conhecimentos Gerais": "Constitucional: Dos Princípios Fundamentais. Do Direito e das Garantias Fundamentais. Da organização do Estado (Títulos I, II e III). Administração Pública: Princípios. Lei Federal que regula o acesso à informações de órgãos públicos - Lei 12.527/2011; Lei da Improbidade Administrativa - Lei Federal 8.429/1992. Lei Orgânica do Município de Lages. Estatuto dos Servidores Públicos Municipais de Lages. Informática Básica: Sistema Operacional Windows 10, Microsoft Word 2016, Microsoft Excel 2016, Microsoft PowerPoint 2016, Conceitos, serviços e tecnologias relacionados a internet e a correio eletrônico, noções de hardware e de software para o ambiente de microinformática. Raciocínio Lógico: Operações com números inteiros e racionais (na forma decimal e fracionária). Porcentagem. Regra de três simples e composta. Razão e proporção. Sistema métrico: medidas de tempo, massa, comprimento, superfície, volume e capacidade. Interpretação de gráficos e tabelas. Média aritmética simples e ponderada. Matemática financeira: juros simples e compostos. Análise Combinatória e probabilidade. Operação e problemas envolvendo conjuntos. Resolução de situações-problema.",
+   "Português": "Interpretação, compreensão e inferência de informações e sentidos construídos nos textos verbais e não verbais. Recursos linguísticos empregados e características do texto. Tipos e gêneros textuais. Sentido e emprego de palavras e expressões relacionadas ao contexto. Significação das palavras. Elementos de coesão e coerência. Identificação de ideias expressas no texto e do ponto de vista do autor. Funções da linguagem. Figuras de linguagem. Conhecimentos linguísticos de acordo com a gramática normativa da língua portuguesa: reconhecimento, emprego e sentidos das classes gramaticais; processos de formação de palavras; sentidos atribuídos às palavras pelo acréscimo de prefixos e sufixos; mecanismos de flexão dos nomes e verbos; emprego e colocação dos pronomes átonos; termos sintáticos da oração; concordância nominal e verbal; transitividade e regência dos nomes e verbos; uso do acento grave (crase); emprego dos sinais de pontuação; acentuação gráfica; uso dos porquês; ortografia."
+  },
+  "medio": {
+   "Conhecimentos Gerais": "Constitucional: Dos Princípios Fundamentais. Do Direito e das Garantias Fundamentais. Da organização do Estado (Títulos I, II e III). Administração Pública: Princípios. Lei Federal que regula o acesso à informações de órgãos públicos - Lei 12.527/2011; Lei da Improbidade Administrativa - Lei Federal 8.429/1992. Lei Orgânica do Município de Lages. Estatuto dos Servidores Públicos Municipais de Lages. Informática Básica: Sistema Operacional Windows 10, Microsoft Word 2016, Microsoft Excel 2016, Microsoft PowerPoint 2016, Conceitos, serviços e tecnologias relacionados a internet e a correio eletrônico, noções de hardware e de software para o ambiente de microinformática. Raciocínio Lógico: Operações com números inteiros e racionais (na forma decimal e fracionária). Porcentagem. Regra de três simples e composta. Razão e proporção. Sistema métrico: medidas de tempo, massa, comprimento, superfície, volume e capacidade. Interpretação de gráficos e tabelas. Média aritmética simples e ponderada. Matemática financeira: juros simples e compostos. Análise Combinatória e probabilidade. Operação e problemas envolvendo conjuntos. Resolução de situações-problema.",
+   "Português": "Interpretação, compreensão e inferência de informações e sentidos construídos nos textos verbais e não verbais. Recursos linguísticos empregados e características do texto. Tipos e gêneros textuais. Sentido e emprego de palavras e expressões relacionadas ao contexto. Significação das palavras. Elementos de coesão e coerência. Identificação de ideias expressas no texto e do ponto de vista do autor. Funções da linguagem. Figuras de linguagem. Conhecimentos linguísticos de acordo com a gramática normativa da língua portuguesa: reconhecimento, emprego e sentidos das classes gramaticais; processos de formação de palavras; sentidos atribuídos às palavras pelo acréscimo de prefixos e sufixos; mecanismos de flexão dos nomes e verbos; emprego e colocação dos pronomes átonos; termos sintáticos da oração; concordância nominal e verbal; transitividade e regência dos nomes e verbos; uso do acento grave (crase); emprego dos sinais de pontuação; acentuação gráfica; uso dos porquês; ortografia."
+  },
+  "fundamental": {
+   "Português": "Compreensão e interpretação de textos; Verbos; Substantivos; Pronomes; Adjetivos; Singular e plural; Sujeitos da oração; Sinônimos e antônimos; Acentuação. Ortografia. Concordância verbal e nominal; Sentido e emprego dos vocábulos nos textos; Tempos e modos verbais.",
+   "Matemática": "Adição, subtração, multiplicação e divisão de números naturais e números racionais na forma decimal. Noções de porcentagem. Sistema métrico: medidas de tempo, massa, comprimento, área, volume e capacidade. Resolução de situações-problema."
+  }
+ }
+}

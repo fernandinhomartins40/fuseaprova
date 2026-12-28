@@ -150,3 +150,10 @@ A licença continua a do arquivo de origem (tabelas acima). As versões de baixa
 | sao-miguel-arcanjo-sp.png | São Miguel Arcanjo-SP | Wikimedia Commons, "Brasão sma.JPG" (Toninhosma), fundo retirado | Domínio público |
 | santana-de-parnaiba-sp.png | Santana de Parnaíba-SP | Wikimedia Commons, "Santana Parnaíba.PNG" (Domaleixo), fundo retirado | CC BY-SA 3.0 |
 | parintins-am.png | Parintins-AM | Wikimedia Commons, "Brasão de Parintins, AM.png" (Teodomiro Sicsu Júnior) | Domínio público |
+| custodia-pe.png | Custódia-PE | Wikipédia em português, "Brasão de Custódia, PE.jpg" (Município de Custódia), fundo retirado e ampliado | Símbolo oficial do município (a Wikipédia marca como conteúdo restrito) |
+| capela-do-alto-sp.png | Capela do Alto-SP | Wikimedia Commons, "Brasão de Capela do Alto.jpg" (Prefeitura Municipal de Capela do Alto), fundo retirado e ampliado | Domínio público |
+| aracati-ce.png | Aracati-CE | Wikimedia Commons, "Brasâo da cidade de Aracati - SVG.svg" (Liel Kaiser), convertido para PNG | CC BY 4.0 |
+| jaquirana-rs.png | Jaquirana-RS | Cabeçalho do edital oficial do concurso, fundo retirado e ampliado | Símbolo oficial do município |
+| lages-sc.png | Lages-SC | Wikimedia Commons, "Brasão de Lages.png" (Ght sulista) | CC0 |
+| franca-sp.png | Franca-SP | Wikimedia Commons, "Brasão de Franca.gif" (Thiagoleal1993), fundo retirado e ampliado | CC BY-SA 4.0 |
+| sorocaba-sp.png | Sorocaba-SP | Wikimedia Commons, "BrasaoSorocaba.svg" (Prefeitura de Sorocaba), convertido para PNG | Domínio público |
