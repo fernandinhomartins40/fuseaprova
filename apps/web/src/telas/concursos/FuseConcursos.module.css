@@ -1,0 +1,96 @@
+/* D104: página do perfil Fuse Concursos. As cores são as da logo dele, não as do Fuse Aprova. */
+.tela {
+  --fc-marinho: #020b2b;
+  --fc-azul: #0638bf;
+  max-width: 560px;
+  margin: 0 auto;
+  min-height: 100dvh;
+  padding: calc(24px + env(safe-area-inset-top)) 20px 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  color: var(--fc-marinho);
+}
+.logo {
+  width: 220px;
+  height: auto;
+  align-self: center;
+}
+.titulo {
+  color: inherit;
+  font-size: 28px;
+  font-weight: 800;
+  line-height: 1.15;
+  text-align: center;
+  text-wrap: balance;
+}
+.sub {
+  text-align: center;
+  font-weight: 600;
+}
+.filtro {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: 800;
+}
+.filtro select {
+  flex: 1;
+  min-height: 48px;
+  padding: 0 12px;
+  border: 1.5px solid #b9c6e6;
+  border-radius: 12px;
+  background: #fff;
+  color: inherit;
+  font: inherit;
+}
+.lista {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 12px;
+}
+.cartao {
+  display: block;
+  padding: 16px;
+  border: 1.5px solid #d3dcf2;
+  border-radius: 16px;
+  background: #fff;
+  color: inherit;
+  text-decoration: none;
+}
+.cartao:hover,
+.cartao:focus-visible {
+  border-color: var(--fc-azul);
+}
+.prazo {
+  font-size: 14px;
+  font-weight: 800;
+  color: var(--fc-azul);
+}
+.nome {
+  margin: 4px 0;
+  color: inherit;
+  font-size: 19px;
+  font-weight: 800;
+  line-height: 1.25;
+}
+.fatos {
+  font-size: 15px;
+  font-weight: 600;
+}
+.ver {
+  display: inline-block;
+  margin-top: 10px;
+  font-size: 15px;
+  font-weight: 800;
+  color: var(--fc-azul);
+  text-decoration: underline;
+}
+.legal {
+  margin-top: auto;
+  padding-top: 10px;
+  font-size: 13px;
+  text-align: center;
+}

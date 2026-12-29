@@ -1046,3 +1046,9 @@ R$ 197 até a data da tabela e R$ 297 depois (D85). Palmital conferido igual ant
 - Vale só para aluno. Conta da equipe continua pelo link de senha (S-11). Pede motivo e reconfirmação e fica na auditoria, sem a senha.
 - Definir a senha encerra as sessões, invalida os links pendentes e zera o limite de tentativas de login daquele e-mail. Trocar o e-mail também invalida os links já enviados ao endereço antigo.
 - Fica fora do conector de IA (MCP).
+
+## D104: página do perfil Fuse Concursos (29/12/2026, pedido do dono)
+
+- O Fuse Concursos é um perfil de notícias de concursos no Instagram e no Facebook. A página dele é `/fuseconcursos`, só no site, porque `/concursos` já é a vitrine do Fuse Aprova.
+- Lista só os concursos com inscrição aberta hoje, pelo prazo que acaba antes, com filtro por estado. Usa os dados de `/publico/concursos`.
+- O rodapé diz às claras que o perfil é da equipe do Fuse Aprova.

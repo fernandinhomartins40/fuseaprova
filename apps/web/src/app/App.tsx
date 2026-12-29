@@ -30,6 +30,7 @@ const DescubraConcurso = lazy(() => import('../telas/concursos/DescubraConcurso'
 // D77: vitrine dos concursos, só no site (o app nativo não vende, D20).
 const Vitrine = EH_APP ? Vazio : lazy(() => import('../telas/concursos/Vitrine'));
 const ConcursoPublico = EH_APP ? Vazio : lazy(() => import('../telas/concursos/ConcursoPublico'));
+const FuseConcursos = EH_APP ? Vazio : lazy(() => import('../telas/concursos/FuseConcursos'));
 const Onboarding = lazy(() => import('../telas/Onboarding'));
 const Aprender = lazy(() => import('../telas/Aprender'));
 const SobreConcurso = lazy(() => import('../telas/SobreConcurso'));
@@ -114,6 +115,7 @@ function Redirecionador() {
             '/excluir-conta',
             '/apostilas',
             '/descubra-seu-cargo',
+            '/fuseconcursos',
           ].includes(local.pathname) ||
           local.pathname.startsWith('/concursos')
         )
@@ -193,6 +195,7 @@ export function Rotas() {
           <>
             <Route path="/concursos" element={<Vitrine />} />
             <Route path="/concursos/:slug" element={<ConcursoPublico />} />
+            <Route path="/fuseconcursos" element={<FuseConcursos />} />
           </>
         ) : null}
         {/* D51: campanha de dezembro (bio, grupo de estudos, sorteio), sem login e fora do app nativo. */}
