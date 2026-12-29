@@ -35,6 +35,8 @@ https://business.facebook.com/latest/settings/events_dataset_and_pixel?business_
 3. Categoria: é opcional, deixar em branco. O site também é opcional.
 4. **Criar**. Na sequência a Meta oferece conectar a conta de anúncios: marcar **1674784337323723** e confirmar.
 5. Se falar em instalar código manualmente, fechar no X.
+6. Abrir o pixel → aba **Ativos conectados** (a última, ao lado de Pessoas e Parceiros) e conferir se a conta **1674784337323723** está lá. Se não estiver, conectar. Sem isso o pixel não aparece no painel.
+7. Aba **Pessoas** → **Atribuir pessoas** → **zapfuse** com acesso total.
 
 ## O que o Claude faz
 1. `atualizar_contas_redes` e `ver_pagina`: conferir a Página e o Instagram.
@@ -71,7 +73,7 @@ Só passar para a próxima com tudo marcado (regra do dono, 28/12/2026):
 | Só pôr o Instagram no portfólio, sem ligar à Página (MercadoFlow) | A conta não apareceu no painel | Conta profissional (passo 1) e ligação à Página (passo 3) são obrigatórias |
 | Conectar a conta de anúncios depois, em "Ativos conectados" | Não foi preciso | A própria criação do pixel oferece |
 
-**Ainda não testado:** os pixels do Bora Marca e da Apostila Certa não receberam evento. Se o envio falhar por permissão, atribuir o pixel ao zapfuse (passo 5, em Conjuntos de dados).
+**Ainda não testado:** nenhum pixel além do Fuse Aprova recebeu evento real. Em 29/12 o dono atribuiu o zapfuse, com acesso total, aos pixels.
 
 ## Situação
 | Startup | Página e Instagram | Pixel | Envio de cadastros e vendas |
@@ -81,6 +83,6 @@ Só passar para a próxima com tudo marcado (regra do dono, 28/12/2026):
 | Digiurban | Página completa (28/12); @digiurbanapp ligado, falta nome, foto, bio e link do Instagram | 1216956111009136 | no ar em 28/12 (só o pedido de demonstração), falta o primeiro evento |
 | Apostila Certa | ok | 3758120261009599 | ligado em 28/12, falta o primeiro evento |
 | MercadoFlow | Página "Mercado Flow" completa e @mercadoflow.app no painel (29/12); conferir bio e link do Instagram | 1812547436481590 | publicado em 29/12 (cadastro pelo site e primeiro pagamento), falta o primeiro evento |
-| Rapidinho Entrega | Página completa e @rapidinho.entrega no painel (29/12); conferir foto, bio e link do Instagram | criado, mas ainda não aparece na conta de anúncios | política e envio prontos (só lojista que veio de anúncio), publicação em andamento |
+| Rapidinho Entrega | Página completa e @rapidinho.entrega no painel (29/12); conferir foto, bio e link do Instagram | 1659173095419814 | no ar em 29/12 (só lojista que veio de anúncio: cadastro e primeira mensalidade), falta o primeiro evento |
 
 **Antes de ligar o envio de um produto:** ler a política de privacidade dele. Se ela disser que não usa dados para publicidade (Bora Marca e Digiurban diziam), a política muda junto com o envio, e contas antigas e apps ficam de fora.
