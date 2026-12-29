@@ -78,7 +78,7 @@ Só passar para a próxima com tudo marcado (regra do dono, 28/12/2026):
 | Bora Marca | Página completa; a API não mostra bio nem link do Instagram (conferir) | 1680187407176461 | enviado em 28/12 (só contas criadas pelo site), falta o primeiro evento |
 | Digiurban | Página completa (28/12); @digiurbanapp ligado, falta nome, foto, bio e link do Instagram | 1216956111009136 | no ar em 28/12 (só o pedido de demonstração), falta o primeiro evento |
 | Apostila Certa | ok | 3758120261009599 | ligado em 28/12, falta o primeiro evento |
-| MercadoFlow | falta | falta | falta |
+| MercadoFlow | Página "Mercado Flow" completa (29/12); falta o Instagram | 1812547436481590 | publicado em 29/12 (cadastro pelo site e primeiro pagamento), falta o primeiro evento |
 | Rapidinho Entrega | falta | falta | falta |
 
 **Antes de ligar o envio de um produto:** ler a política de privacidade dele. Se ela disser que não usa dados para publicidade (Bora Marca e Digiurban diziam), a política muda junto com o envio, e contas antigas e apps ficam de fora.
