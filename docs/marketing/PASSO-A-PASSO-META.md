@@ -67,6 +67,7 @@ Só passar para a próxima com tudo marcado (regra do dono, 28/12/2026):
 | Criar o pixel pelo Gerenciador de Eventos | Várias telas de instalação e o pixel não foi criado | Criar em Configurações |
 | Ligar o Instagram pelo link do Facebook | O dono não conseguiu | Usar o aplicativo |
 | Atribuir o Instagram ao zapfuse | Não foi preciso | Só a Página |
+| Criar a Página e o pixel e parar aí (Rapidinho) | Nenhum dos dois apareceu no painel | Existir no portfólio não basta: atribuir a Página ao zapfuse (passo 5) e conectar o pixel à conta 1674784337323723 (passo 6) |
 | Só pôr o Instagram no portfólio, sem ligar à Página (MercadoFlow) | A conta não apareceu no painel | Conta profissional (passo 1) e ligação à Página (passo 3) são obrigatórias |
 | Conectar a conta de anúncios depois, em "Ativos conectados" | Não foi preciso | A própria criação do pixel oferece |
 
@@ -80,6 +81,6 @@ Só passar para a próxima com tudo marcado (regra do dono, 28/12/2026):
 | Digiurban | Página completa (28/12); @digiurbanapp ligado, falta nome, foto, bio e link do Instagram | 1216956111009136 | no ar em 28/12 (só o pedido de demonstração), falta o primeiro evento |
 | Apostila Certa | ok | 3758120261009599 | ligado em 28/12, falta o primeiro evento |
 | MercadoFlow | Página "Mercado Flow" completa e @mercadoflow.app no painel (29/12); conferir bio e link do Instagram | 1812547436481590 | publicado em 29/12 (cadastro pelo site e primeiro pagamento), falta o primeiro evento |
-| Rapidinho Entrega | falta | falta | falta |
+| Rapidinho Entrega | Página completa e @rapidinho.entrega no painel (29/12); conferir foto, bio e link do Instagram | criado, mas ainda não aparece na conta de anúncios | política e envio prontos (só lojista que veio de anúncio), publicação em andamento |
 
 **Antes de ligar o envio de um produto:** ler a política de privacidade dele. Se ela disser que não usa dados para publicidade (Bora Marca e Digiurban diziam), a política muda junto com o envio, e contas antigas e apps ficam de fora.
