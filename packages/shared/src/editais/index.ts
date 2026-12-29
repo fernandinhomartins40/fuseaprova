@@ -133,6 +133,7 @@ import { PACOTE_SOROCABA_2026 } from './sorocaba2026/pacote.js';
 import { PACOTE_SAO_JOSE_DO_DIVINO_2026 } from './saoJoseDoDivino2026/pacote.js';
 import { PACOTE_NOVA_PONTE_2026 } from './novaPonte2026/pacote.js';
 import { PACOTE_SANTA_BARBARA_DO_TUGURIO_2026 } from './santaBarbaraDoTugurio2026/pacote.js';
+import { PACOTE_CAMARA_PETROLINA_2026 } from './camaraPetrolina2026/pacote.js';
 
 export * from './biblioteca.js';
 export * from './pacote.js';
@@ -268,6 +269,7 @@ export const EDITAIS: readonly PacoteEdital[] = [
   PACOTE_SAO_JOSE_DO_DIVINO_2026,
   PACOTE_NOVA_PONTE_2026,
   PACOTE_SANTA_BARBARA_DO_TUGURIO_2026,
+  PACOTE_CAMARA_PETROLINA_2026,
 ].map(comBiblioteca);
 
 /** Pacote do concurso pelo `concursos.slug` (null = concurso ainda sem pacote). */

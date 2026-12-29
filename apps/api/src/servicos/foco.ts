@@ -58,12 +58,12 @@ export const MIN_QUESTOES_TEMA_EDITAL = 3;
 /** Sem isto de questões no foco, ele não vale e fica a área inteira (temas: só cargo sem edital). */
 export const MIN_TEMAS_FOCO = 3;
 export const MIN_QUESTOES_FOCO = 20;
-/** D103: com este tanto de questões da profissão, a trilha tem foco mesmo com um ou dois temas. */
+/** D105: com este tanto de questões da profissão, a trilha tem foco mesmo com um ou dois temas. */
 export const MIN_QUESTOES_FOCO_POUCOS_TEMAS = 200;
 
 /** Há questões e temas para a trilha ter foco? Com o edital, um tema da lista já basta. */
 export function focoVale(temas: number, questoes: number, comEdital: boolean): boolean {
-  // D103: sem a lista, um ou dois temas bastam se somam questões de sobra (Motorista: CTB e direção).
+  // D105: sem a lista, um ou dois temas bastam se somam questões de sobra (Motorista: CTB e direção).
   const poucosTemas = comEdital || questoes >= MIN_QUESTOES_FOCO_POUCOS_TEMAS;
   return temas >= (poucosTemas ? 1 : MIN_TEMAS_FOCO) && questoes >= MIN_QUESTOES_FOCO;
 }

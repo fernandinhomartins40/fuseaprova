@@ -407,6 +407,7 @@ export const CONCURSOS_COM_BIBLIOTECA: ReadonlySet<string> = new Set([
   'sao-jose-do-divino-mg-2026',
   'nova-ponte-mg-2026',
   'santa-barbara-do-tugurio-mg-2026',
+  'camara-petrolina-pe-2026',
 ]);
 
 /** O pacote com os assuntos da biblioteca das profissões dos seus cargos (a regra do pacote vence). */

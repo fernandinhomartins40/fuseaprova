@@ -1,0 +1,444 @@
+{
+ "slug": "camara-petrolina-pe-2026",
+ "pasta": "camaraPetrolina2026",
+ "constante": "CAMARA_PETROLINA",
+ "municipio": "Petrolina",
+ "uf": "PE",
+ "ano": 2026,
+ "camara": true,
+ "banca": "Idecan",
+ "dataProva": "2027-02-28",
+ "cadastroReserva": true,
+ "orgao": "Câmara Municipal de Petrolina",
+ "numero": "Edital nº 01/2026",
+ "publicacao": "2026-11-06",
+ "regime": "Estatutário (Lei Municipal nº 301/1991).",
+ "validade": "2 anos a partir da homologação, prorrogável uma vez por igual período.",
+ "links": [
+  {
+   "titulo": "Página do concurso no Idecan",
+   "url": "https://www.idecan.org.br/"
+  },
+  {
+   "titulo": "Edital nº 01/2026",
+   "url": "https://petrolina.pe.leg.br/wp-content/uploads/2026/11/EDITAL_CAM_MUNICIPAL_DE_PETROLINA_V4_05.11.2026_CONSOLIDADA.pdf"
+  },
+  {
+   "titulo": "Edital nº 02 (retificação)",
+   "url": "https://petrolina.pe.leg.br/wp-content/uploads/2026/12/Edital-002-Retificacao-Concurso.pdf"
+  }
+ ],
+ "cronograma": [
+  {
+   "inicio": "2026-11-06",
+   "texto": "Publicação do edital"
+  },
+  {
+   "inicio": "2026-11-06",
+   "fim": "2026-12-05",
+   "texto": "Primeiro período de inscrições"
+  },
+  {
+   "inicio": "2026-12-08",
+   "fim": "2027-01-11",
+   "texto": "Inscrições reabertas"
+  },
+  {
+   "inicio": "2027-01-12",
+   "texto": "Último dia para gerar e pagar a taxa"
+  },
+  {
+   "inicio": "2027-01-18",
+   "texto": "Resultado preliminar das inscrições"
+  },
+  {
+   "inicio": "2027-02-05",
+   "texto": "Resultado definitivo das inscrições"
+  },
+  {
+   "inicio": "2027-02-19",
+   "texto": "Locais de prova"
+  },
+  {
+   "inicio": "2027-02-28",
+   "texto": "Provas objetivas (domingo)"
+  },
+  {
+   "inicio": "2027-03-01",
+   "texto": "Gabaritos preliminares"
+  },
+  {
+   "inicio": "2027-03-02",
+   "fim": "2027-03-03",
+   "texto": "Recursos contra os gabaritos"
+  },
+  {
+   "inicio": "2027-04-06",
+   "texto": "Gabaritos definitivos e resultado preliminar"
+  },
+  {
+   "inicio": "2027-04-26",
+   "texto": "Resultado definitivo da prova objetiva"
+  },
+  {
+   "inicio": "2027-04-28",
+   "fim": "2027-04-30",
+   "texto": "Envio dos títulos"
+  },
+  {
+   "inicio": "2027-05-31",
+   "texto": "Resultado definitivo dos títulos"
+  },
+  {
+   "inicio": "2027-06-25",
+   "texto": "Resultado final do concurso"
+  }
+ ],
+ "inscricoes": {
+  "inicio": "2026-11-06",
+  "fim": "2027-01-11"
+ },
+ "provas": [
+  {
+   "nivel": "superior",
+   "materias": [
+    {
+     "nome": "Língua Portuguesa",
+     "questoes": 10,
+     "valor": 1,
+     "total": 10
+    },
+    {
+     "nome": "Noções de Informática",
+     "questoes": 5,
+     "valor": 1,
+     "total": 5
+    },
+    {
+     "nome": "Legislação e Ética no Serviço Público",
+     "questoes": 5,
+     "valor": 1,
+     "total": 5
+    },
+    {
+     "nome": "Conhecimentos Específicos",
+     "questoes": 20,
+     "valor": 2,
+     "total": 40
+    }
+   ]
+  },
+  {
+   "nivel": "medio",
+   "materias": [
+    {
+     "nome": "Língua Portuguesa",
+     "questoes": 10,
+     "valor": 1,
+     "total": 10
+    },
+    {
+     "nome": "Raciocínio Lógico-Matemático",
+     "questoes": 5,
+     "valor": 1,
+     "total": 5
+    },
+    {
+     "nome": "Legislação e Ética no Serviço Público",
+     "questoes": 5,
+     "valor": 1,
+     "total": 5
+    },
+    {
+     "nome": "Conhecimentos Específicos",
+     "questoes": 20,
+     "valor": 2,
+     "total": 40
+    }
+   ]
+  }
+ ],
+ "notaMinima": "50% do total de pontos, com pelo menos 1 ponto em cada disciplina de Conhecimentos Gerais e 2 pontos nos Específicos.",
+ "retificacoes": [
+  {
+   "data": "2026-12-08",
+   "titulo": "Edital nº 02",
+   "resumo": "A pedido do Tribunal de Contas, tira a reserva de vagas para indígenas e quilombolas, refaz o quadro de vagas (o total continua 17), reabre as inscrições até 11/01/2027 e muda o cronograma."
+  }
+ ],
+ "cargos": [
+  {
+   "codigo": 1,
+   "nome": "Analista Legislativo: Produtor Multimídia",
+   "nivel": "superior",
+   "vagas": 1,
+   "vagasTexto": "01 + 3 CR",
+   "salario": "R$ 4.553,94",
+   "carga": "30h semanais",
+   "taxa": "R$ 140,00",
+   "requisitos": [
+    "Diploma registrado de graduação em Comunicação Social com habilitação em Jornalismo, Publicidade, Marketing, Design Gráfico ou em Design Digital, por instituição reconhecida pelo MEC."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 28/02/2027, à tarde, das 14h às 18h. 40 questões com 5 alternativas."
+    },
+    {
+     "nome": "Prova de títulos",
+     "carater": "classificatório",
+     "detalhe": "Até 10 pontos. Envio dos documentos depois do resultado da prova objetiva, conforme o cronograma."
+    }
+   ],
+   "area": "administrativo",
+   "profissoes": [
+    "jornalismo"
+   ],
+   "especificos": "1. Comunicação pública e institucional. 1.1. Conceitos de comunicação pública, institucional e governamental. 1.2. Comunicação no Poder Legislativo. 1.3. Publicidade dos atos oficiais e art. 37, § 1º, da Constituição Federal. 1.4. Condutas vedadas aos agentes públicos em período eleitoral relativas à publicidade institucional (art. 73 da Lei Federal nº 9.504/1997). 1.5. Transparência ativa (Lei Federal nº 12.527/2011). 2. Produção audiovisual. 2.1. Linguagem audiovisual. 2.2. Roteiro, pré-produção, produção e pós- produção. 2.3. Enquadramentos, planos e movimentos de câmera. 2.4. Iluminação. 2.5. Captação e tratamento de áudio. 2.6. Edição e montagem não lineares; correção de cor. 2.7. Formatos, codecs, contêineres, resolução, taxa de quadros e taxa de bits. 2.8. Legendagem. 3. Animação e finalização. 3.1. Motion graphics e animação 2D: noções. 3.2. Vinhetas, trilhas sonoras e efeitos. 3.3. Programação, agendamento e distribuição de conteúdo em múltiplas plataformas. 3.4. Formatos e especificações técnicas de publicação para redes sociais e web. 4. Fotografia. 4.1. Fundamentos: exposição, abertura, velocidade e ISO. 4.2. Composição. 4.3. Fotojornalismo. 4.4. Tratamento, catalogação e preservação de imagens. 5. Design gráfico e digital. 5.1. Princípios de design, tipografia, teoria das cores, layout e grid. 5.2. Identidade visual. 5.3. Imagens vetoriais e bitmap. 5.4. Produção de peças para meios impressos e digitais. 5.5. Noções de experiência do usuário (UX) e de interface (UI). 6. Mídias digitais. 6.1. Gestão de portal institucional e de redes sociais. 6.2. Planejamento e calendário editorial. 6.3. Métricas e indicadores de desempenho. 6.4. Otimização para mecanismos de busca (SEO): noções. 6.5. Produção de conteúdo em texto, áudio (podcasts) e vídeo. 6.6. Ferramentas de inteligência artificial generativa na produção de conteúdo: usos, limites, transparência e direitos autorais. 7. Acessibilidade comunicacional. 7.1. Legendas (closed caption), audiodescrição e janela de Libras (Lei Federal nº 13.146/2015, com alterações posteriores e ABNT NBR 15290). 7.2. Acessibilidade digital: eMAG e WCAG. 8. Legislação aplicada. 8.1. Lei Federal nº 9.610/1998, com alterações posteriores (Direitos Autorais). 8.2. Legislação correlata ao Direito de imagem. 8.3. Lei Federal nº 13.709/2018 (LGPD) aplicada à comunicação institucional. 8.4. Lei Federal nº 12.965/2014, com alterações posteriores (Marco Civil da Internet)."
+  },
+  {
+   "codigo": 2,
+   "nome": "Analista Legislativo: Redator de Atas e Termos",
+   "nivel": "superior",
+   "vagas": 1,
+   "vagasTexto": "01 + 3 CR",
+   "salario": "R$ 4.553,94",
+   "carga": "30h semanais",
+   "taxa": "R$ 140,00",
+   "requisitos": [
+    "Diploma registrado de graduação em Letras com habilitação em Língua Portuguesa, por instituição reconhecida pelo MEC."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 28/02/2027, à tarde, das 14h às 18h. 40 questões com 5 alternativas."
+    },
+    {
+     "nome": "Prova de títulos",
+     "carater": "classificatório",
+     "detalhe": "Até 10 pontos. Envio dos documentos depois do resultado da prova objetiva, conforme o cronograma."
+    }
+   ],
+   "area": "administrativo",
+   "profissoes": [
+    "administrativo"
+   ],
+   "especificos": "1. Língua Portuguesa aplicada à redação de atas. 1.1. Ortografia, acentuação gráfica, crase e pontuação. 1.2. Concordância e regência nominal e verbal. 1.3. Colocação pronominal e emprego das classes de palavras. 1.4. Coesão e coerência textual. 1.5. Paráfrase, síntese e sumarização. 1.6. Discurso direto, indireto e indireto livre. 1.7. Transposição da oralidade para a escrita: retextualização, marcas da oralidade, supressão de redundâncias e de vícios de linguagem com preservação do sentido. 2. Redação oficial. 2.1. Manual de Redação da Presidência da República: pronomes de tratamento, fechos e padrão ofício. 2.2. Ata: conceito, natureza, estrutura, espécies (sucinta e circunstanciada), requisitos formais, ressalvas, retificação e aprovação. 2.3. Súmulas, pautas, relatórios, certidões e convocações. 3. Registro de sessões e reuniões. 3.1. Técnicas de anotação e registro. 3.2. Taquigrafia e estenotipia: noções. 3.3. Transcrição e degravação de áudio e vídeo. 3.4. Ferramentas de reconhecimento de fala e transcrição automatizada: usos, limites e revisão humana. 4. Processo legislativo e funcionamento da Câmara. 4.1. Lei Orgânica do Município de Petrolina: organização e funcionamento da Câmara Municipal e processo legislativo. 4.2. Regimento Interno da Câmara Municipal de Petrolina: Mesa Diretora, sessões e suas fases, quórum, votações, uso da palavra, questões de ordem, comissões e atas. 4.3. Espécies normativas e proposições. 4.4. Técnica legislativa (Lei Complementar Federal nº 95/1998, com alterações posteriores): noções. 5. Gestão documental. 5.1. Lei Federal nº 8.159/1991. 5.2. Classificação, temporalidade e guarda de documentos. 5.3. Documentos digitais e assinaturas eletrônicas (Lei Federal nº 14.063/2020)."
+  },
+  {
+   "codigo": 3,
+   "nome": "Analista Legislativo: Revisor de Textos",
+   "nivel": "superior",
+   "vagas": 1,
+   "vagasTexto": "01 + 3 CR",
+   "salario": "R$ 4.553,94",
+   "carga": "30h semanais",
+   "taxa": "R$ 140,00",
+   "requisitos": [
+    "Diploma registrado de graduação em Letras com habilitação em Língua Portuguesa, por instituição reconhecida pelo MEC."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 28/02/2027, à tarde, das 14h às 18h. 40 questões com 5 alternativas."
+    },
+    {
+     "nome": "Prova de títulos",
+     "carater": "classificatório",
+     "detalhe": "Até 10 pontos. Envio dos documentos depois do resultado da prova objetiva, conforme o cronograma."
+    }
+   ],
+   "area": "administrativo",
+   "profissoes": [
+    "administrativo"
+   ],
+   "especificos": "Norma-padrão da Língua Portuguesa. 1.1. Ortografia oficial (Acordo Ortográfico promulgado pelo Decreto Federal nº 6.583/2008) e Vocabulário Ortográfico da Língua Portuguesa (VOLP). 1.2. Acentuação gráfica e sinal indicativo de crase. 1.3. Emprego das classes de palavras. 1.4. Concordância, regência e colocação pronominal. 1.5. Pontuação. 1.6. Sintaxe do período simples e composto: coordenação e subordinação. 2. Texto e discurso. 2.1. Compreensão, interpretação e exame crítico de textos. 2.2. Coesão (elementos anafóricos e conectivos) e coerência (repetição, progressão, não contradição e articulação). 2.3. Parágrafo-padrão e tópico frasal. 2.4. Qualidades do texto: clareza, concisão, objetividade, harmonia e correção gramatical. 2.5. Defeitos de redação: prolixidade, ambiguidade, redundância, coloquialismo, barbarismo, linguagem rebuscada e clichês. 2.6. Funções e níveis de linguagem; variação linguística; denotação e conotação; figuras de linguagem. 2.7. Gêneros e tipologias textuais. 2.8. Argumentação: modalidades de raciocínio, dedução e indução, falácias. 3. Revisão de textos. 3.1. Tipos e etapas de revisão: ortográfica, gramatical, estilística e técnica. 3.2. Revisão de originais e provas (ABNT NBR 6025:2002, 2ª edição) e sinais de revisão. 3.3. Preparação e padronização de originais. 4. Redação oficial e técnica legislativa. 4.1. Manual de Redação da Presidência da República (3ª edição, revista e atualizada, ou edições posteriores). 4.2. Lei Complementar Federal nº 95/1998, com alterações posteriores: estruturação, articulação e redação das leis; alteração e consolidação de normas. 4.3. Redação final e autógrafos. 4.4. Espécies normativas municipais segundo a Lei Orgânica do Município de Petrolina e o Regimento Interno da Câmara Municipal de Petrolina. 5. Normalização de documentos. 5.1. ABNT NBR 6023:2018 (com Emenda 1 de 2024 - referências), ABNT NBR 10520:2023 (citações) e ABNT NBR 14724:2024 (com Errata 1 de 2025 - trabalhos acadêmicos): noções aplicadas à formatação de documentos formais. 6. Decreto nº 7.875, de 27 de dezembro de 2012: Altera o decreto original e definiu o período de transição entre a norma antiga e a nova de 1º de janeiro de 2009 até 31 de dezembro de 2015, tornando a vigência plena obrigatória a partir de 1º de janeiro de 2016."
+  },
+  {
+   "codigo": 4,
+   "nome": "Analista Legislativo: Tecnologia da Informação",
+   "nivel": "superior",
+   "vagas": 1,
+   "vagasTexto": "01 + 3 CR",
+   "salario": "R$ 4.553,94",
+   "carga": "30h semanais",
+   "taxa": "R$ 140,00",
+   "requisitos": [
+    "Diploma registrado de graduação em Tecnologia da Informação, por instituição reconhecida pelo MEC."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 28/02/2027, à tarde, das 14h às 18h. 40 questões com 5 alternativas."
+    },
+    {
+     "nome": "Prova de títulos",
+     "carater": "classificatório",
+     "detalhe": "Até 10 pontos. Envio dos documentos depois do resultado da prova objetiva, conforme o cronograma."
+    }
+   ],
+   "area": "administrativo",
+   "profissoes": [
+    "ti"
+   ],
+   "especificos": "1. Infraestrutura de TI e Informática Legislativa. 1.1. Arquitetura e componentes de computadores; hardware e periféricos. 1.2. Instalação, configuração, manutenção e suporte de hardware e software. 1.3. Sistemas operacionais Windows e Linux: instalação, configuração, administração e principais comandos. 1.4. Administração de servidores; virtualização; computação em nuvem (IaaS, PaaS e SaaS). 1.5. Gestão e suporte de serviços de TI: noções de ITIL e COBIT. 1.6. Teleprocessamento, operação e monitoramento de sistemas; controle de qualidade: noções. 2. Redes de computadores. 2.1. Modelo OSI e arquitetura TCP/IP. 2.2. Endereçamento IPv4 e IPv6. 2.3. Principais protocolos e serviços: DNS, DHCP, HTTP/HTTPS, SMTP, IMAP, LDAP, SNMP. 2.4. Cabeamento estruturado e redes sem fio. 2.5. Equipamentos de rede: switches, roteadores, firewalls e pontos de acesso; VLAN e VPN. 2.6. Monitoramento e documentação de redes. 3. Segurança da informação. 3.1. Princípios: confidencialidade, integridade, disponibilidade e autenticidade. 3.2. Malwares, ataques e engenharia social. 3.3. Criptografia, certificação e assinatura digital. 3.4. Gestão de identidades e acessos; autenticação multifator; hardening. 3.5. Cópias de segurança (backup e restore), plano de continuidade e recuperação de desastres. 3.6. Gestão de vulnerabilidades, registros de eventos (logs) e resposta a incidentes. 3.7. ABNT NBR ISO/IEC 27001 e 27002: noções. 4. Desenvolvimento de sistemas. 4.1. Lógica de programação e algoritmos; estruturas de dados. 4.2. Programação estruturada e orientada a objetos. 4.3. Linguagens Python, JavaScript e Java: fundamentos. 4.4. Desenvolvimento web: HTML5, CSS3 e APIs REST. 4.5. Engenharia de requisitos e UML: noções. 4.6. Metodologias ágeis (Scrum e Kanban) e controle de versão (Git). 4.7. Testes de software e desenvolvimento seguro (OWASP Top 10). 5. Banco de dados. 5.1. Modelagem entidade-relacionamento e modelo relacional. 5.2. Normalização. 5.3. Linguagem SQL. 5.4. Sistemas gerenciadores de banco de dados; bancos NoSQL: noções. 6. Governança, legislação e tecnologias emergentes. 6.1. Lei Federal nº 13.709/2018 (LGPD) aplicada à TI: segurança, incidentes e privacidade desde a concepção. 6.2. Lei Federal nº 12.965/2014 (Marco Civil da Internet). 6.3. Lei Federal nº 14.129/2021, com alterações posteriores (Governo Digital) e interoperabilidade. 6.4. Acessibilidade digital: eMAG e WCAG. 6.5. Contratação de soluções de TIC na Lei Federal nº 14.133/2021: noções. 6.6. Inteligência artificial: fundamentos, IA generativa, riscos, vieses e uso responsável no setor público."
+  },
+  {
+   "codigo": 5,
+   "nome": "Analista Legislativo: Tradutor e Intérprete de Libras",
+   "nivel": "superior",
+   "vagas": 2,
+   "vagasTexto": "02 + 6 CR (1 ampla, 1 PcD)",
+   "salario": "R$ 4.553,94",
+   "carga": "30h semanais",
+   "taxa": "R$ 140,00",
+   "requisitos": [
+    "Uma destas formações: graduação em Letras/Libras ou Letras: Tradução e Interpretação em Libras/Português; graduação em qualquer área com proficiência em tradução e interpretação de Libras (certificação da Federação Nacional de Surdos, CAS, Secretarias de Educação ou outro órgão reconhecido pelo MEC); ou graduação em qualquer área com curso técnico em Tradução e Interpretação de Libras."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 28/02/2027, à tarde, das 14h às 18h. 40 questões com 5 alternativas."
+    },
+    {
+     "nome": "Prova de títulos",
+     "carater": "classificatório",
+     "detalhe": "Até 10 pontos. Envio dos documentos depois do resultado da prova objetiva, conforme o cronograma."
+    }
+   ],
+   "area": "educacao",
+   "profissoes": [
+    "libras"
+   ],
+   "especificos": "1. Fundamentos da tradução e da interpretação. 1.1. Conceitos de tradução e de interpretação. 1.2. Modalidades e modos de interpretação: simultânea, consecutiva, sussurrada, intermodal e intramodal. 1.3. Competências tradutórias e interpretativas; estratégias e processos de tradução Libras-Língua Portuguesa e Língua Portuguesa-Libras. 1.4. Interpretação em contextos institucionais, legislativos, jurídicos e de conferência. 1.5. Interpretação em equipe e revezamento. 1.6. Tradução de textos escritos e audiovisuais para a Libras; janela de Libras (ABNT NBR 15290). 2. Estudos linguísticos da Libras. 2.1. Fonologia: parâmetros da Libras. 2.2. Morfologia, sintaxe, semântica e pragmática. 2.3. Classificadores, uso do espaço e referenciação. 2.4. Expressões não manuais. 2.5. Variação linguística e regional. 2.6. Datilologia e empréstimos linguísticos. 2.7. Criação de sinais- termo e terminologia legislativa. 3. Estudos Surdos. 3.1. História da educação de surdos. 3.2. Concepções clínico-terapêutica e socioantropológica da surdez. 3.3. Identidade, cultura e comunidade surda. 3.4. Bilinguismo. 3.5. Surdocegueira e guia- interpretação: noções. 4. Ética profissional. 4.1. Código de Conduta e Ética da Federação Brasileira das Associações dos Profissionais Tradutores e Intérpretes e Guias-Intérpretes de Língua de Sinais (FEBRAPILS). 4.2. Sigilo, imparcialidade, fidelidade e postura profissional. 4.3. Papel do tradutor e intérprete no Poder Legislativo. 5. Legislação. 5.1. Lei Federal nº 10.436/2002, com alterações posteriores; 5.2. Decreto Federal nº 5.626/2005, com alterações posteriores; 5.3. Lei Federal nº 12.319/2010, com alterações posteriores 5.4. Lei Federal nº 13.146/2015 (Estatuto da Pessoa com Deficiência): Da Acessibilidade; Do Acesso à Informação e à Comunicação. 5.5. Lei Federal nº 10.098/2000, com alterações posteriores; 5.6. Convenção sobre os Direitos das Pessoas com Deficiência (Decreto Federal nº 6.949/2009, com alterações posteriores;). 6. Funcionamento da Câmara Municipal. 6.1. Lei Orgânica do Município de Petrolina e Regimento Interno da Câmara Municipal de Petrolina, com alterações posteriores; sessões, comissões e audiências públicas."
+  },
+  {
+   "codigo": 6,
+   "nome": "Procurador",
+   "nivel": "superior",
+   "vagas": 1,
+   "vagasTexto": "01 + 3 CR",
+   "salario": "R$ 8.561,42",
+   "carga": "30h semanais",
+   "taxa": "R$ 140,00",
+   "requisitos": [
+    "Diploma registrado de graduação em Direito, por instituição reconhecida pelo MEC.",
+    "Registro regular na OAB."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 28/02/2027, à tarde, das 14h às 18h. 50 questões com 5 alternativas."
+    },
+    {
+     "nome": "Prova de títulos",
+     "carater": "classificatório",
+     "detalhe": "Até 10 pontos. Envio dos documentos depois do resultado da prova objetiva, conforme o cronograma."
+    }
+   ],
+   "area": "social_juridico",
+   "profissoes": [
+    "direito"
+   ],
+   "especificos": "1. DIREITO CONSTITUCIONAL: Constituição: conceito, classificações, elementos, supremacia e força normativa. Poder Constituinte: original, derivado e decorrente; reformas e limitações ao poder de reforma. Normas constitucionais: eficácia, aplicabilidade, interpretação, integração e hermenêutica constitucional. Princípios fundamentais da Constituição da República Federativa do Brasil de 1988. Direitos e garantias fundamentais: direitos e deveres individuais e coletivos (art. 5º), direitos sociais, nacionalidade, direitos políticos e partidos políticos; remédios constitucionais e ações constitucionais (mandado de segurança, mandado de injunção, habeas data, ação popular, ação civil pública). Organização político-administrativa do Estado: Federação brasileira, União, Estados federados, Distrito Federal e Municípios; autonomia municipal, competências exclusivas, privativas, concorrentes e comuns; repartição constitucional de competências e vedações federativas. Poder Legislativo: organização, estrutura e funcionamento; Câmara Municipal, vereadores, garantias, prerrogativas, imunidades parlamentares (material e formal), incompatibilidades e impedimentos; processo legislativo constitucional: iniciativa, tramitação, deliberação, votação, quórum, sanção, veto, promulgação, publicação e espécies normativas (emendas à Constituição, leis complementares, leis ordinárias, leis delegadas, medidas provisórias, decretos legislativos e resoluções); Comissões Parlamentares de Inquérito (CPIs): poderes de investigação, limites constitucionais e jurisprudenciais. Fiscalização contábil, financeira, orçamentária, operacional e patrimonial: controle externo exercido pela Câmara Municipal com o auxílio do Tribunal de Contas do Estado de Pernambuco (TCE/PE); julgamento de contas do Chefe do Poder Executivo e da Mesa Diretora. Poder Executivo: atribuições, responsabilidade do Prefeito Municipal, crimes de responsabilidade e infrações político-administrativas (Decreto-Lei Federal nº 201/1967, com alterações posteriores). Poder Judiciário e funções essenciais à Justiça. Controle de constitucionalidade: sistemas, modelos, momentos e vias de controle; controle difuso e concentrado; Ação Direta de Inconstitucionalidade (ADI), Ação Declaratória de Constitucionalidade (ADC), Arguição de Descumprimento de Preceito Fundamental (ADPF) e Ação Direta de Inconstitucionalidade por Omissão (ADO); controle de constitucionalidade de leis municipais em face da Constituição Estadual pelo Tribunal de Justiça do Estado de Pernambuco (TJPE); Súmulas Vinculantes e Repercussão Geral (STF). 2. DIREITO ADMINISTRATIVO: Estado, Governo e Administração Pública: conceitos, elementos e princípios expressos e implícitos da Administração Pública (art. 37 da CRFB/88); regime jurídico-administrativo. Organização administrativa: centralização, descentralização, concentração e desconcentração; Administração direta e indireta (autarquias, fundações públicas, empresas públicas, sociedades de economia mista e consórcios públicos - Lei Federal nº 11.107/2005, com alterações posteriores). Poderes da Administração Pública: poder vinculativo, discricionário, hierárquico, disciplinar, regulamentar e de polícia; uso e abuso de poder (desvio e excesso de poder). Atos administrativos: conceito, requisitos/elementos, atributos, classificação, espécies, motivação, invalidação (anulação, revogação e cassação), convalidação e extinção. Processo administrativo no âmbito municipal: princípios, fases, instrução, deliberação e recursos. Licitações e Contratos Administrativos (Lei Federal nº 14.133/2021, com alterações posteriores): princípios, âmbito de aplicação, definições, modalidades licitatórias, critérios de julgamento, fases do processo licitatório, contratação direta (dispensa e inexigibilidade de licitação), alienações, procedimentos auxiliares (credenciamento, pré-qualificação, sistema de registro de preços); contratos administrativos: formalização, cláusulas exorbitantes, alteração, reajuste, repactuação, equilíbrio econômico-financeiro, execução, inexecução, recebimento do objeto, infrações e sanções administrativas, extinção contratual e controle das contratações; atuação da advocacia pública e parecer jurídico em licitações e contratos. Serviços públicos: conceito, classificação, regulamentação, prestação direta e indireta, concessões, permissões e autorizações (Lei Federal nº 8.987/1995, com alterações posteriores – Concessão e Permissão – e Lei Federal nº 11.079/2004, com alterações posteriores – PPPs). Bens públicos: regime jurídico, classificação, aquisição, alienação, afetação, desafetação e uso dos bens públicos por particulares. Intervenção do Estado na propriedade: desapropriação, servidão administrativa, requisição, ocupação provisória e limitação administrativa. Responsabilidade civil do Estado: evolução histórica, responsabilidade objetiva (teoria do risco administrativo), responsabilidade por omissão, excludentes, atenuantes e ação regressiva. Improbidade administrativa (Lei Federal nº 8.429/1992, com alterações posteriores, atos de improbidade, sanções, procedimento administrativo e judicial, e acordo de não persecução civil. Anticorrupção (Lei Federal nº 12.846/2013, com alterações posteriores). Transparência e Acesso à Informação (Lei Federal nº 12.527/2011, com alterações posteriores) e Proteção de Dados Pessoais (Lei Federal nº 13.709/2018 com alterações posteriores – LGPD). Decreto-Lei Federal nº 4.657/1942, com alterações posteriores (Lei de Introdução às Normas do Direito brasileiro - LINDB: Arts. 20 a 30). 3. DIREITO DIGITAL, PROTEÇÃO DE DADOS E GOVERNO DIGITAL: Lei Federal nº 13.709/2018, com alterações posteriores (LGPD) — princípios, bases legais, tratamento de dados pelo Poder Público (arts. 23 a 32), dados sensíveis, direitos dos titulares, encarregado, relatório de impacto, incidentes de segurança, responsabilidade e sanções, atuação da ANPD; Lei Federal nº 12.965/2014, com alterações posteriores (Marco Civil da Internet); Lei Federal nº 14.129/2021, com alterações posteriores (Governo Digital); Lei Federal nº 14.063/2020, com alterações posteriores (assinaturas eletrônicas e atos administrativos digitais); regime jurídico do uso de inteligência artificial pela Administração Pública: transparência, explicabilidade, supervisão humana, vedação de decisões automatizadas discriminatórias, responsabilidade civil e proteção de dados; processo judicial eletrônico e comunicação de atos processuais (Lei Federal nº 11.419/2006, com alterações posteriores e Resoluções do CNJ aplicáveis); tratamento de dados pessoais em concursos públicos, contratações e transparência ativa (LAI x LGPD). 4. DIREITO PROCESSUAL CIVIL: Princípios fundamentais do processo civil e normas fundamentais (Lei Federal nº 13.105/2015, com alterações posteriores - CPC). Jurisdição e ação: conceito, elementos, condições da ação e classificação. Competência: interna, territorial, funcional, valorativa, modificação, conexão, continência, prevenção e incompetência. Sujeitos do processo: partes, capacidade processual, representação, procuradores e deveres; litisconsórcio (espécies e regime) e intervenção de terceiros (assistência, denunciação da lide, chamamento ao processo, incidente de desconsideração da personalidade jurídica e amicus curiae). Juiz, auxiliares da justiça e Ministério Público. Advocacia Pública no CPC: prerrogativas da Fazenda Pública em juízo (prazos, intimação pessoal, remessa necessária, execução diferenciada e isenção de despesas). Atos processuais: forma, tempo, lugar, prazos, comunicação (citação, intimação, notificação), nulidades e distribuição diversa do ônus da prova. Tutela provisória: tutela de urgência (cautelar e antecipada) e tutela da evidência; concessão de liminares contra a Fazenda Pública (Lei Federal nº 8.437/1992, com alterações posteriores; Lei Federal nº 9.494/1997, com alterações posteriores; e Lei Federal nº 12.016/2009, com alterações posteriores). Formação, suspensão e extinção do processo. Procedimento comum: petição inicial, indeferimento, improcedência liminar do pedido, audiência de conciliação/mediação, contestação, reconvenção, revelia, providências preliminares, julgamento conforme o estado do processo, instrução probatória, provas em espécie e audiência de instrução e julgamento. Sentença, coisa julgada e liquidação de sentença. Meios de impugnação das decisões judiciais: teoria geral dos recursos, apelação, agravo de instrumento, agravo interno, embargos de declaração, recurso ordinário, recurso especial e recurso extraordinário; ordem dos processos nos tribunais e ação rescisória. Processo de execução: execução em geral, títulos executivos judiciais e extrajudiciais, execução contra a Fazenda Pública (art. 535 do CPC e art. 100 da CRFB/88), precatórios e Requisições de Pequeno Valor (RPV), embargos à execução e impugnação ao cumprimento de sentença. Processos nos tribunais e meios alternativos de resolução de conflitos: arbitragem, mediação e conciliação no setor público. Processos coletivos e tutelas coletivas: Ação Civil Pública (Lei Federal nº 7.347/1985, com alterações posteriores), Ação Popular (Lei Federal nº 4.717/1965, com alterações posteriores), mandado de Segurança Individual e Coletivo (Lei Federal nº 12.016/2009, com alterações posteriores) e Mandado de Injunção (Lei Federal nº 13.300/2016, com alterações posteriores). 5. DIREITO CIVIL: Lei de Introdução às Normas do Direito Brasileiro (LINDB): vigência, aplicação, interpretação, integração, eficácia da lei no tempo e no espaço, direito adquirido, ato jurídico perfeito e coisa julgada. Lei Federal nº 10.406/2002, com alterações posteriores – CC. Pessoas naturais: personalidade, capacidade, direitos da personalidade e nome. Pessoas jurídicas: conceito, classificação, constituição, desconsideração da personalidade jurídica, responsabilidade e extinção. Domicílio e residência. Bens: conceito, classificações, bens públicos e privados. Fatos jurídicos, atos jurídicos e negócios jurídicos: requisitos de validade, defeitos do negócio jurídico (erro, dolo, coação, estado de perigo, lesão e fraude contra credores), invalidade, nulidade e anulabilidade. Prescrição e decadência: conceitos, prazos, causas de interrupção e suspensão; prescrição em favor da Fazenda Pública (Decreto Federal nº 20.910/1932). Obrigações: conceito, estrutura, modalidades, adimplemento, extinção, inadimplemento, juros, mora, perdas e danos e cláusula penal. Contratos: teoria geral, princípios contratuais (autonomia privada, boa-fé objetiva, função social), formação, interpretação, extinção e contratos em espécie (compra e venda, doação, locação, prestação de serviços, empreitada, mandato, fiança e transação). Responsabilidade civil: pressupostos, conduta, dano patrimonial e moral, nexo de causalidade, excludentes, liquidação de danos e reparação. Posse e Direitos reais: posse (conceito, classificação, aquisição, perda e efeitos, proteção possessória), propriedade (função social, aquisição, usucapião, perda e direitos vizinhos), uso, usufruto e garantias reais. 6. DIREITO TRIBUTÁRIO: Sistema Tributário Nacional na CRFB/88: princípios constitucionais tributários (legalidade, anterioridade, irretroatividade, isonomia, capacidade contributiva, vedação ao confisco, liberdade de tráfego), limitações ao poder de tributar e imunidades tributárias. Competência tributária: repartição de competências e receitas tributárias municipais (arts. 156 e 158 da CRFB/88). Conceito e classificação dos tributos: impostos, taxas, contribuições de melhoria, empréstimos compulsórios e contribuições especiais; impostos de competência municipal (IPTU, ITBI, ISSQN). Tributos municipais na legislação e Código Tributário Nacional (Lei Federal nº 5.172/1966, com alterações posteriores). Legislação tributária: vigência, aplicação, interpretação e integração. Obrigação tributária: principal e acessória, fato gerador, sujeitos ativo e passivo, solidariedade, capacidade tributária, domicílio e responsabilidade tributária. Crédito tributário: constituição, lançamento e suas modalidades, suspensão, extinção e exclusão do crédito tributário. Garantias e privilégios do crédito tributário. Dívida ativa tributária e certidões negativas. Processo administrativo tributário e Execução Fiscal (Lei Federal nº 6.830/1980, com alterações posteriores). 7. DIREITO FINANCEIRO: Finanças públicas na CRFB/88. Norma geral de Direito Financeiro (Lei Federal nº 4.320/1964, com alterações posteriores): orçamento público, receitas públicas (conceito, classificação, estágios e arrecadação), despesas públicas (conceito, classificação, estágios - empenho, liquidação e pagamento). Restos a pagar e despesas de exercícios anteriores. Instrumentos de planejamento orçamentário: Plano Plurianual (PPA), Lei de Diretrizes Orçamentárias (LDO) e Lei Orçamentária Anual (LOA); créditos adicionais (suplementares, especiais e extraordinários). Lei Complementar Federal nº 101/2000, com alterações posteriores (Lei de Responsabilidade Fiscal): planejamento, receita e despesa pública, controle de despesas com pessoal e limites do Poder Legislativo municipal, dívida e endividamento, restos a pagar, transparência, fiscalização e gestão fiscal responsável. Controle interno e externo da execução orçamentária do Município. 8. DIREITO DO TRABALHO: Princípios do Direito do Trabalho. Relação de trabalho e relação de emprego: caracterização e requisitos. Contrato individual de trabalho: conceito, classificação, alteração, suspensão, interrupção e rescisão. Terceirização no setor público: licitude, responsabilidade da Administração Pública (Tema 246 de Repercussão Geral do STF - ADC 16) e fiscalização dos contratos de prestação de serviços contínuos com dedicação exclusiva de mão de obra. Duração do trabalho, jornada, repousos e remuneração. Fundo de Garantia do Tempo de Serviço (FGTS). 9. DIREITO PROCESSUAL DO TRABALHO: Competência da Justiça do Trabalho (art. 114 da CRFB/88); atuação e prerrogativas da Fazenda Pública na Justiça do Trabalho. Recursos trabalhistas, execução trabalhista e precatórios trabalhistas. Legislação Municipal, Estatutária e Organização da Procuradoria: Lei Orgânica do Município de Petrolina: dos princípios fundamentais, da organização municipal, dos Poderes Executivo e Legislativo, das atribuições e autonomia da Câmara Municipal, do processo legislativo municipal, das garantias parlamentares, das finanças e do orçamento público. Regimento Interno da Câmara Municipal de Petrolina: da estrutura, órgãos de direção, Mesa Diretora, Plenário, Comissões permanentes e temporárias, da tramitação de proposições, deliberação, votação, regras de debates, sessões plenárias e fiscalização do Executivo. Regime Jurídico Estatutário dos Servidores Públicos do Município de Petrolina: provimento, vacância, direitos, vantagens, deveres, proibições, responsabilidades, regime disciplinar, sindicância e Processo Administrativo Disciplinar (PAD). Legislação de organização da Procuradoria da Câmara Municipal de Petrolina: estrutura organizacional, competências institucionais, funções de representação judicial, extrajudicial, consultoria e assessoramento jurídico, prerrogativas, carreira, atribuições do Procurador, jornada de trabalho, vencimentos, adicionais, gratificações, deveres, proibições, impedimentos e suspeições. Técnica Legislativa (Lei Complementar Federal nº 95/1998, com alterações posteriores. Plano de Cargos, Carreiras e Remuneração (PCCR) dos servidores da Câmara Municipal de Petrolina. 10. DIREITO AMBIENTAL: Princípios fundamentais do Direito Ambiental (precaução, prevenção, poluidor-pagador, usuário- pagador, cooperação, informação, participação comunitária, vedação ao retrocesso ambiental e equidade intergeracional). Tutela constitucional do meio ambiente: o direito ao meio ambiente ecologicamente equilibrado (art. 225 da CRFB/88), competências constitucionais ambientais (comuns, legislativas e do Município de Petrolina). Política Nacional do Meio Ambiente (Lei Federal nº 6.938/1981, com alterações posteriores): objetivos, instrumentos de gestão, SISNAMA, licenciamento ambiental, Avaliação de Impacto Ambiental (AIA), Estudo de Impacto Ambiental e Relatório de Impacto Ambiental (EIA/RIMA). Competências administrativas no licenciamento ambiental e cooperação federativa (Lei Complementar Federal nº 140/2011, com alterações posteriores). Responsabilidade civil por dano ambiental: natureza objetiva, teoria do risco integral, nexo causal, reparação, cumulação de obrigações de fazer e indenizar e impresscritibilidade do dano ambiental (Tema 999/STF). Responsabilidade penal e administrativa por danos ambientais (Lei Federal nº 9.605/1998, com alterações posteriores): infrações administrativas ambientais, processo administrativo sancionador, crimes contra a fauna, flora, poluição e crimes contra a administração ambiental. Sistema Nacional de Unidades de Conservação - SNUC (Lei Federal nº 9.985/2000, com alterações posteriores): categorias, criação, gestão, mosaicos e zonas de amortecimento. Código Florestal (Lei Federal nº 12.651/2012, com alterações posteriores): Áreas de Preservação Permanente (APPs) urbanas e rurais, Reserva Legal, Cadastro Ambiental Rural (CAR), Programa de Regularização Ambiental (PRA) e intervenção em APPs para utilidade pública ou interesse social. Política Nacional de Resíduos Sólidos (Lei Federal nº 12.305/2010, com alterações posteriores): gestão de resíduos da construção civil e do Poder Público, logística reversa e responsabilidade compartilhada. Política Nacional de Recursos Hídricos (Lei Federal nº 9.433/1997, com alterações posteriores) e proteção dos mananciais e bacias hidrográficas locais. 11. DIREITO URBANÍSTICO: Princípios do Direito Urbanístico: função social da propriedade e da cidade, gestão democrática, justa distribuição dos benefícios e ônus do processo de urbanização. A ordem urbanística na Constituição Federal (arts. 182 e 183). Estatuto da Cidade (Lei Federal nº 10.257/2001, com alterações posteriores): diretrizes gerais, instrumentos de política urbana (outorga onerosa do direito de construir, transferência do direito de construir, operações urbanas consorciadas, consórcio imobiliário, IPTU progressivo no tempo, desapropriação com pagamento em títulos da dívida pública, edificação ou parcelamento compulsórios e usucapião especial de imóvel urbano). Noções sobre Plano Diretor: natureza jurídica, obrigatoriedade, elaboração, gestão participativa, diretrizes de ordenamento territorial, macrozoneamento, zoneamento urbano, parâmetros de uso e ocupação do solo e aplicação dos instrumentos do Estatuto da Cidade na esfera municipal. Código de Obras e Edificações do Município de Petrolina e alterações: regras para projetos, execução de obras, acessibilidade, habite-se, poder de polícia edilício e licenciamento urbanístico no âmbito municipal. Parcelamento do Solo Urbano (Lei Federal nº 6.766/1979, com alterações posteriores): requisitos urbanísticos, loteamento, desmembramento, loteamento de acesso controlado, áreas públicas e institucionais municipais, caução, infraestrutura básica, registro imobiliário do parcelamento e parcelamento ilegal/clandestino. Regularização Fundiária Urbana - REURB (Lei Federal nº 13.465/2017, com alterações posteriores e Decreto Federal nº 9.310/2018, com alterações posteriores): modalidades (Reurb-S e Reurb-E), legitimação de posse, legitimação fundiária, certidão de regularização fundiária (CRF), papel e atribuições do Município e do Poder Legislativo no processo de regularização fundiária, desapropriação e desafetação de bens públicos municipais. Servidões urbanísticas, tombamento e proteção do patrimônio cultural, histórico, arquitetônico e paisagístico do Município de Petrolina. Estudo de Impacto de Vizinhança (EIV) e Licenciamento Urbanístico no Município de Petrolina. Mobilidade urbana (Lei Federal nº 12.587/2012, com alterações posteriores - Política Nacional de Mobilidade Urbana), Plano Municipal de Mobilidade Urbana e acessibilidade no espaço urbano municipal, com atuação do órgão municipal de trânsito e transporte de Petrolina.",
+   "materias": [
+    {
+     "nome": "Língua Portuguesa",
+     "questoes": 10,
+     "valor": 1,
+     "total": 10
+    },
+    {
+     "nome": "Noções de Informática",
+     "questoes": 5,
+     "valor": 1,
+     "total": 5
+    },
+    {
+     "nome": "Legislação e Ética no Serviço Público",
+     "questoes": 5,
+     "valor": 1,
+     "total": 5
+    },
+    {
+     "nome": "Conhecimentos Específicos",
+     "questoes": 30,
+     "valor": 2,
+     "total": 60
+    }
+   ]
+  },
+  {
+   "codigo": 7,
+   "nome": "Técnico Legislativo: Administrativa",
+   "nivel": "medio",
+   "vagas": 5,
+   "vagasTexto": "05 + 15 CR (2 ampla, 1 PcD, 2 pessoas pretas e pardas)",
+   "salario": "R$ 3.512,00",
+   "carga": "30h semanais",
+   "taxa": "R$ 120,00",
+   "requisitos": [
+    "Certificado registrado de conclusão do ensino médio, por instituição reconhecida pelo MEC."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 28/02/2027, de manhã, das 8h às 12h. 40 questões com 5 alternativas."
+    }
+   ],
+   "area": "administrativo",
+   "profissoes": [
+    "administrativo"
+   ],
+   "especificos": "1. Noções de administração. 1.1. Funções administrativas: planejamento, organização, direção e controle. 1.2. Estrutura organizacional, organogramas e fluxogramas. 1.3. Noções de gestão de processos e de qualidade no serviço público. 1.4. Atendimento ao público presencial e a distância; direitos dos usuários dos serviços públicos (Lei Federal nº 13.460/2017, com alterações posteriores). 2. Rotinas administrativas. 2.1. Protocolo: recebimento, registro, distribuição, tramitação e expedição de documentos e correspondências. 2.2. Arquivo e gestão documental (Lei Federal nº 8.159/1991): classificação, temporalidade e métodos de arquivamento. 2.3. Redação oficial (Manual de Redação da Presidência da República): ofício, memorando, requerimento, despacho e certidão. 2.4. Controle de prazos administrativos. 3. Noções de administração financeira e orçamentária. 3.1. Orçamento público: PPA, LDO e LOA. 3.2. Receita e despesa públicas; estágios da despesa: empenho, liquidação e pagamento (Lei Federal nº 4.320/1964, com alterações posteriores). 3.3. Restos a pagar e suprimento de fundos. 3.4. Noções da Lei Complementar Federal nº 101/2000, com alterações posteriores (Lei de Responsabilidade Fiscal). 4. Noções de licitações, compras e patrimônio. 4.1. Lei Federal nº 14.133/2021, com alterações posteriores: princípios, modalidades, contratação direta e fases do processo. 4.2. Gestão de materiais e almoxarifado: recebimento, armazenamento, controle de estoque e inventário. 4.3. Controle patrimonial: tombamento, movimentação e baixa de bens. 5. Noções de gestão de pessoas. 5.1. Registros funcionais, frequência, férias e licenças. 5.2. Lei Municipal nº 301/1991, com alterações posteriores: direitos, deveres, proibições e regime disciplinar. 6. Matemática aplicada às rotinas administrativas. 6.1. Razão, proporção, regra de três e porcentagem. 6.2. Juros simples. 6.3. Leitura e interpretação de tabelas e gráficos. 7. Noções de informática: sistemas operacionais Windows e Linux (pastas, arquivos e atalhos); MS Office M365 (Word, Excel, PowerPoint, OneDrive e SharePoint); correio eletrônico; internet e navegadores; ferramentas de reuniões on-line; segurança da informação (senhas, autenticação em dois fatores, phishing e cópias de segurança); noções de ferramentas de inteligência artificial generativa: usos, limites e uso responsável."
+  },
+  {
+   "codigo": 8,
+   "nome": "Técnico Legislativo: Legislativa",
+   "nivel": "medio",
+   "vagas": 5,
+   "vagasTexto": "05 + 15 CR (2 ampla, 1 PcD, 2 pessoas pretas e pardas)",
+   "salario": "R$ 3.512,00",
+   "carga": "30h semanais",
+   "taxa": "R$ 120,00",
+   "requisitos": [
+    "Certificado registrado de conclusão do ensino médio, por instituição reconhecida pelo MEC."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 28/02/2027, de manhã, das 8h às 12h. 40 questões com 5 alternativas."
+    }
+   ],
+   "area": "administrativo",
+   "profissoes": [
+    "administrativo"
+   ],
+   "especificos": "1. Organização do Poder Legislativo municipal. 1.1. O Município na Constituição Federal (arts. 29 a 31). 1.2. Lei Orgânica do Município de Petrolina: competências e funcionamento da Câmara Municipal; atribuições da Mesa Diretora; prerrogativas e vedações dos Vereadores. 2. Processo legislativo municipal. 2.1. Espécies normativas: emendas à Lei Orgânica, leis complementares, leis ordinárias, decretos legislativos e resoluções. 2.2. Proposições: projetos, requerimentos, indicações, moções, emendas, substitutivos e pareceres. 2.3. Iniciativa, discussão, votação, quórum, sanção, veto e promulgação. 2.4. Regimento Interno da Câmara Municipal de Petrolina: sessões e suas fases, comissões permanentes e temporárias, audiências públicas, tramitação e arquivamento de proposições. 3. Técnica e redação legislativa. 3.1. Lei Complementar Federal nº 95/1998, com alterações posteriores: estrutura e articulação das leis. 3.2. Redação de proposições, convites, convocações e documentos legislativos. 3.3. Redação oficial (Manual de Redação da Presidência da República). 3.4. Elaboração de atas: conceito, estrutura e requisitos. 4. Pesquisa e documentação legislativa. 4.1. Pesquisa de legislação e acompanhamento da tramitação de proposições. 4.2. Sistemas eletrônicos de processo legislativo: noções. 4.3. Arquivo e gestão documental (Lei Federal nº 8.159/1991, com alterações posteriores). 4.4. Transparência e publicidade dos atos legislativos (Lei Federal nº 12.527/2011, com alterações posteriores). 5. Noções de informática: sistemas operacionais Windows e Linux (pastas, arquivos e atalhos); MS Office M365 (Word, Excel, PowerPoint, OneDrive e SharePoint); correio eletrônico; internet e navegadores; ferramentas de reuniões on-line; segurança da informação (senhas, autenticação em dois fatores, phishing e cópias de segurança); noções de ferramentas de inteligência artificial generativa: usos, limites e uso responsável."
+  }
+ ],
+ "comuns": {
+  "superior": {
+   "Língua Portuguesa": "Leitura, compreensão e interpretação de textos: gêneros variados, incluindo textos argumentativos, normativos, científicos e jornalísticos; análise crítica e inferencial. Estruturação do texto e dos parágrafos: organização, progressão e hierarquia das ideias. Articulação textual: pronomes e expressões referenciais, nexos, operadores sequenciais e conectivos. Coesão e coerência textual: mecanismos de coesão referencial, lexical e sequencial. Reescrita de frases: equivalência e transformação de estruturas; paralelismo sintático e semântico. Significação contextual de palavras e expressões: sinonímia, antonímia, polissemia, ambiguidade e denotação/conotação. Norma-padrão da língua portuguesa: ortografia oficial, acentuação gráfica e pontuação. Morfologia, estrutura e formação de palavras. Emprego das classes de palavras. Sintaxe e construção frasal: análise sintática dos termos da oração e do período simples e composto (coordenação e subordinação). Concordância verbal e nominal. Regência verbal e nominal. Colocação pronominal. Crase. Variação linguística e adequação da linguagem. Figuras de linguagem. Linguagem e tecnologia: gêneros digitais, comunicação em ambientes virtuais e inteligência artificial aplicada à linguagem.",
+   "Noções de Informática": "Fundamentos de sistemas computacionais: hardware, software e formatos de arquivo; formatos abertos e proprietários; interoperabilidade; armazenamento local, remoto e em nuvem; sincronização e controle de versões; software livre, licenciamento e acessibilidade digital. Sistemas operacionais em ambiente corporativo (Windows 11 e Linux Ubuntu): arquivos, pastas e permissões; contas de usuário e perfis de acesso; histórico de versões e recuperação de arquivos; atualizações, privacidade e segurança. Editores de texto (Microsoft Word e LibreOffice Writer): estilos e estruturação de documentos extensos; sumário automático, notas, legendas e referências cruzadas; mala direta e modelos; comentários, controle de alterações e comparação de documentos; proteção de documentos e exportação para PDF. Planilhas eletrônicas (Microsoft Excel e LibreOffice Calc): fórmulas, referências e funções matemáticas, estatísticas, lógicas, de texto, de data/hora e de pesquisa; classificação, filtros e validação de dados; formatação condicional, tabelas dinâmicas e gráficos; proteção de dados e identificação de erros. Apresentações e integração entre aplicativos: slide mestre, temas, transições, animações e modo apresentador (PowerPoint e Impress); transferência de dados entre texto, planilha e apresentação; incorporação e vinculação de objetos; compatibilidade entre pacotes e versões; conversão para PDF. Internet, intranet e pesquisa (Chrome, Edge e Firefox): internet, intranet, extranet e protocolos básicos; HTTPS e certificados digitais; estratégias e operadores de busca; avaliação de fontes; desinformação e conteúdos manipulados. Correio eletrônico corporativo (Outlook, Thunderbird e Gmail): protocolos SMTP, POP3 e IMAP; webmail e clientes de e-mail; listas de distribuição, regras, calendários e convites; phishing e variações, falsificação de remetente e cuidados com dados sigilosos. Computação em nuvem e trabalho colaborativo (Microsoft 365, Google Workspace, Teams, Meet e Zoom): compartilhamento por usuários, grupos e links; permissões, coautoria e histórico de versões; transferência e revogação de acesso; riscos de links públicos e permissões excessivas. Fundamentos de sistemas de informação: dado, informação e conhecimento; conceitos básicos de banco de dados e qualidade dos dados; autenticação, autorização e auditoria; segregação de funções, princípio do menor privilégio, trilhas de auditoria e disponibilidade. Sistemas aplicados à Administração Pública: publicidade e transparência ativa e passiva; informações públicas, sigilosas e classificadas; restrição de acesso e necessidade de conhecimento; proteção de dados pessoais em documentos públicos; cuidados na publicação e no compartilhamento de documentos digitais.",
+   "Legislação e Ética no Serviço Público": "1. Legislação aplicada ao serviço público. 1.1. Lei Federal nº 13.709, de 14 de agosto de 2018 – Lei Geral de Proteção de Dados Pessoais (LGPD). 1.2. Lei Federal nº 12.527, de 18 de novembro de 2011 – Lei de Acesso à Informação (LAI). 2. Ética no serviço público. 2.1. Ética no serviço público. 2.2. Ética e função pública. 2.3. Ética e moral: definição e distinção. 2.4. Valores, virtude, honestidade, integridade, decoro e zelo no serviço público: conceitos. 2.5. Ética, democracia, cidadania e o papel do servidor público. 3. Princípios da Administração Pública aplicados à ética. 3.1. Princípios da legalidade, impessoalidade, moralidade, publicidade e eficiência. 3.2. Aplicação dos princípios éticos na Administração Pública. 4. Legislação Interna: 4.1. Lei Orgânica do Município de Petrolina. 4.2. Regimento Interno da Câmara Municipal de Petrolina, com alterações posteriores; 4.3. Lei Municipal nº 301/1991, com alterações posteriores (Estatuto dos Funcionários Públicos do Município de Petrolina): provimento, vacância, direitos e vantagens, deveres, proibições, responsabilidades e regime disciplinar. 4.4. Lei Municipal nº 3.960/2026 (Plano de Cargos, Carreira e Vencimentos do quadro de servidores públicos da Câmara Municipal de Petrolina): provimento, estágio probatório, progressão funcional, deveres, proibições e penalidades. 4.5. Lei Municipal nº 3.937/2026 (transformação e extinção de cargos do quadro permanente do Poder Legislativo Municipal)."
+  },
+  "medio": {
+   "Língua Portuguesa": "Leitura, compreensão e interpretação de textos: gêneros variados, com ênfase em inferência, ideia central e argumentação. Estruturação do texto e dos parágrafos: organização textual e progressão temática. Coesão e coerência textual: mecanismos de referenciação, substituição, repetição e conectivos. Articulação textual: pronomes e expressões referenciais, nexos e operadores sequenciais. Reescrita de frases: equivalência e transformação de estruturas. Significação contextual de palavras e expressões: sinonímia, antonímia e ambiguidade. Ortografia oficial: conforme o Acordo Ortográfico vigente. Acentuação gráfica. Pontuação: emprego da vírgula, ponto e vírgula, dois-pontos, travessão, parênteses e aspas. Morfologia e emprego das classes de palavras: substantivo, artigo, adjetivo, numeral, pronome, verbo, advérbio, preposição, conjunção e interjeição. Sintaxe: análise sintática (termos essenciais, integrantes e acessórios da oração; período composto por coordenação e subordinação). Vozes verbais: ativa, passiva e reflexiva. Concordância verbal e nominal. Regência verbal e nominal. Colocação pronominal. Crase. Variação linguística e adequação da linguagem. Figuras de linguagem: noções básicas.",
+   "Raciocínio Lógico-Matemático": "Raciocínio lógico numérico: resolução de problemas envolvendo números reais. Raciocínio lógico: proposições. Conectivos. Negação. Tabela verdade. Equivalência e implicação lógica. Diagramas lógicos. Calendários. Numeração. Razões especiais. Grandezas diretamente e inversamente proporcionais. Regra de três simples e compostas. Divisão proporcional. Porcentagem. Juros simples e compostos. Conjuntos. Múltiplos e divisores. Regras de divisibilidade. MDC e MMC. Sequências e padrões (com números, figuras, letras ou palavras). Progressões aritméticas e geométricas. Equações e sistemas do 1º e 2º graus. Problemas de contagem: Princípio Aditivo e Princípio Multiplicativo. Arranjos. Combinações. Permutações. Probabilidade da união de dois eventos. Probabilidade condicional. Probabilidade de eventos independentes. Média aritmética simples e ponderada. Perímetro e área de figuras planas. Sistemas Legal de Medidas: medidas de comprimento, área, volume, massa, capacidade e tempo. Interpretação de gráficos e tabelas.",
+   "Legislação e Ética no Serviço Público": "1. Legislação aplicada ao serviço público. 1.1. Lei Federal nº 13.709, de 14 de agosto de 2018 – Lei Geral de Proteção de Dados Pessoais (LGPD). 1.2. Lei Federal nº 12.527, de 18 de novembro de 2011 – Lei de Acesso à Informação (LAI). 2. Ética no serviço público. 2.1. Ética no serviço público. 2.2. Ética e função pública. 2.3. Ética e moral: definição e distinção. 2.4. Valores, virtude, honestidade, integridade, decoro e zelo no serviço público: conceitos. 2.5. Ética, democracia, cidadania e o papel do servidor público. 3. Princípios da Administração Pública aplicados à ética. 3.1. Princípios da legalidade, impessoalidade, moralidade, publicidade e eficiência. 3.2. Aplicação dos princípios éticos na Administração Pública. 4. Legislação Interna: 4.1. Lei Orgânica do Município de Petrolina. 4.2. Regimento Interno da Câmara Municipal de Petrolina. 4.3. Lei Municipal nº 301/1991 (Estatuto dos Funcionários Públicos do Município de Petrolina): provimento, vacância, direitos e vantagens, deveres, proibições, responsabilidades e regime disciplinar. 4.4. Lei Municipal nº 3.960/2026 (Plano de Cargos, Carreira e Vencimentos do quadro de servidores públicos da Câmara Municipal de Petrolina): provimento, estágio probatório, progressão funcional, deveres, proibições e penalidades. 4.5. Lei Municipal nº 3.937/2026 (transformação e extinção de cargos do quadro permanente do Poder Legislativo Municipal)."
+  }
+ },
+ "aviso": {
+  "titulo": "Confira a data da prova",
+  "texto": "O site da Câmara e o Edital nº 02 marcam a prova objetiva para 28/02/2027. A imprensa cita um novo edital que mudaria a data para 14/03/2027, mas a Câmara ainda não o publicou. Acompanhe no site do Idecan."
+ }
+}

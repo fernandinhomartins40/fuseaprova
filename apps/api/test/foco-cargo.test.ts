@@ -475,7 +475,7 @@ async function questaoExtra(cargo: string, assuntoId: string): Promise<string> {
   return q!.id;
 }
 
-describe('D103: quando o foco vale', () => {
+describe('D105: quando o foco vale', () => {
   it('sem a lista do edital, pede 3 temas, ou 200 questões em um ou dois', () => {
     expect(focoVale(3, 20, false)).toBe(true);
     expect(focoVale(2, 199, false)).toBe(false);
