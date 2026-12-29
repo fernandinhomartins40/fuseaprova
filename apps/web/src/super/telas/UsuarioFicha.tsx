@@ -8,7 +8,7 @@
 import { useMutation, useQuery } from '@tanstack/react-query';
 import { useState } from 'react';
 import { Link, useParams } from 'react-router-dom';
-import { formatarReais, PAPEIS, type Papel } from '@fuse/shared';
+import { formatarReais, PAPEIS, SENHA_MINIMA, type Papel } from '@fuse/shared';
 import type { ConcursoDoUsuario, FichaUsuarioResposta, Reconfirmacao, UsuarioConcursoAcaoResposta } from '@fuse/shared/api';
 import { api, mensagemDeErro } from '../../admin/api';
 import { Alerta, Botao, Cartao, CampoSelecao, CampoTexto, Consulta, Marcar, Selo, Tabela, estilos as a } from '../../admin/componentes/ui';
@@ -17,7 +17,7 @@ import { AcaoConfirmada, AprovarManual } from '../acoes';
 import { AcoesFicha, CartaoLinha, Cartoes, Pagina, estilosSuper as s, useCelular } from '../componentes';
 import { baixarJson, caminho, NOMES_METODO, NOMES_PAPEL, produtoDoPedido, tomPapel } from '../util';
 
-type Aberta = null | 'editar' | 'senha' | 'bloquear' | 'desbloquear' | 'papel' | 'liberar' | 'revogar' | 'manual' | 'excluir' | 'exportar';
+type Aberta = null | 'editar' | 'senha' | 'definirSenha' | 'bloquear' | 'desbloquear' | 'papel' | 'liberar' | 'revogar' | 'manual' | 'excluir' | 'exportar';
 
 const nomeConcurso = (p: Parameters<typeof produtoDoPedido>[0]) => produtoDoPedido(p);
 const cupom = (p: { cupomCodigo: string | null }) => p.cupomCodigo ?? '—';
@@ -169,6 +169,7 @@ export default function UsuarioFicha() {
   const { id = '' } = useParams();
   const [aberta, setAberta] = useState<Aberta>(null);
   const [edicao, setEdicao] = useState({ nome: '', email: '', celular: '' });
+  const [senhaNova, setSenhaNova] = useState('');
   const [revogarSessoes, setRevogarSessoes] = useState(true);
   const [papel, setPapel] = useState<Papel>('aluno');
   const [emailConfirmado, setEmailConfirmado] = useState('');
@@ -266,6 +267,15 @@ export default function UsuarioFicha() {
                         setAberta('papel');
                       },
                     },
+                    // D103: aluno que perdeu o e-mail; a equipe continua só pelo link.
+                    ehAluno &&
+                      !u.bloqueado && {
+                        rotulo: 'Definir senha nova',
+                        aoClicar: () => {
+                          setSenhaNova('');
+                          setAberta('definirSenha');
+                        },
+                      },
                     { rotulo: 'Forçar troca de senha', aoClicar: () => setAberta('senha') },
                     u.bloqueado ? { rotulo: 'Desbloquear', aoClicar: () => setAberta('desbloquear') } : { rotulo: 'Bloquear', aoClicar: () => setAberta('bloquear') },
                     { rotulo: 'Exportar dados (LGPD)', carregando: exportar.isPending, aoClicar: () => setAberta('exportar') },
@@ -441,6 +451,27 @@ export default function UsuarioFicha() {
               >
                 <p>O usuário recebe um link para criar uma senha nova.</p>
                 <Marcar rotulo="Encerrar também as sessões abertas" checked={revogarSessoes} onChange={(e) => setRevogarSessoes(e.target.checked)} />
+              </AcaoConfirmada>
+              <AcaoConfirmada
+                titulo="Definir senha nova"
+                aberta={aberta === 'definirSenha'}
+                aoFechar={fechar}
+                rotuloConfirmar="Salvar senha"
+                reconfirmar
+                podeConfirmar={senhaNova.length >= SENHA_MINIMA}
+                executar={(motivo, confirmacao) =>
+                  api('superUsuarioDefinirSenha', { params: { id }, corpo: { senha: senhaNova, motivo, confirmacao: confirmacao ?? {} } })
+                }
+                sucesso={`Senha trocada. O aluno já entra com ${u.email} e a senha nova.`}
+              >
+                <p>Use quando o aluno perdeu o e-mail. Ele sai de todos os aparelhos e entra com a senha que você passar.</p>
+                <CampoTexto
+                  rotulo="Senha nova"
+                  autoComplete="off"
+                  value={senhaNova}
+                  onChange={(e) => setSenhaNova(e.target.value)}
+                  ajuda={`Pelo menos ${SENHA_MINIMA} caracteres. O aluno pode trocar depois no perfil.`}
+                />
               </AcaoConfirmada>
               <AcaoConfirmada
                 titulo="Bloquear a conta?"

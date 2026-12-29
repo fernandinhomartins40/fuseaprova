@@ -1918,6 +1918,16 @@ export const ROTAS = {
     resposta: OkResposta,
     limite: LIMITE_SUPER,
   }),
+  superUsuarioDefinirSenha: rota({
+    metodo: 'POST',
+    caminho: '/super/usuarios/:id/senha',
+    guarda: 'superadmin',
+    descricao: 'Define a senha de um aluno e encerra as sessões dele.',
+    params: IdParams,
+    corpo: sa.DefinirSenhaEntrada,
+    resposta: OkResposta,
+    limite: LIMITE_SUPER,
+  }),
   superUsuarioBloquear: rota({
     metodo: 'POST',
     caminho: '/super/usuarios/:id/bloquear',

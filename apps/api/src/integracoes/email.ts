@@ -228,7 +228,7 @@ export function emailAvisoTrocaEmail(d: { nome: string; emailAntigo: string; ema
   const nome = primeiroNome(d.nome);
   const data = `${formatarDataBR(diaSP(d.quando))} às ${horaMinutoSP(d.quando)}`;
   const novo = d.emailNovo.replace(/^(.).*(@.*)$/, '$1***$2');
-  const texto = `O e-mail de acesso da sua conta no painel do Fuse Aprova foi trocado por um superadmin em ${data} (Brasília), para ${novo}. A partir de agora os links de senha vão para o endereço novo. Se você não pediu essa troca, avise o responsável pelo Fuse Aprova imediatamente.`;
+  const texto = `O e-mail de acesso da sua conta no Fuse Aprova foi trocado pela nossa equipe em ${data} (Brasília), para ${novo}. A partir de agora os links de senha vão para o endereço novo. Se você não pediu essa troca, avise a equipe do Fuse Aprova imediatamente.`;
   const html = layoutEmail('O e-mail da sua conta foi trocado', `${pEmail(`Olá, ${esc(nome)}.`)}\n${avisoEmail(esc(texto))}`, {
     appUrl: d.appUrl,
     capi: 'explicando',

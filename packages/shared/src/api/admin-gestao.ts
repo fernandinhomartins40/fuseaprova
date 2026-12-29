@@ -148,6 +148,7 @@ export const ACOES_AUDITORIA = [
   'asaas.webhook_reativar',
   'usuario.editar',
   'usuario.forcar_senha',
+  'usuario.definir_senha',
   'usuario.bloquear',
   'usuario.desbloquear',
   'usuario.teste_liberar',

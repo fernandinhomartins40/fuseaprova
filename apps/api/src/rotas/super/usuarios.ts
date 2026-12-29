@@ -23,7 +23,7 @@ import { reconfirmar } from '../../servicos/doisfatores.js';
 import { alunoAlvo, concursoEstaLiberado } from '../../servicos/pagamentoManual.js';
 import { dominioPorDisciplina } from '../../servicos/dominio.js';
 import { anonimizarUsuario, exportarDadosUsuario } from '../../servicos/lgpd.js';
-import { bloquearConta, criarLinkSenha, desbloquearConta, enviarLinkSenha } from '../../servicos/contaUsuario.js';
+import { bloquearConta, criarLinkSenha, definirSenha, desbloquearConta, enviarLinkSenha } from '../../servicos/contaUsuario.js';
 import { encerrarSessoesDoUsuario } from '../../servicos/sessoes.js';
 import { cargoDoUsuario, revisoesPendentes } from '../../servicos/usuario.js';
 import { contar, contem, dataSql, iso, isoOuNull, type Db } from '../../util.js';
@@ -384,10 +384,11 @@ export function rotasSuperUsuarios(r: Registrador): void {
     }
     let revogadas = 0;
     if (trocaEmail) {
-      // O endereço antigo fica sabendo; na equipe, os links de senha pendentes e as sessões caem.
+      // O endereço antigo fica sabendo e os links de senha já enviados para ele deixam de valer;
+      // na equipe, as sessões também caem.
       deps.enviarEmail(emailAvisoTrocaEmail({ nome: antes.nome, emailAntigo: antes.email, emailNovo: depois.email, quando: agora, appUrl: deps.config.appUrl }));
+      await deps.db.delete(redefinicoesSenha).where(eq(redefinicoesSenha.usuarioId, antes.id));
       if (antes.papel !== 'aluno' && antes.id !== usuario.id) {
-        await deps.db.delete(redefinicoesSenha).where(eq(redefinicoesSenha.usuarioId, antes.id));
         revogadas = await encerrarSessoesDoUsuario(deps.db, antes.id);
       }
     }
@@ -407,6 +408,20 @@ export function rotasSuperUsuarios(r: Registrador): void {
     if (u.papel !== 'aluno') await exigirReconfirmacao(ctx, corpo.confirmacao, 'forçar a troca de senha de uma conta da equipe');
     const revogadas = await enviarLinkSenha(deps, u, agora, !!corpo.revogarSessoes);
     await auditarSuper(ctx, 'usuario.forcar_senha', `usuario:${u.id}`, { motivo: corpo.motivo, detalhes: { para: u.email, revogadas } });
+    return { ok: true as const };
+  });
+
+  /** D103: para o aluno que perdeu o e-mail. A equipe continua só pelo link (S-11). */
+  r.rota('superUsuarioDefinirSenha', async (ctx) => {
+    const { deps, params, corpo, usuario, agora } = ctx;
+    await reconfirmar(deps, usuario, corpo.confirmacao, agora);
+    const u = await usuarioPorId(deps.db, params.id);
+    if (u.excluidoEm) throw falha('conflito', 'Esta conta foi excluída.');
+    if (u.papel !== 'aluno') throw falha('conflito', 'Só dá para definir a senha de alunos. Para a equipe, envie o link de senha.');
+    if (u.bloqueadoEm) throw falha('conflito', 'A conta está bloqueada: desbloqueie antes de definir a senha.');
+    const revogadas = await definirSenha(deps.db, u, corpo.senha);
+    // A senha nunca vai para a auditoria.
+    await auditarSuper(ctx, 'usuario.definir_senha', `usuario:${u.id}`, { motivo: corpo.motivo, detalhes: { revogadas } });
     return { ok: true as const };
   });
 

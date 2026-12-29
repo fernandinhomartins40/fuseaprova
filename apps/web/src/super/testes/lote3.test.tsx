@@ -171,6 +171,29 @@ describe('Reconfirmação das ações sobre a equipe (S-11)', () => {
     expect(within(dialogo).getByText('Confirme que é você')).toBeInTheDocument();
   });
 
+  it('D103: define a senha nova de um aluno; na equipe o botão não aparece', async () => {
+    const usuario = userEvent.setup();
+    const { chamadas } = simularFetch({
+      ...BASE,
+      [`GET /super/usuarios/${IDS.usuario}`]: ficha(),
+      [`POST /super/usuarios/${IDS.usuario}/senha`]: { ok: true },
+    });
+    const { unmount } = renderizarSuper(`/super/usuarios/${IDS.usuario}`, 1280);
+    await usuario.click(await screen.findByRole('button', { name: 'Definir senha nova' }));
+    const dialogo = await screen.findByRole('dialog', { name: 'Definir senha nova' });
+    await usuario.type(within(dialogo).getByLabelText('Senha nova'), 'capivara-2027');
+    await usuario.type(within(dialogo).getByLabelText(/Motivo/), 'Perdeu o e-mail');
+    await usuario.type(within(dialogo).getByLabelText('Sua senha'), 'senha-do-dono');
+    await usuario.click(within(dialogo).getByRole('button', { name: 'Salvar senha' }));
+    expect(await within(dialogo).findByText(/Senha trocada/)).toBeInTheDocument();
+    expect(chamadas.find((c) => c.caminho.endsWith('/senha'))!.corpo).toEqual({ senha: 'capivara-2027', motivo: 'Perdeu o e-mail', confirmacao: { senha: 'senha-do-dono' } });
+    unmount();
+    simularFetch({ ...BASE, [`GET /super/usuarios/${IDS.usuario}`]: ficha({ papel: 'admin' }) });
+    renderizarSuper(`/super/usuarios/${IDS.usuario}`, 1280);
+    await screen.findByRole('button', { name: /Forçar troca de senha/ });
+    expect(screen.queryByRole('button', { name: 'Definir senha nova' })).toBeNull();
+  });
+
   it('400 campos.confirmacao: a folha passa a pedir a senha e explica', async () => {
     const usuario = userEvent.setup();
     const { chamadas } = simularFetch({

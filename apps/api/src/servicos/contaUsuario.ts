@@ -3,16 +3,17 @@
  * (super painel). Quem chama confere permissão, motivo e auditoria; aqui ficam só os efeitos.
  */
 import { createHash } from 'node:crypto';
-import { eq } from 'drizzle-orm';
+import { eq, or, sql } from 'drizzle-orm';
 import { schema } from '@fuse/db';
 import { VALIDADE_LINK_SENHA_MS } from '@fuse/shared/api';
 import type { Deps, Usuario } from '../contexto.js';
 import { emailRecuperacao } from '../integracoes/email.js';
 import { garantirOutroSuperadmin } from '../rotas/super/comum.js';
 import type { Db } from '../util.js';
+import { gerarHashSenha } from './senhas.js';
 import { encerrarSessoesDoUsuario, gerarToken } from './sessoes.js';
 
-const { usuarios, redefinicoesSenha } = schema;
+const { usuarios, redefinicoesSenha, limitesContagem } = schema;
 
 const hashSimples = (t: string) => createHash('sha256').update(t).digest('hex');
 
@@ -57,6 +58,31 @@ export async function desbloquearConta(db: Db, usuarioId: string): Promise<void>
     .update(usuarios)
     .set({ bloqueadoEm: null, bloqueioMotivo: null })
     .where(eq(usuarios.id, usuarioId));
+}
+
+/**
+ * D103: grava a senha nova, invalida os links pendentes, derruba as sessões e zera o limite de
+ * tentativas de login do e-mail (quem errou demais entra na hora). Devolve quantas sessões caíram.
+ */
+export async function definirSenha(
+  db: Db,
+  u: Pick<Usuario, 'id' | 'email'>,
+  senha: string,
+): Promise<number> {
+  const senhaHash = await gerarHashSenha(senha);
+  return db.transaction(async (tx) => {
+    await tx.update(usuarios).set({ senhaHash }).where(eq(usuarios.id, u.id));
+    await tx.delete(redefinicoesSenha).where(eq(redefinicoesSenha.usuarioId, u.id));
+    await tx
+      .delete(limitesContagem)
+      .where(
+        or(
+          eq(limitesContagem.chave, `login:email:${u.email}`),
+          sql`starts_with(${limitesContagem.chave}, ${`login:email-ip:${u.email}:`})`,
+        ),
+      );
+    return encerrarSessoesDoUsuario(tx, u.id);
+  });
 }
 
 /** Manda por e-mail o link para definir uma senha nova; opcionalmente derruba as sessões. */

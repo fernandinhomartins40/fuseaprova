@@ -1039,3 +1039,10 @@ R$ 197 até a data da tabela e R$ 297 depois (D85). Palmital conferido igual ant
 - **Nova Mamoré:** cargo com várias escolas virou um só, com as vagas somadas e os códigos nos requisitos.
 - **Periquito:** as inscrições só abrem em 01/03/2027.
 - **União** é uma das cerca de 30 cidades do SimPIAUÍ (COPESE/UFPI), que têm o mesmo regulamento e os mesmos cadernos de prova. O gerador de União serve de base para as outras.
+
+## D103: senha do aluno definida pelo superadmin (28/12/2026, pedido do dono)
+
+- Muitos alunos perderam o acesso ao próprio e-mail, e o link de senha não chega até eles. O superadmin troca o e-mail em "Editar dados" e agora também define a senha (`POST /super/usuarios/:id/senha`), no `/super` e no Fuse Control.
+- Vale só para aluno. Conta da equipe continua pelo link de senha (S-11). Pede motivo e reconfirmação e fica na auditoria, sem a senha.
+- Definir a senha encerra as sessões, invalida os links pendentes e zera o limite de tentativas de login daquele e-mail. Trocar o e-mail também invalida os links já enviados ao endereço antigo.
+- Fica fora do conector de IA (MCP).

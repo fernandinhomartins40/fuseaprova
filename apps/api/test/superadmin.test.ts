@@ -441,6 +441,39 @@ describe('usuários, equipe e LGPD', () => {
     expect(t.mailer.enviados.at(-1)).toMatchObject({ para: a.email, assunto: 'Fuse Aprova: crie uma nova senha' });
   });
 
+  it('D103: define a senha de um aluno que perdeu o e-mail', async () => {
+    const a = await t.cadastrar();
+    const conf = { senha: sup.senha };
+    const chamar = (id: string, corpo: Record<string, unknown>) =>
+      t.chamar('superUsuarioDefinirSenha', { cookie: sup.cookie, params: { id }, corpo: { senha: 'senha-nova-123', motivo: 'Perdeu o e-mail', confirmacao: conf, ...corpo } as never });
+    expect((await chamar(a.id, { confirmacao: undefined })).statusCode).toBe(400);
+    expect((await chamar(a.id, { confirmacao: { senha: 'errada-errada' } })).statusCode).toBe(403);
+    expect((await chamar(a.id, { senha: 'curta' })).statusCode).toBe(400);
+    expect((await t.chamar('superUsuarioDefinirSenha', { cookie: a.cookie, params: { id: a.id }, corpo: { senha: 'senha-nova-123', motivo: 'Invasão', confirmacao: conf } })).statusCode).toBe(403);
+    // A equipe continua só pelo link.
+    expect((await chamar((await t.admin()).id, {})).statusCode).toBe(409);
+
+    // Troca o e-mail e a senha: os links antigos caem, as sessões também, e o limite de login é zerado.
+    await t.chamar('authRecuperar', { corpo: { email: a.email } });
+    const email = `novo.${Date.now()}@teste.com`;
+    expect((await t.chamar('superUsuarioEditar', { cookie: sup.cookie, params: { id: a.id }, corpo: { email, motivo: 'Perdeu o e-mail' } })).statusCode).toBe(200);
+    const links = () => t.db.select().from(schema.redefinicoesSenha).where(eq(schema.redefinicoesSenha.usuarioId, a.id));
+    expect(await links()).toHaveLength(0);
+    const chaves = [`login:email:${email}`, `login:email-ip:${email}:1.2.3.4`];
+    for (const chave of [...chaves, 'login:email:outro@teste.com']) await t.db.insert(schema.limitesContagem).values({ chave, n: 99, janelaFim: new Date(Date.now() + 900_000) });
+    const ok = await chamar(a.id, {});
+    expect(ok.statusCode, ok.body).toBe(200);
+    expect((await t.chamar('meObter', { cookie: a.cookie })).statusCode).toBe(401);
+    expect((await t.chamar('authLogin', { corpo: { email, senha: a.senha } })).statusCode).toBe(401);
+    expect((await t.chamar('authLogin', { corpo: { email, senha: 'senha-nova-123' } })).statusCode).toBe(200);
+    const restantes = (await t.db.select().from(schema.limitesContagem)).map((l) => l.chave);
+    expect(restantes).toContain('login:email:outro@teste.com');
+    for (const chave of chaves) expect(restantes).not.toContain(chave);
+    const logs = await t.db.select().from(schema.auditoria).where(eq(schema.auditoria.alvo, `usuario:${a.id}`));
+    expect(logs.map((l) => l.acao)).toContain('usuario.definir_senha');
+    expect(JSON.stringify(logs)).not.toContain('senha-nova-123');
+  });
+
   it('filtros e CSV de usuários', async () => {
     const pagos = (await t.chamar('superUsuariosListar', { cookie: sup.cookie, query: { pago: 'true', papel: 'aluno', porPagina: 100 } })).json();
     expect(pagos.itens.every((u: { pago: boolean }) => u.pago)).toBe(true);

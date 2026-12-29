@@ -15,7 +15,7 @@ import {
   type StatusPedido,
 } from '../dominio.js';
 import { ExportarResposta } from './me.js';
-import { CampoCelular, CampoEmail, CampoNome } from './auth.js';
+import { CampoCelular, CampoEmail, CampoSenha, CampoNome } from './auth.js';
 import {
   BoolQuery,
   DataHora,
@@ -823,6 +823,17 @@ export const ForcarSenhaEntrada = z.object({
   confirmacao: Reconfirmacao.optional(),
 });
 export type ForcarSenhaEntrada = z.input<typeof ForcarSenhaEntrada>;
+
+/**
+ * POST /super/usuarios/:id/senha (D103): o superadmin define a senha de um aluno que perdeu o
+ * e-mail. Encerra as sessões e invalida os links de senha pendentes.
+ */
+export const DefinirSenhaEntrada = z.object({
+  senha: CampoSenha,
+  motivo: MotivoObrigatorio,
+  confirmacao: Reconfirmacao,
+});
+export type DefinirSenhaEntrada = z.input<typeof DefinirSenhaEntrada>;
 
 /** POST /super/usuarios/:id/bloquear e /desbloquear */
 /** POST /super/usuarios/:id/teste-24h (D39): resposta com o novo fim do teste. */
