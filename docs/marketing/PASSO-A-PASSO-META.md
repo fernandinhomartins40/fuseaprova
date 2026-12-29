@@ -67,6 +67,7 @@ Só passar para a próxima com tudo marcado (regra do dono, 28/12/2026):
 | Criar o pixel pelo Gerenciador de Eventos | Várias telas de instalação e o pixel não foi criado | Criar em Configurações |
 | Ligar o Instagram pelo link do Facebook | O dono não conseguiu | Usar o aplicativo |
 | Atribuir o Instagram ao zapfuse | Não foi preciso | Só a Página |
+| Só pôr o Instagram no portfólio, sem ligar à Página (MercadoFlow) | A conta não apareceu no painel | Conta profissional (passo 1) e ligação à Página (passo 3) são obrigatórias |
 | Conectar a conta de anúncios depois, em "Ativos conectados" | Não foi preciso | A própria criação do pixel oferece |
 
 **Ainda não testado:** os pixels do Bora Marca e da Apostila Certa não receberam evento. Se o envio falhar por permissão, atribuir o pixel ao zapfuse (passo 5, em Conjuntos de dados).
@@ -78,7 +79,7 @@ Só passar para a próxima com tudo marcado (regra do dono, 28/12/2026):
 | Bora Marca | Página completa; a API não mostra bio nem link do Instagram (conferir) | 1680187407176461 | enviado em 28/12 (só contas criadas pelo site), falta o primeiro evento |
 | Digiurban | Página completa (28/12); @digiurbanapp ligado, falta nome, foto, bio e link do Instagram | 1216956111009136 | no ar em 28/12 (só o pedido de demonstração), falta o primeiro evento |
 | Apostila Certa | ok | 3758120261009599 | ligado em 28/12, falta o primeiro evento |
-| MercadoFlow | Página "Mercado Flow" completa (29/12); falta o Instagram | 1812547436481590 | publicado em 29/12 (cadastro pelo site e primeiro pagamento), falta o primeiro evento |
+| MercadoFlow | Página "Mercado Flow" completa e @mercadoflow.app no painel (29/12); conferir bio e link do Instagram | 1812547436481590 | publicado em 29/12 (cadastro pelo site e primeiro pagamento), falta o primeiro evento |
 | Rapidinho Entrega | falta | falta | falta |
 
 **Antes de ligar o envio de um produto:** ler a política de privacidade dele. Se ela disser que não usa dados para publicidade (Bora Marca e Digiurban diziam), a política muda junto com o envio, e contas antigas e apps ficam de fora.
