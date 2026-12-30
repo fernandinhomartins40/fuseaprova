@@ -50,7 +50,7 @@ import {
   travarUsuario,
   verificarConquistas,
 } from './progresso.js';
-import { chanceAltaSql, chanceDaQuestao, contextoChance } from './chance.js';
+import { chanceAltaSql, chanceDaQuestao, contextoChance, porChance } from './chance.js';
 import { focoNaArea, questaoDoFoco, revisaoNoFoco, type Foco } from './foco.js';
 import { marcarBloco } from './intensivo.js';
 import { carregarQuestoes, cifrarCorrecao, emOrdem, questaoVisivel } from './questoes.js';
@@ -221,6 +221,7 @@ export async function respostaInicio(
   agora: Date,
 ): Promise<IniciarSessaoResposta> {
   const mapa = await carregarQuestoes(db, sessao.questoes, { revisao });
+  await porChance(db, u.id, mapa);
   const vidas = vidasAtuais(u, agora);
   const lista = emOrdem(sessao.questoes, mapa);
   // D28: correção instantânea no aparelho (questão anulada fica de fora e vai ao servidor).
@@ -530,7 +531,7 @@ export async function responder(
       total: s.questoes.length,
     };
   });
-  // D78: só depois de responder (a resposta já foi gravada), nunca antes.
+  // D78: para o app anterior à D106, que só lê a chance na correção.
   return { ...r, chance: await chanceDaQuestao(deps.db, usuario.id, e.questaoId) };
 }
 

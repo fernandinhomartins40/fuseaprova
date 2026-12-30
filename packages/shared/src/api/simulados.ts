@@ -32,8 +32,18 @@ export const RespostaSimulado = z.object({
   letra: ZLetra.nullable(),
   /** Marcada "para revisar depois" na grade 1–40. */
   revisarDepois: z.boolean(),
+  /** D106: o aluno verificou a resposta; a letra não muda mais. */
+  verificada: z.boolean().optional(),
 });
 export type RespostaSimulado = z.infer<typeof RespostaSimulado>;
+
+/** D106: correção de uma questão verificada durante o simulado (a explicação fica para o resultado). */
+export const CorrecaoSimulado = z.object({
+  gabarito: ZLetra,
+  acertou: z.boolean(),
+  anulada: z.boolean(),
+});
+export type CorrecaoSimulado = z.infer<typeof CorrecaoSimulado>;
 
 export const QuestaoDoSimulado = z.object({
   numero: z.number().int().min(1),
@@ -60,6 +70,8 @@ export const SimuladoAndamento = z.object({
   questoes: z.array(QuestaoDoSimulado),
   /** Respostas salvas, por id da questão. */
   respostas: z.record(Uuid, RespostaSimulado),
+  /** D106: só das questões já verificadas, por id. */
+  correcoes: z.record(Uuid, CorrecaoSimulado).optional(),
 });
 export type SimuladoAndamento = z.infer<typeof SimuladoAndamento>;
 
@@ -153,11 +165,15 @@ export const SimuladosHistoricoResposta = z.object({
 });
 export type SimuladosHistoricoResposta = z.infer<typeof SimuladosHistoricoResposta>;
 
-/** PUT /simulados/:id/resposta — salva sem feedback. */
+/**
+ * PUT /simulados/:id/resposta — salva a letra. D106: com `verificar`, trava a letra e devolve a
+ * correção; depois disso, outra letra dá 409.
+ */
 export const SalvarRespostaSimuladoEntrada = z.object({
   questaoId: Uuid,
   letra: ZLetra.nullable(),
   revisarDepois: z.boolean().optional(),
+  verificar: z.boolean().optional(),
 });
 export type SalvarRespostaSimuladoEntrada = z.infer<typeof SalvarRespostaSimuladoEntrada>;
 
@@ -165,6 +181,7 @@ export const SalvarRespostaSimuladoResposta = z.object({
   ok: z.literal(true),
   msRestantes: z.number().int(),
   emBranco: z.number().int(),
+  correcao: CorrecaoSimulado.optional(),
 });
 export type SalvarRespostaSimuladoResposta = z.infer<typeof SalvarRespostaSimuladoResposta>;
 

@@ -1,9 +1,10 @@
 import { useEffect, useId, useRef, useState, type ReactNode } from 'react';
-import { fraseChance, NOMES_NIVEL_CHANCE, NOTA_CHANCE, type NivelChance } from '@fuse/shared';
+import { fraseChance, NOTA_CHANCE } from '@fuse/shared';
 import type { AulaQuestao, ChanceDeCair } from '@fuse/shared/api';
 import { AulaTema } from './AulaTema';
 import { Botao3D } from './Botao3D';
-import { Chip, type VarianteChip } from './Chip';
+import { BarraChance } from './BarraChance';
+import { Chip } from './Chip';
 import { Imagem } from './Imagem';
 import { IconeTraco } from './IconeTraco';
 import s from './FolhaFeedback.module.css';
@@ -18,7 +19,7 @@ export interface FolhaFeedbackProps {
   explicacao: ReactNode;
   /** Cartão "Dica de bolso" (erro). */
   dicaBolso?: string | null;
-  /** D78: selo "Chance de cair" (só depois de responder; null = sem histórico de prova). */
+  /** D78, D106: a mesma barrinha da questão, com a frase do histórico. */
   chance?: ChanceDeCair | null;
   /** Linha "Essa questão volta na sua revisão amanhã". */
   linhaRevisao?: string | null;
@@ -36,11 +37,6 @@ export interface FolhaFeedbackProps {
 
 type Estado = 'recolhida' | 'aberta' | 'cheia';
 
-const CHIP_CHANCE: Record<NivelChance, VarianteChip> = {
-  alta: 'laranja',
-  media: 'ouro',
-  baixa: 'neutro',
-};
 type Aba = 'resposta' | 'tema' | 'anotar';
 
 const CHAVE_DETALHE = 'fa:folha-detalhe-aberto';
@@ -244,9 +240,7 @@ export function FolhaFeedback({
                 ) : null}
                 {chance ? (
                   <div className={s.chance}>
-                    <Chip variante={CHIP_CHANCE[chance.nivel]}>
-                      Chance de cair: {NOMES_NIVEL_CHANCE[chance.nivel]}
-                    </Chip>
+                    <BarraChance chance={chance} />
                     <p>{fraseChance(chance)}</p>
                     <p className={s.chanceNota}>{NOTA_CHANCE}</p>
                   </div>

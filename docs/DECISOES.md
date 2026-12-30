@@ -1052,3 +1052,12 @@ R$ 197 até a data da tabela e R$ 297 depois (D85). Palmital conferido igual ant
 - O Fuse Concursos é um perfil de notícias de concursos no Instagram e no Facebook. A página dele é `/fuseconcursos`, só no site, porque `/concursos` já é a vitrine do Fuse Aprova.
 - Lista só os concursos com inscrição aberta hoje, pelo prazo que acaba antes, com filtro por estado. Usa os dados de `/publico/concursos`.
 - O rodapé diz às claras que o perfil é da equipe do Fuse Aprova.
+
+## D106: verificar no simulado e barrinha da chance de cair (30/12/2026, pedido do dono)
+
+- **Verificar no simulado.** Cada questão tem VERIFICAR RESPOSTA, nos dois modos. A correção aparece na hora (verde e vermelho), sem a explicação, que fica para o resultado. Depois de verificar, a letra trava no servidor (409 em outra letra). Responder sem verificar continua valendo.
+- O erro verificado entra na revisão na hora, mesmo que o simulado seja descartado; a entrega não conta de novo. A anotação passa a valer para questão verificada.
+- **Barrinha.** Toda questão (trilha, revisão, reforço, intensivão, offline e simulado) mostra três barras: verde (pouco provável de cair), amarela (provável) e vermelha (muito provável), com um "i" que avisa que é probabilidade. Substitui a regra da D78 de só mostrar depois da resposta: a barra não dá pista do gabarito.
+- **Corte novo.** Com o da D78, perto de 65% das questões davam "alta". Agora é alta com 3 provas da banca, 2 do cargo, 2 provas com assunto entre os 20% que mais caem, ou assunto entre os 5%. Média com 2 provas ou assunto entre os 20%. Vale também para "Mais cobradas" e para a ordem da revisão.
+- Questão sem histórico (autoral) usa só o assunto, e o texto diz que ela ainda não apareceu nas provas.
+- **Ajudas menores.** "Videoaula" e "Entenda o tema" viraram dois botões pequenos depois das alternativas, para não se misturar com o enunciado.

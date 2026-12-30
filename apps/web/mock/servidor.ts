@@ -53,7 +53,9 @@ import {
   PRECO_APOSTILAS_CENTAVOS,
   ROTAS,
   seloSimulado,
+  type ChanceDeCair,
   type CodigoErro,
+  type CorrecaoSimulado,
   type IntensivoHojeResposta,
   type NomeRota,
   type QuestaoParaAluno,
@@ -112,11 +114,15 @@ interface SessaoEstudo {
 }
 interface SimuladoMock {
   id: string;
+  modo: 'prova' | 'treino';
   cargo: { id: string; nome: string };
   iniciadoEm: Date;
   terminaEm: Date;
   itens: { numero: number; bloco: SlugDisciplina; q: QuestaoMock; id: string }[];
-  respostas: Record<string, { letra: Letra | null; revisarDepois: boolean }>;
+  respostas: Record<
+    string,
+    { letra: Letra | null; revisarDepois: boolean; verificada?: boolean }
+  >;
   entregue: null | { em: Date; automatica: boolean };
 }
 
@@ -396,6 +402,13 @@ function redacaoMock(id: string): Redacao {
 const hoje = () => diaSP(agora());
 const uuid = () => crypto.randomUUID();
 
+/** D106: uma de cada cor, para ver as três barrinhas. */
+const CHANCES_MOCK: ChanceDeCair[] = [
+  { nivel: 'baixa', provas: 0, provasDoCargo: 0, ultimoAno: null, assuntoMaisCai: false },
+  { nivel: 'media', provas: 2, provasDoCargo: 1, ultimoAno: 2023, assuntoMaisCai: false },
+  { nivel: 'alta', provas: 5, provasDoCargo: 2, ultimoAno: 2025, assuntoMaisCai: true },
+];
+
 function paraAluno(q: QuestaoMock, revisao = false, id = q.id): QuestaoParaAluno {
   const d = DISCIPLINAS[q.disciplina];
   return {
@@ -419,6 +432,7 @@ function paraAluno(q: QuestaoMock, revisao = false, id = q.id): QuestaoParaAluno
     },
     videoaula: null,
     revisao,
+    chance: CHANCES_MOCK[q.enunciado.length % 3],
   };
 }
 
@@ -1700,6 +1714,7 @@ const H: Partial<Record<NomeRota, Handler>> = {
   },
 
   simuladoCriar: ({ corpo }) => {
+    const { modo = 'prova' } = corpo as { modo?: SimuladoMock['modo'] };
     const cargo = cargosAtivos().find((c) => c.id === (corpo as { cargoId: string }).cargoId);
     if (!cargo) throw new Falha(404, 'nao_encontrado');
     const blocos: SlugDisciplina[] = [
@@ -1712,6 +1727,7 @@ const H: Partial<Record<NomeRota, Handler>> = {
     const ini = agora();
     const sim: SimuladoMock = {
       id: uuid(),
+      modo,
       cargo: { id: cargo.id, nome: cargo.nome },
       iniciadoEm: ini,
       terminaEm: new Date(ini.getTime() + 4 * 3600_000),
@@ -1731,9 +1747,21 @@ const H: Partial<Record<NomeRota, Handler>> = {
     );
     return {
       emAndamento: andamento
-        ? { id: andamento.id, terminaEm: andamento.terminaEm.toISOString(), cargo: andamento.cargo }
+        ? {
+            id: andamento.id,
+            terminaEm: andamento.terminaEm.toISOString(),
+            cargo: andamento.cargo,
+            modo: andamento.modo,
+            msRestantes: Math.max(0, andamento.terminaEm.getTime() - Date.now()),
+          }
         : null,
-      itens: estado.historico,
+      itens: estado.historico.map((h) => ({
+        ...h,
+        modo: 'prova',
+        situacao: 'corrigido',
+        respondidas: h.totalQuestoes,
+        refeito: false,
+      })),
     };
   },
   simuladoObter: ({ params }) => {
@@ -1752,17 +1780,25 @@ const H: Partial<Record<NomeRota, Handler>> = {
     if (!sim) throw new Falha(404, 'nao_encontrado');
     if (sim.entregue || sim.terminaEm.getTime() <= Date.now())
       throw new Falha(409, 'simulado_encerrado');
-    const c = corpo as { questaoId: string; letra: Letra | null; revisarDepois?: boolean };
+    const c = corpo as { questaoId: string; letra: Letra | null; revisarDepois?: boolean; verificar?: boolean };
     const anterior = sim.respostas[c.questaoId];
+    if (anterior?.verificada && c.letra !== anterior.letra) throw new Falha(409, 'conflito');
     sim.respostas[c.questaoId] = {
       letra: c.letra,
       revisarDepois: c.revisarDepois ?? anterior?.revisarDepois ?? false,
+      verificada: Boolean(anterior?.verificada || c.verificar),
     };
     return {
       ok: true,
       msRestantes: sim.terminaEm.getTime() - Date.now(),
       emBranco: sim.itens.filter((i) => !sim.respostas[i.id]?.letra).length,
+      ...(c.verificar ? { correcao: correcoesMock(sim)[c.questaoId] } : {}),
     };
+  },
+  simuladoSinal: ({ params }) => {
+    const sim = estado.simulados.get(params.id!);
+    if (!sim) throw new Falha(404, 'nao_encontrado');
+    return { msRestantes: Math.max(0, sim.terminaEm.getTime() - Date.now()) };
   },
   simuladoEntregar: ({ params }) => {
     const sim = estado.simulados.get(params.id!);
@@ -2043,6 +2079,7 @@ function simAndamento(sim: SimuladoMock) {
     estado: 'andamento' as const,
     id: sim.id,
     cargo: sim.cargo,
+    modo: sim.modo,
     iniciadoEm: sim.iniciadoEm.toISOString(),
     terminaEm: sim.terminaEm.toISOString(),
     agora: agora().toISOString(),
@@ -2054,7 +2091,23 @@ function simAndamento(sim: SimuladoMock) {
       questao: paraAluno(i.q, false, i.id),
     })),
     respostas: sim.respostas,
+    correcoes: correcoesMock(sim),
   };
+}
+
+function correcoesMock(sim: SimuladoMock): Record<string, CorrecaoSimulado> {
+  return Object.fromEntries(
+    sim.itens
+      .filter((i) => sim.respostas[i.id]?.verificada)
+      .map((i) => [
+        i.id,
+        {
+          gabarito: i.q.gabarito,
+          acertou: sim.respostas[i.id]!.letra === i.q.gabarito,
+          anulada: false,
+        },
+      ]),
+  );
 }
 
 const NOMES_BLOCO: Record<SlugDisciplina, string> = {
@@ -2088,6 +2141,10 @@ function simResultado(sim: SimuladoMock) {
     estado: 'entregue' as const,
     id: sim.id,
     cargo: sim.cargo,
+    modo: sim.modo,
+    situacao: 'corrigido' as const,
+    respondidas: sim.itens.filter((i) => sim.respostas[i.id]?.letra).length,
+    recompensa: true,
     iniciadoEm: sim.iniciadoEm.toISOString(),
     entregueEm: em.toISOString(),
     entregaAutomatica: sim.entregue!.automatica,
@@ -2123,6 +2180,7 @@ function resultadoFicticio(h: (typeof estado.historico)[number]) {
   const ini = new Date(h.iniciadoEm);
   const sim: SimuladoMock = {
     id: h.id,
+    modo: 'prova',
     cargo: h.cargo,
     iniciadoEm: ini,
     terminaEm: new Date(ini.getTime() + 4 * 3600_000),

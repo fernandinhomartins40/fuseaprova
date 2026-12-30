@@ -467,64 +467,32 @@
   color: var(--fa-petroleo);
 }
 
-/* ---- D28: Entenda o tema ---- */
-.entendaTema {
+/* ---- D28, D41, D106: ajudas pequenas, depois das alternativas ---- */
+.ajudas {
   display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 12px;
+}
+.ajuda {
+  display: inline-flex;
   align-items: center;
-  gap: 12px;
-  width: 100%;
-  margin-bottom: 12px;
-  padding: 12px 14px;
-  border-radius: var(--fa-r-lg);
+  gap: 6px;
+  min-height: 44px;
+  padding: 0 14px;
+  border-radius: var(--fa-r-pill);
   border: 1.5px solid var(--fa-gold);
-  border-bottom-width: 4px;
   background: var(--fa-gold-soft);
   font: inherit;
-  text-align: left;
-  color: var(--fa-ink);
+  font-size: 13.5px;
+  font-weight: 800;
+  color: var(--fa-gold-ink);
   cursor: pointer;
 }
-.entendaTema:active {
-  transform: translateY(2px);
-  border-bottom-width: 2px;
-}
-/* D41: mesmo formato do "Entenda o tema" (as duas classes juntas), em roxo, para não confundir. */
-.videoaula {
-  border-color: var(--fa-purple);
+.ajudaVideo {
+  border-color: var(--fa-purple-line);
   background: var(--fa-purple-soft);
-}
-.videoaulaPlay {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  flex: none;
-  width: 30px;
-  height: 30px;
-  border-radius: 50%;
-  background: var(--fa-purple);
-  color: #fff;
-}
-.videoaulaTitulo {
-  font-size: 15.5px;
-  font-weight: 900;
   color: var(--fa-purple-shade);
-}
-.entendaTextos {
-  display: flex;
-  flex-direction: column;
-  gap: 2px;
-  flex: 1;
-  min-width: 0;
-}
-.entendaTitulo {
-  font-size: 15.5px;
-  font-weight: 900;
-  color: var(--fa-gold-ink);
-}
-.entendaSub {
-  font-size: 13.5px;
-  font-weight: 700;
-  color: var(--fa-ink-2);
 }
 .aulaModal {
   max-height: 62dvh;

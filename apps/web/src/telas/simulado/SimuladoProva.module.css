@@ -1,6 +1,6 @@
 .pagina {
   padding-top: calc(6px + env(safe-area-inset-top));
-  padding-bottom: 250px;
+  padding-bottom: 180px;
 }
 .topo {
   position: sticky;
@@ -77,9 +77,27 @@
   font-size: 14px;
   position: relative;
 }
+.mini {
+  display: inline-block;
+  width: 14px;
+  height: 14px;
+  border-radius: 4px;
+  border: 2px solid var(--fa-line);
+  background: var(--fa-surface);
+}
 .numRespondida {
   background: var(--fa-purple);
   border-color: var(--fa-purple);
+  color: #fff;
+}
+.numCerta {
+  background: var(--fa-green);
+  border-color: var(--fa-green);
+  color: #fff;
+}
+.numErrada {
+  background: var(--fa-red);
+  border-color: var(--fa-red);
   color: #fff;
 }
 .numRevisar {
@@ -100,13 +118,10 @@
   font-weight: 700;
   color: var(--fa-ink-2);
 }
-.mini {
-  display: inline-block;
-  width: 14px;
-  height: 14px;
-  border-radius: 4px;
-  border: 2px solid var(--fa-line);
-  background: var(--fa-surface);
+.legenda > span {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
 }
 .cab {
   display: flex;
@@ -136,6 +151,46 @@
   font-weight: 800;
   font-size: 16.5px;
   line-height: 1.45;
+}
+.verificar {
+  margin-top: 14px;
+}
+.verificarNota {
+  margin-top: 8px;
+  font-size: 13px;
+  font-weight: 700;
+  text-align: center;
+  color: var(--fa-ink-2);
+}
+.veredito {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 14px;
+  padding: 12px 14px;
+  border-radius: var(--fa-r-lg);
+  border: 1.5px solid;
+  font-weight: 900;
+}
+.certa {
+  border-color: var(--fa-green-line);
+  background: var(--fa-green-soft);
+  color: var(--fa-green-shade);
+}
+.errada {
+  border-color: var(--fa-red-line);
+  background: var(--fa-red-soft);
+  color: var(--fa-red-shade);
+}
+.anotacao {
+  margin-top: 14px;
+  padding: 14px;
+  border-radius: var(--fa-r-lg);
+  background: var(--fa-surface);
+  border: 1.5px solid var(--fa-line);
+}
+.anotar {
+  margin-right: 8px;
 }
 .marcar {
   display: inline-flex;
@@ -351,11 +406,9 @@
   font-size: 14px;
   color: var(--fa-ink-2);
 }
-.qChance strong {
-  color: var(--fa-petroleo);
-}
 .descartar {
-  align-self: center;
+  display: block;
+  margin: 8px auto 0;
   min-height: 44px;
   padding: 0 14px;
   border: 0;

@@ -23,8 +23,11 @@ beforeAll(async () => {
     params: { id: await licaoAtual(t, a.cookie) },
   });
   expect(ini.statusCode, ini.body).toBe(200);
-  // Antes de responder, nada de chance (não pode virar dica).
-  expect(ini.body).not.toContain('chance');
+  // D106: a barrinha vem em toda questão, já antes de responder, e não traz a resposta.
+  for (const q of ini.json().questoes) {
+    expect(q.chance).toMatchObject({ provas: expect.any(Number) });
+    expect(q).not.toHaveProperty('gabarito');
+  }
   sessaoId = ini.json().sessaoId;
   ids = ini.json().questoes.map((q: { id: string }) => q.id);
 
@@ -76,7 +79,7 @@ describe('chance de cair na correção (D78)', () => {
     expect(j.chance).toMatchObject({ nivel: 'alta', provas: 3, provasDoCargo: 3, ultimoAno: 2025 });
   });
 
-  it('questão autoral (sem prova) vem sem chance', async () => {
+  it('questão autoral (sem prova) vem sem chance na correção (app antigo)', async () => {
     const gab = await gabaritos(t, ids);
     const r = await t.chamar('sessaoResponder', {
       cookie: a.cookie,
@@ -114,7 +117,7 @@ describe('chance de cair na correção (D78)', () => {
     expect(r.json().gastaVidas).toBe(false);
   });
 
-  it('o simulado entregue traz a chance de cada questão (e o andamento, não)', async () => {
+  it('o simulado traz a chance de cada questão, no andamento e depois de entregue', async () => {
     const b = await t.alunoPago();
     const [cargo] = await t.db
       .select()
@@ -129,7 +132,9 @@ describe('chance de cair na correção (D78)', () => {
       .values(provasFau.slice(0, 2).map((p) => ({ questaoId: qs[0]!, provaOrigemId: p })));
     await recalcularIncidencia(t.db);
     const andamento = await t.chamar('simuladoObter', { cookie: b.cookie, params: { id: s.id } });
-    expect(andamento.body).not.toContain('chance');
+    const chances = andamento.json().questoes.map((q: { questao: { chance: unknown } }) => q.questao.chance);
+    expect(chances[0]).toMatchObject({ provas: 2, ultimoAno: 2024 });
+    expect(chances.every(Boolean)).toBe(true);
     const gab = await gabaritos(t, qs);
     for (const q of qs) {
       const r = await t.chamar('simuladoResposta', {

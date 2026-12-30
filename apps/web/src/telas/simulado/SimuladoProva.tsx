@@ -5,14 +5,20 @@ import {
   formatarCronometro,
   fraseChance,
   minimoRespondidas,
-  NOMES_NIVEL_CHANCE,
   NOTA_CHANCE,
   type Letra,
 } from '@fuse/shared';
-import type { RespostaSimulado, SimuladoAndamento, SimuladoResultado } from '@fuse/shared/api';
+import type {
+  CorpoDe,
+  CorrecaoSimulado,
+  RespostaSimulado,
+  SimuladoAndamento,
+  SimuladoResultado,
+} from '@fuse/shared/api';
 import { chamar, ErroApi, mensagemDeErro } from '../../api/cliente';
 import { CHAVES, useSimulado } from '../../api/consultas';
 import {
+  BarraChance,
   BarraProgresso,
   Botao3D,
   CabecalhoVoltar,
@@ -28,6 +34,7 @@ import {
   Pagina,
   useToast,
 } from '../../ui';
+import { EditorAnotacao } from '../anotacoes/EditorAnotacao';
 import { NOME_CURTO_DISCIPLINA } from '../comum';
 import s from './SimuladoProva.module.css';
 
@@ -54,6 +61,14 @@ function Prova({ sim }: { sim: SimuladoAndamento }) {
   const toast = useToast();
   const [atual, setAtual] = useState(0);
   const [respostas, setRespostas] = useState<Record<string, RespostaSimulado>>(sim.respostas);
+  /** D106: correção das questões já verificadas (a resposta delas não muda mais). */
+  const [correcoes, setCorrecoes] = useState<Record<string, CorrecaoSimulado>>(
+    sim.correcoes ?? {},
+  );
+  const [verificando, setVerificando] = useState(false);
+  const [anotando, setAnotando] = useState<string | null>(null);
+  /** Um envio por vez, na ordem dos toques: a letra antiga nunca chega depois da nova. */
+  const fila = useRef<Promise<unknown>>(Promise.resolve());
   const [gradeAberta, setGradeAberta] = useState(false);
   const [confirmar, setConfirmar] = useState(false);
   const [entregando, setEntregando] = useState(false);
@@ -71,6 +86,13 @@ function Prova({ sim }: { sim: SimuladoAndamento }) {
   /** Fim do tempo: pede o simulado de novo e o servidor fecha. Sem rede, tenta a cada 10 s. */
   const proximaTentativa = useRef(0);
   const avisouFalha = useRef(false);
+
+  // Quem sai e volta encontra as respostas já no cache, sem esperar a rede.
+  useEffect(() => {
+    qc.setQueryData<SimuladoAndamento | SimuladoResultado>(CHAVES.simulado(sim.id), (v) =>
+      v?.estado === 'andamento' ? { ...v, respostas, correcoes } : v,
+    );
+  }, [qc, sim.id, respostas, correcoes]);
 
   const atualizarListas = useCallback(() => {
     void qc.invalidateQueries({ queryKey: CHAVES.simulados });
@@ -156,15 +178,57 @@ function Prova({ sim }: { sim: SimuladoAndamento }) {
 
   const item = sim.questoes[atual]!;
   const resp = respostas[item.questao.id] ?? { letra: null, revisarDepois: false };
+  const correcao = correcoes[item.questao.id] ?? null;
   const emBranco = sim.questoes.filter((x) => !respostas[x.questao.id]?.letra).length;
 
+  function enviar(corpo: CorpoDe<'simuladoResposta'>) {
+    const envio = fila.current.then(() =>
+      chamar('simuladoResposta', { params: { id: sim.id }, corpo }),
+    );
+    fila.current = envio.catch(() => undefined);
+    return envio;
+  }
+
+  async function tratarFalha(e: unknown) {
+    if (e instanceof ErroApi && e.codigo === 'simulado_encerrado') return void tempoAcabou();
+    toast(mensagemDeErro(e), 'erro');
+    // Já verificada (outro aparelho ou resposta perdida na rede): vale o que está no servidor.
+    if (e instanceof ErroApi && e.codigo === 'conflito') {
+      const r = await chamar('simuladoObter', { params: { id: sim.id } }).catch(() => null);
+      if (r?.estado !== 'andamento') return;
+      setRespostas(r.respostas);
+      setCorrecoes(r.correcoes ?? {});
+    }
+  }
+
+  async function verificar() {
+    if (!resp.letra || correcao || verificando) return;
+    const questaoId = item.questao.id;
+    const { letra, revisarDepois } = resp;
+    setVerificando(true);
+    try {
+      const r = await enviar({ questaoId, letra, revisarDepois, verificar: true });
+      if (!r.correcao) return;
+      const c = r.correcao;
+      setRespostas((x) => ({ ...x, [questaoId]: { letra, revisarDepois, verificada: true } }));
+      setCorrecoes((x) => ({ ...x, [questaoId]: c }));
+      void qc.invalidateQueries({ queryKey: CHAVES.revisao });
+    } catch (e) {
+      await tratarFalha(e);
+    } finally {
+      setVerificando(false);
+    }
+  }
+
   async function salvar(novo: RespostaSimulado) {
+    if (verificando) return;
     const anterior = respostas[item.questao.id];
     setRespostas((r) => ({ ...r, [item.questao.id]: novo }));
     try {
-      await chamar('simuladoResposta', {
-        params: { id: sim.id },
-        corpo: { questaoId: item.questao.id, letra: novo.letra, revisarDepois: novo.revisarDepois },
+      await enviar({
+        questaoId: item.questao.id,
+        letra: novo.letra,
+        revisarDepois: novo.revisarDepois,
       });
     } catch (e) {
       setRespostas((r) => {
@@ -173,11 +237,12 @@ function Prova({ sim }: { sim: SimuladoAndamento }) {
         else delete c[item.questao.id];
         return c;
       });
-      if (e instanceof ErroApi && e.codigo === 'simulado_encerrado') void tempoAcabou();
-      else toast(mensagemDeErro(e), 'erro');
+      await tratarFalha(e);
     }
   }
 
+  const certas = Object.values(correcoes).filter((c) => c.acertou).length;
+  const erradas = Object.keys(correcoes).length - certas;
   const poucoTempo = restante < 10 * 60_000;
   const minimo = minimoRespondidas(sim.questoes.length);
   const respondidas = sim.questoes.length - emBranco;
@@ -218,17 +283,18 @@ function Prova({ sim }: { sim: SimuladoAndamento }) {
           <ol>
             {sim.questoes.map((x, i) => {
               const r = respostas[x.questao.id];
+              const c = correcoes[x.questao.id];
               return (
                 <li key={x.questao.id}>
                   <button
                     type="button"
                     className={[
                       s.num,
-                      r?.letra ? s.numRespondida : '',
+                      c ? (c.acertou ? s.numCerta : s.numErrada) : r?.letra ? s.numRespondida : '',
                       r?.revisarDepois ? s.numRevisar : '',
                       i === atual ? s.numAtual : '',
                     ].join(' ')}
-                    aria-label={`Questão ${x.numero}${r?.letra ? ', respondida' : ', em branco'}${r?.revisarDepois ? ', para revisar depois' : ''}`}
+                    aria-label={`Questão ${x.numero}${c ? (c.acertou ? ', certa' : ', errada') : r?.letra ? ', respondida' : ', em branco'}${r?.revisarDepois ? ', para revisar depois' : ''}`}
                     aria-current={i === atual ? 'true' : undefined}
                     onClick={() => {
                       setAtual(i);
@@ -242,9 +308,21 @@ function Prova({ sim }: { sim: SimuladoAndamento }) {
             })}
           </ol>
           <p className={s.legenda}>
-            <span className={[s.mini, s.numRespondida].join(' ')} /> respondida
-            <span className={[s.mini, s.numRevisar].join(' ')} /> revisar depois
-            <span className={s.mini} /> em branco
+            <span>
+              <span className={[s.mini, s.numCerta].join(' ')} /> certa ({certas})
+            </span>
+            <span>
+              <span className={[s.mini, s.numErrada].join(' ')} /> errada ({erradas})
+            </span>
+            <span>
+              <span className={[s.mini, s.numRespondida].join(' ')} /> sem verificar
+            </span>
+            <span>
+              <span className={[s.mini, s.numRevisar].join(' ')} /> revisar depois
+            </span>
+            <span>
+              <span className={s.mini} /> em branco
+            </span>
           </p>
         </nav>
       ) : null}
@@ -255,6 +333,7 @@ function Prova({ sim }: { sim: SimuladoAndamento }) {
         </Chip>
         <span className={s.origem}>{item.questao.chipOrigem}</span>
       </div>
+      {item.questao.chance ? <BarraChance chance={item.questao.chance} /> : null}
       {item.questao.textoApoio ? (
         <div className={s.apoio} tabIndex={0} role="region" aria-label="Texto de apoio">
           <Markdown texto={item.questao.textoApoio} />
@@ -265,10 +344,59 @@ function Prova({ sim }: { sim: SimuladoAndamento }) {
       <GrupoAlternativas
         alternativas={item.questao.alternativas}
         selecionada={resp.letra}
+        correcao={
+          correcao && resp.letra
+            ? { gabarito: correcao.anulada ? resp.letra : correcao.gabarito, marcada: resp.letra }
+            : null
+        }
+        onConfirmar={() => void verificar()}
         onSelecionar={(l: Letra) => void salvar({ ...resp, letra: l })}
         atalhosGlobais={!confirmar}
         rotulo={`Alternativas da questão ${item.numero}`}
       />
+
+      {correcao ? (
+        <p className={[s.veredito, correcao.acertou ? s.certa : s.errada].join(' ')} role="status">
+          <IconeTraco nome={correcao.acertou ? 'check' : 'x'} tamanho={18} espessura={3.2} />
+          {correcao.anulada
+            ? 'Questão anulada: conta como acerto.'
+            : correcao.acertou
+              ? 'Você acertou!'
+              : `Você errou. A correta é a ${correcao.gabarito}.`}
+        </p>
+      ) : (
+        <div className={s.verificar}>
+          <Botao3D
+            compacto
+            disabled={!resp.letra}
+            carregando={verificando}
+            onClick={() => void verificar()}
+          >
+            VERIFICAR RESPOSTA
+          </Botao3D>
+          <p className={s.verificarNota}>Depois de verificar, a resposta não muda mais.</p>
+        </div>
+      )}
+
+      {correcao ? (
+        anotando === item.questao.id ? (
+          <div className={s.anotacao}>
+            <EditorAnotacao
+              key={item.questao.id}
+              questaoId={item.questao.id}
+              onMudou={() => void qc.invalidateQueries({ queryKey: CHAVES.anotacoes })}
+            />
+          </div>
+        ) : (
+          <button
+            type="button"
+            className={[s.marcar, s.anotar].join(' ')}
+            onClick={() => setAnotando(item.questao.id)}
+          >
+            <IconeTraco nome="lapis" tamanho={18} /> Anotar
+          </button>
+        )
+      ) : null}
 
       <button
         type="button"
@@ -278,6 +406,9 @@ function Prova({ sim }: { sim: SimuladoAndamento }) {
       >
         <IconeTraco nome="marcador" tamanho={18} />{' '}
         {resp.revisarDepois ? 'Marcada para revisar' : 'Marcar para revisar depois'}
+      </button>
+      <button type="button" className={s.descartar} onClick={() => setConfirmarDescarte(true)}>
+        Descartar simulado
       </button>
 
       <div className={s.rodape}>
@@ -302,9 +433,6 @@ function Prova({ sim }: { sim: SimuladoAndamento }) {
         <Botao3D variante="roxo" onClick={() => setConfirmar(true)}>
           ENTREGAR PROVA
         </Botao3D>
-        <button type="button" className={s.descartar} onClick={() => setConfirmarDescarte(true)}>
-          Descartar simulado
-        </button>
       </div>
 
       <Confirmacao
@@ -329,7 +457,7 @@ function Prova({ sim }: { sim: SimuladoAndamento }) {
       <Confirmacao
         aberto={confirmarDescarte}
         titulo="Descartar o simulado?"
-        texto="Ele fecha sem nota, sem XP e sem mostrar o gabarito. As respostas marcadas são perdidas."
+        texto="Ele fecha sem nota e sem XP, e as respostas marcadas são perdidas. Os erros que você verificou continuam na sua revisão."
         textoConfirmar="DESCARTAR"
         textoCancelar="VOLTAR PARA A PROVA"
         carregando={descartando}
@@ -387,8 +515,8 @@ function Encerrado({ r }: { r: SimuladoResultado }) {
         <Chip grande>{r.selo}</Chip>
         <p className={s.resInfo}>{texto}</p>
         <p className={s.resInfo}>
-          Ele fica sem nota e sem XP, e o gabarito não foi mostrado: essas questões podem cair num
-          próximo simulado.
+          Ele fica sem nota e sem XP. O gabarito das questões que você não verificou não foi
+          mostrado: elas podem cair num próximo simulado.
         </p>
       </section>
       <BotaoRefazer r={r} />
@@ -516,11 +644,13 @@ function Corrigido({ r }: { r: SimuladoResultado }) {
                 </ul>
                 <p className={s.qExplicacao}>{q.explicacao}</p>
                 {q.dicaBolso ? <p className={s.qDica}>Dica de bolso: {q.dicaBolso}</p> : null}
-                {q.chance ? (
-                  <p className={s.qChance}>
-                    <strong>Chance de cair: {NOMES_NIVEL_CHANCE[q.chance.nivel]}.</strong>{' '}
-                    {fraseChance(q.chance)} {NOTA_CHANCE}
-                  </p>
+                {q.questao.chance ? (
+                  <div className={s.qChance}>
+                    <BarraChance chance={q.questao.chance} />
+                    <p>
+                      {fraseChance(q.questao.chance)} {NOTA_CHANCE}
+                    </p>
+                  </div>
                 ) : null}
               </div>
             </details>

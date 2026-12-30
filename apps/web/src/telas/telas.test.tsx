@@ -313,6 +313,38 @@ describe('telas do aluno contra a API simulada', () => {
     expect(screen.getByText('Correta')).toBeInTheDocument();
   }, 30000);
 
+  it('simulado (D106): verifica, trava a resposta, anota e volta com tudo salvo', async () => {
+    const api = ligarApiSimulada();
+    await api.cenario('aluno');
+    const { container } = abrir('/simulado');
+    const comecar = await screen.findByRole('button', { name: 'COMEÇAR SIMULADO' });
+    await waitFor(() => expect(comecar).toBeEnabled());
+    await userEvent.click(comecar);
+    const verificar = await screen.findByRole('button', { name: 'VERIFICAR RESPOSTA' });
+    expect(verificar).toBeDisabled();
+    expect(screen.getByRole('button', { name: /provável de cair/i })).toBeInTheDocument();
+    expect(screen.queryByRole('button', { name: 'Anotar' })).toBeNull();
+    const opcoes = screen.getAllByRole('radio');
+    await userEvent.click(opcoes[0]!);
+    await userEvent.click(verificar);
+    expect(await screen.findByText(/^Você (acertou|errou)/)).toBeInTheDocument();
+    expect(screen.queryByRole('button', { name: 'VERIFICAR RESPOSTA' })).toBeNull();
+    await userEvent.click(opcoes[1]!);
+    expect(opcoes[0]).toHaveAttribute('aria-checked', 'true');
+    expect(opcoes[1]).toHaveAttribute('aria-disabled', 'true');
+    await userEvent.click(screen.getByRole('button', { name: 'Anotar' }));
+    expect(await screen.findByLabelText(/Minha anotação/)).toBeInTheDocument();
+    expect(await violacoesSerias(container)).toEqual([]);
+
+    await userEvent.click(screen.getByRole('button', { name: 'PRÓXIMA' }));
+    expect(screen.getByRole('button', { name: 'VERIFICAR RESPOSTA' })).toBeDisabled();
+    const rota = local;
+    await userEvent.click(screen.getByRole('button', { name: /^Sair do/ }));
+    await waitFor(() => expect(local).toBe('/simulado'));
+    abrir(rota);
+    expect(await screen.findByText(/^Você (acertou|errou)/)).toBeInTheDocument();
+  }, 30000);
+
   it('redação (D49): aula, tema, folha com contador, correção e nota', async () => {
     const api = ligarApiSimulada();
     await api.cenario('aluno');

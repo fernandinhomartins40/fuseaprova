@@ -1,12 +1,12 @@
 /**
  * D78: chance de cair. Lê as tabelas que o job `incidencia` recalcula (`incidencia_questao` e
  * `incidencia_assunto`), só das bancas do concurso do aluno (D58, D74), e classifica com a regra
- * pura do @fuse/shared. Vai só na correção, depois de responder.
+ * pura do @fuse/shared. D106: vai em toda questão mostrada ao aluno.
  */
 import { eq, sql, type SQL } from 'drizzle-orm';
 import { schema } from '@fuse/db';
 import { LIMIARES_CHANCE, assuntoMaisCai, nivelChance, type Profissao } from '@fuse/shared';
-import type { ChanceDeCair } from '@fuse/shared/api';
+import type { ChanceDeCair, QuestaoParaAluno } from '@fuse/shared/api';
 import { consultar, emUuids, type Db } from '../util.js';
 import { profissoesDoCargoNoConcurso } from './foco.js';
 import { bancasDoEscopoSql } from './questoes.js';
@@ -58,10 +58,11 @@ export function chanceAltaSql(c: ContextoChance): SQL {
   const e = expressoes(c);
   const L = LIMIARES_CHANCE;
   return sql`(${e.provas} >= 1 and (${e.provas} >= ${L.altaProvas} or ${e.provasDoCargo} >= ${L.altaProvasDoCargo}
+    or (${e.provas} >= ${L.altaProvasAssuntoQueCai} and coalesce(${e.percentil}, 1) <= ${L.assuntoMaisCai})
     or coalesce(${e.percentil}, 1) <= ${L.altaPercentilAssunto}))`;
 }
 
-/** A chance de cada questão (sem histórico de prova na banca: fora do mapa, e o app não mostra o selo). */
+/** A chance de cada questão. Sem histórico de prova na banca (`provas` 0), vale só o assunto. */
 export async function chancesDasQuestoes(
   db: Db,
   usuarioId: string,
@@ -84,7 +85,6 @@ export async function chancesDasQuestoes(
   );
   for (const l of linhas) {
     const provas = Number(l.provas ?? 0);
-    if (provas === 0) continue;
     const provasDoCargo = Number(l.cargo ?? 0);
     const percentil = l.percentil == null ? null : Number(l.percentil);
     mapa.set(l.id, {
@@ -98,10 +98,25 @@ export async function chancesDasQuestoes(
   return mapa;
 }
 
+/** Campo `chance` da correção, lido pelo app anterior à D106: null sem histórico de prova. */
+export function chanceNaCorrecao(c: ChanceDeCair | undefined): ChanceDeCair | null {
+  return c && c.provas > 0 ? c : null;
+}
+
 export async function chanceDaQuestao(
   db: Db,
   usuarioId: string,
   id: string,
 ): Promise<ChanceDeCair | null> {
-  return (await chancesDasQuestoes(db, usuarioId, [id])).get(id) ?? null;
+  return chanceNaCorrecao((await chancesDasQuestoes(db, usuarioId, [id])).get(id));
+}
+
+/** D106: põe a chance de cair na questão que o aluno vê. */
+export async function porChance(
+  db: Db,
+  usuarioId: string,
+  mapa: ReadonlyMap<string, { aluno: QuestaoParaAluno }>,
+): Promise<void> {
+  const chances = await chancesDasQuestoes(db, usuarioId, [...mapa.keys()]);
+  for (const [id, q] of mapa) q.aluno.chance = chances.get(id);
 }

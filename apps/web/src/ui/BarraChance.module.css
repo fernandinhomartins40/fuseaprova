@@ -1,0 +1,109 @@
+/* A área de toque tem 44 px; o selo visível é menor. */
+.barra {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 0;
+  border: 0;
+  background: none;
+  font: inherit;
+  cursor: pointer;
+}
+.selo {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 4px 6px 4px 9px;
+  border-radius: var(--fa-r-pill);
+  border: 1.5px solid var(--linha);
+  background: var(--fundo);
+  color: var(--tinta);
+  font-size: 12.5px;
+  font-weight: 900;
+  line-height: 1.2;
+}
+.baixa {
+  --cor: var(--fa-green);
+  --tinta: var(--fa-green-shade);
+  --linha: var(--fa-green-line);
+  --fundo: var(--fa-green-soft);
+}
+.media {
+  --cor: var(--fa-gold-shade);
+  --tinta: var(--fa-gold-ink);
+  --linha: var(--fa-gold);
+  --fundo: var(--fa-gold-soft);
+}
+.alta {
+  --cor: var(--fa-red);
+  --tinta: var(--fa-red-shade);
+  --linha: var(--fa-red-line);
+  --fundo: var(--fa-red-soft);
+}
+.sinal {
+  display: inline-flex;
+  align-items: flex-end;
+  gap: 2px;
+  flex: none;
+  height: 14px;
+}
+.sinal > span {
+  width: 4px;
+  border-radius: 1.5px;
+  background: var(--fa-line-forte);
+}
+.sinal > span:nth-child(1) {
+  height: 6px;
+}
+.sinal > span:nth-child(2) {
+  height: 10px;
+}
+.sinal > span:nth-child(3) {
+  height: 14px;
+}
+.sinal > .cheia {
+  background: var(--cor);
+}
+.info {
+  display: grid;
+  place-items: center;
+  width: 17px;
+  height: 17px;
+  border-radius: 50%;
+  border: 1.5px solid currentColor;
+  font-size: 11px;
+  line-height: 1;
+}
+/* No CSS para não entrar no nome lido pelo leitor de tela. */
+.info::before {
+  content: 'i';
+}
+.explica {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 12px;
+  text-align: left;
+  font-size: 15px;
+  line-height: 1.45;
+}
+.explica ul {
+  display: grid;
+  gap: 10px;
+  margin: 0;
+  padding: 12px 14px;
+  list-style: none;
+  border-radius: var(--fa-r-lg);
+  background: var(--fa-surface);
+  border: 1.5px solid var(--fa-line);
+}
+.explica li {
+  display: flex;
+  gap: 10px;
+  align-items: baseline;
+}
+.nota {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--fa-ink-2);
+}

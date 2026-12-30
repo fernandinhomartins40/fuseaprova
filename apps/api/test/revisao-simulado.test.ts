@@ -529,6 +529,67 @@ describe('simulado (PRD 5.14)', () => {
     expect(abertos).toHaveLength(1);
   });
 
+  it('D106: verificar corrige na hora, trava a letra, manda o erro à revisão uma vez e libera anotar', async () => {
+    const a = await t.alunoPago();
+    const [cargo] = await t.db
+      .select()
+      .from(schema.cargos)
+      .where(eq(schema.cargos.nome, 'Agente Administrativo'));
+    const sim = (
+      await t.chamar('simuladoCriar', { cookie: a.cookie, corpo: { cargoId: cargo!.id } })
+    ).json();
+    expect(sim.correcoes).toEqual({});
+    const [q1, q2, q3] = sim.questoes.map((q: { questao: { id: string } }) => q.questao.id) as [
+      string,
+      string,
+      string,
+    ];
+    const gab = await gabaritos(t, [q1, q2, q3]);
+    const responder = (corpo: object) =>
+      t.chamar('simuladoResposta', { cookie: a.cookie, params: { id: sim.id }, corpo } as never);
+    const anotar = (id: string) =>
+      t.chamar('anotacaoSalvar', { cookie: a.cookie, params: { id }, corpo: { texto: 'Rever' } });
+
+    expect((await responder({ questaoId: q1, letra: null, verificar: true })).statusCode).toBe(400);
+    // Só salvar não mostra nada nem libera a anotação (ela abre o gabarito).
+    const salvou = await responder({ questaoId: q1, letra: errada(gab.get(q1)!) });
+    expect(salvou.json()).not.toHaveProperty('correcao');
+    expect((await anotar(q1)).statusCode).toBe(409);
+
+    const letra = errada(gab.get(q1)!);
+    const v = await responder({ questaoId: q1, letra, verificar: true });
+    expect(v.statusCode, v.body).toBe(200);
+    expect(v.json().correcao).toEqual({ gabarito: gab.get(q1), acertou: false, anulada: false });
+    expect((await responder({ questaoId: q2, letra: gab.get(q2), verificar: true })).json().correcao.acertou).toBe(true);
+    await responder({ questaoId: q3, letra: errada(gab.get(q3)!) });
+
+    // Trocar depois de ver a correção não vale; marcar para revisar e repetir a verificação, sim.
+    expect((await responder({ questaoId: q1, letra: gab.get(q1) })).statusCode).toBe(409);
+    expect((await responder({ questaoId: q1, letra: null })).statusCode).toBe(409);
+    expect((await responder({ questaoId: q1, letra, revisarDepois: true })).statusCode).toBe(200);
+    expect((await responder({ questaoId: q1, letra, verificar: true })).json().correcao.acertou).toBe(false);
+    expect((await anotar(q1)).statusCode).toBe(200);
+
+    const aberto = (
+      await t.chamar('simuladoObter', { cookie: a.cookie, params: { id: sim.id } })
+    ).json();
+    expect(Object.keys(aberto.correcoes).sort()).toEqual([q1, q2].sort());
+    expect(aberto.respostas[q1]).toEqual({ letra, revisarDepois: true, verificada: true });
+
+    const naRevisao = () =>
+      t.db.select().from(schema.revisoes).where(eq(schema.revisoes.usuarioId, a.id));
+    const [antes] = await naRevisao();
+    expect(antes!.questaoId).toBe(q1);
+    t.relogio.definir(new Date(t.relogio.agora().getTime() + 3600_000).toISOString());
+    const fim = (
+      await t.chamar('simuladoEntregar', { cookie: a.cookie, params: { id: sim.id } })
+    ).json();
+    expect(fim.acertos).toBe(1);
+    const depois = await naRevisao();
+    expect(depois.map((r) => r.questaoId).sort()).toEqual([q1, q3].sort());
+    expect(depois.find((r) => r.questaoId === q1)!.venceEm).toEqual(antes!.venceEm);
+  });
+
   it('sem questões suficientes: 409 com explicação', async () => {
     const a = await t.alunoPago({}, 'Motorista');
     const [c] = await t.db.select().from(schema.cargos).where(eq(schema.cargos.nome, 'Motorista'));

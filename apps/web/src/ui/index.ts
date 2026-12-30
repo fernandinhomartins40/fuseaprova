@@ -6,6 +6,7 @@ export {
   type EstadoAlternativa,
 } from './Alternativa';
 export { FolhaFeedback } from './FolhaFeedback';
+export { BarraChance } from './BarraChance';
 export { BarraProgresso, type CorBarra } from './BarraProgresso';
 export { NoTrilha } from './NoTrilha';
 export { BannerUnidade } from './BannerUnidade';

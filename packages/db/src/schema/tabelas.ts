@@ -98,6 +98,8 @@ export interface AulaJson {
 export interface RespostaSimuladoJson {
   letra: 'A' | 'B' | 'C' | 'D' | 'E' | null;
   revisarDepois: boolean;
+  /** D106: resposta verificada durante o simulado (a letra não muda mais). */
+  verificada?: boolean;
 }
 
 export interface AcertosPorBlocoJson {

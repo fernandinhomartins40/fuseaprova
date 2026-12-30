@@ -2,8 +2,8 @@
  * Anotações pessoais nas questões (D28). Guarda: exigirAcesso.
  *
  * Isolamento: toda leitura e escrita filtra por `usuario_id` do próprio aluno e pelo concurso
- * ativo dele. Só dá para anotar questão que o aluno já respondeu, então o detalhe pode mostrar o
- * gabarito e a explicação sem entregar nada que ele ainda não viu.
+ * ativo dele. Só dá para anotar questão que o aluno já respondeu (ou verificou num simulado, D106),
+ * então o detalhe pode mostrar o gabarito e a explicação sem entregar nada que ele ainda não viu.
  */
 import { and, count, desc, eq, sql } from 'drizzle-orm';
 import { schema } from '@fuse/db';
@@ -14,7 +14,7 @@ import { falha } from '../http/erros.js';
 import { carregarQuestoes } from '../servicos/questoes.js';
 import { contar, iso, type Db } from '../util.js';
 
-const { anotacoes, questoes, disciplinas, assuntos, tentativas } = schema;
+const { anotacoes, questoes, disciplinas, assuntos, simulados, tentativas } = schema;
 
 /** Teto por aluno e concurso, contra abuso (uma anotação por questão). */
 export const LIMITE_ANOTACOES = 5000;
@@ -47,6 +47,21 @@ async function buscar(db: Db, u: Usuario, questaoId: string) {
   return a ?? null;
 }
 
+/** D106: questão verificada num simulado (aberto ou fechado): o gabarito já foi mostrado. */
+async function verificouNoSimulado(db: Db, usuarioId: string, questaoId: string): Promise<boolean> {
+  const [s] = await db
+    .select({ id: simulados.id })
+    .from(simulados)
+    .where(
+      and(
+        eq(simulados.usuarioId, usuarioId),
+        sql`${simulados.respostas} -> ${questaoId}::text ->> 'verificada' = 'true'`,
+      ),
+    )
+    .limit(1);
+  return Boolean(s);
+}
+
 function resumir(texto: string): string {
   const limpo = texto.replace(/[*_#>`]/g, '').replace(/\s+/g, ' ').trim();
   return limpo.length > TAMANHO_RESUMO ? `${limpo.slice(0, TAMANHO_RESUMO - 1)}…` : limpo;
@@ -68,7 +83,8 @@ export function rotasAnotacoes(r: Registrador): void {
         .from(tentativas)
         .where(and(eq(tentativas.usuarioId, usuario.id), eq(tentativas.questaoId, q.id)))
         .limit(1);
-      if (!respondeu) throw falha('conflito', 'Responda a questão antes de anotar.');
+      if (!respondeu && !(await verificouNoSimulado(tx, usuario.id, q.id)))
+        throw falha('conflito', 'Responda a questão antes de anotar.');
       const existente = await buscar(tx, usuario, q.id);
       if (!existente) {
         const [n] = await tx

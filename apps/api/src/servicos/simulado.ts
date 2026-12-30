@@ -25,12 +25,14 @@ import {
   simuladoExpirado,
   somarTempoTreino,
   xpDoSimulado,
+  type Letra,
   type ModoSimulado,
   type SlugDisciplina,
 } from '@fuse/shared';
 import {
   SELO_SITUACAO,
   seloSimulado,
+  type CorrecaoSimulado,
   type SimuladoAndamento,
   type SimuladoResultado,
 } from '@fuse/shared/api';
@@ -51,8 +53,8 @@ import {
   provasDoCargo,
   questoesNasOutrasProvas,
 } from './foco.js';
-import { chancesDasQuestoes } from './chance.js';
-import { carregarQuestoes, emOrdem, questaoVisivel } from './questoes.js';
+import { chanceNaCorrecao, porChance } from './chance.js';
+import { carregarQuestoes, emOrdem, questaoVisivel, type QuestaoCompleta } from './questoes.js';
 import { concursoDoUsuario, modoEdital } from './usuario.js';
 
 const {
@@ -346,7 +348,13 @@ export async function refazerSimulado(
 
 export async function andamento(db: Db, s: Simulado, agora: Date): Promise<SimuladoAndamento> {
   const mapa = await carregarQuestoes(db, s.questoes);
+  await porChance(db, s.usuarioId, mapa);
   const { dist } = distribuicaoDe(s);
+  const correcoes: Record<string, CorrecaoSimulado> = {};
+  for (const [id, q] of mapa) {
+    const r = s.respostas[id];
+    if (r?.verificada) correcoes[id] = corrigir(q, r.letra);
+  }
   return {
     estado: 'andamento',
     id: s.id,
@@ -363,7 +371,14 @@ export async function andamento(db: Db, s: Simulado, agora: Date): Promise<Simul
       questao: q.aluno,
     })),
     respostas: s.respostas,
+    correcoes,
   };
+}
+
+/** D106: a anulada conta como acerto, como na nota. */
+function corrigir(q: QuestaoCompleta, letra: Letra | null): CorrecaoSimulado {
+  const anulada = q.status === 'anulada';
+  return { gabarito: q.gabarito, acertou: anulada || letra === q.gabarito, anulada };
 }
 
 export async function resultado(db: Db, s: Simulado): Promise<SimuladoResultado> {
@@ -401,8 +416,7 @@ export async function resultado(db: Db, s: Simulado): Promise<SimuladoResultado>
     };
   }
   const mapa = await carregarQuestoes(db, s.questoes);
-  // D78: o simulado já foi entregue, então a chance de cair pode ir junto da correção.
-  const chances = await chancesDasQuestoes(db, s.usuarioId, s.questoes);
+  await porChance(db, s.usuarioId, mapa);
   const lista = emOrdem(s.questoes, mapa).map((q, i) => {
     const letra = s.respostas[q.aluno.id]?.letra ?? null;
     const anulada = q.status === 'anulada';
@@ -416,7 +430,7 @@ export async function resultado(db: Db, s: Simulado): Promise<SimuladoResultado>
       gabarito: q.gabarito,
       explicacao: q.explicacao,
       dicaBolso: q.dicaBolso,
-      chance: chances.get(q.aluno.id) ?? null,
+      chance: chanceNaCorrecao(q.aluno.chance),
     };
   });
   const acertosPorBloco = s.acertosPorBloco ?? contarPorBloco(lista);
@@ -521,9 +535,10 @@ export async function entregar(
         })),
       );
     }
-    // Todos os erros entram na fila de revisão (respondidas erradas).
+    // Todos os erros entram na fila de revisão (os verificados já entraram na hora, D106).
     for (const c of respondidas)
-      await aplicarRevisao(tx, usuarioId, c.q.aluno.id, c.acertou, entregueEm);
+      if (!s.respostas[c.q.aluno.id]?.verificada)
+        await aplicarRevisao(tx, usuarioId, c.q.aluno.id, c.acertou, entregueEm);
 
     const [atualizado] = await tx
       .update(simulados)
@@ -640,6 +655,8 @@ export async function salvarResposta(
     questaoId: string;
     letra: SimuladoAndamento['respostas'][string]['letra'];
     revisarDepois?: boolean | undefined;
+    /** D106: trava a letra e devolve a correção. */
+    verificar?: boolean | undefined;
   },
   agora: Date,
 ) {
@@ -656,21 +673,39 @@ export async function salvarResposta(
     if (!s.questoes.includes(e.questaoId))
       throw falha('validacao', 'Essa questão não é deste simulado.');
     const anterior = s.respostas[e.questaoId];
+    if (anterior?.verificada && e.letra !== anterior.letra)
+      throw falha('conflito', 'Você já verificou esta questão. A resposta não muda mais.');
+    if (e.verificar && !e.letra)
+      throw falha('validacao', 'Escolha uma alternativa antes de verificar.');
+    const verificada = Boolean(anterior?.verificada || e.verificar);
     const respostas = {
       ...s.respostas,
       [e.questaoId]: {
         letra: e.letra,
         revisarDepois: e.revisarDepois ?? anterior?.revisarDepois ?? false,
+        ...(verificada ? { verificada } : {}),
       },
     };
     await tx
       .update(simulados)
       .set({ respostas, ...(s.modo === 'treino' ? { msUsados, ultimoSinalEm: agora } : {}) })
       .where(eq(simulados.id, s.id));
+    let correcao: CorrecaoSimulado | undefined;
+    if (e.verificar) {
+      const q = (await carregarQuestoes(tx, [e.questaoId])).get(e.questaoId);
+      if (!q) throw falha('nao_encontrado', 'Questão não encontrada.');
+      correcao = corrigir(q, e.letra);
+      // O erro vai para a revisão já, mesmo que o simulado seja descartado. Repetir não conta de novo.
+      if (!anterior?.verificada && !correcao.anulada) {
+        await travarUsuario(tx, u.id);
+        await aplicarRevisao(tx, u.id, e.questaoId, correcao.acertou, agora);
+      }
+    }
     return {
       ok: true as const,
       msRestantes: restantesDe({ ...s, msUsados }, agora),
       emBranco: questoesEmBranco(s.questoes, respostas),
+      ...(correcao ? { correcao } : {}),
     };
   });
   if (expirou === true) {

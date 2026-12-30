@@ -197,12 +197,12 @@ As telas marcadas com ✅ têm desenho final em `design/png` e `design/html`. As
 - **COMEÇAR SIMULADO** leva ao ✏️ **Simulado em andamento**:
   - cronômetro regressivo de 4h no topo;
   - navegação por número de questão numa grade de 1–40, com as marcadas e as "para revisar depois";
-  - sem feedback por questão;
+  - **VERIFICAR RESPOSTA** (D106): mostra na hora, em verde e vermelho, se acertou; a letra não muda mais, o erro vai para a revisão e o aluno pode anotar. A explicação só aparece no resultado;
   - o botão ENTREGAR PROVA pede confirmação e mostra quantas questões estão em branco;
   - dois modos (D48), escolhidos antes de começar: **Treino** (padrão: o tempo só corre com a prova na tela, e o aluno tem até 7 dias para terminar) e **Prova real** (4 h corridas);
   - o aluno pode sair e voltar enquanto o tempo não acabar, porque o tempo é contado no servidor;
-  - se o tempo acabar com metade ou mais respondida, a prova é corrigida automaticamente; com menos da metade, fica **não concluída**, sem nota e sem mostrar o gabarito;
-  - **Descartar simulado** fecha sem nota, sem XP e sem gabarito;
+  - se o tempo acabar com metade ou mais respondida, a prova é corrigida automaticamente; com menos da metade, fica **não concluída**, sem nota e sem mostrar o gabarito do que não foi verificado;
+  - **Descartar simulado** fecha sem nota e sem XP;
   - entregar com menos da metade respondida corrige, mas não dá XP, ofensiva nem conquista.
 - ✏️ **Resultado do simulado:**
   - nota em pontos (2,0 por questão nos blocos comuns, 2,8 nos específicos) e percentual;
@@ -589,7 +589,7 @@ Os ids são `uuid`. As datas são `timestamptz`. As colunas estão em snake_case
 | POST | /revisao/iniciar | acesso | sessão de revisão (filtro opcional por disciplina) |
 | POST | /simulados | acesso | cria um simulado (cargo) |
 | GET | /simulados · /simulados/:id | acesso | histórico e detalhe |
-| PUT | /simulados/:id/resposta | acesso | salva uma resposta (sem feedback) |
+| PUT | /simulados/:id/resposta | acesso | salva uma resposta; com `verificar`, trava a letra e devolve a correção (D106) |
 | POST | /simulados/:id/entregar | acesso | corrige e devolve o resultado |
 | GET | /liga | acesso | grupo da semana e posição |
 | GET | /perfil/estatisticas | acesso | estatísticas, domínio e conquistas |

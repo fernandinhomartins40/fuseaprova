@@ -13,6 +13,7 @@ import { iso, type Db } from '../util.js';
 import { dicaDaLicao, finalizarSessao, licaoAbrivel, revisoesVencidas, sortearQuestoesDaLicao } from './estudo.js';
 import { focoAtualDoAluno, focoNaArea, questaoDoFoco, type Foco } from './foco.js';
 import { aplicarRevisao, creditarXp, ofensivaHoje, travarUsuario } from './progresso.js';
+import { porChance } from './chance.js';
 import { carregarQuestoes, cifrarCorrecao, emOrdem, questaoVisivel, type QuestaoCompleta } from './questoes.js';
 import { calcularTrilha, tituloDaLicao, type TrilhaCalculada } from './trilha.js';
 import { concursoDoUsuario, revisoesPendentes, vidasAtuais } from './usuario.js';
@@ -42,6 +43,7 @@ export async function montarPacote(deps: Deps, u: Usuario, agora: Date): Promise
         { semRevisao: true },
       );
       const mapa = await carregarQuestoes(db, ids, { soVisiveis: true, escopo: { usuarioId: u.id } });
+      await porChance(db, u.id, mapa);
       const [a] = await db.select().from(assuntos).where(eq(assuntos.id, n.secao.assuntoId));
       licoesPacote.push({
         licao: { id: n.licao.id, titulo: tituloDaLicao(n.licao, n.secao), tipo: n.licao.tipo, tamanho: n.licao.tamanho },
@@ -56,6 +58,7 @@ export async function montarPacote(deps: Deps, u: Usuario, agora: Date): Promise
     revisao: new Set(vencidas),
     escopo: { usuarioId: u.id },
   });
+  await porChance(db, u.id, mapaRev);
   const concurso = await concursoDoUsuario(db, u);
   const pacoteId = randomUUID();
   // D39: no teste de 24 h, o pacote não dura mais do que o próprio teste.

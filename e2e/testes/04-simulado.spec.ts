@@ -72,6 +72,12 @@ test.describe('Simulado', () => {
       if (n <= 4 || n >= 16) {
         const certo = n !== 4;
         await responder(page, certo);
+        // D106: a certa e a errada verificadas na hora; as outras valem sem verificar.
+        if (n === 3 || n === 4) {
+          await page.getByRole('button', { name: 'VERIFICAR RESPOSTA' }).click();
+          await expect(page.getByText(certo ? 'Você acertou!' : /^Você errou\. A correta é a [A-E]\./)).toBeVisible();
+          await expect(page.getByRole('radio').first()).toHaveAttribute('aria-disabled', 'true');
+        }
         if (certo) esperado += blocoDe(n) === 'especificos' ? PESO_ESPECIFICOS : PESO_COMUNS;
       }
       if (n < 17) await page.getByRole('button', { name: 'PRÓXIMA' }).click();

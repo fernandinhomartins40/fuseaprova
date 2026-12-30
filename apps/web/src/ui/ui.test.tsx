@@ -9,6 +9,7 @@ import { EVENTO_VOLTAR } from '../nativo/plataforma';
 import { TRAVA_CONTINUAR_MS } from './FolhaFeedback';
 import {
   BannerUnidade,
+  BarraChance,
   BarraProgresso,
   Botao3D,
   VideoAula,
@@ -216,14 +217,29 @@ describe('FolhaFeedback', () => {
         chance={{ nivel: 'alta', provas: 7, provasDoCargo: 3, ultimoAno: 2025, assuntoMaisCai: false }}
       />,
     );
-    expect(screen.getByText('Chance de cair: Alta')).toBeInTheDocument();
+    expect(screen.getByRole('button', { name: /^Muito provável de cair/ })).toBeInTheDocument();
     expect(
       screen.getByText('Já caiu em 7 provas da banca do seu concurso, 3 delas para o seu cargo; a última em 2025.'),
     ).toBeInTheDocument();
     expect(screen.getByText('Com base nas provas anteriores, não é garantia.')).toBeInTheDocument();
     expect(await violacoesSerias(container)).toEqual([]);
     rerender(<FolhaFeedback {...props} chance={null} />);
-    expect(screen.queryByText(/Chance de cair/)).toBeNull();
+    expect(screen.queryByText(/provável de cair/i)).toBeNull();
+  });
+
+  it('D106: a barrinha mostra o nível e o "i" explica que é probabilidade', async () => {
+    const { container } = render(
+      <BarraChance
+        chance={{ nivel: 'baixa', provas: 0, provasDoCargo: 0, ultimoAno: null, assuntoMaisCai: false }}
+      />,
+    );
+    await userEvent.click(screen.getByRole('button', { name: /Pouco provável de cair/ }));
+    const folha = screen.getByRole('dialog', { name: 'Pouco provável de cair' });
+    expect(folha).toHaveTextContent('É uma probabilidade, não uma certeza.');
+    expect(folha).toHaveTextContent('ainda não apareceu nas provas');
+    expect(await violacoesSerias(container)).toEqual([]);
+    await userEvent.click(screen.getByRole('button', { name: 'ENTENDI' }));
+    expect(screen.queryByRole('dialog')).toBeNull();
   });
 
   it('abre com a explicação, recolhe para ver a questão, vai para tela cheia e lembra a escolha', async () => {

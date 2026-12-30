@@ -14,6 +14,7 @@ import {
 } from '../../offline/motor';
 import {
   AulaTema,
+  BarraChance,
   BarraProgresso,
   Botao3D,
   Capi,
@@ -410,6 +411,8 @@ function TelaLicao({ modo }: { modo: ModoLicao }) {
         {questao.revisao ? <span className={s.seloRevisao}>REVISÃO</span> : null}
       </div>
 
+      {questao.chance ? <BarraChance chance={questao.chance} /> : null}
+
       <h1 className={s.tituloQuestao}>Selecione a alternativa correta</h1>
 
       {questao.textoApoio ? (
@@ -430,34 +433,6 @@ function TelaLicao({ modo }: { modo: ModoLicao }) {
         </div>
       </div>
 
-      {videoaula ? (
-        <button
-          type="button"
-          className={[s.entendaTema, s.videoaula].join(' ')}
-          onClick={() => setVideoAberto(true)}
-        >
-          <span className={s.videoaulaPlay} aria-hidden="true">
-            <IconeCheio nome="play" tamanho={18} />
-          </span>
-          <span className={s.entendaTextos}>
-            <span className={s.videoaulaTitulo}>Assista à videoaula do tema</span>
-            <span className={s.entendaSub}>Menos de 1 minuto, sem dar a resposta</span>
-          </span>
-          <IconeTraco nome="chevron" tamanho={20} />
-        </button>
-      ) : null}
-
-      {aula && !resposta ? (
-        <button type="button" className={s.entendaTema} onClick={() => setAulaAberta(true)}>
-          <Imagem nome="icone-dica" tamanho={30} />
-          <span className={s.entendaTextos}>
-            <span className={s.entendaTitulo}>Não lembra do assunto? Entenda o tema</span>
-            <span className={s.entendaSub}>Explicação rápida com exemplos, sem dar a resposta</span>
-          </span>
-          <IconeTraco nome="chevron" tamanho={20} />
-        </button>
-      ) : null}
-
       <GrupoAlternativas
         alternativas={questao.alternativas}
         selecionada={selecionada}
@@ -467,6 +442,25 @@ function TelaLicao({ modo }: { modo: ModoLicao }) {
         atalhosGlobais={!sairAberto && !reportAberto && !aulaAberta && !videoAberto}
         rotulo="Alternativas da questão"
       />
+
+      {videoaula || (aula && !resposta) ? (
+        <div className={s.ajudas} role="group" aria-label="Ajuda para esta questão">
+          {videoaula ? (
+            <button
+              type="button"
+              className={[s.ajuda, s.ajudaVideo].join(' ')}
+              onClick={() => setVideoAberto(true)}
+            >
+              <IconeCheio nome="play" tamanho={14} /> Videoaula
+            </button>
+          ) : null}
+          {aula && !resposta ? (
+            <button type="button" className={s.ajuda} onClick={() => setAulaAberta(true)}>
+              <Imagem nome="icone-dica" tamanho={18} /> Entenda o tema
+            </button>
+          ) : null}
+        </div>
+      ) : null}
 
       {!resposta ? (
         <div className={s.rodape}>
@@ -487,7 +481,7 @@ function TelaLicao({ modo }: { modo: ModoLicao }) {
           combo={resposta.acertou && resposta.comboVisivel ? resposta.combo : null}
           explicacao={resposta.explicacao}
           dicaBolso={resposta.acertou ? null : resposta.dicaBolso}
-          chance={resposta.chance}
+          chance={questao.chance ?? resposta.chance}
           aula={aula}
           anotacao={
             <EditorAnotacao

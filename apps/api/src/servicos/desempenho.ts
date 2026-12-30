@@ -115,7 +115,7 @@ async function assuntosQueMaisCaem(db: Db, u: Usuario, ids: readonly string[]): 
           join assuntos a on a.id = ia.assunto_id join disciplinas d on d.id = a.disciplina_id
          where ${emUuids(sql`ia.assunto_id`, ids)} and ia.banca in (${c.bancas})
            and ia.area = (case when d.slug = 'especificos' then ${c.area} else '' end)
-           and ia.percentil <= ${LIMIARES_CHANCE.altaPercentilAssunto}`,
+           and ia.percentil <= ${LIMIARES_CHANCE.assuntoMaisCai}`,
   );
   return new Set(linhas.map((l) => l.id));
 }
