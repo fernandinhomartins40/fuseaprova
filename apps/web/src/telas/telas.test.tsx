@@ -525,6 +525,12 @@ ${paragrafo}`);
   });
 
   it('D77: vitrine, página do concurso e Descubra seu cargo genérico levam ao Pix pelo cadastro', async () => {
+    // Páginas sob demanda: a 1ª importação, com a máquina cheia, passava do prazo do findBy.
+    await Promise.all([
+      import('./concursos/Vitrine'),
+      import('./concursos/ConcursoPublico'),
+      import('./concursos/DescubraConcurso'),
+    ]);
     const api = ligarApiSimulada();
     await api.cenario('novo');
     const v = abrir('/concursos');
@@ -562,7 +568,7 @@ ${paragrafo}`);
     expect(screen.getByRole('button', { name: /1\s*Você atende/ })).toBeInTheDocument();
     await userEvent.click(screen.getByRole('button', { name: 'ESTUDAR PARA ESTE CARGO' }));
     await waitFor(() => expect(local).toBe('/cadastro'));
-  });
+  }, 60000);
 
   it('D77: concurso fora da vitrine dá página não encontrada', async () => {
     const api = ligarApiSimulada();
