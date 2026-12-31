@@ -96,7 +96,7 @@ As datas e bancas vêm das notícias do PCI Concursos e de buscas, lidas em 16/1
 | 45 | ✅ Pareci Novo, Prefeitura | Instituto Objetiva | 02 a 22/12 | 31/01/2027 | 45 vagas |
 | 46 | ✅ Vera Cruz, Prefeitura | Instituto Legalle | 09/12 a 07/01 | 14/02/2027 | Prefeitura e Câmara, 30 vagas |
 | 47 | ✅ Sapucaia do Sul (ditado "Sapucaí do Sul") | INQC | 16/12 a 17/01 | 28/02/2027 (provável) | Guarda Municipal, 15 vagas |
-| 48 | ✅ Três Arroios, Prefeitura | Fundatec | 02 a 30/12 | 31/01/2027 | 88 vagas |
+| 48 | ✅ Três Arroios, Prefeitura | Fundatec | 02 a 30/12 | 31/01/2027 | 88 vagas; **no ar em 30/12**, 36 de 37 cargos |
 | 49 | ✅ Vitória das Missões | Instituto Objetiva | 15 a 30/12 | 28/02/2027 | 24 vagas |
 | 50 | ✅ Tapes | Legalle Concursos | 02 a 31/12 | 31/01/2027 | vários cargos + CR |
 | 51 | ✅ Vila Flores | Legalle Concursos | 03/12 a 02/01 | 30/01/2027 | até R$ 9.778,79 |
@@ -162,7 +162,7 @@ Ainda não montados. Nas colunas de questões: as da banca que já temos e as qu
 | 🔎 [Nova Ponte-MG, Prefeitura](https://www.pciconcursos.com.br/noticias/prefeitura-de-nova-ponte-mg-abre-concurso-publico-para-docentes) | APTA | 89 | 18/01 a 21/02 | 21/03/2027 | 0 / 326 | Falta comprar 1.956 créditos |
 | 🔎 [Caparaó-MG, Prefeitura](https://www.pciconcursos.com.br/noticias/prefeitura-de-caparao-mg-abre-concurso-publico-com-87-vagas-e-salarios-de-ate-5692) | IBGP | 87 | 22/02 a 23/03 | 25/04/2027 | 5953 / 5260 | Já temos |
 | 🔎 [Luislândia-MG, Prefeitura](https://www.pciconcursos.com.br/noticias/prefeitura-de-luislandia-mg-abre-concurso-publico-com-vagas-em-diversas-areas) | COTEC | 87 | 10/12 a 06/01 | 31/01/2027 | 14909 / 14675 | Já temos |
-| 🔎 [Hulha Negra-RS, Prefeitura e Câmara](https://www.pciconcursos.com.br/noticias/prefeitura-e-camara-de-hulha-negra-rs-abrem-concursos-com-81-vagas-e-salarios-de-ate-10-mil) | FUNDATEC | 81 | 22/12 a 01/02 | 28/02/2027 | 41197 / 109371 | Já temos |
+| ✅ [Hulha Negra-RS, Prefeitura e Câmara](https://www.pciconcursos.com.br/noticias/prefeitura-e-camara-de-hulha-negra-rs-abrem-concursos-com-81-vagas-e-salarios-de-ate-10-mil) | FUNDATEC | 81 | 22/12 a 01/02 | 28/02/2027 | 41197 / 109371 | **Prefeitura no ar em 30/12**, 48 de 61 cargos; a Câmara tem edital próprio e falta |
 | 🔎 [Itueta-MG, Prefeitura](https://www.pciconcursos.com.br/noticias/prefeitura-de-itueta-mg-abre-concurso-publico-para-diversos-cargos) | IBGP | 79 | 25/01 a 25/02 | 28/03/2027 | 5953 / 5260 | Já temos |
 | 🔎 [Inaciolândia-GO, Prefeitura e Câmara](https://www.pciconcursos.com.br/noticias/prefeitura-de-inaciolandia-go-abre-vagas-para-agente-comunitario-de-saude-com-salarios-de-3242) | IETEC | 74 | até 15/01 | 21/02/2027 | 0 / 0 | Banca não existe na Quest |
 | 🔎 [Quiterianópolis-CE, Prefeitura](https://www.pciconcursos.com.br/noticias/prefeitura-de-quiterianopolis-ce-abre-concurso-publico-para-diversos-cargos) | Universidade Patativa | 67 | 11/12 a 10/01 | 21/02/2027 | 0 / 0 | Banca não existe na Quest |
