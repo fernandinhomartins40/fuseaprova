@@ -161,3 +161,5 @@ A licença continua a do arquivo de origem (tabelas acima). As versões de baixa
 | nova-ponte-mg.png | Nova Ponte-MG | Cabeçalho do Edital nº 02/2026 (Prefeitura), fundo retirado | Símbolo público municipal |
 | santa-barbara-do-tugurio-mg.png | Santa Bárbara do Tugúrio-MG | Cabeçalho do Edital nº 01/2026 (Auctor/Prefeitura), fundo retirado | Símbolo público municipal |
 | petrolina-pe.png | Petrolina-PE | Wikimedia Commons, "Brasao de Petrolina.svg" (Cleberson Carlos), convertido para PNG | CC BY-SA 4.0 |
+| tres-arroios-rs.png | Três Arroios-RS | Cabeçalho do Edital nº 01/2026 (Fundatec/Prefeitura), fundo retirado e ampliado | Símbolo público municipal |
+| hulha-negra-rs.png | Hulha Negra-RS | Cabeçalho do Edital nº 01/2026 (Fundatec/Prefeitura), fundo retirado e ampliado | Símbolo público municipal |

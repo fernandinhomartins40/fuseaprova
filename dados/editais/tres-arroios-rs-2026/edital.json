@@ -1,0 +1,1450 @@
+{
+ "slug": "tres-arroios-rs-2026",
+ "pasta": "tresArroios2026",
+ "constante": "TRES_ARROIOS",
+ "municipio": "Três Arroios",
+ "uf": "RS",
+ "ano": 2026,
+ "camara": false,
+ "banca": "Fundatec",
+ "dataProva": "2027-01-31",
+ "cadastroReserva": true,
+ "orgao": "Prefeitura Municipal de Três Arroios",
+ "numero": "Concurso Público nº 01/2026",
+ "publicacao": "2026-12-02",
+ "regime": "Estatutário (Estatuto dos Servidores Municipais). Benefícios citados no edital: plano de saúde (IPE Saúde), vale-alimentação e previdência complementar.",
+ "validade": "2 (dois) anos, contados da homologação do resultado final, prorrogável uma única vez por igual período.",
+ "links": [
+  {
+   "titulo": "Página do concurso na Fundatec",
+   "url": "https://www.fundatec.org.br/portal/concursos/index_concursos.php?concurso=1147"
+  },
+  {
+   "titulo": "Edital de Abertura nº 01/2026",
+   "url": "https://concursos-publicacoes.s3.amazonaws.com/1147/publico/edital_abertura/edital_abertura_11476b0f04db12c0c.pdf"
+  }
+ ],
+ "cronograma": [
+  {
+   "inicio": "2026-12-02",
+   "texto": "Publicação do edital"
+  },
+  {
+   "inicio": "2026-12-02",
+   "fim": "2026-12-30",
+   "texto": "Inscrições, até as 17h do último dia"
+  },
+  {
+   "inicio": "2027-01-04",
+   "texto": "Último dia para pagar a taxa"
+  },
+  {
+   "inicio": "2027-01-11",
+   "texto": "Lista preliminar de inscritos"
+  },
+  {
+   "inicio": "2027-01-12",
+   "fim": "2027-01-14",
+   "texto": "Recursos contra a lista de inscritos"
+  },
+  {
+   "inicio": "2027-01-20",
+   "texto": "Lista definitiva de inscritos"
+  },
+  {
+   "inicio": "2027-01-22",
+   "texto": "Data, hora e local das provas"
+  },
+  {
+   "inicio": "2027-01-31",
+   "texto": "Provas objetivas (domingo): superior e fundamental de manhã; técnico e médio à tarde",
+   "provavel": true
+  },
+  {
+   "inicio": "2027-02-03",
+   "texto": "Gabaritos preliminares"
+  },
+  {
+   "inicio": "2027-02-04",
+   "fim": "2027-02-08",
+   "texto": "Recursos contra os gabaritos"
+  },
+  {
+   "inicio": "2027-02-24",
+   "texto": "Gabaritos definitivos"
+  },
+  {
+   "inicio": "2027-03-03",
+   "texto": "Notas preliminares da prova objetiva"
+  },
+  {
+   "inicio": "2027-03-10",
+   "texto": "Notas definitivas da prova objetiva"
+  },
+  {
+   "inicio": "2027-03-18",
+   "fim": "2027-03-19",
+   "texto": "Envio dos títulos (professores)"
+  },
+  {
+   "inicio": "2027-03-20",
+   "fim": "2027-03-21",
+   "texto": "Provas práticas (Motorista, Operador de Máquina e Operador/Motorista)"
+  },
+  {
+   "inicio": "2027-03-23",
+   "texto": "Resultado final dos cargos sem segunda etapa"
+  },
+  {
+   "inicio": "2027-04-19",
+   "texto": "Resultado final dos cargos com títulos ou prova prática"
+  }
+ ],
+ "inscricoes": {
+  "inicio": "2026-12-02",
+  "fim": "2026-12-30"
+ },
+ "provas": [
+  {
+   "nivel": "superior",
+   "materias": [
+    {
+     "nome": "Língua Portuguesa",
+     "questoes": 10,
+     "valor": 2.5,
+     "total": 25.0
+    },
+    {
+     "nome": "Matemática e Raciocínio Lógico",
+     "questoes": 5,
+     "valor": 2.5,
+     "total": 12.5
+    },
+    {
+     "nome": "Conhecimentos Gerais",
+     "questoes": 5,
+     "valor": 2.5,
+     "total": 12.5
+    },
+    {
+     "nome": "Legislação",
+     "questoes": 10,
+     "valor": 2.5,
+     "total": 25.0
+    },
+    {
+     "nome": "Conhecimentos Específicos",
+     "questoes": 10,
+     "valor": 2.5,
+     "total": 25.0
+    }
+   ]
+  },
+  {
+   "nivel": "tecnico",
+   "materias": [
+    {
+     "nome": "Língua Portuguesa",
+     "questoes": 10,
+     "valor": 2.5,
+     "total": 25.0
+    },
+    {
+     "nome": "Matemática e Raciocínio Lógico",
+     "questoes": 5,
+     "valor": 2.5,
+     "total": 12.5
+    },
+    {
+     "nome": "Conhecimentos Gerais",
+     "questoes": 5,
+     "valor": 2.5,
+     "total": 12.5
+    },
+    {
+     "nome": "Legislação",
+     "questoes": 10,
+     "valor": 2.5,
+     "total": 25.0
+    },
+    {
+     "nome": "Conhecimentos Específicos",
+     "questoes": 10,
+     "valor": 2.5,
+     "total": 25.0
+    }
+   ]
+  },
+  {
+   "nivel": "medio",
+   "materias": [
+    {
+     "nome": "Língua Portuguesa",
+     "questoes": 15,
+     "valor": 2.5,
+     "total": 37.5
+    },
+    {
+     "nome": "Matemática e Raciocínio Lógico",
+     "questoes": 10,
+     "valor": 2.5,
+     "total": 25.0
+    },
+    {
+     "nome": "Conhecimentos Gerais",
+     "questoes": 5,
+     "valor": 2.5,
+     "total": 12.5
+    },
+    {
+     "nome": "Legislação",
+     "questoes": 10,
+     "valor": 2.5,
+     "total": 25.0
+    }
+   ]
+  },
+  {
+   "nivel": "fundamental",
+   "materias": [
+    {
+     "nome": "Língua Portuguesa",
+     "questoes": 15,
+     "valor": 2.5,
+     "total": 37.5
+    },
+    {
+     "nome": "Matemática e Raciocínio Lógico",
+     "questoes": 10,
+     "valor": 2.5,
+     "total": 25.0
+    },
+    {
+     "nome": "Conhecimentos Gerais",
+     "questoes": 5,
+     "valor": 2.5,
+     "total": 12.5
+    },
+    {
+     "nome": "Legislação",
+     "questoes": 10,
+     "valor": 2.5,
+     "total": 25.0
+    }
+   ]
+  },
+  {
+   "nivel": "professor",
+   "materias": [
+    {
+     "nome": "Língua Portuguesa",
+     "questoes": 10,
+     "valor": 2.25,
+     "total": 22.5
+    },
+    {
+     "nome": "Legislação, Estrutura e Funcionamento do Ensino",
+     "questoes": 10,
+     "valor": 2.25,
+     "total": 22.5
+    },
+    {
+     "nome": "Fundamentos da Educação",
+     "questoes": 10,
+     "valor": 2.25,
+     "total": 22.5
+    },
+    {
+     "nome": "Conhecimentos Gerais",
+     "questoes": 5,
+     "valor": 2.25,
+     "total": 11.25
+    },
+    {
+     "nome": "Conhecimentos Específicos",
+     "questoes": 5,
+     "valor": 2.25,
+     "total": 11.25
+    }
+   ]
+  }
+ ],
+ "notaMinima": "50 pontos de 100, com pelo menos 1 acerto em cada matéria da prova base e 5 nos Conhecimentos Específicos (nos níveis superior e técnico). Professores: 45 pontos de 90, com pelo menos 2 acertos nos Conhecimentos Específicos.",
+ "retificacoes": [],
+ "cargos": [
+  {
+   "codigo": 1,
+   "nome": "Agente Administrativo",
+   "nivel": "superior",
+   "vagas": 2,
+   "vagasTexto": "02 + CR",
+   "salario": "R$ 4.640,85",
+   "carga": "40h semanais",
+   "taxa": "R$ 150,00",
+   "requisitos": [
+    "Ensino Superior Completo em qualquer área."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 31/01/2027 (data provável), de manhã. 40 questões com 4 alternativas, em até 3 horas."
+    },
+    {
+     "nome": "Avaliação psicológica",
+     "carater": "eliminatório",
+     "detalhe": "Depois da homologação final, conforme a necessidade, por conta da Prefeitura."
+    }
+   ],
+   "area": "administrativo",
+   "profissoes": [
+    "administrativo",
+    "administracao"
+   ],
+   "especificos": "Administração Pública. Atos Administrativos. Poderes Administrativos. Licitações: Princípios, Definições, Agentes Públicos, Compras, Serviços em Geral, Obras e Serviços de Engenharia, Alienações, Edital de Licitação, Modalidades, Instrumentos Auxiliares, Critérios de Julgamento, Contratação Direta, Dispensa, Inexigibilidade, Limites, Fases e Processo Licitatório, Contratos Administrativos, Disposições Preliminares e Gerais, segundo a Lei nº 14.133/2021 e suas alterações posteriores até a data de publicação do Edital de Abertura. Organizações e Administração. Conceitos Básicos da Administração. Organização. Fundamentos da Administração. Correspondência, Redação Oficial e Padrão Ofício. Manual de Redação da Presidência da República (2018). Abreviações e Formas de Tratamento. Expressões e vocábulos latinos de uso frequente nas comunicações administrativas oficiais. Digitação Qualitativa. Modelos e Documentos. Processo de Comunicação e Tipos de Comunicação. Envelope e endereçamento postal. Técnicas de atendimento ao público: recepção, procedimentos profissionais e padrões de atendimento. Técnicas secretariais: atendimento on line, telefônico, agenda e e-mail. Secretariar reuniões. Documentação e Arquivo: Pesquisa, Documentação, Arquivo, Sistema e Métodos de Arquivamento e Normas para Arquivo. Noções de Arquivística. Gestão de Materiais: patrimônio, compras, almoxarifado, armazenamento de materiais, movimentação de materiais e gestão de estoque. Inventário. Logística. Bens Patrimoniais. Segurança na Área de Materiais. Conceitos relacionados à Administração de Materiais e a Logística. Lei nº 8.429/1992 e suas alterações posteriores até a data de publicação do Edital de Abertura (Lei de improbidade administrativa). Lei 12.527/2011 e suas alterações posteriores até a data de publicação do Edital de Abertura (Regula o acesso à informação). Normas de Finanças Públicas Voltadas para a Responsabilidade na Gestão Fiscal. Lei Complementar nº 101/2000 e suas alterações posteriores, até data de publicação do Edital de Abertura (Lei de Responsabilidade Fiscal). Orçamento Público. Processo Orçamentário. Normas Gerais de Direito Financeiro para Elaboração e Controle do Balanço e Orçamento da União, dos Estados e dos Municípios. Lei nº 4.320/1964 e suas alterações posteriores, até data de publicação do Edital de Abertura. (Lei do Orçamento Público). Manual de Contabilidade Aplicada ao Setor Público (2021). Conceitos relacionados a tecnologia da informação."
+  },
+  {
+   "codigo": 2,
+   "nome": "Assistente Social",
+   "nivel": "superior",
+   "vagas": 1,
+   "vagasTexto": "01 + CR",
+   "salario": "R$ 4.640,85",
+   "carga": "20h semanais",
+   "taxa": "R$ 150,00",
+   "requisitos": [
+    "Ensino Superior Completo em Serviço Social e registro no respectivo Conselho de Classe."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 31/01/2027 (data provável), de manhã. 40 questões com 4 alternativas, em até 3 horas."
+    },
+    {
+     "nome": "Avaliação psicológica",
+     "carater": "eliminatório",
+     "detalhe": "Depois da homologação final, conforme a necessidade, por conta da Prefeitura."
+    }
+   ],
+   "area": "social_juridico",
+   "profissoes": [
+    "servico_social"
+   ],
+   "especificos": "O trabalho do (a) assistente social com as diferentes expressões da questão social apresentadas como demandas cotidianas nas políticas sociais. A dimensão investigativa no exercício profissional do(a) assistente social e a instrumentalidade como elemento da intervenção profissional de acordo com as ideias e as produções de Yolanda Guerra. A particularidade da dimensão investigativa na formação e prática profissional do assistente social, de Carlos Antonio de Souza Moraes. A atitude investigativa no trabalho do assistente social, de Cristina Kologeski Fraga. Código de Ética do/a Assistente Social e Lei nº 8.662/1993 de Regulamentação da Profissão. NOB-RH/SUAS e tipificação nacional dos serviços socioassistenciais. Parâmetros para a Atuação de Assistentes Sociais na Saúde. Parâmetros para Atuação de Assistentes Sociais na Política de Assistência Social. Subsídios para a Atuação de Assistentes Sociais na Política de Educação. Assessoria, consultoria, auditoria, supervisão técnica. Orientação e acompanhamento social a indivíduos, grupos e famílias. Políticas Públicas. A Questão Social, o contexto conjuntural. O espaço sócio-ocupacional do Serviço Social e as diferentes estratégias de intervenção profissional. O planejamento da intervenção e a elaboração de planos, programas e projetos sociais. Supervisão de Estágio em Serviço Social. Cfess Manifesta. Publicações. (Conselho Federal de Serviço Social – CFESS). Livros, brochuras e outros (Conselho Federal de Serviço Social – CFESS). Cadernos do Curso para Agentes de Multiplicação: 1) Ética e História. 2) Ética e Trabalho Profissional. 3) Ética e Direitos Humanos. 4) Ética e Instrumentos Processuais. E-book Pareceres jurídicos sobre Serviço Social, ética e direitos humanos. Questão social e Capitalismo de acordo com as ideias e produções de Marilda Villela Iamamoto e José Paulo Netto. Competências profissionais do assistente social nos diferentes espaços ocupacionais e seus instrumentos técnico-operativos. O Serviço Social na contemporaneidade e as novas exigências do mercado de trabalho. Estatuto da Criança e Adolescente. Lei Orgânica da Assistência Social. Estatuto da Igualdade Racial. Estatuto da Pessoa com Deficiência. Estatuto da Pessoa Idosa. Livro Serviço Social: Direitos Sociais e Competências Profissionais."
+  },
+  {
+   "codigo": 3,
+   "nome": "Farmacêutico",
+   "nivel": "superior",
+   "vagas": 1,
+   "vagasTexto": "01 + CR",
+   "salario": "R$ 5.308,82",
+   "carga": "40h semanais",
+   "taxa": "R$ 150,00",
+   "requisitos": [
+    "Ensino Superior Completo em Farmácia e registro no respectivo Conselho de Classe."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 31/01/2027 (data provável), de manhã. 40 questões com 4 alternativas, em até 3 horas."
+    },
+    {
+     "nome": "Avaliação psicológica",
+     "carater": "eliminatório",
+     "detalhe": "Depois da homologação final, conforme a necessidade, por conta da Prefeitura."
+    }
+   ],
+   "area": "saude_superior",
+   "profissoes": [
+    "farmacia"
+   ],
+   "especificos": "Assistência Farmacêutica: Política Nacional de Assistência Farmacêutica, Gestão da assistência farmacêutica, Ciclo da Assistência farmacêutica. Política Nacional de Medicamentos, Relação Nacional de Medicamentos Essenciais (RENAME), uso racional de medicamentos. Seleção, programação, aquisição, armazenamento, distribuição e dispensação de medicamentos: conceitos, objetivos, critérios, etapas, métodos. Gestão de estoques (métodos, níveis de estoque, indicadores, curva ABC e outras ferramentas de gestão). Farmacologia, Farmacoepidemiologia e Farmacovigilância (Reações Adversas a Medicamentos). Avaliação de prescrição e práticas seguras no uso de medicamentos. Segurança do Paciente: RDC nº 36/2013, Portaria nº 529/2013. RDC ANVISA nº 67/2007 e atualizações - Boas Práticas de Manipulação de Preparações Magistrais e Oficinais. RDC ANVISA nº 44/2009 e atualizações - Boas Práticas Farmacêuticas para o controle sanitário do funcionamento, da dispensação e da comercialização de produtos e da prestação de serviços farmacêuticos em farmácias e drogarias. Portaria nº 344/1998 e atualizações - Substâncias e medicamentos sujeitos a controle especial. RDC ANVISA nº 20/2011 e suas atualizações - Controle de medicamentos à base de substâncias classificadas como antimicrobianos, de uso sob prescrição, isoladas ou em associação. Lei Federal nº 13.021/2014 - Exercício e fiscalização das atividades farmacêuticas. Lei Federal nº 5.991/1973 - Controle sanitário do comércio de drogas, medicamentos, insumos farmacêuticos e correlatos. Resolução CFF nº 724/2022 - Código de Ética Farmacêutica. RDC nº 222/2018 - Gerenciamento de resíduos de Serviços de Saúde. Resolução CFF nº 585/2013 - Atribuições clínicas do farmacêutico. Resolução CFF nº 730/2022 - Dispõe sobre o exercício profissional nas farmácias das unidades de saúde em quaisquer níveis de atenção, seja, primária, secundária e terciária, e em outros serviços de saúde de natureza pública ou privada. Resolução CFF nº 735/ 2022 - Atribuições do farmacêutico na Comissão de Farmácia e Terapêutica. Resolução CFF nº 11/2024 - Atribuições do farmacêutico no controle de infecções relacionadas à assistência à saúde e no gerenciamento de antimicrobianos. Padrões mínimos para farmácia hospitalar e serviços de saúde. Conselho Federal de Farmácia. DF, 3° ed. 2017."
+  },
+  {
+   "codigo": 4,
+   "nome": "Fiscal Sanitário e de Meio Ambiente",
+   "nivel": "superior",
+   "vagas": 1,
+   "vagasTexto": "01 + CR",
+   "salario": "R$ 5.308,82",
+   "carga": "40h semanais",
+   "taxa": "R$ 150,00",
+   "requisitos": [
+    "Ensino Superior Completo em qualquer área."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 31/01/2027 (data provável), de manhã. 40 questões com 4 alternativas, em até 3 horas."
+    },
+    {
+     "nome": "Avaliação psicológica",
+     "carater": "eliminatório",
+     "detalhe": "Depois da homologação final, conforme a necessidade, por conta da Prefeitura."
+    }
+   ],
+   "area": "saude_superior",
+   "profissoes": [
+    "vigilancia_saude",
+    "meio_ambiente"
+   ],
+   "especificos": "Ação fiscalizadora e normas de proteção ambiental. Legislação ambiental atinente. Política do meio ambiente do Município. Fiscalização de produtos extrativos e apreensão de produtos irregulares. Pareceres em processos de licença de atividades poluidoras. Conservação de rios, flora e fauna em parques e reservas florestais. Saneamento básico: abastecimento de água, esgotamento sanitário e drenagem. Poder de polícia administrativa. Auto de infração. Instauração de processos por infração. Interdição e embargo. Sindicâncias e apuração de denúncias. Plantões fiscais. Redação de memorandos, ofícios e relatórios. Inspeção de estabelecimentos de alimentação pública quanto às normas de higiene sanitária. Fiscalização de estabelecimentos de venda e de fabricação de gêneros alimentícios: qualidade, conservação, armazenamento e higiene das instalações e dos manipuladores. Colheita de amostras para análise laboratorial. Interdição de alimentos impróprios. Interdição de locais com animais, como pocilgas e galinheiros, em desacordo com o Código de Posturas Municipal. Código de Posturas Municipal. Inspeção de hotéis, restaurantes, laboratórios, farmácias e consultórios. Comunicação de infrações e autuações de interdição. Orientação ao comércio e à indústria quanto às normas de higiene. Relatórios de inspeção. Sindicâncias e processos administrativos. Fiscalização de zoonoses e vetores."
+  },
+  {
+   "codigo": 5,
+   "nome": "Fisioterapeuta",
+   "nivel": "superior",
+   "vagas": 1,
+   "vagasTexto": "01 + CR",
+   "salario": "R$ 4.640,85",
+   "carga": "20h semanais",
+   "taxa": "R$ 150,00",
+   "requisitos": [
+    "Ensino Superior Completo em Fisioterapia e registro no respectivo Conselho de Classe."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 31/01/2027 (data provável), de manhã. 40 questões com 4 alternativas, em até 3 horas."
+    },
+    {
+     "nome": "Avaliação psicológica",
+     "carater": "eliminatório",
+     "detalhe": "Depois da homologação final, conforme a necessidade, por conta da Prefeitura."
+    }
+   ],
+   "area": "saude_superior",
+   "profissoes": [
+    "fisioterapia"
+   ],
+   "especificos": "Anatomia. Fisiologia do Exercício. Fisioterapia em Ortopedia e Traumatologia. Fisioterapia em Cardiologia/Pneumologia/Respiratória. Cinesiologia. Eletrotermofototerapia. Órteses e Próteses. Saúde Coletiva/ Trabalhador/Ergonomia. Saúde do Idoso. Fisioterapia Pediátrica/Neonatologia. Fisioterapia Neurológica. Fisioterapia em Uroginecologia. Código de Ética da Fisioterapia: Leis e atos normativos da Fisioterapia e Terapia Ocupacional. Brasil. Ministério da Saúde. Secretaria de Atenção à Saúde. Departamento de Ações Programáticas Estratégicas. Diretrizes de Atenção à Pessoa com Lesão Medular/Ministério da Saúde, Secretaria de Atenção à Saúde, Departamento de Ações Programáticas Estratégicas e Departamento de Atenção Especializada. – 2ª ed – Brasília: Ministério da Saúde, 2015. Brasil. Ministério da Saúde. Secretaria de Vigilância em Saúde, Departamento de Doenças de Condições Crônicas e Infecções Sexualmente Transmissíveis. Protocolo Clínico e Diretrizes Terapêuticas da Hanseníase [recurso eletrônico]/Ministério da Saúde, Secretaria de Ciência, Tecnologia, Inovação e Insumos Estratégicos em Saúde, Secretaria de Vigilância em Saúde. – Brasília: Ministério da Saúde, 2022. Lei Federal nº 8.080/1990. Lei Federal nº 8.142/1990."
+  },
+  {
+   "codigo": 6,
+   "nome": "Fonoaudiólogo",
+   "nivel": "superior",
+   "vagas": null,
+   "vagasTexto": "CR",
+   "salario": "R$ 5.308,82",
+   "carga": "20h semanais",
+   "taxa": "R$ 150,00",
+   "requisitos": [
+    "Ensino Superior Completo em Fonoaudiologia e registro no respectivo Conselho de Classe."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 31/01/2027 (data provável), de manhã. 40 questões com 4 alternativas, em até 3 horas."
+    },
+    {
+     "nome": "Avaliação psicológica",
+     "carater": "eliminatório",
+     "detalhe": "Depois da homologação final, conforme a necessidade, por conta da Prefeitura."
+    }
+   ],
+   "area": "saude_superior",
+   "profissoes": [
+    "fonoaudiologia"
+   ],
+   "especificos": "Audiologia: Diagnóstico e avaliação audiológica infantil e adulta. Avaliação audiológica de bebês: métodos eletrofisiológicos, triagem neonatal. Audiologia ocupacional. Reabilitação na deficiência auditiva. Disfagia: Fisiologia da deglutição. Disfagia mecânica e neurogênica no neonato, na criança, no adulto e no idoso. Linguagem: Linguagem infantil (oral e escrita). Reabilitação de linguagem ligada a patologias neurológicas. Voz: Produção vocal. Prevenção e tratamento na infância e idade adulta. Motricidade Orofacial: Fissuras labiopalatinas, doenças neuromusculares, neoplasias e síndromes com repercussões fonoaudiológicas. Alterações de respiração, mastigação e deglutição: diagnóstico e tratamento. Saúde Coletiva: Atuação em saúde materno-infantil, aleitamento materno, saúde do escolar, saúde do trabalhador, saúde do idoso."
+  },
+  {
+   "codigo": 7,
+   "nome": "Instrutor de Educação Física",
+   "nivel": "superior",
+   "vagas": null,
+   "vagasTexto": "CR",
+   "salario": "R$ 5.308,82",
+   "carga": "40h semanais",
+   "taxa": "R$ 150,00",
+   "requisitos": [
+    "Ensino Superior Completo em Educação Física e registro no respectivo Conselho de Classe."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 31/01/2027 (data provável), de manhã. 40 questões com 4 alternativas, em até 3 horas."
+    },
+    {
+     "nome": "Avaliação psicológica",
+     "carater": "eliminatório",
+     "detalhe": "Depois da homologação final, conforme a necessidade, por conta da Prefeitura."
+    }
+   ],
+   "area": "educacao",
+   "profissoes": [
+    "educacao_fisica"
+   ],
+   "especificos": "Prescrição, planejamento, periodização do treinamento físico para as mais diversas manifestações físicas e populações diversas. Educação em Saúde. Respostas fisiológicas do exercício físico. Atividade física e sua relação com o lazer. Noções básicas (fundamentos e regras) dos esportes coletivos e individuais. Desenvolvimento motor em bebês, crianças, adolescentes e adultos. Atividade física e saúde. Atividade Física e a Saúde Mental. Atividade Física como Tratamento. Atividade Física na Atenção Básica. Estratégia da saúde da família: Planejamento em saúde, Atributos da Atenção Primária em Saúde, Sistemas de Informação, Sistema de notificação de vigilância epidemiológica e sanitária. Processo de trabalho das equipes multiprofissionais na estratégia de saúde da família. Cadernos de atenção básica do ministério da saúde. Cidadania e controle social no sus. Forma de financiamento e custeio no sus. Resoluções do conselho federal do órgão de classe e código de ética do profissional. Acolhimento na atenção básica."
+  },
+  {
+   "codigo": 8,
+   "nome": "Médico Veterinário - 20 horas",
+   "nivel": "superior",
+   "vagas": 1,
+   "vagasTexto": "01 + CR",
+   "salario": "R$ 5.308,82",
+   "carga": "20h semanais",
+   "taxa": "R$ 150,00",
+   "requisitos": [
+    "Ensino Superior Completo em Medicina Veterinária e registro no respectivo Conselho de Classe."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 31/01/2027 (data provável), de manhã. 40 questões com 4 alternativas, em até 3 horas."
+    },
+    {
+     "nome": "Avaliação psicológica",
+     "carater": "eliminatório",
+     "detalhe": "Depois da homologação final, conforme a necessidade, por conta da Prefeitura."
+    }
+   ],
+   "area": "saude_superior",
+   "profissoes": [
+    "veterinaria"
+   ],
+   "especificos": "Doenças produzidas por bactérias não esporuladas e esporuladas aeróbias e anaeróbias: aspectos de etiologia, epidemiologia, patogenia, sinais clínicos, patologia, diagnóstico, profilaxia, controle e tratamento. Doenças produzidas por vírus: aspectos de etiologia, epidemiologia, patogenia, sinais clínicos, patologia, diagnóstico, profilaxia, controle e tratamento. Doenças produzidas por fungos: aspectos etiológicos, epidemiológicos, patogenia, sinais clínicos, patologia, diagnóstico, profilaxia, controle e tratamento das principais micoses superficiais, subcutâneas e profundas que afetam os animais domésticos. Doenças produzidas por cestódeos, trematódeos, nematódeos e protozoários: aspectos de etiologia, epidemiologia, ciclo biológico, patogenia, sinais clínicos, patologia, diagnóstico, profilaxia, controle e tratamento. Doenças causadas por artrópodes: aspectos de etiologia, epidemiologia, ciclo biológico, patogenia, sinais clínicos, patologia, diagnóstico, profilaxia, controle e tratamento. Principais intoxicações em Medicina Veterinária: plantas tóxicas e micotoxicoses. Inspeção de Produtos de Origem Animal e Tecnologia de Produtos de Origem Animal: conhecer instalações frigoríficas, estabelecer relações com tecnologia de abate dos animais de açougue. Identificar, analisar e avaliar as alterações encontradas nas carcaças e vísceras dos animais de açougue. Determinar os critérios de julgamento de acordo com as possíveis alterações encontradas na carcaça ou vísceras dos animais de açougue. Processamento tecnológico e higiene de produtos e subprodutos da indústria de carnes. Higiene dos estabelecimentos industriais de carnes e derivados. Aspectos higiênico-sanitários da carne. Processamento tecnológico de carnes “in natura”. Inspeção e processamento tecnológico do leite e derivados. Clínica Veterinária. Epidemiologia básica: conceitos fundamentais, saneamento, vigilância epidemiológica, ambiental e sanitária. Farmacologia Veterinária: princípios de absorção, distribuição e ação das drogas; agentes antiparasitários. Bem-estar animal. Código de ética do Médico Veterinário. Zoonoses endêmicas, emergentes e reemergentes."
+  },
+  {
+   "codigo": 9,
+   "nome": "Professor Pedagogo - 20 horas",
+   "nivel": "superior",
+   "vagas": 12,
+   "vagasTexto": "12 + CR",
+   "salario": "R$ 3.073,35",
+   "carga": "20h semanais",
+   "taxa": "R$ 150,00",
+   "requisitos": [
+    "Ensino Superior Completo de Licenciatura Plena com habilitação específica na área."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 31/01/2027 (data provável), de manhã. 40 questões com 4 alternativas, em até 3 horas."
+    },
+    {
+     "nome": "Prova de títulos",
+     "carater": "classificatório",
+     "detalhe": "Só para os aprovados na prova objetiva. Até 10 pontos: doutorado (4), mestrado (3) e até 2 especializações (1,5 cada). Envio pela internet em 18 e 19/03/2027."
+    },
+    {
+     "nome": "Avaliação psicológica",
+     "carater": "eliminatório",
+     "detalhe": "Depois da homologação final, conforme a necessidade, por conta da Prefeitura."
+    }
+   ],
+   "area": "educacao",
+   "profissoes": [
+    "professor"
+   ],
+   "prova": "professor",
+   "notaMinima": "45 pontos de 90, com pelo menos 1 acerto em cada matéria da prova base e 2 nos Conhecimentos Específicos.",
+   "especificos": "Articulação da escola com a sociedade contemporânea. Aprendizagem como processo de construção do conhecimento. O planejamento pedagógico e o ambiente de aprendizagem. A proposta pedagógica realizada com o coletivo da escola. Currículo: como organizar e o que ensinar. Inclusão escolar. A construção do conhecimento e a avaliação. A prática docente e as necessidades da educação atual. Interação professor/aluno: o papel de cada um. Alfabetização e letramento nos anos iniciais."
+  },
+  {
+   "codigo": 10,
+   "nome": "Professor Pedagogo - 40 horas",
+   "nivel": "superior",
+   "vagas": 8,
+   "vagasTexto": "08 + CR",
+   "salario": "R$ 6.146,70",
+   "carga": "40h semanais",
+   "taxa": "R$ 150,00",
+   "requisitos": [
+    "Ensino Superior Completo de Licenciatura Plena com habilitação específica na área."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 31/01/2027 (data provável), de manhã. 40 questões com 4 alternativas, em até 3 horas."
+    },
+    {
+     "nome": "Prova de títulos",
+     "carater": "classificatório",
+     "detalhe": "Só para os aprovados na prova objetiva. Até 10 pontos: doutorado (4), mestrado (3) e até 2 especializações (1,5 cada). Envio pela internet em 18 e 19/03/2027."
+    },
+    {
+     "nome": "Avaliação psicológica",
+     "carater": "eliminatório",
+     "detalhe": "Depois da homologação final, conforme a necessidade, por conta da Prefeitura."
+    }
+   ],
+   "area": "educacao",
+   "profissoes": [
+    "professor"
+   ],
+   "prova": "professor",
+   "notaMinima": "45 pontos de 90, com pelo menos 1 acerto em cada matéria da prova base e 2 nos Conhecimentos Específicos.",
+   "especificos": "Articulação da escola com a sociedade contemporânea. Aprendizagem como processo de construção do conhecimento. O planejamento pedagógico e o ambiente de aprendizagem. A proposta pedagógica realizada com o coletivo da escola. Currículo: como organizar e o que ensinar. Inclusão escolar. A construção do conhecimento e a avaliação. A prática docente e as necessidades da educação atual. Interação professor/aluno: o papel de cada um. Alfabetização e letramento nos anos iniciais."
+  },
+  {
+   "codigo": 11,
+   "nome": "Professor de Educação Física - 40 horas",
+   "nivel": "superior",
+   "vagas": 1,
+   "vagasTexto": "01 + CR",
+   "salario": "R$ 6.146,70",
+   "carga": "40h semanais",
+   "taxa": "R$ 150,00",
+   "requisitos": [
+    "Ensino Superior Completo de Licenciatura Plena com habilitação específica na área."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 31/01/2027 (data provável), de manhã. 40 questões com 4 alternativas, em até 3 horas."
+    },
+    {
+     "nome": "Prova de títulos",
+     "carater": "classificatório",
+     "detalhe": "Só para os aprovados na prova objetiva. Até 10 pontos: doutorado (4), mestrado (3) e até 2 especializações (1,5 cada). Envio pela internet em 18 e 19/03/2027."
+    },
+    {
+     "nome": "Avaliação psicológica",
+     "carater": "eliminatório",
+     "detalhe": "Depois da homologação final, conforme a necessidade, por conta da Prefeitura."
+    }
+   ],
+   "area": "educacao",
+   "profissoes": [
+    "educacao_fisica"
+   ],
+   "prova": "professor",
+   "notaMinima": "45 pontos de 90, com pelo menos 1 acerto em cada matéria da prova base e 2 nos Conhecimentos Específicos.",
+   "especificos": "Educação Física: o currículo escolar; a prática educativa e a função pedagógica. Educação Física na Escola: planejamento, projeto de ensino aprendizagem e projeto político pedagógico segundo Vasconcellos e/ou Veiga. Conhecimentos específicos e Culturas Corporais de Movimento na escola: jogos, esporte, ginástica, lutas, dança e capoeira. Jogos cooperativos: perspectivas educacionais através do lúdico, regulamentos e regras, atividades em geral. Educação Física Escolar (Educação Infantil e Ensino Fundamental- anos iniciais e finais): tendências pedagógicas, concepção de aprendizagem, objetivos, planejamento, metodologia, conteúdos e avaliação. Inclusão dos alunos com deficiência na Educação Física: principais características, implicações e considerações sobre a prática de atividades físicas. Socorros de urgência no esporte. Desenvolvimento motor na infância. Respostas fisiológicas ao exercício."
+  },
+  {
+   "codigo": 12,
+   "nome": "Professor de Inglês - 20 horas",
+   "nivel": "superior",
+   "vagas": 1,
+   "vagasTexto": "01 + CR",
+   "salario": "R$ 3.073,35",
+   "carga": "20h semanais",
+   "taxa": "R$ 150,00",
+   "requisitos": [
+    "Ensino Superior Completo de Licenciatura Plena com habilitação específica na área."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 31/01/2027 (data provável), de manhã. 40 questões com 4 alternativas, em até 3 horas."
+    },
+    {
+     "nome": "Prova de títulos",
+     "carater": "classificatório",
+     "detalhe": "Só para os aprovados na prova objetiva. Até 10 pontos: doutorado (4), mestrado (3) e até 2 especializações (1,5 cada). Envio pela internet em 18 e 19/03/2027."
+    },
+    {
+     "nome": "Avaliação psicológica",
+     "carater": "eliminatório",
+     "detalhe": "Depois da homologação final, conforme a necessidade, por conta da Prefeitura."
+    }
+   ],
+   "area": "educacao",
+   "profissoes": [
+    "professor"
+   ],
+   "prova": "professor",
+   "notaMinima": "45 pontos de 90, com pelo menos 1 acerto em cada matéria da prova base e 2 nos Conhecimentos Específicos.",
+   "especificos": "Reading Comprehension. Simple and compound sentences: a. Noun clauses; b. Relative clauses; c. Clause combinations – coordinators and subordinators; d. Conditional sentences; Nouns: a. Compound nouns; b. Countable/ uncountable nouns; Articles. Pronouns. Adjectives. Adverbs. Prepositions and phrasal verbs. Verbs. Word order. Vocabulary and false friends. Collocations. Pronunciation."
+  },
+  {
+   "codigo": 13,
+   "nome": "Psicólogo",
+   "nivel": "superior",
+   "vagas": 2,
+   "vagasTexto": "02 + CR",
+   "salario": "R$ 4.060,63",
+   "carga": "20h semanais",
+   "taxa": "R$ 150,00",
+   "requisitos": [
+    "Ensino Superior Completo em Psicologia e registro no respectivo Conselho de Classe."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 31/01/2027 (data provável), de manhã. 40 questões com 4 alternativas, em até 3 horas."
+    },
+    {
+     "nome": "Avaliação psicológica",
+     "carater": "eliminatório",
+     "detalhe": "Depois da homologação final, conforme a necessidade, por conta da Prefeitura."
+    }
+   ],
+   "area": "saude_superior",
+   "profissoes": [
+    "psicologia"
+   ],
+   "especificos": "Ética Profissional. Psicopatologia. Abordagens Psicoterápicas. Psicodiagnóstico e Avaliação Psicológica. Psicologia do Desenvolvimento. Psicopedagogia. Neuropsicologia. Teorias da Personalidade. Psicologia Organizacional e do Trabalho. Psicologia Social e Comunitária. Código de Ética do Psicólogo e Resoluções do Conselho Federal de Psicologia. Saúde Pública e Saúde Coletiva. Diagnóstico Clínico de acordo com o CID-10 e DSM-5-TR. Produção científica em psicologia no Brasil, através das revistas científicas/acadêmicas, considerando publicações dos últimos 10 anos. Manuais de testes e instrumentos psicológicos atualmente validados pelo Conselho Federal de Psicologia pelo SATEPSI."
+  },
+  {
+   "codigo": 14,
+   "nome": "Recursos Humanos",
+   "nivel": "superior",
+   "vagas": null,
+   "vagasTexto": "CR",
+   "salario": "R$ 5.308,82",
+   "carga": "40h semanais",
+   "taxa": "R$ 150,00",
+   "requisitos": [
+    "Ensino Superior Completo em Ciências Contábeis, Administração ou Gestão em Recursos Humanos."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 31/01/2027 (data provável), de manhã. 40 questões com 4 alternativas, em até 3 horas."
+    },
+    {
+     "nome": "Avaliação psicológica",
+     "carater": "eliminatório",
+     "detalhe": "Depois da homologação final, conforme a necessidade, por conta da Prefeitura."
+    }
+   ],
+   "area": "administrativo",
+   "profissoes": [
+    "administracao",
+    "administrativo"
+   ],
+   "especificos": "Legislação municipal de pessoal: regime jurídico dos servidores. Escalas de trabalho: elaboração e controle. Registro e controle de ponto dos servidores municipais. Carga horária: fiscalização do cumprimento e controle de horas extras. Férias, licenças e afastamentos: recebimento e controle de pedidos. Atestados médicos: recebimento e registro. Folha de pagamento dos servidores da Prefeitura: elaboração. Nomeação e exoneração de servidores. Cadastro de servidores: organização e manutenção. Processos de aposentadoria: elaboração. Fiscalização do uso de Equipamentos de Proteção Individual (EPI) distribuídos aos servidores. Desvio de função: fiscalização no âmbito de competência. Sindicâncias internas: realização. Relatórios: elaboração. Relatórios solicitados pelo Tribunal de Contas do Estado (TCE): resposta. Tarefas correlatas à área de Recursos Humanos."
+  },
+  {
+   "codigo": 15,
+   "nome": "Responsável de Contratos e Convênios",
+   "nivel": "superior",
+   "vagas": 1,
+   "vagasTexto": "01 + CR",
+   "salario": "R$ 5.308,82",
+   "carga": "40h semanais",
+   "taxa": "R$ 150,00",
+   "requisitos": [
+    "Ensino Superior Completo em qualquer área."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 31/01/2027 (data provável), de manhã. 40 questões com 4 alternativas, em até 3 horas."
+    },
+    {
+     "nome": "Avaliação psicológica",
+     "carater": "eliminatório",
+     "detalhe": "Depois da homologação final, conforme a necessidade, por conta da Prefeitura."
+    }
+   ],
+   "area": "administrativo",
+   "profissoes": [
+    "licitacao",
+    "administracao"
+   ],
+   "especificos": "Administração Pública. Noções de Direito Administrativo. Contratos administrativos. Licitações. Convênios: conceito, natureza jurídica e distinção dos contratos administrativos. Regime jurídico dos convênios firmados pelo Município com as demais esferas federativas. Contratos de repasse de recursos oriundos de esferas governativas superiores. Elaboração de projetos e prospecção de recursos junto ao Governo da União e do Governo do Estado. Plano de trabalho: metas, etapas, cronograma e plano de aplicação. Acompanhamento da execução das metas e dos projetos. Prestação de contas de convênios: prazos, documentos, demonstrativos e análise técnica. Tomada de contas especial. Sistemas de acompanhamento de convênios e contratos de repasse. Sistemas de acompanhamento de convênios (Transferegov.br / antigo SICONV): cadastramento de proposta, execução e prestação de contas. Orçamento Público. Controle interno e externo. Tribunal de Contas. Redação oficial. Ética no serviço público."
+  },
+  {
+   "codigo": 16,
+   "nome": "Técnico Previdenciário",
+   "nivel": "superior",
+   "vagas": 1,
+   "vagasTexto": "01 + CR",
+   "salario": "R$ 3.555,82",
+   "carga": "20h semanais",
+   "taxa": "R$ 150,00",
+   "requisitos": [
+    "Ensino Superior Completo em Administração, Ciências Contábeis, Direito, Gestão Pública ou Economia."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 31/01/2027 (data provável), de manhã. 40 questões com 4 alternativas, em até 3 horas."
+    },
+    {
+     "nome": "Avaliação psicológica",
+     "carater": "eliminatório",
+     "detalhe": "Depois da homologação final, conforme a necessidade, por conta da Prefeitura."
+    }
+   ],
+   "area": "administrativo",
+   "profissoes": [
+    "administracao",
+    "administrativo"
+   ],
+   "especificos": "Regimes de Previdência Social: RGPS e RPPS. Seguridade Social na Constituição Federal (arts. 194 a 204). Emenda Constitucional nº 103/2019 – Reforma da Previdência. Lei Federal nº 8.212/1991 – Plano de Custeio da Previdência. Lei Federal nº 8.213/1991 – Plano de Benefícios. Benefícios previdenciários: aposentadorias, pensão por morte e demais benefícios. Cálculos previdenciários: proventos, revisão e reajuste de benefícios. Processo administrativo previdenciário: análise, instrução, acompanhamento e revisão de processos de aposentadorias, pensões e demais benefícios. Conferência e controle da documentação para concessão e manutenção de benefícios. Cadastro de segurados, aposentados, pensionistas e dependentes. Recadastramento e atualização cadastral de beneficiários. Sistemas informatizados de gestão previdenciária. Pareceres, relatórios e manifestações técnicas em matéria previdenciária. Estudos técnicos, demonstrativos, estatísticas e relatórios gerenciais. Apoio técnico a auditorias, controle interno, órgãos fiscalizadores e avaliações atuariais. Políticas, normas, manuais e procedimentos administrativos da unidade gestora do RPPS. Orientação a servidores, segurados e pensionistas quanto a direitos, deveres e procedimentos previdenciários. Sigilo das informações funcionais e previdenciárias. Legislação previdenciária federal, estadual e municipal. Noções de Direito Administrativo. Ética no serviço público. Lei de Acesso à Informação. Redação oficial. Noções de informática."
+  },
+  {
+   "codigo": 17,
+   "nome": "Técnico Agrícola I",
+   "nivel": "tecnico",
+   "vagas": 1,
+   "vagasTexto": "01 + CR",
+   "salario": "R$ 2.735,11",
+   "carga": "20h semanais",
+   "taxa": "R$ 120,00",
+   "requisitos": [
+    "Curso de Técnico Agrícola."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 31/01/2027 (data provável), à tarde. 40 questões com 4 alternativas, em até 3 horas."
+    },
+    {
+     "nome": "Avaliação psicológica",
+     "carater": "eliminatório",
+     "detalhe": "Depois da homologação final, conforme a necessidade, por conta da Prefeitura."
+    }
+   ],
+   "area": "administrativo",
+   "profissoes": [
+    "tecnico_agricola"
+   ],
+   "especificos": "Fertilidade e Conservação dos Solos: princípios de fertilidade do solo e conservação; avaliação da fertilidade do solo; amostragem e interpretação de análises; principais elementos e suas funções; Fertilizantes e corretivos. Entomologia e Defensivos Agrícolas: precauções no manuseio de defensivos; precaução durante e após a aplicação; toxicologia; métodos de controle de pragas; principais pragas das culturas. Manejo Integrado de Doenças, Pragas e Plantas Daninhas: conceitos; método de determinação de danos e perdas; monitoramento espaço-temporal; previsão de doenças; controle doenças; manejo integrado de pragas; manejo integrado de plantas daninhas. Lavouras Anuais: cultivo; manejo e produção. Olericultura: principais grupos/ famílias de plantas utilizadas: herbáceas, raízes, bulbos e frutos; fatores climáticos e sua importância; tipos de propagação; nutrição mineral; irrigação; controle fitossanitário; comercialização. Fruticultura: principais espécies/culturas; técnicas de propagação; adubação; condução dos pomares; colheita; armazenagem. Fitopatologia: princípios e conceitos; importância e natureza das doenças; principais agentes causais; sintomatologia e diagnose doenças; relações patógeno-hospedeiro; epidemiologia e controle. Plantas Daninhas: princípios gerais; métodos de controle; dinâmica de herbicidas; mecanismos de ação dos herbicidas. Mecanização agrícola, princípios básicos de uso, regulagens e manutenção. Legislação ambiental e florestal. Bioclimatologia e zootecnia. Gado de corte e gado de leite. Princípios de tecnologia de alimentos."
+  },
+  {
+   "codigo": 18,
+   "nome": "Técnico de Enfermagem",
+   "nivel": "tecnico",
+   "vagas": 1,
+   "vagasTexto": "01 + CR",
+   "salario": "R$ 3.555,82",
+   "carga": "40h semanais",
+   "taxa": "R$ 120,00",
+   "requisitos": [
+    "Ensino Médio completo e certificado de conclusão do curso Técnico de Enfermagem; Habilitação legal para o exercício da função."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 31/01/2027 (data provável), à tarde. 40 questões com 4 alternativas, em até 3 horas."
+    },
+    {
+     "nome": "Avaliação psicológica",
+     "carater": "eliminatório",
+     "detalhe": "Depois da homologação final, conforme a necessidade, por conta da Prefeitura."
+    }
+   ],
+   "area": "saude_medio",
+   "profissoes": [
+    "tecnico_enfermagem"
+   ],
+   "especificos": "Legislação e conhecimentos sobre o SUS – Constituição Federal de 1988. Lei nº 8.080/1990 e Lei nº 8.142/1990. Portaria do Ministério da Saúde nº 2.436/2017 – Política Nacional de Atenção Básica. Políticas de Saúde – Modelos de atenção à saúde. Vigilância à Saúde: noções básicas. Programas nacionais de saúde. Controle social: conselhos e conferências municipais de saúde. Atenção Primária à Saúde – conceitos, princípios e organização no Brasil. Atenção à Saúde da Família. Conhecimento em ambulância e equipamentos de suporte básico de vida. Atendimento Pré-Hospitalar (APH). Atendimento Pré-Hospitalar de Vida no Trauma (PHTLS). Suporte de Vida Avançado no Trauma (ATLS). Suporte Básico de Vida (BLS). Suporte Avançado de Vida (ACLS). Bioética e ética profissional. Norma Regulamentadora nº 32 e sua aplicabilidade nos serviços de enfermagem. Gerenciamento de riscos. Cuidados e procedimentos gerais desenvolvidos pelo técnico de enfermagem. Enfermagem em Saúde Coletiva. Farmacologia aplicada e enfermagem. Noções básicas de enfermagem em patologias clínicas e cirúrgicas. Enfermagem em saúde do idoso. Enfermagem em Saúde mental. Enfermagem em Oncologia. Enfermagem em centro de material esterilizado, centro cirúrgico e sala de recuperação. Enfermagem em saúde da criança. Enfermagem em saúde da mulher. Enfermagem em doenças infectocontagiosas. Enfermagem na saúde do homem. Alterações metabólicas. Administração de drogas em urgência/emergência e pacientes críticos. Noções básicas de eletrocardiograma. Noções básicas do controle de infecção. Prontuário do paciente e registros de enfermagem. Cálculos de gotejamento, diluição de medicamentos e balanço hídrico. Acolhimento e triagem nos serviços de urgência e emergência. Doenças de notificação compulsória em território nacional. Termos utilizados em enfermagem e seus conceitos. Código de Ética e legislação da Enfermagem."
+  },
+  {
+   "codigo": 19,
+   "nome": "Almoxarife",
+   "nivel": "medio",
+   "vagas": null,
+   "vagasTexto": "CR",
+   "salario": "R$ 2.735,11",
+   "carga": "40h semanais",
+   "taxa": "R$ 100,00",
+   "requisitos": [
+    "Ensino Médio Completo."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 31/01/2027 (data provável), à tarde. 40 questões com 4 alternativas, em até 3 horas."
+    },
+    {
+     "nome": "Avaliação psicológica",
+     "carater": "eliminatório",
+     "detalhe": "Depois da homologação final, conforme a necessidade, por conta da Prefeitura."
+    }
+   ],
+   "area": "administrativo",
+   "profissoes": [
+    "almoxarife",
+    "administrativo"
+   ]
+  },
+  {
+   "codigo": 20,
+   "nome": "Auxiliar de Saúde Bucal",
+   "nivel": "medio",
+   "vagas": null,
+   "vagasTexto": "CR",
+   "salario": "R$ 2.735,11",
+   "carga": "40h semanais",
+   "taxa": "R$ 100,00",
+   "requisitos": [
+    "Ensino Médio Completo; Habilitação legal para o exercício da profissão de Auxiliar em Saúde Bucal; Registro no Conselho Federal de Odontologia e inscrição no Conselho Regional de Odontologia."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 31/01/2027 (data provável), à tarde. 40 questões com 4 alternativas, em até 3 horas."
+    },
+    {
+     "nome": "Avaliação psicológica",
+     "carater": "eliminatório",
+     "detalhe": "Depois da homologação final, conforme a necessidade, por conta da Prefeitura."
+    }
+   ],
+   "area": "saude_medio",
+   "profissoes": [
+    "saude_bucal"
+   ]
+  },
+  {
+   "codigo": 21,
+   "nome": "Auxiliar de Tesouraria",
+   "nivel": "medio",
+   "vagas": null,
+   "vagasTexto": "CR",
+   "salario": "R$ 4.060,63",
+   "carga": "40h semanais",
+   "taxa": "R$ 100,00",
+   "requisitos": [
+    "Ensino Médio Completo."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 31/01/2027 (data provável), à tarde. 40 questões com 4 alternativas, em até 3 horas."
+    },
+    {
+     "nome": "Avaliação psicológica",
+     "carater": "eliminatório",
+     "detalhe": "Depois da homologação final, conforme a necessidade, por conta da Prefeitura."
+    }
+   ],
+   "area": "administrativo",
+   "profissoes": [
+    "administrativo",
+    "contabilidade"
+   ]
+  },
+  {
+   "codigo": 22,
+   "nome": "Eletricista",
+   "nivel": "medio",
+   "vagas": null,
+   "vagasTexto": "CR",
+   "salario": "R$ 3.555,82",
+   "carga": "40h semanais",
+   "taxa": "R$ 100,00",
+   "requisitos": [
+    "Ensino Médio Completo; Curso adequado ao exercício das atribuições do cargo."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 31/01/2027 (data provável), à tarde. 40 questões com 4 alternativas, em até 3 horas."
+    },
+    {
+     "nome": "Avaliação psicológica",
+     "carater": "eliminatório",
+     "detalhe": "Depois da homologação final, conforme a necessidade, por conta da Prefeitura."
+    }
+   ],
+   "area": "operacional",
+   "profissoes": [
+    "eletricista"
+   ]
+  },
+  {
+   "codigo": 23,
+   "nome": "Mecânico",
+   "nivel": "medio",
+   "vagas": null,
+   "vagasTexto": "CR",
+   "salario": "R$ 3.555,82",
+   "carga": "40h semanais",
+   "taxa": "R$ 100,00",
+   "requisitos": [
+    "Ensino Médio Completo."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 31/01/2027 (data provável), à tarde. 40 questões com 4 alternativas, em até 3 horas."
+    },
+    {
+     "nome": "Avaliação psicológica",
+     "carater": "eliminatório",
+     "detalhe": "Depois da homologação final, conforme a necessidade, por conta da Prefeitura."
+    }
+   ],
+   "area": "operacional",
+   "profissoes": [
+    "mecanico"
+   ]
+  },
+  {
+   "codigo": 24,
+   "nome": "Merendeira",
+   "nivel": "medio",
+   "vagas": 1,
+   "vagasTexto": "01 + CR",
+   "salario": "R$ 2.402,93",
+   "carga": "40h semanais",
+   "taxa": "R$ 100,00",
+   "requisitos": [
+    "Ensino Médio Completo."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 31/01/2027 (data provável), à tarde. 40 questões com 4 alternativas, em até 3 horas."
+    },
+    {
+     "nome": "Avaliação psicológica",
+     "carater": "eliminatório",
+     "detalhe": "Depois da homologação final, conforme a necessidade, por conta da Prefeitura."
+    }
+   ],
+   "area": "servicos_gerais",
+   "profissoes": [
+    "merenda"
+   ]
+  },
+  {
+   "codigo": 25,
+   "nome": "Merendeira I",
+   "nivel": "medio",
+   "vagas": 2,
+   "vagasTexto": "02 + CR",
+   "salario": "R$ 2.114,34",
+   "carga": "30h semanais",
+   "taxa": "R$ 100,00",
+   "requisitos": [
+    "Ensino Médio Completo."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 31/01/2027 (data provável), à tarde. 40 questões com 4 alternativas, em até 3 horas."
+    },
+    {
+     "nome": "Avaliação psicológica",
+     "carater": "eliminatório",
+     "detalhe": "Depois da homologação final, conforme a necessidade, por conta da Prefeitura."
+    }
+   ],
+   "area": "servicos_gerais",
+   "profissoes": [
+    "merenda"
+   ]
+  },
+  {
+   "codigo": 26,
+   "nome": "Oficial Administrativo",
+   "nivel": "medio",
+   "vagas": 2,
+   "vagasTexto": "02 + CR",
+   "salario": "R$ 2.735,11",
+   "carga": "40h semanais",
+   "taxa": "R$ 100,00",
+   "requisitos": [
+    "Ensino Médio Completo."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 31/01/2027 (data provável), à tarde. 40 questões com 4 alternativas, em até 3 horas."
+    },
+    {
+     "nome": "Avaliação psicológica",
+     "carater": "eliminatório",
+     "detalhe": "Depois da homologação final, conforme a necessidade, por conta da Prefeitura."
+    }
+   ],
+   "area": "administrativo",
+   "profissoes": [
+    "administrativo"
+   ]
+  },
+  {
+   "codigo": 27,
+   "nome": "Profissional de Apoio - 20 horas",
+   "nivel": "medio",
+   "vagas": 10,
+   "vagasTexto": "10 + CR",
+   "salario": "R$ 1.455,52",
+   "carga": "20h semanais",
+   "taxa": "R$ 100,00",
+   "requisitos": [
+    "Ensino Médio Completo."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 31/01/2027 (data provável), à tarde. 40 questões com 4 alternativas, em até 3 horas."
+    },
+    {
+     "nome": "Avaliação psicológica",
+     "carater": "eliminatório",
+     "detalhe": "Depois da homologação final, conforme a necessidade, por conta da Prefeitura."
+    }
+   ],
+   "area": "educacao",
+   "profissoes": [
+    "apoio_escolar"
+   ]
+  },
+  {
+   "codigo": 28,
+   "nome": "Profissional de Apoio - 40 horas",
+   "nivel": "medio",
+   "vagas": 6,
+   "vagasTexto": "06 + CR",
+   "salario": "R$ 3.116,61",
+   "carga": "40h semanais",
+   "taxa": "R$ 100,00",
+   "requisitos": [
+    "Ensino Médio Completo."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 31/01/2027 (data provável), à tarde. 40 questões com 4 alternativas, em até 3 horas."
+    },
+    {
+     "nome": "Avaliação psicológica",
+     "carater": "eliminatório",
+     "detalhe": "Depois da homologação final, conforme a necessidade, por conta da Prefeitura."
+    }
+   ],
+   "area": "educacao",
+   "profissoes": [
+    "apoio_escolar"
+   ]
+  },
+  {
+   "codigo": 29,
+   "nome": "Recepcionista",
+   "nivel": "medio",
+   "vagas": 1,
+   "vagasTexto": "01 + CR",
+   "salario": "R$ 2.735,11",
+   "carga": "40h semanais",
+   "taxa": "R$ 100,00",
+   "requisitos": [
+    "Ensino Médio Completo."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 31/01/2027 (data provável), à tarde. 40 questões com 4 alternativas, em até 3 horas."
+    },
+    {
+     "nome": "Avaliação psicológica",
+     "carater": "eliminatório",
+     "detalhe": "Depois da homologação final, conforme a necessidade, por conta da Prefeitura."
+    }
+   ],
+   "area": "administrativo",
+   "profissoes": [
+    "administrativo"
+   ]
+  },
+  {
+   "codigo": 30,
+   "nome": "Borracheiro",
+   "nivel": "fundamental",
+   "vagas": null,
+   "vagasTexto": "CR",
+   "salario": "R$ 3.555,82",
+   "carga": "40h semanais",
+   "taxa": "R$ 80,00",
+   "requisitos": [
+    "Ensino Fundamental Incompleto, no mínimo 4ª série."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 31/01/2027 (data provável), de manhã. 40 questões com 4 alternativas, em até 3 horas."
+    },
+    {
+     "nome": "Avaliação psicológica",
+     "carater": "eliminatório",
+     "detalhe": "Depois da homologação final, conforme a necessidade, por conta da Prefeitura."
+    }
+   ],
+   "area": "operacional",
+   "profissoes": [
+    "mecanico"
+   ]
+  },
+  {
+   "codigo": 31,
+   "nome": "Motorista",
+   "nivel": "fundamental",
+   "vagas": 10,
+   "vagasTexto": "10 + CR",
+   "salario": "R$ 3.116,61",
+   "carga": "40h semanais",
+   "taxa": "R$ 80,00",
+   "requisitos": [
+    "Ensino Fundamental Incompleto; Carteira Nacional de Habilitação categoria mínima \"D\"; Experiência de no mínimo 6 (seis) meses de prática em veículos e equipamentos rodoviários."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 31/01/2027 (data provável), de manhã. 40 questões com 4 alternativas, em até 3 horas."
+    },
+    {
+     "nome": "Prova prática",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Em 20 e/ou 21/03/2027, para os 15 primeiros da prova objetiva. Direção em via pública, urbana ou rural. Mínimo de 50 pontos em 100. A nota final é 60% da objetiva e 40% da prática. É preciso levar a CNH na categoria exigida."
+    },
+    {
+     "nome": "Avaliação psicológica",
+     "carater": "eliminatório",
+     "detalhe": "Depois da homologação final, conforme a necessidade, por conta da Prefeitura."
+    }
+   ],
+   "area": "operacional",
+   "profissoes": [
+    "motorista"
+   ]
+  },
+  {
+   "codigo": 32,
+   "nome": "Operador de Britador",
+   "nivel": "fundamental",
+   "vagas": null,
+   "vagasTexto": "CR",
+   "salario": "R$ 2.735,11",
+   "carga": "40h semanais",
+   "taxa": "R$ 80,00",
+   "requisitos": [
+    "Ensino Fundamental Incompleto."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 31/01/2027 (data provável), de manhã. 40 questões com 4 alternativas, em até 3 horas."
+    },
+    {
+     "nome": "Avaliação psicológica",
+     "carater": "eliminatório",
+     "detalhe": "Depois da homologação final, conforme a necessidade, por conta da Prefeitura."
+    }
+   ],
+   "area": "operacional",
+   "profissoes": [
+    "operador_maquinas"
+   ]
+  },
+  {
+   "codigo": 33,
+   "nome": "Operador de Máquina",
+   "nivel": "fundamental",
+   "vagas": 5,
+   "vagasTexto": "05 + CR",
+   "salario": "R$ 3.555,82",
+   "carga": "40h semanais",
+   "taxa": "R$ 80,00",
+   "requisitos": [
+    "Ensino Fundamental Incompleto; Carteira Nacional de Habilitação categoria mínima \"C\"; Experiência comprovada em trabalhos com máquinas e equipamentos rodoviários."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 31/01/2027 (data provável), de manhã. 40 questões com 4 alternativas, em até 3 horas."
+    },
+    {
+     "nome": "Prova prática",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Em 20 e/ou 21/03/2027, para os 10 primeiros da prova objetiva. Em retroescavadeira, com 15 minutos de atividade. Mínimo de 50 pontos em 100. A nota final é 60% da objetiva e 40% da prática. É preciso levar a CNH na categoria exigida."
+    },
+    {
+     "nome": "Avaliação psicológica",
+     "carater": "eliminatório",
+     "detalhe": "Depois da homologação final, conforme a necessidade, por conta da Prefeitura."
+    }
+   ],
+   "area": "operacional",
+   "profissoes": [
+    "operador_maquinas"
+   ]
+  },
+  {
+   "codigo": 34,
+   "nome": "Operador/Motorista",
+   "nivel": "fundamental",
+   "vagas": null,
+   "vagasTexto": "CR",
+   "salario": "R$ 3.555,82",
+   "carga": "40h semanais",
+   "taxa": "R$ 80,00",
+   "requisitos": [
+    "Ensino Fundamental Incompleto; Carteira Nacional de Habilitação categoria mínima \"D\"; Experiência comprovada no exercício de atividades compatíveis com as atribuições do cargo; Idade mínima de 21 (vinte e um) anos completos."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 31/01/2027 (data provável), de manhã. 40 questões com 4 alternativas, em até 3 horas."
+    },
+    {
+     "nome": "Prova prática",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Em 20 e/ou 21/03/2027, para os 5 primeiros da prova objetiva. Em retroescavadeira, com 15 minutos de atividade. Mínimo de 50 pontos em 100. A nota final é 60% da objetiva e 40% da prática. É preciso levar a CNH na categoria exigida."
+    },
+    {
+     "nome": "Avaliação psicológica",
+     "carater": "eliminatório",
+     "detalhe": "Depois da homologação final, conforme a necessidade, por conta da Prefeitura."
+    }
+   ],
+   "area": "operacional",
+   "profissoes": [
+    "motorista",
+    "operador_maquinas"
+   ]
+  },
+  {
+   "codigo": 35,
+   "nome": "Operário",
+   "nivel": "fundamental",
+   "vagas": 8,
+   "vagasTexto": "08 + CR",
+   "salario": "R$ 2.114,34",
+   "carga": "40h semanais",
+   "taxa": "R$ 80,00",
+   "requisitos": [
+    "Ensino Fundamental Incompleto."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 31/01/2027 (data provável), de manhã. 40 questões com 4 alternativas, em até 3 horas."
+    },
+    {
+     "nome": "Avaliação psicológica",
+     "carater": "eliminatório",
+     "detalhe": "Depois da homologação final, conforme a necessidade, por conta da Prefeitura."
+    }
+   ],
+   "area": "servicos_gerais",
+   "profissoes": [
+    "servicos_gerais"
+   ]
+  },
+  {
+   "codigo": 36,
+   "nome": "Pedreiro/Construtor",
+   "nivel": "fundamental",
+   "vagas": 1,
+   "vagasTexto": "01 + CR",
+   "salario": "R$ 3.555,82",
+   "carga": "40h semanais",
+   "taxa": "R$ 80,00",
+   "requisitos": [
+    "Ensino Fundamental Incompleto; Experiência comprovada no exercício de atividades compatíveis com as atribuições do cargo."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 31/01/2027 (data provável), de manhã. 40 questões com 4 alternativas, em até 3 horas."
+    },
+    {
+     "nome": "Avaliação psicológica",
+     "carater": "eliminatório",
+     "detalhe": "Depois da homologação final, conforme a necessidade, por conta da Prefeitura."
+    }
+   ],
+   "area": "operacional",
+   "profissoes": [
+    "pedreiro"
+   ]
+  },
+  {
+   "codigo": 37,
+   "nome": "Servente",
+   "nivel": "fundamental",
+   "vagas": 7,
+   "vagasTexto": "07 + CR",
+   "salario": "R$ 1.863,18",
+   "carga": "40h semanais",
+   "taxa": "R$ 80,00",
+   "requisitos": [
+    "Ensino Fundamental Incompleto."
+   ],
+   "fases": [
+    {
+     "nome": "Prova objetiva",
+     "carater": "eliminatório e classificatório",
+     "detalhe": "Domingo, 31/01/2027 (data provável), de manhã. 40 questões com 4 alternativas, em até 3 horas."
+    },
+    {
+     "nome": "Avaliação psicológica",
+     "carater": "eliminatório",
+     "detalhe": "Depois da homologação final, conforme a necessidade, por conta da Prefeitura."
+    }
+   ],
+   "area": "servicos_gerais",
+   "profissoes": [
+    "servicos_gerais"
+   ]
+  }
+ ],
+ "comuns": {
+  "superior": {
+   "Língua Portuguesa": "Leitura, interpretação e relação entre as ideias de textos de gêneros textuais diversos, fato e opinião, intencionalidade discursiva, análise de implícitos e subentendidos e de efeitos de sentido de acordo com José Luiz Fiorin e Francisco Platão Savioli, ideias principais e secundárias e recursos de argumentação de acordo com Eni Orlandi, Elisa Guimarães e Ingedore Villaça Koch. Linguagem e comunicação: situação comunicativa, variações linguísticas. Gêneros e tipos textuais e intertextualidade: características e estrutura de acordo com Luiz Antônio Marcuschi. Coesão e coerência textuais de acordo com Ingedore Villaça Koch. Léxico: significação e substituição de palavras no texto, sinônimos, antônimos, parônimos e homônimos. Ortografia: emprego de letras, do hífen e acentuação gráfica conforme sistema oficial vigente (inclusive Acordo Ortográfico vigente) tendo como base o Vocabulário Ortográfico da Língua Portuguesa e os dicionários online Aulete e Houaiss. Figuras de linguagem e suas relações de sentido na construção do texto nas perspectivas de Evanildo Bechara, Domingos Paschoal Cegalla e Celso Cunha e Lindley Cintra. Fonologia: relações entre fonemas e grafias; relações entre vogais e consoantes nas perspectivas de Evanildo Bechara, Domingos Paschoal Cegalla e Celso Cunha e Lindley Cintra. Morfologia (classes de palavras e suas flexões, significados e empregos; estrutura e formação de palavras; vozes verbais e sua conversão) nas perspectivas de Evanildo Bechara, Domingos Paschoal Cegalla e Celso Cunha e Lindley Cintra. Sintaxe (funções sintáticas e suas relações no período simples e no período composto) e tipos de sintaxe: sintaxe de colocação nas perspectivas de Evanildo Bechara e Domingos Paschoal Cegalla; sintaxe de regência nominal e verbal (inclusive emprego do acento indicativo de crase) nas perspectivas de Celso Pedro Luft, Evanildo Bechara, Domingos Paschoal Cegalla e Celso Cunha e Lindley Cintra; e sintaxe de concordância verbal e nominal nas perspectivas de Evanildo Bechara, Domingos Paschoal Cegalla e Celso Cunha e Lindley Cintra. Coordenação e subordinação: emprego de conjunções, locuções conjuntivas e pronomes relativos. Pontuação (regras e implicações de sentido) nas perspectivas de Evanildo Bechara, Domingos Paschoal Cegalla e Celso Cunha e Lindley Cintra.",
+   "Matemática e Raciocínio Lógico": "Teoria dos conjuntos e conjuntos numéricos: números naturais, inteiros, racionais, irracionais e reais. Operações fundamentais (adição, subtração, multiplicação, divisão, potenciação e radiciação), propriedades das operações, múltiplos e divisores, números primos, mínimo múltiplo comum, máximo divisor comum. Matrizes e determinantes. Razões e proporções: grandezas direta e inversamente proporcionais, divisão em partes direta e inversamente proporcionais. Regra de três simples e composta. Sistema de medidas: comprimento, capacidade, massa e tempo (unidades, transformação de unidades). Sistema monetário brasileiro. Cálculo algébrico: monômios e polinômios. Funções: ideia de função, interpretação de gráficos, domínio e imagem, função do 1º grau, função do 2º grau – valor de máximo e mínimo de uma função do 2º grau. Equações de 1º e 2º graus. Sistemas de equações de 1º grau com duas incógnitas. Progressão Aritmética (PA) e Progressão Geométrica (PG). Análise combinatória. Função exponencial e logarítmica. Funções trigonométricas. Triângulo retângulo: relações métricas no triângulo retângulo, teorema de Pitágoras e suas aplicações, razões e relações trigonométricas no triângulo retângulo. Teorema de Tales. Geometria plana: semelhança de triângulos, cálculo de área e perímetro das figuras geométricas planas. Noções de geometria espacial: cálculo de áreas e volume de prismas, pirâmides e corpos redondos. Matemática financeira: porcentagem, juro simples e compostos. Estatística: medidas de tendência central e medidas de dispersão, moda e mediana. Aplicação dos conteúdos acima listados em resolução de problemas. Estrutura lógica de relações arbitrárias entre pessoas, lugares, objetos ou eventos fictícios; deduzir novas informações das relações fornecidas e avaliar as condições usadas para estabelecer a estrutura daquelas relações. Identificação de padrões e lógica de argumentação, sequências lógicas de números, letras, palavras e figuras. Diagramas lógicos. Proposições e conectivos: conceito de proposição, valores lógicos das proposições, proposições simples, proposições compostas. Operações lógicas sobre proposições: negação, conjunção, disjunção, disjunção exclusiva, condicional, bicondicional. Construção de tabelas-verdade. Tautologias, contradições e contingências. Implicação lógica, equivalência lógica. Leis de De Morgan. Argumentação e dedução lógica. Sentenças abertas e operações lógicas sobre sentenças abertas. Quantificador universal, quantificador existencial, negação de proposições quantificadas. Argumentos lógicos dedutivos e argumentos categóricos.",
+   "Conhecimentos Gerais": "Cultura popular, personalidades, pontos turísticos, organização política e territorial, divisão política, regiões administrativas, regionalização do IBGE, hierarquia urbana, símbolos, estrutura dos poderes, fauna e flora locais, hidrografia e relevo, clima, matriz produtiva, matriz energética e matriz de transporte, unidades de conservação, história e geografia do País, Estado, do Município e da região que o cerca. Tópicos atuais, internacionais, nacionais, estaduais ou locais, de diversas áreas, tais como globalização, segurança, transportes, política, economia, esporte, agricultura, sociedade, educação, saúde, cultura, tecnologia, ciências naturais, meio ambiente, desenvolvimento sustentável, consciência ambiental, ecologia e geografia física. Direitos humanos e cidadania. Teoria Geral dos Direitos Humanos: conceito, classificação e características. Os racismos individual, institucional e estrutural. Conceitos Fundamentais de Discriminação, Racismo, Sexismo, Etarismo, Intolerância Religiosa, LGBTQIAPN+fobia, Aporofobia, Psicofobia e Capacitismo.",
+   "Legislação": "Lei Orgânica do Município. Plano de Cargos e Salários (Lei Municipal nº 3.063/2026). Regime Jurídico do Município (Lei Municipal nº 3.064/2026). Estatuto Estadual da Igualdade Racial (Lei Estadual do Rio Grande do Sul nº 13.694/2011). Constituição Estadual do Rio Grande do Sul. Estatuto Nacional da Igualdade Racial (Lei Federal nº 12.288/2010). Constituição Federal de 1988: a) Dos Princípios Fundamentais (Arts. 1° ao 4°). b) Dos Direitos e Garantias Fundamentais (Arts. 5° ao 17). c) Da Organização do Estado (Arts. 18 ao 43). d) Da organização dos Poderes (Arts. 44 ao 135). e) Da Defesa do Estado e Das Instituições Democráticas (Arts. 136 ao 144). f) Da Ordem Social (Arts. 193 ao 232). Lei de Improbidade Administrativa (Lei Federal nº 8.429/1992). Lei Maria da Penha (Lei Federal nº 11.340/2006 e suas atualizações). Estatuto da Pessoa Idosa (Lei Federal n° 10.741/2003). Estatuto da Pessoa com Deficiência (Lei Federal nº 13.146/2015). Decreto Estadual nº 48.598/2011 – Dispõe sobre a inclusão da temática de gênero, raça e etnia nos concursos públicos para provimento de cargos de pessoal efetivo no âmbito da Administração Pública Direta e Indireta do Estado do Rio Grande do Sul."
+  },
+  "professor": {
+   "Língua Portuguesa": "Leitura, interpretação e relação entre as ideias de textos de gêneros textuais diversos, fato e opinião, intencionalidade discursiva, análise de implícitos e subentendidos e de efeitos de sentido de acordo com José Luiz Fiorin e Francisco Platão Savioli, ideias principais e secundárias e recursos de argumentação de acordo com Eni Orlandi, Elisa Guimarães e Ingedore Villaça Koch. Linguagem e comunicação: situação comunicativa, variações linguísticas. Gêneros e tipos textuais e intertextualidade: características e estrutura de acordo com Luiz Antônio Marcuschi. Coesão e coerência textuais de acordo com Ingedore Villaça Koch. Léxico: significação e substituição de palavras no texto, sinônimos, antônimos, parônimos e homônimos. Ortografia: emprego de letras, do hífen e acentuação gráfica conforme sistema oficial vigente (inclusive Acordo Ortográfico vigente) tendo como base o Vocabulário Ortográfico da Língua Portuguesa e os dicionários online Aulete e Houaiss. Figuras de linguagem e suas relações de sentido na construção do texto nas perspectivas de Evanildo Bechara, Domingos Paschoal Cegalla e Celso Cunha e Lindley Cintra. Fonologia: relações entre fonemas e grafias; relações entre vogais e consoantes nas perspectivas de Evanildo Bechara, Domingos Paschoal Cegalla e Celso Cunha e Lindley Cintra. Morfologia (classes de palavras e suas flexões, significados e empregos; estrutura e formação de palavras; vozes verbais e sua conversão) nas perspectivas de Evanildo Bechara, Domingos Paschoal Cegalla e Celso Cunha e Lindley Cintra. Sintaxe (funções sintáticas e suas relações no período simples e no período composto) e tipos de sintaxe: sintaxe de colocação nas perspectivas de Evanildo Bechara e Domingos Paschoal Cegalla; sintaxe de regência nominal e verbal (inclusive emprego do acento indicativo de crase) nas perspectivas de Celso Pedro Luft, Evanildo Bechara, Domingos Paschoal Cegalla e Celso Cunha e Lindley Cintra; e sintaxe de concordância verbal e nominal nas perspectivas de Evanildo Bechara, Domingos Paschoal Cegalla e Celso Cunha e Lindley Cintra. Coordenação e subordinação: emprego de conjunções, locuções conjuntivas e pronomes relativos. Pontuação (regras e implicações de sentido) nas perspectivas de Evanildo Bechara, Domingos Paschoal Cegalla e Celso Cunha e Lindley Cintra.",
+   "Legislação, Estrutura e Funcionamento do Ensino": "Lei de Diretrizes e Bases da Educação Nacional. Estatuto da Criança e do adolescente. Parâmetros Curriculares Nacionais. Plano Nacional de Educação. Política Nacional de Educação Digital. Base Nacional Comum Curricular. Diretrizes Curriculares Nacionais Gerais para a Educação Básica. Diretrizes Curriculares Nacionais para a Educação das Relações Étnico-Raciais e para o Ensino de História e Cultura Afro-Brasileira e Africana. Ministério da Educação: Orientações e Ações para Educação das Relações Étnico-Raciais. Lei Federal nº: 7.853/1989 – Política Nacional para a Integração da Pessoa com Deficiência. Plano de Carreira do Magistério do Município. Referencial para Desenvolvimento e Uso Responsáveis de Inteligência Artificial na Educação, 1ª Edição - 2026. Lei nº 15.211/2025 – Estatuto Digital da Criança e do Adolescente.",
+   "Fundamentos da Educação": "Educação: Desafios atuais. Metodologias Ativas. Os impactos e a importância da educação 3.0, 4.0 e 5.0. Ensino Híbrido: Modelos sustentados e modelos disruptivos. Cidadania digital: educando para o uso consciente da internet. Educação na era digital. Escola do futuro: como será, tendências e perspectivas. Mediação da aprendizagem. Didática e metodologia do ensino. Teorias da aprendizagem e tendências pedagógicas. Projeto Político Pedagógico, currículo, plano de aula e processo educativo. Gestão e planejamento escolar. Avaliação da aprendizagem, instrumentos avaliativos e tipos de avaliação. Inclusão escolar e diversidade cultural. Processo ensino aprendizagem. Gestão da aprendizagem em sala de aula. O planejamento pedagógico e o ambiente de aprendizagem. Didática e a Formação docente. Interdisciplinaridade, pluridisciplinaridade, transdisciplinaridade e multidisciplinaridade. Modelos de Jantsch. Educar pela Pesquisa.",
+   "Conhecimentos Gerais": "Cultura popular, personalidades, pontos turísticos, organização política e territorial, divisão política, regiões administrativas, regionalização do IBGE, hierarquia urbana, símbolos, estrutura dos poderes, fauna e flora locais, hidrografia e relevo, clima, matriz produtiva, matriz energética e matriz de transporte, unidades de conservação, história e geografia do País, Estado, do Município e da região que o cerca. Tópicos atuais, internacionais, nacionais, estaduais ou locais, de diversas áreas, tais como globalização, segurança, transportes, política, economia, esporte, agricultura, sociedade, educação, saúde, cultura, tecnologia, ciências naturais, meio ambiente, desenvolvimento sustentável, consciência ambiental, ecologia e geografia física. Direitos humanos e cidadania. Teoria Geral dos Direitos Humanos: conceito, classificação e características. Os racismos individual, institucional e estrutural. Conceitos Fundamentais de Discriminação, Racismo, Sexismo, Etarismo, Intolerância Religiosa, LGBTQIAPN+fobia, Aporofobia, Psicofobia e Capacitismo."
+  },
+  "tecnico": {
+   "Língua Portuguesa": "Leitura, interpretação e relação entre as ideias de textos de gêneros textuais diversos, fato e opinião, intencionalidade discursiva, análise de implícitos e subentendidos e de efeitos de sentido de acordo com José Luiz Fiorin e Francisco Platão Savioli, ideias principais e secundárias e recursos de argumentação de acordo com Eni Orlandi, Elisa Guimarães e Ingedore Villaça Koch. Linguagem e comunicação: situação comunicativa, variações linguísticas. Gêneros e tipos textuais e intertextualidade: características e estrutura de acordo com Luiz Antônio Marcuschi. Coesão e coerência textuais de acordo com Ingedore Villaça Koch. Léxico: significação e substituição de palavras no texto, sinônimos, antônimos, parônimos e homônimos. Ortografia: emprego de letras, do hífen e acentuação gráfica conforme sistema oficial vigente (inclusive Acordo Ortográfico vigente) tendo como base o Vocabulário Ortográfico da Língua Portuguesa e os dicionários online Aulete e Houaiss. Figuras de linguagem e suas relações de sentido na construção do texto nas perspectivas de Evanildo Bechara, Domingos Paschoal Cegalla e Celso Cunha e Lindley Cintra. Fonologia: relações entre fonemas e grafias; relações entre vogais e consoantes nas perspectivas de Evanildo Bechara, Domingos Paschoal Cegalla e Celso Cunha e Lindley Cintra. Morfologia (classes de palavras e suas flexões, significados e empregos; estrutura e formação de palavras; vozes verbais e sua conversão) nas perspectivas de Evanildo Bechara, Domingos Paschoal Cegalla e Celso Cunha e Lindley Cintra. Sintaxe (funções sintáticas e suas relações no período simples e no período composto) e tipos de sintaxe: sintaxe de colocação nas perspectivas de Evanildo Bechara e Domingos Paschoal Cegalla; sintaxe de regência nominal e verbal (inclusive emprego do acento indicativo de crase) nas perspectivas de Celso Pedro Luft, Evanildo Bechara, Domingos Paschoal Cegalla e Celso Cunha e Lindley Cintra; e sintaxe de concordância verbal e nominal nas perspectivas de Evanildo Bechara, Domingos Paschoal Cegalla e Celso Cunha e Lindley Cintra. Coordenação e subordinação: emprego de conjunções, locuções conjuntivas e pronomes relativos. Pontuação (regras e implicações de sentido) nas perspectivas de Evanildo Bechara, Domingos Paschoal Cegalla e Celso Cunha e Lindley Cintra.",
+   "Matemática e Raciocínio Lógico": "Teoria dos conjuntos e conjuntos numéricos: números naturais, inteiros, racionais, irracionais e reais. Operações fundamentais (adição, subtração, multiplicação, divisão, potenciação e radiciação), propriedades das operações, múltiplos e divisores, números primos, mínimo múltiplo comum, máximo divisor comum. Razões e proporções: grandezas direta e inversamente proporcionais, divisão em partes direta e inversamente proporcionais. Regra de três simples e composta. Sistema de medidas: comprimento, capacidade, massa e tempo (unidades e transformação de unidades). Sistema monetário brasileiro. Cálculo algébrico: monômios e polinômios. Funções: ideia de função, interpretação de gráficos, domínio e imagem, função do 1º grau, função do 2º grau – valor de máximo e mínimo de uma função do 2º grau. Equações de 1º e 2º graus. Sistemas de equações de 1º grau com duas incógnitas. Progressão Aritmética (PA) e Progressão Geométrica (PG). Análise combinatória. Funções trigonométricas, razões e relações trigonométricas no triângulo retângulo. Classificação dos triângulos quanto aos lados e ângulos internos. Condição de existência do triângulo. Teorema de Pitágoras e suas aplicações. Teorema de Tales. Geometria plana: semelhança de triângulos, cálculo de área e perímetro das figuras geométricas básicas (quadriláteros, triângulos e círculos), cálculo de área e perímetro de polígonos. Circunferência e círculo: comprimento da circunferência, área do círculo. Noções de geometria espacial: cálculo da área e do volume de paralelepípedos e pirâmides, cálculo do volume de cones e cilindros circulares retos. Matemática financeira: porcentagem e juro simples. Estatística: cálculo de média aritmética simples e média aritmética ponderada. Aplicação dos conteúdos acima listados em resolução de problemas. Estrutura lógica de relações arbitrárias entre pessoas, lugares, objetos ou eventos fictícios; deduzir novas informações das relações fornecidas e avaliar as condições usadas para estabelecer a estrutura daquelas relações. Identificação de padrões e lógica de argumentação, sequências lógicas de números, letras, palavras e figuras. Diagramas lógicos. Proposições e conectivos: conceito de proposição, valores lógicos das proposições, proposições simples, proposições compostas. Operações lógicas sobre proposições: negação, conjunção, disjunção, disjunção exclusiva, condicional, bicondicional.",
+   "Conhecimentos Gerais": "Cultura popular, personalidades, pontos turísticos, organização política e territorial, divisão política, regiões administrativas, regionalização do IBGE, hierarquia urbana, símbolos, estrutura dos poderes, fauna e flora locais, hidrografia e relevo, clima, matriz produtiva, matriz energética e matriz de transporte, unidades de conservação, história e geografia do País, Estado, do Município e da região que o cerca. Tópicos atuais, internacionais, nacionais, estaduais ou locais, de diversas áreas, tais como globalização, segurança, transportes, política, economia, esporte, agricultura, sociedade, educação, saúde, cultura, tecnologia, ciências naturais, meio ambiente, desenvolvimento sustentável, consciência ambiental, ecologia e geografia física. Direitos humanos e cidadania. Teoria Geral dos Direitos Humanos: conceito, classificação e características. Os racismos individual, institucional e estrutural. Conceitos Fundamentais de Discriminação, Racismo, Sexismo, Etarismo, Intolerância Religiosa, LGBTQIAPN+fobia, Aporofobia, Psicofobia e Capacitismo.",
+   "Legislação": "Lei Orgânica do Município. Plano de Cargos e Salários (Lei Municipal nº 3.063/2026). Regime Jurídico do Município (Lei Municipal nº 3.064/2026). Estatuto Estadual da Igualdade Racial (Lei Estadual do Rio Grande do Sul nº 13.694/2011). Constituição Estadual do Rio Grande do Sul. Estatuto Nacional da Igualdade Racial (Lei Federal nº 12.288/2010). Constituição Federal de 1988: a) Dos Princípios Fundamentais (Arts. 1° ao 4°). b) Dos Direitos e Garantias Fundamentais (Arts. 5° ao 17). c) Da Organização do Estado (Arts. 18 ao 43). d) Da organização dos Poderes (Arts. 44 ao 135). e) Da Defesa do Estado e Das Instituições Democráticas (Arts. 136 ao 144). f) Da Ordem Social (Arts. 193 ao 232). Lei de Improbidade Administrativa (Lei Federal nº 8.429/1992). Lei Maria da Penha (Lei Federal nº 11.340/2006 e suas atualizações). Estatuto da Pessoa Idosa (Lei Federal n° 10.741/2003). Estatuto da Pessoa com Deficiência (Lei Federal nº 13.146/2015). Decreto Estadual nº 48.598/2011 – Dispõe sobre a inclusão da temática de gênero, raça e etnia nos concursos públicos para provimento de cargos de pessoal efetivo no âmbito da Administração Pública Direta e Indireta do Estado do Rio Grande do Sul."
+  },
+  "medio": {
+   "Língua Portuguesa": "Leitura, interpretação e relação entre as ideias de textos de gêneros textuais diversos, fato e opinião, intencionalidade discursiva, análise de implícitos e subentendidos e de efeitos de sentido de acordo com José Luiz Fiorin e Francisco Platão Savioli, ideias principais e secundárias e recursos de argumentação de acordo com Eni Orlandi, Elisa Guimarães e Ingedore Villaça Koch. Linguagem e comunicação: situação comunicativa, variações linguísticas. Gêneros e tipos textuais e intertextualidade: características e estrutura de acordo com Luiz Antônio Marcuschi. Coesão e coerência textuais de acordo com Ingedore Villaça Koch. Léxico: significação e substituição de palavras no texto, sinônimos, antônimos, parônimos e homônimos. Ortografia: emprego de letras, do hífen e acentuação gráfica conforme sistema oficial vigente (inclusive Acordo Ortográfico vigente) tendo como base o Vocabulário Ortográfico da Língua Portuguesa e os dicionários online Aulete e Houaiss. Figuras de linguagem e suas relações de sentido na construção do texto nas perspectivas de Evanildo Bechara, Domingos Paschoal Cegalla e Celso Cunha e Lindley Cintra. Fonologia: relações entre fonemas e grafias; relações entre vogais e consoantes nas perspectivas de Evanildo Bechara, Domingos Paschoal Cegalla e Celso Cunha e Lindley Cintra. Morfologia (classes de palavras e suas flexões, significados e empregos; estrutura e formação de palavras; vozes verbais e sua conversão) nas perspectivas de Evanildo Bechara, Domingos Paschoal Cegalla e Celso Cunha e Lindley Cintra. Sintaxe (funções sintáticas e suas relações no período simples e no período composto) e tipos de sintaxe: sintaxe de colocação nas perspectivas de Evanildo Bechara e Domingos Paschoal Cegalla; sintaxe de regência nominal e verbal (inclusive emprego do acento indicativo de crase) nas perspectivas de Celso Pedro Luft, Evanildo Bechara, Domingos Paschoal Cegalla e Celso Cunha e Lindley Cintra; e sintaxe de concordância verbal e nominal nas perspectivas de Evanildo Bechara, Domingos Paschoal Cegalla e Celso Cunha e Lindley Cintra. Coordenação e subordinação: emprego de conjunções, locuções conjuntivas e pronomes relativos. Pontuação (regras e implicações de sentido) nas perspectivas de Evanildo Bechara, Domingos Paschoal Cegalla e Celso Cunha e Lindley Cintra.",
+   "Matemática e Raciocínio Lógico": "Teoria dos conjuntos e conjuntos numéricos: números naturais, inteiros, racionais, irracionais e reais. Operações fundamentais (adição, subtração, multiplicação, divisão, potenciação e radiciação), propriedades das operações, múltiplos e divisores, números primos, mínimo múltiplo comum, máximo divisor comum. Razões e proporções: grandezas direta e inversamente proporcionais, divisão em partes direta e inversamente proporcionais. Regra de três simples e composta. Sistema de medidas: comprimento, capacidade, massa e tempo (unidades e transformação de unidades). Sistema monetário brasileiro. Cálculo algébrico: monômios e polinômios. Funções: ideia de função, interpretação de gráficos, domínio e imagem, função do 1º grau, função do 2º grau – valor de máximo e mínimo de uma função do 2º grau. Equações de 1º e 2º graus. Sistemas de equações de 1º grau com duas incógnitas. Progressão Aritmética (PA) e Progressão Geométrica (PG). Análise combinatória. Funções trigonométricas, razões e relações trigonométricas no triângulo retângulo. Classificação dos triângulos quanto aos lados e ângulos internos. Condição de existência do triângulo. Teorema de Pitágoras e suas aplicações. Teorema de Tales. Geometria plana: semelhança de triângulos, cálculo de área e perímetro das figuras geométricas básicas (quadriláteros, triângulos e círculos), cálculo de área e perímetro de polígonos. Circunferência e círculo: comprimento da circunferência, área do círculo. Noções de geometria espacial: cálculo da área e do volume de paralelepípedos e pirâmides, cálculo do volume de cones e cilindros circulares retos. Matemática financeira: porcentagem e juro simples. Estatística: cálculo de média aritmética simples e média aritmética ponderada. Aplicação dos conteúdos acima listados em resolução de problemas. Estrutura lógica de relações arbitrárias entre pessoas, lugares, objetos ou eventos fictícios; deduzir novas informações das relações fornecidas e avaliar as condições usadas para estabelecer a estrutura daquelas relações. Identificação de padrões e lógica de argumentação, sequências lógicas de números, letras, palavras e figuras. Diagramas lógicos. Proposições e conectivos: conceito de proposição, valores lógicos das proposições, proposições simples, proposições compostas. Operações lógicas sobre proposições: negação, conjunção, disjunção, disjunção exclusiva, condicional, bicondicional.",
+   "Conhecimentos Gerais": "Cultura popular, personalidades, pontos turísticos, organização política e territorial, divisão política, regiões administrativas, regionalização do IBGE, hierarquia urbana, símbolos, estrutura dos poderes, fauna e flora locais, hidrografia e relevo, clima, matriz produtiva, matriz energética e matriz de transporte, unidades de conservação, história e geografia do País, Estado, do Município e da região que o cerca. Tópicos atuais, internacionais, nacionais, estaduais ou locais, de diversas áreas, tais como globalização, segurança, transportes, política, economia, esporte, agricultura, sociedade, educação, saúde, cultura, tecnologia, ciências naturais, meio ambiente, desenvolvimento sustentável, consciência ambiental, ecologia e geografia física. Direitos humanos e cidadania. Teoria Geral dos Direitos Humanos: conceito, classificação e características. Os racismos individual, institucional e estrutural. Conceitos Fundamentais de Discriminação, Racismo, Sexismo, Etarismo, Intolerância Religiosa, LGBTQIAPN+fobia, Aporofobia, Psicofobia e Capacitismo.",
+   "Legislação": "Lei Orgânica do Município. Plano de Cargos e Salários (Lei Municipal nº 3.063/2026). Regime Jurídico do Município (Lei Municipal nº 3.064/2026). Estatuto Estadual da Igualdade Racial (Lei Estadual do Rio Grande do Sul nº 13.694/2011). Constituição Estadual do Rio Grande do Sul. Estatuto Nacional da Igualdade Racial (Lei Federal nº 12.288/2010). Constituição Federal de 1988: a) Dos Princípios Fundamentais (Arts. 1° ao 4°). b) Dos Direitos e Garantias Fundamentais (Arts. 5° ao 17). c) Da Organização do Estado (Arts. 18 ao 43). d) Da organização dos Poderes (Arts. 44 ao 135). e) Da Defesa do Estado e Das Instituições Democráticas (Arts. 136 ao 144). f) Da Ordem Social (Arts. 193 ao 232). Lei de Improbidade Administrativa (Lei Federal nº 8.429/1992). Lei Maria da Penha (Lei Federal nº 11.340/2006 e suas atualizações). Estatuto da Pessoa Idosa (Lei Federal n° 10.741/2003). Estatuto da Pessoa com Deficiência (Lei Federal nº 13.146/2015). Decreto Estadual nº 48.598/2011 – Dispõe sobre a inclusão da temática de gênero, raça e etnia nos concursos públicos para provimento de cargos de pessoal efetivo no âmbito da Administração Pública Direta e Indireta do Estado do Rio Grande do Sul."
+  },
+  "fundamental": {
+   "Língua Portuguesa": "Interpretação de texto. Sinônimos e antônimos. Alfabeto (ordem alfabética; reconhecimentos de vogais e de consoantes). Sílaba: separação e classificação. Emprego, flexão e substituição de substantivos, adjetivos, artigos e pronomes, advérbios. Emprego e flexão de verbos regulares. Acentuação gráfica e tônica. Ortografia. Emprego de maiúsculas e minúsculas. Grafia do m antes do p e b, h, ch/x, ç/ss, s/z, g/j, s/ss, r/rr. Fonética: vogal, semivogal e consoante; fonema e letra; encontros consonantais, vocálicos e dígrafos. Pontuação (ponto-final, ponto de exclamação, ponto de interrogação, dois-pontos, travessão e vírgula). Sentido de palavras e expressões no texto. Substituição de palavras e de expressões no texto.",
+   "Matemática e Raciocínio Lógico": "Sistema de numeração decimal. Sistema romano de numeração. Números naturais: operações (adição, subtração, multiplicação e divisão), expressões numéricas, múltiplos e divisores: critérios de divisibilidade, números primos, decomposição em fatores primos, mínimo múltiplo comum e máximo divisor comum. Números fracionários: representação e leitura, equivalência, simplificação, comparação, operações (adição, subtração, multiplicação e divisão). Números decimais: representação e leitura, transformações (escrita de fração e número decimal), comparação, operações (adição, subtração, multiplicação e divisão). Noções de porcentagem. Noções de geometria: reconhecimento de figuras e planificações. Sistema monetário brasileiro. Sistema de medidas: comprimento, superfície, massa e tempo. Aplicação dos conteúdos acima listados em resolução de problemas. Identificação de padrões e lógica de argumentação, sequências lógicas de números, letras, palavras e figuras.",
+   "Conhecimentos Gerais": "Cultura popular, personalidades, pontos turísticos, organização política e territorial, divisão política, regiões administrativas, regionalização do IBGE, hierarquia urbana, símbolos, estrutura dos poderes, fauna e flora locais, hidrografia e relevo, clima, matriz produtiva, matriz energética e matriz de transporte, unidades de conservação, história e geografia do País, Estado, do Município e da região que o cerca. Tópicos atuais, internacionais, nacionais, estaduais ou locais, de diversas áreas, tais como globalização, segurança, transportes, política, economia, esporte, agricultura, sociedade, educação, saúde, cultura, tecnologia, ciências naturais, meio ambiente, desenvolvimento sustentável, consciência ambiental, ecologia e geografia física. Direitos humanos e cidadania. Teoria Geral dos Direitos Humanos: conceito, classificação e características. Os racismos individual, institucional e estrutural. Conceitos Fundamentais de Discriminação, Racismo, Sexismo, Etarismo, Intolerância Religiosa, LGBTQIAPN+fobia, Aporofobia, Psicofobia e Capacitismo.",
+   "Legislação": "Lei Orgânica do Município. Plano de Cargos e Salários (Lei Municipal nº 3.063/2026). Regime Jurídico do Município (Lei Municipal nº 3.064/2026). Estatuto Estadual da Igualdade Racial (Lei Estadual do Rio Grande do Sul nº 13.694/2011). Constituição Estadual do Rio Grande do Sul. Estatuto Nacional da Igualdade Racial (Lei Federal nº 12.288/2010). Constituição Federal de 1988: a) Dos Princípios Fundamentais (Arts. 1° ao 4°). b) Dos Direitos e Garantias Fundamentais (Arts. 5° ao 17). c) Da Organização do Estado (Arts. 18 ao 43). d) Da organização dos Poderes (Arts. 44 ao 135). e) Da Defesa do Estado e Das Instituições Democráticas (Arts. 136 ao 144). f) Da Ordem Social (Arts. 193 ao 232). Lei de Improbidade Administrativa (Lei Federal nº 8.429/1992). Lei Maria da Penha (Lei Federal nº 11.340/2006 e suas atualizações). Estatuto da Pessoa Idosa (Lei Federal n° 10.741/2003). Estatuto da Pessoa com Deficiência (Lei Federal nº 13.146/2015). Decreto Estadual nº 48.598/2011 – Dispõe sobre a inclusão da temática de gênero, raça e etnia nos concursos públicos para provimento de cargos de pessoal efetivo no âmbito da Administração Pública Direta e Indireta do Estado do Rio Grande do Sul."
+  }
+ }
+}

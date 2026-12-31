@@ -131,6 +131,8 @@ import { MONTAGEM_SAO_JOSE_DO_DIVINO_2026 } from './saoJoseDoDivino2026/montagem
 import { MONTAGEM_NOVA_PONTE_2026 } from './novaPonte2026/montagem.js';
 import { MONTAGEM_SANTA_BARBARA_DO_TUGURIO_2026 } from './santaBarbaraDoTugurio2026/montagem.js';
 import { MONTAGEM_CAMARA_PETROLINA_2026 } from './camaraPetrolina2026/montagem.js';
+import { MONTAGEM_TRES_ARROIOS_2026 } from './tresArroios2026/montagem.js';
+import { MONTAGEM_HULHA_NEGRA_2026 } from './hulhanegra2026/montagem.js';
 
 export type { CargoDaMontagem, MontagemConcurso } from './montagem.js';
 
@@ -263,4 +265,6 @@ export const MONTAGENS: readonly MontagemConcurso[] = [
   MONTAGEM_NOVA_PONTE_2026,
   MONTAGEM_SANTA_BARBARA_DO_TUGURIO_2026,
   MONTAGEM_CAMARA_PETROLINA_2026,
+  MONTAGEM_TRES_ARROIOS_2026,
+  MONTAGEM_HULHA_NEGRA_2026,
 ];
