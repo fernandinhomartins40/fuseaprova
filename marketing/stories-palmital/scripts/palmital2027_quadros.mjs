@@ -1,4 +1,4 @@
-// Mosaicos de conferência: node scripts/janeiro_quadros.mjs <bundle|novo> <n quadros> j01 j02 ...  → tmp/jan/<id>.jpg
+// Mosaicos de conferência: node scripts/palmital2027_quadros.mjs <velho|novo> <n quadros> j01 j02 ...  → tmp/jan/<id>.jpg
 import { bundle } from '@remotion/bundler';
 import { openBrowser, renderStill, selectComposition } from '@remotion/renderer';
 import { execFileSync } from 'node:child_process';
@@ -10,7 +10,7 @@ if (!ids.length) process.exit(0);
 const chromiumOptions = { gl: 'angle' }; const nav = await Promise.all([0, 1, 2, 3].map(() => openBrowser('chrome', { chromiumOptions })));
 const fila = []; const comps = {};
 for (const id of ids) { const c = await selectComposition({ serveUrl, id, puppeteerInstance: nav[0], chromiumOptions }); comps[id] = c; const qs = n.includes(',') ? n.split(',').map(Number) : Array.from({ length: +n }, (_, i) => Math.round(((i + 0.5) * c.durationInFrames) / +n)); c.arqs = qs.map((q) => `tmp/jan/${id}-${q}.jpg`); qs.forEach((q, i) => fila.push([c, q, c.arqs[i]])); }
-await Promise.all(nav.map(async (b) => { for (let x; (x = fila.shift()); ) await renderStill({ composition: x[0], serveUrl, frame: x[1], output: x[2], imageFormat: 'jpeg', jpegQuality: 85, scale: 0.3, puppeteerInstance: b, chromiumOptions, timeoutInMilliseconds: 90000 }); }));
+await Promise.all(nav.map(async (b) => { for (let x; (x = fila.shift()); ) for (let t = 0; t < 3; t++) try { await renderStill({ composition: x[0], serveUrl, frame: x[1], output: x[2], imageFormat: 'jpeg', jpegQuality: 85, scale: 0.3, puppeteerInstance: b, chromiumOptions, timeoutInMilliseconds: 90000 }); break; } catch (e) { if (t === 2) throw e; } }));
 for (const id of ids) { execFileSync('python', ['-c', `
 import sys
 from PIL import Image,ImageDraw

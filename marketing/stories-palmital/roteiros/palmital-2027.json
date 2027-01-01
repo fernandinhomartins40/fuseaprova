@@ -1,0 +1,65 @@
+{
+ "domingos": {
+  "data": "2027-01-04",
+  "legenda": "📅 Faltam seis domingos. No sétimo, é a prova da Prefeitura de Palmital.\n\nA inscrição você já fez. Agora é estudar: no Fuse Aprova, cada lição tem 5 questões e leva uns 5 minutos.\n\nQuantos minutos por dia você consegue separar? Conta aqui 👇",
+  "grupo": "📅 *Faltam seis domingos.* No sétimo, é a prova.\n\nAqui no grupo você treina 1 questão por dia. No curso completo, você treina tudo o que cai pro seu cargo: lições de 5 questões, simulados e revisão dos erros.\n\n{preco}\n\n👉 {link}"
+ },
+ "preco": {
+  "data": "2027-01-02",
+  "legenda": "⏰ O preço sobe neste fim de semana.\n\nHoje o curso completo ainda custa R$ 197, em até 6x sem juros. Depois, passa para R$ 247 no Pix ou R$ 297 no cartão.\n\nVocê estuda pelo celular, com as questões da FAU explicadas, simulados e as lições do seu cargo.",
+  "grupo": "⏰ *O preço sobe neste fim de semana.*\n\nO curso preparatório pra você passar no concurso da Prefeitura de Palmital ainda custa *R$ 197*, em até 6x sem juros. Depois, passa para R$ 247 no Pix ou R$ 297 no cartão.\n\nPara garantir: {link}\n\nSe você já é aluno, não precisa fazer nada. Bons estudos! 🧡",
+  "sem_preco": true
+ },
+ "sequencia": {
+  "data": "2027-01-03",
+  "legenda": "🧠 10, 12, 16, 24... qual é o próximo número?\n\nEsta questão já caiu numa prova da FAU (Ponta Grossa, 2022), a mesma banca do concurso de Palmital.\n\nAcertou antes de o vídeo mostrar? Conta aqui e manda pra quem vai fazer a prova 👇",
+  "sem_preco": true
+ },
+ "professor": {
+  "data": "2027-01-05",
+  "legenda": "🍎 R$ 2.936,82 por mês, 20 horas por semana. É o salário de professor no concurso da Prefeitura de Palmital, com 25 vagas.\n\nQuem faz a prova é a FAU. Então estude pelas questões da FAU: no Fuse Aprova tem mais de 14 mil, todas com explicação.\n\nMarque quem vai fazer a prova de professor 👇"
+ },
+ "sessenta": {
+  "data": "2027-01-06",
+  "legenda": "🎯 Sabia que a parte do seu cargo vale 60 dos 100 pontos da prova de Palmital?\n\nPortuguês, matemática e conhecimentos gerais somam os outros 40. E quem faz menos da metade dos pontos está fora.\n\nPor isso a trilha do Fuse Aprova é montada pro seu cargo, conforme o edital.\n\nQual é o seu cargo? 👇"
+ },
+ "parcela": {
+  "data": "2027-01-07",
+  "legenda": "💳 R$ 29,70 por mês. É a parcela do curso completo pro concurso de Palmital.\n\nVocê tem mais de 14 mil questões da FAU com explicação, simulados e a revisão dos seus erros, tudo no celular.",
+  "grupo": "💳 *R$ 29,70 por mês.* É a parcela do curso completo, em 10x sem juros no cartão. No Pix, R$ 247 uma vez só.\n\nSão mais de 14 mil questões da FAU com explicação, simulados e a revisão dos seus erros.\n\n👉 {link}\n\nDúvida no pagamento? É só chamar a gente."
+ },
+ "doce": {
+  "data": "2027-01-08",
+  "legenda": "🎃 O pote tem 2,5 quilos e custa R$ 45. Quanto sai o quilo do doce de abóbora?\n\nEsta questão já caiu numa prova da FAU (Câmara de Imbituva, 2026), a mesma banca do concurso de Palmital.\n\nAcertou de cabeça? Conta aqui 👇"
+ },
+ "horas": {
+  "data": "2027-01-09",
+  "legenda": "⏱️ A prova de Palmital tem 4 horas. Você já treinou com o relógio correndo?\n\nNo Fuse Aprova tem simulado do seu cargo, no estilo que a banca cobra. Dá pra fazer aos poucos ou de uma vez só."
+ },
+ "cores": {
+  "data": "2027-01-10",
+  "legenda": "🚦 Verde, amarelo ou vermelho?\n\nNo Fuse Aprova, cada questão mostra a chance de cair na prova, pela conta das provas que a FAU já aplicou. É uma probabilidade, não uma promessa: serve pra você saber por onde começar."
+ },
+ "errou": {
+  "data": "2027-01-11",
+  "legenda": "❌ Errou a questão? Melhor agora do que no dia da prova.\n\nNo Fuse Aprova, a questão que você erra volta depois de 1, 3, 7 e 15 dias. Ela só para de voltar quando você já sabe.",
+  "grupo": "❌ *Errou a questão? Melhor agora do que no dia da prova.*\n\nNo Fuse Aprova, a questão que você erra volta depois de 1, 3, 7 e 15 dias. Ela só para de voltar quando você já sabe.\n\n{preco}\n\n👉 {link}"
+ },
+ "saude": {
+  "data": "2027-01-12",
+  "legenda": "🏥 R$ 3.242,00 por mês. É o salário de agente comunitário de saúde no concurso da Prefeitura de Palmital, com 6 vagas.\n\nQuem faz a prova é a FAU. Então estude pelas questões da FAU: no Fuse Aprova tem mais de 14 mil, todas com explicação.\n\nMarque quem vai fazer essa prova 👇"
+ },
+ "digrafo": {
+  "data": "2027-01-13",
+  "legenda": "📖 Equipe, bloco, pessoas, terra, chuvas. Qual delas NÃO tem dígrafo?\n\nEsta questão já caiu numa prova da FAU (Janiópolis, 2024), a mesma banca do concurso de Palmital.\n\nResponda antes de ver o final 👇"
+ },
+ "cinco": {
+  "data": "2027-01-14",
+  "legenda": "✅ Cinco questões. Uma lição é só isso.\n\nTerminou uma, abre a próxima: português, matemática, gerais e as matérias do seu cargo. Não lembra do assunto? O app explica antes de você responder.",
+  "grupo": "✅ *Uma lição são só 5 questões.* Dá pra fazer no intervalo do almoço.\n\nTerminou uma, abre a próxima, até o dia da prova.\n\n{preco}\n\n👉 {link}"
+ },
+ "oxitona": {
+  "data": "2027-01-15",
+  "legenda": "📖 Cúpula, logísticas, intercâmbio, Paraná, polícia. Qual delas é oxítona?\n\nEsta questão já caiu numa prova da FAU (Pinhalão, 2025), a mesma banca do concurso de Palmital.\n\nAcertou? Manda pra quem vai fazer a prova com você 👇"
+ }
+}

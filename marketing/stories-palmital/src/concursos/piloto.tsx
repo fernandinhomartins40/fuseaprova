@@ -205,7 +205,7 @@ const formasGlifo = (sp: THREE.ShapePath): THREE.Shape[] => {
 
 type Glifos = { upm: number; g: Record<string, { d: string; a: number }> };
 /** Texto 3D com a fonte da marca (só "R$", algarismos, ponto e vírgula). `altura` = tamanho da letra em unidades do palco. */
-const Valor3D: React.FC<{ texto: string; largura: number; cor: string }> = ({ texto, largura, cor }) => {
+export const Valor3D: React.FC<{ texto: string; largura: number; cor: string }> = ({ texto, largura, cor }) => {
   const letras = React.useMemo(() => {
     const { upm, g } = glifos as Glifos;
     let x = 0;
