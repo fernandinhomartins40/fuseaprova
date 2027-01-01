@@ -1069,3 +1069,4 @@ R$ 197 até a data da tabela e R$ 297 depois (D85). Palmital conferido igual ant
 - Questões dos vídeos são reais da FAU, com o ano e o órgão na legenda. Nenhuma foi reescrita.
 - Anúncios na Meta nascem pausados (R$ 10 por dia cada). Só ligam com o ok do dono.
 - A agenda e a entrega saem de `scripts/janeiro_agenda.py`.
+- **Cancelada no mesmo dia:** o dono reprovou a qualidade dos 17 vídeos. As 67 publicações foram canceladas antes de sair e os 3 anúncios seguem pausados. Os vídeos de Palmital são refeitos na linha dos v83 a v95 (`src/palmital-2027`), um piloto por vez; o molde dos concursos vale só para a expansão.

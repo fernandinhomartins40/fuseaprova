@@ -170,7 +170,7 @@ const Fecho: React.FC<PropsCena> = ({ falas }) => {
 // Dono 20/12: roteiro aprovado (valor primeiro). Visual: UM objeto com sentido por cena, realista, e o resto quieto. O valor é
 // 3D de verdade (Three.js, luz de estúdio); crachá, calendário e caderno são peças geradas, com a área de texto em branco.
 const PECAS = { cracha: [1024, 1536], calendario: [1122, 1402], prova: [1122, 1402], livros: [1122, 1402], maquina: [1122, 1402] } as const;
-const Peca: React.FC<{ nome: keyof typeof PECAS; x: number; y: number; largura: number; ry?: number; rz?: number; children?: React.ReactNode }> = ({ nome, x, y, largura, ry = 0, rz = 0, children }) => {
+export const Peca: React.FC<{ nome: keyof typeof PECAS; x: number; y: number; largura: number; ry?: number; rz?: number; children?: React.ReactNode }> = ({ nome, x, y, largura, ry = 0, rz = 0, children }) => {
   const [w, h] = PECAS[nome];
   return (
     <div style={{ position: 'absolute', left: x - w / 2, top: y - h / 2, width: w, height: h, transform: `scale(${largura / w}) perspective(3200px) rotateY(${ry}deg) rotateZ(${rz}deg)`, filter: 'drop-shadow(0 50px 50px rgba(0,50,56,0.28))' }}>
@@ -612,7 +612,7 @@ const Banca3: React.FC<PropsCena> = ({ falas }) => {
 /* ---- 4 · oferta ----------------------------------------------------------------------------------- */
 // Dono 20/12: padrão do 1-salário. Preço em 3D → parcela → salário → app → o 197 gira e vira o preço cheio → botão.
 /** Número 3D no centro com legenda; desce quando o título entra (igual ao salário). A animação nunca espera a fala. */
-const Numero4: React.FC<{ texto: string; largura: number; cor?: string; troca: number; giro?: number; legenda: React.ReactNode; acima?: string }> = ({ texto, largura, cor = '#FF5A0A', troca, giro: volta = 0, legenda, acima }) => {
+export const Numero4: React.FC<{ texto: string; largura: number; cor?: string; troca: number; giro?: number; legenda: React.ReactNode; acima?: string }> = ({ texto, largura, cor = '#FF5A0A', troca, giro: volta = 0, legenda, acima }) => {
   const f = useCurrentFrame();
   const { fps } = useVideoConfig();
   const abre = interpolate(f, [0, 22], [0, 1], { ...CLAMP, easing: (t) => 1 - (1 - t) ** 4 });
