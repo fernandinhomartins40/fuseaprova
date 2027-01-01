@@ -74,7 +74,7 @@ if __name__ == '__main__':
     elif cmd == 'subir':
         for v in V:
             if v in e['midias']: continue
-            if not (OUT / f'{v}-final.mp4').exists(): print(v, 'ainda sem vídeo'); continue
+            if not (OUT / f'{v}-final.mp4').exists() or (OUT / f'{v}.mp4').exists(): continue  # ainda renderizando
             r = subprocess.run(['curl', '-sS', '-m', '300', '-K', '-', '-F', f'files=@"{(OUT / f"{v}-final.mp4").as_posix()}";filename="{arquivo(v)}";type=video/mp4', '--form-string', f'folder={PASTA}', PAINEL + '/api/media'],
                                input=f'header = "Authorization: Bearer {CHAVE}"\n', capture_output=True, text=True, encoding='utf-8')
             d = json.loads(r.stdout) if r.stdout.startswith('{') else {}
