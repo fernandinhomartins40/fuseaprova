@@ -1,0 +1,155 @@
+{
+  "voz": "Qrdut83w0Cr152Yb4Xn3",
+  "nomeVoz": "Paulo",
+  "modelo": "eleven_v4",
+  "semente": 1414,
+  "sementes": {"j04:sessenta": 777},
+  "ajustes": {
+    "stability": 0.5,
+    "similarity_boost": 0.8,
+    "style": 0.35,
+    "use_speaker_boost": true,
+    "speed": 1.07
+  },
+  "nomeOrigem": {
+    "wav": "audio/nome-paulo.wav",
+    "texto": "o aplicativo do Fúzi Apróva."
+  },
+  "pronuncia": {
+    "Fuse": "Fúzi",
+    "Aprova": "Apróva",
+    "FAU": "Fáu"
+  },
+  "videos": {
+    "j01": {
+      "hoje": "Hoje, o curso completo do Fuse Aprova custa cento e noventa e sete reais.",
+      "sobe": "Neste fim de semana, o preço sobe. Vai pra duzentos e quarenta e sete no Pix, ou duzentos e noventa e sete no cartão.",
+      "curso": "É o curso preparatório pra você passar no concurso da Prefeitura de Palmital, com as questões da FAU explicadas e os simulados.",
+      "ainda": "Ainda dá tempo de pagar cento e noventa e sete, em até seis vezes sem juros.",
+      "fecho": "Entra no Fuse Aprova e garante o seu acesso hoje."
+    },
+    "j02": {
+      "domingos": "Faltam seis domingos. No sétimo, é a prova da Prefeitura de Palmital.",
+      "inscrito": "A inscrição você já fez. Agora, o que decide é o que você estuda até lá.",
+      "licao": "No Fuse Aprova, cada lição tem cinco questões e leva uns cinco minutos. Cabe antes do trabalho, no almoço ou antes de dormir.",
+      "oferta": "É o curso preparatório pra você passar no concurso da Prefeitura de Palmital. São duzentos e quarenta e sete reais no Pix, ou duzentos e noventa e sete em até dez vezes sem juros no cartão.",
+      "fecho": "Entra no Fuse Aprova e faz a sua primeira lição ainda hoje."
+    },
+    "j03": {
+      "salario": "Dois mil novecentos e trinta e seis reais por mês. É o salário de professor na Prefeitura de Palmital, por vinte horas semanais.",
+      "vagas": "São vinte e cinco vagas, e a prova é dia vinte e um de fevereiro.",
+      "banca": "Quem faz a prova é a FAU. Então estude pelas questões da FAU.",
+      "numero": "No Fuse Aprova tem mais de catorze mil, todas com explicação.",
+      "oferta": "É o curso preparatório pra você passar no concurso da Prefeitura de Palmital. São duzentos e quarenta e sete reais no Pix, ou duzentos e noventa e sete em até dez vezes sem juros no cartão.",
+      "fecho": "Entra no Fuse Aprova e faz a sua primeira lição ainda hoje."
+    },
+    "j04": {
+      "sessenta": "Sessenta pontos. É quanto vale a parte do seu cargo na prova da Prefeitura de Palmital, de um total de cem.",
+      "quarenta": "Português, matemática e conhecimentos gerais, tudo somado, valem os outros quarenta.",
+      "metade": "E quem faz menos da metade dos pontos está fora.",
+      "trilha": "Por isso, no Fuse Aprova, a trilha é montada pro seu cargo, conforme o edital.",
+      "oferta": "É o curso preparatório pra você passar no concurso da Prefeitura de Palmital. São duzentos e quarenta e sete reais no Pix, ou duzentos e noventa e sete em até dez vezes sem juros no cartão.",
+      "fecho": "Entra no Fuse Aprova e faz a sua primeira lição ainda hoje."
+    },
+    "j05": {
+      "pergunta": "Dez, doze, dezesseis, vinte e quatro. Qual é o próximo número?",
+      "resposta": "É quarenta. Soma dois, soma quatro, soma oito, soma dezesseis.",
+      "banca": "Esta questão já caiu numa prova da FAU, a mesma banca do concurso de Palmital.",
+      "app": "No Fuse Aprova, você treina com as questões da banca e vê a explicação na hora.",
+      "oferta": "É o curso preparatório pra você passar no concurso da Prefeitura de Palmital. São duzentos e quarenta e sete reais no Pix, ou duzentos e noventa e sete em até dez vezes sem juros no cartão.",
+      "fecho": "Entra no Fuse Aprova e faz a sua primeira lição ainda hoje."
+    },
+    "j06": {
+      "cores": "Verde, amarelo ou vermelho. No Fuse Aprova, cada questão mostra a chance de cair na prova.",
+      "niveis": "Verde é pouco provável. Amarelo, provável. E vermelho, muito provável.",
+      "conta": "A conta sai das provas que a FAU já aplicou. Ninguém sabe o que vai cair, mas dá pra saber o que a banca mais repete.",
+      "oferta": "É o curso preparatório pra você passar no concurso da Prefeitura de Palmital. São duzentos e quarenta e sete reais no Pix, ou duzentos e noventa e sete em até dez vezes sem juros no cartão.",
+      "fecho": "Entra no Fuse Aprova e faz a sua primeira lição ainda hoje."
+    },
+    "j07": {
+      "parcela": "Vinte e nove reais e setenta centavos por mês. É a parcela do curso completo pro concurso de Palmital.",
+      "vezes": "São dez vezes sem juros, no cartão. No Pix, sai por duzentos e quarenta e sete, uma vez só.",
+      "dentro": "Dentro, você tem mais de catorze mil questões da FAU com explicação, simulados e a revisão dos seus erros.",
+      "curso": "É o curso preparatório pra você passar no concurso da Prefeitura de Palmital.",
+      "fecho": "Entra no Fuse Aprova e faz a sua primeira lição ainda hoje."
+    },
+    "j08": {
+      "horas": "Quatro horas. É o tempo que você vai ter na prova da Prefeitura de Palmital.",
+      "treinou": "Você já treinou alguma vez com o relógio correndo?",
+      "simulado": "No Fuse Aprova tem simulado do seu cargo, no estilo que a banca cobra, com o tempo contando.",
+      "modos": "Dá pra fazer aos poucos, com pausa, ou de uma vez só, pra chegar no dia sem susto.",
+      "oferta": "É o curso preparatório pra você passar no concurso da Prefeitura de Palmital. São duzentos e quarenta e sete reais no Pix, ou duzentos e noventa e sete em até dez vezes sem juros no cartão.",
+      "fecho": "Entra no Fuse Aprova e faz a sua primeira lição ainda hoje."
+    },
+    "j09": {
+      "pergunta": "Um pote de doce de abóbora tem dois quilos e meio, e custa quarenta e cinco reais. Quanto sai o quilo?",
+      "resposta": "Dezoito reais. É só dividir quarenta e cinco por dois e meio.",
+      "banca": "Esta questão já caiu numa prova da FAU, a mesma banca do concurso de Palmital.",
+      "app": "No Fuse Aprova, você treina com as questões da banca e vê a explicação na hora.",
+      "oferta": "É o curso preparatório pra você passar no concurso da Prefeitura de Palmital. São duzentos e quarenta e sete reais no Pix, ou duzentos e noventa e sete em até dez vezes sem juros no cartão.",
+      "fecho": "Entra no Fuse Aprova e faz a sua primeira lição ainda hoje."
+    },
+    "j10": {
+      "trinta": "Trinta dias. É o que falta pra prova da Prefeitura de Palmital.",
+      "comeca": "E hoje começa o Intensivão do Fuse Aprova. Todo dia, o aplicativo monta o que você precisa estudar.",
+      "ordem": "Primeiro, as matérias do seu cargo. Depois, português, matemática e gerais. E, no fim, os seus erros.",
+      "dentro": "Já está dentro do curso, sem pagar nada a mais.",
+      "oferta": "É o curso preparatório pra você passar no concurso da Prefeitura de Palmital. São duzentos e quarenta e sete reais no Pix, ou duzentos e noventa e sete em até dez vezes sem juros no cartão.",
+      "fecho": "Entra no Fuse Aprova e faz a sua primeira lição ainda hoje."
+    },
+    "j11": {
+      "errou": "Errou a questão? Melhor agora do que no dia da prova.",
+      "volta": "No Fuse Aprova, a questão que você erra volta depois de um dia, de três, de sete e de quinze.",
+      "sabe": "Ela só para de voltar quando você já sabe de verdade.",
+      "prova": "Assim, você chega na prova de Palmital sem repetir o mesmo erro.",
+      "oferta": "É o curso preparatório pra você passar no concurso da Prefeitura de Palmital. São duzentos e quarenta e sete reais no Pix, ou duzentos e noventa e sete em até dez vezes sem juros no cartão.",
+      "fecho": "Entra no Fuse Aprova e faz a sua primeira lição ainda hoje."
+    },
+    "j12": {
+      "salario": "Três mil duzentos e quarenta e dois reais por mês. É o salário de agente comunitário de saúde na Prefeitura de Palmital.",
+      "vagas": "São seis vagas, e a prova é dia vinte e um de fevereiro.",
+      "banca": "Quem faz a prova é a FAU. Então estude pelas questões da FAU.",
+      "numero": "No Fuse Aprova tem mais de catorze mil, todas com explicação.",
+      "oferta": "É o curso preparatório pra você passar no concurso da Prefeitura de Palmital. São duzentos e quarenta e sete reais no Pix, ou duzentos e noventa e sete em até dez vezes sem juros no cartão.",
+      "fecho": "Entra no Fuse Aprova e faz a sua primeira lição ainda hoje."
+    },
+    "j13": {
+      "cinco": "Cinco questões. No Fuse Aprova, uma lição é só isso.",
+      "caminho": "Terminou uma, abre a próxima: português, matemática, conhecimentos gerais e as matérias do seu cargo.",
+      "aula": "Não lembra do assunto? Tem uma explicação rápida ali mesmo, antes de você responder.",
+      "chegada": "E no fim da trilha está a prova da Prefeitura de Palmital, dia vinte e um de fevereiro.",
+      "oferta": "É o curso preparatório pra você passar no concurso da Prefeitura de Palmital. São duzentos e quarenta e sete reais no Pix, ou duzentos e noventa e sete em até dez vezes sem juros no cartão.",
+      "fecho": "Entra no Fuse Aprova e faz a sua primeira lição ainda hoje."
+    },
+    "j14": {
+      "vinte": "Vinte dias. É o que falta pra prova da Prefeitura de Palmital.",
+      "comece": "Ainda não começou? Então comece pelo que vale mais: a parte do seu cargo, que são sessenta dos cem pontos.",
+      "plano": "O Intensivão do Fuse Aprova já separa isso pra você, um pouco por dia, até a véspera.",
+      "oferta": "É o curso preparatório pra você passar no concurso da Prefeitura de Palmital. São duzentos e quarenta e sete reais no Pix, ou duzentos e noventa e sete em até dez vezes sem juros no cartão.",
+      "fecho": "Entra no Fuse Aprova e faz a sua primeira lição ainda hoje."
+    },
+    "j15": {
+      "pergunta": "Equipe, bloco, pessoas, terra e chuvas. Qual destas palavras não tem dígrafo?",
+      "resposta": "É bloco. No bê e no éle, você ouve as duas letras. Nas outras, duas letras fazem um som só.",
+      "banca": "Esta questão já caiu numa prova da FAU, a mesma banca do concurso de Palmital.",
+      "app": "No Fuse Aprova, você treina com as questões da banca e vê a explicação na hora.",
+      "oferta": "É o curso preparatório pra você passar no concurso da Prefeitura de Palmital. São duzentos e quarenta e sete reais no Pix, ou duzentos e noventa e sete em até dez vezes sem juros no cartão.",
+      "fecho": "Entra no Fuse Aprova e faz a sua primeira lição ainda hoje."
+    },
+    "j16": {
+      "pergunta": "Esta questão já caiu numa prova da FAU. Qual destas palavras é oxítona?",
+      "resposta": "É Paraná. A força da palavra está na última sílaba.",
+      "banca": "E é a FAU que vai fazer a prova da Prefeitura de Palmital.",
+      "numero": "No Fuse Aprova tem mais de catorze mil questões da FAU, todas com explicação.",
+      "oferta": "É o curso preparatório pra você passar no concurso da Prefeitura de Palmital. São duzentos e quarenta e sete reais no Pix, ou duzentos e noventa e sete em até dez vezes sem juros no cartão.",
+      "fecho": "Entra no Fuse Aprova e faz a sua primeira lição ainda hoje."
+    },
+    "j17": {
+      "domingo": "Domingo que vem é a prova da Prefeitura de Palmital.",
+      "revisar": "Agora não é hora de decorar matéria nova. É hora de revisar o que mais cai.",
+      "app": "No Fuse Aprova, você vê quais questões a FAU mais repete, e treina direto nelas.",
+      "oferta": "É o curso preparatório pra você passar no concurso da Prefeitura de Palmital. São duzentos e quarenta e sete reais no Pix, ou duzentos e noventa e sete em até dez vezes sem juros no cartão.",
+      "fecho": "Entra no Fuse Aprova e faz a sua primeira lição ainda hoje."
+    }
+  }
+}

@@ -1061,3 +1061,11 @@ R$ 197 até a data da tabela e R$ 297 depois (D85). Palmital conferido igual ant
 - **Corte novo.** Com o da D78, perto de 65% das questões davam "alta". Agora é alta com 3 provas da banca, 2 do cargo, 2 provas com assunto entre os 20% que mais caem, ou assunto entre os 5%. Média com 2 provas ou assunto entre os 20%. Vale também para "Mais cobradas" e para a ordem da revisão.
 - Questão sem histórico (autoral) usa só o assunto, e o texto diz que ela ainda não apareceu nas provas.
 - **Ajudas menores.** "Videoaula" e "Entenda o tema" viraram dois botões pequenos depois das alternativas, para não se misturar com o enunciado.
+
+## D107: campanha de Palmital de janeiro e fevereiro (31/12/2026, pedido do dono)
+
+- 17 vídeos novos no estilo "gigante" (`marketing/stories-palmital/src/fuse-janeiro`), de 02/01 a 14/02 (stories repetidos até 16/02; prova em 21/02/2027): Reels e Facebook às 12h, story às 18h, e oito mensagens no grupo de Palmital.
+- **Preço nas peças:** R$ 247 no Pix ou R$ 297 em até 10x sem juros no cartão, a pedido do dono. O sistema não mudou: vira sozinho em 04/01, pela D97. O vídeo de 02/01 ainda anuncia R$ 197.
+- Questões dos vídeos são reais da FAU, com o ano e o órgão na legenda. Nenhuma foi reescrita.
+- Anúncios na Meta nascem pausados (R$ 10 por dia cada). Só ligam com o ok do dono.
+- A agenda e a entrega saem de `scripts/janeiro_agenda.py`.
