@@ -210,7 +210,7 @@ const CartaoCena: React.FC<{ v: Cartao; em: number; sem: number; a: Ambiente }> 
     );
   return (
     <Palquinho a={a}>{t}
-      <Pc n="cofrinho" x={540} y={1400} w={640} em={em} />
+      <Pc n="cofrinho" x={540} y={1365} w={580} em={em} />
       {[0, 1, 2, 3, 4].map((i) => { const c = interpolate(f, [em + 10 + i * 9, em + 24 + i * 9], [0, 1], CLAMP); return c > 0 && c < 1 ? <Img key={i} src={staticFile('img/palmital27/moeda.png')} style={{ position: 'absolute', left: 540 - 60 + (i % 2 ? 30 : -30) * (1 - c), top: 620 + c * c * 500, width: 130, height: 130, transform: `rotate(${c * 300}deg) scaleX(${Math.cos(c * 9)})`, opacity: c > 0.92 ? 0 : 1 }} /> : null; })}
       <div style={{ position: 'absolute', left: 0, right: 0, top: 660, display: 'flex', flexDirection: 'column', alignItems: 'center', fontFamily: fonte.display, fontWeight: 800, lineHeight: 1, transform: `scale(${m})` }}><Parc f={f} fps={fps} sem={sem} esc={1.35} cor={a.claro ? M.petroleo : '#fff'} /></div>
       <Total em={sem + 6} claro={a.claro} y={1700} />

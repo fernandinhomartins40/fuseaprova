@@ -101,7 +101,7 @@ const SauVagas: React.FC<PropsCena> = ({ falas }) => {
     <Palquinho a={AMB.noite} raios={1500}>
       <Titulo texto="São / *6 vagas.*" em={a.ini - 9} sai={pr} tamanho={150} />
       <Titulo texto="A prova é dia / *21 de fevereiro.*" em={pr + 4} tamanho={116} />
-      {Array.from({ length: 6 }, (_, i) => { const w = 350; const m = mola(f, fps, a.ini - 9 + i * 4, { damping: 11, stiffness: 160 }); return <Img key={i} src={P('casinha')} style={{ position: 'absolute', left: 540 + ((i % 3) - 1) * 325 - w / 2, top: 690 + Math.floor(i / 3) * 360 + (1 - m) * 900, width: w, height: w, objectFit: 'contain', transform: `scale(${m})`, filter: `drop-shadow(0 0 ${30 + 14 * Math.sin(f / 9 + i)}px rgba(255,190,100,0.45))` }} />; })}
+      {Array.from({ length: 6 }, (_, i) => { const w = 350; const m = mola(f, fps, a.ini - 9 + i * 4, { damping: 11, stiffness: 160 }); return <Img key={i} src={P('casinha')} style={{ position: 'absolute', left: 540 + ((i % 3) - 1) * 325 - w / 2, top: 690 + Math.floor(i / 3) * 360 + Math.max(0, 1 - m) * 900, width: w, height: w, objectFit: 'contain', transform: `scale(${m})`, filter: `drop-shadow(0 0 ${30 + 14 * Math.sin(f / 9 + i)}px rgba(255,190,100,0.45))` }} />; })}
       <div style={{ position: 'absolute', left: 0, right: 0, top: 1690, height: 14, borderRadius: 7, background: 'rgba(255,255,255,0.14)' }} />
       <div style={{ position: 'absolute', left: -380 + cam * 760, top: 1400, width: 380, height: 380, transform: `translateY(${Math.sin(f / 3) * 3}px)` }}><Img src={P('bicicleta')} style={{ width: 380, height: 380, objectFit: 'contain' }} /></div>
       <Obj nome="icone_calendario" x={830} y={1540} tamanho={330} em={pr + 2} de="zoom" />
