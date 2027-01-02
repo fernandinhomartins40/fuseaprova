@@ -85,5 +85,6 @@ Só passar para a próxima com tudo marcado (regra do dono, 28/12/2026):
 | MercadoFlow | Página "Mercado Flow" completa e @mercadoflow.app no painel (29/12); conferir bio e link do Instagram | 1812547436481590 | publicado em 29/12 (cadastro pelo site e primeiro pagamento), falta o primeiro evento |
 | Rapidinho Entrega | Página completa e @rapidinho.entrega no painel (29/12); conferir foto, bio e link do Instagram | 1659173095419814 | no ar em 29/12 (só lojista que veio de anúncio: cadastro e primeira mensalidade), falta o primeiro evento |
 | Fuse Concursos (perfil de notícias) | Página completa e @fuseconcursos no painel (29/12); conferir foto, bio e link do Instagram | sem pixel próprio: não tem cadastro nem venda | não se aplica; link da bio: https://www.fuseaprova.com.br/fuseconcursos |
+| Fusemotion | Página completa e @fusemotion.app no painel (02/01/2027); conferir foto, bio e link do Instagram | 1653543863123382 | falta o ok do dono para criar a política de privacidade e enviar as compras |
 
 **Antes de ligar o envio de um produto:** ler a política de privacidade dele. Se ela disser que não usa dados para publicidade (Bora Marca e Digiurban diziam), a política muda junto com o envio, e contas antigas e apps ficam de fora.
